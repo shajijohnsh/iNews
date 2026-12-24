@@ -12,12 +12,12 @@ use_production_ads=true
 
 # ==========================================
 # AD FORMAT ENABLE / DISABLE SWITCHES
-# Enable only Banner and Native Ads. Interstitial Ads are disabled (false).
+# Banner, Native, and Interstitial Ads enabled (frequency-capped at 1/2min).
 # ==========================================
 admob_enabled=true
 banner_ad_enabled=true
 native_ad_enabled=true
-interstitial_ad_enabled=false
+interstitial_ad_enabled=true
 
 # ==========================================
 # PRIVATE AD FALLBACK SETTINGS
