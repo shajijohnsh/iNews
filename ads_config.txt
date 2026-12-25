@@ -1,5 +1,7 @@
 # iNews Ad Configuration
-# This file controls AdMob and Private Ads dynamically from GitHub without an app release.
+# Dynamically controls AdMob and Private Sponsor Ads without an app release.
+# 29-day cooldown active from 2026-12-25 (auto-restore target: 2027-01-23).
+# To restore AdMob after 29 days: set admob_enabled=true and private_ad_enabled=false.
 
 # ==========================================
 # GLOBAL ADMOB PRODUCTION AD UNIT IDs
@@ -12,32 +14,89 @@ use_production_ads=true
 
 # ==========================================
 # AD FORMAT ENABLE / DISABLE SWITCHES
-# Banner, Native, and Interstitial Ads enabled (frequency-capped at 1/2min).
+# AdMob paused during 29-day suspension; Private House Ads active.
 # ==========================================
-admob_enabled=true
+admob_enabled=false
 banner_ad_enabled=true
 native_ad_enabled=true
-interstitial_ad_enabled=true
+interstitial_ad_enabled=false
 
 # ==========================================
-# PRIVATE AD FALLBACK SETTINGS
+# PRIVATE SPONSOR ADS (GLOBAL DEFAULT — ENGLISH)
+# Contact: admin@theinews.info | Public Click URL: https://theinews.info
 # ==========================================
-private_ad_enabled=false
-private_banner_image_url=https://theinews.info/assets/inews_aso_screenshot_1_1787428996844.png
+private_ad_enabled=true
+private_banner_image_url=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_en.png
 private_banner_click_url=https://theinews.info
-private_native_image_url=https://theinews.info/assets/inews_aso_screenshot_2_1787429014317.png
+private_native_image_url=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_en.png
 private_native_click_url=https://theinews.info
-private_native_title=i-News Global
-private_native_description=This is a global private sponsor ad.
+private_native_title=Advertise With Us on i-News — admin@theinews.info
+private_native_description=Reach global readers in 150+ countries and 50+ languages with Banner, Native & Video sponsorships. Email: admin@theinews.info
 
 # ==========================================
-# REGION-SPECIFIC OVERRIDES (EXAMPLES)
-# Format options:
-# 1. _{COUNTRY}                  (e.g., _US, _IN, _AU)
-# 2. _{COUNTRY}_{STATE}          (e.g., _IN_KL, _US_CA, _AU_NSW)
-# 3. _{COUNTRY}_{STATE}_{LANG}   (e.g., _IN_KL_EN, _US_CA_ES)
-# 4. _{LANG}                     (e.g., _HI, _EN, _ES)
+# NATIVE-LANGUAGE PRIVATE AD OVERRIDES (_{LANG})
 # ==========================================
 
-# --- Example: Enable Interstitial Ads ONLY in US ---
-# interstitial_ad_enabled_US=true
+# --- Hindi (HI) ---
+private_banner_image_url_HI=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_hi.png
+private_banner_click_url_HI=https://theinews.info
+private_native_image_url_HI=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_hi.png
+private_native_click_url_HI=https://theinews.info
+private_native_title_HI=i-News पर विज्ञापन दें — admin@theinews.info
+private_native_description_HI=150+ देशों और 50+ भाषाओं के पाठकों तक बैनर, नेटिव और वीडियो विज्ञापनों से पहुँचें। ईमेल: admin@theinews.info
+
+# --- Arabic (AR) ---
+private_banner_image_url_AR=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_ar.png
+private_banner_click_url_AR=https://theinews.info
+private_native_image_url_AR=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_ar.png
+private_native_click_url_AR=https://theinews.info
+private_native_title_AR=أعلن معنا على i-News — admin@theinews.info
+private_native_description_AR=اوصل إلى قرّاء أكثر من 150 دولة و50 لغة عبر إعلانات بانر ونيتف وفيديو. تواصل: admin@theinews.info
+
+# --- Bengali (BN) ---
+private_banner_image_url_BN=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_bn.png
+private_banner_click_url_BN=https://theinews.info
+private_native_image_url_BN=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_bn.png
+private_native_click_url_BN=https://theinews.info
+private_native_title_BN=i-News-এ বিজ্ঞাপন দিন — admin@theinews.info
+private_native_description_BN=১৫০+ দেশ ও ৫০+ ভাষার পাঠকদের কাছে ব্যানার, নেটিভ ও ভিডিও বিজ্ঞাপন পৌঁছে দিন। ইমেইল: admin@theinews.info
+
+# --- Marathi (MR) ---
+private_banner_image_url_MR=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_mr.png
+private_banner_click_url_MR=https://theinews.info
+private_native_image_url_MR=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_mr.png
+private_native_click_url_MR=https://theinews.info
+private_native_title_MR=i-News वर जाहिरात द्या — admin@theinews.info
+private_native_description_MR=150+ देशांतील व 50+ भाषांतील वाचकांपर्यंत बॅनर, नेटिव्ह व व्हिडिओ जाहिराती पोहोचवा. ईमेल: admin@theinews.info
+
+# --- Spanish (ES) ---
+private_banner_image_url_ES=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_es.png
+private_banner_click_url_ES=https://theinews.info
+private_native_image_url_ES=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_es.png
+private_native_click_url_ES=https://theinews.info
+private_native_title_ES=Anúnciate en i-News — admin@theinews.info
+private_native_description_ES=Llega a lectores de 150+ países y 50+ idiomas con anuncios Banner, Nativo y Video. Correo: admin@theinews.info
+
+# --- Malayalam (ML) ---
+private_banner_image_url_ML=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_ml.png
+private_banner_click_url_ML=https://theinews.info
+private_native_image_url_ML=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_ml.png
+private_native_click_url_ML=https://theinews.info
+private_native_title_ML=i-News-ൽ പരസ്യം നൽകൂ — admin@theinews.info
+private_native_description_ML=150+ രാജ്യങ്ങളിലെയും 50+ ഭാഷകളിലെയും വായനക്കാരിലേക്ക് ബാനർ, നേറ്റീവ്, വീഡിയോ പരസ്യങ്ങൾ നൽകൂ. ഇമെയിൽ: admin@theinews.info
+
+# --- Persian / Farsi (FA) ---
+private_banner_image_url_FA=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_fa.png
+private_banner_click_url_FA=https://theinews.info
+private_native_image_url_FA=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_fa.png
+private_native_click_url_FA=https://theinews.info
+private_native_title_FA=در i-News تبلیغ کنید — admin@theinews.info
+private_native_description_FA=با تبلیغات بنر، نیتیو و ویدیو به مخاطبان ۱۵۰+ کشور و ۵۰+ زبان دسترسی داشته باشید. ایمیل: admin@theinews.info
+
+# --- Urdu (UR) ---
+private_banner_image_url_UR=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_ur.png
+private_banner_click_url_UR=https://theinews.info
+private_native_image_url_UR=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_ur.png
+private_native_click_url_UR=https://theinews.info
+private_native_title_UR=i-News پر اشتہار دیں — admin@theinews.info
+private_native_description_UR=150+ ممالک اور 50+ زبانوں کے قارئین تک بینر، نیٹو اور ویڈیو اشتہارات پہنچائیں۔ ای میل: admin@theinews.info
