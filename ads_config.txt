@@ -22,6 +22,12 @@ native_ad_enabled=false
 interstitial_ad_enabled=false
 
 # ==========================================
+# REMOTE FIREBASE AI LOGIC MODEL LIST (NO APP UPDATE NEEDED)
+# Update this line anytime Google retires/replaces a Gemini model.
+# ==========================================
+firebase_ai_models=gemini-3.5-flash-lite,gemini-3.5-flash
+
+# ==========================================
 # PRIVATE SPONSOR ADS (GLOBAL DEFAULT — ENGLISH)
 # Contact: admin@theinews.info | Public Click URL: https://theinews.info
 # ==========================================
