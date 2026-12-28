@@ -14,18 +14,18 @@ use_production_ads=true
 
 # ==========================================
 # AD FORMAT ENABLE / DISABLE SWITCHES
-# AdMob paused during 29-day suspension; Private House Ads active.
+# ALL ads (AdMob + Private House Ads) are currently OFF.
 # ==========================================
 admob_enabled=false
-banner_ad_enabled=true
-native_ad_enabled=true
+banner_ad_enabled=false
+native_ad_enabled=false
 interstitial_ad_enabled=false
 
 # ==========================================
 # PRIVATE SPONSOR ADS (GLOBAL DEFAULT — ENGLISH)
 # Contact: admin@theinews.info | Public Click URL: https://theinews.info
 # ==========================================
-private_ad_enabled=true
+private_ad_enabled=false
 private_banner_image_url=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/banner_en.png
 private_banner_click_url=https://theinews.info
 private_native_image_url=https://raw.githubusercontent.com/shajijohnsh/iNews/main/ads/native_en.png
