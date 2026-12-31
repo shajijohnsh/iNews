@@ -1,23 +1,19 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "HI",
   "total_domains": 12,
-  "total_feeds": 26,
+  "total_feeds": 21,
   "feeds": {
     "civilbeat.org": [
+      "https://www.civilbeat.org/author/yjung/feed/",
+      "https://www.civilbeat.org/feed/",
       "https://www.civilbeat.org/author/aestrellon/feed/",
-      "https://www.civilbeat.org/author/anukriti-hittle/?feed=rss",
       "https://www.civilbeat.org/author/claire-caulfield/feed/",
       "https://www.civilbeat.org/author/emilydugdale/feed/",
-      "https://www.civilbeat.org/author/jason-armstrong/?feed=rss",
       "https://www.civilbeat.org/author/kevin-dayton/feed/",
       "https://www.civilbeat.org/author/kevin-knodell/feed/",
-      "https://www.civilbeat.org/author/stewartyerton/feed/",
-      "https://www.civilbeat.org/author/the-sunshine-blog/?feed=rss",
-      "https://www.civilbeat.org/author/the-sunshine-blog/feed/",
-      "https://www.civilbeat.org/author/the-sunshine-editorial-board/?feed=rss",
-      "https://www.civilbeat.org/author/yjung/feed/",
-      "https://www.civilbeat.org/feed/"
+      "https://www.civilbeat.org/author/stewartyerton/feed/"
     ],
     "hawaiiarmyweekly.com": [
       "https://hawaiiarmyweekly.com/feed/"
@@ -30,8 +26,8 @@
       "https://hawaiipublishersassociation.com/devsite/index.php/about-us/feed/"
     ],
     "hawaiireporter.com": [
-      "https://www.hawaiireporter.com/feed/",
-      "https://www.hawaiireporter.com/home/feed/"
+      "https://www.hawaiireporter.com/home/feed/",
+      "https://www.hawaiireporter.com/feed/"
     ],
     "hawaiistar.com": [
       "https://www.hawaiistar.com/feed/"

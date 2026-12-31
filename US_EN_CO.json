@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 33,
-  "total_feeds": 44,
+  "state_code": "CO",
+  "total_domains": 31,
+  "total_feeds": 42,
   "feeds": {
     "50plusmarketplacenews.com": [
       "https://www.50plusmarketplacenews.com/feed"
@@ -44,24 +45,18 @@
     "crestedbuttenews.com": [
       "https://crestedbuttenews.com/feed/"
     ],
-    "csbj.com": [
-      "https://socodigest.com/feed/"
-    ],
-    "csindy.com": [
-      "https://socoinsider.com/feed/"
-    ],
     "dailycamera.com": [
       "https://www.dailycamera.com/feed/"
     ],
     "denverpost.com": [
-      "https://www.denverpost.com/feed/",
       "https://www.denverpost.com/news/feed/",
+      "https://www.denverpost.com/feed/",
       "https://www.denverpost.com/sports/nba/denver-nuggets/feed/",
       "https://www.denverpost.com/tag/avalanche-podcast/feed/",
-      "https://www.denverpost.com/tag/first-and-orange-podcast/feed/",
       "https://www.denverpost.com/tag/nuggets-ink-podcast/feed/",
       "https://www.denverpost.com/tag/on-the-rox-podcast/feed/",
-      "https://www.denverpost.com/tag/sports-podcasts/feed/"
+      "https://www.denverpost.com/tag/sports-podcasts/feed/",
+      "https://www.denverpost.com/tag/first-and-orange-podcast/feed/"
     ],
     "eptrail.com": [
       "https://www.eptrail.com/feed/"
@@ -74,7 +69,7 @@
     ],
     "gjsentinel.com": [
       "https://www.gjsentinel.com/search/?f=rss&t=article&c=lifestyle&l=50&s=start_time&sd=desc",
-      "https://www.gjsentinel.com/search/?f=rss&t=article&c=news/western_colorado&l=50&s=start_time&sd=desc",
+      "https://www.gjsentinel.com/search/?f=rss&t=article&c=news%2Fwestern_colorado&l=50&s=start_time&sd=desc",
       "https://www.gjsentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "greeleytribune.com": [

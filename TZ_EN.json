@@ -1,8 +1,8 @@
 {
   "country_code": "TZ",
   "language_code": "EN",
-  "total_domains": 31,
-  "total_feeds": 141,
+  "total_domains": 30,
+  "total_feeds": 56,
   "feeds": {
     "dailynews.co.tz": [
       "https://dailynews.co.tz/feed/"
@@ -21,81 +21,15 @@
       "https://www.koat.com/topstories-rss"
     ],
     "munciejournal.com": [
-      "http://www.munciejournal.com/feed/",
       "https://www.munciejournal.com/feed/"
     ],
     "nation.cymru": [
       "https://nation.cymru/feed/"
     ],
     "rcbizjournal.com": [
-      "https://rcbizjournal.com/feed/",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/ArtandDesign.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Automobiles.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Baseball.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Books/Review.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/CollegeBasketball.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/CollegeFootball.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Dance.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Dealbook.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Education.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/EnergyEnvironment.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Europe.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Golf.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Hockey.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Jobs.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Lens.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/MediaandAdvertising.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/MostEmailed.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/MostShared.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/MostViewed.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Music.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Obituaries.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/PersonalTech.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/ProBasketball.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/ProFootball.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/RealEstate.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/SmallBusiness.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Soccer.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Space.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Television.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Upshot.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/Weddings.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/YourMoney.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/sunday-review.xml",
-      "https://rss.nytimes.com/services/xml/rss/nyt/tmagazine.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/bret-stephens/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/david-brooks/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/farhad-manjoo/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/frank-bruni/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/gail-collins/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/jamelle-bouie/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/maureen-dowd/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/michelle-goldberg/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/nicholas-kristof/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/paul-krugman/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/ross-douthat/rss.xml",
-      "https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/column/thomas-l-friedman/rss.xml"
+      "https://rcbizjournal.com/feed/"
     ],
     "tanzaniatimes.net": [
-      "http://tanzaniatimes.net/feed/",
       "https://tanzaniatimes.net/feed/"
     ],
     "thechanzo.com": [
@@ -139,62 +73,42 @@
       "http://www.emporiagazette.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.heraldextra.com": [
+      "https://subscribe.heraldextra.com/shop/feed/",
       "https://subscribe.heraldextra.com/brand/digital/feed/",
       "https://subscribe.heraldextra.com/brand/print-weekend/feed/",
       "https://subscribe.heraldextra.com/brand/print/feed/",
       "https://subscribe.heraldextra.com/product-category/daily-herald/feed/",
-      "https://subscribe.heraldextra.com/shop/feed/",
       "https://www.heraldextra.com/search/?f=rss",
       "https://www.heraldextra.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
-      "https://www.heraldextra.com/search/?f=rss&t=article&c=homes&l=50&s=start_time&sd=desc",
-      "https://www.heraldextra.com/search/?f=rss&t=article&c=news/community&l=50&s=start_time&sd=desc",
-      "https://www.heraldextra.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://www.heraldextra.com/search/?f=rss&t=article&c=homes&l=50&s=start_time&sd=desc"
     ],
     "www.koat.com": [
-      "https://howdyfeeds-prod.s3.amazonaws.com/generic-video/KOAT-WX-Video-Feed.xml",
       "https://www.koat.com/topstories-rss"
     ],
     "www.limaohio.com": [
-      "https://www.limaohio.com/feed",
-      "https://www.limaohio.com/feed/"
-    ],
-    "www.marketrasenmail.co.uk": [
-      "https://www.lincolnshireworld.com/rss"
+      "https://www.limaohio.com/feed"
     ],
     "www.munciejournal.com": [
-      "http://www.munciejournal.com/feed/",
-      "https://munciejournal.com/feed/",
       "https://www.munciejournal.com/feed/",
-      "https://www.woofboomnews.com/feed/"
+      "https://munciejournal.com/feed/"
     ],
     "www.munster-express.ie": [
-      "http://www.munster-express.ie/feed/",
       "https://www.munster-express.ie/feed/"
     ],
     "www.postbulletin.com": [
-      "https://www.postbulletin.com/index.rss",
       "https://www.postbulletin.com/latest/rss/",
+      "https://www.postbulletin.com/index.rss",
       "https://www.postbulletin.com/topics/pb-minute-podcast.rss"
     ],
     "www.sltrib.com": [
-      "https://www.sltrib.com/arc/outboundfeeds/news/?outputType=xml",
-      "https://www.sltrib.com/arc/outboundfeeds/religion/?outputType=xml",
-      "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml",
       "https://www.sltrib.com/arcio/rss/",
-      "https://www.sltrib.com/arcio/rss/category/artsliving/food/",
-      "https://www.sltrib.com/arcio/rss/category/artsliving/outdoors/",
+      "https://www.sltrib.com/rss/feed/?sec=%2FNews%2F&level=0",
+      "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml",
       "https://www.sltrib.com/arcio/rss/category/news/",
       "https://www.sltrib.com/arcio/rss/category/news/environment/",
       "https://www.sltrib.com/arcio/rss/category/news/health/",
-      "https://www.sltrib.com/arcio/rss/category/opinion/commentary/",
-      "https://www.sltrib.com/arcio/rss/category/religion/",
       "https://www.sltrib.com/arcio/rss/category/religion/local/",
-      "https://www.sltrib.com/arcio/rss/category/sports/",
-      "https://www.sltrib.com/arcio/rss/category/sports/byu-cougars/",
-      "https://www.sltrib.com/arcio/rss/category/sports/high-school-sports/",
-      "https://www.sltrib.com/arcio/rss/category/sports/jazz/",
-      "https://www.sltrib.com/arcio/rss/category/sports/utah-utes/",
-      "https://www.sltrib.com/rss/feed/?sec=/News/&level=0"
+      "https://www.sltrib.com/arc/outboundfeeds/news/?outputType=xml"
     ],
     "www.thecitizen.co.tz": [
       "https://www.thecitizen.co.tz/service/rss/tanzania/2486554/feed.rss",
@@ -204,7 +118,6 @@
       "https://www.weavenews.org/stories?format=rss"
     ],
     "www.wpbf.com": [
-      "https://www.wjcl.com/topstories-rss",
       "https://www.wpbf.com/topstories-rss"
     ]
   }

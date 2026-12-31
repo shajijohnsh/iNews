@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "EDU",
   "total_domains": 50,
-  "total_feeds": 77,
+  "total_feeds": 76,
   "feeds": {
     "asurampage.com": [
       "http://www.asurampage.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -66,7 +67,6 @@
       "http://dailytitan.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "dailytrojan.com": [
-      "https://dailytrojan.com/feed/",
       "https://dailytrojan.com/feed/"
     ],
     "flathatnews.com": [

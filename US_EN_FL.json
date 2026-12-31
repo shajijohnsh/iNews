@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 15,
-  "total_feeds": 17,
+  "state_code": "FL",
+  "total_domains": 14,
+  "total_feeds": 16,
   "feeds": {
     "alachuacountytoday.com": [
       "https://alachuacountytoday.com/feed/"
@@ -15,8 +16,8 @@
     ],
     "businessobserverfl.com": [
       "https://www.businessobserverfl.com/article/rss/all/all",
-      "https://www.businessobserverfl.com/article/rss/business-observer/industry-insights",
-      "https://www.businessobserverfl.com/rss/headlines/all/"
+      "https://www.businessobserverfl.com/rss/headlines/all/",
+      "https://www.businessobserverfl.com/article/rss/business-observer/industry-insights"
     ],
     "chipleybugle.com": [
       "https://chipleybugle.com/feed/"
@@ -47,9 +48,6 @@
     ],
     "sun-sentinel.com": [
       "https://www.sun-sentinel.com/feed/"
-    ],
-    "thevosm.net": [
-      "https://1259.newstogo.us/feed/"
     ]
   }
 }

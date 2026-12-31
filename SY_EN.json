@@ -2,7 +2,7 @@
   "country_code": "SY",
   "language_code": "EN",
   "total_domains": 17,
-  "total_feeds": 32,
+  "total_feeds": 26,
   "feeds": {
     "aksalser.com": [
       "https://www.aksalser.com/news/feed/",
@@ -18,16 +18,16 @@
       "https://alwatan.sy/feed/"
     ],
     "enabbaladi.net": [
+      "https://www.enabbaladi.net/feed",
       "https://www.enabbaladi.net/archives/category/life-style/feed-health/feed",
-      "https://www.enabbaladi.net/category/life-style/feed-health/feed/",
-      "https://www.enabbaladi.net/feed"
+      "https://www.enabbaladi.net/category/life-style/feed-health/feed/"
     ],
     "fedaa.alwehda.gov.sy": [
       "https://fedaa.alwehda.gov.sy/?feed=rss2"
     ],
     "furat.alwehda.gov.sy": [
       "https://furat.alwehda.gov.sy/?feed=rss2",
-      "https://furat.alwehda.gov.sy/?feed=rss2?post_type=jm_breaking_news"
+      "https://furat.alwehda.gov.sy/?feed=rss2%3Fpost_type%3Djm_breaking_news"
     ],
     "jamahir.alwehda.gov.sy": [
       "http://jamahir.alwehda.gov.sy/?feed=rss2"
@@ -36,10 +36,6 @@
       "http://riadi.alwehda.gov.sy/?feed=rss2"
     ],
     "sana.sy": [
-      "http://sana.sy/?feed=rss2",
-      "http://sana.sy/ru/?feed=rss2",
-      "http://www.sana.sy/?feed=rss2",
-      "http://www.sana.sy/fr/?feed=rss2",
       "https://sana.sy/?feed=rss2",
       "https://sana.sy/ru/?feed=rss2",
       "https://sana.sy/tr/?feed=rss2",
@@ -47,7 +43,6 @@
       "https://www.sana.sy/fr/?feed=rss2"
     ],
     "syria-report.com": [
-      "https://syria-report.com/feed/",
       "https://syria-report.com/feed/"
     ],
     "syriadirect.org": [
@@ -55,7 +50,6 @@
     ],
     "syriasteps.com": [
       "https://syriasteps.com/archive/RSS/rss.xml",
-      "http://syriasteps.com/archive/RSS/rss.xml",
       "http://www.syriasteps.com/archive/RSS/rss.xml"
     ],
     "syriatimes.sy": [

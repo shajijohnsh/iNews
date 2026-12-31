@@ -1,7 +1,36 @@
 {
   "country_code": "UK",
   "language_code": "EN",
-  "total_domains": 0,
-  "total_feeds": 0,
-  "feeds": {}
+  "state_code": "SCT",
+  "total_domains": 9,
+  "total_feeds": 9,
+  "feeds": {
+    "dailyrecord.co.uk": [
+      "https://www.dailyrecord.co.uk/?service=rss"
+    ],
+    "edinburghnews.scotsman.com": [
+      "https://www.edinburghnews.scotsman.com/rss"
+    ],
+    "glasgowtimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:glasgowtimes.co.uk&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "heraldscotland.com": [
+      "https://news.google.com/rss/search?q=site:heraldscotland.com&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "pressandjournal.co.uk": [
+      "https://news.google.com/rss/search?q=site:pressandjournal.co.uk&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "scotsman.com": [
+      "https://www.scotsman.com/rss"
+    ],
+    "stv.tv": [
+      "https://news.google.com/rss/search?q=site:stv.tv&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "thecourier.co.uk": [
+      "https://news.google.com/rss/search?q=site:thecourier.co.uk&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "thenational.scot": [
+      "https://news.google.com/rss/search?q=site:thenational.scot&hl=en-GB&gl=GB&ceid=GB:en"
+    ]
+  }
 }

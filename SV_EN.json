@@ -2,7 +2,7 @@
   "country_code": "SV",
   "language_code": "EN",
   "total_domains": 21,
-  "total_feeds": 32,
+  "total_feeds": 30,
   "feeds": {
     "contrapunto.com.sv": [
       "https://www.contrapunto.com.sv/feed/"
@@ -12,11 +12,9 @@
     ],
     "diario1.com": [
       "https://diario1.com/feed/",
-      "https://diario1.com/feed/atom/",
-      "https://diario1.com/feed/"
+      "https://diario1.com/feed/atom/"
     ],
     "diariocolatino.com": [
-      "http://www.diariocolatino.com/feed/",
       "https://www.diariocolatino.com/feed/"
     ],
     "diarioelsalvador.com": [
@@ -43,9 +41,9 @@
       "https://www.elmetropolitanodigital.com/feed/"
     ],
     "elsalvador.com": [
-      "https://app-assets.elsalvador.com/rss/elsalvador.com/category/noticias.xml",
       "https://app-assets.elsalvador.com/rss/elsalvador.com/portada/index.txt",
-      "https://app-assets.elsalvador.com/rss/elsalvador.com/portada/index.xml"
+      "https://app-assets.elsalvador.com/rss/elsalvador.com/portada/index.xml",
+      "https://app-assets.elsalvador.com/rss/elsalvador.com/category/noticias.xml"
     ],
     "elsalvadorinenglish.com": [
       "https://elsalvadorinenglish.com/feed/"
@@ -57,9 +55,9 @@
       "https://lapagina.com.sv/feed/"
     ],
     "laprensagrafica.com": [
-      "https://www.laprensagrafica.com/Generales/RSS?rss=Departamentos",
       "https://www.laprensagrafica.com/Generales/RSS?rss=Judicial",
       "https://www.laprensagrafica.com/Generales/RSS?rss=Portada",
+      "https://www.laprensagrafica.com/Generales/RSS?rss=Departamentos",
       "https://www.laprensagrafica.com/feed/",
       "https://www.laprensagrafica.com/feed/index.html"
     ],

@@ -1,9 +1,12 @@
 {
   "country_code": "TJ",
   "language_code": "EN",
-  "total_domains": 4,
-  "total_feeds": 7,
+  "total_domains": 6,
+  "total_feeds": 8,
   "feeds": {
+    "asiaplustj.info": [
+      "https://asiaplus.news/feed/"
+    ],
     "avesta.tj": [
       "https://avesta.tj/feed/"
     ],
@@ -16,8 +19,10 @@
     ],
     "khovar.tj": [
       "https://khovar.tj/feed/",
-      "https://khovar.tj/feed/",
       "https://khovar.tj/sample-home-page/feed/"
+    ],
+    "ozodi.org": [
+      "https://www.ozodi.org/api/"
     ]
   }
 }

@@ -1,7 +1,27 @@
 {
   "country_code": "UK",
   "language_code": "EN",
-  "total_domains": 0,
-  "total_feeds": 0,
-  "feeds": {}
+  "state_code": "NIR",
+  "total_domains": 6,
+  "total_feeds": 6,
+  "feeds": {
+    "belfastlive.co.uk": [
+      "https://www.belfastlive.co.uk/?service=rss"
+    ],
+    "belfasttelegraph.co.uk": [
+      "https://www.belfasttelegraph.co.uk/rss/"
+    ],
+    "derryjournal.com": [
+      "https://www.derryjournal.com/rss"
+    ],
+    "impartialreporter.com": [
+      "https://news.google.com/rss/search?q=site:impartialreporter.com&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "irishnews.com": [
+      "https://news.google.com/rss/search?q=site:irishnews.com&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "newsletter.co.uk": [
+      "https://www.newsletter.co.uk/rss"
+    ]
+  }
 }

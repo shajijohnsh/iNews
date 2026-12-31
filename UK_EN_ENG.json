@@ -1,7 +1,45 @@
 {
   "country_code": "UK",
   "language_code": "EN",
-  "total_domains": 0,
-  "total_feeds": 0,
-  "feeds": {}
+  "state_code": "ENG",
+  "total_domains": 12,
+  "total_feeds": 12,
+  "feeds": {
+    "bbc.co.uk": [
+      "https://news.google.com/rss/search?q=site:bbc.co.uk&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "birminghammail.co.uk": [
+      "https://www.birminghammail.co.uk/?service=rss"
+    ],
+    "bristolpost.co.uk": [
+      "https://www.bristolpost.co.uk/?service=rss"
+    ],
+    "chroniclelive.co.uk": [
+      "https://www.chroniclelive.co.uk/?service=rss"
+    ],
+    "independent.co.uk": [
+      "https://www.independent.co.uk/asia/rss"
+    ],
+    "liverpoolecho.co.uk": [
+      "https://www.liverpoolecho.co.uk/?service=rss"
+    ],
+    "manchestereveningnews.co.uk": [
+      "https://www.manchestereveningnews.co.uk/?service=rss"
+    ],
+    "oxfordmail.co.uk": [
+      "https://news.google.com/rss/search?q=site:oxfordmail.co.uk&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "standard.co.uk": [
+      "https://www.standard.co.uk/rss"
+    ],
+    "telegraph.co.uk": [
+      "https://www.telegraph.co.uk/rss.xml"
+    ],
+    "theguardian.com": [
+      "https://news.google.com/rss/search?q=site:theguardian.com&hl=en-GB&gl=GB&ceid=GB:en"
+    ],
+    "yorkshirepost.co.uk": [
+      "https://www.yorkshirepost.co.uk/rss"
+    ]
+  }
 }

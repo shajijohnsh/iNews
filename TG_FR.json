@@ -2,12 +2,12 @@
   "country_code": "TG",
   "language_code": "FR",
   "total_domains": 11,
-  "total_feeds": 27,
+  "total_feeds": 26,
   "feeds": {
     "entreprises.gouv.fr": [
       "https://www.entreprises.gouv.fr/fr/rss.xml",
-      "https://www.entreprises.gouv.fr/fr/rss/actualites",
-      "https://www.entreprises.gouv.fr/rss.xml"
+      "https://www.entreprises.gouv.fr/rss.xml",
+      "https://www.entreprises.gouv.fr/fr/rss/actualites"
     ],
     "foot-sur7.fr": [
       "https://www.foot-sur7.fr/feed"
@@ -29,10 +29,9 @@
       "https://tribunenantaise.fr/feed/"
     ],
     "www.entreprises.gouv.fr": [
-      "https://feed.ausha.co/y8LxqujXkpgR",
       "https://www.entreprises.gouv.fr/fr/rss.xml",
-      "https://www.entreprises.gouv.fr/fr/rss/actualites",
-      "https://www.entreprises.gouv.fr/rss.xml"
+      "https://www.entreprises.gouv.fr/rss.xml",
+      "https://www.entreprises.gouv.fr/fr/rss/actualites"
     ],
     "www.foot-sur7.fr": [
       "https://www.foot-sur7.fr/feed"
@@ -45,13 +44,13 @@
       "https://www.runnersworld.fr/feed/"
     ],
     "www.sofoot.com": [
-      "http://feeds.feedburner.com/SoFoot",
-      "http://feeds.feedburner.com/SoFoot_Articles",
-      "http://feeds.feedburner.com/SoFoot_News",
       "https://www.sofoot.com/rss",
       "https://www.sofoot.com/rss/articles",
       "https://www.sofoot.com/rss/breves",
-      "https://www.sofoot.com/sofoot.rss"
+      "https://www.sofoot.com/sofoot.rss",
+      "http://feeds.feedburner.com/SoFoot",
+      "http://feeds.feedburner.com/SoFoot_Articles",
+      "http://feeds.feedburner.com/SoFoot_News"
     ]
   }
 }

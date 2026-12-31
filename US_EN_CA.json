@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 85,
-  "total_feeds": 163,
+  "state_code": "CA",
+  "total_domains": 77,
+  "total_feeds": 97,
   "feeds": {
     "advocate-news.com": [
       "https://www.advocate-news.com/feed/"
@@ -14,13 +15,10 @@
       "http://www.appeal-democrat.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "avpress.com": [
-      "https://www.avpress.com/search/?f=rss&t=article&c=news/local_news&l=50&s=start_time&sd=desc"
+      "https://www.avpress.com/search/?f=rss&t=article&c=news%2Flocal_news&l=50&s=start_time&sd=desc"
     ],
     "beverlyhillscourier.com": [
       "https://beverlyhillscourier.com/feed/"
-    ],
-    "boyleheightsbeat.com": [
-      "https://thelalocal.org/feed/"
     ],
     "canyon-news.com": [
       "https://www.canyon-news.com/feed/"
@@ -46,15 +44,8 @@
     "dailyrepublic.com": [
       "https://www.dailyrepublic.com/feed/"
     ],
-    "danapointtimes.com": [
-      "http://www.picketfencemedia.com/search/?f=rss&t=article&c=danapointtimes&l=50&s=start_time&sd=desc"
-    ],
     "davisenterprise.com": [
       "http://www.davisenterprise.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "delmartimes.net": [
-      "https://www.sandiegouniontribune.com/feed/",
-      "https://www.sandiegouniontribune.com/del-mar-times/feed/"
     ],
     "eastbayexpress.com": [
       "https://eastbayexpress.com/feed/"
@@ -77,14 +68,10 @@
     "heysocal.com": [
       "https://heysocal.com/feed/"
     ],
-    "hmbreview.com": [
-      "http://www.coastsidenews.com/search/?f=rss&t=article&c=review&l=50&s=start_time&sd=desc"
-    ],
     "iecn.com": [
       "https://iecn.com/feed/"
     ],
     "independent.com": [
-      "https://www.independent.com/feed/",
       "https://www.independent.com/feed/",
       "https://www.independent.com/front-page/feed/"
     ],
@@ -100,67 +87,15 @@
     "lagunabeachindy.com": [
       "http://www.lagunabeachindy.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
-    "lajollalight.com": [
-      "https://www.sandiegouniontribune.com/feed/",
-      "https://www.sandiegouniontribune.com/la-jolla-light/feed/"
-    ],
     "latimes.com": [
-      "https://www.latimes.com/business.rss",
-      "https://www.latimes.com/business/autos.rss",
-      "https://www.latimes.com/business/autos/rss2.0.xml",
-      "https://www.latimes.com/business/real-estate.rss",
-      "https://www.latimes.com/business/rss2.0.xml",
-      "https://www.latimes.com/business/technology.rss",
-      "https://www.latimes.com/california.rss",
-      "https://www.latimes.com/entertainment-arts.rss",
-      "https://www.latimes.com/entertainment-arts/awards.rss",
-      "https://www.latimes.com/entertainment-arts/awards/rss2.0.xml",
-      "https://www.latimes.com/entertainment-arts/books.rss",
-      "https://www.latimes.com/entertainment-arts/business.rss",
-      "https://www.latimes.com/entertainment-arts/movies.rss",
-      "https://www.latimes.com/entertainment-arts/movies/rss2.0.xml",
-      "https://www.latimes.com/entertainment-arts/music.rss",
-      "https://www.latimes.com/entertainment-arts/tv.rss",
-      "https://www.latimes.com/entertainment-arts/tv/rss2.0.xml",
-      "https://www.latimes.com/entertainment/rss2.0.xml",
-      "https://www.latimes.com/environment.rss",
-      "https://www.latimes.com/environment/rss2.0.xml",
-      "https://www.latimes.com/espanol/entretenimiento.rss",
       "https://www.latimes.com/espanol/index.rss",
-      "https://www.latimes.com/fashion/rss2.0.xml",
-      "https://www.latimes.com/food.rss",
-      "https://www.latimes.com/food/rss2.0.xml",
-      "https://www.latimes.com/health/rss2.0.xml",
       "https://www.latimes.com/home/rss2.0.xml",
       "https://www.latimes.com/homeless-housing.rss",
       "https://www.latimes.com/index.rss",
       "https://www.latimes.com/latest.rss",
-      "https://www.latimes.com/lifestyle.rss",
-      "https://www.latimes.com/news/rss2.0.xml",
-      "https://www.latimes.com/obituaries.rss",
-      "https://www.latimes.com/obituaries/rss2.0.xml",
-      "https://www.latimes.com/opinion.rss",
-      "https://www.latimes.com/opinion/rss2.0.xml",
-      "https://www.latimes.com/politics.rss",
-      "https://www.latimes.com/politics/rss2.0.xml",
-      "https://www.latimes.com/rss2.0.xml",
-      "https://www.latimes.com/science.rss",
-      "https://www.latimes.com/science/rss2.0.xml",
-      "https://www.latimes.com/sports.rss",
-      "https://www.latimes.com/sports/rss2.0.xml",
-      "https://www.latimes.com/style/rss2.0.xml",
       "https://www.latimes.com/topic/arts.rss",
-      "https://www.latimes.com/topic/covid-19-pandemic.rss",
-      "https://www.latimes.com/topic/earthquakes.rss",
       "https://www.latimes.com/topic/education.rss",
-      "https://www.latimes.com/topic/fashion.rss",
-      "https://www.latimes.com/topic/fires.rss",
-      "https://www.latimes.com/topic/home.rss",
-      "https://www.latimes.com/topic/the-times-daily-podcast.rss",
-      "https://www.latimes.com/topic/the-times-podcast.rss",
-      "https://www.latimes.com/travel.rss",
-      "https://www.latimes.com/travel/rss2.0.xml",
-      "https://www.latimes.com/world-nation/rss2.0.xml"
+      "https://www.latimes.com/topic/fires.rss"
     ],
     "latinotimes.org": [
       "https://www.latinotimes.org/feed/"
@@ -184,18 +119,14 @@
       "https://www.mendocinobeacon.com/feed/"
     ],
     "mercurynews.com": [
-      "https://www.mercurynews.com/feed/",
       "https://www.mercurynews.com/latest-headlines/feed/",
-      "https://www.mercurynews.com/location/california/bay-area/east-bay/alameda-county/hayward/feed/",
-      "https://www.mercurynews.com/location/california/bay-area/east-bay/alameda-county/oakland/feed/",
+      "https://www.mercurynews.com/news/feed/",
+      "https://www.mercurynews.com/feed/",
+      "https://www.mercurynews.com/tag/pac-12-hotline/feed/",
       "https://www.mercurynews.com/location/california/bay-area/feed/",
       "https://www.mercurynews.com/location/california/bay-area/peninsula/feed/",
-      "https://www.mercurynews.com/news/feed/",
-      "https://www.mercurynews.com/sports/sports-podcasts/feed/",
-      "https://www.mercurynews.com/tag/pac-12-hotline/feed/",
-      "https://www.mercurynews.com/tag/photo-galleries-videos/feed/",
-      "https://www.mercurynews.com/tag/photo-galleries/feed/",
-      "https://www.mercurynews.com/tag/warriors-hq-podcast/feed/"
+      "https://www.mercurynews.com/location/california/bay-area/east-bay/alameda-county/hayward/feed/",
+      "https://www.mercurynews.com/location/california/bay-area/east-bay/alameda-county/oakland/feed/"
     ],
     "modocrecord.com": [
       "https://modocrecord.com/feed/"
@@ -211,10 +142,6 @@
     ],
     "napavalleyregister.com": [
       "http://napavalleyregister.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "northbaybusinessjournal.com": [
-      "https://www.pressdemocrat.com/feed/",
-      "https://www.pressdemocrat.com/north-bay-business-journal/feed/"
     ],
     "northcoastjournal.com": [
       "https://www.northcoastjournal.com/feed/"
@@ -271,21 +198,14 @@
       "https://www.santacruzsentinel.com/feed/"
     ],
     "santamariatimes.com": [
-      "https://santamariatimes.com/search/?f=rss&t=article&c=news/local&l=25&s=start_time&sd=desc",
+      "https://santamariatimes.com/search/?f=rss&t=article&c=news%2Flocal&l=25&s=start_time&sd=desc",
       "https://santamariatimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "sdnews.com": [
-      "https://timesofsandiego.com/feed/"
     ],
     "sgvtribune.com": [
       "https://www.sgvtribune.com/feed/"
     ],
     "siliconvalley.com": [
       "https://www.siliconvalley.com/feed/"
-    ],
-    "sonomacountygazette.com": [
-      "https://www.pressdemocrat.com/feed/",
-      "https://www.pressdemocrat.com/sonoma-county-gazette/feed/"
     ],
     "sonomanews.com": [
       "https://www.sonomanews.com/feed/"
@@ -307,8 +227,8 @@
       "https://www.times-standard.com/tag/sports-podcast/feed/"
     ],
     "timesheraldonline.com": [
-      "https://www.timesheraldonline.com/feed/",
-      "https://www.timesheraldonline.com/local-news/feed/"
+      "https://www.timesheraldonline.com/local-news/feed/",
+      "https://www.timesheraldonline.com/feed/"
     ],
     "tricityvoice.com": [
       "https://tricityvoice.com/feed/"
@@ -327,8 +247,7 @@
     ],
     "valleywidenewspaper.com": [
       "https://valleywidenewspaper.com/feed/",
-      "https://valleywidenewspaper.com/feed/atom/",
-      "https://valleywidenewspaper.com/feed/"
+      "https://valleywidenewspaper.com/feed/atom/"
     ],
     "visionhispanausa.com": [
       "https://visionhispanausa.com/?format=feed&type=rss",

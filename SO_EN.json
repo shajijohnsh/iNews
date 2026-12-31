@@ -2,11 +2,11 @@
   "country_code": "SO",
   "language_code": "EN",
   "total_domains": 14,
-  "total_feeds": 20,
+  "total_feeds": 19,
   "feeds": {
     "allbanaadir.org": [
-      "https://www.allbanaadir.org/?feed=rss2",
-      "https://www.allbanaadir.org/feed/"
+      "https://www.allbanaadir.org/feed/",
+      "https://www.allbanaadir.org/?feed=rss2"
     ],
     "allsbc.com": [
       "https://allsbc.com/feed/"
@@ -18,14 +18,13 @@
       "https://www.caasimada.net/feed/"
     ],
     "dayniiile.com": [
-      "https://www.dayniiile.com/feed/",
-      "https://www.dayniiile.com/home/feed/"
+      "https://www.dayniiile.com/home/feed/",
+      "https://www.dayniiile.com/feed/"
     ],
     "goobjoog.com": [
       "https://goobjoog.com/feed/",
-      "https://goobjoog.com/english/feed/",
       "https://en.goobjoog.com/feed/",
-      "http://goobjoog.com/english/feed/"
+      "https://goobjoog.com/english/feed/"
     ],
     "hiiraan.com": [
       "https://hiiraan.com/news.xml"
@@ -34,8 +33,8 @@
       "https://horseedmedia.net/feed/"
     ],
     "jowhar.com": [
-      "https://jowhar.com/feed/",
-      "https://jowhar.com/home/feed/"
+      "https://jowhar.com/home/feed/",
+      "https://jowhar.com/feed/"
     ],
     "puntlandpost.net": [
       "https://puntlandpost.net/feed/"

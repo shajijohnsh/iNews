@@ -1,15 +1,12 @@
 {
   "country_code": "UA",
   "language_code": "EN",
-  "total_domains": 26,
-  "total_feeds": 55,
+  "total_domains": 25,
+  "total_feeds": 50,
   "feeds": {
     "borysten.com.ua": [
       "https://borysten.com.ua/index.php?format=feed&type=rss",
       "https://borysten.com.ua/index.php?format=feed&type=atom"
-    ],
-    "bunews.com.ua": [
-      "https://businessukraine.ua/feed/"
     ],
     "commons.com.ua": [
       "https://commons.com.ua/uk/feed/"
@@ -40,9 +37,6 @@
       "https://journal.cndiovt.com.ua/index.php/ovt/gateway/plugin/AnnouncementFeedGatewayPlugin/rss2"
     ],
     "kontrakty.ua": [
-      "http://kontrakty.ua/feed/.ukrnet",
-      "http://kontrakty.ua/feed/_rss",
-      "http://kontrakty.ua/feed/important",
       "https://kontrakty.ua/feed/.ukrnet",
       "https://kontrakty.ua/feed/_rss",
       "https://kontrakty.ua/feed/important"
@@ -51,8 +45,8 @@
       "https://ktm.ukma.edu.ua/index.php/ktm/gateway/plugin/WebFeedGatewayPlugin/atom",
       "https://ktm.ukma.edu.ua/index.php/ktm/gateway/plugin/AnnouncementFeedGatewayPlugin/atom",
       "https://ktm.ukma.edu.ua/index.php/ktm/gateway/plugin/AnnouncementFeedGatewayPlugin/rss",
-      "https://ktm.ukma.edu.ua/index.php/ktm/gateway/plugin/AnnouncementFeedGatewayPlugin/rss2",
       "https://ktm.ukma.edu.ua/index.php/ktm/gateway/plugin/WebFeedGatewayPlugin/rss",
+      "https://ktm.ukma.edu.ua/index.php/ktm/gateway/plugin/AnnouncementFeedGatewayPlugin/rss2",
       "https://ktm.ukma.edu.ua/index.php/ktm/gateway/plugin/WebFeedGatewayPlugin/rss2"
     ],
     "kunsht.com.ua": [
@@ -64,9 +58,9 @@
     "nvp.stu.cn.ua": [
       "https://nvp.stu.cn.ua/gateway/plugin/AnnouncementFeedGatewayPlugin/atom",
       "https://nvp.stu.cn.ua/gateway/plugin/AnnouncementFeedGatewayPlugin/rss",
-      "https://nvp.stu.cn.ua/gateway/plugin/AnnouncementFeedGatewayPlugin/rss2",
       "https://nvp.stu.cn.ua/gateway/plugin/WebFeedGatewayPlugin/atom",
       "https://nvp.stu.cn.ua/gateway/plugin/WebFeedGatewayPlugin/rss",
+      "https://nvp.stu.cn.ua/gateway/plugin/AnnouncementFeedGatewayPlugin/rss2",
       "https://nvp.stu.cn.ua/gateway/plugin/WebFeedGatewayPlugin/rss2"
     ],
     "odnako.org": [
@@ -81,8 +75,8 @@
       "https://www.politik.org.ua/?feed=rss2"
     ],
     "pro-of.com.ua": [
-      "https://www.pro-of.com.ua/feed/",
-      "https://www.pro-of.com.ua/homepage-newspaper/feed/"
+      "https://www.pro-of.com.ua/homepage-newspaper/feed/",
+      "https://www.pro-of.com.ua/feed/"
     ],
     "prostory.net.ua": [
       "https://prostory.net.ua/ua/?format=feed&type=rss",
@@ -90,8 +84,7 @@
     ],
     "telekritika.ua": [
       "https://telekritika.ua/feed/",
-      "https://telekritika.ua/feed/atom/",
-      "https://telekritika.ua/feed/"
+      "https://telekritika.ua/feed/atom/"
     ],
     "tyzhden.ua": [
       "https://tyzhden.ua/holovna/feed/"

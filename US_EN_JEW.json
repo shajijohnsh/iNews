@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "JEW",
   "total_domains": 12,
   "total_feeds": 14,
   "feeds": {
@@ -17,8 +18,8 @@
       "http://www.clevelandjewishnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "ijn.com": [
-      "https://www.ijn.com/feed/",
-      "https://www.ijn.com/home/feed/"
+      "https://www.ijn.com/home/feed/",
+      "https://www.ijn.com/feed/"
     ],
     "jewishaz.com": [
       "http://www.jewishaz.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -27,8 +28,8 @@
       "https://www.jewishchronicle.org/feed/"
     ],
     "jewishledger.com": [
-      "https://www.jewishledger.com/feed/",
-      "https://www.jewishledger.com/home/feed/"
+      "https://www.jewishledger.com/home/feed/",
+      "https://www.jewishledger.com/feed/"
     ],
     "jewishpress.com": [
       "https://jewishpress.com/feed/"

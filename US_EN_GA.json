@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "GA",
   "total_domains": 24,
   "total_feeds": 27,
   "feeds": {
@@ -14,8 +15,8 @@
       "http://www.daily-tribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "gapress.org": [
-      "https://gapress.org/feed/",
-      "https://gapress.org/home/feed/"
+      "https://gapress.org/home/feed/",
+      "https://gapress.org/feed/"
     ],
     "griffindailynews.com": [
       "https://www.griffindailynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -33,7 +34,7 @@
       "https://www.herald-leader.net/feed/"
     ],
     "mainstreetnews.com": [
-      "https://www.mainstreetnews.com/search/?f=rss&t=article&c=jackson/public_safety&l=50&s=start_time&sd=desc"
+      "https://www.mainstreetnews.com/search/?f=rss&t=article&c=jackson%2Fpublic_safety&l=50&s=start_time&sd=desc"
     ],
     "mdjonline.com": [
       "http://www.mdjonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -57,8 +58,8 @@
       "http://www.rockdalenewtoncitizen.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "roughdraftatlanta.com": [
-      "https://roughdraftatlanta.com/category/buckhead/feed/",
       "https://roughdraftatlanta.com/feed/",
+      "https://roughdraftatlanta.com/category/buckhead/feed/",
       "https://roughdraftatlanta.com/web-stories/feed/"
     ],
     "thebrunswicknews.com": [

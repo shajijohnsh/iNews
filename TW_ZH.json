@@ -1,8 +1,8 @@
 {
   "country_code": "TW",
   "language_code": "ZH",
-  "total_domains": 118,
-  "total_feeds": 358,
+  "total_domains": 116,
+  "total_feeds": 217,
   "feeds": {
     "4gamers.com.tw": [
       "https://www.4gamers.com.tw/rss/latest-news"
@@ -24,8 +24,8 @@
       "https://www.cio.com.tw/feed/"
     ],
     "civilmedia.tw": [
-      "https://www.civilmedia.tw/%E9%A6%96%E9%A0%81/feed",
-      "https://www.civilmedia.tw/feed"
+      "https://www.civilmedia.tw/feed",
+      "https://www.civilmedia.tw/%E9%A6%96%E9%A0%81/feed"
     ],
     "cmoney.tw": [
       "https://www.cmoney.tw/notes/feeds/?bid=22814"
@@ -37,46 +37,20 @@
       "https://ctee.com.tw/feed"
     ],
     "digitimes.com.tw": [
-      "http://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_22.xml",
+      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_22.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_0.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_10.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_100.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_20.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_30.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_40.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_50.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_60.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_70.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_90.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_130_01.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_0.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_1.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_16.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_17.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_22.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_23.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_24.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_25.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_26.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_27.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_28.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_29.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_3.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_5.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_6.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_7.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_9.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_0.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_300.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_305.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_310.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_315.xml"
+      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_50.xml"
     ],
     "e-info.org.tw": [
-      "https://e-info.org.tw/rss.xml",
-      "https://e-info.org.tw/taxonomy/term/14/0/feed",
       "https://e-info.org.tw/taxonomy/term/258/all/feed",
-      "https://e-info.org.tw/taxonomy/term/266+287/all/feed"
+      "https://e-info.org.tw/taxonomy/term/266+287/all/feed",
+      "https://e-info.org.tw/rss.xml",
+      "https://e-info.org.tw/taxonomy/term/14/0/feed"
     ],
     "edh.tw": [
       "https://www.edh.tw/upload/all_rss.xml"
@@ -88,8 +62,8 @@
       "https://feeds.feedburner.com/ettoday/finance"
     ],
     "finance.technews.tw": [
-      "https://finance.technews.tw/feed/",
       "https://technews.tw/feed/",
+      "https://finance.technews.tw/feed/",
       "https://technews.tw/tn-rss/"
     ],
     "focusnews.com.tw": [
@@ -113,20 +87,15 @@
     ],
     "harpersbazaar.com": [
       "https://www.harpersbazaar.com/jp/rss/all.xml",
-      "https://www.harpersbazaar.com/jp/rss/celebrity.xml",
       "https://www.harpersbazaar.com/rss/all.xml",
+      "https://www.harpersbazaar.com/uk/rss/all.xml",
       "https://www.harpersbazaar.com/rss/all.xml/?syndication=true",
       "https://www.harpersbazaar.com/rss/all.xml?syndication=true",
+      "https://www.harpersbazaar.com/jp/rss/celebrity.xml",
       "https://www.harpersbazaar.com/rss/celebrity.xml",
-      "https://www.harpersbazaar.com/rss/culture.xml",
-      "https://www.harpersbazaar.com/rss/default.xml",
-      "https://www.harpersbazaar.com/rss/fashion.xml",
-      "https://www.harpersbazaar.com/uk/rss/all.xml",
-      "https://www.harpersbazaar.com/uk/rss/culture.xml",
-      "https://www.harpersbazaar.com/uk/rss/default.xml"
+      "https://www.harpersbazaar.com/rss/culture.xml"
     ],
     "healthnews.com.tw": [
-      "http://www.healthnews.com.tw/rss.php",
       "https://www.healthnews.com.tw/rss.php"
     ],
     "inside.com.tw": [
@@ -136,9 +105,7 @@
       "https://ithome.com.tw/rss",
       "https://ithome.com.tw/rss.xml",
       "https://www.ithome.com.tw/rss",
-      "https://www.ithome.com.tw/rss.xml",
-      "https://www.ithome.com.tw:443/rss",
-      "https://www.ithome.com.tw:443/rss.xml"
+      "https://www.ithome.com.tw/rss.xml"
     ],
     "jazznews.com.tw": [
       "https://jazznews.com.tw/feed/"
@@ -159,7 +126,6 @@
       "https://www.mofa.gov.tw/OpenData.aspx?SN=8ABA444B9AC1360F"
     ],
     "mol.mcu.edu.tw": [
-      "http://mol.mcu.edu.tw/feed/",
       "https://mol.mcu.edu.tw/feed/"
     ],
     "moneydj.com": [
@@ -167,8 +133,8 @@
       "https://www.moneydj.com/KMDJ/RssCenter.aspx?svc=NW&fno=1&arg=X0000000"
     ],
     "mrmad.com.tw": [
-      "https://mrmad.com.tw/category/free-app/feed",
-      "https://mrmad.com.tw/feed"
+      "https://mrmad.com.tw/feed",
+      "https://mrmad.com.tw/category/free-app/feed"
     ],
     "msntw.com": [
       "https://msntw.com/feed/"
@@ -207,22 +173,7 @@
       "https://newtalk.tw/rss/category/103",
       "https://newtalk.tw/rss/category/106",
       "https://newtalk.tw/rss/category/11",
-      "https://newtalk.tw/rss/category/13",
-      "https://newtalk.tw/rss/category/14",
-      "https://newtalk.tw/rss/category/15",
-      "https://newtalk.tw/rss/category/17",
-      "https://newtalk.tw/rss/category/18",
-      "https://newtalk.tw/rss/category/19",
-      "https://newtalk.tw/rss/category/2",
-      "https://newtalk.tw/rss/category/3",
-      "https://newtalk.tw/rss/category/4",
-      "https://newtalk.tw/rss/category/5",
-      "https://newtalk.tw/rss/category/6",
-      "https://newtalk.tw/rss/category/7",
-      "https://newtalk.tw/rss/category/8",
-      "https://newtalk.tw/rss/category/9",
-      "https://newtalk.tw/rss/citizen",
-      "https://newtalk.tw/rss/opinion_news"
+      "https://newtalk.tw/rss/category/13"
     ],
     "nmns.edu.tw": [
       "https://www.nmns.edu.tw/ch/api/newsRss.xml"
@@ -240,7 +191,6 @@
       "https://www.president.gov.tw/RSSNEWS.aspx"
     ],
     "rti.org.tw": [
-      "http://www.rti.org.tw/rss/",
       "https://www.rti.org.tw/rss"
     ],
     "shoppingdesign.com.tw": [
@@ -256,12 +206,8 @@
       "https://feeds.feedburner.com/ettoday/sport"
     ],
     "sportsv.net": [
-      "https://www.sportsv.net/baseball/feed",
-      "https://www.sportsv.net/feed"
-    ],
-    "sportsv.net:443": [
-      "https://www.sportsv.net:443/baseball/feed",
-      "https://www.sportsv.net:443/feed"
+      "https://www.sportsv.net/feed",
+      "https://www.sportsv.net/baseball/feed"
     ],
     "star.ettoday.net": [
       "https://feeds.feedburner.com/ettoday/star"
@@ -273,12 +219,12 @@
       "https://tcnn.org.tw/feed"
     ],
     "technews.tw": [
-      "https://finance.technews.tw/feed/",
+      "https://technews.tw/feed/",
       "https://technews.tw/category/ai/feed/",
       "https://technews.tw/category/internet/%E9%9B%B2%E7%AB%AF/feed/",
-      "https://technews.tw/feed/",
-      "https://technews.tw/financerss/",
-      "https://technews.tw/tn-rss/"
+      "https://finance.technews.tw/feed/",
+      "https://technews.tw/tn-rss/",
+      "https://technews.tw/financerss/"
     ],
     "tfc-taiwan.org.tw": [
       "https://tfc-taiwan.org.tw/feed/",
@@ -305,20 +251,14 @@
       "https://www.vogue.com.tw/feed/rss/articles"
     ],
     "volsports.co": [
-      "https://volsports.co/blog/category/knowledge/feed/",
       "https://volsports.co/blog/category/news/feed/",
-      "https://volsports.co/blog/tag/%E4%B8%96%E7%95%8C/feed/",
-      "https://volsports.co/blog/tag/%E4%B8%AD%E8%8F%AF%E5%A5%B3%E6%8E%92/feed/",
-      "https://volsports.co/blog/tag/%E4%B8%AD%E8%8F%AF%E7%94%B7%E6%8E%92/feed/",
-      "https://volsports.co/blog/tag/%E4%B8%AD%E8%8F%AF%E9%9A%8A/feed/",
-      "https://volsports.co/blog/tag/%E5%85%AD%E5%A4%A7%E6%8A%80%E8%A1%93/feed/",
-      "https://volsports.co/blog/tag/%E5%90%8D%E5%96%AE/feed/",
-      "https://volsports.co/blog/tag/%E6%8E%92%E7%90%83%E5%82%B3%E5%A5%87/feed/",
-      "https://volsports.co/blog/tag/%E9%81%8B%E5%8B%95%E9%98%B2%E8%AD%B7/feed/",
-      "https://volsports.co/blog/tag/%E9%AB%98%E4%B8%AD%E6%8E%92%E7%90%83%E8%81%AF%E8%B3%BD/feed/",
+      "https://volsports.co/feed/",
       "https://volsports.co/blog/tag/108hvl/feed/",
       "https://volsports.co/blog/tag/jhvl/feed/",
-      "https://volsports.co/feed/"
+      "https://volsports.co/blog/category/knowledge/feed/",
+      "https://volsports.co/blog/tag/%E4%B8%96%E7%95%8C/feed/",
+      "https://volsports.co/blog/tag/%E5%90%8D%E5%96%AE/feed/",
+      "https://volsports.co/blog/tag/%E4%B8%AD%E8%8F%AF%E5%A5%B3%E6%8E%92/feed/"
     ],
     "watchmedia01.com": [
       "https://www.watchmedia01.com/feed"
@@ -349,108 +289,34 @@
       "https://www.cio.com.tw/feed/"
     ],
     "www.civilmedia.tw": [
-      "https://www.civilmedia.tw/%E9%A6%96%E9%A0%81/feed",
-      "https://www.civilmedia.tw/feed"
+      "https://www.civilmedia.tw/feed",
+      "https://www.civilmedia.tw/%E9%A6%96%E9%A0%81/feed"
     ],
     "www.cmoney.tw": [
       "https://www.cmoney.tw/notes/feeds/?bid=22814"
     ],
     "www.cna.com.tw": [
+      "https://feeds.feedburner.com/rsscna/mainland",
+      "https://rss.cna.com.tw/rsscna/rss/mainland.xml",
+      "https://feeds.feedburner.com/rsscna/local",
+      "https://feeds.feedburner.com/rsscna/politics",
+      "https://feeds.feedburner.com/rsscna/technology",
       "https://feeds.feedburner.com/rsscna/culture",
       "https://feeds.feedburner.com/rsscna/finance",
-      "https://feeds.feedburner.com/rsscna/intworld",
-      "https://feeds.feedburner.com/rsscna/lifehealth",
-      "https://feeds.feedburner.com/rsscna/local",
-      "https://feeds.feedburner.com/rsscna/mainland",
-      "https://feeds.feedburner.com/rsscna/politics",
-      "https://feeds.feedburner.com/rsscna/social",
-      "https://feeds.feedburner.com/rsscna/sport",
-      "https://feeds.feedburner.com/rsscna/stars",
-      "https://feeds.feedburner.com/rsscna/technology",
-      "https://rss.cna.com.tw/rsscna/rss/mainland.xml"
+      "https://feeds.feedburner.com/rsscna/intworld"
     ],
     "www.ctee.com.tw": [
       "https://ctee.com.tw/feed"
     ],
     "www.digitimes.com.tw": [
-      "http://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_22.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_0.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_10.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_20.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_30.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_40.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_50.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_60.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_70.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_90.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_01.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_02.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_1.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_2.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_3.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_4.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_5.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_6.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_158_0.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_158_210.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_158_220.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_0.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_1.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_16.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_17.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_22.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_23.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_24.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_25.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_26.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_27.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_28.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_29.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_3.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_5.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_6.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_7.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_9.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_0.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_300.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_305.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_310.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_315.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_320.xml",
+      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_22.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_0.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_10.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_100.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_110.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_20.xml",
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_30.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_40.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_50.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_60.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_70.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_90.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_130_01.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_0.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_1.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_16.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_17.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_22.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_23.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_24.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_25.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_26.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_27.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_28.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_29.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_3.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_5.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_6.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_7.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_9.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_0.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_300.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_305.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_310.xml",
-      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_90_315.xml"
+      "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_10_40.xml"
     ],
     "www.edh.tw": [
       "https://www.edh.tw/upload/all_rss.xml"
@@ -468,7 +334,6 @@
       "https://www.gvm.com.tw/RSS/rss.asp"
     ],
     "www.healthnews.com.tw": [
-      "http://www.healthnews.com.tw/rss.php",
       "https://www.healthnews.com.tw/rss.php"
     ],
     "www.inside.com.tw": [
@@ -478,15 +343,10 @@
       "https://ithome.com.tw/rss",
       "https://ithome.com.tw/rss.xml",
       "https://www.ithome.com.tw/rss",
-      "https://www.ithome.com.tw/rss.xml",
-      "https://www.ithome.com.tw:443/rss",
-      "https://www.ithome.com.tw:443/rss.xml"
+      "https://www.ithome.com.tw/rss.xml"
     ],
     "www.limedia.tw": [
       "https://www.limedia.tw/feed/"
-    ],
-    "www.managertoday.com.tw": [
-      "https://rss.bnextmedia.com.tw:443/feed/managertoday/"
     ],
     "www.mirrormedia.mg": [
       "https://www.mirrormedia.mg/rss/rss.xml"
@@ -498,7 +358,6 @@
       "https://www.mofa.gov.tw/OpenData.aspx?SN=8ABA444B9AC1360F"
     ],
     "www.moneydj.com": [
-      "http://www.moneydj.com/KMDJ/RssCenter.aspx?svc=NH&fno=1&arg=X0000000",
       "https://www.moneydj.com/KMDJ/RssCenter.aspx?svc=NH&fno=1&arg=X0000000",
       "https://www.moneydj.com/KMDJ/RssCenter.aspx?svc=NW&fno=1&arg=X0000000"
     ],
@@ -512,8 +371,8 @@
       "https://www.nmns.edu.tw/ch/api/newsRss.xml"
     ],
     "www.ntu.edu.tw": [
-      "https://case.ntu.edu.tw/blog/?feed=comments-rss2",
-      "https://case.ntu.edu.tw/blog/?feed=rss2"
+      "https://case.ntu.edu.tw/blog/?feed=rss2",
+      "https://case.ntu.edu.tw/blog/?feed=comments-rss2"
     ],
     "www.peopo.org": [
       "https://www.peopo.org/peopo_agg/feed?post_u=1381",
@@ -525,7 +384,6 @@
       "https://www.president.gov.tw/RSSNEWS.aspx"
     ],
     "www.rti.org.tw": [
-      "http://www.rti.org.tw/rss/",
       "https://www.rti.org.tw/rss"
     ],
     "www.shoppingdesign.com.tw": [
@@ -535,10 +393,8 @@
       "https://www.sogi.com.tw/rss/news_rss.xml"
     ],
     "www.sportsv.net": [
-      "https://www.sportsv.net/baseball/feed",
       "https://www.sportsv.net/feed",
-      "https://www.sportsv.net:443/baseball/feed",
-      "https://www.sportsv.net:443/feed"
+      "https://www.sportsv.net/baseball/feed"
     ],
     "www.taichung.gov.tw": [
       "https://www.taichung.gov.tw/10179/564770/rss?nodeId=9962"
@@ -574,7 +430,6 @@
     ],
     "www.ydn.com.tw": [
       "https://www.ydn.com.tw/rss/1",
-      "https://www.ydn.com.tw/rss/10207",
       "https://www.ydn.com.tw/rss/3",
       "https://www.ydn.com.tw/rss/31",
       "https://www.ydn.com.tw/rss/39",

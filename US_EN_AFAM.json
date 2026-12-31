@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 14,
-  "total_feeds": 14,
+  "state_code": "AFAM",
+  "total_domains": 13,
+  "total_feeds": 13,
   "feeds": {
     "aframnews.com": [
       "https://aframnews.com/feed/"
@@ -15,9 +16,6 @@
     ],
     "chicagocrusader.com": [
       "https://chicagocrusader.com/feed/"
-    ],
-    "flsentinel.com": [
-      "https://hosted2.ap.org/atom/APDEFAULT/3d281c11a96b4ad082fe88aa0db04305"
     ],
     "forwardtimes.com": [
       "http://www.forwardtimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

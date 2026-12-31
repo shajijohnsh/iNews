@@ -1,8 +1,8 @@
 {
   "country_code": "TH",
   "language_code": "TH",
-  "total_domains": 178,
-  "total_feeds": 317,
+  "total_domains": 177,
+  "total_feeds": 288,
   "feeds": {
     "adaymagazine.com": [
       "https://adaymagazine.com/feed/"
@@ -14,8 +14,8 @@
       "https://www.antifakenewscenter.com/feed/"
     ],
     "appdisqus.com": [
-      "https://www.appdisqus.com/category/windows-phone/feed/",
-      "https://www.appdisqus.com/feed/"
+      "https://www.appdisqus.com/feed/",
+      "https://www.appdisqus.com/category/windows-phone/feed/"
     ],
     "autolifethailand.tv": [
       "https://autolifethailand.tv/feed/"
@@ -27,8 +27,7 @@
       "https://autostation.com/feed/"
     ],
     "baanlaesuan.com": [
-      "https://www.baanlaesuan.com/feed",
-      "https://www.baanlaesuan.com/feed/"
+      "https://www.baanlaesuan.com/feed"
     ],
     "bangkok-today.com": [
       "https://bangkok-today.com/feed/"
@@ -41,14 +40,13 @@
       "https://becommon.co/feed/"
     ],
     "benarnews.org": [
-      "https://www.benarnews.org/arc/outboundfeeds/english/sitemap-news/",
       "https://www.benarnews.org/english/RSS",
-      "https://www.benarnews.org/english/atom.xml"
+      "https://www.benarnews.org/english/atom.xml",
+      "https://www.benarnews.org/arc/outboundfeeds/english/sitemap-news/"
     ],
     "bitcoinist.com": [
-      "http://bitcoinist.com/feed/",
-      "https://bitcoinist.com/category/altcoin-news/feed/",
       "https://bitcoinist.com/feed/",
+      "https://bitcoinist.com/category/altcoin-news/feed/",
       "https://bitcoinist.com/mexc-global-partners-with-nxd-project-within-nexidius-unveiling-the-path-to-a-virtual-country/feed/"
     ],
     "bizpromptinfo.com": [
@@ -127,10 +125,10 @@
       "https://www.grandprix.co.th/feed/"
     ],
     "hallyukstar.com": [
-      "https://www.hallyukstar.com/category/blog/eddie-blog/feed/",
-      "https://www.hallyukstar.com/category/blog/feed/",
+      "https://www.hallyukstar.com/home/feed/",
       "https://www.hallyukstar.com/feed/",
-      "https://www.hallyukstar.com/home/feed/"
+      "https://www.hallyukstar.com/category/blog/eddie-blog/feed/",
+      "https://www.hallyukstar.com/category/blog/feed/"
     ],
     "headlightmag.com": [
       "https://www.headlightmag.com/feed/"
@@ -148,13 +146,11 @@
       "https://www.iphonemod.net/feed"
     ],
     "it24hrs.com": [
-      "http://it24hrs.com/feed/",
       "https://it24hrs.com/feed/",
       "https://www.it24hrs.com/feed/"
     ],
     "jeab.com": [
-      "https://www.jeab.com/feed",
-      "https://www.jeab.com/feed/"
+      "https://www.jeab.com/feed"
     ],
     "kaohoon.com": [
       "https://www.kaohoon.com/feed"
@@ -171,7 +167,6 @@
       "https://www.korseries.com/feed/"
     ],
     "lofficielthailand.com": [
-      "http://lofficielthailand.com/feed/",
       "https://lofficielthailand.com/feed/"
     ],
     "marketeeronline.co": [
@@ -206,12 +201,7 @@
       "https://news.booking.com/feed/booking-com/media_en-us/"
     ],
     "news.phuketindex.com": [
-      "http://rssfeeds.sanook.com/rss/feeds/sanook/news.index.xml",
-      "https://earthquake.tmd.go.th/feed/rss.xml",
-      "https://earthquake.tmd.go.th/feed/rss_inside.xml",
-      "https://earthquake.tmd.go.th/feed/rss_tmd.xml",
-      "https://news.phuketindex.com/feed",
-      "https://www.thairath.co.th/rss/news"
+      "https://news.phuketindex.com/feed"
     ],
     "ngthai.com": [
       "https://ngthai.com/feed/"
@@ -224,11 +214,11 @@
     ],
     "posttoday.com": [
       "https://www.posttoday.com/rss/src/breakingnews.xml",
-      "https://www.posttoday.com/rss/src/economy.xml",
-      "https://www.posttoday.com/rss/src/entertainment.xml",
+      "https://www.posttoday.com/rss/src/world.xml",
       "https://www.posttoday.com/rss/src/politics.xml",
       "https://www.posttoday.com/rss/src/social.xml",
-      "https://www.posttoday.com/rss/src/world.xml"
+      "https://www.posttoday.com/rss/src/economy.xml",
+      "https://www.posttoday.com/rss/src/entertainment.xml"
     ],
     "pr-bangkok.com": [
       "https://pr-bangkok.com/?feed=rss2"
@@ -239,8 +229,8 @@
     "praew.com": [
       "https://praew.com/feed",
       "https://praew.com/luxury/celeb-blog/feed",
-      "https://praew.com/tag/blog-%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2/feed",
-      "https://praew.com/tag/celeb-blog/feed"
+      "https://praew.com/tag/celeb-blog/feed",
+      "https://praew.com/tag/blog-%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2/feed"
     ],
     "prd.go.th": [
       "https://www.prd.go.th/th/rss/page/content/id/1/cid/9",
@@ -250,8 +240,7 @@
       "https://www.prd.go.th/th/rss/page/content/id/8/cid/40",
       "https://www.prd.go.th/th/rss/page/contentjson/id/1/cid/9",
       "https://www.prd.go.th/th/rss/page/contentjson/id/2/cid/10",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/4/cid/11",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/8/cid/40"
+      "https://www.prd.go.th/th/rss/page/contentjson/id/4/cid/11"
     ],
     "primo.co.th": [
       "https://primo.co.th/feed/"
@@ -267,42 +256,38 @@
       "http://ratchaburi.prd.go.th/th/rss/page/content/id/3/cid/13",
       "http://ratchaburi.prd.go.th/th/rss/page/content/id/4/cid/11",
       "http://ratchaburi.prd.go.th/th/rss/page/content/id/5/cid/31",
-      "http://ratchaburi.prd.go.th/th/rss/page/contentjson/id/1/cid/9",
-      "http://ratchaburi.prd.go.th/th/rss/page/contentjson/id/2/cid/10",
-      "http://ratchaburi.prd.go.th/th/rss/page/contentjson/id/3/cid/13",
-      "http://ratchaburi.prd.go.th/th/rss/page/contentjson/id/4/cid/11",
-      "http://ratchaburi.prd.go.th/th/rss/page/contentjson/id/5/cid/31"
+      "http://ratchaburi.prd.go.th/th/rss/page/contentjson/id/1/cid/9"
     ],
     "readthecloud.co": [
-      "https://readthecloud.co/column/the-cloud-podcast-pramuan-pengchan/feed/",
-      "https://readthecloud.co/feed/"
+      "https://readthecloud.co/feed/",
+      "https://readthecloud.co/column/the-cloud-podcast-pramuan-pengchan/feed/"
     ],
     "ridebuster.com": [
-      "https://www.ridebuster.com/category/bust-issue/blog-buster/feed/",
-      "https://www.ridebuster.com/feed/"
+      "https://www.ridebuster.com/feed/",
+      "https://www.ridebuster.com/category/bust-issue/blog-buster/feed/"
     ],
     "rssfeeds.sanook.com": [
       "http://rssfeeds.sanook.com/rss/feeds/sanook/news.index.xml"
     ],
     "ryt9.com": [
+      "https://www.ryt9.com/technology/rss.xml",
+      "https://www.ryt9.com/world/rss.xml",
       "https://www.ryt9.com/economy/rss.xml",
       "https://www.ryt9.com/real_estate/rss.xml",
-      "https://www.ryt9.com/stock/rss.xml",
-      "https://www.ryt9.com/technology/rss.xml",
-      "https://www.ryt9.com/world/rss.xml"
+      "https://www.ryt9.com/stock/rss.xml"
     ],
     "salika.co": [
       "https://www.salika.co/feed/"
     ],
     "school.dek-d.com": [
-      "https://school.dek-d.com/blog/category/quiz/answer-tcas/feed/",
+      "https://school.dek-d.com/blog/feed/",
       "https://school.dek-d.com/blog/category/quiz/feed/",
       "https://school.dek-d.com/blog/category/recommend/feed/",
-      "https://school.dek-d.com/blog/feed/"
+      "https://school.dek-d.com/blog/category/quiz/answer-tcas/feed/"
     ],
     "sdgmove.com": [
-      "https://www.sdgmove.com/category/publication/sdg-move-podcast/feed/",
-      "https://www.sdgmove.com/feed/"
+      "https://www.sdgmove.com/feed/",
+      "https://www.sdgmove.com/category/publication/sdg-move-podcast/feed/"
     ],
     "seub.or.th": [
       "https://www.seub.or.th/feed/"
@@ -315,9 +300,6 @@
     ],
     "siamphone.com": [
       "http://www.siamphone.com/rss/rss.xml"
-    ],
-    "siamphone.com:443": [
-      "https://www.siamphone.com:443/rss/rss.xml"
     ],
     "siamrath.co.th": [
       "https://siamrath.co.th/web/index.php?q=rss.xml",
@@ -361,10 +343,10 @@
       "https://thaipublica.org/feed/"
     ],
     "thairath.co.th": [
-      "https://www.thairath.co.th/rss/eco.xml",
-      "https://www.thairath.co.th/rss/ent.xml",
       "https://www.thairath.co.th/rss/news",
       "https://www.thairath.co.th/rss/news.xml",
+      "https://www.thairath.co.th/rss/eco.xml",
+      "https://www.thairath.co.th/rss/ent.xml",
       "https://www.thairath.co.th/rss/oversea.xml",
       "https://www.thairath.co.th/rss/pol.xml"
     ],
@@ -375,8 +357,8 @@
       "https://thebuddh.com/?feed=rss2"
     ],
     "thematter.co": [
-      "http://feeds.feedburner.com/thematterco",
-      "https://thematter.co/feed"
+      "https://thematter.co/feed",
+      "http://feeds.feedburner.com/thematterco"
     ],
     "themomentum.co": [
       "https://themomentum.co/feed/"
@@ -400,7 +382,6 @@
       "https://tna.mcot.net/feed"
     ],
     "transbordernews.in.th": [
-      "http://transbordernews.in.th/home/?feed=rss2",
       "https://transbordernews.in.th/home/?feed=rss2"
     ],
     "urbancreature.co": [
@@ -426,24 +407,23 @@
       "https://www.antifakenewscenter.com/feed/"
     ],
     "www.appdisqus.com": [
-      "https://www.appdisqus.com/category/windows-phone/feed/",
-      "https://www.appdisqus.com/feed/"
+      "https://www.appdisqus.com/feed/",
+      "https://www.appdisqus.com/category/windows-phone/feed/"
     ],
     "www.autospinn.com": [
       "https://www.autospinn.com/feed.xml"
     ],
     "www.baanlaesuan.com": [
-      "https://www.baanlaesuan.com/feed",
-      "https://www.baanlaesuan.com/feed/"
+      "https://www.baanlaesuan.com/feed"
     ],
     "www.beartai.com": [
       "https://www.beartai.com/category/news/itnews/feed",
       "https://www.beartai.com/feed"
     ],
     "www.benarnews.org": [
-      "https://www.benarnews.org/arc/outboundfeeds/english/sitemap-news/",
       "https://www.benarnews.org/english/RSS",
-      "https://www.benarnews.org/english/atom.xml"
+      "https://www.benarnews.org/english/atom.xml",
+      "https://www.benarnews.org/arc/outboundfeeds/english/sitemap-news/"
     ],
     "www.bizpromptinfo.com": [
       "http://www.bizpromptinfo.com/feed/"
@@ -469,7 +449,6 @@
     ],
     "www.cpall.co.th": [
       "https://www.cpall.co.th/category/news/blog-by-cp-all/feed",
-      "https://www.cpall.co.th/category/news/blog-by-cp-all/feed/",
       "https://www.cpall.co.th/feed"
     ],
     "www.dailynews.co.th": [
@@ -479,10 +458,10 @@
       "https://www.dataxet.co/feed"
     ],
     "www.dek-d.com": [
-      "https://school.dek-d.com/blog/category/quiz/answer-tcas/feed/",
+      "https://school.dek-d.com/blog/feed/",
       "https://school.dek-d.com/blog/category/quiz/feed/",
       "https://school.dek-d.com/blog/category/recommend/feed/",
-      "https://school.dek-d.com/blog/feed/"
+      "https://school.dek-d.com/blog/category/quiz/answer-tcas/feed/"
     ],
     "www.energynewscenter.com": [
       "https://www.energynewscenter.com/feed/"
@@ -500,10 +479,10 @@
       "https://www.grandprix.co.th/feed/"
     ],
     "www.hallyukstar.com": [
-      "https://www.hallyukstar.com/category/blog/eddie-blog/feed/",
-      "https://www.hallyukstar.com/category/blog/feed/",
+      "https://www.hallyukstar.com/home/feed/",
       "https://www.hallyukstar.com/feed/",
-      "https://www.hallyukstar.com/home/feed/"
+      "https://www.hallyukstar.com/category/blog/eddie-blog/feed/",
+      "https://www.hallyukstar.com/category/blog/feed/"
     ],
     "www.headlightmag.com": [
       "https://www.headlightmag.com/feed/"
@@ -518,8 +497,7 @@
       "https://www.iphonemod.net/feed"
     ],
     "www.jeab.com": [
-      "https://www.jeab.com/feed",
-      "https://www.jeab.com/feed/"
+      "https://www.jeab.com/feed"
     ],
     "www.kaohoon.com": [
       "https://www.kaohoon.com/feed"
@@ -560,11 +538,11 @@
     ],
     "www.posttoday.com": [
       "https://www.posttoday.com/rss/src/breakingnews.xml",
-      "https://www.posttoday.com/rss/src/economy.xml",
-      "https://www.posttoday.com/rss/src/entertainment.xml",
+      "https://www.posttoday.com/rss/src/world.xml",
       "https://www.posttoday.com/rss/src/politics.xml",
       "https://www.posttoday.com/rss/src/social.xml",
-      "https://www.posttoday.com/rss/src/world.xml"
+      "https://www.posttoday.com/rss/src/economy.xml",
+      "https://www.posttoday.com/rss/src/entertainment.xml"
     ],
     "www.prachachat.net": [
       "https://www.prachachat.net/economy/feed",
@@ -581,33 +559,25 @@
       "https://www.prd.go.th/th/rss/page/content/id/145/cid/42",
       "https://www.prd.go.th/th/rss/page/content/id/2/cid/10",
       "https://www.prd.go.th/th/rss/page/content/id/4/cid/11",
-      "https://www.prd.go.th/th/rss/page/content/id/8/cid/40",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/1/cid/9",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/142/cid/33",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/143/cid/35",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/144/cid/31",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/145/cid/42",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/2/cid/10",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/4/cid/11",
-      "https://www.prd.go.th/th/rss/page/contentjson/id/8/cid/40"
+      "https://www.prd.go.th/th/rss/page/content/id/8/cid/40"
     ],
     "www.ridebuster.com": [
-      "https://www.ridebuster.com/category/bust-issue/blog-buster/feed/",
-      "https://www.ridebuster.com/feed/"
+      "https://www.ridebuster.com/feed/",
+      "https://www.ridebuster.com/category/bust-issue/blog-buster/feed/"
     ],
     "www.ryt9.com": [
+      "https://www.ryt9.com/technology/rss.xml",
+      "https://www.ryt9.com/world/rss.xml",
       "https://www.ryt9.com/economy/rss.xml",
       "https://www.ryt9.com/real_estate/rss.xml",
-      "https://www.ryt9.com/stock/rss.xml",
-      "https://www.ryt9.com/technology/rss.xml",
-      "https://www.ryt9.com/world/rss.xml"
+      "https://www.ryt9.com/stock/rss.xml"
     ],
     "www.salika.co": [
       "https://www.salika.co/feed/"
     ],
     "www.sdgmove.com": [
-      "https://www.sdgmove.com/category/publication/sdg-move-podcast/feed/",
-      "https://www.sdgmove.com/feed/"
+      "https://www.sdgmove.com/feed/",
+      "https://www.sdgmove.com/category/publication/sdg-move-podcast/feed/"
     ],
     "www.seub.or.th": [
       "https://www.seub.or.th/feed/"
@@ -616,8 +586,7 @@
       "https://www.share2trade.com/feed/rss"
     ],
     "www.siamphone.com": [
-      "http://www.siamphone.com/rss/rss.xml",
-      "https://www.siamphone.com:443/rss/rss.xml"
+      "https://www.siamphone.com/rss/rss.xml"
     ],
     "www.spu.ac.th": [
       "https://www.spu.ac.th/feed/",
@@ -647,10 +616,10 @@
       "https://www.thaipr.net/feed"
     ],
     "www.thairath.co.th": [
-      "https://www.thairath.co.th/rss/eco.xml",
-      "https://www.thairath.co.th/rss/ent.xml",
       "https://www.thairath.co.th/rss/news",
       "https://www.thairath.co.th/rss/news.xml",
+      "https://www.thairath.co.th/rss/eco.xml",
+      "https://www.thairath.co.th/rss/ent.xml",
       "https://www.thairath.co.th/rss/oversea.xml",
       "https://www.thairath.co.th/rss/pol.xml"
     ],

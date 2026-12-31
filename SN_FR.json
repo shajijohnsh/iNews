@@ -2,64 +2,50 @@
   "country_code": "SN",
   "language_code": "FR",
   "total_domains": 49,
-  "total_feeds": 141,
+  "total_feeds": 107,
   "feeds": {
     "actusen.sn": [
       "https://actusen.sn/feed/"
     ],
     "afriquinfos.com": [
-      "http://afriquinfos.com/feed/",
       "https://afriquinfos.com/feed/"
     ],
     "agridigitale.tg": [
       "https://agridigitale.tg/feed"
     ],
     "aps.sn": [
-      "http://www.aps.sn/spip.php?page=backend",
-      "https://aps.sn/feed/"
+      "https://aps.sn/feed/",
+      "http://www.aps.sn/spip.php?page=backend"
     ],
     "au-senegal.com": [
       "https://www.au-senegal.com/spip.php?page=backend"
     ],
     "dakaractu.com": [
-      "https://www.dakaractu.com/index.php?preaction=rss",
       "https://www.dakaractu.com/xml/atom.xml",
+      "https://www.dakaractu.com/index.php?preaction=rss",
       "https://www.dakaractu.com/xml/syndication.rss"
     ],
     "e-marketing.fr": [
+      "https://www.e-marketing.fr/rss/data-1091.xml",
+      "https://www.e-marketing.fr/rss/ia-1250.xml",
+      "https://www.e-marketing.fr/rss/toutelinfo",
       "https://www.e-marketing.fr/rss/academie-1078.xml",
       "https://www.e-marketing.fr/rss/agences-1089.xml",
-      "https://www.e-marketing.fr/rss/communaute-emarketing-1090.xml",
       "https://www.e-marketing.fr/rss/cross-canal-1094.xml",
-      "https://www.e-marketing.fr/rss/data-1091.xml",
       "https://www.e-marketing.fr/rss/events-1079.xml",
-      "https://www.e-marketing.fr/rss/experience-1295.xml",
-      "https://www.e-marketing.fr/rss/green-1345.xml",
-      "https://www.e-marketing.fr/rss/ia-1250.xml",
-      "https://www.e-marketing.fr/rss/influences-1293.xml",
-      "https://www.e-marketing.fr/rss/insights-1092.xml",
-      "https://www.e-marketing.fr/rss/management-1090.xml",
-      "https://www.e-marketing.fr/rss/marques-1296.xml",
-      "https://www.e-marketing.fr/rss/media-1093.xml",
-      "https://www.e-marketing.fr/rss/ressources-1077.xml",
-      "https://www.e-marketing.fr/rss/retail-1095.xml",
-      "https://www.e-marketing.fr/rss/search-1294.xml",
-      "https://www.e-marketing.fr/rss/social-media-1096.xml",
-      "https://www.e-marketing.fr/rss/toutelinfo",
-      "https://www.e-marketing.fr/rss/veille-1097.xml"
+      "https://www.e-marketing.fr/rss/experience-1295.xml"
     ],
     "feeds.sanofi.com": [
-      "https://feeds.sanofi.com/au/guildlink/prescriptionmedicines/cmi",
       "https://feeds.sanofi.com/globenewswire/en/last5",
-      "https://feeds.sanofi.com/globenewswire/fr/last5"
+      "https://feeds.sanofi.com/globenewswire/fr/last5",
+      "https://feeds.sanofi.com/au/guildlink/prescriptionmedicines/cmi"
     ],
     "fides.org": [
+      "https://www.fides.org/it/news/rss",
       "http://fides.org/it/news/rss",
       "http://www.fides.org/en/news/rss",
       "http://www.fides.org/es/news/rss",
-      "http://www.fides.org/fr/news/rss",
-      "http://www.fides.org/it/news/rss",
-      "https://www.fides.org/it/news/rss"
+      "http://www.fides.org/fr/news/rss"
     ],
     "galsenfoot.sn": [
       "https://galsenfoot.sn/feed/"
@@ -68,15 +54,13 @@
       "https://www.gavroche-thailande.com/feed/"
     ],
     "informatiquenews.fr": [
-      "https://www.informatiquenews.fr/feed",
-      "https://www.informatiquenews.fr/news/securite/feed"
+      "https://www.informatiquenews.fr/news/securite/feed",
+      "https://www.informatiquenews.fr/feed"
     ],
     "kewoulo.info": [
       "https://kewoulo.info/feed/"
     ],
     "lequotidien.sn": [
-      "http://lequotidien.sn/feed/",
-      "http://www.lequotidien.sn/feed/",
       "https://lequotidien.sn/feed/",
       "https://www.lequotidien.sn/feed/"
     ],
@@ -87,8 +71,8 @@
       "https://mediaguinee.com/feed/"
     ],
     "onzemondial.com": [
-      "https://www.onzemondial.com/rss/coupe-du-monde-2022.html",
       "https://www.onzemondial.com/rss/index.html",
+      "https://www.onzemondial.com/rss/coupe-du-monde-2022.html",
       "https://www.onzemondial.com/rss/selections.html",
       "https://www.onzemondial.com/rss/videos.html"
     ],
@@ -96,8 +80,8 @@
       "https://oumma.com/feed/"
     ],
     "pressafrik.com": [
-      "https://www.pressafrik.com/index.php?preaction=rss",
       "https://www.pressafrik.com/xml/atom.xml",
+      "https://www.pressafrik.com/index.php?preaction=rss",
       "https://www.pressafrik.com/xml/syndication.rss"
     ],
     "rts.sn": [
@@ -120,7 +104,6 @@
       "https://www.seneweb.com/feed/"
     ],
     "socialnetlink.org": [
-      "http://www.socialnetlink.org/feed/",
       "https://www.socialnetlink.org/feed/",
       "https://www.socialnetlink.org/feed/atom/"
     ],
@@ -134,19 +117,18 @@
       "https://survie.org/spip.php?page=backend"
     ],
     "tachad.com": [
-      "https://www.tachad.com/feed",
-      "https://www.tachad.com/feed/"
+      "https://www.tachad.com/feed"
     ],
     "vivafrik.com": [
-      "https://www.vivafrik.com/accueil/feed",
-      "https://www.vivafrik.com/feed"
+      "https://www.vivafrik.com/feed",
+      "https://www.vivafrik.com/accueil/feed"
     ],
     "wiwsport.com": [
       "https://wiwsport.com/feed/"
     ],
     "www.alwihdainfo.com": [
-      "https://www.alwihdainfo.com/index.php?preaction=rss",
       "https://www.alwihdainfo.com/xml/atom.xml",
+      "https://www.alwihdainfo.com/index.php?preaction=rss",
       "https://www.alwihdainfo.com/xml/syndication.rss"
     ],
     "www.au-senegal.com": [
@@ -155,41 +137,27 @@
     ],
     "www.e-marketing.fr": [
       "https://www.e-marketing.fr/feed",
+      "https://www.e-marketing.fr/rss/data-1091.xml",
+      "https://www.e-marketing.fr/rss/ia-1250.xml",
+      "https://www.e-marketing.fr/rss/toutelinfo",
       "https://www.e-marketing.fr/rss/academie-1078.xml",
       "https://www.e-marketing.fr/rss/agences-1089.xml",
-      "https://www.e-marketing.fr/rss/communaute-emarketing-1090.xml",
       "https://www.e-marketing.fr/rss/cross-canal-1094.xml",
-      "https://www.e-marketing.fr/rss/data-1091.xml",
-      "https://www.e-marketing.fr/rss/events-1079.xml",
-      "https://www.e-marketing.fr/rss/experience-1295.xml",
-      "https://www.e-marketing.fr/rss/green-1345.xml",
-      "https://www.e-marketing.fr/rss/ia-1250.xml",
-      "https://www.e-marketing.fr/rss/influences-1293.xml",
-      "https://www.e-marketing.fr/rss/insights-1092.xml",
-      "https://www.e-marketing.fr/rss/management-1090.xml",
-      "https://www.e-marketing.fr/rss/marques-1296.xml",
-      "https://www.e-marketing.fr/rss/media-1093.xml",
-      "https://www.e-marketing.fr/rss/ressources-1077.xml",
-      "https://www.e-marketing.fr/rss/retail-1095.xml",
-      "https://www.e-marketing.fr/rss/search-1294.xml",
-      "https://www.e-marketing.fr/rss/social-media-1096.xml",
-      "https://www.e-marketing.fr/rss/toutelinfo",
-      "https://www.e-marketing.fr/rss/veille-1097.xml"
+      "https://www.e-marketing.fr/rss/events-1079.xml"
     ],
     "www.fides.org": [
+      "https://www.fides.org/it/news/rss",
       "http://fides.org/it/news/rss",
       "http://www.fides.org/en/news/rss",
       "http://www.fides.org/es/news/rss",
-      "http://www.fides.org/fr/news/rss",
-      "http://www.fides.org/it/news/rss",
-      "https://www.fides.org/it/news/rss"
+      "http://www.fides.org/fr/news/rss"
     ],
     "www.gavroche-thailande.com": [
       "https://www.gavroche-thailande.com/feed/"
     ],
     "www.informatiquenews.fr": [
-      "https://www.informatiquenews.fr/feed",
-      "https://www.informatiquenews.fr/news/securite/feed"
+      "https://www.informatiquenews.fr/news/securite/feed",
+      "https://www.informatiquenews.fr/feed"
     ],
     "www.maliweb.net": [
       "https://www.maliweb.net/feed",
@@ -197,31 +165,30 @@
       "https://www.maliweb.net/rss/category/solidarite"
     ],
     "www.onzemondial.com": [
-      "https://www.onzemondial.com/rss/coupe-du-monde-2022.html",
       "https://www.onzemondial.com/rss/index.html",
+      "https://www.onzemondial.com/rss/coupe-du-monde-2022.html",
       "https://www.onzemondial.com/rss/selections.html",
       "https://www.onzemondial.com/rss/transferts.html",
       "https://www.onzemondial.com/rss/videos.html"
     ],
     "www.pressafrik.com": [
-      "https://www.pressafrik.com/index.php?preaction=rss",
       "https://www.pressafrik.com/xml/atom.xml",
+      "https://www.pressafrik.com/index.php?preaction=rss",
       "https://www.pressafrik.com/xml/syndication.rss"
     ],
     "www.rts.sn": [
       "http://www.rts.sn/feed/"
     ],
     "www.sanofi.com": [
-      "https://feeds.sanofi.com/au/guildlink/prescriptionmedicines/cmi",
       "https://feeds.sanofi.com/globenewswire/en/last5",
-      "https://feeds.sanofi.com/globenewswire/fr/last5"
+      "https://feeds.sanofi.com/globenewswire/fr/last5",
+      "https://feeds.sanofi.com/au/guildlink/prescriptionmedicines/cmi"
     ],
     "www.seneplus.com": [
       "https://www.seneplus.com/femmes/rss.xml",
       "https://www.seneplus.com/rss.xml"
     ],
     "www.socialnetlink.org": [
-      "http://www.socialnetlink.org/feed/",
       "https://www.socialnetlink.org/feed/",
       "https://www.socialnetlink.org/feed/atom/"
     ],
@@ -229,16 +196,15 @@
       "https://www.sudquotidien.sn/feed/"
     ],
     "www.tachad.com": [
-      "https://www.tachad.com/feed",
-      "https://www.tachad.com/feed/"
+      "https://www.tachad.com/feed"
     ],
     "www.togofirst.com": [
       "https://www.togofirst.com/en/rss-en",
       "https://www.togofirst.com/fr/rss-fr"
     ],
     "www.vivafrik.com": [
-      "https://www.vivafrik.com/accueil/feed",
-      "https://www.vivafrik.com/feed"
+      "https://www.vivafrik.com/feed",
+      "https://www.vivafrik.com/accueil/feed"
     ],
     "yop.l-frii.com": [
       "https://yop.l-frii.com/feed/"

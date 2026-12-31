@@ -1,12 +1,10 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 25,
-  "total_feeds": 26,
+  "state_code": "IN",
+  "total_domains": 23,
+  "total_feeds": 24,
   "feeds": {
-    "chestertontribune.com": [
-      "https://www.psa-avtec.com/feed"
-    ],
     "chronicle-tribune.com": [
       "http://www.chronicle-tribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
@@ -70,9 +68,6 @@
     ],
     "tribstar.com": [
       "http://www.tribstar.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "warricknews.com": [
-      "http://www.pdclarion.com/search/?f=rss&t=article&c=warrick_news&l=50&s=start_time&sd=desc"
     ],
     "washtimesherald.com": [
       "http://www.washtimesherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

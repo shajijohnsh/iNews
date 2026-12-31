@@ -1,10 +1,11 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 59,
-  "total_feeds": 71,
+  "state_code": "ALT",
+  "total_domains": 57,
+  "total_feeds": 66,
   "feeds": {
-    "PaloAltoOnline.com": [
+    "paloaltoonline.com": [
       "https://www.paloaltoonline.com/feed/"
     ],
     "alibi.com": [
@@ -14,15 +15,10 @@
     "arktimes.com": [
       "https://arktimes.com/feed"
     ],
-    "athensnews.com": [
-      "http://www.athensmessenger.com/search/?f=rss&t=article&c=anewsarchive&l=50&s=start_time&sd=desc"
-    ],
     "austinchronicle.com": [
-      "http://www.austinchronicle.com/gyrobase/rss/film.xml",
-      "http://www.austinchronicle.com/gyrobase/rss/issue.xml",
-      "https://www.austinchronicle.com/gyrobase/rss/daily.xml",
       "https://www.austinchronicle.com/gyrobase/rss/film.xml",
-      "https://www.austinchronicle.com/gyrobase/rss/issue.xml"
+      "https://www.austinchronicle.com/gyrobase/rss/issue.xml",
+      "https://www.austinchronicle.com/gyrobase/rss/daily.xml"
     ],
     "baltimoresun.com": [
       "https://www.baltimoresun.com/feed/"
@@ -47,9 +43,6 @@
     ],
     "clevescene.com": [
       "https://www.clevescene.com/feed/"
-    ],
-    "csindy.com": [
-      "https://socoinsider.com/feed/"
     ],
     "digboston.com": [
       "https://digboston.com/feed/"
@@ -83,7 +76,6 @@
       "https://www.illinoistimes.com/feed/"
     ],
     "independent.com": [
-      "https://www.independent.com/feed/",
       "https://www.independent.com/feed/",
       "https://www.independent.com/front-page/feed/"
     ],
@@ -129,7 +121,7 @@
     ],
     "nola.com": [
       "https://www.nola.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
-      "https://www.nola.com/search/?f=rss&t=article&c=sports/saints&l=50&s=start_time&sd=desc"
+      "https://www.nola.com/search/?f=rss&t=article&c=sports%2Fsaints&l=50&s=start_time&sd=desc"
     ],
     "nuvo.net": [
       "http://www.nuvo.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -148,8 +140,8 @@
     ],
     "postandcourier.com": [
       "https://www.postandcourier.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
-      "https://www.postandcourier.com/search/?f=rss&t=article&c=our-gazette/community-news&l=50&s=start_time&sd=desc",
-      "https://www.postandcourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://www.postandcourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+      "https://www.postandcourier.com/search/?f=rss&t=article&c=our-gazette%2Fcommunity-news&l=50&s=start_time&sd=desc"
     ],
     "renonr.com": [
       "https://renonr.com/feed/"

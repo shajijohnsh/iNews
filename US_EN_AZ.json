@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 35,
-  "total_feeds": 46,
+  "state_code": "AZ",
+  "total_domains": 34,
+  "total_feeds": 39,
   "feeds": {
     "azdailysun.com": [
       "http://azdailysun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -32,7 +33,7 @@
       "http://www.gvnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "havasunews.com": [
-      "https://www.havasunews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news,news/*&f=rss"
+      "https://www.havasunews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
     "inmaricopa.com": [
       "https://inmaricopa.com/feed/"
@@ -41,8 +42,8 @@
       "http://www.jackcentral.org/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "journalaz.com": [
-      "https://journalaz.com/feed/",
-      "https://journalaz.com/home/feed/"
+      "https://journalaz.com/home/feed/",
+      "https://journalaz.com/feed/"
     ],
     "kdminer.com": [
       "http://www.kdminer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -55,9 +56,6 @@
     ],
     "nhonews.com": [
       "http://www.nhonews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "parkerpioneer.net": [
-      "http://www.havasunews.com/search/?f=rss&t=article&c=parker_pioneer&l=50&s=start_time&sd=desc"
     ],
     "paysonroundup.com": [
       "http://www.paysonroundup.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -90,16 +88,10 @@
       "http://www.thefoothillsfocus.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "tucson.com": [
-      "https://feed.cdnstream1.com/zjb/feed/download/13/a4/a6/13a4a67a-1da0-4149-a08f-0349d2063c56.xml",
-      "https://feed.cdnstream1.com/zjb/feed/download/16/e7/fb/16e7fb52-7362-4ea0-9a2c-a567d099759b.xml",
-      "https://feed.cdnstream1.com/zjb/feed/download/20/08/f6/2008f6eb-0250-4ab0-9a7a-bd1ce234053e.xml",
-      "https://feed.cdnstream1.com/zjb/feed/download/43/b1/cb/43b1cb7f-8382-49f0-a2b6-bff3663f2cf5.xml",
-      "https://feed.cdnstream1.com/zjb/feed/download/bd/ff/52/bdff52d8-e122-4b29-a3eb-b8358ed163ed.xml",
-      "https://feed.cdnstream1.com/zjb/feed/download/ff/c2/4f/ffc24fc5-fb08-4000-afe8-a53cd9fcd6cb.xml",
-      "https://tucson.com/search/?f=rss&t=article&c=lifestyles/health-med-fit&l=50&s=start_time&sd=desc",
-      "https://tucson.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
-      "https://tucson.com/search/?f=rss&t=article&c=news/local/subscriber&l=50&s=start_time&sd=desc",
-      "https://tucson.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://tucson.com/search/?f=rss&t=article&c=news%2Flocal&l=50&s=start_time&sd=desc",
+      "https://tucson.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+      "https://tucson.com/search/?f=rss&t=article&c=lifestyles%2Fhealth-med-fit&l=50&s=start_time&sd=desc",
+      "https://tucson.com/search/?f=rss&t=article&c=news%2Flocal%2Fsubscriber&l=50&s=start_time&sd=desc"
     ],
     "tucsonlocalmedia.com": [
       "http://www.tucsonlocalmedia.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

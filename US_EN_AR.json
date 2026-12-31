@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 27,
-  "total_feeds": 28,
+  "state_code": "AR",
+  "total_domains": 23,
+  "total_feeds": 24,
   "feeds": {
     "arkansaspress.org": [
       "https://arkansaspress.org/feed/"
@@ -18,9 +19,6 @@
     ],
     "bentoncourier.com": [
       "http://www.bentoncourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "dequeenbee.com": [
-      "https://kdqn.net/feed/"
     ],
     "dewitt-ee.com": [
       "https://dewitt-ee.com/feed.atom"
@@ -46,9 +44,6 @@
     "malvern-online.com": [
       "http://www.malvern-online.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
-    "menastar.com": [
-      "https://mypulsenews.com/feed/"
-    ],
     "paragoulddailypress.com": [
       "http://www.paragoulddailypress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
@@ -56,17 +51,11 @@
       "https://www.stuttgartdailyleader.com/feed/"
     ],
     "swarkansasnews.com": [
-      "https://swarkansasnews.com/feed/",
-      "https://swarkansasnews.com/home/feed/"
+      "https://swarkansasnews.com/home/feed/",
+      "https://swarkansasnews.com/feed/"
     ],
     "thecabin.net": [
       "http://www.thecabin.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "thedailycitizen.com": [
-      "http://www.whitecountycitizen.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "theeveningtimes.com": [
-      "http://www.jonesborosun.com/search/?f=rss&t=article&c=theeveningtimes&l=50&s=start_time&sd=desc"
     ],
     "thegraphic.org": [
       "https://www.thegraphic.org/feed/"

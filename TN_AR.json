@@ -1,14 +1,38 @@
 {
   "country_code": "TN",
   "language_code": "AR",
-  "total_domains": 3,
-  "total_feeds": 18,
+  "total_domains": 15,
+  "total_feeds": 22,
   "feeds": {
+    "arabesque.tn": [
+      "https://news.google.com/rss/search?q=site:arabesque.tn&hl=ar&gl=TN&ceid=TN:ar"
+    ],
+    "assabahnews.tn": [
+      "https://www.assabahnews.tn/feed/"
+    ],
     "babnet.net": [
       "https://www.babnet.net/feed.php"
     ],
+    "diwanfm.net": [
+      "https://diwanfm.net/feed"
+    ],
+    "essahafa.tn": [
+      "https://www.essahafa.tn/feed/"
+    ],
+    "jawharafm.net": [
+      "https://news.google.com/rss/search?q=site:jawharafm.net&hl=ar&gl=TN&ceid=TN:ar"
+    ],
+    "kapitalis.com": [
+      "https://kapitalis.com/tunisie/feed/"
+    ],
     "masrafeyoun.ebi.gov.eg": [
       "https://masrafeyoun.ebi.gov.eg/feed/"
+    ],
+    "mosaiquefm.net": [
+      "https://www.mosaiquefm.net/rss"
+    ],
+    "nawaat.org": [
+      "https://nawaat.org/feed/"
     ],
     "nessma.tv": [
       "https://www.nessma.tv/ar/rss/news/24",
@@ -18,15 +42,19 @@
       "https://www.nessma.tv/ar/rss/news/28",
       "https://www.nessma.tv/ar/rss/news/30",
       "https://www.nessma.tv/ar/rss/news/31",
-      "https://www.nessma.tv/ar/rss/news/32",
-      "https://www.nessma.tv/ar/rss/news/38",
-      "https://www.nessma.tv/ar/rss/news/41",
-      "https://www.nessma.tv/ar/rss/news/42",
-      "https://www.nessma.tv/ar/rss/news/43",
-      "https://www.nessma.tv/ar/rss/news/44",
-      "https://www.nessma.tv/ar/rss/news/46",
-      "https://www.nessma.tv/ar/rss/news/47",
-      "https://www.nessma.tv/ar/rss/news/48"
+      "https://www.nessma.tv/ar/rss/news/32"
+    ],
+    "radionationale.tn": [
+      "https://news.google.com/rss/search?q=site:radionationale.tn&hl=ar&gl=TN&ceid=TN:ar"
+    ],
+    "tap.info.tn": [
+      "https://news.google.com/rss/search?q=site:tap.info.tn&hl=ar&gl=TN&ceid=TN:ar"
+    ],
+    "tuniscope.com": [
+      "https://www.tuniscope.com/no_cache/rss.php"
+    ],
+    "turess.com": [
+      "https://news.google.com/rss/search?q=site:turess.com&hl=ar&gl=TN&ceid=TN:ar"
     ]
   }
 }

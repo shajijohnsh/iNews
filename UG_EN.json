@@ -1,8 +1,8 @@
 {
   "country_code": "UG",
   "language_code": "EN",
-  "total_domains": 40,
-  "total_feeds": 71,
+  "total_domains": 38,
+  "total_feeds": 66,
   "feeds": {
     "chimpreports.com": [
       "https://chimpreports.com/category/blog/feed/",
@@ -15,9 +15,9 @@
       "https://dppa.un.org/en/rss.xml"
     ],
     "food-safety.com": [
-      "https://www.food-safety.com/rss/articles",
       "https://www.food-safety.com/rss/topic/288",
-      "https://www.food-safety.com/rss/topic/296"
+      "https://www.food-safety.com/rss/topic/296",
+      "https://www.food-safety.com/rss/articles"
     ],
     "huskers.com": [
       "https://huskers.com/rss.aspx"
@@ -58,9 +58,8 @@
       "https://perfectdailygrind.com/feed/"
     ],
     "pmldaily.com": [
-      "http://www.pmldaily.com/feed",
-      "https://pmldaily.com/feed",
-      "https://www.pmldaily.com/feed"
+      "https://www.pmldaily.com/feed",
+      "https://pmldaily.com/feed"
     ],
     "pulse.ug": [
       "https://www.pulse.ug/rss-articles.xml"
@@ -85,45 +84,41 @@
       "https://thetowerpost.com/feed/"
     ],
     "tibet.net": [
+      "https://tibet.net/feed/",
       "http://feeds.feedburner.com/CTA-AllContent",
       "http://feeds.feedburner.com/CTA-FlashNews",
-      "http://feeds.feedburner.com/CTA-PhotoNews",
-      "http://feeds.feedburner.com/CTA-SituationInTibetNews",
       "http://feeds.feedburner.com/CTA-Statements",
+      "http://feeds.feedburner.com/CTA-SituationInTibetNews",
       "http://feeds.feedburner.com/CTA-TibetOnlineTV",
-      "https://tibet.net/feed/"
+      "http://feeds.feedburner.com/CTA-PhotoNews"
     ],
     "ug.usembassy.gov": [
       "https://ug.usembassy.gov/feed/"
     ],
     "ugandaradionetwork.com": [
-      "https://ugandaradionetwork.com/s/category/urn-blog/feed/",
-      "https://ugandaradionetwork.com/s/feed/"
-    ],
-    "ugandaradionetwork.net": [
-      "https://ugandaradionetwork.com/s/category/urn-blog/feed/",
-      "https://ugandaradionetwork.com/s/feed/"
+      "https://ugandaradionetwork.com/s/feed/",
+      "https://ugandaradionetwork.com/s/category/urn-blog/feed/"
     ],
     "www.food-safety.com": [
-      "https://www.food-safety.com/rss/articles",
       "https://www.food-safety.com/rss/topic/288",
-      "https://www.food-safety.com/rss/topic/296"
+      "https://www.food-safety.com/rss/topic/296",
+      "https://www.food-safety.com/rss/articles"
     ],
     "www.heraldstaronline.com": [
       "https://subscribe.heraldstaronline.com/brand/digital/feed/",
-      "https://subscribe.heraldstaronline.com/brand/print-weekend/feed/",
       "https://subscribe.heraldstaronline.com/brand/print/feed/",
-      "https://subscribe.heraldstaronline.com/product-category/herald-star/feed/",
-      "https://subscribe.heraldstaronline.com/shop/feed/"
+      "https://subscribe.heraldstaronline.com/shop/feed/",
+      "https://subscribe.heraldstaronline.com/brand/print-weekend/feed/",
+      "https://subscribe.heraldstaronline.com/product-category/herald-star/feed/"
     ],
     "www.independent.co.ug": [
       "https://www.independent.co.ug/feed/"
     ],
     "www.lockhaven.com": [
+      "https://subscribe.lockhaven.com/shop/feed/",
       "https://subscribe.lockhaven.com/brand/digital/feed/",
       "https://subscribe.lockhaven.com/brand/print/feed/",
-      "https://subscribe.lockhaven.com/product-category/lock-haven/feed/",
-      "https://subscribe.lockhaven.com/shop/feed/"
+      "https://subscribe.lockhaven.com/product-category/lock-haven/feed/"
     ],
     "www.mei.edu": [
       "https://www.mei.edu/rss.xml"
@@ -143,17 +138,13 @@
       "https://www.pulse.ug/rss-articles.xml"
     ],
     "www.register-herald.com": [
-      "https://www.register-herald.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news,news/*&f=rss"
+      "https://www.register-herald.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
     "www.thecut.com": [
       "https://www.thecut.com/feeds/flipboard.rss"
     ],
     "www.theheritagetimes.com": [
       "https://www.theheritagetimes.com/feed/"
-    ],
-    "www.ugandaradionetwork.net": [
-      "https://ugandaradionetwork.com/s/category/urn-blog/feed/",
-      "https://ugandaradionetwork.com/s/feed/"
     ]
   }
 }
