@@ -2,20 +2,18 @@
   "country_code": "PA",
   "language_code": "EN",
   "total_domains": 21,
-  "total_feeds": 52,
+  "total_feeds": 34,
   "feeds": {
     "bayanodigital.com": [
       "https://bayanodigital.com/feed/"
     ],
     "critica.com.pa": [
-      "https://www.critica.com.pa/rss/recent/index.xml",
-      "https://www.critica.com.pa/feed/nacional",
       "https://www.critica.com.pa/rss.xml",
-      "http://www.critica.com.pa/rss.xml"
+      "https://www.critica.com.pa/rss/recent/index.xml",
+      "https://www.critica.com.pa/feed/nacional"
     ],
     "diaadia.com.pa": [
-      "https://www.diaadia.com.pa/rss.xml",
-      "http://www.diaadia.com.pa/rss.xml"
+      "https://www.diaadia.com.pa/rss.xml"
     ],
     "elcapitalfinanciero.com": [
       "https://elcapitalfinanciero.com/feed/",
@@ -43,8 +41,7 @@
       "https://noticiasdepanama.com/feed/"
     ],
     "panama24horas.com.pa": [
-      "https://www.panama24horas.com.pa/feed/",
-      "http://www.panama24horas.com.pa/feed/"
+      "https://www.panama24horas.com.pa/feed/"
     ],
     "panamaamerica.com.pa": [
       "https://www.panamaamerica.com.pa/rss/recent/index.xml"
@@ -57,37 +54,22 @@
       "https://www.panamainforma.com/index.php/it/?format=feed&type=rss"
     ],
     "prensa.com": [
-      "https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml",
-      "https://www.prensa.com/arcio/rss/"
+      "https://www.prensa.com/arcio/rss/",
+      "https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml"
     ],
     "prnoticiaspanama.com": [
-      "https://prnoticiaspanama.com/feed/",
-      "https://prnoticiaspanama.com/home/feed/"
+      "https://prnoticiaspanama.com/home/feed/",
+      "https://prnoticiaspanama.com/feed/"
     ],
     "telemetro.com": [
+      "https://www.telemetro.com/rss",
       "https://www.telemetro.com/rss/pages/tumanana.xml",
       "https://www.telemetro.com/rss/pages/ultimas-noticias.xml",
-      "https://www.telemetro.com/rss",
-      "https://www.telemetro.com/rss/",
       "https://www.telemetro.com/rss/pages/entretenimiento.xml",
       "https://www.telemetro.com/rss/pages/coronavirus.xml",
       "https://www.telemetro.com/rss/pages/especiales-treporta.xml",
       "https://www.telemetro.com/rss/pages/vida-y-estilo.xml",
-      "https://www.telemetro.com/rss/pages/nacionales.xml",
-      "https://www.telemetro.com/rss/pages/deportes.xml",
-      "https://www.telemetro.com/rss/pages/internacionales.xml",
-      "https://www.telemetro.com/rss/pages/a-lo-panameno.xml",
-      "https://www.telemetro.com/rss/pages/actualidad.xml",
-      "https://www.telemetro.com/rss/pages/cara-a-cara.xml",
-      "https://www.telemetro.com/rss/pages/debate-abierto-dominical.xml",
-      "https://www.telemetro.com/rss/pages/economia.xml",
-      "https://www.telemetro.com/rss/pages/entretenimiento-ocio.xml",
-      "https://www.telemetro.com/rss/pages/flor-mizrachi-pregunta.xml",
-      "https://www.telemetro.com/rss/pages/gamers.xml",
-      "https://www.telemetro.com/rss/pages/glosas-de-flor-mizrachi.xml",
-      "https://www.telemetro.com/rss/pages/insolito.xml",
-      "https://www.telemetro.com/rss/pages/senorita-panama.xml",
-      "https://www.telemetro.com/rss/pages/vida-y-estilo-cocina.xml"
+      "https://www.telemetro.com/rss/pages/nacionales.xml"
     ],
     "thebocasbreeze.com": [
       "https://thebocasbreeze.com/feed/"

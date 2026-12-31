@@ -1,0 +1,20 @@
+{
+  "country_code": "PY",
+  "language_code": "ES",
+  "total_domains": 4,
+  "total_feeds": 4,
+  "feeds": {
+    "abc.com.py": [
+      "https://news.google.com/rss/search?q=site:abc.com.py&hl=es-419&gl=PY&ceid=PY:es"
+    ],
+    "hoy.com.py": [
+      "https://www.hoy.com.py/feed"
+    ],
+    "ip.gov.py": [
+      "https://news.google.com/rss/search?q=site:ip.gov.py&hl=es-419&gl=PY&ceid=PY:es"
+    ],
+    "rdn.com.py": [
+      "https://www.rdn.com.py/rss.xml"
+    ]
+  }
+}

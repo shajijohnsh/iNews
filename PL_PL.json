@@ -1,8 +1,8 @@
 {
   "country_code": "PL",
   "language_code": "PL",
-  "total_domains": 588,
-  "total_feeds": 3196,
+  "total_domains": 586,
+  "total_feeds": 1550,
   "feeds": {
     "24kato.pl": [
       "https://www.24kato.pl/najnowsze.xml"
@@ -26,7 +26,6 @@
     ],
     "antyweb.pl": [
       "https://antyweb.pl/feed",
-      "https://antyweb.pl/feed/",
       "https://antyweb.pl/gospodarka-pandemia-podcast/feed/",
       "https://antyweb.pl/iphone-11-ipad-opinie-podcast/feed/",
       "https://antyweb.pl/najlepsze-smartfony-2020-roku-podcast/feed/",
@@ -37,7 +36,6 @@
       "https://applemobile.pl/feed/"
     ],
     "appleworld.pl": [
-      "http://appleworld.pl/feed/",
       "https://appleworld.pl/feed/",
       "https://feeds.feedburner.com/AppleWorldPolska"
     ],
@@ -56,11 +54,11 @@
       "https://asp.waw.pl/feed/"
     ],
     "audycje.tokfm.pl": [
-      "https://audycje.tokfm.pl/rss-feed/124,Miedzy-Slowami",
-      "https://audycje.tokfm.pl/rss-feed/273,Szkoda-czasu-na-zle-seriale",
-      "https://audycje.tokfm.pl/rss-feed/457,Techstorie",
       "https://audycje.tokfm.pl/rss-free",
-      "https://www.tokfm.pl/pub/rss/tokfmpl_glowne.xml"
+      "https://audycje.tokfm.pl/rss-feed/124,Miedzy-Slowami",
+      "https://audycje.tokfm.pl/rss-feed/457,Techstorie",
+      "https://www.tokfm.pl/pub/rss/tokfmpl_glowne.xml",
+      "https://audycje.tokfm.pl/rss-feed/273,Szkoda-czasu-na-zle-seriale"
     ],
     "auto.dziennik.pl": [
       "https://auto.dziennik.pl/.feed"
@@ -105,34 +103,12 @@
       "https://bierun.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://bierun.naszemiasto.pl/rss/artykuly/1253.xml",
       "https://bierun.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://bierun.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://bierun.naszemiasto.pl/rss/artykuly/1363.xml"
     ],
     "bitcoin.pl": [
       "https://bitcoin.pl/feed"
     ],
     "bithub.pl": [
-      "http://bithub.pl/feed/",
       "https://bithub.pl/feed/",
       "https://bithub.pl/feed/gn/"
     ],
@@ -143,10 +119,10 @@
       "https://www.gazetaprawna.pl/.feed"
     ],
     "biznes.newseria.pl": [
-      "http://www.biznes.newseria.pl/rss.php",
       "https://biznes.newseria.pl/rss.php",
       "https://innowacje.newseria.pl/rss.php",
-      "https://lifestyle.newseria.pl/rss.php"
+      "https://lifestyle.newseria.pl/rss.php",
+      "http://www.biznes.newseria.pl/rss.php"
     ],
     "biznes.pap.pl": [
       "https://biznes.pap.pl/en/rss/10666",
@@ -156,146 +132,63 @@
       "https://biznes.pap.pl/pl/rss/6600",
       "https://biznes.pap.pl/pl/rss/6608",
       "https://biznes.pap.pl/pl/rss/6612",
-      "https://biznes.pap.pl/pl/rss/6614",
-      "https://biznes.pap.pl/pl/rss/6616",
-      "https://biznes.pap.pl/pl/rss/6620",
-      "https://biznes.pap.pl/pl/rss/6622",
-      "https://biznes.pap.pl/pl/rss/6634",
-      "https://biznes.pap.pl/pl/rss/6638",
-      "https://biznes.pap.pl/pl/rss/6639",
-      "https://biznes.pap.pl/pl/rss/6640",
-      "https://biznes.pap.pl/pl/rss/8659"
+      "https://biznes.pap.pl/pl/rss/6614"
     ],
     "biznes.wprost.pl": [
       "https://biznes.wprost.pl/rss",
-      "https://biznes.wprost.pl/rss/finanse-i-inwestycje",
+      "https://biznes.wprost.pl/rss/technologie",
       "https://biznes.wprost.pl/rss/firmy-i-rynki",
       "https://biznes.wprost.pl/rss/gospodarka",
       "https://biznes.wprost.pl/rss/nieruchomosci",
-      "https://biznes.wprost.pl/rss/technologie",
-      "https://biznes.wprost.pl/rss/twoj-portfel"
+      "https://biznes.wprost.pl/rss/twoj-portfel",
+      "https://biznes.wprost.pl/rss/finanse-i-inwestycje"
     ],
     "biznes24.pl": [
       "https://biznes24.pl/rsslatest.xml"
     ],
     "biznesalert.pl": [
-      "http://biznesalert.pl/feed/",
       "https://biznesalert.pl/feed/"
     ],
     "blog.deon.pl": [
+      "https://blog.deon.pl/feed/",
       "https://blog.deon.pl/author/kuba/feed/",
-      "https://blog.deon.pl/author/niezawodnanadzieja/feed/",
       "https://blog.deon.pl/author/ruttka/feed/",
       "https://blog.deon.pl/category/adwent/feed/",
-      "https://blog.deon.pl/category/biblijnie/feed/",
       "https://blog.deon.pl/category/spotify/feed/",
-      "https://blog.deon.pl/feed/",
       "https://blog.deon.pl/tag/bog/feed/",
       "https://blog.deon.pl/tag/codziennosc/feed/",
-      "https://blog.deon.pl/tag/ewangelizacja/feed/",
-      "https://blog.deon.pl/tag/grzech/feed/",
-      "https://blog.deon.pl/tag/ksawery/feed/",
-      "https://blog.deon.pl/tag/misja/feed/",
-      "https://blog.deon.pl/tag/prostota/feed/",
-      "https://blog.deon.pl/tag/rozkmina/feed/",
-      "https://blog.deon.pl/tag/wspolnota/feed/",
-      "https://blog.deon.pl/tag/wyzwanie/feed/",
-      "https://blog.deon.pl/tag/wzor/feed/"
+      "https://blog.deon.pl/tag/ewangelizacja/feed/"
     ],
     "blog.instalki.pl": [
-      "https://blog.instalki.pl/amadeusz-cyganek/smartfonowe-zycie-po-zyciu-czas-na-rynkowy-recykling-smartfonow.html/feed",
-      "https://blog.instalki.pl/andrzejsitek/maciej-stuhr-i-pompon-xz-vlogerzy-zniesmaczeni.html/feed",
-      "https://blog.instalki.pl/andrzejsitek/puma-ma-wlasna-wizje-powrotu-do-przyszlosci-futurystycznych-butow-nike-w-niej-nie-ma.html/feed",
-      "https://blog.instalki.pl/andrzejsitek/twoja-stara-zbiera-metal-tazo-historia-pewnej-szajby.html/feed",
-      "https://blog.instalki.pl/arkadiusz-orzel/fobo-nowoczesna-choroba-dla-nowoczesnych-ludzi.html/feed",
-      "https://blog.instalki.pl/autor/anna-borzecka/feed",
-      "https://blog.instalki.pl/autor/arkadiusz-orzel/feed",
-      "https://blog.instalki.pl/autor/mareklubas/feed",
-      "https://blog.instalki.pl/feed",
-      "https://blog.instalki.pl/kategoria/aplikacje/feed",
-      "https://blog.instalki.pl/kategoria/ciekawostki/feed",
-      "https://blog.instalki.pl/kategoria/hardware/feed",
-      "https://blog.instalki.pl/kategoria/inne/feed",
-      "https://blog.instalki.pl/kategoria/kosmos/feed",
-      "https://blog.instalki.pl/kategoria/medycyna/feed",
-      "https://blog.instalki.pl/kategoria/mobile/feed",
-      "https://blog.instalki.pl/kategoria/nauka/feed",
-      "https://blog.instalki.pl/kategoria/retro/feed",
       "https://blog.instalki.pl/kategoria/technologia/feed",
-      "https://blog.instalki.pl/kategoria/telekomunikacja/feed",
-      "https://blog.instalki.pl/kategoria/wydarzenia/feed",
-      "https://blog.instalki.pl/kategoria/zabawne/feed",
-      "https://blog.instalki.pl/kategoria/zdrowie/feed",
-      "https://blog.instalki.pl/lechokon/amazon-kindle-oasis.html/feed",
-      "https://blog.instalki.pl/lechokon/fotopojedynek-liderow-apple-vs-samsung.html/feed",
-      "https://blog.instalki.pl/lechokon/iphone-se-apple-robisz-to-dobrze.html/feed",
-      "https://blog.instalki.pl/lechokon/jak-wybrac-internet-mobilny-i-nie-oszalec.html/feed",
-      "https://blog.instalki.pl/lechokon/netfliksa-nagly-koniec.html/feed",
-      "https://blog.instalki.pl/lechokon/niezbedne-aplikacje-mobilne.html/feed",
-      "https://blog.instalki.pl/mareklubas/w-tym-miejscu-pracuje-ponad-3-tys-robotow-amazon-nie-sa-to-stany-zjednoczone-szz1.html/feed",
-      "https://blog.instalki.pl/mateusz/amazon-alexa-technologia.html/feed",
-      "https://blog.instalki.pl/mateusz/chcesz-zamowic-tani-smartfon-z-chin-zastanow-sie-dwa-razy.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/boisz-sie-chemtrails-na-olx-kupisz-teraz-rozpraszacz-smug-chemicznych.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/hot-water-challenge-idiotyczne-wyzwanie-ktore-grozi-kalectwem.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/nasa-porywa-dzieci-i-wiezi-w-tajnej-placowce-na-marsie.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/naukowcy-ostrzegaja-na-ziemi-moze-zabraknac-piasku.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/nowa-plama-smieci-na-pacyfiku-trzy-razy-wieksza-od-polski.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/teleportacja-coraz-blizej-chinczycy-przeslali-foton-na-orbite-ziemi.html/feed",
-      "https://blog.instalki.pl/przemyslaw-kreft/3-sposoby-na-poprawe-zasiegu-sieci-wi-fi.html/feed",
-      "https://blog.instalki.pl/raaistlin/zyjemy-w-czasach-w-ktorych-piractwo-zwyczajnie-sie-nie-oplaca.html/feed",
-      "https://blog.instalki.pl/tag/amazon-kiva/feed",
-      "https://blog.instalki.pl/tag/amazon-polska/feed",
-      "https://blog.instalki.pl/tag/amazon-robotics/feed",
+      "https://blog.instalki.pl/feed",
+      "https://blog.instalki.pl/kategoria/inne/feed",
       "https://blog.instalki.pl/tag/amazon/feed",
       "https://blog.instalki.pl/tag/android/feed",
       "https://blog.instalki.pl/tag/antywirus/feed",
       "https://blog.instalki.pl/tag/choroby/feed",
-      "https://blog.instalki.pl/tag/design/feed",
-      "https://blog.instalki.pl/tag/direct-billing/feed",
-      "https://blog.instalki.pl/tag/elon-musk/feed",
-      "https://blog.instalki.pl/tag/fizyka-kwantowa/feed",
-      "https://blog.instalki.pl/tag/internet-mobilny/feed",
-      "https://blog.instalki.pl/tag/internet-security/feed",
-      "https://blog.instalki.pl/tag/iphone/feed",
-      "https://blog.instalki.pl/tag/kindle-paperwhite-iii/feed",
-      "https://blog.instalki.pl/tag/konsole/feed",
-      "https://blog.instalki.pl/tag/mario/feed",
-      "https://blog.instalki.pl/tag/mars/feed",
-      "https://blog.instalki.pl/tag/nasa/feed",
-      "https://blog.instalki.pl/tag/pokemon-go/feed",
-      "https://blog.instalki.pl/tag/prawo-kosmiczne/feed",
-      "https://blog.instalki.pl/tag/prawo/feed",
-      "https://blog.instalki.pl/tag/roboty-amazon/feed",
-      "https://blog.instalki.pl/tag/smartfony/feed",
-      "https://blog.instalki.pl/tag/spacex/feed",
-      "https://blog.instalki.pl/tag/splatanie-kwantowe/feed",
-      "https://blog.instalki.pl/tag/starlink/feed",
-      "https://blog.instalki.pl/tag/wiezienie/feed",
-      "https://blog.instalki.pl/tag/wirus/feed",
-      "https://blog.instalki.pl/tag/wyzwanie/feed",
-      "https://blog.instalki.pl/tag/zdrowie/feed"
+      "https://blog.instalki.pl/tag/design/feed"
     ],
     "blog.wirtualnemedia.pl": [
+      "http://blog.wirtualnemedia.pl/feed",
+      "http://blog.wirtualnemedia.pl/regulamin/feed",
       "http://blog.wirtualnemedia.pl/category/bez-kategorii/feed",
       "http://blog.wirtualnemedia.pl/category/telewizja/feed",
-      "http://blog.wirtualnemedia.pl/feed",
       "http://blog.wirtualnemedia.pl/marcin-szumichora/feed",
       "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-10/feed",
       "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-11/feed",
-      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-3/feed",
-      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualnemedia-wirtualne-media/feed",
-      "http://blog.wirtualnemedia.pl/regulamin/feed"
+      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-3/feed"
     ],
     "blogkandydata.amu.edu.pl": [
       "https://blogkandydata.amu.edu.pl/feed/"
     ],
     "bozeobietnice.blog.deon.pl": [
-      "https://bozeobietnice.blog.deon.pl/author/bozeobietnice/feed/",
       "https://bozeobietnice.blog.deon.pl/feed/",
       "https://bozeobietnice.blog.deon.pl/tag/jak-rozeznawac/feed/",
       "https://bozeobietnice.blog.deon.pl/tag/moc/feed/",
       "https://bozeobietnice.blog.deon.pl/tag/rozkmina/feed/",
       "https://bozeobietnice.blog.deon.pl/tag/slowo/feed/",
+      "https://bozeobietnice.blog.deon.pl/author/bozeobietnice/feed/",
       "https://bozeobietnice.blog.deon.pl/tag/szczesliwy-maz-i-ojciec/feed/"
     ],
     "brandsit.pl": [
@@ -310,7 +203,7 @@
     ],
     "businessinsider.com.pl": [
       "https://businessinsider.com.pl/.feed",
-      "https://businessinsider.com.pl/?rss",
+      "https://businessinsider.com.pl/?rss=",
       "https://businessinsider.com.pl/finanse/kryptowaluty.feed",
       "https://businessinsider.com.pl/najnowsze.feed",
       "https://businessinsider.com.pl/technologie.feed"
@@ -338,14 +231,13 @@
       "https://chojnice24.pl/rss-wydarzenia.xml"
     ],
     "ciekawostkihistoryczne.pl": [
-      "http://ciekawostkihistoryczne.pl/feed/",
+      "https://ciekawostkihistoryczne.pl/feed/",
       "https://ciekawostkihistoryczne.pl/category/1914-1939/feed/",
       "https://ciekawostkihistoryczne.pl/category/1939-1945/feed/",
+      "https://ciekawostkihistoryczne.pl/category/xix-wiek/feed/",
       "https://ciekawostkihistoryczne.pl/category/nowozytnosc/feed/",
       "https://ciekawostkihistoryczne.pl/category/sredniowiecze/feed/",
-      "https://ciekawostkihistoryczne.pl/category/starozytnosc/feed/",
-      "https://ciekawostkihistoryczne.pl/category/xix-wiek/feed/",
-      "https://ciekawostkihistoryczne.pl/feed/"
+      "https://ciekawostkihistoryczne.pl/category/starozytnosc/feed/"
     ],
     "ckis.pl": [
       "https://ckis.pl/feed/"
@@ -355,25 +247,24 @@
       "https://cmm.imgw.pl/?feed=rss2"
     ],
     "comparic.pl": [
-      "https://comparic.pl/feed/",
-      "https://www.stockwatch.pl/wiadomosci/comparic/feed"
+      "https://comparic.pl/feed/"
     ],
     "computerworld.pl": [
       "https://www.computerworld.pl/feed/",
-      "https://www.computerworld.pl/news?rss"
+      "https://www.computerworld.pl/news?rss="
     ],
     "cyrkf1.pl": [
-      "https://www.cyrkf1.pl/category/inne/blog/feed/",
-      "https://www.cyrkf1.pl/feed/"
+      "https://www.cyrkf1.pl/feed/",
+      "https://www.cyrkf1.pl/category/inne/blog/feed/"
     ],
     "czasciechanowa.pl": [
       "https://czasciechanowa.pl/feed/"
     ],
     "dailyweb.pl": [
-      "https://dailyweb.pl/dailyweb-wwwlasnie-podcast-10/feed/",
       "https://dailyweb.pl/feed/",
-      "https://dailyweb.pl/rozrywka/wwwlasnie-podcast/feed/",
-      "https://dailyweb.pl/stalka/feed/"
+      "https://dailyweb.pl/stalka/feed/",
+      "https://dailyweb.pl/dailyweb-wwwlasnie-podcast-10/feed/",
+      "https://dailyweb.pl/rozrywka/wwwlasnie-podcast/feed/"
     ],
     "defence24.pl": [
       "https://defence24.pl/_RSS"
@@ -382,169 +273,27 @@
       "https://demagog.org.pl/feed/sharefeed"
     ],
     "deon.pl": [
+      "https://blog.deon.pl/feed/",
+      "https://deon.pl/rss",
       "https://blog.deon.pl/author/kuba/feed/",
-      "https://blog.deon.pl/author/niezawodnanadzieja/feed/",
       "https://blog.deon.pl/author/ruttka/feed/",
       "https://blog.deon.pl/category/adwent/feed/",
-      "https://blog.deon.pl/category/biblijnie/feed/",
-      "https://blog.deon.pl/category/codziennosc/feed/",
       "https://blog.deon.pl/category/spotify/feed/",
-      "https://blog.deon.pl/feed/",
       "https://blog.deon.pl/tag/bog/feed/",
-      "https://blog.deon.pl/tag/codziennosc/feed/",
-      "https://blog.deon.pl/tag/ewangelizacja/feed/",
-      "https://blog.deon.pl/tag/grzech/feed/",
-      "https://blog.deon.pl/tag/kosciol/feed/",
-      "https://blog.deon.pl/tag/ksawery/feed/",
-      "https://blog.deon.pl/tag/misja/feed/",
-      "https://blog.deon.pl/tag/modlitwa/feed/",
-      "https://blog.deon.pl/tag/prostota/feed/",
-      "https://blog.deon.pl/tag/przygotowania-do-adwentu/feed/",
-      "https://blog.deon.pl/tag/rodzina-a-adwent/feed/",
-      "https://blog.deon.pl/tag/rozkmina/feed/",
-      "https://blog.deon.pl/tag/spowiedz/feed/",
-      "https://blog.deon.pl/tag/swiatlo/feed/",
-      "https://blog.deon.pl/tag/wolnosc/feed/",
-      "https://blog.deon.pl/tag/wspolnota/feed/",
-      "https://blog.deon.pl/tag/wyzwanie/feed/",
-      "https://blog.deon.pl/tag/wzor/feed/",
-      "https://bozeobietnice.blog.deon.pl/author/bozeobietnice/feed/",
-      "https://bozeobietnice.blog.deon.pl/feed/",
-      "https://bozeobietnice.blog.deon.pl/tag/jak-rozeznawac/feed/",
-      "https://bozeobietnice.blog.deon.pl/tag/moc/feed/",
-      "https://bozeobietnice.blog.deon.pl/tag/rozkmina/feed/",
-      "https://bozeobietnice.blog.deon.pl/tag/slowo/feed/",
-      "https://bozeobietnice.blog.deon.pl/tag/szczesliwy-maz-i-ojciec/feed/",
-      "https://deon.pl/rss",
-      "https://deon.pl/rss/55",
-      "https://deon.pl/rss/64",
-      "https://deon.pl/rss/79",
-      "https://deon.pl/rss/94",
-      "https://druga.blog.deon.pl/2025/05/07/chec/feed/",
-      "https://druga.blog.deon.pl/2025/06/14/dno/feed/",
-      "https://druga.blog.deon.pl/author/druga/feed/",
-      "https://druga.blog.deon.pl/feed/",
-      "https://janm.blog.deon.pl/2020/10/07/braterstwo-na-reke/feed/",
-      "https://janm.blog.deon.pl/2021/09/26/ku-stale-rosnacemu-my/feed/",
-      "https://janm.blog.deon.pl/2025/05/04/618/feed/",
-      "https://janm.blog.deon.pl/author/janm/feed/",
-      "https://janm.blog.deon.pl/category/bez-kategorii/feed/",
-      "https://janm.blog.deon.pl/feed/",
-      "https://jasminowa.blog.deon.pl/2022/07/06/idzcie/feed/",
-      "https://jasminowa.blog.deon.pl/2025/03/12/zarty-zartami/feed/",
-      "https://jasminowa.blog.deon.pl/2025/05/08/owczarnia/feed/",
-      "https://jasminowa.blog.deon.pl/author/jasminowa/feed/",
-      "https://jasminowa.blog.deon.pl/feed/",
-      "https://jasminowa.blog.deon.pl/tag/charis/feed/",
-      "https://jasminowa.blog.deon.pl/tag/ekumenizm/feed/",
-      "https://jasminowa.blog.deon.pl/tag/hospicjum/feed/",
-      "https://jasminowa.blog.deon.pl/tag/nowezycie/feed/",
-      "https://jasminowa.blog.deon.pl/tag/pierwszakomunia/feed/",
-      "https://jasminowa.blog.deon.pl/tag/smierc/feed/",
-      "https://jasminowa.blog.deon.pl/tag/swieci/feed/",
-      "https://jasminowa.blog.deon.pl/tag/ukraina/feed/",
-      "https://mlodzi.blog.deon.pl/2020/07/24/ekstraklasa-himalaizm-a-duszpasterstwo-mlodziezy/feed/",
-      "https://mlodzi.blog.deon.pl/?feed=comments-rss2",
-      "https://mlodzi.blog.deon.pl/?feed=rss2",
-      "https://mlodzi.blog.deon.pl/author/kuba/feed/",
-      "https://mlodzi.blog.deon.pl/category/luzne-zapiski/feed/",
-      "https://mlodzi.blog.deon.pl/category/spotify/feed/",
-      "https://mlodzi.blog.deon.pl/category/youtube-i-fb/feed/",
-      "https://mlodzi.blog.deon.pl/feed/",
-      "https://mlodzi.blog.deon.pl/tag/franciszek/feed/",
-      "https://mlodzi.blog.deon.pl/tag/ksawery/feed/",
-      "https://mlodzi.blog.deon.pl/tag/nasladowanie/feed/",
-      "https://mlodzi.blog.deon.pl/tag/rekolekcje/feed/",
-      "https://mlodzi.blog.deon.pl/tag/wyzwanie/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/2025/03/13/na-szesciu-skrzydlach-serafina-wojciech-pawlowski-ofmcap/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/2025/04/15/jezu-uwielbiam-ciebie/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/2025/09/30/gdy-trafilam-do-telewizji-w-toruniu/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/category/chwile-z-zycia/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/category/rozaniec/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/category/swiat-dziecka/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/feed/",
-      "https://rafal.blog.deon.pl/2016/09/18/boze-cuda/feed/",
-      "https://rafal.blog.deon.pl/2019/10/01/gniew-ktory-wola-o-zmiane/feed/",
-      "https://rafal.blog.deon.pl/2020/10/11/znaczy-sie-pan-nie-wiedzial-ale-pan-powiedzial-znaczy-sie-ja-tego-nie-rozumiem/feed/",
-      "https://rafal.blog.deon.pl/2020/11/20/duszpasterska-strategia-czy-duszpasterska-pomylka/feed/",
-      "https://rafal.blog.deon.pl/feed/",
-      "https://ruttka.blog.deon.pl/category/filozoficznie/feed/",
-      "https://ruttka.blog.deon.pl/category/malowanie/feed/",
-      "https://ruttka.blog.deon.pl/category/prz/feed/",
-      "https://ruttka.blog.deon.pl/feed/",
-      "https://tatamaracje.blog.deon.pl/2023/07/27/nie-ciagnac-na-sile/feed/",
-      "https://tatamaracje.blog.deon.pl/2024/11/22/cierniem-ukoronowanie/feed/",
-      "https://tatamaracje.blog.deon.pl/feed/",
-      "https://tatamaracje.blog.deon.pl/tag/wychowanie-dzieci/feed/",
-      "https://teologiczna.blog.deon.pl/category/historia/feed/",
-      "https://teologiczna.blog.deon.pl/category/varia_/feed/",
-      "https://teologiczna.blog.deon.pl/feed/",
-      "https://teologiczna.blog.deon.pl/jesus-christ-superstar/feed/",
-      "https://teologiczna.blog.deon.pl/kiedy-odlegla-historia-staje-sie-bliska-i-przybiera-ksztalt-konkretnej-twarzy/feed/",
-      "https://teologiczna.blog.deon.pl/tag/deportacja/feed/",
-      "https://teologiczna.blog.deon.pl/tag/ogrod/feed/",
-      "https://teologiczna.blog.deon.pl/tag/papiez-franciszek/feed/",
-      "https://teologiczna.blog.deon.pl/tag/piekno/feed/",
-      "https://teologiczna.blog.deon.pl/tag/przejmowac-sie-kims/feed/",
-      "https://teologiczna.blog.deon.pl/tag/scroll/feed/",
-      "https://teologiczna.blog.deon.pl/tag/slowo-boze/feed/",
-      "https://teologiczna.blog.deon.pl/tag/swieta-teresa-z-lisieux/feed/",
-      "https://teologiczna.blog.deon.pl/tag/teresa-od-dzieciatka-jezus/feed/",
-      "https://teologiczna.blog.deon.pl/tag/wielki-post/feed/",
-      "https://teologiczna.blog.deon.pl/tag/wszystkich-swietych/feed/",
-      "https://teologiczna.blog.deon.pl/tag/zmiana/feed/",
-      "https://wysoglad.blog.deon.pl/2018/10/03/otwarcie-szostej-pieczeci/feed/",
-      "https://wysoglad.blog.deon.pl/2018/10/14/drzewo-zycia/feed/",
-      "https://wysoglad.blog.deon.pl/2018/10/24/ostatnia-wieczerza/feed/",
-      "https://wysoglad.blog.deon.pl/2020/11/22/mniescie-uczynili/feed/",
-      "https://wysoglad.blog.deon.pl/feed/",
-      "https://wysoglad.blog.deon.pl/tag/abstrakcja/feed/",
-      "https://wysoglad.blog.deon.pl/tag/ignacy/feed/",
-      "https://wysoglad.blog.deon.pl/tag/pascha/feed/",
-      "https://wysoglad.blog.deon.pl/tag/swieta-rodzina/feed/"
+      "https://blog.deon.pl/tag/codziennosc/feed/"
     ],
     "dietetycy.org.pl": [
       "https://dietetycy.org.pl/feed/"
     ],
     "dlahandlu.pl": [
-      "https://www.dlahandlu.pl/rss/analiza_rynku.xml",
-      "https://www.dlahandlu.pl/rss/analizy_i_raporty.xml",
       "https://www.dlahandlu.pl/rss/diy.xml",
       "https://www.dlahandlu.pl/rss/dlahandlu.xml",
       "https://www.dlahandlu.pl/rss/e-commerce.xml",
       "https://www.dlahandlu.pl/rss/ec_esklepy.xml",
-      "https://www.dlahandlu.pl/rss/ec_technologie.xml",
       "https://www.dlahandlu.pl/rss/ec_trendy.xml",
-      "https://www.dlahandlu.pl/rss/ec_wiadomosci.xml",
-      "https://www.dlahandlu.pl/rss/gastronomia.xml",
-      "https://www.dlahandlu.pl/rss/hn_inwestycje.xml",
       "https://www.dlahandlu.pl/rss/hn_prawo.xml",
       "https://www.dlahandlu.pl/rss/hn_sieci.xml",
-      "https://www.dlahandlu.pl/rss/hn_sylwetki.xml",
-      "https://www.dlahandlu.pl/rss/hn_wiadomosci.xml",
-      "https://www.dlahandlu.pl/rss/ht_ceny.xml",
-      "https://www.dlahandlu.pl/rss/ht_franczyza.xml",
-      "https://www.dlahandlu.pl/rss/ht_marketing.xml",
-      "https://www.dlahandlu.pl/rss/ht_nowe_produkty.xml",
-      "https://www.dlahandlu.pl/rss/ht_poradnik.xml",
-      "https://www.dlahandlu.pl/rss/ht_prawo.xml",
-      "https://www.dlahandlu.pl/rss/ht_wiadomosci.xml",
-      "https://www.dlahandlu.pl/rss/inne_sieci.xml",
-      "https://www.dlahandlu.pl/rss/kosmetyczne_drogerie.xml",
-      "https://www.dlahandlu.pl/rss/marketing_kampanie.xml",
-      "https://www.dlahandlu.pl/rss/nowe_produkty.xml",
-      "https://www.dlahandlu.pl/rss/nowoczesny.xml",
-      "https://www.dlahandlu.pl/rss/platnosci.xml",
-      "https://www.dlahandlu.pl/rss/platnosci_bezgotowkowe.xml",
-      "https://www.dlahandlu.pl/rss/raporty_analizy.xml",
-      "https://www.dlahandlu.pl/rss/rtv_agd.xml",
-      "https://www.dlahandlu.pl/rss/serwis_rss_1257.xml",
-      "https://www.dlahandlu.pl/rss/sieci_non_food.xml",
-      "https://www.dlahandlu.pl/rss/sieci_odziezowe.xml",
-      "https://www.dlahandlu.pl/rss/stacje_paliw.xml",
-      "https://www.dlahandlu.pl/rss/tradycyjny.xml",
-      "https://www.dlahandlu.pl/rss/wyposazenie_sklepu.xml",
-      "https://www.dlahandlu.pl/rss/zakupy.xml"
+      "https://www.dlahandlu.pl/rss/hn_sylwetki.xml"
     ],
     "dnarynkow.pl": [
       "https://dnarynkow.pl/feed/"
@@ -552,73 +301,30 @@
     "dobreprogramy.pl": [
       "https://www.dobreprogramy.pl/rss/aktualnosci",
       "https://www.dobreprogramy.pl/rss/blogi",
-      "https://www.dobreprogramy.pl/rss/blogi,1021616",
-      "https://www.dobreprogramy.pl/rss/blogi,1023970",
-      "https://www.dobreprogramy.pl/rss/blogi,1030723",
-      "https://www.dobreprogramy.pl/rss/blogi,1035126",
-      "https://www.dobreprogramy.pl/rss/blogi,122437",
-      "https://www.dobreprogramy.pl/rss/blogi,142792",
-      "https://www.dobreprogramy.pl/rss/blogi,142993",
-      "https://www.dobreprogramy.pl/rss/blogi,186509",
-      "https://www.dobreprogramy.pl/rss/blogi,209565",
-      "https://www.dobreprogramy.pl/rss/blogi,219453",
-      "https://www.dobreprogramy.pl/rss/blogi,225262",
-      "https://www.dobreprogramy.pl/rss/blogi,228027",
-      "https://www.dobreprogramy.pl/rss/blogi,265787",
-      "https://www.dobreprogramy.pl/rss/blogi,271292",
-      "https://www.dobreprogramy.pl/rss/blogi,286340",
       "https://www.dobreprogramy.pl/rss/blogi,31450",
-      "https://www.dobreprogramy.pl/rss/blogi,333879",
-      "https://www.dobreprogramy.pl/rss/blogi,351480",
-      "https://www.dobreprogramy.pl/rss/blogi,412075",
-      "https://www.dobreprogramy.pl/rss/blogi,422421",
-      "https://www.dobreprogramy.pl/rss/blogi,437325",
-      "https://www.dobreprogramy.pl/rss/blogi,443052",
-      "https://www.dobreprogramy.pl/rss/blogi,453582",
-      "https://www.dobreprogramy.pl/rss/blogi,458042",
       "https://www.dobreprogramy.pl/rss/blogi,51409",
-      "https://www.dobreprogramy.pl/rss/blogi,543068",
-      "https://www.dobreprogramy.pl/rss/blogi,549202",
-      "https://www.dobreprogramy.pl/rss/blogi,549459",
       "https://www.dobreprogramy.pl/rss/blogi,57148",
-      "https://www.dobreprogramy.pl/rss/blogi,589868",
-      "https://www.dobreprogramy.pl/rss/blogi,591264",
-      "https://www.dobreprogramy.pl/rss/blogi,594197",
-      "https://www.dobreprogramy.pl/rss/blogi,598434",
-      "https://www.dobreprogramy.pl/rss/blogi,616049",
-      "https://www.dobreprogramy.pl/rss/blogi,634051",
       "https://www.dobreprogramy.pl/rss/blogi,65778",
       "https://www.dobreprogramy.pl/rss/blogi,76138",
-      "https://www.dobreprogramy.pl/rss/programy,aktualizacje,android",
-      "https://www.dobreprogramy.pl/rss/programy,aktualizacje,ios",
-      "https://www.dobreprogramy.pl/rss/programy,aktualizacje,macos",
-      "https://www.dobreprogramy.pl/rss/programy,aktualizacje,windows"
+      "https://www.dobreprogramy.pl/rss/blogi,1021616"
     ],
     "dorzeczy.pl": [
       "https://dorzeczy.pl/feed",
-      "https://dorzeczy.pl/feed/",
+      "https://dorzeczy.pl/feed/kraj",
+      "https://dorzeczy.pl/feed/styl",
       "https://dorzeczy.pl/feed/ekonomia",
       "https://dorzeczy.pl/feed/felietony",
       "https://dorzeczy.pl/feed/historia",
       "https://dorzeczy.pl/feed/komentarz-dnia",
-      "https://dorzeczy.pl/feed/kraj",
-      "https://dorzeczy.pl/feed/kultura",
-      "https://dorzeczy.pl/feed/obserwator-mediow",
-      "https://dorzeczy.pl/feed/opinie",
-      "https://dorzeczy.pl/feed/religia",
-      "https://dorzeczy.pl/feed/styl",
-      "https://dorzeczy.pl/feed/subotnik-ziemkiewicza",
-      "https://dorzeczy.pl/feed/subotnik-ziemkiewicza/",
-      "https://dorzeczy.pl/feed/swiat",
-      "https://dorzeczy.pl/feed/tygodnik"
+      "https://dorzeczy.pl/feed/kultura"
     ],
     "doxa.fm": [
       "https://doxa.fm/feed/"
     ],
     "druga.blog.deon.pl": [
+      "https://druga.blog.deon.pl/feed/",
       "https://druga.blog.deon.pl/2025/05/07/chec/feed/",
-      "https://druga.blog.deon.pl/author/druga/feed/",
-      "https://druga.blog.deon.pl/feed/"
+      "https://druga.blog.deon.pl/author/druga/feed/"
     ],
     "dwakwadranse.pl": [
       "https://dwakwadranse.pl/feed/"
@@ -698,26 +404,20 @@
       "https://www.erp-view.pl/?format=feed&type=rss"
     ],
     "euractiv.pl": [
-      "https://www.euractiv.pl/feed",
-      "https://www.euractiv.pl/feed/"
+      "https://www.euractiv.pl/feed"
     ],
     "eurobuildcee.com": [
       "https://eurobuildcee.com/news/rss"
     ],
     "eurogamer.pl": [
       "https://www.eurogamer.pl/feed",
+      "https://www.eurogamer.pl/feed/news",
       "https://www.eurogamer.pl/feed/blogs",
       "https://www.eurogamer.pl/feed/competitions",
       "https://www.eurogamer.pl/feed/deals",
       "https://www.eurogamer.pl/feed/face-offs",
       "https://www.eurogamer.pl/feed/features",
-      "https://www.eurogamer.pl/feed/guides",
-      "https://www.eurogamer.pl/feed/interviews",
-      "https://www.eurogamer.pl/feed/news",
-      "https://www.eurogamer.pl/feed/opinions",
-      "https://www.eurogamer.pl/feed/previews",
-      "https://www.eurogamer.pl/feed/reviews",
-      "https://www.eurogamer.pl/feed/videos"
+      "https://www.eurogamer.pl/feed/guides"
     ],
     "executivemagazine.pl": [
       "https://executivemagazine.pl/feed/"
@@ -726,32 +426,22 @@
       "https://expressbydgoski.pl/rss/expressbydgoski.xml"
     ],
     "fabrykanorblina.pl": [
-      "http://fabrykanorblina.pl/feed/",
       "https://fabrykanorblina.pl/feed/"
     ],
     "fakt.pl": [
-      "https://www.fakt.pl/?rss",
       "https://www.fakt.pl/rss",
+      "https://www.fakt.pl/?rss=",
       "https://www.fakt.pl/rss-articles.xml"
     ],
     "farmer.pl": [
-      "https://www.farmer.pl/fragments/rss/rss000.xml",
+      "https://www.farmer.pl/rss/technikarolnicza.xml",
       "https://www.farmer.pl/rss/agrosfera.xml",
       "https://www.farmer.pl/rss/agroskop.xml",
       "https://www.farmer.pl/rss/bezpluga.xml",
       "https://www.farmer.pl/rss/biznes.xml",
       "https://www.farmer.pl/rss/ceny.xml",
       "https://www.farmer.pl/rss/energia.xml",
-      "https://www.farmer.pl/rss/fakty.xml",
-      "https://www.farmer.pl/rss/finanse.xml",
-      "https://www.farmer.pl/rss/finanseiprawo.xml",
-      "https://www.farmer.pl/rss/maszyny.xml",
-      "https://www.farmer.pl/rss/produkcjaroslinna.xml",
-      "https://www.farmer.pl/rss/produkcjazwierzeca.xml",
-      "https://www.farmer.pl/rss/rosliny.xml",
-      "https://www.farmer.pl/rss/srodkiprodukcji.xml",
-      "https://www.farmer.pl/rss/technikarolnicza.xml",
-      "https://www.farmer.pl/rss/zwierzeta.xml"
+      "https://www.farmer.pl/rss/fakty.xml"
     ],
     "film.dziennik.pl": [
       "https://film.dziennik.pl/.feed"
@@ -774,11 +464,11 @@
       "https://filmozercy.com/feed"
     ],
     "filmweb.pl": [
-      "https://www.filmweb.pl/feed/news/category/boxoffice",
-      "https://www.filmweb.pl/feed/news/category/multimedia",
       "https://www.filmweb.pl/feed/news/latest",
+      "https://www.filmweb.pl/feed/reviews/latest",
       "https://www.filmweb.pl/feed/news/type/news",
-      "https://www.filmweb.pl/feed/reviews/latest"
+      "https://www.filmweb.pl/feed/news/category/boxoffice",
+      "https://www.filmweb.pl/feed/news/category/multimedia"
     ],
     "fina.gov.pl": [
       "https://fina.gov.pl/feed/"
@@ -798,8 +488,8 @@
       "https://forexclub.pl/feed/"
     ],
     "forsal.pl": [
-      "http://rss.forsal.pl/Forsal",
-      "https://forsal.pl/.feed"
+      "https://forsal.pl/.feed",
+      "http://rss.forsal.pl/Forsal"
     ],
     "forum.benchmark.pl": [
       "https://forum.benchmark.pl/rss/1-rss-forum-benchmarkpl.xml/"
@@ -815,7 +505,7 @@
     ],
     "gamereactor.pl": [
       "https://www.gamereactor.pl/rss/grtv.php",
-      "https://www.gamereactor.pl/rss/rss.php?texttype=4,1,2,3"
+      "https://www.gamereactor.pl/rss/rss.php?texttype=4%2C1%2C2%2C3"
     ],
     "gamingsociety.pl": [
       "https://gamingsociety.pl/feed/"
@@ -839,10 +529,10 @@
       "https://www.gdynia.pl/rss"
     ],
     "geekweb.pl": [
+      "https://geekweb.pl/index.php/feed/",
       "https://geekweb.pl/?format=feed",
       "https://geekweb.pl/?format=feed&type=atom",
-      "https://geekweb.pl/?format=feed&type=rss",
-      "https://geekweb.pl/index.php/feed/"
+      "https://geekweb.pl/?format=feed&type=rss"
     ],
     "geekweek.interia.pl": [
       "https://geekweek.interia.pl/feed"
@@ -866,48 +556,40 @@
       "https://gotowanie.dziennik.pl/.feed"
     ],
     "gram.pl": [
-      "http://www.gram.pl/rss/content.xml",
       "https://www.gram.pl/rss/content.xml"
     ],
     "grodzisk.pl": [
       "https://grodzisk.pl/feed/"
     ],
     "gry-online.pl": [
+      "https://www.gry-online.pl/rss/news.xml",
+      "https://www.gry-online.pl/rss/tech.xml",
       "https://www.gry-online.pl/rss/filmy.xml",
       "https://www.gry-online.pl/rss/galerie.xml",
       "https://www.gry-online.pl/rss/kody.xml",
-      "https://www.gry-online.pl/rss/news.xml",
       "https://www.gry-online.pl/rss/pliki.xml",
       "https://www.gry-online.pl/rss/poradniki.xml",
-      "https://www.gry-online.pl/rss/tech.xml",
-      "https://www.gry-online.pl/rss/teksty.xml",
-      "https://www.gry-online.pl/rss/video.xml"
+      "https://www.gry-online.pl/rss/teksty.xml"
     ],
     "gry.interia.pl": [
-      "http://gry.interia.pl/feed",
       "https://gry.interia.pl/feed"
     ],
     "gsmmaniak.pl": [
       "https://www.gsmmaniak.pl/feed/"
     ],
     "gsmonline.pl": [
-      "http://gsmonline.pl/feed/artykuly",
-      "http://gsmonline.pl/feed/najnowsze-promocje",
-      "http://gsmonline.pl/feed/newsy",
-      "http://gsmonline.pl/feed/newsy-o-nowym-sprzecie",
-      "http://gsmonline.pl/feed/testy-smartfonow",
-      "http://gsmonline.pl/feed/wszystkie-informacje",
+      "https://gsmonline.pl/feed/newsy-o-nowym-sprzecie",
       "https://gsmonline.pl/feed/artykuly",
       "https://gsmonline.pl/feed/najnowsze-promocje",
-      "https://gsmonline.pl/feed/newsy-o-nowym-sprzecie",
+      "http://gsmonline.pl/feed/newsy",
       "https://gsmonline.pl/feed/testy-smartfonow",
       "https://gsmonline.pl/feed/wszystkie-informacje"
     ],
     "hdtvpolska.com": [
       "https://hdtvpolska.com/feed/",
+      "https://hdtvpolska.com/intel-compute-stick-atom-x5-z8300-test/feed/",
       "https://hdtvpolska.com/forum/blogs/blog/rss/2-gmeru-piotr-gmerek/",
-      "https://hdtvpolska.com/forum/blogs/blog/rss/3-skalibrujtvpl/",
-      "https://hdtvpolska.com/intel-compute-stick-atom-x5-z8300-test/feed/"
+      "https://hdtvpolska.com/forum/blogs/blog/rss/3-skalibrujtvpl/"
     ],
     "hiro.pl": [
       "https://hiro.pl/feed/"
@@ -928,36 +610,33 @@
     "horecatrends.pl": [
       "https://www.horecatrends.pl/rss/delivery.xml",
       "https://www.horecatrends.pl/rss/dostawcy.xml",
-      "https://www.horecatrends.pl/rss/gastronomia.xml",
       "https://www.horecatrends.pl/rss/hotele.xml",
+      "https://www.horecatrends.pl/rss/trendy.xml",
       "https://www.horecatrends.pl/rss/informacje.xml",
       "https://www.horecatrends.pl/rss/kawiarnie.xml",
       "https://www.horecatrends.pl/rss/streetfood.xml",
-      "https://www.horecatrends.pl/rss/trendy.xml",
       "https://www.horecatrends.pl/rss/turystyka.xml"
     ],
     "igamingpolska.pl": [
       "https://igamingpolska.pl/feed/"
     ],
     "imagazine.pl": [
-      "https://imagazine.pl/2020/11/17/apple-pozwala-osadzac-tresci-z-apple-podcast-na-dowolnej-stronie/feed/",
       "https://imagazine.pl/feed/",
-      "https://imagazine.pl/tag/apple-podcasts/feed/"
+      "https://imagazine.pl/tag/apple-podcasts/feed/",
+      "https://imagazine.pl/2020/11/17/apple-pozwala-osadzac-tresci-z-apple-podcast-na-dowolnej-stronie/feed/"
     ],
     "info.elblag.pl": [
       "https://www.info.elblag.pl/rss/aktualnosci"
     ],
     "infodent24.pl": [
       "https://www.infodent24.pl/feed/",
+      "https://www.infodent24.pl/feed/newsdent.xml",
+      "https://www.infodent24.pl/feed/techdent.xml",
       "https://www.infodent24.pl/feed/asysdent.xml",
       "https://www.infodent24.pl/feed/bizdent.xml",
       "https://www.infodent24.pl/feed/edudent.xml",
       "https://www.infodent24.pl/feed/lexdent.xml",
-      "https://www.infodent24.pl/feed/lifedent.xml",
-      "https://www.infodent24.pl/feed/newsdent.xml",
-      "https://www.infodent24.pl/feed/scientdent.xml",
-      "https://www.infodent24.pl/feed/strefapacjenta.xml",
-      "https://www.infodent24.pl/feed/techdent.xml"
+      "https://www.infodent24.pl/feed/lifedent.xml"
     ],
     "infoludek.pl": [
       "https://infoludek.pl/feed/"
@@ -982,40 +661,18 @@
       "https://inowroclaw.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://inowroclaw.naszemiasto.pl/rss/artykuly/1253.xml",
       "https://inowroclaw.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://inowroclaw.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://inowroclaw.naszemiasto.pl/rss/artykuly/1363.xml"
     ],
     "instalki.pl": [
-      "https://www.instalki.pl/aktualnosci.html?format=feed&type=atom",
-      "https://www.instalki.pl/aktualnosci.html?format=feed&type=rss",
+      "https://www.instalki.pl/news/feed/",
       "https://www.instalki.pl/feed/",
-      "https://www.instalki.pl/news/feed/"
+      "https://www.instalki.pl/aktualnosci.html?format=feed&type=atom",
+      "https://www.instalki.pl/aktualnosci.html?format=feed&type=rss"
     ],
     "instytutsprawobywatelskich.pl": [
       "https://instytutsprawobywatelskich.pl/feed/"
     ],
     "inwestycje.pl": [
-      "http://inwestycje.pl/feed/",
       "https://inwestycje.pl/feed/"
     ],
     "ipn.gov.pl": [
@@ -1026,12 +683,7 @@
       "https://archiwum.ipn.gov.pl/dokumenty/rss/1-rss-68.rss",
       "https://archiwum.ipn.gov.pl/dokumenty/rss/1-rss-o-565.rss",
       "https://ipn.gov.pl/dokumenty/rss/1-rss-48.rss",
-      "https://ipn.gov.pl/dokumenty/rss/1-rss-609.rss",
-      "https://ipn.gov.pl/dokumenty/rss/1-rss-61.rss",
-      "https://ipn.gov.pl/dokumenty/rss/1-rss-62.rss",
-      "https://ipn.gov.pl/dokumenty/rss/1-rss-67.rss",
-      "https://ipn.gov.pl/dokumenty/rss/1-rss-68.rss",
-      "https://ipn.gov.pl/dokumenty/rss/1-rss-o-565.rss"
+      "https://ipn.gov.pl/dokumenty/rss/1-rss-609.rss"
     ],
     "isbtech.pl": [
       "https://www.isbtech.pl/feed/"
@@ -1052,14 +704,14 @@
       "https://jagodnik.pl/feed/"
     ],
     "janm.blog.deon.pl": [
-      "https://janm.blog.deon.pl/2020/10/07/braterstwo-na-reke/feed/",
-      "https://janm.blog.deon.pl/2021/09/26/ku-stale-rosnacemu-my/feed/",
       "https://janm.blog.deon.pl/author/janm/feed/",
-      "https://janm.blog.deon.pl/feed/"
+      "https://janm.blog.deon.pl/feed/",
+      "https://janm.blog.deon.pl/2020/10/07/braterstwo-na-reke/feed/",
+      "https://janm.blog.deon.pl/2021/09/26/ku-stale-rosnacemu-my/feed/"
     ],
     "jasminowa.blog.deon.pl": [
-      "https://jasminowa.blog.deon.pl/2022/07/06/idzcie/feed/",
       "https://jasminowa.blog.deon.pl/feed/",
+      "https://jasminowa.blog.deon.pl/2022/07/06/idzcie/feed/",
       "https://jasminowa.blog.deon.pl/tag/nowezycie/feed/",
       "https://jasminowa.blog.deon.pl/tag/swieci/feed/"
     ],
@@ -1081,28 +733,7 @@
       "https://kielce.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://kielce.naszemiasto.pl/rss/artykuly/1253.xml",
       "https://kielce.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://kielce.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://kielce.naszemiasto.pl/rss/artykuly/1363.xml"
     ],
     "kijow.pl": [
       "https://kijow.pl/feed/"
@@ -1142,30 +773,7 @@
       "https://krakow.naszemiasto.pl/rss/artykuly/1066.xml",
       "https://krakow.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://krakow.naszemiasto.pl/rss/artykuly/1253.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/511.html?201012",
-      "https://krakow.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://krakow.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://krakow.naszemiasto.pl/rss/artykuly/1285.xml"
     ],
     "krakow.wyborcza.pl": [
       "https://krakow.wyborcza.pl/pub/rss/krakow.xml"
@@ -1198,11 +806,10 @@
       "https://kultura.onet.pl/wywiady-i-artykuly.feed"
     ],
     "kulturaliberalna.pl": [
-      "https://kulturaliberalna.pl/2024/02/14/nato-vs-rosja-dlaczego-putin-straszy-wojna-podcast/feed/",
-      "https://kulturaliberalna.pl/feed/"
+      "https://kulturaliberalna.pl/feed/",
+      "https://kulturaliberalna.pl/2024/02/14/nato-vs-rosja-dlaczego-putin-straszy-wojna-podcast/feed/"
     ],
     "kurier-nakielski.pl": [
-      "http://kurier-nakielski.pl/feed/",
       "https://kurier-nakielski.pl/feed/"
     ],
     "kurierlubelski.pl": [
@@ -1226,28 +833,7 @@
       "https://legnica.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://legnica.naszemiasto.pl/rss/artykuly/1253.xml",
       "https://legnica.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://legnica.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://legnica.naszemiasto.pl/rss/artykuly/1363.xml"
     ],
     "lewiatan.org": [
       "https://lewiatan.org/feed/"
@@ -1261,11 +847,11 @@
     ],
     "lodz.naszemiasto.pl": [
       "https://lodz.naszemiasto.pl/rss/artykuly/1.xml",
-      "https://lodz.naszemiasto.pl/rss/artykuly/518.html?201012"
+      "https://lodz.naszemiasto.pl/rss/artykuly/518.html?201012="
     ],
     "lubelski.pl": [
-      "https://lubelski.pl/category/kuchnia/blog/feed/",
-      "https://lubelski.pl/feed/"
+      "https://lubelski.pl/feed/",
+      "https://lubelski.pl/category/kuchnia/blog/feed/"
     ],
     "lubelskie.pl": [
       "https://www.lubelskie.pl/feed/"
@@ -1292,8 +878,7 @@
       "https://www.malopolska.pl/rss-feed"
     ],
     "mambiznes.pl": [
-      "https://mambiznes.pl/feed",
-      "https://mambiznes.pl/feed/"
+      "https://mambiznes.pl/feed"
     ],
     "mamstartup.pl": [
       "https://mamstartup.pl/feed/"
@@ -1318,7 +903,7 @@
     ],
     "medonet.pl": [
       "https://www.medonet.pl/.feed",
-      "https://www.medonet.pl/?rss"
+      "https://www.medonet.pl/?rss="
     ],
     "menworld.pl": [
       "https://menworld.pl/feed/"
@@ -1339,19 +924,14 @@
       "https://milmag.pl/feed/"
     ],
     "mlodzi.blog.deon.pl": [
-      "https://mlodzi.blog.deon.pl/2020/07/24/ekstraklasa-himalaizm-a-duszpasterstwo-mlodziezy/feed/",
-      "https://mlodzi.blog.deon.pl/?feed=comments-rss2",
-      "https://mlodzi.blog.deon.pl/?feed=rss2",
+      "https://mlodzi.blog.deon.pl/feed/",
       "https://mlodzi.blog.deon.pl/author/kuba/feed/",
       "https://mlodzi.blog.deon.pl/category/luzne-zapiski/feed/",
       "https://mlodzi.blog.deon.pl/category/spotify/feed/",
       "https://mlodzi.blog.deon.pl/category/youtube-i-fb/feed/",
-      "https://mlodzi.blog.deon.pl/feed/",
       "https://mlodzi.blog.deon.pl/tag/franciszek/feed/",
       "https://mlodzi.blog.deon.pl/tag/ksawery/feed/",
-      "https://mlodzi.blog.deon.pl/tag/nasladowanie/feed/",
-      "https://mlodzi.blog.deon.pl/tag/rekolekcje/feed/",
-      "https://mlodzi.blog.deon.pl/tag/wyzwanie/feed/"
+      "https://mlodzi.blog.deon.pl/tag/nasladowanie/feed/"
     ],
     "mnwr.pl": [
       "https://mnwr.pl/feed/"
@@ -1364,17 +944,16 @@
       "https://mojafirma.infor.pl/.feed"
     ],
     "mojanorwegia.pl": [
-      "http://www.mojanorwegia.pl/rss/index.html",
       "https://www.mojanorwegia.pl/rss/index.html"
     ],
     "money.pl": [
-      "https://www.money.pl/d/rss/komunikaty.xml",
       "https://www.money.pl/rss/",
+      "https://www.money.pl/rss/rss.xml",
+      "https://www.money.pl/d/rss/komunikaty.xml",
       "https://www.money.pl/rss/rss-gielda.xml",
       "https://www.money.pl/rss/rss-gospodarka.xml",
       "https://www.money.pl/rss/rss-podatki.xml",
-      "https://www.money.pl/rss/rss-waluty.xml",
-      "https://www.money.pl/rss/rss.xml"
+      "https://www.money.pl/rss/rss-waluty.xml"
     ],
     "monitorlocalnews.com": [
       "https://www.monitorlocalnews.com/feed/atom/",
@@ -1387,7 +966,6 @@
       "https://motogp.pl/feed/"
     ],
     "motoryzacja.interia.pl": [
-      "http://motoryzacja.interia.pl/feed",
       "https://motoryzacja.interia.pl/feed",
       "https://motoryzacja.interia.pl/wiadomosci/feed"
     ],
@@ -1395,9 +973,9 @@
       "https://motowizja.pl/feed/"
     ],
     "mtb-xc.pl": [
+      "https://mtb-xc.pl/feed/",
       "https://mtb-xc.pl/2023/11/30/od-zawodnika-do-menagera-i-dzialacza-kornel-osicki-podcast-kuflikowski-gornicki-wywiad/feed/",
-      "https://mtb-xc.pl/2024/03/11/pawel-kolodziejek-i-marcin-kudlak-jada-na-cape-epic-podcast-kuflikowski-gornicki-rozmowa/feed/",
-      "https://mtb-xc.pl/feed/"
+      "https://mtb-xc.pl/2024/03/11/pawel-kolodziejek-i-marcin-kudlak-jada-na-cape-epic-podcast-kuflikowski-gornicki-rozmowa/feed/"
     ],
     "muzeumslaskie.pl": [
       "https://muzeumslaskie.pl/feed/"
@@ -1406,27 +984,21 @@
       "https://muzyka.dziennik.pl/.feed"
     ],
     "muzyka.interia.pl": [
-      "http://muzyka.interia.pl/feed",
-      "http://muzyka.interia.pl/recenzje/feed",
+      "https://muzyka.interia.pl/feed",
+      "https://muzyka.interia.pl/recenzje/feed",
       "https://muzyka.interia.pl/alternatywa/feed",
       "https://muzyka.interia.pl/artykuly/feed",
       "https://muzyka.interia.pl/disco-polo/feed",
-      "https://muzyka.interia.pl/feed",
       "https://muzyka.interia.pl/hip-hop/feed",
       "https://muzyka.interia.pl/koncerty/feed",
-      "https://muzyka.interia.pl/metal/feed",
-      "https://muzyka.interia.pl/pop/feed",
-      "https://muzyka.interia.pl/recenzje/feed",
-      "https://muzyka.interia.pl/rock/feed",
-      "https://muzyka.interia.pl/wiadomosci/feed",
-      "https://muzyka.interia.pl/wywiady/feed"
+      "https://muzyka.interia.pl/metal/feed"
     ],
     "mycompanypolska.pl": [
       "https://mycompanypolska.pl/rss.xml"
     ],
     "nadmorski24.pl": [
-      "https://nadmorski24.pl/rss/culture",
       "https://nadmorski24.pl/rss/news",
+      "https://nadmorski24.pl/rss/culture",
       "https://nadmorski24.pl/rss/police",
       "https://nadmorski24.pl/rss/society",
       "https://nadmorski24.pl/rss/sport"
@@ -1436,71 +1008,55 @@
     ],
     "naekranie.pl": [
       "https://naekranie.pl/feed/all.xml",
+      "https://naekranie.pl/feed/news.xml",
+      "https://naekranie.pl/feed/tech.xml",
       "https://naekranie.pl/feed/article.xml",
       "https://naekranie.pl/feed/book.xml",
       "https://naekranie.pl/feed/game.xml",
       "https://naekranie.pl/feed/light.xml",
-      "https://naekranie.pl/feed/movie-article.xml",
-      "https://naekranie.pl/feed/movie-news.xml",
-      "https://naekranie.pl/feed/movie-review.xml",
-      "https://naekranie.pl/feed/movie.xml",
-      "https://naekranie.pl/feed/news.xml",
-      "https://naekranie.pl/feed/review.xml",
-      "https://naekranie.pl/feed/series-article.xml",
-      "https://naekranie.pl/feed/series-news.xml",
-      "https://naekranie.pl/feed/series-review.xml",
-      "https://naekranie.pl/feed/series.xml",
-      "https://naekranie.pl/feed/tech.xml"
+      "https://naekranie.pl/feed/movie-article.xml"
     ],
     "nakolei.pl": [
-      "http://www.nakolei.pl/feed/",
       "https://www.nakolei.pl/feed/",
       "https://www.nakolei.pl/feed/atom/"
     ],
     "naszosie.pl": [
-      "https://naszosie.pl/2023/11/23/mistrzyni-polski-juniorek-w-jezdzie-na-czas-w-mat-atom-deweloper-wroclaw/feed/",
       "https://naszosie.pl/feed/",
-      "https://naszosie.pl/tag/mat-atom-deweloper-wroclaw/feed/"
+      "https://naszosie.pl/tag/mat-atom-deweloper-wroclaw/feed/",
+      "https://naszosie.pl/2023/11/23/mistrzyni-polski-juniorek-w-jezdzie-na-czas-w-mat-atom-deweloper-wroclaw/feed/"
     ],
     "natemat.pl": [
+      "https://natemat.pl/rss/kategoria,3,pieniadze",
+      "https://natemat.pl/rss/kategoria,47,zdrowie",
+      "https://natemat.pl/rss/polecani-blogerzy",
+      "https://natemat.pl/rss/wszystkie",
       "https://natemat.pl/rss/kategoria,1,dzieje-sie",
       "https://natemat.pl/rss/kategoria,1,wydarzenia",
       "https://natemat.pl/rss/kategoria,3,filmy-i-seriale",
-      "https://natemat.pl/rss/kategoria,3,pieniadze",
-      "https://natemat.pl/rss/kategoria,47,zdrowie",
-      "https://natemat.pl/rss/kategoria,5,kultura-i-styl",
-      "https://natemat.pl/rss/kategoria,5,spoleczenstwo",
-      "https://natemat.pl/rss/polecani-blogerzy",
-      "https://natemat.pl/rss/wszystkie"
+      "https://natemat.pl/rss/kategoria,5,kultura-i-styl"
     ],
     "national-geographic.pl": [
       "https://www.national-geographic.pl/feed",
-      "https://www.national-geographic.pl/feed/",
       "https://www.national-geographic.pl/feed/atom",
-      "https://www.national-geographic.pl/feed/atom/",
-      "https://www.national-geographic.pl/feed/rdf",
-      "https://www.national-geographic.pl/feed/rdf/",
-      "https://www.national-geographic.pl/rss"
+      "https://www.national-geographic.pl/rss",
+      "https://www.national-geographic.pl/feed/rdf"
     ],
     "newonce.net": [
       "https://newonce.net/rss.xml"
     ],
     "newslubuski.pl": [
-      "http://feeds.feedburner.com/NewsLubuski/rss/interwencje",
-      "http://feeds.feedburner.com/NewsLubuski/rss/meteo",
-      "http://feeds.feedburner.com/NewsLubuski/rss/najnowsze",
-      "http://feeds.feedburner.com/NewsLubuski/rss/spoleczne",
-      "https://newslubuski.pl/?format=feed&type=atom",
-      "https://newslubuski.pl/?format=feed&type=rss",
       "https://newslubuski.pl/feed",
+      "https://newslubuski.pl/?format=feed&type=rss",
       "https://newslubuski.pl/rss/interwencje.rss",
       "https://newslubuski.pl/rss/meteo.rss",
       "https://newslubuski.pl/rss/najnowsze.rss",
-      "https://newslubuski.pl/rss/spoleczne.rss"
+      "https://newslubuski.pl/rss/spoleczne.rss",
+      "https://newslubuski.pl/?format=feed&type=atom",
+      "http://feeds.feedburner.com/NewsLubuski/rss/interwencje"
     ],
     "newsweek.pl": [
-      "https://www.newsweek.pl/.feed",
-      "https://www.newsweek.pl/rss.xml"
+      "https://www.newsweek.pl/rss.xml",
+      "https://www.newsweek.pl/.feed"
     ],
     "next.gazeta.pl": [
       "https://next.gazeta.pl/pub/next/rssnext.htm",
@@ -1512,34 +1068,33 @@
     "niezalezna.pl": [
       "https://niezalezna.pl/feed",
       "https://niezalezna.pl/feed/gospodarka",
-      "https://niezalezna.pl/feed/kultura-i-historia",
       "https://niezalezna.pl/feed/lifestyle",
       "https://niezalezna.pl/feed/media",
       "https://niezalezna.pl/feed/polityka",
       "https://niezalezna.pl/feed/polska",
-      "https://niezalezna.pl/feed/sport",
-      "https://niezalezna.pl/feed/swiat"
+      "https://niezalezna.pl/feed/swiat",
+      "https://niezalezna.pl/feed/kultura-i-historia"
     ],
     "niezawodnanadzieja.blog.deon.pl": [
-      "https://niezawodnanadzieja.blog.deon.pl/2025/03/13/na-szesciu-skrzydlach-serafina-wojciech-pawlowski-ofmcap/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/2025/04/15/jezu-uwielbiam-ciebie/feed/",
+      "https://niezawodnanadzieja.blog.deon.pl/feed/",
       "https://niezawodnanadzieja.blog.deon.pl/category/chwile-z-zycia/feed/",
       "https://niezawodnanadzieja.blog.deon.pl/category/rozaniec/feed/",
       "https://niezawodnanadzieja.blog.deon.pl/category/swiat-dziecka/feed/",
-      "https://niezawodnanadzieja.blog.deon.pl/feed/"
+      "https://niezawodnanadzieja.blog.deon.pl/2025/04/15/jezu-uwielbiam-ciebie/feed/",
+      "https://niezawodnanadzieja.blog.deon.pl/2025/03/13/na-szesciu-skrzydlach-serafina-wojciech-pawlowski-ofmcap/feed/"
     ],
     "nil.org.pl": [
       "https://nil.org.pl/rss/132"
     ],
     "noizz.pl": [
-      "https://noizz.pl/?rss"
+      "https://noizz.pl/?rss="
     ],
     "notebookcheck.pl": [
-      "https://www.notebookcheck.pl/Laptopy-tablety-SSD.1029.100.html",
+      "https://www.notebookcheck.pl/index.php?id=20506",
       "https://www.notebookcheck.pl/Nowinki.1029.100.html",
-      "https://www.notebookcheck.pl/RSS-Feed-Notebook-Reviews.8157.0.html",
       "https://www.notebookcheck.pl/RSS-Feed-Recenzje.20506.0.html",
-      "https://www.notebookcheck.pl/index.php?id=20506"
+      "https://www.notebookcheck.pl/Laptopy-tablety-SSD.1029.100.html",
+      "https://www.notebookcheck.pl/RSS-Feed-Notebook-Reviews.8157.0.html"
     ],
     "nowawarszawa.pl": [
       "https://nowawarszawa.pl/feed/"
@@ -1548,9 +1103,8 @@
       "https://nowiny24.pl/rss/nowiny.xml"
     ],
     "nowymarketing.pl": [
-      "http://feeds.feedburner.com/nowymarketing/feed",
-      "http://feeds.feedburner.com/nowymarketing/pressroom",
-      "https://feeds.feedburner.com/nowymarketing/feed"
+      "https://feeds.feedburner.com/nowymarketing/feed",
+      "http://feeds.feedburner.com/nowymarketing/pressroom"
     ],
     "nowysacz.naszemiasto.pl": [
       "https://nowysacz.naszemiasto.pl/rss/artykuly/1026.xml",
@@ -1560,28 +1114,7 @@
       "https://nowysacz.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://nowysacz.naszemiasto.pl/rss/artykuly/1253.xml",
       "https://nowysacz.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://nowysacz.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://nowysacz.naszemiasto.pl/rss/artykuly/1363.xml"
     ],
     "nowytomysl.naszemiasto.pl": [
       "https://nowytomysl.naszemiasto.pl/rss/artykuly/1026.xml",
@@ -1591,31 +1124,9 @@
       "https://nowytomysl.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://nowytomysl.naszemiasto.pl/rss/artykuly/1253.xml",
       "https://nowytomysl.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://nowytomysl.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://nowytomysl.naszemiasto.pl/rss/artykuly/1363.xml"
     ],
     "nysa.eu": [
-      "http://nysa.eu/feed/",
       "https://nysa.eu/feed/"
     ],
     "o2.pl": [
@@ -1631,7 +1142,7 @@
       "https://www.obserwatorlokalny.pl/rss/articles/pl"
     ],
     "ofeminin.pl": [
-      "https://www.ofeminin.pl/?rss"
+      "https://www.ofeminin.pl/?rss="
     ],
     "oko.press": [
       "https://oko.press/feed"
@@ -1653,13 +1164,13 @@
     ],
     "pap-mediaroom.pl": [
       "https://pap-mediaroom.pl/kalendarium/rss.xml",
+      "https://pap-mediaroom.pl/rss.xml",
+      "https://pap-mediaroom.pl/wideo/rss.xml",
       "https://pap-mediaroom.pl/kategoria/biznes-i-finanse/rss.xml",
       "https://pap-mediaroom.pl/kategoria/ludzie-i-kultura/rss.xml",
       "https://pap-mediaroom.pl/kategoria/nauka-i-technologie/rss.xml",
       "https://pap-mediaroom.pl/kategoria/polityka-i-spo%C5%82eczenstwo/rss.xml",
-      "https://pap-mediaroom.pl/kategoria/zdrowie-i-styl-zycia/rss.xml",
-      "https://pap-mediaroom.pl/rss.xml",
-      "https://pap-mediaroom.pl/wideo/rss.xml"
+      "https://pap-mediaroom.pl/kategoria/zdrowie-i-styl-zycia/rss.xml"
     ],
     "pap.pl": [
       "https://www.pap.pl/rss.xml"
@@ -1673,70 +1184,26 @@
       "https://www.parp.gov.pl/?format=feed&type=atom",
       "https://www.parp.gov.pl/?format=feed&type=rss"
     ],
-    "parp.gov.pl:443": [
-      "https://www.parp.gov.pl:443/?format=feed&type=atom",
-      "https://www.parp.gov.pl:443/?format=feed&type=rss"
-    ],
     "partner.egospodarka.pl": [
-      "https://www.partner.egospodarka.pl/rss/praca/administracja_biurowa/",
-      "https://www.partner.egospodarka.pl/rss/praca/administracja_publiczna/",
       "https://www.partner.egospodarka.pl/rss/praca/dolnoslaskie/",
       "https://www.partner.egospodarka.pl/rss/praca/finanse/",
-      "https://www.partner.egospodarka.pl/rss/praca/grafika_kreacja_artystyczna_fotografia/",
-      "https://www.partner.egospodarka.pl/rss/praca/informatyka_telekomunikacja/",
-      "https://www.partner.egospodarka.pl/rss/praca/inne_pozostale/",
-      "https://www.partner.egospodarka.pl/rss/praca/inzynieria_projektowanie_technologia/",
       "https://www.partner.egospodarka.pl/rss/praca/konsulting/",
-      "https://www.partner.egospodarka.pl/rss/praca/kujawskopomorskie/",
       "https://www.partner.egospodarka.pl/rss/praca/lubelskie/",
       "https://www.partner.egospodarka.pl/rss/praca/lubuskie/",
       "https://www.partner.egospodarka.pl/rss/praca/malopolskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/marketing_reklama_pr/",
-      "https://www.partner.egospodarka.pl/rss/praca/obsluga_klienta_call_center/",
-      "https://www.partner.egospodarka.pl/rss/praca/ochrona_osob_i_mienia/",
-      "https://www.partner.egospodarka.pl/rss/praca/organizacje_pozarzadowe_wolontariat/",
       "https://www.partner.egospodarka.pl/rss/praca/podkarpackie/",
-      "https://www.partner.egospodarka.pl/rss/praca/podlaskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/pomorskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/slaskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/warminskomazurskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/wielkopolskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/zachodniopomorskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/zagranica/",
-      "https://www.partner.egospodarka.pl/rss/praca/zdrowie_medycyna_farmacja/",
-      "https://www.partner.egospodarka.pl/rss/przetargi/opolskie/",
-      "https://www.partner.egospodarka.pl/rss/przetargi/swietokrzyskie/",
-      "https://www.partner.egospodarka.pl/rss/przetargi/uslugi/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/biznes/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/firma/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/gospodarka/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/internet/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/inwestycje/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/podatki_i_rachunkowosc/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/praca/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo_administracyjne/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo_dla_biznesu/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo_konsumenckie/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/programy/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/przemysl/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/raporty_i_prognozy/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/telekomunikacja/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/wiadomosci/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/wszystkie/"
+      "https://www.partner.egospodarka.pl/rss/praca/podlaskie/"
     ],
     "pb.edu.pl": [
       "https://pb.edu.pl/feed/"
     ],
     "pb.pl": [
-      "https://www.pb.pl/rss/najnowsze.xml?utm_source=RSS&utm_medium=RSS&utm_campaign=Z%20ostatniej%20chwili"
+      "https://www.pb.pl/rss/najnowsze.xml"
     ],
     "pelnasala.pl": [
       "http://pelnasala.pl/feed/"
     ],
     "perspektywy.pl": [
-      "http://perspektywy.pl/portal/index.php?format=feed&type=atom",
-      "http://perspektywy.pl/portal/index.php?format=feed&type=rss",
       "https://perspektywy.pl/portal/index.php?format=feed&type=atom",
       "https://perspektywy.pl/portal/index.php?format=feed&type=rss"
     ],
@@ -1750,27 +1217,25 @@
       "https://www.pit.pl/rss.xml"
     ],
     "pl.aleteia.org": [
-      "https://pl.aleteia.org/feed",
-      "https://pl.aleteia.org/feed/"
+      "https://pl.aleteia.org/feed"
     ],
     "planetagracza.pl": [
-      "http://planetagracza.pl/feed/",
       "https://planetagracza.pl/feed/"
     ],
     "plastech.pl": [
-      "https://www.plastech.pl/b2b/rss",
-      "https://www.plastech.pl/news/rss"
+      "https://www.plastech.pl/news/rss",
+      "https://www.plastech.pl/b2b/rss"
     ],
     "plejada.pl": [
       "https://plejada.pl/.feed"
     ],
     "podlasie24.pl": [
-      "https://podlasie24.pl//atom/diecezja-siedlecka.xml",
       "https://podlasie24.pl/atom/aktualnosci.xml",
       "https://podlasie24.pl/atom/kultura.xml",
-      "https://podlasie24.pl/atom/sport.xml",
       "https://podlasie24.pl/atom/z-regionu.xml",
-      "https://podlasie24.pl/atom/z-zycia-kosciola.xml"
+      "https://podlasie24.pl//atom/diecezja-siedlecka.xml",
+      "https://podlasie24.pl/atom/z-zycia-kosciola.xml",
+      "https://podlasie24.pl/atom/sport.xml"
     ],
     "podroze.dziennik.pl": [
       "https://podroze.dziennik.pl/.feed"
@@ -1782,56 +1247,38 @@
       "https://pogoda.wprost.pl/rss"
     ],
     "pol.belta.by": [
-      "https://pol.belta.by/rss",
-      "https://pol.belta.by/rss/"
+      "https://pol.belta.by/rss"
     ],
     "polsa.gov.pl": [
       "https://polsa.gov.pl/feed/"
     ],
     "polsatnews.pl": [
-      "http://www.polsatnews.pl/rss/biznes.xml",
-      "http://www.polsatnews.pl/rss/kraj.xml",
-      "http://www.polsatnews.pl/rss/kultura.xml",
-      "http://www.polsatnews.pl/rss/moto.xml",
-      "http://www.polsatnews.pl/rss/polska.xml",
-      "http://www.polsatnews.pl/rss/sport.xml",
-      "http://www.polsatnews.pl/rss/swiat.xml",
-      "http://www.polsatnews.pl/rss/technologie.xml",
-      "http://www.polsatnews.pl/rss/wszystkie.xml",
+      "https://www.polsatnews.pl/rss/technologie.xml",
       "https://www.polsatnews.pl/rss/biznes.xml",
-      "https://www.polsatnews.pl/rss/czysta-polska.xml",
       "https://www.polsatnews.pl/rss/kraj.xml",
       "https://www.polsatnews.pl/rss/kultura.xml",
       "https://www.polsatnews.pl/rss/moto.xml",
       "https://www.polsatnews.pl/rss/polska.xml",
-      "https://www.polsatnews.pl/rss/sport.xml",
       "https://www.polsatnews.pl/rss/swiat.xml",
-      "https://www.polsatnews.pl/rss/technologie.xml",
-      "https://www.polsatnews.pl/rss/wideo.xml",
       "https://www.polsatnews.pl/rss/wszystkie.xml"
     ],
     "polsatsport.pl": [
-      "https://www.polsatsport.pl/rss/koszykowka.xml",
       "https://www.polsatsport.pl/rss/moto.xml",
+      "https://www.polsatsport.pl/rss/siatkowka.xml",
+      "https://www.polsatsport.pl/rss/tenis.xml",
+      "https://www.polsatsport.pl/rss/wszystkie.xml",
+      "https://www.polsatsport.pl/rss/koszykowka.xml",
       "https://www.polsatsport.pl/rss/pekin-2022.xml",
       "https://www.polsatsport.pl/rss/pilkanozna.xml",
-      "https://www.polsatsport.pl/rss/pilkareczna.xml",
-      "https://www.polsatsport.pl/rss/siatkowka.xml",
-      "https://www.polsatsport.pl/rss/sportywalki.xml",
-      "https://www.polsatsport.pl/rss/tenis.xml",
-      "https://www.polsatsport.pl/rss/wszystkie.xml"
+      "https://www.polsatsport.pl/rss/pilkareczna.xml"
     ],
     "polska-zbrojna.pl": [
-      "http://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleFeed",
-      "http://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleInMagazineFeed",
-      "http://www.polska-zbrojna.pl/Services/Feed.svc/GetGalleryFeed",
-      "http://www.polska-zbrojna.pl/Services/Feed.svc/GetVideoFeed",
       "https://polska-zbrojna.pl/Services/Feed.svc/GetArticleFeed",
+      "https://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleFeed",
+      "https://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleInMagazineFeed",
       "https://polska-zbrojna.pl/Services/Feed.svc/GetArticleInMagazineFeed",
       "https://polska-zbrojna.pl/Services/Feed.svc/GetGalleryFeed",
       "https://polska-zbrojna.pl/Services/Feed.svc/GetVideoFeed",
-      "https://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleFeed",
-      "https://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleInMagazineFeed",
       "https://www.polska-zbrojna.pl/Services/Feed.svc/GetGalleryFeed",
       "https://www.polska-zbrojna.pl/Services/Feed.svc/GetVideoFeed"
     ],
@@ -1873,138 +1320,28 @@
       "https://www.portalmorski.pl/?format=feed&type=rss"
     ],
     "portalsamorzadowy.pl": [
+      "https://www.portalsamorzadowy.pl/rss/pis.xml",
       "https://www.portalsamorzadowy.pl/rss/dolnoslaskie.xml",
       "https://www.portalsamorzadowy.pl/rss/edukacja.xml",
       "https://www.portalsamorzadowy.pl/rss/fundusze.xml",
       "https://www.portalsamorzadowy.pl/rss/gospodarka.xml",
       "https://www.portalsamorzadowy.pl/rss/inwestycje.xml",
       "https://www.portalsamorzadowy.pl/rss/komunikacja.xml",
-      "https://www.portalsamorzadowy.pl/rss/kujawsko_pomorskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/lodzkie.xml",
-      "https://www.portalsamorzadowy.pl/rss/lubelskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/lubuskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/malopolskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/mazowieckie.xml",
-      "https://www.portalsamorzadowy.pl/rss/opolskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/pis.xml",
-      "https://www.portalsamorzadowy.pl/rss/podkarpackie.xml",
-      "https://www.portalsamorzadowy.pl/rss/podlaskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/pomorskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/praca.xml",
-      "https://www.portalsamorzadowy.pl/rss/prawo.xml",
-      "https://www.portalsamorzadowy.pl/rss/rozmowy.xml",
-      "https://www.portalsamorzadowy.pl/rss/samorzady.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_1038.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_20254.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_20604.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_20664.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_20988.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_22481.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_22543.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_24276.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_261.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_392.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_7568.xml",
-      "https://www.portalsamorzadowy.pl/rss/slaskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/spoleczenstwo.xml",
-      "https://www.portalsamorzadowy.pl/rss/srodowisko.xml",
-      "https://www.portalsamorzadowy.pl/rss/swietokrzyskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/warminsko_mazurskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/wielkopolskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/wydarzenia.xml",
-      "https://www.portalsamorzadowy.pl/rss/zachodniopomorskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/zdrowie.xml"
+      "https://www.portalsamorzadowy.pl/rss/kujawsko_pomorskie.xml"
     ],
     "portalspozywczy.pl": [
-      "https://www.portalspozywczy.pl/rss/alkohole.xml",
-      "https://www.portalspozywczy.pl/rss/finanse.xml",
-      "https://www.portalspozywczy.pl/rss/handel.xml",
+      "https://www.portalspozywczy.pl/rss/technologie.xml",
       "https://www.portalspozywczy.pl/rss/kawa.xml",
-      "https://www.portalspozywczy.pl/rss/logistyka.xml",
       "https://www.portalspozywczy.pl/rss/mieso.xml",
       "https://www.portalspozywczy.pl/rss/mleko.xml",
-      "https://www.portalspozywczy.pl/rss/napoje.xml",
-      "https://www.portalspozywczy.pl/rss/owoce-warzywa.xml",
-      "https://www.portalspozywczy.pl/rss/papierosy.xml",
       "https://www.portalspozywczy.pl/rss/piwo.xml",
-      "https://www.portalspozywczy.pl/rss/portalspozywczy.xml",
       "https://www.portalspozywczy.pl/rss/praca.xml",
       "https://www.portalspozywczy.pl/rss/ryby.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_10173.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_11003.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_12871.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_13835.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_139.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_1485.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_17267.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_19287.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_196.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_198.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_206.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_2130.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_218.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_2195.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_2243.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_225.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_24772.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_2594.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_26945.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_289.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_30384.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_30975.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_31001.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_3133.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_331.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_34309.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_36427.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_3768.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_407.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_41231.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_4182.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_42081.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_42902.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_43811.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_44298.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_449.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_468.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_481.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_50124.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_50636.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_51380.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_5437.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_54817.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_55339.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_5548.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_55628.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_55831.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_56356.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_56543.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_57979.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_5962.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_60115.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_60124.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_62061.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_62477.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_62497.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_62608.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_65214.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_65297.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_65429.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_66150.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_68167.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_7820.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_8770.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_8992.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_9038.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_9974.xml",
-      "https://www.portalspozywczy.pl/rss/slodycze-przekaski.xml",
-      "https://www.portalspozywczy.pl/rss/technologie.xml",
-      "https://www.portalspozywczy.pl/rss/zboza-oleiste.xml"
+      "https://www.portalspozywczy.pl/rss/alkohole.xml"
     ],
     "powrotroberta.pl": [
-      "http://powrotroberta.pl/feed",
-      "https://powrotroberta.pl/category/ogladaj/vlog-podcast/feed",
       "https://powrotroberta.pl/feed",
+      "https://powrotroberta.pl/category/ogladaj/vlog-podcast/feed",
       "https://powrotroberta.pl/ogladaj/vlog-podcast/feed"
     ],
     "pozatorun.pl": [
@@ -2020,16 +1357,14 @@
       "https://prnews.pl/feed"
     ],
     "probasket.pl": [
-      "https://probasket.pl/byl-tylko-jeden-dream-team-nowy-podcast-nie-tylko-o-nba/feed/",
-      "https://probasket.pl/category/nba/feed/",
       "https://probasket.pl/feed/",
+      "https://probasket.pl/category/nba/feed/",
+      "https://probasket.pl/byl-tylko-jeden-dream-team-nowy-podcast-nie-tylko-o-nba/feed/",
       "https://probasket.pl/wraca-podcast-probasket-na-zywo-na-youtube-to-moze-byc-podcast-roku/feed/"
     ],
     "propertydesign.pl": [
       "https://www.propertydesign.pl/rss/architektura_biura.xml",
-      "https://www.propertydesign.pl/rss/architektura_centra_handlowe.xml",
       "https://www.propertydesign.pl/rss/architektura_hotele.xml",
-      "https://www.propertydesign.pl/rss/architektura_przestrzen_publiczna.xml",
       "https://www.propertydesign.pl/rss/dossier.xml",
       "https://www.propertydesign.pl/rss/dzial_architektura.xml",
       "https://www.propertydesign.pl/rss/informacje.xml",
@@ -2038,80 +1373,27 @@
       "https://www.propertydesign.pl/rss/w_obiektywie.xml"
     ],
     "propertynews.pl": [
+      "https://www.propertynews.pl/rss/technologie.xml",
       "https://www.propertynews.pl/rss/biura.xml",
-      "https://www.propertynews.pl/rss/centra-handlowe.xml",
       "https://www.propertynews.pl/rss/finanse.xml",
       "https://www.propertynews.pl/rss/galerie.xml",
       "https://www.propertynews.pl/rss/hotele.xml",
-      "https://www.propertynews.pl/rss/inwestycje.xml",
       "https://www.propertynews.pl/rss/magazyny.xml",
-      "https://www.propertynews.pl/rss/najwazniejsze-informacje.xml",
       "https://www.propertynews.pl/rss/opinie.xml",
-      "https://www.propertynews.pl/rss/prawo.xml",
-      "https://www.propertynews.pl/rss/raporty.xml",
-      "https://www.propertynews.pl/rss/sylwetki.xml",
-      "https://www.propertynews.pl/rss/technologie.xml",
-      "https://www.propertynews.pl/rss/tereny-inwestycyjne.xml",
-      "https://www.propertynews.pl/rss/wykonawstwo-i-uslugi.xml"
+      "https://www.propertynews.pl/rss/prawo.xml"
     ],
     "przeglad.olkuski.pl": [
       "https://przeglad.olkuski.pl/feed/"
     ],
     "przegladpiaseczynski.pl": [
       "https://www.przegladpiaseczynski.pl/rss/articles/pl",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/10/konstancin-jeziorna",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/10/konstancin-jeziorna-wiadomosci-z-ostatniej-chwili",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/11/lesznowola",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/11/lesznowola-wiadomosci-z-ostatniej-chwili",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/12/piaseczno",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/13/prazmow",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/13/prazmow-wiadomosci-z-ostatniej-chwili",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/14/tarczyn",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/14/tarczyn-wiadomosci-z-ostatniej-chwili",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/172/dom-i-ogrod",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/24/historia",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/32/kultura-i-rozrywka",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/48/spoleczenstwo",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/55/sport",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/64/zdrowie",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/88/kronika-policyjna",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/88/kronika-policyjna-piaseczno-na-sygnale",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/89/edukacja",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/9/gora-kalwaria",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/9/gora-kalwaria-wiadomosci-z-ostatniej-chwili",
       "https://www.przegladpiaseczynski.pl/rss/classifieds/pl",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/118/nieruchomosci-wynajem",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/119/nieruchomosci-kupno",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/120/nieruchomosci-sprzedaz",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/122/dam-prace",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/124/szukam-pracy",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/126/auto-moto-kupie",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/127/auto-moto-sprzedam",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/128/uslugi",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/129/nauka",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/130/kupie",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/131/sprzedam",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/132/zdrowie",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/133/rozne",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/134/finanse",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/135/matrymonialne",
       "https://www.przegladpiaseczynski.pl/rss/companies/pl",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/136/budownictwo-dom-i-ogrod",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/138/gastronomia-i-catering",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/142/komputery-i-internet",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/143/zdrowie",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/145/motoryzacja",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/148/edukacja-przedszkola-szkoly-zajecia-dodatkowe",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/149/hotelarstwo-noclegi-sale-przyjecia",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/150/sport-rekreacja",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/152/media-lokalne",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/170/galerie-handlowe",
       "https://www.przegladpiaseczynski.pl/rss/events/pl",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/155/sport",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/156/plenerowe",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/157/dla-dzieci",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/158/koncerty",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/163/spotkanie"
+      "https://www.przegladpiaseczynski.pl/rss/articles/pl/10/konstancin-jeziorna",
+      "https://www.przegladpiaseczynski.pl/rss/articles/pl/11/lesznowola",
+      "https://www.przegladpiaseczynski.pl/rss/articles/pl/12/piaseczno",
+      "https://www.przegladpiaseczynski.pl/rss/articles/pl/13/prazmow"
     ],
     "przegladsportowy.onet.pl": [
       "https://przegladsportowy.onet.pl/.feed"
@@ -2120,24 +1402,11 @@
       "https://www.pulshr.pl/rss/bpo.xml",
       "https://www.pulshr.pl/rss/csr.xml",
       "https://www.pulshr.pl/rss/edukacja.xml",
-      "https://www.pulshr.pl/rss/employer-branding.xml",
       "https://www.pulshr.pl/rss/fmcg.xml",
-      "https://www.pulshr.pl/rss/kadry-w-administracji.xml",
       "https://www.pulshr.pl/rss/po-godzinach.xml",
       "https://www.pulshr.pl/rss/pr-wewnetrzny.xml",
-      "https://www.pulshr.pl/rss/praca-tymczasowa.xml",
       "https://www.pulshr.pl/rss/prawo-pracy.xml",
-      "https://www.pulshr.pl/rss/przemysl.xml",
-      "https://www.pulshr.pl/rss/pulshr.xml",
-      "https://www.pulshr.pl/rss/rekrutacja.xml",
-      "https://www.pulshr.pl/rss/restrukturyzacja.xml",
-      "https://www.pulshr.pl/rss/rynek-zdrowia.xml",
-      "https://www.pulshr.pl/rss/start-upy.xml",
-      "https://www.pulshr.pl/rss/wynagrodzenia.xml",
-      "https://www.pulshr.pl/rss/wywiady.xml",
-      "https://www.pulshr.pl/rss/zarzadzanie.xml",
-      "https://www.pulshr.pl/rss/zmiany-kadrowe.xml",
-      "https://www.pulshr.pl/rss/zwiazki-zawodowe.xml"
+      "https://www.pulshr.pl/rss/przemysl.xml"
     ],
     "purepc.pl": [
       "https://www.purepc.pl/rss_all.xml",
@@ -2152,7 +1421,6 @@
       "https://radio.lublin.pl/kategoria/wiadomosci/feed/"
     ],
     "radiobielsko.pl": [
-      "http://www.radiobielsko.pl/rss/wiadomosci",
       "https://www.radiobielsko.pl/rss/wiadomosci"
     ],
     "radiogdansk.pl": [
@@ -2175,16 +1443,15 @@
       "https://radiorsc.pl/feed/"
     ],
     "radioszczecin.pl": [
-      "http://radioszczecin.pl/rss.php",
       "https://radioszczecin.pl/rss.php"
     ],
     "radiozw.com.pl": [
       "https://www.radiozw.com.pl/feed/"
     ],
     "rafal.blog.deon.pl": [
-      "https://rafal.blog.deon.pl/2020/10/11/znaczy-sie-pan-nie-wiedzial-ale-pan-powiedzial-znaczy-sie-ja-tego-nie-rozumiem/feed/",
+      "https://rafal.blog.deon.pl/feed/",
       "https://rafal.blog.deon.pl/2020/11/20/duszpasterska-strategia-czy-duszpasterska-pomylka/feed/",
-      "https://rafal.blog.deon.pl/feed/"
+      "https://rafal.blog.deon.pl/2020/10/11/znaczy-sie-pan-nie-wiedzial-ale-pan-powiedzial-znaczy-sie-ja-tego-nie-rozumiem/feed/"
     ],
     "rajdpolski.pl": [
       "https://rajdpolski.pl/feed/"
@@ -2193,11 +1460,10 @@
       "https://www.resinet.pl/rss/"
     ],
     "retailnet.pl": [
-      "https://retailnet.pl/category/cyfryzacja-handlu/feed/",
-      "https://retailnet.pl/feed/"
+      "https://retailnet.pl/feed/",
+      "https://retailnet.pl/category/cyfryzacja-handlu/feed/"
     ],
     "rfbl.pl": [
-      "http://rfbl.pl/feed/",
       "https://rfbl.pl/feed/"
     ],
     "rmf.fm": [
@@ -2206,40 +1472,14 @@
       "https://www.rmf.fm/r/magazyn/rss.xml"
     ],
     "rmf24.pl": [
+      "https://www.rmf24.pl/feed",
       "https://www.rmf24.pl/ekonomia/feed",
       "https://www.rmf24.pl/fakty/feed",
-      "https://www.rmf24.pl/fakty/podsumowanie-dnia/feed",
       "https://www.rmf24.pl/fakty/polityka/feed",
       "https://www.rmf24.pl/fakty/polska/feed",
       "https://www.rmf24.pl/fakty/swiat/feed",
-      "https://www.rmf24.pl/feed",
       "https://www.rmf24.pl/filmy/feed",
-      "https://www.rmf24.pl/goraca-linia/wasze-fakty/feed",
-      "https://www.rmf24.pl/kultura/feed",
-      "https://www.rmf24.pl/nauka/feed",
-      "https://www.rmf24.pl/regiony/feed",
-      "https://www.rmf24.pl/regiony/krakow/feed",
-      "https://www.rmf24.pl/regiony/lodz/feed",
-      "https://www.rmf24.pl/regiony/lublin/feed",
-      "https://www.rmf24.pl/regiony/olsztyn/feed",
-      "https://www.rmf24.pl/regiony/poznan/feed",
-      "https://www.rmf24.pl/regiony/rzeszow/feed",
-      "https://www.rmf24.pl/regiony/slaskie/feed",
-      "https://www.rmf24.pl/regiony/szczecin/feed",
-      "https://www.rmf24.pl/regiony/trojmiasto/feed",
-      "https://www.rmf24.pl/regiony/warszawa/feed",
-      "https://www.rmf24.pl/regiony/wroclaw/feed",
-      "https://www.rmf24.pl/regiony/zakopane/feed",
-      "https://www.rmf24.pl/rozrywka/ciekawostki/feed",
-      "https://www.rmf24.pl/sport/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/komentarze/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/popoludniowa-rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/poranna-rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa-o-7/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa-poludnie/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/wywiady/feed"
+      "https://www.rmf24.pl/kultura/feed"
     ],
     "rockmetal.pl": [
       "https://www.rockmetal.pl/rss/rockmetal_news.rss"
@@ -2256,22 +1496,22 @@
     ],
     "rozrywka.wprost.pl": [
       "https://rozrywka.wprost.pl/rss",
-      "https://rozrywka.wprost.pl/rss/gwiazdy",
       "https://rozrywka.wprost.pl/rss/news",
+      "https://rozrywka.wprost.pl/rss/gwiazdy",
       "https://rozrywka.wprost.pl/rss/quizy",
       "https://rozrywka.wprost.pl/rss/seriale",
       "https://rozrywka.wprost.pl/rss/telewizja",
       "https://rozrywka.wprost.pl/rss/zwiastuny"
     ],
     "rp.pl": [
-      "https://www.rp.pl/rss/1-wydarzenia",
       "https://www.rp.pl/rss/1019",
       "https://www.rp.pl/rss/1056",
       "https://www.rp.pl/rss/11-kraj",
+      "https://www.rp.pl/rss_main",
+      "https://www.rp.pl/rss/1-wydarzenia",
       "https://www.rp.pl/rss/451-ekonomia",
       "https://www.rp.pl/rss/671-prawo",
-      "https://www.rp.pl/rss_main",
-      "https://www.rp.pl/rss_main?unknown-old-rss"
+      "https://www.rp.pl/rss_main?unknown-old-rss="
     ],
     "rss.forsal.pl": [
       "http://rss.forsal.pl/Forsal"
@@ -2289,41 +1529,14 @@
       "http://rss.gazetaprawna.pl/GazetaPrawna-Prawo"
     ],
     "rss.scigacz.pl": [
-      "https://rss.scigacz.pl/1_4_mili_i_inne_wyscigi.xml",
+      "https://rss.scigacz.pl/rss.xml",
       "https://rss.scigacz.pl/2liga.xml",
       "https://rss.scigacz.pl/ekstraklasa.xml",
       "https://rss.scigacz.pl/enduro.xml",
       "https://rss.scigacz.pl/filmy.xml",
       "https://rss.scigacz.pl/fmx.xml",
       "https://rss.scigacz.pl/freestyle.xml",
-      "https://rss.scigacz.pl/liga_angielska.xml",
-      "https://rss.scigacz.pl/liga_rosyjska.xml",
-      "https://rss.scigacz.pl/liga_szwedzka.xml",
-      "https://rss.scigacz.pl/mistrostwa_europy.xml",
-      "https://rss.scigacz.pl/motocross.xml",
-      "https://rss.scigacz.pl/motocykle.xml",
-      "https://rss.scigacz.pl/motogp.xml",
-      "https://rss.scigacz.pl/offroad.xml",
-      "https://rss.scigacz.pl/quady.xml",
-      "https://rss.scigacz.pl/quady_cross_country.xml",
-      "https://rss.scigacz.pl/quady_motocross.xml",
-      "https://rss.scigacz.pl/quady_przeprawy.xml",
-      "https://rss.scigacz.pl/quady_supermoto.xml",
-      "https://rss.scigacz.pl/quady_wiadomosci.xml",
-      "https://rss.scigacz.pl/rss.xml",
-      "https://rss.scigacz.pl/skutery.xml",
-      "https://rss.scigacz.pl/sport.xml",
-      "https://rss.scigacz.pl/stunt.xml",
-      "https://rss.scigacz.pl/supermoto.xml",
-      "https://rss.scigacz.pl/trial.xml",
-      "https://rss.scigacz.pl/wiadomosci.xml",
-      "https://rss.scigacz.pl/wmmp.xml",
-      "https://rss.scigacz.pl/wsbk.xml",
-      "https://rss.scigacz.pl/wyscigi.xml",
-      "https://rss.scigacz.pl/zdjecia.xml",
-      "https://rss.scigacz.pl/zdjecia_galerie.xml",
-      "https://rss.scigacz.pl/zdjecia_uzytkownicy.xml",
-      "https://rss.scigacz.pl/zuzel.xml"
+      "https://rss.scigacz.pl/liga_angielska.xml"
     ],
     "ruttka.blog.deon.pl": [
       "https://ruttka.blog.deon.pl/feed/"
@@ -2334,22 +1547,12 @@
     "rynekzdrowia.pl": [
       "https://www.rynekzdrowia.pl/Kanal/all.html",
       "https://www.rynekzdrowia.pl/Kanal/all.xml",
+      "https://www.rynekzdrowia.pl/Kanal/nauka.xml",
+      "https://www.rynekzdrowia.pl/Kanal/prawo.xml",
+      "https://www.rynekzdrowia.pl/Kanal/uslugi.xml",
       "https://www.rynekzdrowia.pl/Kanal/aparatura.xml",
       "https://www.rynekzdrowia.pl/Kanal/badania.xml",
-      "https://www.rynekzdrowia.pl/Kanal/diabetologia.xml",
-      "https://www.rynekzdrowia.pl/Kanal/farmacja.xml",
-      "https://www.rynekzdrowia.pl/Kanal/finanse.xml",
-      "https://www.rynekzdrowia.pl/Kanal/godziny.xml",
-      "https://www.rynekzdrowia.pl/Kanal/informatyka.html",
-      "https://www.rynekzdrowia.pl/Kanal/informatyka.xml",
-      "https://www.rynekzdrowia.pl/Kanal/inwestycje.xml",
-      "https://www.rynekzdrowia.pl/Kanal/nauka.xml",
-      "https://www.rynekzdrowia.pl/Kanal/polityka_zdrowotna.xml",
-      "https://www.rynekzdrowia.pl/Kanal/polska_i_swiat.xml",
-      "https://www.rynekzdrowia.pl/Kanal/prawo.xml",
-      "https://www.rynekzdrowia.pl/Kanal/ubezpieczenia.xml",
-      "https://www.rynekzdrowia.pl/Kanal/uslugi.xml",
-      "https://www.rynekzdrowia.pl/Kanal/wywiady.xml"
+      "https://www.rynekzdrowia.pl/Kanal/diabetologia.xml"
     ],
     "samorzad.infor.pl": [
       "https://samorzad.infor.pl/.feed"
@@ -2358,124 +1561,22 @@
       "http://satinfo24.pl/feed/"
     ],
     "satkurier.pl": [
-      "http://feeds.feedburner.com/satkurier/blog",
-      "http://feeds.feedburner.com/satkurier/media",
-      "http://feeds.feedburner.com/satkurier/polskieplatformy",
-      "http://feeds.feedburner.com/satkurier/sport",
-      "http://feeds.feedburner.com/satkurier/topnews",
-      "http://feeds.feedburner.com/satkurierpl",
+      "https://feeds.feedburner.com/satkurier/topnews",
       "https://feeds.feedburner.com/satkurier/blog",
       "https://feeds.feedburner.com/satkurier/media",
+      "https://feeds.feedburner.com/satkurierpl",
       "https://feeds.feedburner.com/satkurier/polskieplatformy",
-      "https://feeds.feedburner.com/satkurier/sport",
-      "https://feeds.feedburner.com/satkurier/topnews",
-      "https://feeds.feedburner.com/satkurierpl"
-    ],
-    "scienceinpoland.pap.pl": [
-      "https://scienceinpoland.pl/akademicki/rss.xml",
-      "https://scienceinpoland.pl/all/rss.xml",
-      "https://scienceinpoland.pl/blog/rss.xml",
-      "https://scienceinpoland.pl/czlowiek/rss.xml",
-      "https://scienceinpoland.pl/en/akademicki/rss.xml",
-      "https://scienceinpoland.pl/en/all/rss.xml",
-      "https://scienceinpoland.pl/en/blog/rss.xml",
-      "https://scienceinpoland.pl/en/czlowiek/rss.xml",
-      "https://scienceinpoland.pl/en/fotogalerie/rss.xml",
-      "https://scienceinpoland.pl/en/granty/rss.xml",
-      "https://scienceinpoland.pl/en/historia/rss.xml",
-      "https://scienceinpoland.pl/en/innowacje/rss.xml",
-      "https://scienceinpoland.pl/en/konkursy/rss.xml",
-      "https://scienceinpoland.pl/en/kosmos/rss.xml",
-      "https://scienceinpoland.pl/en/ludzie/rss.xml",
-      "https://scienceinpoland.pl/en/materia/rss.xml",
-      "https://scienceinpoland.pl/en/naukowy/rss.xml",
-      "https://scienceinpoland.pl/en/popularyzacja/rss.xml",
-      "https://scienceinpoland.pl/en/popularyzator_nauki/rss.xml",
-      "https://scienceinpoland.pl/en/prawo/rss.xml",
-      "https://scienceinpoland.pl/en/student/rss.xml",
-      "https://scienceinpoland.pl/en/swiat/rss.xml",
-      "https://scienceinpoland.pl/en/technologia/rss.xml",
-      "https://scienceinpoland.pl/en/uczelnie/rss.xml",
-      "https://scienceinpoland.pl/en/wideo/rss.xml",
-      "https://scienceinpoland.pl/en/wydarzenia/rss.xml",
-      "https://scienceinpoland.pl/en/zdrowie/rss.xml",
-      "https://scienceinpoland.pl/en/ziemia/rss.xml",
-      "https://scienceinpoland.pl/en/zycie/rss.xml",
-      "https://scienceinpoland.pl/fotogalerie/rss.xml",
-      "https://scienceinpoland.pl/granty/rss.xml",
-      "https://scienceinpoland.pl/historia/rss.xml",
-      "https://scienceinpoland.pl/innowacje/rss.xml",
-      "https://scienceinpoland.pl/konkursy/rss.xml",
-      "https://scienceinpoland.pl/kosmos/rss.xml",
-      "https://scienceinpoland.pl/ksiazka/rss.xml",
-      "https://scienceinpoland.pl/ludzie/rss.xml",
-      "https://scienceinpoland.pl/materia/rss.xml",
-      "https://scienceinpoland.pl/naukowy/rss.xml",
-      "https://scienceinpoland.pl/popularyzacja/rss.xml",
-      "https://scienceinpoland.pl/popularyzator_nauki/rss.xml",
-      "https://scienceinpoland.pl/prawo/rss.xml",
-      "https://scienceinpoland.pl/student/rss.xml",
-      "https://scienceinpoland.pl/swiat/rss.xml",
-      "https://scienceinpoland.pl/technologia/rss.xml",
-      "https://scienceinpoland.pl/uczelnie/rss.xml",
-      "https://scienceinpoland.pl/wideo/rss.xml",
-      "https://scienceinpoland.pl/wydarzenia/rss.xml",
-      "https://scienceinpoland.pl/zdrowie/rss.xml",
-      "https://scienceinpoland.pl/ziemia/rss.xml",
-      "https://scienceinpoland.pl/zycie/rss.xml"
+      "https://feeds.feedburner.com/satkurier/sport"
     ],
     "scienceinpoland.pl": [
-      "https://scienceinpoland.pl/akademicki/rss.xml",
       "https://scienceinpoland.pl/all/rss.xml",
+      "https://scienceinpoland.pl/en/all/rss.xml",
+      "https://scienceinpoland.pl/en/technologia/rss.xml",
+      "https://scienceinpoland.pl/technologia/rss.xml",
       "https://scienceinpoland.pl/blog/rss.xml",
       "https://scienceinpoland.pl/czlowiek/rss.xml",
-      "https://scienceinpoland.pl/en/akademicki/rss.xml",
-      "https://scienceinpoland.pl/en/all/rss.xml",
       "https://scienceinpoland.pl/en/blog/rss.xml",
-      "https://scienceinpoland.pl/en/czlowiek/rss.xml",
-      "https://scienceinpoland.pl/en/fotogalerie/rss.xml",
-      "https://scienceinpoland.pl/en/granty/rss.xml",
-      "https://scienceinpoland.pl/en/historia/rss.xml",
-      "https://scienceinpoland.pl/en/innowacje/rss.xml",
-      "https://scienceinpoland.pl/en/konkursy/rss.xml",
-      "https://scienceinpoland.pl/en/kosmos/rss.xml",
-      "https://scienceinpoland.pl/en/ludzie/rss.xml",
-      "https://scienceinpoland.pl/en/materia/rss.xml",
-      "https://scienceinpoland.pl/en/naukowy/rss.xml",
-      "https://scienceinpoland.pl/en/popularyzacja/rss.xml",
-      "https://scienceinpoland.pl/en/popularyzator_nauki/rss.xml",
-      "https://scienceinpoland.pl/en/prawo/rss.xml",
-      "https://scienceinpoland.pl/en/student/rss.xml",
-      "https://scienceinpoland.pl/en/swiat/rss.xml",
-      "https://scienceinpoland.pl/en/technologia/rss.xml",
-      "https://scienceinpoland.pl/en/uczelnie/rss.xml",
-      "https://scienceinpoland.pl/en/wideo/rss.xml",
-      "https://scienceinpoland.pl/en/wydarzenia/rss.xml",
-      "https://scienceinpoland.pl/en/zdrowie/rss.xml",
-      "https://scienceinpoland.pl/en/ziemia/rss.xml",
-      "https://scienceinpoland.pl/en/zycie/rss.xml",
-      "https://scienceinpoland.pl/fotogalerie/rss.xml",
-      "https://scienceinpoland.pl/granty/rss.xml",
-      "https://scienceinpoland.pl/historia/rss.xml",
-      "https://scienceinpoland.pl/innowacje/rss.xml",
-      "https://scienceinpoland.pl/konkursy/rss.xml",
-      "https://scienceinpoland.pl/kosmos/rss.xml",
-      "https://scienceinpoland.pl/ksiazka/rss.xml",
-      "https://scienceinpoland.pl/ludzie/rss.xml",
-      "https://scienceinpoland.pl/materia/rss.xml",
-      "https://scienceinpoland.pl/naukowy/rss.xml",
-      "https://scienceinpoland.pl/popularyzacja/rss.xml",
-      "https://scienceinpoland.pl/popularyzator_nauki/rss.xml",
-      "https://scienceinpoland.pl/prawo/rss.xml",
-      "https://scienceinpoland.pl/student/rss.xml",
-      "https://scienceinpoland.pl/swiat/rss.xml",
-      "https://scienceinpoland.pl/technologia/rss.xml",
-      "https://scienceinpoland.pl/uczelnie/rss.xml",
-      "https://scienceinpoland.pl/wideo/rss.xml",
-      "https://scienceinpoland.pl/wydarzenia/rss.xml",
-      "https://scienceinpoland.pl/zdrowie/rss.xml",
-      "https://scienceinpoland.pl/ziemia/rss.xml",
-      "https://scienceinpoland.pl/zycie/rss.xml"
+      "https://scienceinpoland.pl/en/granty/rss.xml"
     ],
     "sejm.gov.pl": [
       "https://www.sejm.gov.pl/rss.nsf/feed.xsp?symbol=NEWS"
@@ -2487,12 +1588,12 @@
       "https://service.histmag.org/rss"
     ],
     "siedlce.podlasie24.pl": [
-      "https://podlasie24.pl//atom/diecezja-siedlecka.xml",
       "https://podlasie24.pl/atom/aktualnosci.xml",
       "https://podlasie24.pl/atom/kultura.xml",
-      "https://podlasie24.pl/atom/sport.xml",
       "https://podlasie24.pl/atom/z-regionu.xml",
-      "https://podlasie24.pl/atom/z-zycia-kosciola.xml"
+      "https://podlasie24.pl//atom/diecezja-siedlecka.xml",
+      "https://podlasie24.pl/atom/z-zycia-kosciola.xml",
+      "https://podlasie24.pl/atom/sport.xml"
     ],
     "slawno.naszemiasto.pl": [
       "https://slawno.naszemiasto.pl/rss/artykuly/1026.xml",
@@ -2502,110 +1603,58 @@
       "https://slawno.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://slawno.naszemiasto.pl/rss/artykuly/1253.xml",
       "https://slawno.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://slawno.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://slawno.naszemiasto.pl/rss/artykuly/1363.xml"
     ],
     "smoglab.pl": [
-      "https://smoglab.pl/czy-recykling-plastiku-ma-sens-rzadza-nim-prawa-rynku-nie-kazdy-plastik-oplaca-sie-przetworzyc-podcast/feed/",
       "https://smoglab.pl/feed/",
       "https://smoglab.pl/miasta-po-pandemii-smog-korki-puste-tramwaje-podcast/feed/",
-      "https://smoglab.pl/smog-to-nie-tylko-kopciuchy-przyczyna-tez-pyly-z-budow-a-nawet-smazenie-podcast/feed/"
+      "https://smoglab.pl/smog-to-nie-tylko-kopciuchy-przyczyna-tez-pyly-z-budow-a-nawet-smazenie-podcast/feed/",
+      "https://smoglab.pl/czy-recykling-plastiku-ma-sens-rzadza-nim-prawa-rynku-nie-kazdy-plastik-oplaca-sie-przetworzyc-podcast/feed/"
     ],
     "sokolka-powiat.pl": [
+      "https://sokolka-powiat.pl/feed/",
       "https://sokolka-powiat.pl/blog/author/mprzygodzka/feed/",
       "https://sokolka-powiat.pl/blog/category/aktualnosci/feed/",
       "https://sokolka-powiat.pl/blog/category/komunikaty/feed/",
       "https://sokolka-powiat.pl/blog/category/sesje/feed/",
-      "https://sokolka-powiat.pl/blog/category/sport/feed/",
       "https://sokolka-powiat.pl/blog/tag/chilmony/feed/",
       "https://sokolka-powiat.pl/blog/tag/cud-eucharystyczny/feed/",
-      "https://sokolka-powiat.pl/blog/tag/dubasno/feed/",
-      "https://sokolka-powiat.pl/blog/tag/lesnictwo-bogusze/feed/",
-      "https://sokolka-powiat.pl/blog/tag/nadlesnictwo-czarna-bialostocka/feed/",
-      "https://sokolka-powiat.pl/blog/tag/nowy-dwor/feed/",
-      "https://sokolka-powiat.pl/blog/tag/pcpr-sokolka/feed/",
-      "https://sokolka-powiat.pl/blog/tag/pcpr/feed/",
-      "https://sokolka-powiat.pl/blog/tag/podkantorowka/feed/",
-      "https://sokolka-powiat.pl/blog/tag/powiat-sokolski/feed/",
-      "https://sokolka-powiat.pl/blog/tag/praca/feed/",
-      "https://sokolka-powiat.pl/blog/tag/pup-sokolka/feed/",
-      "https://sokolka-powiat.pl/blog/tag/recko/feed/",
-      "https://sokolka-powiat.pl/blog/tag/relikwie/feed/",
-      "https://sokolka-powiat.pl/blog/tag/sokolka/feed/",
-      "https://sokolka-powiat.pl/blog/tag/sosw-w-sokolkce/feed/",
-      "https://sokolka-powiat.pl/blog/tag/staze/feed/",
-      "https://sokolka-powiat.pl/blog/tag/sw-antoniego/feed/",
-      "https://sokolka-powiat.pl/blog/tag/turystyka-las/feed/",
-      "https://sokolka-powiat.pl/feed/"
+      "https://sokolka-powiat.pl/blog/tag/dubasno/feed/"
     ],
     "sosnowiec.pl": [
       "https://www.sosnowiec.pl/feed/"
     ],
     "spidersweb.pl": [
-      "https://autoblog.spidersweb.pl/api/feed/feed-gn",
-      "https://bizblog.spidersweb.pl/api/feed/feed-gn",
-      "https://rozrywka.spidersweb.pl/api/feed/feed-gn",
-      "https://spidersweb.pl/api/plus/feed/feed-gn",
-      "https://spidersweb.pl/api/post/feed/feed-gn",
       "https://spidersweb.pl/autoblog/feed/",
       "https://spidersweb.pl/bizblog/feed/",
-      "https://spidersweb.pl/bizblog/tag/atom-technologia-usa/feed/",
+      "https://www.spidersweb.pl/rozrywka/feed/",
       "https://spidersweb.pl/bizblog/tag/atom-z-usa/feed/",
       "https://spidersweb.pl/bizblog/tag/energia-jadrowa/feed/",
       "https://spidersweb.pl/bizblog/tag/polski-atom/feed/",
-      "https://www.spidersweb.pl/rozrywka/feed/"
+      "https://spidersweb.pl/bizblog/tag/atom-technologia-usa/feed/",
+      "https://spidersweb.pl/api/plus/feed/feed-gn"
     ],
     "sport.dziennik.pl": [
+      "https://technologia.dziennik.pl/.feed",
+      "https://www.dziennik.pl/.feed",
       "https://auto.dziennik.pl/.feed",
       "https://edukacja.dziennik.pl/.feed",
       "https://film.dziennik.pl/.feed",
       "https://gospodarka.dziennik.pl/.feed",
       "https://gotowanie.dziennik.pl/.feed",
-      "https://hobby.dziennik.pl/.feed",
-      "https://kobieta.dziennik.pl/.feed",
-      "https://kultura.dziennik.pl/.feed",
-      "https://muzyka.dziennik.pl/.feed",
-      "https://nieruchomosci.dziennik.pl/.feed",
-      "https://podroze.dziennik.pl/.feed",
-      "https://rozrywka.dziennik.pl/.feed",
-      "https://sport.dziennik.pl/.feed",
-      "https://technologia.dziennik.pl/.feed",
-      "https://wiadomosci.dziennik.pl/.feed",
-      "https://www.dziennik.pl/.feed",
-      "https://zdrowie.dziennik.pl/.feed"
+      "https://hobby.dziennik.pl/.feed"
     ],
     "sport.interia.pl": [
-      "http://sport.interia.pl/feed",
       "https://sport.interia.pl/feed"
     ],
     "sport.pl": [
       "https://www.sport.pl/pub/rss/koszykowka.htm",
       "https://www.sport.pl/pub/rss/koszykowka.xml",
       "https://www.sport.pl/pub/rss/sport.xml",
-      "https://www.sport.pl/pub/rss/sport/pilka_nozna.htm",
-      "https://www.sport.pl/pub/rss/sport/pilka_nozna.xml",
       "https://www.sport.pl/pub/rss/sportf1.htm",
-      "https://www.sport.pl/pub/rss/sportf1.xml"
+      "https://www.sport.pl/pub/rss/sportf1.xml",
+      "https://www.sport.pl/pub/rss/sport/pilka_nozna.htm",
+      "https://www.sport.pl/pub/rss/sport/pilka_nozna.xml"
     ],
     "sport.tvp.pl": [
       "http://sport.tvp.pl/sport.tvp.pl/rss+xml.php"
@@ -2616,40 +1665,19 @@
       "https://sport.wprost.pl/rss/siatkowka"
     ],
     "sportowefakty.wp.pl": [
+      "https://sportowefakty.wp.pl/rss.xml",
       "https://sportowefakty.wp.pl/formula-1/rss.xml",
-      "https://sportowefakty.wp.pl/pilka-nozna/rss.xml",
-      "https://sportowefakty.wp.pl/rss.xml"
+      "https://sportowefakty.wp.pl/pilka-nozna/rss.xml"
     ],
     "ssw.solutions": [
-      "https://ssw.solutions/blog/taxpresso/category/kontrole-podatkowe/feed/",
-      "https://ssw.solutions/blog/taxpresso/category/postepowania-sadowe/feed/",
-      "https://ssw.solutions/blog/taxpresso/category/restrukturyzacja/feed/",
+      "https://ssw.solutions/feed/",
       "https://ssw.solutions/blog/taxpresso/tag/aport/feed/",
       "https://ssw.solutions/blog/taxpresso/tag/cesja/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/dokumentacja-tp/feed/",
       "https://ssw.solutions/blog/taxpresso/tag/doplaty/feed/",
       "https://ssw.solutions/blog/taxpresso/tag/estonski-cit/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/fuzje-i-przejecia-ma/feed/",
       "https://ssw.solutions/blog/taxpresso/tag/jpk-cit/feed/",
       "https://ssw.solutions/blog/taxpresso/tag/kredyt/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/najem/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/odliczenie-vat/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/podatek-minimalny/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/polski-lad/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/postepowanie-karne-skarbowe/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/postepowanie-podatkowe/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/przychod/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/ryczalt/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/sprzedaz-detaliczna/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/stawka-vat/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/tpr/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/ukryte-zyski/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/ulga-ip-box/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/ulgi-na-innowacje/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/umorzenie-udzialow/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/zorganizowana-czesc-przedsiebiorstwa-zcp/feed/",
-      "https://ssw.solutions/blog/taxpresso/tag/zwolnienie-z-vat/feed/",
-      "https://ssw.solutions/feed/"
+      "https://ssw.solutions/blog/taxpresso/tag/najem/feed/"
     ],
     "starnowa.tv": [
       "https://www.starnowa.tv/feed/"
@@ -2658,8 +1686,8 @@
       "https://www.stockwatch.pl/wiadomosci/comparic/feed"
     ],
     "stodola.pl": [
-      "https://www.stodola.pl/aktualnosci?action=rss",
-      "https://www.stodola.pl/koncerty?action=rss"
+      "https://www.stodola.pl/koncerty?action=rss",
+      "https://www.stodola.pl/aktualnosci?action=rss"
     ],
     "strefainwestorow.pl": [
       "https://strefainwestorow.pl/blog/2/feed",
@@ -2676,14 +1704,13 @@
     ],
     "supertydzien.pl": [
       "https://www.supertydzien.pl/rss/articles/pl",
-      "https://www.supertydzien.pl/rss/articles/pl/197/kraj-swiat",
-      "https://www.supertydzien.pl/rss/articles/pl/54/wlodawa",
-      "https://www.supertydzien.pl/rss/articles/pl/66/sport",
-      "https://www.supertydzien.pl/rss/articles/pl/67/wiadomosci",
-      "https://www.supertydzien.pl/rss/classifieds/pl",
       "https://www.supertydzien.pl/rss/companies/pl",
       "https://www.supertydzien.pl/rss/events/pl",
-      "https://www.supertydzien.pl/rss/galleries/pl"
+      "https://www.supertydzien.pl/rss/galleries/pl",
+      "https://www.supertydzien.pl/rss/articles/pl/197/kraj-swiat",
+      "https://www.supertydzien.pl/rss/articles/pl/54/wlodawa",
+      "https://www.supertydzien.pl/rss/articles/pl/67/wiadomosci",
+      "https://www.supertydzien.pl/rss/classifieds/pl"
     ],
     "swiatseriali.interia.pl": [
       "https://swiatseriali.interia.pl/feed"
@@ -2705,8 +1732,8 @@
       "https://tarnow.geminipark.pl/feed/"
     ],
     "tatamaracje.blog.deon.pl": [
-      "https://tatamaracje.blog.deon.pl/2023/07/27/nie-ciagnac-na-sile/feed/",
       "https://tatamaracje.blog.deon.pl/feed/",
+      "https://tatamaracje.blog.deon.pl/2023/07/27/nie-ciagnac-na-sile/feed/",
       "https://tatamaracje.blog.deon.pl/tag/wychowanie-dzieci/feed/"
     ],
     "tcz.pl": [
@@ -2735,17 +1762,17 @@
     ],
     "teologiczna.blog.deon.pl": [
       "https://teologiczna.blog.deon.pl/feed/",
-      "https://teologiczna.blog.deon.pl/kiedy-odlegla-historia-staje-sie-bliska-i-przybiera-ksztalt-konkretnej-twarzy/feed/",
       "https://teologiczna.blog.deon.pl/tag/ogrod/feed/",
       "https://teologiczna.blog.deon.pl/tag/piekno/feed/",
+      "https://teologiczna.blog.deon.pl/tag/wielki-post/feed/",
       "https://teologiczna.blog.deon.pl/tag/przejmowac-sie-kims/feed/",
       "https://teologiczna.blog.deon.pl/tag/teresa-od-dzieciatka-jezus/feed/",
-      "https://teologiczna.blog.deon.pl/tag/wielki-post/feed/",
-      "https://teologiczna.blog.deon.pl/tag/wszystkich-swietych/feed/"
+      "https://teologiczna.blog.deon.pl/tag/wszystkich-swietych/feed/",
+      "https://teologiczna.blog.deon.pl/kiedy-odlegla-historia-staje-sie-bliska-i-przybiera-ksztalt-konkretnej-twarzy/feed/"
     ],
     "teraz-srodowisko.pl": [
-      "https://www.teraz-srodowisko.pl/rss.php",
-      "https://www.teraz-srodowisko.pl/rss/"
+      "https://www.teraz-srodowisko.pl/rss/",
+      "https://www.teraz-srodowisko.pl/rss.php"
     ],
     "terazmuzyka.pl": [
       "https://www.terazmuzyka.pl/feed/"
@@ -2789,22 +1816,16 @@
       "https://tvn.pl/seriale/na-wspolnej/aktualnosci.xml"
     ],
     "tvn24.pl": [
-      "https://tvn24.pl/biznes/najnowsze.xml",
-      "https://tvn24.pl/ciekawostki.xml",
       "https://tvn24.pl/katowice.xml",
       "https://tvn24.pl/krakow.xml",
-      "https://tvn24.pl/kultura-i-styl.xml",
       "https://tvn24.pl/lodz.xml",
-      "https://tvn24.pl/najnowsze.xml",
-      "https://tvn24.pl/najwazniejsze.xml",
       "https://tvn24.pl/pomorze.xml",
       "https://tvn24.pl/poznan.xml",
       "https://tvn24.pl/swiat.xml",
-      "https://tvn24.pl/tvnwarszawa/najnowsze.xml",
-      "https://tvn24.pl/wroclaw.xml"
+      "https://tvn24.pl/wroclaw.xml",
+      "https://tvn24.pl/biznes/najnowsze.xml"
     ],
     "tvp.info": [
-      "http://www.tvp.info/tvp.info/rss+xml.php",
       "https://www.tvp.info/tvp.info/rss+xml.php"
     ],
     "tvpolsat.info": [
@@ -2884,17 +1905,16 @@
       "https://www.wieliczkacity.pl/mod_rss"
     ],
     "wielkopolska.travel": [
-      "http://wielkopolska.travel/feed/",
       "https://wielkopolska.travel/feed/"
     ],
     "wiez.pl": [
       "https://wiez.pl/feed/"
     ],
     "wirtualne.miasto.elk.pl": [
+      "http://wirtualne.miasto.elk.pl/feed/",
       "http://wirtualne.miasto.elk.pl/blog/author/epachucka/feed/",
       "http://wirtualne.miasto.elk.pl/blog/category/atrakcje/feed/",
-      "http://wirtualne.miasto.elk.pl/blog/category/atrakcje/zabytki/feed/",
-      "http://wirtualne.miasto.elk.pl/feed/"
+      "http://wirtualne.miasto.elk.pl/blog/category/atrakcje/zabytki/feed/"
     ],
     "wirtualnemedia.pl": [
       "https://www.wirtualnemedia.pl/rss/wirtualnemedia_rss.xml",
@@ -2904,10 +1924,7 @@
       "https://www.wirtualnemedia.pl/rss/wm_marketing.xml",
       "https://www.wirtualnemedia.pl/rss/wm_prasa.xml",
       "https://www.wirtualnemedia.pl/rss/wm_radio.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_reklama.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_relations.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_telekomunikacja.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_telewizja_rss.xml"
+      "https://www.wirtualnemedia.pl/rss/wm_reklama.xml"
     ],
     "wkatowicach.eu": [
       "https://www.wkatowicach.eu/rss"
@@ -2923,53 +1940,24 @@
       "https://wloclawek.naszemiasto.pl/rss/artykuly/1086.xml",
       "https://wloclawek.naszemiasto.pl/rss/artykuly/1253.xml",
       "https://wloclawek.naszemiasto.pl/rss/artykuly/1285.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/1363.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/1405.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/254.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/3.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/366.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/39.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/402.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/41.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/43.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/45.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/453.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/49.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/59.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/61.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/63.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/65.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/653.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/677.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/7.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/767.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/779.xml",
-      "https://wloclawek.naszemiasto.pl/rss/artykuly/89.xml"
+      "https://wloclawek.naszemiasto.pl/rss/artykuly/1363.xml"
     ],
     "wnpid.amu.edu.pl": [
-      "https://szkola.wnpid.amu.edu.pl/feed/",
-      "https://wnpid.amu.edu.pl/rss"
+      "https://wnpid.amu.edu.pl/rss",
+      "https://szkola.wnpid.amu.edu.pl/feed/"
     ],
     "wodzislaw-slaski.pl": [
       "https://wodzislaw-slaski.pl/rss/aktualnosci.xml?all=true"
     ],
     "wpolityce.pl": [
-      "http://feeds.feedburner.com/wPolitycepl",
+      "https://feeds.feedburner.com/wPolitycepl",
+      "https://feeds.feedburner.com/wPolityce-media",
+      "https://feeds.feedburner.com/wPolityce-swiat",
       "https://feeds.feedburner.com/TygodnikSIECI-wydanie-biezace",
       "https://feeds.feedburner.com/wPolityce-facts-from-poland",
       "https://feeds.feedburner.com/wPolityce-gospodarka",
       "https://feeds.feedburner.com/wPolityce-historia",
-      "https://feeds.feedburner.com/wPolityce-kosciol",
-      "https://feeds.feedburner.com/wPolityce-kultura",
-      "https://feeds.feedburner.com/wPolityce-media",
-      "https://feeds.feedburner.com/wPolityce-polityka",
-      "https://feeds.feedburner.com/wPolityce-premium",
-      "https://feeds.feedburner.com/wPolityce-smolensk",
-      "https://feeds.feedburner.com/wPolityce-spoleczenstwo",
-      "https://feeds.feedburner.com/wPolityce-sport",
-      "https://feeds.feedburner.com/wPolityce-swiat",
-      "https://feeds.feedburner.com/wPolityce-tag-zdrowie",
-      "https://feeds.feedburner.com/wPolitycepl"
+      "https://feeds.feedburner.com/wPolityce-kosciol"
     ],
     "wprost.pl": [
       "https://www.wprost.pl/rss",
@@ -2977,45 +1965,24 @@
       "https://www.wprost.pl/rss/historia",
       "https://www.wprost.pl/rss/kraj",
       "https://www.wprost.pl/rss/kultura",
-      "https://www.wprost.pl/rss/opinie-i-komentarze",
       "https://www.wprost.pl/rss/pogoda",
       "https://www.wprost.pl/rss/polityka",
-      "https://www.wprost.pl/rss/premium",
-      "https://www.wprost.pl/rss/prime-time",
-      "https://www.wprost.pl/rss/quizy",
-      "https://www.wprost.pl/rss/sport",
-      "https://www.wprost.pl/rss/swiat",
-      "https://www.wprost.pl/rss/tylko-u-nas",
-      "https://www.wprost.pl/rss/wiadomosci",
-      "https://www.wprost.pl/rss/wybory-2019",
-      "https://www.wprost.pl/rss/zycie"
+      "https://www.wprost.pl/rss/premium"
     ],
     "wroclaw.pl": [
-      "https://www.wroclaw.pl/akademicki-wroclaw/rss",
-      "https://www.wroclaw.pl/akademicki-wroclaw/rss/",
-      "https://www.wroclaw.pl/dla-mieszkanca/rss",
-      "https://www.wroclaw.pl/dla-mieszkanca/rss/",
-      "https://www.wroclaw.pl/komunikacja/rss",
-      "https://www.wroclaw.pl/komunikacja/rss/",
-      "https://www.wroclaw.pl/kultura/rss",
-      "https://www.wroclaw.pl/kultura/rss/",
-      "https://www.wroclaw.pl/przedsiebiorczy-wroclaw/rss",
-      "https://www.wroclaw.pl/przedsiebiorczy-wroclaw/rss/",
-      "https://www.wroclaw.pl/rozmawia/rss",
-      "https://www.wroclaw.pl/rozmawia/rss/",
-      "https://www.wroclaw.pl/sport/rss",
-      "https://www.wroclaw.pl/sport/rss/",
       "https://www.wroclaw.pl/ua/rss",
-      "https://www.wroclaw.pl/ua/rss/",
+      "https://www.wroclaw.pl/dla-mieszkanca/rss",
+      "https://www.wroclaw.pl/komunikacja/rss",
+      "https://www.wroclaw.pl/kultura/rss",
+      "https://www.wroclaw.pl/rozmawia/rss",
       "https://www.wroclaw.pl/urzad/rss",
-      "https://www.wroclaw.pl/urzad/rss/",
       "https://www.wroclaw.pl/zielony-wroclaw/rss",
-      "https://www.wroclaw.pl/zielony-wroclaw/rss/"
+      "https://www.wroclaw.pl/akademicki-wroclaw/rss"
     ],
     "wsiz.edu.pl": [
+      "https://wsiz.edu.pl/feed/",
       "https://wsiz.edu.pl/blog-naukowy/feed/",
-      "https://wsiz.edu.pl/blog/feed/",
-      "https://wsiz.edu.pl/feed/"
+      "https://wsiz.edu.pl/blog/feed/"
     ],
     "wspinanie.pl": [
       "https://wspinanie.pl/feed/"
@@ -3054,100 +2021,35 @@
     ],
     "www.computerworld.pl": [
       "https://www.computerworld.pl/feed/",
-      "https://www.computerworld.pl/news?rss"
+      "https://www.computerworld.pl/news?rss="
     ],
     "www.cyrkf1.pl": [
-      "https://www.cyrkf1.pl/blog-cyrkf1-dziala-juz-szesc-lat/feed/",
+      "https://www.cyrkf1.pl/feed/",
+      "https://www.cyrkf1.pl/tag/blog/feed/",
       "https://www.cyrkf1.pl/blog-cyrkf1-ma-dziesiec-lat/feed/",
       "https://www.cyrkf1.pl/blog-cyrkf1-ma-juz-siedem-lat/feed/",
       "https://www.cyrkf1.pl/category/inne/blog/feed/",
-      "https://www.cyrkf1.pl/feed/",
-      "https://www.cyrkf1.pl/tag/blog/feed/"
+      "https://www.cyrkf1.pl/blog-cyrkf1-dziala-juz-szesc-lat/feed/"
     ],
     "www.dlahandlu.pl": [
-      "https://www.dlahandlu.pl/rss/analiza_rynku.xml",
-      "https://www.dlahandlu.pl/rss/analizy_i_raporty.xml",
       "https://www.dlahandlu.pl/rss/diy.xml",
       "https://www.dlahandlu.pl/rss/dlahandlu.xml",
       "https://www.dlahandlu.pl/rss/e-commerce.xml",
       "https://www.dlahandlu.pl/rss/ec_esklepy.xml",
-      "https://www.dlahandlu.pl/rss/ec_technologie.xml",
       "https://www.dlahandlu.pl/rss/ec_trendy.xml",
-      "https://www.dlahandlu.pl/rss/ec_wiadomosci.xml",
-      "https://www.dlahandlu.pl/rss/gastronomia.xml",
-      "https://www.dlahandlu.pl/rss/hn_inwestycje.xml",
       "https://www.dlahandlu.pl/rss/hn_prawo.xml",
       "https://www.dlahandlu.pl/rss/hn_sieci.xml",
-      "https://www.dlahandlu.pl/rss/hn_sylwetki.xml",
-      "https://www.dlahandlu.pl/rss/hn_wiadomosci.xml",
-      "https://www.dlahandlu.pl/rss/ht_ceny.xml",
-      "https://www.dlahandlu.pl/rss/ht_franczyza.xml",
-      "https://www.dlahandlu.pl/rss/ht_marketing.xml",
-      "https://www.dlahandlu.pl/rss/ht_nowe_produkty.xml",
-      "https://www.dlahandlu.pl/rss/ht_poradnik.xml",
-      "https://www.dlahandlu.pl/rss/ht_prawo.xml",
-      "https://www.dlahandlu.pl/rss/ht_wiadomosci.xml",
-      "https://www.dlahandlu.pl/rss/inne_sieci.xml",
-      "https://www.dlahandlu.pl/rss/kosmetyczne_drogerie.xml",
-      "https://www.dlahandlu.pl/rss/marketing_kampanie.xml",
-      "https://www.dlahandlu.pl/rss/nowe_produkty.xml",
-      "https://www.dlahandlu.pl/rss/nowoczesny.xml",
-      "https://www.dlahandlu.pl/rss/platnosci.xml",
-      "https://www.dlahandlu.pl/rss/platnosci_bezgotowkowe.xml",
-      "https://www.dlahandlu.pl/rss/raporty_analizy.xml",
-      "https://www.dlahandlu.pl/rss/rtv_agd.xml",
-      "https://www.dlahandlu.pl/rss/serwis_rss_1257.xml",
-      "https://www.dlahandlu.pl/rss/sieci_non_food.xml",
-      "https://www.dlahandlu.pl/rss/sieci_odziezowe.xml",
-      "https://www.dlahandlu.pl/rss/stacje_paliw.xml",
-      "https://www.dlahandlu.pl/rss/tradycyjny.xml",
-      "https://www.dlahandlu.pl/rss/wyposazenie_sklepu.xml",
-      "https://www.dlahandlu.pl/rss/zakupy.xml"
+      "https://www.dlahandlu.pl/rss/hn_sylwetki.xml"
     ],
     "www.dobreprogramy.pl": [
       "https://www.dobreprogramy.pl/rss/aktualnosci",
       "https://www.dobreprogramy.pl/rss/blogi",
-      "https://www.dobreprogramy.pl/rss/blogi,1021616",
-      "https://www.dobreprogramy.pl/rss/blogi,1023970",
-      "https://www.dobreprogramy.pl/rss/blogi,1030723",
-      "https://www.dobreprogramy.pl/rss/blogi,1035126",
-      "https://www.dobreprogramy.pl/rss/blogi,122437",
-      "https://www.dobreprogramy.pl/rss/blogi,142792",
-      "https://www.dobreprogramy.pl/rss/blogi,142993",
-      "https://www.dobreprogramy.pl/rss/blogi,186509",
-      "https://www.dobreprogramy.pl/rss/blogi,209565",
-      "https://www.dobreprogramy.pl/rss/blogi,219453",
-      "https://www.dobreprogramy.pl/rss/blogi,225262",
-      "https://www.dobreprogramy.pl/rss/blogi,228027",
-      "https://www.dobreprogramy.pl/rss/blogi,265787",
-      "https://www.dobreprogramy.pl/rss/blogi,271292",
-      "https://www.dobreprogramy.pl/rss/blogi,286340",
       "https://www.dobreprogramy.pl/rss/blogi,31450",
-      "https://www.dobreprogramy.pl/rss/blogi,333879",
-      "https://www.dobreprogramy.pl/rss/blogi,351480",
-      "https://www.dobreprogramy.pl/rss/blogi,412075",
-      "https://www.dobreprogramy.pl/rss/blogi,422421",
-      "https://www.dobreprogramy.pl/rss/blogi,437325",
-      "https://www.dobreprogramy.pl/rss/blogi,443052",
-      "https://www.dobreprogramy.pl/rss/blogi,453582",
-      "https://www.dobreprogramy.pl/rss/blogi,458042",
       "https://www.dobreprogramy.pl/rss/blogi,51409",
-      "https://www.dobreprogramy.pl/rss/blogi,543068",
-      "https://www.dobreprogramy.pl/rss/blogi,549202",
-      "https://www.dobreprogramy.pl/rss/blogi,549459",
       "https://www.dobreprogramy.pl/rss/blogi,57148",
-      "https://www.dobreprogramy.pl/rss/blogi,589868",
-      "https://www.dobreprogramy.pl/rss/blogi,591264",
-      "https://www.dobreprogramy.pl/rss/blogi,594197",
-      "https://www.dobreprogramy.pl/rss/blogi,598434",
-      "https://www.dobreprogramy.pl/rss/blogi,616049",
-      "https://www.dobreprogramy.pl/rss/blogi,634051",
       "https://www.dobreprogramy.pl/rss/blogi,65778",
       "https://www.dobreprogramy.pl/rss/blogi,76138",
-      "https://www.dobreprogramy.pl/rss/programy,aktualizacje,android",
-      "https://www.dobreprogramy.pl/rss/programy,aktualizacje,ios",
-      "https://www.dobreprogramy.pl/rss/programy,aktualizacje,macos",
-      "https://www.dobreprogramy.pl/rss/programy,aktualizacje,windows"
+      "https://www.dobreprogramy.pl/rss/blogi,1021616"
     ],
     "www.dziennikwschodni.pl": [
       "https://www.dziennikwschodni.pl/rss",
@@ -3163,89 +2065,27 @@
       "https://www.ebelchatow.pl/feed/"
     ],
     "www.egospodarka.pl": [
-      "https://www.partner.egospodarka.pl/rss/praca/administracja_biurowa/",
-      "https://www.partner.egospodarka.pl/rss/praca/administracja_publiczna/",
-      "https://www.partner.egospodarka.pl/rss/praca/budownictwo_nieruchomosci_architektura/",
-      "https://www.partner.egospodarka.pl/rss/praca/dolnoslaskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/dzial_techniczny/",
-      "https://www.partner.egospodarka.pl/rss/praca/elektryka_elektronika_energetyka/",
-      "https://www.partner.egospodarka.pl/rss/praca/finanse/",
-      "https://www.partner.egospodarka.pl/rss/praca/grafika_kreacja_artystyczna_fotografia/",
-      "https://www.partner.egospodarka.pl/rss/praca/hr/",
-      "https://www.partner.egospodarka.pl/rss/praca/informatyka_telekomunikacja/",
-      "https://www.partner.egospodarka.pl/rss/praca/inne_pozostale/",
-      "https://www.partner.egospodarka.pl/rss/praca/inzynieria_projektowanie_technologia/",
-      "https://www.partner.egospodarka.pl/rss/praca/konsulting/",
-      "https://www.partner.egospodarka.pl/rss/praca/ksiegowosc_audyt/",
-      "https://www.partner.egospodarka.pl/rss/praca/kujawskopomorskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/lodzkie/",
-      "https://www.partner.egospodarka.pl/rss/praca/logistyka_transport_zakupy/",
-      "https://www.partner.egospodarka.pl/rss/praca/lubelskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/lubuskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/malopolskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/marketing_reklama_pr/",
-      "https://www.partner.egospodarka.pl/rss/praca/mazowieckie/",
-      "https://www.partner.egospodarka.pl/rss/praca/media_sztuka_rozrywka_wydawnictwa/",
-      "https://www.partner.egospodarka.pl/rss/praca/obsluga_klienta_call_center/",
-      "https://www.partner.egospodarka.pl/rss/praca/ochrona_osob_i_mienia/",
-      "https://www.partner.egospodarka.pl/rss/praca/opolskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/organizacje_pozarzadowe_wolontariat/",
-      "https://www.partner.egospodarka.pl/rss/praca/podkarpackie/",
-      "https://www.partner.egospodarka.pl/rss/praca/podlaskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/pomorskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/prawo/",
-      "https://www.partner.egospodarka.pl/rss/praca/slaskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/turystyka_hotelarstwo_gastronomia_katering/",
-      "https://www.partner.egospodarka.pl/rss/praca/warminskomazurskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/wielkopolskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/zachodniopomorskie/",
-      "https://www.partner.egospodarka.pl/rss/praca/zagranica/",
-      "https://www.partner.egospodarka.pl/rss/praca/zdrowie_medycyna_farmacja/",
-      "https://www.partner.egospodarka.pl/rss/przetargi/opolskie/",
-      "https://www.partner.egospodarka.pl/rss/przetargi/swietokrzyskie/",
-      "https://www.partner.egospodarka.pl/rss/przetargi/uslugi/",
-      "https://www.partner.egospodarka.pl/rss/przetargi/zachodniopomorskie/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/biznes/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/firma/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/gospodarka/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/internet/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/inwestycje/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/media/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/motoryzacja/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/podatki_i_rachunkowosc/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/praca/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo_administracyjne/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo_dla_biznesu/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo_gospodarcze/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/prawo_konsumenckie/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/programy/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/przemysl/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/publikacje/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/raporty_i_prognozy/",
       "https://www.partner.egospodarka.pl/rss/wiadomosci/technologie/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/telekomunikacja/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/wiadomosci/",
-      "https://www.partner.egospodarka.pl/rss/wiadomosci/wszystkie/"
+      "https://www.partner.egospodarka.pl/rss/praca/dolnoslaskie/",
+      "https://www.partner.egospodarka.pl/rss/praca/finanse/",
+      "https://www.partner.egospodarka.pl/rss/praca/hr/",
+      "https://www.partner.egospodarka.pl/rss/praca/konsulting/",
+      "https://www.partner.egospodarka.pl/rss/praca/lodzkie/",
+      "https://www.partner.egospodarka.pl/rss/praca/lubelskie/",
+      "https://www.partner.egospodarka.pl/rss/praca/lubuskie/"
     ],
     "www.ekai.pl": [
       "https://www.ekai.pl/feed/"
     ],
     "www.elk.pl": [
+      "http://wirtualne.miasto.elk.pl/feed/",
       "http://wirtualne.miasto.elk.pl/blog/author/epachucka/feed/",
       "http://wirtualne.miasto.elk.pl/blog/author/wojtek/feed/",
-      "http://wirtualne.miasto.elk.pl/blog/category/aktualnosci/feed/",
       "http://wirtualne.miasto.elk.pl/blog/category/atrakcje/feed/",
+      "http://wirtualne.miasto.elk.pl/blog/category/aktualnosci/feed/",
       "http://wirtualne.miasto.elk.pl/blog/category/atrakcje/kultura/feed/",
-      "http://wirtualne.miasto.elk.pl/blog/category/atrakcje/sport-i-rekreacja/feed/",
       "http://wirtualne.miasto.elk.pl/blog/category/atrakcje/zabytki/feed/",
-      "http://wirtualne.miasto.elk.pl/blog/category/baza-noclegowa/feed/",
-      "http://wirtualne.miasto.elk.pl/blog/category/bez-kategorii/feed/",
-      "http://wirtualne.miasto.elk.pl/elken/blog/author/wojtek/feed/",
-      "http://wirtualne.miasto.elk.pl/feed/",
-      "https://www.elk.pl/files/rss/aktualnosci.xml",
-      "https://www.elk.pl/files/rss/galerie.xml",
-      "https://www.elk.pl/files/rss/wydarzenia.xml"
+      "http://wirtualne.miasto.elk.pl/blog/category/baza-noclegowa/feed/"
     ],
     "www.elle.pl": [
       "https://www.elle.pl/feed",
@@ -3259,56 +2099,40 @@
       "https://www.erp-view.pl/?format=feed&type=rss"
     ],
     "www.euractiv.pl": [
-      "https://blogactiv.eu/feed/",
       "https://euractiv.pl/feed/",
-      "https://www.euractiv.pl/feed",
-      "https://www.euractiv.pl/feed/"
+      "https://www.euractiv.pl/feed"
     ],
     "www.eurogamer.pl": [
       "https://www.eurogamer.pl/feed",
+      "https://www.eurogamer.pl/feed/news",
       "https://www.eurogamer.pl/feed/blogs",
       "https://www.eurogamer.pl/feed/competitions",
       "https://www.eurogamer.pl/feed/deals",
       "https://www.eurogamer.pl/feed/face-offs",
       "https://www.eurogamer.pl/feed/features",
-      "https://www.eurogamer.pl/feed/guides",
-      "https://www.eurogamer.pl/feed/interviews",
-      "https://www.eurogamer.pl/feed/news",
-      "https://www.eurogamer.pl/feed/opinions",
-      "https://www.eurogamer.pl/feed/previews",
-      "https://www.eurogamer.pl/feed/reviews",
-      "https://www.eurogamer.pl/feed/videos"
+      "https://www.eurogamer.pl/feed/guides"
     ],
     "www.fakt.pl": [
-      "https://www.fakt.pl/?rss",
       "https://www.fakt.pl/rss",
+      "https://www.fakt.pl/?rss=",
       "https://www.fakt.pl/rss-articles.xml"
     ],
     "www.farmer.pl": [
-      "https://www.farmer.pl/fragments/rss/rss000.xml",
+      "https://www.farmer.pl/rss/technikarolnicza.xml",
       "https://www.farmer.pl/rss/agrosfera.xml",
       "https://www.farmer.pl/rss/agroskop.xml",
       "https://www.farmer.pl/rss/bezpluga.xml",
       "https://www.farmer.pl/rss/biznes.xml",
       "https://www.farmer.pl/rss/ceny.xml",
       "https://www.farmer.pl/rss/energia.xml",
-      "https://www.farmer.pl/rss/fakty.xml",
-      "https://www.farmer.pl/rss/finanse.xml",
-      "https://www.farmer.pl/rss/finanseiprawo.xml",
-      "https://www.farmer.pl/rss/maszyny.xml",
-      "https://www.farmer.pl/rss/produkcjaroslinna.xml",
-      "https://www.farmer.pl/rss/produkcjazwierzeca.xml",
-      "https://www.farmer.pl/rss/rosliny.xml",
-      "https://www.farmer.pl/rss/srodkiprodukcji.xml",
-      "https://www.farmer.pl/rss/technikarolnicza.xml",
-      "https://www.farmer.pl/rss/zwierzeta.xml"
+      "https://www.farmer.pl/rss/fakty.xml"
     ],
     "www.filmweb.pl": [
-      "https://www.filmweb.pl/feed/news/category/boxoffice",
-      "https://www.filmweb.pl/feed/news/category/multimedia",
       "https://www.filmweb.pl/feed/news/latest",
+      "https://www.filmweb.pl/feed/reviews/latest",
       "https://www.filmweb.pl/feed/news/type/news",
-      "https://www.filmweb.pl/feed/reviews/latest"
+      "https://www.filmweb.pl/feed/news/category/boxoffice",
+      "https://www.filmweb.pl/feed/news/category/multimedia"
     ],
     "www.fina.gov.pl": [
       "https://fina.gov.pl/feed/"
@@ -3329,16 +2153,16 @@
     ],
     "www.gamereactor.pl": [
       "https://www.gamereactor.pl/rss/grtv.php",
-      "https://www.gamereactor.pl/rss/rss.php?texttype=4,1,2,3"
+      "https://www.gamereactor.pl/rss/rss.php?texttype=4%2C1%2C2%2C3"
     ],
     "www.gazetaprawna.pl": [
+      "https://www.gazetaprawna.pl/.feed",
       "http://rss.gazetaprawna.pl/GazetaPrawna",
       "http://rss.gazetaprawna.pl/GazetaPrawna-Biznes",
       "http://rss.gazetaprawna.pl/GazetaPrawna-Finanse",
       "http://rss.gazetaprawna.pl/GazetaPrawna-Podatki",
       "http://rss.gazetaprawna.pl/GazetaPrawna-Praca",
-      "http://rss.gazetaprawna.pl/GazetaPrawna-Prawo",
-      "https://www.gazetaprawna.pl/.feed"
+      "http://rss.gazetaprawna.pl/GazetaPrawna-Prawo"
     ],
     "www.gdynia.pl": [
       "https://www.gdynia.pl/rss"
@@ -3349,19 +2173,17 @@
       "https://www.glamour.pl/feed/rdf"
     ],
     "www.gram.pl": [
-      "http://www.gram.pl/rss/content.xml",
       "https://www.gram.pl/rss/content.xml"
     ],
     "www.gry-online.pl": [
+      "https://www.gry-online.pl/rss/news.xml",
+      "https://www.gry-online.pl/rss/tech.xml",
       "https://www.gry-online.pl/rss/filmy.xml",
       "https://www.gry-online.pl/rss/galerie.xml",
       "https://www.gry-online.pl/rss/kody.xml",
-      "https://www.gry-online.pl/rss/news.xml",
       "https://www.gry-online.pl/rss/pliki.xml",
       "https://www.gry-online.pl/rss/poradniki.xml",
-      "https://www.gry-online.pl/rss/tech.xml",
-      "https://www.gry-online.pl/rss/teksty.xml",
-      "https://www.gry-online.pl/rss/video.xml"
+      "https://www.gry-online.pl/rss/teksty.xml"
     ],
     "www.gsmmaniak.pl": [
       "https://www.gsmmaniak.pl/feed/"
@@ -3375,12 +2197,11 @@
     "www.horecatrends.pl": [
       "https://www.horecatrends.pl/rss/delivery.xml",
       "https://www.horecatrends.pl/rss/dostawcy.xml",
-      "https://www.horecatrends.pl/rss/gastronomia.xml",
       "https://www.horecatrends.pl/rss/hotele.xml",
+      "https://www.horecatrends.pl/rss/trendy.xml",
       "https://www.horecatrends.pl/rss/informacje.xml",
       "https://www.horecatrends.pl/rss/kawiarnie.xml",
       "https://www.horecatrends.pl/rss/streetfood.xml",
-      "https://www.horecatrends.pl/rss/trendy.xml",
       "https://www.horecatrends.pl/rss/turystyka.xml"
     ],
     "www.info.elblag.pl": [
@@ -3388,15 +2209,13 @@
     ],
     "www.infodent24.pl": [
       "https://www.infodent24.pl/feed/",
+      "https://www.infodent24.pl/feed/newsdent.xml",
+      "https://www.infodent24.pl/feed/techdent.xml",
       "https://www.infodent24.pl/feed/asysdent.xml",
       "https://www.infodent24.pl/feed/bizdent.xml",
       "https://www.infodent24.pl/feed/edudent.xml",
       "https://www.infodent24.pl/feed/lexdent.xml",
-      "https://www.infodent24.pl/feed/lifedent.xml",
-      "https://www.infodent24.pl/feed/newsdent.xml",
-      "https://www.infodent24.pl/feed/scientdent.xml",
-      "https://www.infodent24.pl/feed/strefapacjenta.xml",
-      "https://www.infodent24.pl/feed/techdent.xml"
+      "https://www.infodent24.pl/feed/lifedent.xml"
     ],
     "www.infor.pl": [
       "https://kadry.infor.pl/.feed",
@@ -3407,103 +2226,14 @@
       "https://www.infor.pl/prawo/.feed"
     ],
     "www.instalki.pl": [
-      "https://blog.instalki.pl/amadeusz-cyganek/smartfonowe-zycie-po-zyciu-czas-na-rynkowy-recykling-smartfonow.html/feed",
-      "https://blog.instalki.pl/andrzejsitek/maciej-stuhr-i-pompon-xz-vlogerzy-zniesmaczeni.html/feed",
-      "https://blog.instalki.pl/andrzejsitek/puma-ma-wlasna-wizje-powrotu-do-przyszlosci-futurystycznych-butow-nike-w-niej-nie-ma.html/feed",
-      "https://blog.instalki.pl/andrzejsitek/twoja-stara-zbiera-metal-tazo-historia-pewnej-szajby.html/feed",
-      "https://blog.instalki.pl/arkadiusz-orzel/fobo-nowoczesna-choroba-dla-nowoczesnych-ludzi.html/feed",
-      "https://blog.instalki.pl/autor/anna-borzecka/feed",
-      "https://blog.instalki.pl/autor/arkadiusz-orzel/feed",
-      "https://blog.instalki.pl/autor/mareklubas/feed",
-      "https://blog.instalki.pl/feed",
-      "https://blog.instalki.pl/kategoria/aplikacje/feed",
-      "https://blog.instalki.pl/kategoria/automatyka/feed",
-      "https://blog.instalki.pl/kategoria/ciekawostki/feed",
-      "https://blog.instalki.pl/kategoria/fotografia/feed",
-      "https://blog.instalki.pl/kategoria/hardware/feed",
-      "https://blog.instalki.pl/kategoria/inne/feed",
-      "https://blog.instalki.pl/kategoria/internet/feed",
-      "https://blog.instalki.pl/kategoria/kosmos/feed",
-      "https://blog.instalki.pl/kategoria/medycyna/feed",
-      "https://blog.instalki.pl/kategoria/mobile/feed",
-      "https://blog.instalki.pl/kategoria/nauka/feed",
-      "https://blog.instalki.pl/kategoria/retro/feed",
-      "https://blog.instalki.pl/kategoria/robotyka/feed",
-      "https://blog.instalki.pl/kategoria/software/feed",
+      "https://www.instalki.pl/news/feed/",
       "https://blog.instalki.pl/kategoria/technologia/feed",
-      "https://blog.instalki.pl/kategoria/telekomunikacja/feed",
-      "https://blog.instalki.pl/kategoria/wydarzenia/feed",
-      "https://blog.instalki.pl/kategoria/zabawne/feed",
-      "https://blog.instalki.pl/kategoria/zdrowie/feed",
-      "https://blog.instalki.pl/lechokon/amazon-kindle-oasis.html/feed",
-      "https://blog.instalki.pl/lechokon/fotopojedynek-czy-xperia-x-jest-lepsza-od-z5.html/feed",
-      "https://blog.instalki.pl/lechokon/fotopojedynek-liderow-apple-vs-samsung.html/feed",
-      "https://blog.instalki.pl/lechokon/fotopojedynek-samsung-galaxy-s7-edge-vs-lg-g5.html/feed",
-      "https://blog.instalki.pl/lechokon/iphone-se-apple-robisz-to-dobrze.html/feed",
-      "https://blog.instalki.pl/lechokon/jak-wybrac-internet-mobilny-i-nie-oszalec.html/feed",
-      "https://blog.instalki.pl/lechokon/netfliksa-nagly-koniec.html/feed",
-      "https://blog.instalki.pl/lechokon/niezbedne-aplikacje-mobilne.html/feed",
-      "https://blog.instalki.pl/lechokon/wybuchl-note-umarla-lumia-a-lg-spi.html/feed",
-      "https://blog.instalki.pl/mareklubas/w-tym-miejscu-pracuje-ponad-3-tys-robotow-amazon-nie-sa-to-stany-zjednoczone-szz1.html/feed",
-      "https://blog.instalki.pl/mateusz/amazon-alexa-technologia.html/feed",
-      "https://blog.instalki.pl/mateusz/chcesz-zamowic-tani-smartfon-z-chin-zastanow-sie-dwa-razy.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/boisz-sie-chemtrails-na-olx-kupisz-teraz-rozpraszacz-smug-chemicznych.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/gwiazdy-niczym-diamenty.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/hot-water-challenge-idiotyczne-wyzwanie-ktore-grozi-kalectwem.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/nasa-porywa-dzieci-i-wiezi-w-tajnej-placowce-na-marsie.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/naukowcy-ostrzegaja-na-ziemi-moze-zabraknac-piasku.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/nowa-plama-smieci-na-pacyfiku-trzy-razy-wieksza-od-polski.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/teleportacja-coraz-blizej-chinczycy-przeslali-foton-na-orbite-ziemi.html/feed",
-      "https://blog.instalki.pl/mdobrowolski/woda-z-powietrza-czyli-samonapelniajaca-sie-butelka.html/feed",
-      "https://blog.instalki.pl/przemyslaw-kreft/3-sposoby-na-poprawe-zasiegu-sieci-wi-fi.html/feed",
-      "https://blog.instalki.pl/przemyslaw-kreft/czym-sie-kierowac-przy-zakupie-smartfona.html/feed",
-      "https://blog.instalki.pl/raaistlin/zyjemy-w-czasach-w-ktorych-piractwo-zwyczajnie-sie-nie-oplaca.html/feed",
-      "https://blog.instalki.pl/tag/amazon-kiva/feed",
-      "https://blog.instalki.pl/tag/amazon-polska/feed",
-      "https://blog.instalki.pl/tag/amazon-robotics/feed",
+      "https://blog.instalki.pl/feed",
+      "https://www.instalki.pl/feed/",
+      "https://blog.instalki.pl/kategoria/inne/feed",
       "https://blog.instalki.pl/tag/amazon/feed",
       "https://blog.instalki.pl/tag/android/feed",
-      "https://blog.instalki.pl/tag/antywirus/feed",
-      "https://blog.instalki.pl/tag/choroby/feed",
-      "https://blog.instalki.pl/tag/design/feed",
-      "https://blog.instalki.pl/tag/direct-billing/feed",
-      "https://blog.instalki.pl/tag/echo-dot/feed",
-      "https://blog.instalki.pl/tag/elon-musk/feed",
-      "https://blog.instalki.pl/tag/epidemia/feed",
-      "https://blog.instalki.pl/tag/eset/feed",
-      "https://blog.instalki.pl/tag/fizyka-kwantowa/feed",
-      "https://blog.instalki.pl/tag/historia/feed",
-      "https://blog.instalki.pl/tag/internet-mobilny/feed",
-      "https://blog.instalki.pl/tag/internet-security/feed",
-      "https://blog.instalki.pl/tag/iphone/feed",
-      "https://blog.instalki.pl/tag/kindle-paperwhite-iii/feed",
-      "https://blog.instalki.pl/tag/konsole/feed",
-      "https://blog.instalki.pl/tag/koronawirus/feed",
-      "https://blog.instalki.pl/tag/mario/feed",
-      "https://blog.instalki.pl/tag/mars/feed",
-      "https://blog.instalki.pl/tag/nasa/feed",
-      "https://blog.instalki.pl/tag/piractwo/feed",
-      "https://blog.instalki.pl/tag/planeta-x/feed",
-      "https://blog.instalki.pl/tag/planeta/feed",
-      "https://blog.instalki.pl/tag/pokemon-go/feed",
-      "https://blog.instalki.pl/tag/prawo-kosmiczne/feed",
-      "https://blog.instalki.pl/tag/prawo/feed",
-      "https://blog.instalki.pl/tag/robot/feed",
-      "https://blog.instalki.pl/tag/roboty-amazon/feed",
-      "https://blog.instalki.pl/tag/smartfony/feed",
-      "https://blog.instalki.pl/tag/spacex/feed",
-      "https://blog.instalki.pl/tag/splatanie-kwantowe/feed",
-      "https://blog.instalki.pl/tag/starlink/feed",
-      "https://blog.instalki.pl/tag/uklad-sloneczny/feed",
-      "https://blog.instalki.pl/tag/wiezienie/feed",
-      "https://blog.instalki.pl/tag/wirus/feed",
-      "https://blog.instalki.pl/tag/wyzwanie/feed",
-      "https://blog.instalki.pl/tag/zdrowie/feed",
-      "https://feeds.feedburner.com/Instalki",
-      "https://www.instalki.pl/aktualnosci.html?format=feed&type=atom",
-      "https://www.instalki.pl/aktualnosci.html?format=feed&type=rss",
-      "https://www.instalki.pl/feed/",
-      "https://www.instalki.pl/news/feed/"
+      "https://blog.instalki.pl/tag/antywirus/feed"
     ],
     "www.isbtech.pl": [
       "https://www.isbtech.pl/feed/"
@@ -3529,7 +2259,7 @@
     ],
     "www.medonet.pl": [
       "https://www.medonet.pl/.feed",
-      "https://www.medonet.pl/?rss"
+      "https://www.medonet.pl/?rss="
     ],
     "www.metalnews.pl": [
       "https://www.metalnews.pl/feed/"
@@ -3544,47 +2274,42 @@
       "https://www.miastogier.pl/rss7.xml"
     ],
     "www.mojanorwegia.pl": [
-      "http://www.mojanorwegia.pl/rss/index.html",
       "https://www.mojanorwegia.pl/rss/index.html"
     ],
     "www.money.pl": [
-      "https://www.money.pl/d/rss/komunikaty.xml",
       "https://www.money.pl/rss/",
+      "https://www.money.pl/rss/rss.xml",
+      "https://www.money.pl/d/rss/komunikaty.xml",
       "https://www.money.pl/rss/rss-gielda.xml",
       "https://www.money.pl/rss/rss-gospodarka.xml",
       "https://www.money.pl/rss/rss-podatki.xml",
-      "https://www.money.pl/rss/rss-waluty.xml",
-      "https://www.money.pl/rss/rss.xml"
+      "https://www.money.pl/rss/rss-waluty.xml"
     ],
     "www.monitorlocalnews.com": [
       "https://www.monitorlocalnews.com/feed/atom/",
       "https://www.monitorlocalnews.com/feed/rss/"
     ],
     "www.nakolei.pl": [
-      "http://www.nakolei.pl/feed/",
       "https://www.nakolei.pl/feed/",
       "https://www.nakolei.pl/feed/atom/"
     ],
     "www.national-geographic.pl": [
       "https://www.national-geographic.pl/feed",
-      "https://www.national-geographic.pl/feed/",
       "https://www.national-geographic.pl/feed/atom",
-      "https://www.national-geographic.pl/feed/atom/",
-      "https://www.national-geographic.pl/feed/rdf",
-      "https://www.national-geographic.pl/feed/rdf/",
-      "https://www.national-geographic.pl/rss"
+      "https://www.national-geographic.pl/rss",
+      "https://www.national-geographic.pl/feed/rdf"
     ],
     "www.newsweek.pl": [
-      "https://www.newsweek.pl/.feed",
-      "https://www.newsweek.pl/rss.xml"
+      "https://www.newsweek.pl/rss.xml",
+      "https://www.newsweek.pl/.feed"
     ],
     "www.notebookcheck.pl": [
-      "https://www.notebookcheck.pl/Laptopy-tablety-SSD.1029.100.html",
+      "https://www.notebookcheck.pl/index.php?id=20506",
       "https://www.notebookcheck.pl/Nowinki.1029.100.html",
       "https://www.notebookcheck.pl/Nowosci.1029.100.html",
-      "https://www.notebookcheck.pl/RSS-Feed-Notebook-Reviews.8157.0.html",
       "https://www.notebookcheck.pl/RSS-Feed-Recenzje.20506.0.html",
-      "https://www.notebookcheck.pl/index.php?id=20506"
+      "https://www.notebookcheck.pl/Laptopy-tablety-SSD.1029.100.html",
+      "https://www.notebookcheck.pl/RSS-Feed-Notebook-Reviews.8157.0.html"
     ],
     "www.o2.pl": [
       "https://www.o2.pl/rss2.xml"
@@ -3596,7 +2321,7 @@
       "https://www.obserwatorlokalny.pl/rss/articles/pl"
     ],
     "www.ofeminin.pl": [
-      "https://www.ofeminin.pl/?rss"
+      "https://www.ofeminin.pl/?rss="
     ],
     "www.oswiecimonline.pl": [
       "https://www.oswiecimonline.pl/feed/"
@@ -3611,12 +2336,10 @@
     ],
     "www.parp.gov.pl": [
       "https://www.parp.gov.pl/?format=feed&type=atom",
-      "https://www.parp.gov.pl/?format=feed&type=rss",
-      "https://www.parp.gov.pl:443/?format=feed&type=atom",
-      "https://www.parp.gov.pl:443/?format=feed&type=rss"
+      "https://www.parp.gov.pl/?format=feed&type=rss"
     ],
     "www.pb.pl": [
-      "https://www.pb.pl/rss/najnowsze.xml?utm_source=RSS&utm_medium=RSS&utm_campaign=Z%20ostatniej%20chwili"
+      "https://www.pb.pl/rss/najnowsze.xml"
     ],
     "www.pgenarodowy.pl": [
       "https://feeds.feedburner.com/stadionnarodowy"
@@ -3628,54 +2351,36 @@
       "https://www.pit.pl/rss.xml"
     ],
     "www.plastech.pl": [
-      "https://www.plastech.pl/b2b/rss",
-      "https://www.plastech.pl/news/rss"
+      "https://www.plastech.pl/news/rss",
+      "https://www.plastech.pl/b2b/rss"
     ],
     "www.polsatnews.pl": [
-      "http://www.polsatnews.pl/rss/biznes.xml",
-      "http://www.polsatnews.pl/rss/kraj.xml",
-      "http://www.polsatnews.pl/rss/kultura.xml",
-      "http://www.polsatnews.pl/rss/moto.xml",
-      "http://www.polsatnews.pl/rss/polska.xml",
-      "http://www.polsatnews.pl/rss/sport.xml",
-      "http://www.polsatnews.pl/rss/swiat.xml",
-      "http://www.polsatnews.pl/rss/technologie.xml",
-      "http://www.polsatnews.pl/rss/wszystkie.xml",
-      "https://tygodnik.interia.pl/feed",
+      "https://www.polsatnews.pl/rss/technologie.xml",
       "https://www.polsatnews.pl/rss/biznes.xml",
-      "https://www.polsatnews.pl/rss/czysta-polska.xml",
       "https://www.polsatnews.pl/rss/kraj.xml",
       "https://www.polsatnews.pl/rss/kultura.xml",
       "https://www.polsatnews.pl/rss/moto.xml",
       "https://www.polsatnews.pl/rss/polska.xml",
-      "https://www.polsatnews.pl/rss/sport.xml",
       "https://www.polsatnews.pl/rss/swiat.xml",
-      "https://www.polsatnews.pl/rss/technologie.xml",
-      "https://www.polsatnews.pl/rss/wideo.xml",
       "https://www.polsatnews.pl/rss/wszystkie.xml"
     ],
     "www.polsatsport.pl": [
-      "https://www.polsatsport.pl/rss/koszykowka.xml",
       "https://www.polsatsport.pl/rss/moto.xml",
+      "https://www.polsatsport.pl/rss/siatkowka.xml",
+      "https://www.polsatsport.pl/rss/tenis.xml",
+      "https://www.polsatsport.pl/rss/wszystkie.xml",
+      "https://www.polsatsport.pl/rss/koszykowka.xml",
       "https://www.polsatsport.pl/rss/pekin-2022.xml",
       "https://www.polsatsport.pl/rss/pilkanozna.xml",
-      "https://www.polsatsport.pl/rss/pilkareczna.xml",
-      "https://www.polsatsport.pl/rss/siatkowka.xml",
-      "https://www.polsatsport.pl/rss/sportywalki.xml",
-      "https://www.polsatsport.pl/rss/tenis.xml",
-      "https://www.polsatsport.pl/rss/wszystkie.xml"
+      "https://www.polsatsport.pl/rss/pilkareczna.xml"
     ],
     "www.polska-zbrojna.pl": [
-      "http://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleFeed",
-      "http://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleInMagazineFeed",
-      "http://www.polska-zbrojna.pl/Services/Feed.svc/GetGalleryFeed",
-      "http://www.polska-zbrojna.pl/Services/Feed.svc/GetVideoFeed",
       "https://polska-zbrojna.pl/Services/Feed.svc/GetArticleFeed",
+      "https://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleFeed",
+      "https://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleInMagazineFeed",
       "https://polska-zbrojna.pl/Services/Feed.svc/GetArticleInMagazineFeed",
       "https://polska-zbrojna.pl/Services/Feed.svc/GetGalleryFeed",
       "https://polska-zbrojna.pl/Services/Feed.svc/GetVideoFeed",
-      "https://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleFeed",
-      "https://www.polska-zbrojna.pl/Services/Feed.svc/GetArticleInMagazineFeed",
       "https://www.polska-zbrojna.pl/Services/Feed.svc/GetGalleryFeed",
       "https://www.polska-zbrojna.pl/Services/Feed.svc/GetVideoFeed"
     ],
@@ -3694,140 +2399,24 @@
       "https://www.portalmorski.pl/?format=feed&type=rss"
     ],
     "www.portalsamorzadowy.pl": [
+      "https://www.portalsamorzadowy.pl/rss/pis.xml",
       "https://www.portalsamorzadowy.pl/rss/dolnoslaskie.xml",
       "https://www.portalsamorzadowy.pl/rss/edukacja.xml",
       "https://www.portalsamorzadowy.pl/rss/fundusze.xml",
       "https://www.portalsamorzadowy.pl/rss/gospodarka.xml",
       "https://www.portalsamorzadowy.pl/rss/inwestycje.xml",
       "https://www.portalsamorzadowy.pl/rss/komunikacja.xml",
-      "https://www.portalsamorzadowy.pl/rss/kujawsko_pomorskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/lodzkie.xml",
-      "https://www.portalsamorzadowy.pl/rss/lubelskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/lubuskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/malopolskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/mazowieckie.xml",
-      "https://www.portalsamorzadowy.pl/rss/opolskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/pis.xml",
-      "https://www.portalsamorzadowy.pl/rss/podkarpackie.xml",
-      "https://www.portalsamorzadowy.pl/rss/podlaskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/pomorskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/praca.xml",
-      "https://www.portalsamorzadowy.pl/rss/prawo.xml",
-      "https://www.portalsamorzadowy.pl/rss/rozmowy.xml",
-      "https://www.portalsamorzadowy.pl/rss/samorzady.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_1038.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_20254.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_20604.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_20664.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_20988.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_22481.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_22543.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_24276.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_261.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_392.xml",
-      "https://www.portalsamorzadowy.pl/rss/serwis_rss_7568.xml",
-      "https://www.portalsamorzadowy.pl/rss/slaskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/spoleczenstwo.xml",
-      "https://www.portalsamorzadowy.pl/rss/srodowisko.xml",
-      "https://www.portalsamorzadowy.pl/rss/swietokrzyskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/warminsko_mazurskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/wielkopolskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/wydarzenia.xml",
-      "https://www.portalsamorzadowy.pl/rss/zachodniopomorskie.xml",
-      "https://www.portalsamorzadowy.pl/rss/zdrowie.xml"
+      "https://www.portalsamorzadowy.pl/rss/kujawsko_pomorskie.xml"
     ],
     "www.portalspozywczy.pl": [
-      "https://www.portalspozywczy.pl/rss/alkohole.xml",
-      "https://www.portalspozywczy.pl/rss/finanse.xml",
-      "https://www.portalspozywczy.pl/rss/handel.xml",
+      "https://www.portalspozywczy.pl/rss/technologie.xml",
       "https://www.portalspozywczy.pl/rss/kawa.xml",
-      "https://www.portalspozywczy.pl/rss/logistyka.xml",
       "https://www.portalspozywczy.pl/rss/mieso.xml",
       "https://www.portalspozywczy.pl/rss/mleko.xml",
-      "https://www.portalspozywczy.pl/rss/napoje.xml",
-      "https://www.portalspozywczy.pl/rss/owoce-warzywa.xml",
-      "https://www.portalspozywczy.pl/rss/papierosy.xml",
       "https://www.portalspozywczy.pl/rss/piwo.xml",
-      "https://www.portalspozywczy.pl/rss/portalspozywczy.xml",
       "https://www.portalspozywczy.pl/rss/praca.xml",
       "https://www.portalspozywczy.pl/rss/ryby.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_10173.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_11003.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_12871.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_13835.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_139.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_1485.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_17267.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_19287.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_196.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_198.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_200.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_206.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_2130.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_218.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_2195.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_2243.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_225.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_24772.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_2594.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_26945.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_289.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_30384.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_30975.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_31001.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_3133.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_331.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_34309.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_36427.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_3768.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_39867.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_407.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_41231.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_4182.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_42081.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_42542.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_42902.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_43406.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_43811.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_44108.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_44298.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_449.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_468.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_481.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_50124.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_50636.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_51380.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_5437.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_54817.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_55339.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_5548.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_55628.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_55831.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_56356.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_56543.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_57979.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_5962.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_60115.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_60124.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_62061.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_62477.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_62497.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_62608.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_639.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_65214.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_65297.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_65429.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_66150.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_6709.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_68167.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_7820.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_8770.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_8992.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_9038.xml",
-      "https://www.portalspozywczy.pl/rss/serwis_rss_9974.xml",
-      "https://www.portalspozywczy.pl/rss/slodycze-przekaski.xml",
-      "https://www.portalspozywczy.pl/rss/technologie.xml",
-      "https://www.portalspozywczy.pl/rss/zboza-oleiste.xml"
+      "https://www.portalspozywczy.pl/rss/alkohole.xml"
     ],
     "www.ppe.pl": [
       "https://www.ppe.pl/rss.html"
@@ -3837,9 +2426,7 @@
     ],
     "www.propertydesign.pl": [
       "https://www.propertydesign.pl/rss/architektura_biura.xml",
-      "https://www.propertydesign.pl/rss/architektura_centra_handlowe.xml",
       "https://www.propertydesign.pl/rss/architektura_hotele.xml",
-      "https://www.propertydesign.pl/rss/architektura_przestrzen_publiczna.xml",
       "https://www.propertydesign.pl/rss/dossier.xml",
       "https://www.propertydesign.pl/rss/dzial_architektura.xml",
       "https://www.propertydesign.pl/rss/informacje.xml",
@@ -3848,118 +2435,37 @@
       "https://www.propertydesign.pl/rss/w_obiektywie.xml"
     ],
     "www.propertynews.pl": [
+      "https://www.propertynews.pl/rss/technologie.xml",
       "https://www.propertynews.pl/rss/biura.xml",
-      "https://www.propertynews.pl/rss/centra-handlowe.xml",
       "https://www.propertynews.pl/rss/finanse.xml",
       "https://www.propertynews.pl/rss/galerie.xml",
       "https://www.propertynews.pl/rss/hotele.xml",
-      "https://www.propertynews.pl/rss/inwestycje.xml",
       "https://www.propertynews.pl/rss/magazyny.xml",
-      "https://www.propertynews.pl/rss/najwazniejsze-informacje.xml",
       "https://www.propertynews.pl/rss/opinie.xml",
-      "https://www.propertynews.pl/rss/prawo.xml",
-      "https://www.propertynews.pl/rss/raporty.xml",
-      "https://www.propertynews.pl/rss/sylwetki.xml",
-      "https://www.propertynews.pl/rss/technologie.xml",
-      "https://www.propertynews.pl/rss/tereny-inwestycyjne.xml",
-      "https://www.propertynews.pl/rss/wykonawstwo-i-uslugi.xml"
+      "https://www.propertynews.pl/rss/prawo.xml"
     ],
     "www.proto.pl": [
       "https://www.proto.pl/feed/"
     ],
     "www.przegladpiaseczynski.pl": [
       "https://www.przegladpiaseczynski.pl/rss/articles/pl",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/10/konstancin-jeziorna",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/10/konstancin-jeziorna-wiadomosci-z-ostatniej-chwili",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/11/lesznowola",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/11/lesznowola-wiadomosci-z-ostatniej-chwili",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/12/piaseczno",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/13/prazmow",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/13/prazmow-wiadomosci-z-ostatniej-chwili",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/14/tarczyn",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/14/tarczyn-wiadomosci-z-ostatniej-chwili",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/172/dom-i-ogrod",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/24/historia",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/32/kultura-i-rozrywka",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/48/spoleczenstwo",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/55/sport",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/64/zdrowie",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/88/kronika-policyjna",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/88/kronika-policyjna-piaseczno-na-sygnale",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/89/edukacja",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/9/gora-kalwaria",
-      "https://www.przegladpiaseczynski.pl/rss/articles/pl/9/gora-kalwaria-wiadomosci-z-ostatniej-chwili",
       "https://www.przegladpiaseczynski.pl/rss/classifieds/pl",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/118/nieruchomosci-wynajem",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/119/nieruchomosci-kupno",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/120/nieruchomosci-sprzedaz",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/122/dam-prace",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/124/szukam-pracy",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/126/auto-moto-kupie",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/127/auto-moto-sprzedam",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/128/uslugi",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/129/nauka",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/130/kupie",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/131/sprzedam",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/132/zdrowie",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/133/rozne",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/134/finanse",
-      "https://www.przegladpiaseczynski.pl/rss/classifieds/pl/135/matrymonialne",
       "https://www.przegladpiaseczynski.pl/rss/companies/pl",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/136/budownictwo-dom-i-ogrod",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/137/finanse",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/138/gastronomia-i-catering",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/142/komputery-i-internet",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/143/zdrowie",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/145/motoryzacja",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/148/edukacja-przedszkola-szkoly-zajecia-dodatkowe",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/149/hotelarstwo-noclegi-sale-przyjecia",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/150/sport-rekreacja",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/152/media-lokalne",
-      "https://www.przegladpiaseczynski.pl/rss/companies/pl/170/galerie-handlowe",
       "https://www.przegladpiaseczynski.pl/rss/events/pl",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/155/sport",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/156/plenerowe",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/157/dla-dzieci",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/158/koncerty",
-      "https://www.przegladpiaseczynski.pl/rss/events/pl/163/spotkanie"
+      "https://www.przegladpiaseczynski.pl/rss/articles/pl/10/konstancin-jeziorna",
+      "https://www.przegladpiaseczynski.pl/rss/articles/pl/11/lesznowola",
+      "https://www.przegladpiaseczynski.pl/rss/articles/pl/12/piaseczno",
+      "https://www.przegladpiaseczynski.pl/rss/articles/pl/13/prazmow"
     ],
     "www.pulshr.pl": [
       "https://www.pulshr.pl/rss/bpo.xml",
       "https://www.pulshr.pl/rss/csr.xml",
       "https://www.pulshr.pl/rss/edukacja.xml",
-      "https://www.pulshr.pl/rss/employer-branding.xml",
       "https://www.pulshr.pl/rss/fmcg.xml",
-      "https://www.pulshr.pl/rss/kadry-w-administracji.xml",
       "https://www.pulshr.pl/rss/po-godzinach.xml",
       "https://www.pulshr.pl/rss/pr-wewnetrzny.xml",
-      "https://www.pulshr.pl/rss/praca-tymczasowa.xml",
       "https://www.pulshr.pl/rss/prawo-pracy.xml",
-      "https://www.pulshr.pl/rss/przemysl.xml",
-      "https://www.pulshr.pl/rss/pulshr.xml",
-      "https://www.pulshr.pl/rss/rekrutacja.xml",
-      "https://www.pulshr.pl/rss/restrukturyzacja.xml",
-      "https://www.pulshr.pl/rss/rynek-zdrowia.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_10553.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_17744.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_20321.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_28122.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_37230.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_44289.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_48773.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_50597.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_52147.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_54387.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_57616.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_59380.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_59381.xml",
-      "https://www.pulshr.pl/rss/serwis_rss_59382.xml",
-      "https://www.pulshr.pl/rss/start-upy.xml",
-      "https://www.pulshr.pl/rss/wynagrodzenia.xml",
-      "https://www.pulshr.pl/rss/wywiady.xml",
-      "https://www.pulshr.pl/rss/zarzadzanie.xml",
-      "https://www.pulshr.pl/rss/zmiany-kadrowe.xml",
-      "https://www.pulshr.pl/rss/zwiazki-zawodowe.xml"
+      "https://www.pulshr.pl/rss/przemysl.xml"
     ],
     "www.purepc.pl": [
       "https://www.purepc.pl/rss_all.xml",
@@ -3967,7 +2473,6 @@
       "https://www.purepc.pl/rss_news.xml"
     ],
     "www.radiobielsko.pl": [
-      "http://www.radiobielsko.pl/rss/wiadomosci",
       "https://www.radiobielsko.pl/feed/",
       "https://www.radiobielsko.pl/rss/wiadomosci"
     ],
@@ -3983,77 +2488,17 @@
     "www.rmf.fm": [
       "https://www.rmf.fm/f/magazyn/rss.xml",
       "https://www.rmf.fm/movies/rss.xml",
-      "https://www.rmf.fm/r/magazyn/rss.xml",
-      "https://www.rmf24.pl/ekonomia/feed",
-      "https://www.rmf24.pl/fakty/feed",
-      "https://www.rmf24.pl/fakty/podsumowanie-dnia/feed",
-      "https://www.rmf24.pl/fakty/polityka/feed",
-      "https://www.rmf24.pl/fakty/polska/feed",
-      "https://www.rmf24.pl/fakty/swiat/feed",
-      "https://www.rmf24.pl/feed",
-      "https://www.rmf24.pl/filmy/feed",
-      "https://www.rmf24.pl/goraca-linia/wasze-fakty/feed",
-      "https://www.rmf24.pl/kultura/feed",
-      "https://www.rmf24.pl/nauka/feed",
-      "https://www.rmf24.pl/regiony/feed",
-      "https://www.rmf24.pl/regiony/krakow/feed",
-      "https://www.rmf24.pl/regiony/lodz/feed",
-      "https://www.rmf24.pl/regiony/lublin/feed",
-      "https://www.rmf24.pl/regiony/olsztyn/feed",
-      "https://www.rmf24.pl/regiony/poznan/feed",
-      "https://www.rmf24.pl/regiony/rzeszow/feed",
-      "https://www.rmf24.pl/regiony/slaskie/feed",
-      "https://www.rmf24.pl/regiony/szczecin/feed",
-      "https://www.rmf24.pl/regiony/trojmiasto/feed",
-      "https://www.rmf24.pl/regiony/warszawa/feed",
-      "https://www.rmf24.pl/regiony/wroclaw/feed",
-      "https://www.rmf24.pl/regiony/zakopane/feed",
-      "https://www.rmf24.pl/rozrywka/ciekawostki/feed",
-      "https://www.rmf24.pl/sport/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/komentarze/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/popoludniowa-rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/poranna-rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa-o-7/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa-poludnie/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/wywiady/feed"
+      "https://www.rmf.fm/r/magazyn/rss.xml"
     ],
     "www.rmf24.pl": [
+      "https://www.rmf24.pl/feed",
       "https://www.rmf24.pl/ekonomia/feed",
       "https://www.rmf24.pl/fakty/feed",
-      "https://www.rmf24.pl/fakty/podsumowanie-dnia/feed",
       "https://www.rmf24.pl/fakty/polityka/feed",
       "https://www.rmf24.pl/fakty/polska/feed",
       "https://www.rmf24.pl/fakty/swiat/feed",
-      "https://www.rmf24.pl/feed",
       "https://www.rmf24.pl/filmy/feed",
-      "https://www.rmf24.pl/goraca-linia/wasze-fakty/feed",
-      "https://www.rmf24.pl/kultura/feed",
-      "https://www.rmf24.pl/nauka/feed",
-      "https://www.rmf24.pl/regiony/feed",
-      "https://www.rmf24.pl/regiony/krakow/feed",
-      "https://www.rmf24.pl/regiony/lodz/feed",
-      "https://www.rmf24.pl/regiony/lublin/feed",
-      "https://www.rmf24.pl/regiony/olsztyn/feed",
-      "https://www.rmf24.pl/regiony/poznan/feed",
-      "https://www.rmf24.pl/regiony/rzeszow/feed",
-      "https://www.rmf24.pl/regiony/slaskie/feed",
-      "https://www.rmf24.pl/regiony/szczecin/feed",
-      "https://www.rmf24.pl/regiony/trojmiasto/feed",
-      "https://www.rmf24.pl/regiony/warszawa/feed",
-      "https://www.rmf24.pl/regiony/wroclaw/feed",
-      "https://www.rmf24.pl/regiony/zakopane/feed",
-      "https://www.rmf24.pl/rozrywka/ciekawostki/feed",
-      "https://www.rmf24.pl/sport/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/komentarze/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/popoludniowa-rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/poranna-rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa-o-7/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa-poludnie/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/rozmowa/feed",
-      "https://www.rmf24.pl/tylko-w-rmf24/wywiady/feed"
+      "https://www.rmf24.pl/kultura/feed"
     ],
     "www.rockmetal.pl": [
       "https://www.rockmetal.pl/rss/rockmetal_news.rss"
@@ -4063,17 +2508,14 @@
       "https://roslinyakwariowe.pl/?format=feed&type=rss"
     ],
     "www.rp.pl": [
-      "https://energia.rp.pl/rss/4351-energetyka",
-      "https://energia.rp.pl/rss/4471-atom",
-      "https://www.rp.pl/rss/1-wydarzenia",
       "https://www.rp.pl/rss/1019",
       "https://www.rp.pl/rss/1056",
       "https://www.rp.pl/rss/11-kraj",
-      "https://www.rp.pl/rss/261-kultura",
-      "https://www.rp.pl/rss/451-ekonomia",
-      "https://www.rp.pl/rss/671-prawo",
       "https://www.rp.pl/rss_main",
-      "https://www.rp.pl/rss_main?unknown-old-rss"
+      "https://energia.rp.pl/rss/4351-energetyka",
+      "https://energia.rp.pl/rss/4471-atom",
+      "https://www.rp.pl/rss/1-wydarzenia",
+      "https://www.rp.pl/rss/261-kultura"
     ],
     "www.rybnik.com.pl": [
       "https://www.rybnik.com.pl/feed,feed0.html"
@@ -4081,59 +2523,22 @@
     "www.rynekzdrowia.pl": [
       "https://www.rynekzdrowia.pl/Kanal/all.html",
       "https://www.rynekzdrowia.pl/Kanal/all.xml",
+      "https://www.rynekzdrowia.pl/Kanal/nauka.xml",
+      "https://www.rynekzdrowia.pl/Kanal/prawo.xml",
+      "https://www.rynekzdrowia.pl/Kanal/uslugi.xml",
       "https://www.rynekzdrowia.pl/Kanal/aparatura.xml",
       "https://www.rynekzdrowia.pl/Kanal/badania.xml",
-      "https://www.rynekzdrowia.pl/Kanal/diabetologia.xml",
-      "https://www.rynekzdrowia.pl/Kanal/farmacja.xml",
-      "https://www.rynekzdrowia.pl/Kanal/finanse.xml",
-      "https://www.rynekzdrowia.pl/Kanal/godziny.xml",
-      "https://www.rynekzdrowia.pl/Kanal/informatyka.html",
-      "https://www.rynekzdrowia.pl/Kanal/informatyka.xml",
-      "https://www.rynekzdrowia.pl/Kanal/inwestycje.xml",
-      "https://www.rynekzdrowia.pl/Kanal/nauka.xml",
-      "https://www.rynekzdrowia.pl/Kanal/polityka_zdrowotna.xml",
-      "https://www.rynekzdrowia.pl/Kanal/polska_i_swiat.xml",
-      "https://www.rynekzdrowia.pl/Kanal/prawo.xml",
-      "https://www.rynekzdrowia.pl/Kanal/ubezpieczenia.xml",
-      "https://www.rynekzdrowia.pl/Kanal/uslugi.xml",
-      "https://www.rynekzdrowia.pl/Kanal/wywiady.xml"
+      "https://www.rynekzdrowia.pl/Kanal/diabetologia.xml"
     ],
     "www.scigacz.pl": [
-      "https://rss.scigacz.pl/1_4_mili_i_inne_wyscigi.xml",
+      "https://rss.scigacz.pl/rss.xml",
       "https://rss.scigacz.pl/2liga.xml",
       "https://rss.scigacz.pl/ekstraklasa.xml",
       "https://rss.scigacz.pl/enduro.xml",
       "https://rss.scigacz.pl/filmy.xml",
       "https://rss.scigacz.pl/fmx.xml",
       "https://rss.scigacz.pl/freestyle.xml",
-      "https://rss.scigacz.pl/liga_angielska.xml",
-      "https://rss.scigacz.pl/liga_rosyjska.xml",
-      "https://rss.scigacz.pl/liga_szwedzka.xml",
-      "https://rss.scigacz.pl/mistrostwa_europy.xml",
-      "https://rss.scigacz.pl/motocross.xml",
-      "https://rss.scigacz.pl/motocykle.xml",
-      "https://rss.scigacz.pl/motogp.xml",
-      "https://rss.scigacz.pl/offroad.xml",
-      "https://rss.scigacz.pl/quady.xml",
-      "https://rss.scigacz.pl/quady_cross_country.xml",
-      "https://rss.scigacz.pl/quady_motocross.xml",
-      "https://rss.scigacz.pl/quady_przeprawy.xml",
-      "https://rss.scigacz.pl/quady_supermoto.xml",
-      "https://rss.scigacz.pl/quady_wiadomosci.xml",
-      "https://rss.scigacz.pl/rss.xml",
-      "https://rss.scigacz.pl/skutery.xml",
-      "https://rss.scigacz.pl/sport.xml",
-      "https://rss.scigacz.pl/stunt.xml",
-      "https://rss.scigacz.pl/supermoto.xml",
-      "https://rss.scigacz.pl/trial.xml",
-      "https://rss.scigacz.pl/wiadomosci.xml",
-      "https://rss.scigacz.pl/wmmp.xml",
-      "https://rss.scigacz.pl/wsbk.xml",
-      "https://rss.scigacz.pl/wyscigi.xml",
-      "https://rss.scigacz.pl/zdjecia.xml",
-      "https://rss.scigacz.pl/zdjecia_galerie.xml",
-      "https://rss.scigacz.pl/zdjecia_uzytkownicy.xml",
-      "https://rss.scigacz.pl/zuzel.xml"
+      "https://rss.scigacz.pl/liga_angielska.xml"
     ],
     "www.sejm.gov.pl": [
       "https://www.sejm.gov.pl/rss.nsf/feed.xsp?symbol=NEWS"
@@ -4145,33 +2550,30 @@
       "https://www.sosnowiec.pl/feed/"
     ],
     "www.sport.pl": [
-      "http://rss.gazeta.pl/pub/rss/sport.xml",
       "https://www.sport.pl/pub/rss/koszykowka.htm",
       "https://www.sport.pl/pub/rss/koszykowka.xml",
       "https://www.sport.pl/pub/rss/sport.xml",
-      "https://www.sport.pl/pub/rss/sport/pilka_nozna.htm",
-      "https://www.sport.pl/pub/rss/sport/pilka_nozna.xml",
       "https://www.sport.pl/pub/rss/sportf1.htm",
-      "https://www.sport.pl/pub/rss/sportf1.xml"
+      "https://www.sport.pl/pub/rss/sportf1.xml",
+      "https://www.sport.pl/pub/rss/sport/pilka_nozna.htm",
+      "https://www.sport.pl/pub/rss/sport/pilka_nozna.xml"
     ],
     "www.starnowa.tv": [
       "https://www.starnowa.tv/feed/"
     ],
     "www.stodola.pl": [
-      "https://www.stodola.pl/aktualnosci?action=rss",
-      "https://www.stodola.pl/koncerty?action=rss"
+      "https://www.stodola.pl/koncerty?action=rss",
+      "https://www.stodola.pl/aktualnosci?action=rss"
     ],
     "www.supertydzien.pl": [
       "https://www.supertydzien.pl/rss/articles/pl",
+      "https://www.supertydzien.pl/rss/companies/pl",
+      "https://www.supertydzien.pl/rss/events/pl",
+      "https://www.supertydzien.pl/rss/galleries/pl",
       "https://www.supertydzien.pl/rss/articles/pl/197/kraj-swiat",
       "https://www.supertydzien.pl/rss/articles/pl/43/krasnystaw",
       "https://www.supertydzien.pl/rss/articles/pl/54/wlodawa",
-      "https://www.supertydzien.pl/rss/articles/pl/66/sport",
-      "https://www.supertydzien.pl/rss/articles/pl/67/wiadomosci",
-      "https://www.supertydzien.pl/rss/classifieds/pl",
-      "https://www.supertydzien.pl/rss/companies/pl",
-      "https://www.supertydzien.pl/rss/events/pl",
-      "https://www.supertydzien.pl/rss/galleries/pl"
+      "https://www.supertydzien.pl/rss/articles/pl/67/wiadomosci"
     ],
     "www.tabletowo.pl": [
       "https://www.tabletowo.pl/feed/",
@@ -4182,40 +2584,37 @@
     ],
     "www.tcz.pl": [
       "https://www.tcz.pl/rss/aktualnosci/",
-      "https://www.tcz.pl/rss/aktualnosci/sitemap.xml",
       "https://www.tcz.pl/rss/imprezy/sitemap.xml",
-      "https://www.tcz.pl/rss/sport/sitemap.xml",
-      "https://www.tcz.pl/rss/telewizja/sitemap.xml"
+      "https://www.tcz.pl/rss/telewizja/sitemap.xml",
+      "https://www.tcz.pl/rss/aktualnosci/sitemap.xml",
+      "https://www.tcz.pl/rss/sport/sitemap.xml"
     ],
     "www.telepolis.pl": [
       "https://www.telepolis.pl/rss",
       "https://www.telepolis.pl/rss/news.php"
     ],
     "www.teraz-srodowisko.pl": [
-      "https://www.teraz-srodowisko.pl/rss.php",
-      "https://www.teraz-srodowisko.pl/rss/"
+      "https://www.teraz-srodowisko.pl/rss/",
+      "https://www.teraz-srodowisko.pl/rss.php"
     ],
     "www.terazmuzyka.pl": [
       "https://www.terazmuzyka.pl/feed/"
     ],
     "www.theillest.pl": [
-      "http://feeds.feedburner.com/TheIllest",
-      "https://www.theillest.pl/feed/"
+      "https://www.theillest.pl/feed/",
+      "http://feeds.feedburner.com/TheIllest"
     ],
     "www.tokfm.pl": [
-      "https://audycje.tokfm.pl/rss-feed/273,Szkoda-czasu-na-zle-seriale",
-      "https://audycje.tokfm.pl/rss-feed/334,Goscinnie-Wyborcza-8-10",
-      "https://audycje.tokfm.pl/rss-feed/457,Techstorie",
-      "https://audycje.tokfm.pl/rss-feed/679,Goscinnie-Konflikt-interesow",
       "https://audycje.tokfm.pl/rss-free",
+      "https://audycje.tokfm.pl/rss-feed/457,Techstorie",
       "https://www.tokfm.pl/pub/rss/tokfmpl_biznes.xml",
       "https://www.tokfm.pl/pub/rss/tokfmpl_glowne.xml",
       "https://www.tokfm.pl/pub/rss/tokfmpl_polityka.xml",
       "https://www.tokfm.pl/pub/rss/tokfmpl_polska.xml",
-      "https://www.tokfm.pl/pub/rss/tokfmpl_swiat.xml"
+      "https://www.tokfm.pl/pub/rss/tokfmpl_swiat.xml",
+      "https://audycje.tokfm.pl/rss-feed/273,Szkoda-czasu-na-zle-seriale"
     ],
     "www.tvp.info": [
-      "http://www.tvp.info/tvp.info/rss+xml.php",
       "https://www.tvp.info/tvp.info/rss+xml.php"
     ],
     "www.tvpolsat.info": [
@@ -4247,110 +2646,61 @@
       "https://www.wieliczkacity.pl/mod_rss"
     ],
     "www.wirtualnemedia.pl": [
-      "http://blog.wirtualnemedia.pl/category/bez-kategorii/feed",
-      "http://blog.wirtualnemedia.pl/category/telewizja/feed",
       "http://blog.wirtualnemedia.pl/feed",
-      "http://blog.wirtualnemedia.pl/marcin-szumichora/feed",
-      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-10/feed",
-      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-11/feed",
-      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-3/feed",
-      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualnemedia-wirtualne-media/feed",
       "http://blog.wirtualnemedia.pl/regulamin/feed",
       "http://tv.wirtualnemedia.pl/rss.xml",
-      "https://www.wirtualnemedia.pl/rss/aktualnosci",
-      "https://www.wirtualnemedia.pl/rss/wirtualnemedia_rss.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_gospodarka.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_internet.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_kulturarozrywka.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_marketing.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_prasa.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_radio.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_reklama.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_relations.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_telekomunikacja.xml",
-      "https://www.wirtualnemedia.pl/rss/wm_telewizja_rss.xml"
+      "http://blog.wirtualnemedia.pl/category/bez-kategorii/feed",
+      "http://blog.wirtualnemedia.pl/category/telewizja/feed",
+      "http://blog.wirtualnemedia.pl/marcin-szumichora/feed",
+      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-10/feed",
+      "http://blog.wirtualnemedia.pl/marcin-szumichora/post/marcin-szumichora-wirtualne-media-wirtualnemedia-pl-11/feed"
     ],
     "www.wkatowicach.eu": [
       "https://www.wkatowicach.eu/rss"
     ],
     "www.wprost.pl": [
-      "https://historia.wprost.pl/rss",
       "https://pogoda.wprost.pl/rss",
-      "https://rozrywka.wprost.pl/rss",
-      "https://rozrywka.wprost.pl/rss/gwiazdy",
-      "https://rozrywka.wprost.pl/rss/news",
-      "https://rozrywka.wprost.pl/rss/quizy",
-      "https://rozrywka.wprost.pl/rss/seriale",
-      "https://rozrywka.wprost.pl/rss/telewizja",
-      "https://rozrywka.wprost.pl/rss/zwiastuny",
-      "https://sport.wprost.pl/rss",
-      "https://sport.wprost.pl/rss/pilka-nozna",
-      "https://sport.wprost.pl/rss/siatkowka",
       "https://www.wprost.pl/rss",
-      "https://www.wprost.pl/rss/forum",
-      "https://www.wprost.pl/rss/historia",
-      "https://www.wprost.pl/rss/kraj",
-      "https://www.wprost.pl/rss/kultura",
-      "https://www.wprost.pl/rss/opinie-i-komentarze",
-      "https://www.wprost.pl/rss/pogoda",
-      "https://www.wprost.pl/rss/polityka",
-      "https://www.wprost.pl/rss/premium",
-      "https://www.wprost.pl/rss/prime-time",
-      "https://www.wprost.pl/rss/quizy",
-      "https://www.wprost.pl/rss/sport",
-      "https://www.wprost.pl/rss/swiat",
-      "https://www.wprost.pl/rss/tylko-u-nas",
-      "https://www.wprost.pl/rss/wiadomosci",
-      "https://www.wprost.pl/rss/wybory-2019",
-      "https://www.wprost.pl/rss/zycie"
+      "https://historia.wprost.pl/rss",
+      "https://rozrywka.wprost.pl/rss",
+      "https://sport.wprost.pl/rss",
+      "https://rozrywka.wprost.pl/rss/news",
+      "https://rozrywka.wprost.pl/rss/gwiazdy",
+      "https://rozrywka.wprost.pl/rss/quizy"
     ],
     "www.wroclaw.pl": [
-      "https://www.wroclaw.pl/akademicki-wroclaw/rss",
-      "https://www.wroclaw.pl/akademicki-wroclaw/rss/",
-      "https://www.wroclaw.pl/dla-mieszkanca/rss",
-      "https://www.wroclaw.pl/dla-mieszkanca/rss/",
-      "https://www.wroclaw.pl/komunikacja/rss",
-      "https://www.wroclaw.pl/komunikacja/rss/",
-      "https://www.wroclaw.pl/kultura/rss",
-      "https://www.wroclaw.pl/kultura/rss/",
-      "https://www.wroclaw.pl/przedsiebiorczy-wroclaw/rss",
-      "https://www.wroclaw.pl/przedsiebiorczy-wroclaw/rss/",
-      "https://www.wroclaw.pl/rozmawia/rss",
-      "https://www.wroclaw.pl/rozmawia/rss/",
-      "https://www.wroclaw.pl/sport/rss",
-      "https://www.wroclaw.pl/sport/rss/",
       "https://www.wroclaw.pl/ua/rss",
-      "https://www.wroclaw.pl/ua/rss/",
+      "https://www.wroclaw.pl/dla-mieszkanca/rss",
+      "https://www.wroclaw.pl/komunikacja/rss",
+      "https://www.wroclaw.pl/kultura/rss",
+      "https://www.wroclaw.pl/rozmawia/rss",
       "https://www.wroclaw.pl/urzad/rss",
-      "https://www.wroclaw.pl/urzad/rss/",
       "https://www.wroclaw.pl/zielony-wroclaw/rss",
-      "https://www.wroclaw.pl/zielony-wroclaw/rss/"
+      "https://www.wroclaw.pl/akademicki-wroclaw/rss"
     ],
     "www.wysokieobcasy.pl": [
       "https://www.wysokieobcasy.pl/pub/rss/wysokieobcasy.xml"
     ],
     "wyborcza.pl": [
-      "http://rss.gazeta.pl/pub/rss/najnowsze_wyborcza.xml",
       "https://wyborcza.pl/pub/rss/gazetawyborcza_kraj.xml",
       "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml"
     ],
     "wykop.pl": [
       "https://www.wykop.pl/rss/",
-      "https://www.wykop.pl/rss/upcoming/",
       "https://wykop.pl/rss",
       "https://wykop.pl/rss/comments",
-      "https://wykop.pl/rss/upcoming"
+      "https://wykop.pl/rss/upcoming",
+      "https://www.wykop.pl/rss/upcoming/"
     ],
     "wysoglad.blog.deon.pl": [
-      "https://wysoglad.blog.deon.pl/2018/10/03/otwarcie-szostej-pieczeci/feed/",
-      "https://wysoglad.blog.deon.pl/2018/10/14/drzewo-zycia/feed/",
-      "https://wysoglad.blog.deon.pl/2018/10/24/ostatnia-wieczerza/feed/",
-      "https://wysoglad.blog.deon.pl/2020/11/22/mniescie-uczynili/feed/",
       "https://wysoglad.blog.deon.pl/feed/",
+      "https://wysoglad.blog.deon.pl/2018/10/14/drzewo-zycia/feed/",
       "https://wysoglad.blog.deon.pl/tag/abstrakcja/feed/",
       "https://wysoglad.blog.deon.pl/tag/ignacy/feed/",
       "https://wysoglad.blog.deon.pl/tag/pascha/feed/",
-      "https://wysoglad.blog.deon.pl/tag/swieta-rodzina/feed/"
+      "https://wysoglad.blog.deon.pl/tag/swieta-rodzina/feed/",
+      "https://wysoglad.blog.deon.pl/2018/10/03/otwarcie-szostej-pieczeci/feed/",
+      "https://wysoglad.blog.deon.pl/2018/10/24/ostatnia-wieczerza/feed/"
     ],
     "wysokieobcasy.pl": [
       "https://www.wysokieobcasy.pl/pub/rss/wysokieobcasy.xml"

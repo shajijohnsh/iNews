@@ -1,8 +1,8 @@
 {
   "country_code": "RU",
   "language_code": "RU",
-  "total_domains": 368,
-  "total_feeds": 1879,
+  "total_domains": 366,
+  "total_feeds": 876,
   "feeds": {
     "116.ru": [
       "https://116.ru/rss-feeds/rss.xml"
@@ -20,45 +20,21 @@
       "https://1tulatv.ru/news/rss/"
     ],
     "24rus.ru": [
-      "http://24rus.ru/yandex/month.xml",
-      "http://24rus.ru/yandex/news.xml",
-      "https://24rus.ru/yandex/month.xml",
-      "https://24rus.ru/yandex/news.xml"
+      "https://24rus.ru/yandex/news.xml",
+      "https://24rus.ru/yandex/month.xml"
     ],
     "29.ru": [
       "https://29.ru/rss-feeds/rss.xml"
     ],
     "3dnews.ru": [
-      "https://3dnews.ru/auto/rss",
+      "https://3dnews.ru/news/main/rss",
       "https://3dnews.ru/breaking/rss/",
-      "https://3dnews.ru/breaking/rss/.com",
-      "https://3dnews.ru/communication/rss",
+      "https://3dnews.ru/news/rss",
+      "https://3dnews.ru/auto/rss",
       "https://3dnews.ru/cooling/rss",
       "https://3dnews.ru/cpu/rss",
       "https://3dnews.ru/digital/rss",
-      "https://3dnews.ru/display/rss",
-      "https://3dnews.ru/editorial/rss",
-      "https://3dnews.ru/gadgets/rss/",
-      "https://3dnews.ru/games/rss",
-      "https://3dnews.ru/games/rss/",
-      "https://3dnews.ru/hardware-news/rss",
-      "https://3dnews.ru/mobile/rss",
-      "https://3dnews.ru/motherboard/rss",
-      "https://3dnews.ru/multimedia/rss",
-      "https://3dnews.ru/news/main/rss",
-      "https://3dnews.ru/news/rss",
-      "https://3dnews.ru/news/rss/",
-      "https://3dnews.ru/offsyanka/rss",
-      "https://3dnews.ru/phone/rss",
-      "https://3dnews.ru/smart-things/rss",
-      "https://3dnews.ru/software-news/rss",
-      "https://3dnews.ru/software-news/rss/",
-      "https://3dnews.ru/software/rss",
-      "https://3dnews.ru/storage/rss",
-      "https://3dnews.ru/tablets/rss",
-      "https://3dnews.ru/video/rss",
-      "https://www.3dnews.ru/games/rss/",
-      "https://www.3dnews.ru/software-news/rss/"
+      "https://3dnews.ru/display/rss"
     ],
     "45.ru": [
       "https://45.ru/rss-feeds/rss.xml"
@@ -70,8 +46,8 @@
       "https://59.ru/rss-feeds/rss.xml"
     ],
     "5koleso.ru": [
-      "https://5koleso.ru/articles/novosti/nazvany-sroki-nachala-serijnogo-proizvodstva-elektromobilya-atom-zhdat-ostalos-sovsem-nedolgo/feed/",
-      "https://5koleso.ru/feed/"
+      "https://5koleso.ru/feed/",
+      "https://5koleso.ru/articles/novosti/nazvany-sroki-nachala-serijnogo-proizvodstva-elektromobilya-atom-zhdat-ostalos-sovsem-nedolgo/feed/"
     ],
     "63.ru": [
       "https://63.ru/rss-feeds/rss.xml"
@@ -90,23 +66,13 @@
     ],
     "7days.ru": [
       "https://7days.ru/rss/all/",
-      "https://7days.ru/rss/section/astro",
+      "https://m.7days.ru/rss/all/",
+      "https://7days.ru/rss/section/news",
       "https://7days.ru/rss/section/beauty",
-      "https://7days.ru/rss/section/caravan-collection/",
       "https://7days.ru/rss/section/caravan/",
       "https://7days.ru/rss/section/dosug",
-      "https://7days.ru/rss/section/entertainment",
-      "https://7days.ru/rss/section/fashion",
       "https://7days.ru/rss/section/kids",
-      "https://7days.ru/rss/section/kino",
-      "https://7days.ru/rss/section/lifestyle",
-      "https://7days.ru/rss/section/news",
-      "https://7days.ru/rss/section/promokodi",
-      "https://7days.ru/rss/section/stars",
-      "https://7days.ru/rss/section/style",
-      "https://7days.ru/rss/section/tags",
-      "https://7days.ru/rss/section/video",
-      "https://m.7days.ru/rss/all/"
+      "https://7days.ru/rss/section/kino"
     ],
     "86.ru": [
       "https://86.ru/rss-feeds/rss.xml"
@@ -118,8 +84,8 @@
       "https://admin.klops.ru/rss/rss"
     ],
     "agroinvestor.ru": [
-      "https://www.agroinvestor.ru/feed/public-agroinvestor-articles.xml",
       "https://www.agroinvestor.ru/feed/public-agronews.xml",
+      "https://www.agroinvestor.ru/feed/public-agroinvestor-articles.xml",
       "https://www.agroinvestor.ru/feed/public-agrotechnika-articles.xml"
     ],
     "akm.ru": [
@@ -129,36 +95,14 @@
       "https://allfest.ru/taxonomy/term/12491/feed"
     ],
     "alta.ru": [
-      "http://www.alta.ru/rss/external_news/",
-      "http://www.alta.ru/rss/full/",
-      "http://www.alta.ru/rss/laws_news/",
+      "https://www.alta.ru/rss/news/",
+      "https://www.alta.ru/rss/full/",
+      "https://www.alta.ru/rss/external_news/",
+      "https://www.alta.ru/rss/laws_news/",
       "https://www.alta.ru/rss/alta-gtd/",
       "https://www.alta.ru/rss/alta-svh/",
       "https://www.alta.ru/rss/article/",
-      "https://www.alta.ru/rss/cfo_news/",
-      "https://www.alta.ru/rss/dvfo_news/",
-      "https://www.alta.ru/rss/expert_opinion/",
-      "https://www.alta.ru/rss/external_news/",
-      "https://www.alta.ru/rss/full/",
-      "https://www.alta.ru/rss/gtd-server/",
-      "https://www.alta.ru/rss/invoice/",
-      "https://www.alta.ru/rss/laws_news/",
-      "https://www.alta.ru/rss/logistics_news/",
-      "https://www.alta.ru/rss/news/",
-      "https://www.alta.ru/rss/pfo_news/",
-      "https://www.alta.ru/rss/programsnews/",
-      "https://www.alta.ru/rss/railtax/",
-      "https://www.alta.ru/rss/schet-brok/",
-      "https://www.alta.ru/rss/sfo_news/",
-      "https://www.alta.ru/rss/skfo_news/",
-      "https://www.alta.ru/rss/szfo_news/",
-      "https://www.alta.ru/rss/taksa/",
-      "https://www.alta.ru/rss/tambrok/",
-      "https://www.alta.ru/rss/tamdoc/",
-      "https://www.alta.ru/rss/ts_news/",
-      "https://www.alta.ru/rss/ufo_news/",
-      "https://www.alta.ru/rss/yfo_news/",
-      "https://www.alta.ru/rss/zapolnitel/"
+      "https://www.alta.ru/rss/cfo_news/"
     ],
     "amic.ru": [
       "https://www.amic.ru/rss/"
@@ -170,30 +114,28 @@
       "https://antennadaily.ru/feed/"
     ],
     "app2top.ru": [
+      "https://app2top.ru/news/feed",
       "https://app2top.ru/feed",
-      "https://app2top.ru/feed/atom",
-      "https://app2top.ru/news/feed"
+      "https://app2top.ru/feed/atom"
     ],
     "applespbevent.ru": [
       "https://applespbevent.ru/rss/"
     ],
     "archi.ru": [
-      "https://archi.ru/events/news/news_rus_rss.xml",
+      "https://archi.ru/rss.xml",
       "https://archi.ru/foreign/news/news_rss.xml",
-      "https://archi.ru/rss.xml"
+      "https://archi.ru/events/news/news_rus_rss.xml"
     ],
     "argumenti.ru": [
       "https://argumenti.ru/rss/argumenti_online.xml"
     ],
     "asn24.ru": [
-      "https://asn24.ru/news/rss.php",
-      "https://asn24.ru:443/news/rss.php"
+      "https://asn24.ru/news/rss.php"
     ],
     "atomic-energy.ru": [
       "https://www.atomic-energy.ru/news/rss.xml"
     ],
     "atorus.ru": [
-      "http://www.atorus.ru/news/rss.xml",
       "https://www.atorus.ru/news/rss.xml"
     ],
     "auto.mail.ru": [
@@ -210,7 +152,6 @@
       "https://www.baikal-daily.ru/news/rss/"
     ],
     "baikal-media.ru": [
-      "http://www.baikal-media.ru/rss/news.php",
       "https://www.baikal-media.ru/rss/news.php",
       "https://www.baikal-media.ru/rss/section/sport.php"
     ],
@@ -218,8 +159,8 @@
       "https://bel.ru/rss"
     ],
     "belpressa.ru": [
-      "https://www.belpressa.ru/feed/yandex.rss",
-      "https://www.belpressa.ru/news/feed/feed.rss"
+      "https://www.belpressa.ru/news/feed/feed.rss",
+      "https://www.belpressa.ru/feed/yandex.rss"
     ],
     "bfm.ru": [
       "https://www.bfm.ru/news.rss?type=news"
@@ -230,100 +171,26 @@
     ],
     "blog.pravo.ru": [
       "https://blog.pravo.ru/rss/allcomments/",
-      "https://blog.pravo.ru/rss/blog/arbitr_sudoproizvodstvo/",
       "https://blog.pravo.ru/rss/blog/consultation/",
       "https://blog.pravo.ru/rss/blog/copyrights/",
       "https://blog.pravo.ru/rss/blog/dedov/",
       "https://blog.pravo.ru/rss/blog/law_business/",
       "https://blog.pravo.ru/rss/blog/law_humor/",
       "https://blog.pravo.ru/rss/blog/letavina/",
-      "https://blog.pravo.ru/rss/blog/notes_of_the_lawyer/",
-      "https://blog.pravo.ru/rss/blog/regulirovanie_nedvijimosti/",
-      "https://blog.pravo.ru/rss/blog/theory/",
-      "https://blog.pravo.ru/rss/blog/zanimatelnaya/",
-      "https://blog.pravo.ru/rss/blog/zip/",
-      "https://blog.pravo.ru/rss/new/",
-      "https://blog.pravo.ru/rss/tag/%D0%90%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82/",
-      "https://blog.pravo.ru/rss/tag/%D0%90%D0%BD%D0%B0%D0%BF%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%90%D0%BD%D1%82%D0%B8%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D0%93%D0%98%D0%91%D0%94%D0%94/",
-      "https://blog.pravo.ru/rss/tag/%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8B%D0%B9%20%D0%B0%D1%80%D0%B1%D0%B8%D1%82%D1%80%D0%B0%D0%B6%D0%BD%D1%8B%D0%B9%20%D0%B0%D0%BF%D0%B5%D0%BB%D0%BB%D1%8F%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%D1%83%D0%B4/",
-      "https://blog.pravo.ru/rss/tag/%D0%95%D0%A1%D0%9F%D0%A7/",
-      "https://blog.pravo.ru/rss/tag/%D0%97%D1%83%D0%B9%D0%BA%D0%BE%D0%B2%20%D0%B8%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%8B/",
-      "https://blog.pravo.ru/rss/tag/%D0%97%D1%83%D0%B9%D0%BA%D0%BE%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D0%9E%D0%9E%D0%9E%20%D0%A6%D0%98%D0%A0%D0%95%D0%A2/",
-      "https://blog.pravo.ru/rss/tag/%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%A1%D1%83%D0%BA%D0%BA%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D0%B0%D1%80%D0%B1%D0%B8%D1%82%D1%80%D0%B0%D0%B6/",
-      "https://blog.pravo.ru/rss/tag/%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/",
-      "https://blog.pravo.ru/rss/tag/%D0%B3%D0%BE%D1%81%D0%B4%D1%83%D0%BC%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%B4%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82/",
-      "https://blog.pravo.ru/rss/tag/%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80/",
-      "https://blog.pravo.ru/rss/tag/%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB/",
-      "https://blog.pravo.ru/rss/tag/%D0%B7%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%D0%BE%20%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D1%85/",
-      "https://blog.pravo.ru/rss/tag/%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD/",
-      "https://blog.pravo.ru/rss/tag/%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C/",
-      "https://blog.pravo.ru/rss/tag/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D0%BA%D1%83%D1%80%D1%81%D1%8B%20%D0%BF%D0%BE%D0%B2%D1%8B%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BA%D0%B2%D0%B0%D0%BB%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%8E%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BD%D0%B3/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%BC%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B5%20%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%B5%D1%83%D1%81%D1%82%D0%BE%D0%B9%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8%20%22%D0%97%D1%83%D0%B9%D0%BA%D0%BE%D0%B2%20%D0%B8%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%8B%22/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D1%80%D0%B0%D0%B2%D0%B0%20%D1%82%D1%83%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%B5%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%A1.%D0%AE.%D0%A8%D0%B0%D1%80%D0%B0%D0%B5%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%B5%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D1%81%D1%83%D0%B4%D0%B0%20%D0%A1.%D0%AE.%D0%A8%D0%B0%D1%80%D0%B0%D0%B5%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%80%D0%B5%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%BD%D1%8B%D1%85%20%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B9/",
-      "https://blog.pravo.ru/rss/tag/%D1%80%D0%B5%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
-      "https://blog.pravo.ru/rss/tag/%D1%80%D0%BE%D1%81%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D0%B0%D0%B9%D1%82%20%D1%8E%D1%80%D0%B8%D1%81%D1%82%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D1%8E%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D0%BE%D1%86%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%85%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%B4%D0%BE%20%D1%81%D1%82%D0%B5%D0%BF%D0%B5%D0%BD%D0%B8%20%D1%81%D0%BC%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D1%8B%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%BD%D0%B0%D0%BA/",
-      "https://blog.pravo.ru/rss/tag/%D1%82%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%84%D0%BE%D1%80%D1%83%D0%BC/",
-      "https://blog.pravo.ru/rss/tag/%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%8E%D1%80%D0%B8%D1%81%D0%BF%D1%80%D1%83%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D1%8E%D1%80%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D1%83/",
-      "https://blog.pravo.ru/rss/tag/%D1%8E%D1%80%D0%B8%D1%81%D1%82%D1%8B/",
-      "https://blog.pravo.ru/rss/tag/AstapovLawyers/",
-      "https://blog.pravo.ru/rss/tag/ESG-%D0%BF%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/PATENTUS/"
+      "https://blog.pravo.ru/rss/blog/theory/"
     ],
     "blogs.kp40.ru": [
+      "http://blogs.kp40.ru/blog/rss/14-obo-vsyom/",
+      "http://blogs.kp40.ru/blog/rss/257-raznoe/",
+      "http://blogs.kp40.ru/blog/rss/332-alfa-bank/",
+      "http://blogs.kp40.ru/rss/blog/",
       "http://blogs.kp40.ru/blog/rss/110-tequila13-blog/",
       "http://blogs.kp40.ru/blog/rss/136-nu-i-nafig/",
-      "http://blogs.kp40.ru/blog/rss/14-obo-vsyom/",
       "http://blogs.kp40.ru/blog/rss/151-nitushs-blog/",
-      "http://blogs.kp40.ru/blog/rss/257-raznoe/",
-      "http://blogs.kp40.ru/blog/rss/282-iumor-i-flud/",
-      "http://blogs.kp40.ru/blog/rss/315-iastimins-blog/",
-      "http://blogs.kp40.ru/blog/rss/322-shadchnev-sergei-stikhi/",
-      "http://blogs.kp40.ru/blog/rss/332-alfa-bank/",
-      "http://blogs.kp40.ru/blog/rss/334-mtc-gagarinskii/",
-      "http://blogs.kp40.ru/rss/blog/"
+      "http://blogs.kp40.ru/blog/rss/282-iumor-i-flud/"
     ],
     "bnkomi.ru": [
-      "https://www.bnkomi.ru/rss/news",
-      "https://www.bnkomi.ru/rss/news/"
+      "https://www.bnkomi.ru/rss/news"
     ],
     "buh.ru": [
       "https://buh.ru/rss/?chanel=articles",
@@ -341,8 +208,8 @@
       "https://business-post.ru/feed/"
     ],
     "chita.ru": [
-      "https://www.chita.ru/rss-feeds/rss.xml",
-      "https://www.chita.ru/rss/"
+      "https://www.chita.ru/rss/",
+      "https://www.chita.ru/rss-feeds/rss.xml"
     ],
     "cinema.pravda.ru": [
       "https://cinema.pravda.ru/export.xml"
@@ -355,22 +222,14 @@
       "https://cloud.yandex.ru/feed.rss"
     ],
     "cnews.ru": [
-      "https://www.cnews.ru/inc/rss/agenda.xml",
-      "https://www.cnews.ru/inc/rss/analytics.xml",
-      "https://www.cnews.ru/inc/rss/banks.xml",
-      "https://www.cnews.ru/inc/rss/biz.xml",
-      "https://www.cnews.ru/inc/rss/corp.xml",
-      "https://www.cnews.ru/inc/rss/ejustice.xml",
-      "https://www.cnews.ru/inc/rss/gov.xml",
-      "https://www.cnews.ru/inc/rss/internet.xml",
+      "https://www.cnews.ru/news.xml",
       "https://www.cnews.ru/inc/rss/news.xml",
       "https://www.cnews.ru/inc/rss/news_line.xml",
       "https://www.cnews.ru/inc/rss/news_top.xml",
       "https://www.cnews.ru/inc/rss/news_top_nodesc.xml",
-      "https://www.cnews.ru/inc/rss/rss_open.xml",
-      "https://www.cnews.ru/inc/rss/safe.xml",
-      "https://www.cnews.ru/inc/rss/telecom.xml",
-      "https://www.cnews.ru/news.xml"
+      "https://www.cnews.ru/inc/rss/agenda.xml",
+      "https://www.cnews.ru/inc/rss/analytics.xml",
+      "https://www.cnews.ru/inc/rss/banks.xml"
     ],
     "comnews.ru": [
       "https://www.comnews.ru/rss"
@@ -384,15 +243,14 @@
       "https://cre.ru/rss/rss_all.xml"
     ],
     "cubiq.ru": [
-      "https://cubiq.ru/guides/feed/",
       "https://cubiq.ru/news/feed/",
+      "https://cubiq.ru/guides/feed/",
       "https://cubiq.ru/obzory/feed/",
       "https://cubiq.ru/tag/indi/feed/",
       "https://cubiq.ru/tag/mmo/feed/",
       "https://cubiq.ru/tag/rpg/feed/",
       "https://cubiq.ru/tag/rts/feed/",
-      "https://cubiq.ru/tag/shutery/feed/",
-      "https://cubiq.ru/tag/strategii/feed/"
+      "https://cubiq.ru/tag/shutery/feed/"
     ],
     "culture19.ru": [
       "https://culture19.ru/rss"
@@ -401,8 +259,7 @@
       "https://dairynews.ru/rss/"
     ],
     "deita.ru": [
-      "https://deita.ru/export/rss.xml",
-      "https://deita.ru:443/export/rss.xml"
+      "https://deita.ru/export/rss.xml"
     ],
     "dg-yug.ru": [
       "https://www.dg-yug.ru/feed"
@@ -419,27 +276,22 @@
       "https://www.dp.ru/news.rss"
     ],
     "dvinainform.ru": [
-      "http://www.dvinainform.ru/rss.xml",
       "https://www.dvinainform.ru/rss.xml"
     ],
     "dvnovosti.ru": [
-      "https://www.dvnovosti.ru/rss",
-      "https://www.dvnovosti.ru/rss/"
+      "https://www.dvnovosti.ru/rss"
     ],
     "e-xecutive.ru": [
       "https://e-xecutive.ru/feeds/atom.atom",
       "https://www.e-xecutive.ru/feeds/atom.atom"
     ],
     "e1.ru": [
-      "http://www.e1.ru/news/rdf/full.xml",
-      "http://www.e1.ru/talk/forum/rss.php?f=11",
-      "http://www.e1.ru/talk/forum/rss.php?f=67",
+      "https://www.e1.ru/rss-feeds/rss.xml",
       "https://www.e1.ru/news/rdf/full.xml",
       "https://www.e1.ru/news/rdf/full_img.xml",
-      "https://www.e1.ru/rss-feeds/rss.xml",
       "https://www.e1.ru/talk/forum/rss.php?f=11",
-      "https://www.e1.ru/talk/forum/rss.php?f=18",
-      "https://www.e1.ru/talk/forum/rss.php?f=67"
+      "https://www.e1.ru/talk/forum/rss.php?f=67",
+      "https://www.e1.ru/talk/forum/rss.php?f=18"
     ],
     "egov-buryatia.ru": [
       "https://egov-buryatia.ru/press_center/rss/"
@@ -455,43 +307,34 @@
       "https://www.fashiontime.ru/rss/content_vip_room.xml",
       "https://www.fashiontime.ru/rss/photostory.xml",
       "https://www.fashiontime.ru/rss/photostory_backstage.xml",
-      "https://www.fashiontime.ru/rss/photostory_lookbook.xml",
-      "https://www.fashiontime.ru/rss/photostory_nochnaya_zhizn.xml",
-      "https://www.fashiontime.ru/rss/photostory_podium.xml",
-      "https://www.fashiontime.ru/rss/photostory_svetskaya_hronika.xml"
+      "https://www.fashiontime.ru/rss/photostory_lookbook.xml"
     ],
     "fedpress.ru": [
       "https://fedpress.ru/feed/rss"
     ],
     "finam.ru": [
-      "https://www.finam.ru//international/imdaily/rsspoint/",
       "https://www.finam.ru/analysis/befly/rss.asp",
       "https://www.finam.ru/analysis/conews/rss.asp",
+      "https://www.finam.ru/analysis/nslent/rss.asp",
+      "https://www.finam.ru//international/imdaily/rsspoint/",
       "https://www.finam.ru/analysis/conews/rsspoint",
-      "https://www.finam.ru/analysis/conews/rsspoint/",
       "https://www.finam.ru/analysis/forecasts/rss.asp",
       "https://www.finam.ru/analysis/forecasts/rsspoint",
-      "https://www.finam.ru/analysis/nslent/rss.asp",
-      "https://www.finam.ru/analysis/nslent/rsspoint",
-      "https://www.finam.ru/international/advanced/rsspoint",
-      "https://www.finam.ru/international/imdaily/rss.asp",
-      "https://www.finam.ru/net/international/imdaily/rsspoint"
+      "https://www.finam.ru/analysis/nslent/rsspoint"
     ],
     "finance.mail.ru": [
       "https://finance.mail.ru/rss/financemailru/",
       "https://finance.mail.ru/rss/partners/"
     ],
     "fontanka.ru": [
-      "https://www.fontanka.ru/fontanka.rss",
-      "https://www.fontanka.ru/rss-feeds/rss.xml"
+      "https://www.fontanka.ru/rss-feeds/rss.xml",
+      "https://www.fontanka.ru/fontanka.rss"
     ],
     "forbes.ru": [
-      "http://www.forbes.ru/newrss.xml",
       "https://www.forbes.ru/newrss.xml"
     ],
     "frankmedia.ru": [
-      "https://frankmedia.ru/feed",
-      "https://frankmedia.ru/feed/"
+      "https://frankmedia.ru/feed"
     ],
     "gelpriboy.ru": [
       "https://gelpriboy.ru/feed/"
@@ -500,73 +343,19 @@
       "https://globus.aquaviva.ru/rss/rss_events.php"
     ],
     "goha.ru": [
-      "https://www.goha.ru/rss/:%D0%92%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B0%D0%B2%D1%82%D0%BE%D1%81%D0%BF%D0%BE%D1%80%D1%82",
-      "https://www.goha.ru/rss/:%D0%93%D0%BE%D0%A5%D0%B0%D0%BD%D0%B8%D0%BC%D0%B5",
-      "https://www.goha.ru/rss/:%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%B0%D1%8F%20%D0%BA%D1%83%D1%85%D0%BD%D1%8F",
-      "https://www.goha.ru/rss/:%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%BF%D0%BE%D1%80%D1%82",
-      "https://www.goha.ru/rss/:%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F",
-      "https://www.goha.ru/rss/:%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D0%B3%D0%B5%D1%80%D0%BE%D0%B8",
-      "https://www.goha.ru/rss/:%D0%A5%D0%BE%D1%80%D1%80%D0%BE%D1%80",
-      "https://www.goha.ru/rss/:ARCHEAGE",
-      "https://www.goha.ru/rss/:BLACK%20DESERT",
-      "https://www.goha.ru/rss/:CRIMSON%20DESERT",
-      "https://www.goha.ru/rss/:Crimson%20Desert",
+      "https://www.goha.ru/rss/all-about",
+      "https://www.goha.ru/rss/news",
       "https://www.goha.ru/rss/:EA",
-      "https://www.goha.ru/rss/:ELYON",
-      "https://www.goha.ru/rss/:EVE%20Online",
-      "https://www.goha.ru/rss/:Epic%20Games",
-      "https://www.goha.ru/rss/:FireWo%20Games",
-      "https://www.goha.ru/rss/:Football%20Manager%202022",
-      "https://www.goha.ru/rss/:Genshin%20Impact",
-      "https://www.goha.ru/rss/:LOST%20ARK",
-      "https://www.goha.ru/rss/:League%20of%20Legends",
-      "https://www.goha.ru/rss/:Lost%20Ark",
-      "https://www.goha.ru/rss/:Microsoft",
-      "https://www.goha.ru/rss/:Mortal%20Online%202",
-      "https://www.goha.ru/rss/:NVIDIA",
-      "https://www.goha.ru/rss/:Naruto",
-      "https://www.goha.ru/rss/:Netflix",
-      "https://www.goha.ru/rss/:New%20World",
-      "https://www.goha.ru/rss/:New%20World:%20Aeternum",
       "https://www.goha.ru/rss/:PUBG",
-      "https://www.goha.ru/rss/:ROGUE%20SPIRIT",
       "https://www.goha.ru/rss/:RPG",
       "https://www.goha.ru/rss/:SAO",
-      "https://www.goha.ru/rss/:SWORDS%20OF%20LEGENDS%20ONLINE",
       "https://www.goha.ru/rss/:Sony",
-      "https://www.goha.ru/rss/:Star%20Citizen",
-      "https://www.goha.ru/rss/:Star%20Trek",
-      "https://www.goha.ru/rss/:Star%20Wars",
-      "https://www.goha.ru/rss/:The%20Elder%20Scrolls%20Online",
-      "https://www.goha.ru/rss/:Ubisoft",
-      "https://www.goha.ru/rss/:VALORANT",
-      "https://www.goha.ru/rss/:W40K",
-      "https://www.goha.ru/rss/:WARFRAME",
-      "https://www.goha.ru/rss/:WH40K",
-      "https://www.goha.ru/rss/:Warframe%20",
-      "https://www.goha.ru/rss/:Wied%C5%BAmin",
-      "https://www.goha.ru/rss/:World%20of%20Warcraft",
-      "https://www.goha.ru/rss/@ChimeraSyber",
-      "https://www.goha.ru/rss/@Libris",
-      "https://www.goha.ru/rss/@Sirotin",
-      "https://www.goha.ru/rss/@Zan",
-      "https://www.goha.ru/rss/all-about",
-      "https://www.goha.ru/rss/anime",
-      "https://www.goha.ru/rss/articles",
-      "https://www.goha.ru/rss/hardware",
-      "https://www.goha.ru/rss/industry",
-      "https://www.goha.ru/rss/media",
-      "https://www.goha.ru/rss/mmorpg",
-      "https://www.goha.ru/rss/mobile-games",
-      "https://www.goha.ru/rss/movies-tvshows",
-      "https://www.goha.ru/rss/news",
-      "https://www.goha.ru/rss/videogames"
+      "https://www.goha.ru/rss/:W40K"
     ],
     "gorod48.gzt.ru": [
       "https://gorod48.gzt.ru/rss/rss.xml"
     ],
     "gorod48.ru": [
-      "https://gorod48.gzt.ru/rss/rss.xml",
       "https://gorod48.ru/rss/rss.xml"
     ],
     "gorod55.ru": [
@@ -585,63 +374,48 @@
     ],
     "health.7days.ru": [
       "https://7days.ru/rss/all/",
-      "https://7days.ru/rss/section/astro",
-      "https://7days.ru/rss/section/caravan-collection/",
+      "https://7days.ru/rss/section/news",
       "https://7days.ru/rss/section/caravan/",
       "https://7days.ru/rss/section/dosug",
       "https://7days.ru/rss/section/kids",
       "https://7days.ru/rss/section/kino",
       "https://7days.ru/rss/section/lifestyle",
-      "https://7days.ru/rss/section/news",
-      "https://7days.ru/rss/section/promokodi",
-      "https://7days.ru/rss/section/stars",
-      "https://7days.ru/rss/section/style",
-      "https://7days.ru/rss/section/tags"
+      "https://7days.ru/rss/section/promokodi"
     ],
     "health.mail.ru": [
       "https://health.mail.ru/rss/"
     ],
     "hibiny.ru": [
       "https://www.hibiny.ru/rss/rss.php",
-      "https://www.hibiny.ru/rss/rss.php?url=news&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=1&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=10&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=12&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=21&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=3&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=4&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=5&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=6&"
+      "https://www.hibiny.ru/rss/rss.php?url=news",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=1",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=10",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=12",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=21",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=3",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=4"
     ],
     "icmos.ru": [
       "https://icmos.ru/rss"
     ],
     "igromania.ru": [
       "https://www.igromania.ru/rss/all.rss",
-      "https://www.igromania.ru/rss/articles.rss",
-      "https://www.igromania.ru/rss/articles.xml",
       "https://www.igromania.ru/rss/news-game.rss",
       "https://www.igromania.ru/rss/news-hard.rss",
       "https://www.igromania.ru/rss/news-kino.rss",
       "https://www.igromania.ru/rss/news.rss",
       "https://www.igromania.ru/rss/news.xml",
-      "https://www.igromania.ru/rss/news/igrovyie-novosti.xml",
       "https://www.igromania.ru/rss/news/kino.xml",
-      "https://www.igromania.ru/rss/news/zheleznyie-novosti.xml",
-      "https://www.igromania.ru/rss/rss_all.xml",
-      "https://www.igromania.ru/rss/rss_articles.xml",
-      "https://www.igromania.ru/rss/rss_newsiron.xml",
-      "https://www.igromania.ru/rss/videos.rss"
+      "https://www.igromania.ru/rss/news/igrovyie-novosti.xml"
     ],
     "incrussia.ru": [
-      "https://incrussia.ru/feed/all/",
       "https://incrussia.ru/news/feed/",
       "https://incrussia.ru/switch/feed/",
-      "https://incrussia.ru/understand/feed/"
+      "https://incrussia.ru/understand/feed/",
+      "https://incrussia.ru/feed/all/"
     ],
     "innovanews.ru": [
-      "https://innovanews.ru/rss/",
-      "https://innovanews.ru:443/rss/"
+      "https://innovanews.ru/rss/"
     ],
     "inoprosport.ru": [
       "https://inoprosport.ru/rss/rss.xml"
@@ -666,48 +440,16 @@
       "https://www.irk.ru/news.rss"
     ],
     "it-world.ru": [
-      "https://www.it-world.ru/cionews/business/rss/",
-      "https://www.it-world.ru/cionews/ciolife/rss/",
-      "https://www.it-world.ru/cionews/government/rss/",
-      "https://www.it-world.ru/cionews/practice/rss/",
-      "https://www.it-world.ru/cionews/rss/",
-      "https://www.it-world.ru/cionews/security/rss/",
-      "https://www.it-world.ru/columnists/rss/",
-      "https://www.it-world.ru/it-news/heads/rss/",
-      "https://www.it-world.ru/it-news/market/rss/",
-      "https://www.it-world.ru/it-news/products/rss/",
-      "https://www.it-world.ru/it-news/reviews/rss/",
-      "https://www.it-world.ru/it-news/rss/",
-      "https://www.it-world.ru/it-news/state/rss/",
       "https://www.it-world.ru/it-news/tech/rss/",
-      "https://www.it-world.ru/it-news/thoughts/rss/",
-      "https://www.it-world.ru/lenta/rss/",
-      "https://www.it-world.ru/news-company/actions/rss/",
-      "https://www.it-world.ru/news-company/events/rss/",
-      "https://www.it-world.ru/news-company/new-products/rss/",
-      "https://www.it-world.ru/news-company/projects/rss/",
-      "https://www.it-world.ru/news-company/releases/rss/",
       "https://www.it-world.ru/news-company/rss/",
-      "https://www.it-world.ru/news-company/stock/rss/",
       "https://www.it-world.ru/news/rss/",
-      "https://www.it-world.ru/security/rss/",
       "https://www.it-world.ru/tech/choice/rss/",
       "https://www.it-world.ru/tech/practice/rss/",
       "https://www.it-world.ru/tech/products/rss/",
       "https://www.it-world.ru/tech/reviews/rss/",
-      "https://www.it-world.ru/tech/rss/",
-      "https://www.it-world.ru/tech/technology/rss/"
+      "https://www.it-world.ru/tech/rss/"
     ],
     "its.1c.ru": [
-      "http://its.1c.ru/news/news/rss.xml",
-      "http://its.1c.ru/news/news/rss/1c.xml",
-      "http://its.1c.ru/news/news/rss/a1c.xml",
-      "http://its.1c.ru/news/news/rss/bud.xml",
-      "http://its.1c.ru/news/news/rss/evt.xml",
-      "http://its.1c.ru/news/news/rss/its.xml",
-      "http://its.1c.ru/news/news/rss/law.xml",
-      "http://its.1c.ru/news/news/rss/push.xml",
-      "http://its.1c.ru/news/news/rss/rep.xml",
       "https://its.1c.ru/news/news/rss.xml",
       "https://its.1c.ru/news/news/rss/1c.xml",
       "https://its.1c.ru/news/news/rss/a1c.xml",
@@ -715,24 +457,18 @@
       "https://its.1c.ru/news/news/rss/evt.xml",
       "https://its.1c.ru/news/news/rss/its.xml",
       "https://its.1c.ru/news/news/rss/law.xml",
-      "https://its.1c.ru/news/news/rss/push.xml",
-      "https://its.1c.ru/news/news/rss/rep.xml"
+      "https://its.1c.ru/news/news/rss/push.xml"
     ],
     "izhlife.ru": [
-      "http://izhlife.ru/rss.xml",
-      "https://izhlife.ru/news.rss",
       "https://izhlife.ru/rss.xml",
-      "https://izhlife.ru:443/rss.xml"
+      "https://izhlife.ru/news.rss"
     ],
     "izvestia64.ru": [
-      "http://izvestia64.ru/rss.xml",
       "https://izvestia64.ru/rss.xml"
     ],
     "journal.tinkoff.ru": [
       "https://journal.tinkoff.ru/feed/",
-      "https://journal.tinkoff.ru/feed/atom/",
-      "https://t-j.ru/feed/",
-      "https://t-j.ru/feed/atom/"
+      "https://journal.tinkoff.ru/feed/atom/"
     ],
     "justmedia.ru": [
       "https://www.justmedia.ru/rss"
@@ -749,36 +485,32 @@
     "kaspersky.ru": [
       "https://www.kaspersky.ru/blog/category/business/feed/",
       "https://www.kaspersky.ru/blog/category/news/feed/",
-      "https://www.kaspersky.ru/blog/category/privacy/feed/",
       "https://www.kaspersky.ru/blog/feed/",
-      "https://www.kaspersky.ru/blog/tag/findace/feed/",
       "https://www.kaspersky.ru/blog/tag/iot/feed/",
+      "https://www.kaspersky.ru/blog/category/privacy/feed/",
+      "https://www.kaspersky.ru/blog/tag/findace/feed/",
       "https://www.kaspersky.ru/blog/tag/moshennichestvo/feed/",
-      "https://www.kaspersky.ru/blog/tag/obman/feed/",
-      "https://www.kaspersky.ru/blog/tag/ransomware/feed/",
-      "https://www.kaspersky.ru/blog/tag/sovety/feed/"
+      "https://www.kaspersky.ru/blog/tag/obman/feed/"
     ],
     "khl.ru": [
       "https://www.khl.ru/news/?rss=y"
     ],
     "klops.ru": [
+      "https://rss.klops.ru/rss",
       "https://admin.klops.ru/rss/rss",
-      "https://klops.ru/rss.rss",
-      "https://rss.klops.ru/rss"
+      "https://klops.ru/rss.rss"
     ],
     "kolesa.ru": [
       "https://www.kolesa.ru/export/rss.xml"
     ],
     "kp40.ru": [
-      "https://www.kp40.ru/kp40.ru_news.rss",
-      "https://www.kp40.ru/xml/news.xml"
+      "https://www.kp40.ru/xml/news.xml",
+      "https://www.kp40.ru/kp40.ru_news.rss"
     ],
     "kultura55.ru": [
-      "http://kultura55.ru/rss.xml",
       "https://kultura55.ru/rss.xml"
     ],
     "life.ru": [
-      "http://api.prod2.corr.life/public/xml/feed.xml",
       "https://life.ru/rss"
     ],
     "lipetsktime.ru": [
@@ -823,28 +555,24 @@
     "meduza.io": [
       "https://meduza.io/rss/all",
       "https://meduza.io/rss/en/all",
-      "https://meduza.io/rss/fun",
-      "https://meduza.io/rss/news",
       "https://meduza.io/rss2/all",
       "https://meduza.io/rss2/en/all",
-      "https://meduza.io/rss2/fun",
-      "https://meduza.io/rss2/news",
       "https://rss.prod.scw01.meduza.io/rss/all",
       "https://rss.prod.scw01.meduza.io/rss/en/all",
-      "https://rss.prod.scw01.meduza.io/rss/news"
+      "https://meduza.io/rss/news",
+      "https://meduza.io/rss2/news"
     ],
     "metalinfo.ru": [
-      "https://metalinfo.ru/ru/board/feed.rss",
-      "https://www.metalinfo.ru/ru/board/feed.rss",
       "https://www.metalinfo.ru/ru/news/list.rss",
       "https://www.metalinfo.ru/ru/news/news.rss",
-      "https://www.metalinfo.ru/ru/news/rferrous.rss"
+      "https://www.metalinfo.ru/ru/news/rferrous.rss",
+      "https://metalinfo.ru/ru/board/feed.rss",
+      "https://www.metalinfo.ru/ru/board/feed.rss"
     ],
     "metronews.ru": [
       "https://www.metronews.ru/services/materials/press/yandex/"
     ],
     "michurinsk.ru": [
-      "http://www.michurinsk.ru/news/rss/",
       "https://www.michurinsk.ru/news/rss/"
     ],
     "military.pravda.ru": [
@@ -854,31 +582,28 @@
       "http://milknews.ru/index/novosti-moloko.rss"
     ],
     "minobrnauki.gov.ru": [
-      "https://minobrnauki.gov.ru/press-center/news/?rss=y",
-      "https://minobrnauki.gov.ru/press-center/news/molodezhnaya-politika/rss/",
       "https://minobrnauki.gov.ru/press-center/news/nauka/rss/",
+      "https://minobrnauki.gov.ru/press-center/news/rss/",
+      "https://minobrnauki.gov.ru/press-center/news/molodezhnaya-politika/rss/",
       "https://minobrnauki.gov.ru/press-center/news/novosti-ministerstva/rss/",
       "https://minobrnauki.gov.ru/press-center/news/obrazovanie/rss/",
-      "https://minobrnauki.gov.ru/press-center/news/rss/"
+      "https://minobrnauki.gov.ru/press-center/news/?rss=y"
     ],
     "minzdrav.gov.ru": [
       "https://minzdrav.gov.ru/news.atom",
       "https://minzdrav.gov.ru/news.rss"
-    ],
-    "mitropolia.spb.ru": [
-      "https://globus.aquaviva.ru/rss/rss_events.php"
     ],
     "mkset.ru": [
       "https://mkset.ru/rss",
       "https://mkset.ru/rss.php"
     ],
     "mngz.ru": [
+      "https://www.mngz.ru/rss.xml",
       "https://www.mngz.ru/collection/rss.xml",
-      "https://www.mngz.ru/competent-opinions/rss.xml",
       "https://www.mngz.ru/editors-choice/rss.xml",
       "https://www.mngz.ru/favorites-news/rss.xml",
       "https://www.mngz.ru/most-comments/rss.xml",
-      "https://www.mngz.ru/rss.xml"
+      "https://www.mngz.ru/competent-opinions/rss.xml"
     ],
     "modanews.ru": [
       "https://modanews.ru/rss/news/"
@@ -888,8 +613,8 @@
     ],
     "moika78.ru": [
       "https://moika78.ru/feed/",
-      "https://moika78.ru/feed/gn",
-      "https://moika78.ru/kultura/feed/"
+      "https://moika78.ru/kultura/feed/",
+      "https://moika78.ru/feed/gn"
     ],
     "molnet.ru": [
       "https://www.molnet.ru/mos/xml/rss_news"
@@ -899,14 +624,13 @@
     ],
     "mos.ru": [
       "https://www.mos.ru/dt/news/rss/",
-      "https://www.mos.ru/rss",
-      "https://www.mos.ru/rss/"
+      "https://www.mos.ru/rss"
     ],
     "moskvichmag.ru": [
-      "https://moskvichmag.ru/category/moda/feed/",
       "https://moskvichmag.ru/feed/",
-      "https://moskvichmag.ru/tag/elektrokar-atom/feed/",
-      "https://moskvichmag.ru/tag/muzej-atom/feed/"
+      "https://moskvichmag.ru/category/moda/feed/",
+      "https://moskvichmag.ru/tag/muzej-atom/feed/",
+      "https://moskvichmag.ru/tag/elektrokar-atom/feed/"
     ],
     "motogonki.ru": [
       "https://motogonki.ru/feed/motogonki.xml"
@@ -915,16 +639,14 @@
       "https://msk.dixinews.ru/yandex-31.rss"
     ],
     "mskagency.ru": [
-      "https://www.mskagency.ru/rss/building.rss",
+      "https://www.mskagency.ru/rss/index.rss",
       "https://www.mskagency.ru/rss/business.rss",
+      "https://www.mskagency.ru/rss/politics.rss",
+      "https://www.mskagency.ru/rss/building.rss",
       "https://www.mskagency.ru/rss/culture.rss",
       "https://www.mskagency.ru/rss/incident.rss",
-      "https://www.mskagency.ru/rss/index.rss",
-      "https://www.mskagency.ru/rss/infographics.rss",
       "https://www.mskagency.ru/rss/multimedia.rss",
-      "https://www.mskagency.ru/rss/politics.rss",
-      "https://www.mskagency.ru/rss/society.rss",
-      "https://www.mskagency.ru/rss/transport.rss"
+      "https://www.mskagency.ru/rss/society.rss"
     ],
     "muzlifemagazine.ru": [
       "https://muzlifemagazine.ru/home/feed/"
@@ -933,52 +655,23 @@
       "https://www.myeconomy.ru/feed/"
     ],
     "myslo.ru": [
-      "https://myslo.ru/rss/afishaList",
-      "https://myslo.ru/rss/afishaList/",
       "https://myslo.ru/rss/blogs",
-      "https://myslo.ru/rss/blogs/",
       "https://myslo.ru/rss/city",
-      "https://myslo.ru/rss/city/",
       "https://myslo.ru/rss/lenta",
-      "https://myslo.ru/rss/lenta/"
+      "https://myslo.ru/rss/afishaList"
     ],
     "na-zapade-mos.ru": [
-      "https://na-zapade-mos.ru/share/rss.xml",
-      "https://na-zapade-mos.ru:443/share/rss.xml"
+      "https://na-zapade-mos.ru/share/rss.xml"
     ],
     "naked-science.ru": [
-      "https://naked-science.ru/?yandex_feed=news",
-      "https://naked-science.ru/article/astronomy/feed",
+      "https://naked-science.ru/article/category/top/feed",
+      "https://naked-science.ru/article/category/tech/feed",
       "https://naked-science.ru/article/category/anthropology/feed",
-      "https://naked-science.ru/article/category/astronomy/feed",
       "https://naked-science.ru/article/category/biology/feed",
       "https://naked-science.ru/article/category/chemistry/feed",
       "https://naked-science.ru/article/category/column/feed",
       "https://naked-science.ru/article/category/concept/feed",
-      "https://naked-science.ru/article/category/cosmonautics/feed",
-      "https://naked-science.ru/article/category/day/feed",
-      "https://naked-science.ru/article/category/faq/feed",
-      "https://naked-science.ru/article/category/geology/feed",
-      "https://naked-science.ru/article/category/hi-tech/feed",
-      "https://naked-science.ru/article/category/history/feed",
-      "https://naked-science.ru/article/category/interview/feed",
-      "https://naked-science.ru/article/category/live/feed",
-      "https://naked-science.ru/article/category/media/feed",
-      "https://naked-science.ru/article/category/medicine/feed",
-      "https://naked-science.ru/article/category/nakedscience/feed",
-      "https://naked-science.ru/article/category/paleontology/feed",
-      "https://naked-science.ru/article/category/photo/feed",
-      "https://naked-science.ru/article/category/physics/feed",
-      "https://naked-science.ru/article/category/psy/feed",
-      "https://naked-science.ru/article/category/sci-fi/feed",
-      "https://naked-science.ru/article/category/sci/feed",
-      "https://naked-science.ru/article/category/tech/feed",
-      "https://naked-science.ru/article/category/top/feed",
-      "https://naked-science.ru/article/category/video/feed",
-      "https://naked-science.ru/feed/community_publish",
-      "https://naked-science.ru/feed/event",
-      "https://naked-science.ru/feed/gn",
-      "https://naked-science.ru/feedrss.xml"
+      "https://naked-science.ru/article/category/cosmonautics/feed"
     ],
     "nashgorod.ru": [
       "https://nashgorod.ru/rss"
@@ -998,12 +691,12 @@
       "https://new-retail.ru/rss/index_all.php"
     ],
     "new-science.ru": [
-      "https://new-science.ru/category/iskusstvennyj-intellekt/feed/",
-      "https://new-science.ru/feed/"
+      "https://new-science.ru/feed/",
+      "https://new-science.ru/category/iskusstvennyj-intellekt/feed/"
     ],
     "newdaynews.ru": [
-      "https://newdaynews.ru/ekb/rss/",
-      "https://newdaynews.ru/rss/"
+      "https://newdaynews.ru/rss/",
+      "https://newdaynews.ru/ekb/rss/"
     ],
     "newkaliningrad.ru": [
       "https://www.newkaliningrad.ru/news/rss.xml"
@@ -1027,8 +720,8 @@
       "https://www.newsvl.ru/rss/"
     ],
     "ngs.ru": [
-      "https://ngs.ru/rss-feeds/rss.xml",
       "https://ngs.ru/rss/",
+      "https://ngs.ru/rss-feeds/rss.xml",
       "https://ngs.ru/rss/articles/"
     ],
     "ngs22.ru": [
@@ -1036,8 +729,8 @@
     ],
     "ngs24.ru": [
       "https://ngs24.ru/news/rss/",
-      "https://ngs24.ru/news/rss/articles/",
-      "https://ngs24.ru/rss-feeds/rss.xml"
+      "https://ngs24.ru/rss-feeds/rss.xml",
+      "https://ngs24.ru/news/rss/articles/"
     ],
     "ngs55.ru": [
       "https://ngs55.ru/rss-feeds/rss.xml"
@@ -1067,19 +760,15 @@
       "https://nta-pfo.ru/rss/"
     ],
     "ntr-24.ru": [
-      "https://ntr-24.ru/index.php?mod=rss",
       "https://ntr-24.ru/rss.xml",
+      "https://ntr-24.ru/index.php?mod=rss",
       "https://ntr-24.ru/rssdzen.xml"
     ],
     "nu-today.ru": [
-      "https://nu-today.ru/blogs.feed?type=rss",
-      "https://nu-today.ru/blogs/54-mihail-nebolsin.feed?type=rss",
       "https://nu-today.ru/index.php?format=feed&type=atom",
       "https://nu-today.ru/index.php?format=feed&type=rss",
-      "https://nu-today.ru:443/blogs.feed?type=rss",
-      "https://nu-today.ru:443/blogs/54-mihail-nebolsin.feed?type=rss",
-      "https://nu-today.ru:443/index.php?format=feed&type=atom",
-      "https://nu-today.ru:443/index.php?format=feed&type=rss"
+      "https://nu-today.ru/blogs.feed?type=rss",
+      "https://nu-today.ru/blogs/54-mihail-nebolsin.feed?type=rss"
     ],
     "oblgazeta.ru": [
       "https://oblgazeta.ru/feed/",
@@ -1100,19 +789,17 @@
     ],
     "overclockers.ru": [
       "https://overclockers.ru/rss/all.rss",
+      "https://overclockers.ru/rss/news.rss",
       "https://overclockers.ru/rss/blog.rss",
       "https://overclockers.ru/rss/hardnews.rss",
       "https://overclockers.ru/rss/itnews.rss",
       "https://overclockers.ru/rss/lab.rss",
-      "https://overclockers.ru/rss/news.rss",
       "https://overclockers.ru/rss/sitenews.rss",
       "https://overclockers.ru/rss/softnews.rss"
     ],
     "penza-press.ru": [
-      "http://www.penza-press.ru/rss/",
       "https://penza-press.ru/rss/",
-      "https://www.penza-press.ru/rss",
-      "https://www.penza-press.ru/rss/"
+      "https://www.penza-press.ru/rss"
     ],
     "penzanews.ru": [
       "https://penzanews.ru/rss/"
@@ -1125,151 +812,42 @@
     ],
     "pervo.ru": [
       "https://pervo.ru/rss.xml",
+      "https://www.pervo.ru/rss.xml",
       "https://pervo.ru/rssdzen.xml",
-      "https://pervo.ru/rssturbo.xml",
-      "https://www.pervo.ru/rss.xml"
+      "https://pervo.ru/rssturbo.xml"
     ],
     "pln-pskov.ru": [
       "https://pln-pskov.ru/rss.php"
     ],
     "poisknews.ru": [
-      "http://poisknews.ru/feed/",
       "https://poisknews.ru/feed/"
     ],
     "posta-magazine.ru": [
       "https://posta-magazine.ru/feed/"
     ],
     "pravda.ru": [
+      "https://www.pravda.ru/politics/export.xml",
+      "https://www.pravda.ru/world/export.xml",
       "https://www.pravda.ru/accidents/export.xml",
-      "https://www.pravda.ru/article-video-export.xml",
       "https://www.pravda.ru/auto/export.xml",
       "https://www.pravda.ru/beauty/export.xml",
       "https://www.pravda.ru/crypto/export.xml",
       "https://www.pravda.ru/culture/export.xml",
-      "https://www.pravda.ru/districts/export.xml",
-      "https://www.pravda.ru/economics/export.xml",
-      "https://www.pravda.ru/eureka/export.xml",
-      "https://www.pravda.ru/expert/export.xml",
-      "https://www.pravda.ru/export-articles.xml",
-      "https://www.pravda.ru/export-news.xml",
-      "https://www.pravda.ru/export.xml",
-      "https://www.pravda.ru/factchecking/export.xml",
-      "https://www.pravda.ru/faith/export.xml",
-      "https://www.pravda.ru/feed/export/videogoogle/",
-      "https://www.pravda.ru/gardening/export.xml",
-      "https://www.pravda.ru/health/export.xml",
-      "https://www.pravda.ru/horoscope/export.xml",
-      "https://www.pravda.ru/insurance/export.xml",
-      "https://www.pravda.ru/interesting_news/export.xml",
-      "https://www.pravda.ru/lady/export.xml",
-      "https://www.pravda.ru/mysterious/export.xml",
-      "https://www.pravda.ru/politics/export.xml",
-      "https://www.pravda.ru/realty/export.xml",
-      "https://www.pravda.ru/recipes/export.xml",
-      "https://www.pravda.ru/science/export.xml",
-      "https://www.pravda.ru/showbiz/export.xml",
-      "https://www.pravda.ru/society/export.xml",
-      "https://www.pravda.ru/sport/export.xml",
-      "https://www.pravda.ru/travel/export.xml",
-      "https://www.pravda.ru/tv/export.xml",
-      "https://www.pravda.ru/video_games/export.xml",
-      "https://www.pravda.ru/videochannel/export.xml",
-      "https://www.pravda.ru/videos/export.xml",
-      "https://www.pravda.ru/week/export.xml",
-      "https://www.pravda.ru/world/export.xml",
-      "https://www.pravda.ru/yoki/export.xml",
-      "https://www.pravda.ru/zoo/export.xml"
+      "https://www.pravda.ru/districts/export.xml"
     ],
     "pravilamag.ru": [
-      "https://www.pravilamag.ru/out/public-feed-all-news.xml",
-      "https://www.pravilamag.ru/out/rss_all.xml"
+      "https://www.pravilamag.ru/out/rss_all.xml",
+      "https://www.pravilamag.ru/out/public-feed-all-news.xml"
     ],
     "pravo.ru": [
+      "https://pravo.ru/rss/",
       "https://blog.pravo.ru/rss/allcomments/",
-      "https://blog.pravo.ru/rss/blog/arbitr_sudoproizvodstvo/",
       "https://blog.pravo.ru/rss/blog/consultation/",
       "https://blog.pravo.ru/rss/blog/copyrights/",
       "https://blog.pravo.ru/rss/blog/dedov/",
       "https://blog.pravo.ru/rss/blog/law_business/",
       "https://blog.pravo.ru/rss/blog/law_humor/",
-      "https://blog.pravo.ru/rss/blog/letavina/",
-      "https://blog.pravo.ru/rss/blog/notes_of_the_lawyer/",
-      "https://blog.pravo.ru/rss/blog/regulirovanie_nedvijimosti/",
-      "https://blog.pravo.ru/rss/blog/theory/",
-      "https://blog.pravo.ru/rss/blog/zanimatelnaya/",
-      "https://blog.pravo.ru/rss/blog/zip/",
-      "https://blog.pravo.ru/rss/new/",
-      "https://blog.pravo.ru/rss/tag/%D0%90%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82/",
-      "https://blog.pravo.ru/rss/tag/%D0%90%D0%BD%D0%B0%D0%BF%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%90%D0%BD%D1%82%D0%B8%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D0%93%D0%98%D0%91%D0%94%D0%94/",
-      "https://blog.pravo.ru/rss/tag/%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8B%D0%B9%20%D0%B0%D1%80%D0%B1%D0%B8%D1%82%D1%80%D0%B0%D0%B6%D0%BD%D1%8B%D0%B9%20%D0%B0%D0%BF%D0%B5%D0%BB%D0%BB%D1%8F%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%D1%83%D0%B4/",
-      "https://blog.pravo.ru/rss/tag/%D0%95%D0%A1%D0%9F%D0%A7/",
-      "https://blog.pravo.ru/rss/tag/%D0%97%D1%83%D0%B9%D0%BA%D0%BE%D0%B2%20%D0%B8%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%8B/",
-      "https://blog.pravo.ru/rss/tag/%D0%97%D1%83%D0%B9%D0%BA%D0%BE%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D0%9E%D0%9E%D0%9E%20%D0%A6%D0%98%D0%A0%D0%95%D0%A2/",
-      "https://blog.pravo.ru/rss/tag/%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%A1%D1%83%D0%BA%D0%BA%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D0%B0%D1%80%D0%B1%D0%B8%D1%82%D1%80%D0%B0%D0%B6/",
-      "https://blog.pravo.ru/rss/tag/%D0%B1%D0%B0%D0%BD%D0%BA%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B5%20%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/",
-      "https://blog.pravo.ru/rss/tag/%D0%B3%D0%BE%D1%81%D0%B4%D1%83%D0%BC%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%B4%D0%B0%D0%B9%D0%B4%D0%B6%D0%B5%D1%81%D1%82/",
-      "https://blog.pravo.ru/rss/tag/%D0%B4%D0%B4%D1%83/",
-      "https://blog.pravo.ru/rss/tag/%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80/",
-      "https://blog.pravo.ru/rss/tag/%D0%B4%D1%82%D0%BF/",
-      "https://blog.pravo.ru/rss/tag/%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB/",
-      "https://blog.pravo.ru/rss/tag/%D0%B7%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%D0%BE%20%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D1%85/",
-      "https://blog.pravo.ru/rss/tag/%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD/",
-      "https://blog.pravo.ru/rss/tag/%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C/",
-      "https://blog.pravo.ru/rss/tag/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D0%BA%D1%83%D1%80%D1%81%D1%8B%20%D0%BF%D0%BE%D0%B2%D1%8B%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BA%D0%B2%D0%B0%D0%BB%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%8E%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BD%D0%B3/",
-      "https://blog.pravo.ru/rss/tag/%D0%BC%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%B9/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B0%D0%BC%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B5%20%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%B5%D1%83%D1%81%D1%82%D0%BE%D0%B9%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8%20%22%D0%97%D1%83%D0%B9%D0%BA%D0%BE%D0%B2%20%D0%B8%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%8B%22/",
-      "https://blog.pravo.ru/rss/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D1%80%D0%B0%D0%B2%D0%B0%20%D1%82%D1%83%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%B5%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%A1.%D0%AE.%D0%A8%D0%B0%D1%80%D0%B0%D0%B5%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%B5%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D1%81%D1%83%D0%B4%D0%B0%20%D0%A1.%D0%AE.%D0%A8%D0%B0%D1%80%D0%B0%D0%B5%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%80%D0%B5%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%BD%D1%8B%D1%85%20%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B9/",
-      "https://blog.pravo.ru/rss/tag/%D1%80%D0%B5%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
-      "https://blog.pravo.ru/rss/tag/%D1%80%D0%BE%D1%81%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D0%B0%D0%B9%D1%82%20%D1%8E%D1%80%D0%B8%D1%81%D1%82%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D1%8E%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D0%BE%D1%86%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%81%D1%85%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%B4%D0%BE%20%D1%81%D1%82%D0%B5%D0%BF%D0%B5%D0%BD%D0%B8%20%D1%81%D0%BC%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D1%8B%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%B8/",
-      "https://blog.pravo.ru/rss/tag/%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%BD%D0%B0%D0%BA/",
-      "https://blog.pravo.ru/rss/tag/%D1%82%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%84%D0%BE%D1%80%D1%83%D0%BC/",
-      "https://blog.pravo.ru/rss/tag/%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/",
-      "https://blog.pravo.ru/rss/tag/%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/%D1%8E%D1%80%D0%B8%D1%81%D0%BF%D1%80%D1%83%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D1%8F/",
-      "https://blog.pravo.ru/rss/tag/%D1%8E%D1%80%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D1%83/",
-      "https://blog.pravo.ru/rss/tag/%D1%8E%D1%80%D0%B8%D1%81%D1%82%D1%8B/",
-      "https://blog.pravo.ru/rss/tag/%D1%8E%D1%80%D0%B8%D1%81%D1%82/",
-      "https://blog.pravo.ru/rss/tag/AstapovLawyers/",
-      "https://blog.pravo.ru/rss/tag/ESG-%D0%BF%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%BA%D0%B0/",
-      "https://blog.pravo.ru/rss/tag/PATENTUS/",
-      "https://pravo.ru/rss/"
+      "https://blog.pravo.ru/rss/blog/letavina/"
     ],
     "printdaily.ru": [
       "https://printdaily.ru/top/feed/atom/novosti?format=feed",
@@ -1277,9 +855,9 @@
     ],
     "profibeer.ru": [
       "https://profibeer.ru/rss/general/",
-      "https://profibeer.ru/rss/legal/",
       "https://profibeer.ru/rss/news/",
-      "https://profibeer.ru/rss/technologies/"
+      "https://profibeer.ru/rss/technologies/",
+      "https://profibeer.ru/rss/legal/"
     ],
     "progorodsamara.ru": [
       "https://progorodsamara.ru/rss.xml"
@@ -1289,26 +867,26 @@
     ],
     "rb.ru": [
       "https://rb.ru/feeds/all/",
-      "https://rb.ru/feeds/news/yandex/",
-      "https://rb.ru/feeds/news_ex/"
+      "https://rb.ru/feeds/news_ex/",
+      "https://rb.ru/feeds/news/yandex/"
     ],
     "rcmm.ru": [
       "https://rcmm.ru/rss.xml"
     ],
     "re-port.ru": [
-      "https://re-port.ru:443/rss/news/"
+      "https://re-port.ru/rss/news/"
     ],
     "regions.ru": [
       "http://regions.ru/export/main.xml"
     ],
     "retail.ru": [
-      "https://www.retail.ru/rss/iblock_rss_49.xml",
-      "https://www.retail.ru/rss/news/"
+      "https://www.retail.ru/rss/news/",
+      "https://www.retail.ru/rss/iblock_rss_49.xml"
     ],
     "retailer.ru": [
+      "https://retailer.ru/feed/",
       "https://retailer.ru/articles/blog/feed/",
       "https://retailer.ru/articles/feed/",
-      "https://retailer.ru/feed/",
       "https://retailer.ru/tag/e-grocery/feed/",
       "https://retailer.ru/tag/kurerskaja-dostavka/feed/",
       "https://retailer.ru/tag/produkty-pitanija/feed/"
@@ -1319,34 +897,30 @@
     ],
     "riabir.ru": [
       "https://riabir.ru/blog/feed",
-      "https://riabir.ru/feed",
-      "https://riabir.ru/feed/"
+      "https://riabir.ru/feed"
     ],
     "riadagestan.ru": [
       "https://riadagestan.ru/rss.php",
       "https://www.riadagestan.ru/rss.php"
     ],
     "riakalm.ru": [
-      "https://riakalm.ru/?format=feed&type=atom",
-      "https://riakalm.ru/?format=feed&type=rss",
       "https://riakalm.ru/index.php?format=feed&type=atom",
-      "https://riakalm.ru/index.php?format=feed&type=rss"
+      "https://riakalm.ru/index.php?format=feed&type=rss",
+      "https://riakalm.ru/?format=feed&type=atom",
+      "https://riakalm.ru/?format=feed&type=rss"
     ],
     "riamoda.ru": [
       "https://riamoda.ru/rss.xml"
     ],
     "rk.karelia.ru": [
-      "http://rk.karelia.ru/feed/",
       "https://rk.karelia.ru/feed/",
-      "https://rk.karelia.ru/tag/belomorskiy-rayon/feed/",
       "https://rk.karelia.ru/tag/kem/feed/",
       "https://rk.karelia.ru/tag/kondopoga/feed/",
-      "https://rk.karelia.ru/tag/kostomuksha-kareliya/feed/",
       "https://rk.karelia.ru/tag/lahdenpohya/feed/",
-      "https://rk.karelia.ru/tag/medvezhegorsk/feed/",
       "https://rk.karelia.ru/tag/olonets/feed/",
       "https://rk.karelia.ru/tag/pitkyaranta/feed/",
-      "https://rk.karelia.ru/tag/suoyarvi/feed/"
+      "https://rk.karelia.ru/tag/suoyarvi/feed/",
+      "https://rk.karelia.ru/tag/belomorskiy-rayon/feed/"
     ],
     "rostovgazeta.ru": [
       "https://rostovgazeta.ru/rss"
@@ -1355,14 +929,13 @@
       "https://rss.klops.ru/rss"
     ],
     "rss.penzainform.ru": [
-      "http://rss.penzainform.ru/",
       "https://rss.penzainform.ru/"
     ],
     "rt-online.ru": [
       "https://rt-online.ru/feed/",
       "https://rt-online.ru/rss",
-      "https://rt-online.ru/rss/grats.rss",
-      "https://rt-online.ru/rss/news.rss"
+      "https://rt-online.ru/rss/news.rss",
+      "https://rt-online.ru/rss/grats.rss"
     ],
     "russkiymir.ru": [
       "https://www.russkiymir.ru/russkiymir/ru/news/common/rss.html"
@@ -1374,60 +947,17 @@
       "https://www.sila-rf.ru/feed/"
     ],
     "smart-lab.ru": [
-      "http://smart-lab.ru/allblog/rss/",
-      "http://smart-lab.ru/news/rss/",
-      "http://smart-lab.ru/rss/",
-      "http://smart-lab.ru/rss/blog/reviews/",
-      "http://smart-lab.ru/rss/blog/tradesignals/",
-      "http://smart-lab.ru/rss/flow/",
-      "http://smart-lab.ru/rss/index/",
-      "http://smart-lab.ru/rss/personal_blog/dr-mart/",
       "https://smart-lab.ru/allblog/rss/",
-      "https://smart-lab.ru/brokers-rating/cifra_broker/rss/",
-      "https://smart-lab.ru/company/IDF-eurasia/rss/",
+      "https://smart-lab.ru/news/rss/",
+      "https://smart-lab.ru/rss/",
       "https://smart-lab.ru/company/a101/rss/",
-      "https://smart-lab.ru/company/alfa_investments/rss/",
       "https://smart-lab.ru/company/alorbroker/rss/",
       "https://smart-lab.ru/company/bcs/rss/",
       "https://smart-lab.ru/company/bidkogan/rss/",
-      "https://smart-lab.ru/company/centrocredit_bank/rss/",
-      "https://smart-lab.ru/company/diasoft/rss/",
-      "https://smart-lab.ru/company/go_invest/rss/",
-      "https://smart-lab.ru/company/gpb_investments/rss/",
-      "https://smart-lab.ru/company/ivolga_capital/rss/",
-      "https://smart-lab.ru/company/just2trade/rss/",
-      "https://smart-lab.ru/company/lenta/rss/",
-      "https://smart-lab.ru/company/liveinvestinggroup/rss/",
-      "https://smart-lab.ru/company/market_power/rss/",
-      "https://smart-lab.ru/company/moex/rss/",
-      "https://smart-lab.ru/company/mozgovik/rss/",
-      "https://smart-lab.ru/company/nornickel/rss/",
-      "https://smart-lab.ru/company/os_engine/rss/",
-      "https://smart-lab.ru/company/ozon_pharmaceuticals/rss/",
-      "https://smart-lab.ru/company/positive-technologies/rss/",
-      "https://smart-lab.ru/company/ricom_trust/rss/",
-      "https://smart-lab.ru/company/samolet/rss/",
-      "https://smart-lab.ru/company/sfi/rss/",
-      "https://smart-lab.ru/company/softline/rss/",
-      "https://smart-lab.ru/company/t_invest/rss/",
-      "https://smart-lab.ru/company/tickmill/rss/",
-      "https://smart-lab.ru/company/tinkoff_invest/rss/",
-      "https://smart-lab.ru/company/x5retailgroup/rss/",
-      "https://smart-lab.ru/company/zaymer/rss/",
-      "https://smart-lab.ru/forum/rss/",
-      "https://smart-lab.ru/news/rss/",
-      "https://smart-lab.ru/rss/",
-      "https://smart-lab.ru/rss/blog/disclosure/",
-      "https://smart-lab.ru/rss/blog/news/",
-      "https://smart-lab.ru/rss/blog/reviews/",
-      "https://smart-lab.ru/rss/blog/tradesignals/",
-      "https://smart-lab.ru/rss/flow/",
-      "https://smart-lab.ru/rss/index/",
-      "https://smart-lab.ru/rss/personal_blog/dr-mart/"
+      "https://smart-lab.ru/company/diasoft/rss/"
     ],
     "smolgazeta.ru": [
-      "https://smolgazeta.ru/rss.xml",
-      "https://smolgazeta.ru:443/rss.xml"
+      "https://smolgazeta.ru/rss.xml"
     ],
     "snob.ru": [
       "https://snob.ru/rss/"
@@ -1437,175 +967,33 @@
       "https://www.sobaka.ru/rss/spb.xml"
     ],
     "sostav.ru": [
+      "https://www.sostav.ru/rss",
       "https://www.sostav.ru/blogsWebServices/blog/100270.xml",
       "https://www.sostav.ru/blogsWebServices/blog/232331.xml",
       "https://www.sostav.ru/blogsWebServices/blog/232723.xml",
       "https://www.sostav.ru/blogsWebServices/blog/244666.xml",
       "https://www.sostav.ru/blogsWebServices/blog/254470.xml",
       "https://www.sostav.ru/blogsWebServices/blog/257944.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/258880.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/258963.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/25935.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260202.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260367.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260396.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260474.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260477.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262075.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262121.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262382.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262419.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262764.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/263814.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/264654.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/264900.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/266601.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/266625.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/266689.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/266876.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/267414.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/267994.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/268196.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/268319.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269103.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269525.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269768.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269942.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269943.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/271975.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/272399.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/273134.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275161.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275202.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275281.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275416.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275487.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275852.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/276260.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/276604.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/276638.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/276789.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/277042.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/277495.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/277835.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/277934.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/278345.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/279829.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/3119.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/37701.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/52884.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/88146.xml",
-      "https://www.sostav.ru/blogsWebServices/blogs.xml",
-      "https://www.sostav.ru/blogsWebServices/category/10.xml",
-      "https://www.sostav.ru/blogsWebServices/category/11.xml",
-      "https://www.sostav.ru/blogsWebServices/category/15.xml",
-      "https://www.sostav.ru/blogsWebServices/category/17.xml",
-      "https://www.sostav.ru/blogsWebServices/category/18.xml",
-      "https://www.sostav.ru/blogsWebServices/category/21.xml",
-      "https://www.sostav.ru/blogsWebServices/category/22.xml",
-      "https://www.sostav.ru/blogsWebServices/category/23.xml",
-      "https://www.sostav.ru/blogsWebServices/category/24.xml",
-      "https://www.sostav.ru/blogsWebServices/category/25.xml",
-      "https://www.sostav.ru/blogsWebServices/category/26.xml",
-      "https://www.sostav.ru/blogsWebServices/category/27.xml",
-      "https://www.sostav.ru/blogsWebServices/category/28.xml",
-      "https://www.sostav.ru/blogsWebServices/category/29.xml",
-      "https://www.sostav.ru/blogsWebServices/category/3.xml",
-      "https://www.sostav.ru/blogsWebServices/category/30.xml",
-      "https://www.sostav.ru/blogsWebServices/category/31.xml",
-      "https://www.sostav.ru/blogsWebServices/category/5.xml",
-      "https://www.sostav.ru/blogsWebServices/category/7.xml",
-      "https://www.sostav.ru/blogsWebServices/category/8.xml",
-      "https://www.sostav.ru/blogsWebServices/category/9.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/100270.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/232331.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/232723.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/244666.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/250279.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/257944.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/258880.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/258963.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/25935.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260202.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260367.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260396.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260474.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260477.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/261535.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262075.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262121.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262382.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262419.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262764.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/263814.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/264654.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/264900.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/266601.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/266625.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/266689.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/266876.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/267342.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/267414.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/267833.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/267994.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/268196.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/268319.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269103.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269525.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269768.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269942.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269943.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/271307.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/271975.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/272399.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/272630.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/273134.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275161.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275202.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275281.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275416.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275487.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275852.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/276067.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/276260.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/276604.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/276789.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/277042.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/277495.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/277835.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/277934.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/278345.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/279829.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/3119.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/37701.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/52884.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/88146.xml",
-      "https://www.sostav.ru/rss"
+      "https://www.sostav.ru/blogsWebServices/blog/258880.xml"
     ],
     "soyuz.ru": [
-      "https://www.soyuz.ru/rss/articles",
       "https://www.soyuz.ru/rss/news",
+      "https://www.soyuz.ru/rss/articles",
       "https://www.soyuz.ru/rss/rambler",
       "https://www.soyuz.ru/rss/yandex"
     ],
     "sport.ru": [
+      "https://www.sport.ru/rssfeeds/news.rss",
       "https://www.sport.ru/rssfeeds/autosport.rss",
       "https://www.sport.ru/rssfeeds/basketball.rss",
       "https://www.sport.ru/rssfeeds/biatlon.rss",
       "https://www.sport.ru/rssfeeds/boxing.rss",
       "https://www.sport.ru/rssfeeds/football.rss",
       "https://www.sport.ru/rssfeeds/formula1.rss",
-      "https://www.sport.ru/rssfeeds/gandbol.rss",
-      "https://www.sport.ru/rssfeeds/hockey.rss",
-      "https://www.sport.ru/rssfeeds/news.rss",
-      "https://www.sport.ru/rssfeeds/other.rss",
-      "https://www.sport.ru/rssfeeds/tennis.rss",
-      "https://www.sport.ru/rssfeeds/voleybol.rss",
-      "https://www.sport.ru/rssfeeds/winter.rss"
+      "https://www.sport.ru/rssfeeds/gandbol.rss"
     ],
     "sport24.ru": [
-      "https://sport24.ru/rss",
-      "https://sport24.ru/rss/"
+      "https://sport24.ru/rss"
     ],
     "susu.ru": [
       "https://www.susu.ru/en/news/common/feed",
@@ -1642,15 +1030,15 @@
       "https://thegirl.ru/rss-feeds/rss.xml"
     ],
     "themoscowtimes.com": [
+      "https://www.themoscowtimes.com/rss/news",
       "https://www.themoscowtimes.com/rss/city",
       "https://www.themoscowtimes.com/rss/meanwhile",
-      "https://www.themoscowtimes.com/rss/news",
       "https://www.themoscowtimes.com/rss/opinion"
     ],
     "thevoicemag.ru": [
-      "https://www.thevoicemag.ru/rss/utf8/public-feed-all-news.xml",
       "https://www.thevoicemag.ru/rss/utf8/rss_all.xml",
-      "https://www.thevoicemag.ru/rss/utf8/rss_all2.xml"
+      "https://www.thevoicemag.ru/rss/utf8/rss_all2.xml",
+      "https://www.thevoicemag.ru/rss/utf8/public-feed-all-news.xml"
     ],
     "tolyatty.ru": [
       "https://tolyatty.ru/rss-feeds/rss.xml"
@@ -1663,13 +1051,13 @@
       "https://www.topnews.ru/news_cat_show-business_1.html/feed"
     ],
     "topwar.ru": [
+      "https://topwar.ru/news/rss.xml",
+      "https://topwar.ru/technology/rss.xml",
+      "https://topwar.ru/rss.xml",
       "https://topwar.ru/analytics/rss.xml",
       "https://topwar.ru/armament/rss.xml",
       "https://topwar.ru/history/rss.xml",
-      "https://topwar.ru/news/rss.xml",
-      "https://topwar.ru/rss.xml",
-      "https://topwar.ru/rssdzen.xml",
-      "https://topwar.ru/technology/rss.xml"
+      "https://topwar.ru/rssdzen.xml"
     ],
     "tourdom.ru": [
       "https://www.tourdom.ru/rss/"
@@ -1707,17 +1095,15 @@
     ],
     "vedomosti.ru": [
       "https://www.vedomosti.ru/newspaper/out/rss.xml",
+      "https://www.vedomosti.ru/rss/news",
       "https://www.vedomosti.ru/rss/articles",
-      "https://www.vedomosti.ru/rss/issue",
-      "https://www.vedomosti.ru/rss/news"
+      "https://www.vedomosti.ru/rss/issue"
     ],
     "vgtimes.ru": [
+      "https://vgtimes.ru/rss.xml",
       "https://vgtimes.ru/cheats/rss.xml",
       "https://vgtimes.ru/guides/rss.xml",
-      "https://vgtimes.ru/rss.xml",
-      "https://vgtimes.ru:443/rss.xml",
-      "https://www.vgtimes.ru/rss.xml",
-      "https://www.vgtimes.ru:443/rss.xml"
+      "https://www.vgtimes.ru/rss.xml"
     ],
     "virtualbrest.ru": [
       "https://virtualbrest.ru/rss/news.php"
@@ -1742,55 +1128,32 @@
       "https://www.1obl.ru/rss/"
     ],
     "www.agroinvestor.ru": [
-      "https://www.agroinvestor.ru/feed/public-agroinvestor-articles.xml",
       "https://www.agroinvestor.ru/feed/public-agronews.xml",
+      "https://www.agroinvestor.ru/feed/public-agroinvestor-articles.xml",
       "https://www.agroinvestor.ru/feed/public-agrotechnika-articles.xml"
     ],
     "www.akm.ru": [
       "http://www.akm.ru/rus/rss/rss2.0.xml"
     ],
     "www.alta.ru": [
-      "http://www.alta.ru/rss/external_news/",
-      "http://www.alta.ru/rss/full/",
-      "http://www.alta.ru/rss/laws_news/",
+      "https://www.alta.ru/rss/news/",
+      "https://www.alta.ru/rss/full/",
+      "https://www.alta.ru/rss/external_news/",
+      "https://www.alta.ru/rss/laws_news/",
       "https://www.alta.ru/rss/alta-gtd/",
       "https://www.alta.ru/rss/alta-svh/",
       "https://www.alta.ru/rss/article/",
-      "https://www.alta.ru/rss/cfo_news/",
-      "https://www.alta.ru/rss/dvfo_news/",
-      "https://www.alta.ru/rss/expert_opinion/",
-      "https://www.alta.ru/rss/external_news/",
-      "https://www.alta.ru/rss/full/",
-      "https://www.alta.ru/rss/gtd-server/",
-      "https://www.alta.ru/rss/invoice/",
-      "https://www.alta.ru/rss/laws_news/",
-      "https://www.alta.ru/rss/logistics_news/",
-      "https://www.alta.ru/rss/news/",
-      "https://www.alta.ru/rss/pfo_news/",
-      "https://www.alta.ru/rss/programsnews/",
-      "https://www.alta.ru/rss/railtax/",
-      "https://www.alta.ru/rss/schet-brok/",
-      "https://www.alta.ru/rss/sfo_news/",
-      "https://www.alta.ru/rss/skfo_news/",
-      "https://www.alta.ru/rss/szfo_news/",
-      "https://www.alta.ru/rss/taksa/",
-      "https://www.alta.ru/rss/tambrok/",
-      "https://www.alta.ru/rss/tamdoc/",
-      "https://www.alta.ru/rss/ts_news/",
-      "https://www.alta.ru/rss/ufo_news/",
-      "https://www.alta.ru/rss/yfo_news/",
-      "https://www.alta.ru/rss/zapolnitel/"
+      "https://www.alta.ru/rss/cfo_news/"
     ],
     "www.amic.ru": [
-      "https://feeds.feedburner.com/amic/",
+      "https://www.amic.ru/rss/",
       "https://feeds.feedburner.com/amic/news",
-      "https://www.amic.ru/rss/"
+      "https://feeds.feedburner.com/amic/"
     ],
     "www.atomic-energy.ru": [
       "https://www.atomic-energy.ru/news/rss.xml"
     ],
     "www.atorus.ru": [
-      "http://www.atorus.ru/news/rss.xml",
       "https://www.atorus.ru/news/rss.xml"
     ],
     "www.baikal-daily.ru": [
@@ -1800,20 +1163,18 @@
       "https://www.baikal-daily.ru/news/rss/"
     ],
     "www.baikal-media.ru": [
-      "http://www.baikal-media.ru/rss/news.php",
       "https://www.baikal-media.ru/rss/news.php",
       "https://www.baikal-media.ru/rss/section/sport.php"
     ],
     "www.belpressa.ru": [
-      "https://www.belpressa.ru/feed/yandex.rss",
-      "https://www.belpressa.ru/news/feed/feed.rss"
+      "https://www.belpressa.ru/news/feed/feed.rss",
+      "https://www.belpressa.ru/feed/yandex.rss"
     ],
     "www.bfm.ru": [
       "https://www.bfm.ru/news.rss?type=news"
     ],
     "www.bnkomi.ru": [
-      "https://www.bnkomi.ru/rss/news",
-      "https://www.bnkomi.ru/rss/news/"
+      "https://www.bnkomi.ru/rss/news"
     ],
     "www.buro247.ru": [
       "https://www.buro247.ru/xml/rss.xml",
@@ -1823,40 +1184,30 @@
       "https://www.business-gazeta.ru/rss.xml"
     ],
     "www.chita.ru": [
-      "https://www.chita.ru/rss-feeds/rss.xml",
-      "https://www.chita.ru/rss/"
+      "https://www.chita.ru/rss/",
+      "https://www.chita.ru/rss-feeds/rss.xml"
     ],
     "www.classicalmusicnews.ru": [
       "https://www.classicalmusicnews.ru/feed/"
     ],
     "www.cnews.ru": [
-      "https://www.cnews.ru/inc/rss/agenda.xml",
-      "https://www.cnews.ru/inc/rss/analytics.xml",
-      "https://www.cnews.ru/inc/rss/banks.xml",
-      "https://www.cnews.ru/inc/rss/biz.xml",
-      "https://www.cnews.ru/inc/rss/corp.xml",
-      "https://www.cnews.ru/inc/rss/ejustice.xml",
-      "https://www.cnews.ru/inc/rss/gov.xml",
-      "https://www.cnews.ru/inc/rss/internet.xml",
+      "https://www.cnews.ru/news.xml",
       "https://www.cnews.ru/inc/rss/news.xml",
       "https://www.cnews.ru/inc/rss/news_line.xml",
       "https://www.cnews.ru/inc/rss/news_top.xml",
       "https://www.cnews.ru/inc/rss/news_top_nodesc.xml",
-      "https://www.cnews.ru/inc/rss/rss_open.xml",
-      "https://www.cnews.ru/inc/rss/safe.xml",
-      "https://www.cnews.ru/inc/rss/telecom.xml",
-      "https://www.cnews.ru/news.xml"
+      "https://www.cnews.ru/inc/rss/agenda.xml",
+      "https://www.cnews.ru/inc/rss/analytics.xml",
+      "https://www.cnews.ru/inc/rss/banks.xml"
     ],
     "www.comnews.ru": [
       "https://www.comnews.ru/rss"
     ],
     "www.comss.ru": [
-      "https://www.comss.ru/club.php",
       "https://www.comss.ru/news.php",
+      "https://www.comss.ru/club.php",
       "https://www.comss.ru/rss.php",
-      "https://www.comss.ru/yandex.php",
-      "https://zapier.com/blog/feeds/latest/",
-      "https://zapier.com/engine/rss/646640/newscomss"
+      "https://www.comss.ru/yandex.php"
     ],
     "www.dg-yug.ru": [
       "https://www.dg-yug.ru/feed"
@@ -1868,34 +1219,28 @@
     ],
     "www.dp.ru": [
       "https://www.dp.ru/news.rss",
-      "https://www.dp.ru:443/exportnews.xml"
+      "https://www.dp.ru/exportnews.xml"
     ],
     "www.drive.ru": [
       "http://feeds.feedburner.com/drivenet"
     ],
     "www.dvinainform.ru": [
-      "http://www.dvinainform.ru/rss.xml",
-      "https://www.dvinainform.ru/rss.xml",
-      "https://www.dvinainform.ru:443/rss.xml"
+      "https://www.dvinainform.ru/rss.xml"
     ],
     "www.dvnovosti.ru": [
-      "https://www.dvnovosti.ru/rss",
-      "https://www.dvnovosti.ru/rss/"
+      "https://www.dvnovosti.ru/rss"
     ],
     "www.e-xecutive.ru": [
       "https://e-xecutive.ru/feeds/atom.atom",
       "https://www.e-xecutive.ru/feeds/atom.atom"
     ],
     "www.e1.ru": [
-      "http://www.e1.ru/news/rdf/full.xml",
-      "http://www.e1.ru/talk/forum/rss.php?f=11",
-      "http://www.e1.ru/talk/forum/rss.php?f=67",
+      "https://www.e1.ru/rss-feeds/rss.xml",
       "https://www.e1.ru/news/rdf/full.xml",
       "https://www.e1.ru/news/rdf/full_img.xml",
-      "https://www.e1.ru/rss-feeds/rss.xml",
       "https://www.e1.ru/talk/forum/rss.php?f=11",
-      "https://www.e1.ru/talk/forum/rss.php?f=18",
-      "https://www.e1.ru/talk/forum/rss.php?f=67"
+      "https://www.e1.ru/talk/forum/rss.php?f=67",
+      "https://www.e1.ru/talk/forum/rss.php?f=18"
     ],
     "www.euro-football.ru": [
       "https://www.euro-football.ru/category/rss"
@@ -1908,117 +1253,34 @@
       "https://www.fashiontime.ru/rss/content_vip_room.xml",
       "https://www.fashiontime.ru/rss/photostory.xml",
       "https://www.fashiontime.ru/rss/photostory_backstage.xml",
-      "https://www.fashiontime.ru/rss/photostory_lookbook.xml",
-      "https://www.fashiontime.ru/rss/photostory_nochnaya_zhizn.xml",
-      "https://www.fashiontime.ru/rss/photostory_podium.xml",
-      "https://www.fashiontime.ru/rss/photostory_svetskaya_hronika.xml"
+      "https://www.fashiontime.ru/rss/photostory_lookbook.xml"
     ],
     "www.finam.ru": [
-      "https://feeds.simplecast.com/5oUpYp6r",
-      "https://www.finam.ru//international/imdaily/rsspoint/",
       "https://www.finam.ru/analysis/befly/rss.asp",
       "https://www.finam.ru/analysis/conews/rss.asp",
+      "https://www.finam.ru/analysis/nslent/rss.asp",
+      "https://www.finam.ru//international/imdaily/rsspoint/",
       "https://www.finam.ru/analysis/conews/rsspoint",
-      "https://www.finam.ru/analysis/conews/rsspoint/",
       "https://www.finam.ru/analysis/forecasts/rss.asp",
       "https://www.finam.ru/analysis/forecasts/rsspoint",
-      "https://www.finam.ru/analysis/nslent/rss.asp",
-      "https://www.finam.ru/analysis/nslent/rsspoint",
-      "https://www.finam.ru/international/advanced/rsspoint",
-      "https://www.finam.ru/international/imdaily/rss.asp",
-      "https://www.finam.ru/net/international/imdaily/rsspoint"
+      "https://www.finam.ru/analysis/nslent/rsspoint"
     ],
     "www.fontanka.ru": [
-      "https://www.fontanka.ru/fontanka.rss",
-      "https://www.fontanka.ru/rss-feeds/rss.xml"
+      "https://www.fontanka.ru/rss-feeds/rss.xml",
+      "https://www.fontanka.ru/fontanka.rss"
     ],
     "www.forbes.ru": [
-      "http://www.forbes.ru/newrss.xml",
       "https://www.forbes.ru/newrss.xml"
     ],
     "www.goha.ru": [
-      "https://www.goha.ru/rss/:%20Warhammer%2040,000",
-      "https://www.goha.ru/rss/:%D0%92%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B0%D0%B2%D1%82%D0%BE%D1%81%D0%BF%D0%BE%D1%80%D1%82",
-      "https://www.goha.ru/rss/:%D0%93%D0%BE%D0%A5%D0%B0%D0%BD%D0%B8%D0%BC%D0%B5",
-      "https://www.goha.ru/rss/:%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%B0%D1%8F%20%D0%BA%D1%83%D1%85%D0%BD%D1%8F",
-      "https://www.goha.ru/rss/:%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%BF%D0%BE%D1%80%D1%82",
-      "https://www.goha.ru/rss/:%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5",
-      "https://www.goha.ru/rss/:%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F",
-      "https://www.goha.ru/rss/:%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F",
-      "https://www.goha.ru/rss/:%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D0%B3%D0%B5%D1%80%D0%BE%D0%B8",
-      "https://www.goha.ru/rss/:%D0%A5%D0%BE%D1%80%D1%80%D0%BE%D1%80",
-      "https://www.goha.ru/rss/:ARCHEAGE",
-      "https://www.goha.ru/rss/:BLACK%20DESERT",
-      "https://www.goha.ru/rss/:CRIMSON%20DESERT",
-      "https://www.goha.ru/rss/:Crimson%20Desert",
+      "https://www.goha.ru/rss/all-about",
+      "https://www.goha.ru/rss/news",
       "https://www.goha.ru/rss/:EA",
-      "https://www.goha.ru/rss/:ELYON",
-      "https://www.goha.ru/rss/:EVE%20Online",
-      "https://www.goha.ru/rss/:Epic%20Games",
-      "https://www.goha.ru/rss/:Expedition:%20Into%20Darkness",
-      "https://www.goha.ru/rss/:FireWo%20Games",
-      "https://www.goha.ru/rss/:Football%20Manager%202022",
-      "https://www.goha.ru/rss/:Genshin%20Impact",
-      "https://www.goha.ru/rss/:Heroes%20of%20Hammerwatch%20II",
-      "https://www.goha.ru/rss/:LOST%20ARK",
-      "https://www.goha.ru/rss/:League%20of%20Legends",
-      "https://www.goha.ru/rss/:Lionhearts",
-      "https://www.goha.ru/rss/:Lost%20Ark",
-      "https://www.goha.ru/rss/:Microsoft",
-      "https://www.goha.ru/rss/:Monster%20Train%202",
-      "https://www.goha.ru/rss/:Mortal%20Online%202",
-      "https://www.goha.ru/rss/:NVIDIA",
-      "https://www.goha.ru/rss/:Naruto",
-      "https://www.goha.ru/rss/:Netflix",
-      "https://www.goha.ru/rss/:New%20World",
-      "https://www.goha.ru/rss/:New%20World:%20Aeternum",
-      "https://www.goha.ru/rss/:Nine%20Dots%20Studio",
-      "https://www.goha.ru/rss/:Outward%202",
       "https://www.goha.ru/rss/:PEAK",
       "https://www.goha.ru/rss/:PUBG",
-      "https://www.goha.ru/rss/:Planet%20of%20Lana%20II",
-      "https://www.goha.ru/rss/:Police%20Stories%202",
-      "https://www.goha.ru/rss/:ROGUE%20SPIRIT",
       "https://www.goha.ru/rss/:RPG",
-      "https://www.goha.ru/rss/:Resonance:%20A%20Plague%20Tale%20Legacy",
       "https://www.goha.ru/rss/:SAO",
-      "https://www.goha.ru/rss/:SWORDS%20OF%20LEGENDS%20ONLINE",
-      "https://www.goha.ru/rss/:Seasonic%20",
-      "https://www.goha.ru/rss/:Sony",
-      "https://www.goha.ru/rss/:Star%20Citizen",
-      "https://www.goha.ru/rss/:Star%20Trek",
-      "https://www.goha.ru/rss/:Star%20Wars",
-      "https://www.goha.ru/rss/:Star%20Wars:%20Battlefront%20II",
-      "https://www.goha.ru/rss/:Sword%20of%20the%20Sea",
-      "https://www.goha.ru/rss/:The%20Bustling%20World",
-      "https://www.goha.ru/rss/:The%20Elder%20Scrolls%20Online",
-      "https://www.goha.ru/rss/:The%20Expanse:%20Osiris%20Reborn",
-      "https://www.goha.ru/rss/:The%20International%202025",
-      "https://www.goha.ru/rss/:Thief%20VR:%20Legacy%20of%20Shadow",
-      "https://www.goha.ru/rss/:Ubisoft",
-      "https://www.goha.ru/rss/:VALORANT",
-      "https://www.goha.ru/rss/:W40K",
-      "https://www.goha.ru/rss/:WARFRAME",
-      "https://www.goha.ru/rss/:WH40K",
-      "https://www.goha.ru/rss/:Warframe%20",
-      "https://www.goha.ru/rss/:Wied%C5%BAmin",
-      "https://www.goha.ru/rss/:World%20of%20Warcraft",
-      "https://www.goha.ru/rss/:inZOI",
-      "https://www.goha.ru/rss/@ChimeraSyber",
-      "https://www.goha.ru/rss/@Libris",
-      "https://www.goha.ru/rss/@Sirotin",
-      "https://www.goha.ru/rss/@Zan",
-      "https://www.goha.ru/rss/all-about",
-      "https://www.goha.ru/rss/anime",
-      "https://www.goha.ru/rss/articles",
-      "https://www.goha.ru/rss/hardware",
-      "https://www.goha.ru/rss/industry",
-      "https://www.goha.ru/rss/media",
-      "https://www.goha.ru/rss/mmorpg",
-      "https://www.goha.ru/rss/mobile-games",
-      "https://www.goha.ru/rss/movies-tvshows",
-      "https://www.goha.ru/rss/news",
-      "https://www.goha.ru/rss/videogames"
+      "https://www.goha.ru/rss/:Sony"
     ],
     "www.grozny-inform.ru": [
       "https://grozny-inform.ru/feeds/rss/",
@@ -2030,32 +1292,23 @@
     ],
     "www.hibiny.ru": [
       "https://www.hibiny.ru/rss/rss.php",
-      "https://www.hibiny.ru/rss/rss.php?url=news&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=1&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=10&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=12&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=21&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=3&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=4&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=5&",
-      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=6&"
+      "https://www.hibiny.ru/rss/rss.php?url=news",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=1",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=10",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=12",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=21",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=3",
+      "https://www.hibiny.ru/rss/rss.php?url=news&id_city=4"
     ],
     "www.igromania.ru": [
       "https://www.igromania.ru/rss/all.rss",
-      "https://www.igromania.ru/rss/articles.rss",
-      "https://www.igromania.ru/rss/articles.xml",
       "https://www.igromania.ru/rss/news-game.rss",
       "https://www.igromania.ru/rss/news-hard.rss",
       "https://www.igromania.ru/rss/news-kino.rss",
       "https://www.igromania.ru/rss/news.rss",
       "https://www.igromania.ru/rss/news.xml",
-      "https://www.igromania.ru/rss/news/igrovyie-novosti.xml",
       "https://www.igromania.ru/rss/news/kino.xml",
-      "https://www.igromania.ru/rss/news/zheleznyie-novosti.xml",
-      "https://www.igromania.ru/rss/rss_all.xml",
-      "https://www.igromania.ru/rss/rss_articles.xml",
-      "https://www.igromania.ru/rss/rss_newsiron.xml",
-      "https://www.igromania.ru/rss/videos.rss"
+      "https://www.igromania.ru/rss/news/igrovyie-novosti.xml"
     ],
     "www.interfax-russia.ru": [
       "https://www.interfax-russia.ru/rss/public.rss"
@@ -2075,68 +1328,27 @@
       "https://www.irk.ru/news.rss"
     ],
     "www.it-world.ru": [
-      "https://www.it-world.ru/cionews/business/rss/",
-      "https://www.it-world.ru/cionews/ciolife/rss/",
-      "https://www.it-world.ru/cionews/government/rss/",
-      "https://www.it-world.ru/cionews/practice/rss/",
-      "https://www.it-world.ru/cionews/rss/",
-      "https://www.it-world.ru/cionews/security/rss/",
-      "https://www.it-world.ru/columnists/rss/",
-      "https://www.it-world.ru/it-news/heads/rss/",
-      "https://www.it-world.ru/it-news/market/rss/",
-      "https://www.it-world.ru/it-news/products/rss/",
-      "https://www.it-world.ru/it-news/reviews/rss/",
-      "https://www.it-world.ru/it-news/rss/",
-      "https://www.it-world.ru/it-news/state/rss/",
       "https://www.it-world.ru/it-news/tech/rss/",
-      "https://www.it-world.ru/it-news/thoughts/rss/",
-      "https://www.it-world.ru/lenta/rss/",
-      "https://www.it-world.ru/news-company/actions/rss/",
-      "https://www.it-world.ru/news-company/events/rss/",
-      "https://www.it-world.ru/news-company/new-products/rss/",
-      "https://www.it-world.ru/news-company/projects/rss/",
-      "https://www.it-world.ru/news-company/releases/rss/",
       "https://www.it-world.ru/news-company/rss/",
-      "https://www.it-world.ru/news-company/stock/rss/",
       "https://www.it-world.ru/news/rss/",
-      "https://www.it-world.ru/security/rss/",
       "https://www.it-world.ru/tech/choice/rss/",
       "https://www.it-world.ru/tech/practice/rss/",
       "https://www.it-world.ru/tech/products/rss/",
       "https://www.it-world.ru/tech/reviews/rss/",
-      "https://www.it-world.ru/tech/rss/",
-      "https://www.it-world.ru/tech/technology/rss/"
+      "https://www.it-world.ru/tech/rss/"
     ],
     "www.justmedia.ru": [
       "https://www.justmedia.ru/rss"
     ],
     "www.kaspersky.ru": [
-      "https://www.kaspersky.ru/blog/author/alannatitterington/feed/",
-      "https://www.kaspersky.ru/blog/author/alexander-moiseev/feed/",
-      "https://www.kaspersky.ru/blog/author/andreyevdokimov/feed/",
-      "https://www.kaspersky.ru/blog/author/editorialteam/feed/",
-      "https://www.kaspersky.ru/blog/author/enochroot/feed/",
-      "https://www.kaspersky.ru/blog/author/great/feed/",
-      "https://www.kaspersky.ru/blog/author/kasperskyteam/feed/",
-      "https://www.kaspersky.ru/blog/author/romandedenok/feed/",
       "https://www.kaspersky.ru/blog/category/business/feed/",
       "https://www.kaspersky.ru/blog/category/news/feed/",
-      "https://www.kaspersky.ru/blog/category/privacy/feed/",
-      "https://www.kaspersky.ru/blog/category/products/feed/",
-      "https://www.kaspersky.ru/blog/category/tips/feed/",
       "https://www.kaspersky.ru/blog/feed/",
       "https://www.kaspersky.ru/blog/tag/ai/feed/",
-      "https://www.kaspersky.ru/blog/tag/android/feed/",
-      "https://www.kaspersky.ru/blog/tag/brauzery/feed/",
-      "https://www.kaspersky.ru/blog/tag/findace/feed/",
       "https://www.kaspersky.ru/blog/tag/iot/feed/",
-      "https://www.kaspersky.ru/blog/tag/moshennichestvo/feed/",
-      "https://www.kaspersky.ru/blog/tag/obman/feed/",
-      "https://www.kaspersky.ru/blog/tag/ransomware/feed/",
-      "https://www.kaspersky.ru/blog/tag/sovety/feed/",
-      "https://www.kaspersky.ru/blog/tag/sputniki/feed/",
-      "https://www.kaspersky.ru/blog/tag/storonnie-kanaly/feed/",
-      "https://www.kaspersky.ru/blog/tag/texnologii/feed/"
+      "https://www.kaspersky.ru/blog/author/andreyevdokimov/feed/",
+      "https://www.kaspersky.ru/blog/author/editorialteam/feed/",
+      "https://www.kaspersky.ru/blog/author/enochroot/feed/"
     ],
     "www.khl.ru": [
       "https://www.khl.ru/news/?rss=y"
@@ -2145,23 +1357,14 @@
       "https://www.kolesa.ru/export/rss.xml"
     ],
     "www.kp40.ru": [
-      "http://blogs.kp40.ru/blog/rss/110-tequila13-blog/",
-      "http://blogs.kp40.ru/blog/rss/136-nu-i-nafig/",
-      "http://blogs.kp40.ru/blog/rss/14-obo-vsyom/",
-      "http://blogs.kp40.ru/blog/rss/146-4eloveks-blog/",
-      "http://blogs.kp40.ru/blog/rss/151-nitushs-blog/",
-      "http://blogs.kp40.ru/blog/rss/257-raznoe/",
-      "http://blogs.kp40.ru/blog/rss/263-chelovecheskoe/",
-      "http://blogs.kp40.ru/blog/rss/282-iumor-i-flud/",
-      "http://blogs.kp40.ru/blog/rss/315-iastimins-blog/",
-      "http://blogs.kp40.ru/blog/rss/322-shadchnev-sergei-stikhi/",
-      "http://blogs.kp40.ru/blog/rss/325-maxxim-blog/",
-      "http://blogs.kp40.ru/blog/rss/327-gazenergobank/",
-      "http://blogs.kp40.ru/blog/rss/332-alfa-bank/",
-      "http://blogs.kp40.ru/blog/rss/334-mtc-gagarinskii/",
-      "http://blogs.kp40.ru/rss/blog/",
+      "https://www.kp40.ru/xml/news.xml",
       "https://www.kp40.ru/kp40.ru_news.rss",
-      "https://www.kp40.ru/xml/news.xml"
+      "http://blogs.kp40.ru/blog/rss/14-obo-vsyom/",
+      "http://blogs.kp40.ru/blog/rss/257-raznoe/",
+      "http://blogs.kp40.ru/blog/rss/332-alfa-bank/",
+      "http://blogs.kp40.ru/rss/blog/",
+      "http://blogs.kp40.ru/blog/rss/110-tequila13-blog/",
+      "http://blogs.kp40.ru/blog/rss/136-nu-i-nafig/"
     ],
     "www.liveresult.ru": [
       "https://www.liveresult.ru/football/matches/rss",
@@ -2175,26 +1378,25 @@
       "https://www.marimedia.ru/news/rss/"
     ],
     "www.metalinfo.ru": [
-      "https://metalinfo.ru/ru/board/feed.rss",
-      "https://www.metalinfo.ru/ru/board/feed.rss",
       "https://www.metalinfo.ru/ru/news/list.rss",
       "https://www.metalinfo.ru/ru/news/news.rss",
-      "https://www.metalinfo.ru/ru/news/rferrous.rss"
+      "https://www.metalinfo.ru/ru/news/rferrous.rss",
+      "https://metalinfo.ru/ru/board/feed.rss",
+      "https://www.metalinfo.ru/ru/board/feed.rss"
     ],
     "www.metronews.ru": [
       "https://www.metronews.ru/services/materials/press/yandex/"
     ],
     "www.michurinsk.ru": [
-      "http://www.michurinsk.ru/news/rss/",
       "https://www.michurinsk.ru/news/rss/"
     ],
     "www.mngz.ru": [
+      "https://www.mngz.ru/rss.xml",
       "https://www.mngz.ru/collection/rss.xml",
-      "https://www.mngz.ru/competent-opinions/rss.xml",
       "https://www.mngz.ru/editors-choice/rss.xml",
       "https://www.mngz.ru/favorites-news/rss.xml",
       "https://www.mngz.ru/most-comments/rss.xml",
-      "https://www.mngz.ru/rss.xml"
+      "https://www.mngz.ru/competent-opinions/rss.xml"
     ],
     "www.molnet.ru": [
       "https://www.molnet.ru/mos/xml/rss_news"
@@ -2204,20 +1406,17 @@
     ],
     "www.mos.ru": [
       "https://www.mos.ru/dt/news/rss/",
-      "https://www.mos.ru/rss",
-      "https://www.mos.ru/rss/"
+      "https://www.mos.ru/rss"
     ],
     "www.mskagency.ru": [
-      "https://www.mskagency.ru/rss/building.rss",
+      "https://www.mskagency.ru/rss/index.rss",
       "https://www.mskagency.ru/rss/business.rss",
+      "https://www.mskagency.ru/rss/politics.rss",
+      "https://www.mskagency.ru/rss/building.rss",
       "https://www.mskagency.ru/rss/culture.rss",
       "https://www.mskagency.ru/rss/incident.rss",
-      "https://www.mskagency.ru/rss/index.rss",
-      "https://www.mskagency.ru/rss/infographics.rss",
       "https://www.mskagency.ru/rss/multimedia.rss",
-      "https://www.mskagency.ru/rss/politics.rss",
-      "https://www.mskagency.ru/rss/society.rss",
-      "https://www.mskagency.ru/rss/transport.rss"
+      "https://www.mskagency.ru/rss/society.rss"
     ],
     "www.myeconomy.ru": [
       "https://www.myeconomy.ru/feed/"
@@ -2244,74 +1443,34 @@
     "www.novostroy-m.ru": [
       "https://www.novostroy-m.ru/news.rss"
     ],
-    "www.nta-nn.ru": [
-      "https://nta-pfo.ru/rss/"
-    ],
     "www.onlinetambov.ru": [
       "https://www.onlinetambov.ru/rss/"
     ],
     "www.penza-press.ru": [
-      "http://www.penza-press.ru/rss/",
       "https://penza-press.ru/rss/",
-      "https://www.penza-press.ru/rss",
-      "https://www.penza-press.ru/rss/"
+      "https://www.penza-press.ru/rss"
     ],
     "www.penzainform.ru": [
-      "http://rss.penzainform.ru/",
-      "https://rss.penzainform.ru/",
-      "https://www.penzainform.ru/feeds/news.xml"
+      "https://www.penzainform.ru/feeds/news.xml",
+      "https://rss.penzainform.ru/"
     ],
     "www.pravda.ru": [
+      "https://www.pravda.ru/politics/export.xml",
+      "https://www.pravda.ru/world/export.xml",
       "https://cinema.pravda.ru/export.xml",
       "https://military.pravda.ru/export.xml",
       "https://nasledie.pravda.ru/export.xml",
       "https://www.pravda.ru/accidents/export.xml",
-      "https://www.pravda.ru/article-video-export.xml",
       "https://www.pravda.ru/auto/export.xml",
-      "https://www.pravda.ru/beauty/export.xml",
-      "https://www.pravda.ru/crypto/export.xml",
-      "https://www.pravda.ru/culture/export.xml",
-      "https://www.pravda.ru/districts/export.xml",
-      "https://www.pravda.ru/economics/export.xml",
-      "https://www.pravda.ru/eureka/export.xml",
-      "https://www.pravda.ru/expert/export.xml",
-      "https://www.pravda.ru/export-articles.xml",
-      "https://www.pravda.ru/export-news.xml",
-      "https://www.pravda.ru/export.xml",
-      "https://www.pravda.ru/factchecking/export.xml",
-      "https://www.pravda.ru/faith/export.xml",
-      "https://www.pravda.ru/feed/export/videogoogle/",
-      "https://www.pravda.ru/gardening/export.xml",
-      "https://www.pravda.ru/health/export.xml",
-      "https://www.pravda.ru/horoscope/export.xml",
-      "https://www.pravda.ru/insurance/export.xml",
-      "https://www.pravda.ru/interesting_news/export.xml",
-      "https://www.pravda.ru/lady/export.xml",
-      "https://www.pravda.ru/mysterious/export.xml",
-      "https://www.pravda.ru/politics/export.xml",
-      "https://www.pravda.ru/realty/export.xml",
-      "https://www.pravda.ru/recipes/export.xml",
-      "https://www.pravda.ru/science/export.xml",
-      "https://www.pravda.ru/showbiz/export.xml",
-      "https://www.pravda.ru/society/export.xml",
-      "https://www.pravda.ru/sport/export.xml",
-      "https://www.pravda.ru/travel/export.xml",
-      "https://www.pravda.ru/tv/export.xml",
-      "https://www.pravda.ru/video_games/export.xml",
-      "https://www.pravda.ru/videochannel/export.xml",
-      "https://www.pravda.ru/videos/export.xml",
-      "https://www.pravda.ru/week/export.xml",
-      "https://www.pravda.ru/world/export.xml",
-      "https://www.pravda.ru/yoki/export.xml",
-      "https://www.pravda.ru/zoo/export.xml"
+      "https://www.pravda.ru/beauty/export.xml"
     ],
     "www.pravilamag.ru": [
-      "https://www.pravilamag.ru/out/public-feed-all-news.xml",
-      "https://www.pravilamag.ru/out/rss_all.xml"
+      "https://www.pravilamag.ru/out/rss_all.xml",
+      "https://www.pravilamag.ru/out/public-feed-all-news.xml"
     ],
     "www.retail.ru": [
-      "https://www.retail.ru/rss/iblock_rss_49.xml",
-      "https://www.retail.ru/rss/news/"
+      "https://www.retail.ru/rss/news/",
+      "https://www.retail.ru/rss/iblock_rss_49.xml"
     ],
     "www.riadagestan.ru": [
       "https://riadagestan.ru/rss.php",
@@ -2324,189 +1483,37 @@
       "https://www.sila-rf.ru/feed/"
     ],
     "www.sostav.ru": [
+      "https://www.sostav.ru/rss",
       "https://www.sostav.ru/blogsWebServices/blog/100270.xml",
       "https://www.sostav.ru/blogsWebServices/blog/232331.xml",
       "https://www.sostav.ru/blogsWebServices/blog/232723.xml",
       "https://www.sostav.ru/blogsWebServices/blog/244666.xml",
       "https://www.sostav.ru/blogsWebServices/blog/254470.xml",
       "https://www.sostav.ru/blogsWebServices/blog/257944.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/258880.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/258963.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/25935.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260202.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260367.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260396.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260474.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/260477.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262075.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262121.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262382.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262419.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/262764.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/263028.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/263814.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/264654.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/264900.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/266601.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/266625.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/266689.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/266876.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/267414.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/267994.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/268196.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/268319.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269103.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269525.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269768.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269942.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/269943.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/271975.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/272399.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/273134.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275161.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275202.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275281.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275416.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275487.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/275852.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/276260.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/276604.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/276638.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/276789.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/277042.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/277495.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/277835.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/277934.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/278345.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/279829.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/281005.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/283433.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/283493.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/283603.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/3119.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/37701.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/52884.xml",
-      "https://www.sostav.ru/blogsWebServices/blog/88146.xml",
-      "https://www.sostav.ru/blogsWebServices/blogs.xml",
-      "https://www.sostav.ru/blogsWebServices/category/10.xml",
-      "https://www.sostav.ru/blogsWebServices/category/11.xml",
-      "https://www.sostav.ru/blogsWebServices/category/15.xml",
-      "https://www.sostav.ru/blogsWebServices/category/17.xml",
-      "https://www.sostav.ru/blogsWebServices/category/18.xml",
-      "https://www.sostav.ru/blogsWebServices/category/21.xml",
-      "https://www.sostav.ru/blogsWebServices/category/22.xml",
-      "https://www.sostav.ru/blogsWebServices/category/23.xml",
-      "https://www.sostav.ru/blogsWebServices/category/24.xml",
-      "https://www.sostav.ru/blogsWebServices/category/25.xml",
-      "https://www.sostav.ru/blogsWebServices/category/26.xml",
-      "https://www.sostav.ru/blogsWebServices/category/27.xml",
-      "https://www.sostav.ru/blogsWebServices/category/28.xml",
-      "https://www.sostav.ru/blogsWebServices/category/29.xml",
-      "https://www.sostav.ru/blogsWebServices/category/3.xml",
-      "https://www.sostav.ru/blogsWebServices/category/30.xml",
-      "https://www.sostav.ru/blogsWebServices/category/31.xml",
-      "https://www.sostav.ru/blogsWebServices/category/5.xml",
-      "https://www.sostav.ru/blogsWebServices/category/7.xml",
-      "https://www.sostav.ru/blogsWebServices/category/8.xml",
-      "https://www.sostav.ru/blogsWebServices/category/9.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/100270.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/232331.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/232723.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/244666.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/250279.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/257944.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/258880.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/258963.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/25935.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260202.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260367.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260396.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260474.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/260477.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/261535.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262075.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262121.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262382.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262419.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/262764.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/263814.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/264654.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/264900.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/266601.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/266625.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/266689.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/266876.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/267342.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/267414.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/267833.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/267994.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/268196.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/268319.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269103.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269525.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269768.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269942.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/269943.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/271307.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/271975.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/272399.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/272630.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/273134.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275161.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275202.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275281.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275416.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275487.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/275852.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/276067.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/276260.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/276604.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/276789.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/277042.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/277495.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/277835.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/277934.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/278345.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/279829.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/282707.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/283135.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/283433.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/283493.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/283603.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/3119.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/37701.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/52884.xml",
-      "https://www.sostav.ru/blogsWebServices/ya/feeds/88146.xml",
-      "https://www.sostav.ru/rss"
+      "https://www.sostav.ru/blogsWebServices/blog/258880.xml"
     ],
     "www.soyuz.ru": [
-      "https://www.soyuz.ru/rss/articles",
       "https://www.soyuz.ru/rss/news",
+      "https://www.soyuz.ru/rss/articles",
       "https://www.soyuz.ru/rss/rambler",
       "https://www.soyuz.ru/rss/yandex"
     ],
     "www.sport.ru": [
+      "https://www.sport.ru/rssfeeds/news.rss",
       "https://www.sport.ru/rssfeeds/autosport.rss",
       "https://www.sport.ru/rssfeeds/basketball.rss",
       "https://www.sport.ru/rssfeeds/biatlon.rss",
       "https://www.sport.ru/rssfeeds/boxing.rss",
       "https://www.sport.ru/rssfeeds/football.rss",
       "https://www.sport.ru/rssfeeds/formula1.rss",
-      "https://www.sport.ru/rssfeeds/gandbol.rss",
-      "https://www.sport.ru/rssfeeds/hockey.rss",
-      "https://www.sport.ru/rssfeeds/news.rss",
-      "https://www.sport.ru/rssfeeds/other.rss",
-      "https://www.sport.ru/rssfeeds/tennis.rss",
-      "https://www.sport.ru/rssfeeds/voleybol.rss",
-      "https://www.sport.ru/rssfeeds/winter.rss"
+      "https://www.sport.ru/rssfeeds/gandbol.rss"
     ],
     "www.susu.ru": [
       "https://www.susu.ru/en/news/common/feed",
       "https://www.susu.ru/en/rss.xml"
     ],
     "www.tadviser.ru": [
-      "https://www.tadviser.ru/xml/tadviser.xml",
-      "https://www.tadviser.ru:443/xml/tadviser.xml"
+      "https://www.tadviser.ru/xml/tadviser.xml"
     ],
     "www.techcult.ru": [
       "https://www.techcult.ru/rss",
@@ -2520,14 +1527,13 @@
       "https://www.theartnewspaper.ru/rss/"
     ],
     "www.thevoicemag.ru": [
-      "https://www.thevoicemag.ru/rss/utf8/public-feed-all-news.xml",
       "https://www.thevoicemag.ru/rss/utf8/rss_all.xml",
-      "https://www.thevoicemag.ru/rss/utf8/rss_all2.xml"
+      "https://www.thevoicemag.ru/rss/utf8/rss_all2.xml",
+      "https://www.thevoicemag.ru/rss/utf8/public-feed-all-news.xml"
     ],
     "www.topnews.ru": [
       "https://www.topnews.ru/news_cat_show-business_1.html/feed",
-      "https://www.topnews.ru/rss.xml",
-      "https://www.topnews.ru:443/rss.xml"
+      "https://www.topnews.ru/rss.xml"
     ],
     "www.tourdom.ru": [
       "https://www.tourdom.ru/rss/"
@@ -2537,9 +1543,9 @@
     ],
     "www.vedomosti.ru": [
       "https://www.vedomosti.ru/newspaper/out/rss.xml",
+      "https://www.vedomosti.ru/rss/news",
       "https://www.vedomosti.ru/rss/articles",
-      "https://www.vedomosti.ru/rss/issue",
-      "https://www.vedomosti.ru/rss/news"
+      "https://www.vedomosti.ru/rss/issue"
     ],
     "www.vokrugsveta.ru": [
       "https://www.vokrugsveta.ru/rss-feeds/rss.xml"
@@ -2549,13 +1555,13 @@
       "https://www.vzsar.ru/rss/index.rss"
     ],
     "www.yesasia.ru": [
-      "https://www.yesasia.ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/feed",
+      "https://www.yesasia.ru/feed",
       "https://www.yesasia.ru/article/1661847/feed",
-      "https://www.yesasia.ru/feed"
+      "https://www.yesasia.ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/feed"
     ],
     "www.zelao.ru": [
       "https://www.zelao.ru/rss.php",
-      "https://www.zelao.ru/rss.php?ru"
+      "https://www.zelao.ru/rss.php?ru="
     ],
     "www.zelenograd.ru": [
       "https://www.zelenograd.ru/news/rss/all.xml",
@@ -2571,34 +1577,21 @@
       "https://yakutia-daily.ru/feed/"
     ],
     "yandex.ru": [
-      "https://cloud.yandex.ru/feed.atom",
-      "https://cloud.yandex.ru/feed.rss",
-      "https://webmaster.yandex.ru/blog/rss",
       "https://yandex.ru/adv/news/rss?tag=metrika",
+      "https://webmaster.yandex.ru/blog/rss",
       "https://yandex.ru/blog/company/rss",
       "https://yandex.ru/blog/connect/rss",
       "https://yandex.ru/blog/dialogs/rss",
       "https://yandex.ru/blog/disk/rss",
       "https://yandex.ru/blog/fotokonkurs/rss",
-      "https://yandex.ru/blog/mapsapi/rss",
-      "https://yandex.ru/blog/metrika-club/rss",
-      "https://yandex.ru/blog/metrika/rss",
-      "https://yandex.ru/blog/narod-karta/rss",
-      "https://yandex.ru/blog/pricelabs/rss",
-      "https://yandex.ru/blog/toloka/rss",
-      "https://yandex.ru/blog/ya-direct-api/rss",
-      "https://yandex.ru/blog/yatechnologies/rss",
-      "https://yandex.ru/company/press_releases/news.rss",
-      "https://yandex.ru/company/services_news/news.rss"
+      "https://yandex.ru/blog/mapsapi/rss"
     ],
     "yesasia.ru": [
-      "https://www.yesasia.ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/feed",
+      "https://www.yesasia.ru/feed",
       "https://www.yesasia.ru/article/1661847/feed",
-      "https://www.yesasia.ru/feed"
+      "https://www.yesasia.ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/feed"
     ],
     "zainsk-inform.ru": [
-      "http://zainsk-inform.ru/rss",
-      "http://zainsk-inform.ru/rss/news.rss",
       "https://zainsk-inform.ru/rss",
       "https://zainsk-inform.ru/rss/news.rss"
     ],
@@ -2607,7 +1600,7 @@
     ],
     "zelao.ru": [
       "https://www.zelao.ru/rss.php",
-      "https://www.zelao.ru/rss.php?ru"
+      "https://www.zelao.ru/rss.php?ru="
     ],
     "zelenograd.ru": [
       "https://www.zelenograd.ru/news/rss/all.xml",

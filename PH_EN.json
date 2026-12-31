@@ -1,15 +1,13 @@
 {
   "country_code": "PH",
   "language_code": "EN",
-  "total_domains": 146,
-  "total_feeds": 754,
+  "total_domains": 140,
+  "total_feeds": 397,
   "feeds": {
     "abante.com.ph": [
-      "https://www.abante.com.ph/feed/",
-      "https://www.abante.com.ph/feed"
+      "https://www.abante.com.ph/feed/"
     ],
     "adobomagazine.com": [
-      "http://www.adobomagazine.com/feed/",
       "https://www.adobomagazine.com/feed/",
       "https://www.adobomagazine.com/tag/adobotalks-podcast/feed/"
     ],
@@ -20,7 +18,6 @@
       "https://asianjournal.com/feed/"
     ],
     "bandera.inquirer.net": [
-      "http://bandera.inquirer.net/feed",
       "https://bandera.inquirer.net/feed"
     ],
     "bitpinas.com": [
@@ -31,52 +28,50 @@
     ],
     "bulatlat.com": [
       "https://www.bulatlat.com/category/blog/feed/",
+      "https://www.bulatlat.com/feed/",
       "https://www.bulatlat.com/category/blog/gender-rights/feed/",
       "https://www.bulatlat.com/category/blog/land-rights/feed/",
-      "https://www.bulatlat.com/feed/",
       "https://www.bulatlat.com/subscribe-via-email/feed/"
     ],
     "business.com": [
       "https://www.business.com/feed/latest/"
     ],
     "business.inquirer.net": [
-      "http://business.inquirer.net/feed",
       "https://business.inquirer.net/feed"
     ],
     "businessmirror.com.ph": [
-      "https://businessmirror.com.ph/category/business/feed/",
       "https://businessmirror.com.ph/feed/",
+      "https://businessmirror.com.ph/category/business/feed/",
       "https://businessmirror.com.ph/category/podcast/feed/",
       "https://businessmirror.com.ph/category/the-broader-look/podcast/feed/"
     ],
     "bworldonline.com": [
-      "https://www.bworldonline.com/category/corporate/feed/",
       "https://www.bworldonline.com/corporate/feed/",
       "https://www.bworldonline.com/feed/",
+      "https://www.bworldonline.com/category/corporate/feed/",
       "https://www.bworldonline.com/feed/json/"
     ],
     "carboncredits.com": [
       "https://carboncredits.com/feed/"
     ],
     "cbs42.com": [
-      "https://www.cbs42.com/feed/",
-      "https://www.cbs42.com/news/local/feed/"
+      "https://www.cbs42.com/news/local/feed/",
+      "https://www.cbs42.com/feed/"
     ],
     "cebudailynews.inquirer.net": [
-      "http://cebudailynews.inquirer.net/feed",
       "https://cebudailynews.inquirer.net/category/breaking/feed",
       "https://cebudailynews.inquirer.net/feed"
     ],
     "centralluzon.politiko.com.ph": [
-      "https://centralluzon.politiko.com.ph/category/daily-feed/feed/",
-      "https://centralluzon.politiko.com.ph/feed/"
+      "https://centralluzon.politiko.com.ph/feed/",
+      "https://centralluzon.politiko.com.ph/category/daily-feed/feed/"
     ],
     "dailyguardian.com.ph": [
       "https://dailyguardian.com.ph/feed/"
     ],
     "davaotoday.com": [
-      "https://davaotoday.com/feed/",
-      "https://davaotoday.com/home/feed/"
+      "https://davaotoday.com/home/feed/",
+      "https://davaotoday.com/feed/"
     ],
     "dswd.gov.ph": [
       "https://www.dswd.gov.ph/feed/"
@@ -86,25 +81,20 @@
     ],
     "en.yna.co.kr": [
       "https://en.yna.co.kr/RSS/business.xml",
-      "https://en.yna.co.kr/RSS/culture.xml",
       "https://en.yna.co.kr/RSS/national.xml",
       "https://en.yna.co.kr/RSS/news.xml",
+      "https://en.yna.co.kr/RSS/culture.xml",
       "https://en.yna.co.kr/RSS/nk.xml",
       "https://en.yna.co.kr/RSS/sports.xml"
     ],
     "english.kyodonews.net": [
-      "https://english.kyodonews.net/list/feed/rss4kyodonews-fzone",
       "https://english.kyodonews.net/rss/all.xml",
-      "https://english.kyodonews.net/rss/kyodonews-fzone.xml",
-      "https://english.kyodonews.net:443/list/feed/rss4kyodonews-fzone",
-      "https://english.kyodonews.net:443/rss/all.xml"
-    ],
-    "english.kyodonews.net:443": [
-      "https://english.kyodonews.net:443/rss/all.xml"
+      "https://english.kyodonews.net/list/feed/rss4kyodonews-fzone",
+      "https://english.kyodonews.net/rss/kyodonews-fzone.xml"
     ],
     "essentiallysports.com": [
-      "https://www.essentiallysports.com/category/f1/feed/",
-      "https://www.essentiallysports.com/feed/"
+      "https://www.essentiallysports.com/feed/",
+      "https://www.essentiallysports.com/category/f1/feed/"
     ],
     "euromoney.com": [
       "https://www.euromoney.com/feed/"
@@ -117,11 +107,10 @@
       "https://feeds.pna.gov.ph/rss"
     ],
     "gcaptain.com": [
-      "http://feeds.feedburner.com/gcaptain",
-      "http://gcaptain.com/category/blog-3/feed/",
+      "https://gcaptain.com/feed/",
       "https://gcaptain.com/category/blog-3/feed/",
       "https://gcaptain.com/category/shipbuilding-news/feed/",
-      "https://gcaptain.com/feed/"
+      "http://feeds.feedburner.com/gcaptain"
     ],
     "gmanetwork.com": [
       "https://www.gmanetwork.com/rss"
@@ -130,22 +119,18 @@
       "https://hatawtabloid.com/feed/"
     ],
     "hiv.gov": [
-      "https://www.hiv.gov/provider-visits-and-lab-tests.xml",
-      "https://www.hiv.gov/taxonomy/term/433/feed"
-    ],
-    "hiv.gov:443": [
-      "https://www.hiv.gov:443/provider-visits-and-lab-tests.xml"
+      "https://www.hiv.gov/taxonomy/term/433/feed",
+      "https://www.hiv.gov/provider-visits-and-lab-tests.xml"
     ],
     "hyperallergic.com": [
-      "http://feeds.hyperallergic.com/hyperallergic",
-      "https://feeds.transistor.fm/hyperallergic",
-      "https://hyperallergic.com/296847/introducing-the-hyperallergic-podcast-the-marrakech-biennial-curates-decolonization/feed/",
-      "https://hyperallergic.com/521412/after-kanders-podcast/feed/",
       "https://hyperallergic.com/feed/",
       "https://hyperallergic.com/rss/",
       "https://hyperallergic.com/tag/hyperallergic-podcast/feed/",
       "https://hyperallergic.com/tag/photography/feed/",
-      "https://hyperallergic.com/tag/photography/rss/"
+      "https://hyperallergic.com/tag/photography/rss/",
+      "https://hyperallergic.com/521412/after-kanders-podcast/feed/",
+      "https://hyperallergic.com/296847/introducing-the-hyperallergic-podcast-the-marrakech-biennial-curates-decolonization/feed/",
+      "http://feeds.hyperallergic.com/hyperallergic"
     ],
     "iba.sport": [
       "https://www.iba.sport/feed/",
@@ -157,19 +142,14 @@
     "inquirer.net": [
       "https://www.inquirer.net/feed/"
     ],
-    "interaksyon.com": [
-      "https://interaksyon.philstar.com/feed/"
-    ],
     "interaksyon.philstar.com": [
       "https://interaksyon.philstar.com/breaking-news/2018/05/30/127747/atom-araullo-mike-de-leon-facebook-post/feed/",
-      "https://interaksyon.philstar.com/celebrities/feed/",
-      "https://interaksyon.philstar.com/entertainment/2018/02/26/121138/atom-araullo-on-making-news-with-his-personal-pursuits/feed/",
-      "https://interaksyon.philstar.com/feed/",
-      "https://interaksyon.philstar.com/hobbies-interests/feed/",
       "https://interaksyon.philstar.com/politics-issues/feed/",
+      "https://interaksyon.philstar.com/feed/",
+      "https://interaksyon.philstar.com/celebrities/feed/",
+      "https://interaksyon.philstar.com/hobbies-interests/feed/",
       "https://interaksyon.philstar.com/rumor-cop/feed/",
       "https://interaksyon.philstar.com/tag/atom-araullo/feed/",
-      "https://interaksyon.philstar.com/trends-spotlights/2025/12/02/305807/2013-clip-atom-araullo-zen-hernandez-resurfaces-confirms-being-in-relationship/feed/",
       "https://interaksyon.philstar.com/trends-spotlights/feed/"
     ],
     "ittf.com": [
@@ -182,34 +162,14 @@
       "https://kagay-an.com/feed/"
     ],
     "kaspersky.com": [
-      "https://www.kaspersky.com/blog/author/alexander-moiseev/feed/",
-      "https://www.kaspersky.com/blog/author/anastasiyastarikova/feed/",
-      "https://www.kaspersky.com/blog/author/andreydoukhvalov/feed/",
+      "https://www.kaspersky.com/blog/category/technology/feed/",
+      "https://www.kaspersky.com/blog/feed/",
+      "https://www.kaspersky.com/blog/tag/apt/feed/",
       "https://www.kaspersky.com/blog/author/bmess/feed/",
       "https://www.kaspersky.com/blog/author/editorialteam/feed/",
       "https://www.kaspersky.com/blog/author/hughaver/feed/",
       "https://www.kaspersky.com/blog/author/iljashatilin/feed/",
-      "https://www.kaspersky.com/blog/author/ivankwiatkowski/feed/",
-      "https://www.kaspersky.com/blog/author/kasperskyteam/feed/",
-      "https://www.kaspersky.com/blog/author/olga-svistunova/feed/",
-      "https://www.kaspersky.com/blog/category/privacy/feed/",
-      "https://www.kaspersky.com/blog/category/products/feed/",
-      "https://www.kaspersky.com/blog/category/technology/feed/",
-      "https://www.kaspersky.com/blog/category/threats/feed/",
-      "https://www.kaspersky.com/blog/category/tips/feed/",
-      "https://www.kaspersky.com/blog/feed/",
-      "https://www.kaspersky.com/blog/secure-futures-magazine/feed/",
-      "https://www.kaspersky.com/blog/tag/anti-ransomware-day/feed/",
-      "https://www.kaspersky.com/blog/tag/apt/feed/",
-      "https://www.kaspersky.com/blog/tag/authentication/feed/",
-      "https://www.kaspersky.com/blog/tag/cars/feed/",
-      "https://www.kaspersky.com/blog/tag/industrial-cybersecurity/feed/",
-      "https://www.kaspersky.com/blog/tag/iphone/feed/",
-      "https://www.kaspersky.com/blog/tag/privacy/feed/",
-      "https://www.kaspersky.com/blog/tag/ransomware/feed/",
-      "https://www.kaspersky.com/blog/tag/social-engineering/feed/",
-      "https://www.kaspersky.com/blog/tag/tips/feed/",
-      "https://www.kaspersky.com/blog/tag/websites/feed/"
+      "https://www.kaspersky.com/blog/author/ivankwiatkowski/feed/"
     ],
     "kaspersky.com.cn": [
       "https://www.kaspersky.com.cn/blog/feed/"
@@ -218,25 +178,18 @@
       "https://www.kedglobal.com/newsRss"
     ],
     "kens5.com": [
-      "https://www.kens5.com/feeds/syndication/rss/about-us",
-      "https://www.kens5.com/feeds/syndication/rss/entertainment/television/great-day-sa",
-      "https://www.kens5.com/feeds/syndication/rss/features",
       "https://www.kens5.com/feeds/syndication/rss/news",
-      "https://www.kens5.com/feeds/syndication/rss/news/education/in-our-schools",
       "https://www.kens5.com/feeds/syndication/rss/news/health",
-      "https://www.kens5.com/feeds/syndication/rss/news/investigations",
       "https://www.kens5.com/feeds/syndication/rss/news/local",
-      "https://www.kens5.com/feeds/syndication/rss/news/local/public-safety",
       "https://www.kens5.com/feeds/syndication/rss/news/politics",
       "https://www.kens5.com/feeds/syndication/rss/news/weird",
-      "https://www.kens5.com/feeds/syndication/rss/sports",
-      "https://www.kens5.com/feeds/syndication/rss/sports/NFL/cowboys",
-      "https://www.kens5.com/feeds/syndication/rss/sports/college",
-      "https://www.kens5.com/feeds/syndication/rss/sports/nba/spurs"
+      "https://www.kens5.com/feeds/syndication/rss/news/education/in-our-schools",
+      "https://www.kens5.com/feeds/syndication/rss/news/investigations",
+      "https://www.kens5.com/feeds/syndication/rss/news/local/public-safety"
     ],
     "kxan.com": [
-      "https://www.kxan.com/feed/",
       "https://www.kxan.com/news/local/feed/",
+      "https://www.kxan.com/feed/",
       "https://www.kxan.com/weather/weather-blog/feed/"
     ],
     "latam.kaspersky.com": [
@@ -246,75 +199,28 @@
       "https://malaya.com.ph/feed/"
     ],
     "manila-shimbun.com": [
-      "https://www.manila-shimbun.com/rss.rdf",
-      "https://blog.manila-shimbun.com/feed/"
+      "https://blog.manila-shimbun.com/feed/",
+      "https://www.manila-shimbun.com/rss.rdf"
     ],
     "manilastandard.net": [
       "https://manilastandard.net/category/business/feed",
-      "https://manilastandard.net/category/lifestyle/feed",
-      "https://manilastandard.net/category/motoring/feed",
       "https://manilastandard.net/category/news/feed",
-      "https://manilastandard.net/category/opinion/feed",
-      "https://manilastandard.net/category/real-estate/feed",
-      "https://manilastandard.net/category/showbitz/feed",
-      "https://manilastandard.net/category/sports/feed",
       "https://manilastandard.net/category/tech/feed",
       "https://manilastandard.net/feed",
-      "https://manilastandard.net/feed/all",
-      "https://manilastandard.net/feed/business",
-      "https://manilastandard.net/feed/lifestyle",
-      "https://manilastandard.net/feed/motoring",
-      "https://manilastandard.net/feed/news",
-      "https://manilastandard.net/feed/opinion",
-      "https://manilastandard.net/feed/real-estate",
-      "https://manilastandard.net/feed/showbitz",
-      "https://manilastandard.net/feed/sports",
-      "https://manilastandard.net/feed/tech",
-      "https://www.manilastandard.net/feed"
+      "https://www.manilastandard.net/feed",
+      "https://manilastandard.net/category/lifestyle/feed",
+      "https://manilastandard.net/category/motoring/feed",
+      "https://manilastandard.net/category/opinion/feed"
     ],
     "manilatimes.net": [
-      "https://www.manilatimes.net/business/agribusiness/feed/",
-      "https://www.manilatimes.net/business/boardroom-watch/feed/",
-      "https://www.manilatimes.net/business/corporate-news/feed/",
-      "https://www.manilatimes.net/business/feed/",
-      "https://www.manilatimes.net/business/foreign-business/feed/",
-      "https://www.manilatimes.net/business/green-industries/feed/",
-      "https://www.manilatimes.net/business/maritime/feed/",
-      "https://www.manilatimes.net/business/real-estate-and-property/feed/",
-      "https://www.manilatimes.net/business/stock-watch/feed/",
-      "https://www.manilatimes.net/business/sunday-business-&-it/feed/",
       "https://www.manilatimes.net/business/top-business/feed/",
-      "https://www.manilatimes.net/campus-press/feed/",
-      "https://www.manilatimes.net/category/business/feed/",
-      "https://www.manilatimes.net/entertainment-lifestyle/feed/",
-      "https://www.manilatimes.net/entertainment-lifestyle/life-times/feed/",
-      "https://www.manilatimes.net/entertainment-lifestyle/show-times/feed/",
-      "https://www.manilatimes.net/expats-diplomats/feed/",
-      "https://www.manilatimes.net/fast-times/feed/",
-      "https://www.manilatimes.net/feed/",
       "https://www.manilatimes.net/latest-stories/feed/",
-      "https://www.manilatimes.net/legal-advice/feed/",
+      "https://www.manilatimes.net/business/feed/",
       "https://www.manilatimes.net/news/feed/",
-      "https://www.manilatimes.net/news/national/feed/",
       "https://www.manilatimes.net/news/world/feed/",
-      "https://www.manilatimes.net/opinion/columns/feed/",
-      "https://www.manilatimes.net/opinion/editorial-cartoon/feed/",
-      "https://www.manilatimes.net/opinion/editorial/feed/",
-      "https://www.manilatimes.net/opinion/feed/",
-      "https://www.manilatimes.net/opinion/letters-to-the-editor/feed/",
-      "https://www.manilatimes.net/photos/feed/",
-      "https://www.manilatimes.net/public-square/feed/",
-      "https://www.manilatimes.net/regions/feed/",
-      "https://www.manilatimes.net/sports/feed/",
-      "https://www.manilatimes.net/supplements/feed/",
-      "https://www.manilatimes.net/the-lookbook/feed/",
-      "https://www.manilatimes.net/the-sunday-times/arts-awake/feed/",
-      "https://www.manilatimes.net/the-sunday-times/cover-story/feed/",
-      "https://www.manilatimes.net/the-sunday-times/feed/",
-      "https://www.manilatimes.net/the-sunday-times/filipino-champions/feed/",
-      "https://www.manilatimes.net/the-sunday-times/literary-life/feed/",
-      "https://www.manilatimes.net/videos/feed/",
-      "https://www.manilatimes.net/world/feed/"
+      "https://www.manilatimes.net/world/feed/",
+      "https://www.manilatimes.net/business/agribusiness/feed/",
+      "https://www.manilatimes.net/business/boardroom-watch/feed/"
     ],
     "mb.com.ph": [
       "https://mb.com.ph/feed/",
@@ -323,24 +229,13 @@
     "me-en.kaspersky.com": [
       "https://me-en.kaspersky.com/blog/feed/"
     ],
-    "metrocebu.news": [
-      "https://moneyclub.ph/feed/"
-    ],
-    "mindanaoexaminer.com": [
-      "https://mindanaoexaminernewspaper.blogspot.com/feeds/posts/default",
-      "https://mindanaoexaminernewspaper.blogspot.com/feeds/posts/default?alt=rss",
-      "https://www.blogger.com/feeds/3493123757449589449/posts/default"
-    ],
     "mindanaogoldstardaily.com": [
-      "https://mindanaogoldstardaily.com/feed/",
-      "https://mindanaogoldstardaily.com/feed"
+      "https://mindanaogoldstardaily.com/feed/"
     ],
     "mindanaotimes.com.ph": [
-      "http://mindanaotimes.com.ph/feed/",
-      "http://www.mindanaotimes.com.ph/feed/",
-      "http://www.mindanaotimes.com.ph/feed/atom/",
       "https://mindanaotimes.com.ph/feed/",
-      "https://www.mindanaotimes.com.ph/feed/"
+      "https://www.mindanaotimes.com.ph/feed/",
+      "http://www.mindanaotimes.com.ph/feed/atom/"
     ],
     "mindanews.com": [
       "https://mindanews.com/feed/"
@@ -350,11 +245,9 @@
       "https://www.ncregister.com/feeds/weekly-newsletter.xml"
     ],
     "newsinfo.inquirer.net": [
-      "http://newsinfo.inquirer.net/category/inquirer-headlines/nation/feed",
-      "http://newsinfo.inquirer.net/feed",
-      "https://newsinfo.inquirer.net/category/inquirer-headlines/nation/feed",
       "https://newsinfo.inquirer.net/feed",
-      "https://newsinfo.inquirer.net/tag/philippine-army/feed"
+      "https://newsinfo.inquirer.net/tag/philippine-army/feed",
+      "https://newsinfo.inquirer.net/category/inquirer-headlines/nation/feed"
     ],
     "nia.nih.gov": [
       "https://www.nia.nih.gov/taxonomy/term/3205/feed",
@@ -364,33 +257,17 @@
       "https://www.nia.nih.gov/taxonomy/term/3377/feed",
       "https://www.nia.nih.gov/taxonomy/term/3378/feed",
       "https://www.nia.nih.gov/taxonomy/term/3380/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3389/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3392/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3396/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3423/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3424/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3426/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3439/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3453/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3466/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3475/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3534/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3539/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3546/feed",
-      "https://www.nia.nih.gov/taxonomy/term/4079/feed",
-      "https://www.nia.nih.gov/taxonomy/term/4248/feed",
-      "https://www.nia.nih.gov/taxonomy/term/4249/feed"
+      "https://www.nia.nih.gov/taxonomy/term/3389/feed"
     ],
     "noaa.gov": [
       "https://www.noaa.gov/rss.xml",
       "https://www.noaa.gov/taxonomy/term/105/feed",
-      "https://www.noaa.gov/taxonomy/term/105/rss.xml",
       "https://www.noaa.gov/taxonomy/term/2198/feed",
-      "https://www.noaa.gov/taxonomy/term/2198/rss.xml",
       "https://www.noaa.gov/taxonomy/term/248/feed",
-      "https://www.noaa.gov/taxonomy/term/248/rss.xml",
       "https://www.noaa.gov/taxonomy/term/872/feed",
-      "https://www.noaa.gov/taxonomy/term/872/rss.xml"
+      "https://www.noaa.gov/taxonomy/term/105/rss.xml",
+      "https://www.noaa.gov/taxonomy/term/2198/rss.xml",
+      "https://www.noaa.gov/taxonomy/term/248/rss.xml"
     ],
     "nordis.net": [
       "https://www.nordis.net/feed/"
@@ -400,10 +277,10 @@
       "https://oceanservice.noaa.gov/rss/aaupdates.xml",
       "https://oceanservice.noaa.gov/rss/divingdeeper.xml",
       "https://oceanservice.noaa.gov/rss/makingwaves.xml",
-      "https://oceanservice.noaa.gov/rss/noaa-ocean-podcast.xml",
       "https://oceanservice.noaa.gov/rss/nosnews.xml",
       "https://oceanservice.noaa.gov/rss/oceanfacts.xml",
-      "https://oceanservice.noaa.gov/rss/oceanshorts.xml"
+      "https://oceanservice.noaa.gov/rss/oceanshorts.xml",
+      "https://oceanservice.noaa.gov/rss/noaa-ocean-podcast.xml"
     ],
     "onefc.com": [
       "https://www.onefc.com/feed/"
@@ -421,48 +298,32 @@
       "https://philnews.ph/feed/"
     ],
     "philstar.com": [
-      "https://www.philstar.com/rss/banat",
-      "https://www.philstar.com/rss/business",
-      "https://www.philstar.com/rss/entertainment",
       "https://www.philstar.com/rss/headlines",
+      "https://www.philstar.com/rss/business",
+      "https://www.philstar.com/rss/world",
+      "https://www.philstar.com/rss/banat",
       "https://www.philstar.com/rss/lifestyle",
       "https://www.philstar.com/rss/nation",
       "https://www.philstar.com/rss/opinion",
-      "https://www.philstar.com/rss/pang-masa",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/bansa",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/metro",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/opinyon",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/palaro",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/probinsiya",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/showbiz",
-      "https://www.philstar.com/rss/sports",
-      "https://www.philstar.com/rss/the-freeman",
-      "https://www.philstar.com/rss/world"
+      "https://www.philstar.com/rss/pang-masa"
     ],
     "physicsworld.com": [
-      "https://physicsworld.com/c/medical-physics/feed/",
       "https://physicsworld.com/feed/",
-      "https://physicsworld.com/l/blog/feed/"
+      "https://physicsworld.com/l/blog/feed/",
+      "https://physicsworld.com/c/medical-physics/feed/"
     ],
     "pia.gov.ph": [
       "https://www.pia.gov.ph/feed/"
     ],
     "piie.com": [
+      "https://www.piie.com/rss.xml",
+      "https://www.piie.com/blogs/zhong-wen/feed",
+      "https://www.piie.com/taxonomy/term/3/feed",
       "https://www.piie.com/blogs/china-economic-watch/feed",
+      "https://www.piie.com/taxonomy/term/357/Zhong-Wen/feed",
       "https://www.piie.com/blogs/north-korea-witness-transformation/feed",
       "https://www.piie.com/blogs/realtime-economic-issues-watch/feed",
-      "https://www.piie.com/blogs/trade-investment-policy-watch/feed",
-      "https://www.piie.com/blogs/zhong-wen/feed",
-      "https://www.piie.com/rss.xml",
-      "https://www.piie.com/rss/contributor/1865",
-      "https://www.piie.com/rss/update.xml",
-      "https://www.piie.com/taxonomy/term/1/RealTime-Economic-Issues-Watch/feed",
-      "https://www.piie.com/taxonomy/term/2/North-Korea-Witness-to-Tranformation/feed",
-      "https://www.piie.com/taxonomy/term/3/China-Economic-Watch/feed",
-      "https://www.piie.com/taxonomy/term/3/feed",
-      "https://www.piie.com/taxonomy/term/357/Zhong-Wen/feed",
-      "https://www.piie.com/taxonomy/term/5/Trade-Investment-Policy-Watch/feed",
-      "https://www.piie.com/zh-hans/blogs/realtime-economic-issues-watch/feed"
+      "https://www.piie.com/blogs/trade-investment-policy-watch/feed"
     ],
     "pinoyweekly.org": [
       "https://pinoyweekly.org/feed/",
@@ -490,58 +351,19 @@
       "https://punto.com.ph/feed/"
     ],
     "rappler.com": [
-      "https://www.rappler.com/about/freedom-from-the-feed-independence-day-2024/feed/",
-      "https://www.rappler.com/entertainment/music/spotify-ph-names-podcast-awardees-2023-wrapped-campaign/feed/",
-      "https://www.rappler.com/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-1-beat-building-youtuber-gio-san-pedro/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-2-marketing-environmental-movement-arvin-alvarez/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-3-gaming-streaming-noctile/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-6-thrifting-vintage-clothing-season-pass/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-writing-directing-films-rae-red/feed/",
-      "https://www.rappler.com/moveph/indigenous-people-community-pantries-work-together-feed-cities/feed/",
-      "https://www.rappler.com/philippines/feed/",
-      "https://www.rappler.com/section/voices/rappler-blogs/feed/",
       "https://www.rappler.com/topic/rappler-podcasts/feed/",
       "https://www.rappler.com/topic/teach-me-senpai-podcast/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/analysis-metro-manila-film-festival-box-office-2024/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/biking-ilocos-sur-mountain-province/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/bizsights-when-rappler-met-michelle-yeoh-husband-jean-todt/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/chelsea-manalo-black-pearl-philippine-ace-miss-universe-2024/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/duterte-arrest-philippines-hard-lesson-international-law/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/dying-gently-weeps-all-saints-souls-day/feed/",
+      "https://www.rappler.com/feed/",
+      "https://www.rappler.com/philippines/feed/",
+      "https://www.rappler.com/section/voices/rappler-blogs/feed/",
       "https://www.rappler.com/voices/rappler-blogs/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/four-steps-dealing-problems-caused-by-big-tech/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/manila-walkability-ranking-reality/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/maria-ressa-nobel-peace-prize-about-all-filipinos-media/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/noynoy-aquino-story-interactions-reporter-camille-elemia/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-are-we-remembering-wrong-thing-martial-law-marcos/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-beat-the-patriarchy-blame-anthony-jennings-too/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-best-thing-you-can-do-lgbtq-ally/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-clark-international-airport-badly-underutilized/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-dear-face-shield-i-hate-you/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-defining-creativity-philippine-government-sorry-lack-of-it/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-forgetting-not-healing-cebuano-journalist-recalls-odette/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-forgetting-to-remember-marielle-domequil/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-guilt-being-born-raised-filipino-english-first-language/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-have-stars-aligned-icc-justice-duterte/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-how-nobel-peace-prize-winner-helped-me-overcome-eczema/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-julian-martir-unending-anxiety-attack-imposed-youth/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-no-meaningful-change-within-duterte-government-drug-war-killings/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-reading-self-help-books/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/run-experience-kayapa-nueva-vizcaya/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/tribute-journalist-aries-rufo-fellowship-program/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/ukraine-brutality-fight-existence-russia-war/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/victor-corpus-what-are-americans-doing-in-vietnam/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/video-teacher-rubilyn-skits/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/why-i-fought-back-congressman-michael-aglipay-after-being-removed-viber-group/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/why-japan-home-centre-accepting-onions-payment/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/why-september-has-most-live-births-philippines/feed/"
+      "https://www.rappler.com/about/freedom-from-the-feed-independence-day-2024/feed/",
+      "https://www.rappler.com/voices/rappler-blogs/biking-ilocos-sur-mountain-province/feed/"
     ],
     "rebusinessonline.com": [
       "https://rebusinessonline.com/feed/",
       "https://rebusinessonline.com/feed/atom/",
-      "https://rebusinessonline.com/tag/coronavirus-covid-19/feed",
-      "https://rebusinessonline.com/tag/coronavirus-covid-19/feed/"
+      "https://rebusinessonline.com/tag/coronavirus-covid-19/feed"
     ],
     "remate.ph": [
       "https://www.remate.ph/feed/",
@@ -549,7 +371,6 @@
     ],
     "restofworld.org": [
       "https://restofworld.org/feed/latest",
-      "https://restofworld.org/feed/latest/",
       "https://restofworld.org/feed/listen/long-reads/",
       "https://restofworld.org/feed/series/china-outside-china"
     ],
@@ -579,24 +400,19 @@
       "https://tempo.mb.com.ph/feed/"
     ],
     "thediplomat.com": [
-      "https://thediplomat.com/category/blogs/feed",
-      "https://thediplomat.com/category/blogs/feed/",
-      "https://thediplomat.com/category/china-power/feed/",
       "https://thediplomat.com/feed/",
+      "https://thediplomat.com/category/blogs/feed",
       "https://thediplomat.com/feed/atom/",
-      "https://thediplomat.com/regions/east-asia/feed/",
-      "https://thediplomat.com/regions/south-asia/feed/",
-      "https://thediplomat.com/regions/southeast-asia/feed",
-      "https://thediplomat.com/regions/southeast-asia/feed/",
       "https://thediplomat.com/tag/modi-rss/feed/",
       "https://thediplomat.com/tag/rss-bjp/feed/",
-      "https://thediplomat.com/tag/rss-pracharak/feed",
-      "https://thediplomat.com/tag/rss-pracharak/feed/"
+      "https://thediplomat.com/category/china-power/feed/",
+      "https://thediplomat.com/regions/east-asia/feed/",
+      "https://thediplomat.com/regions/south-asia/feed/"
     ],
     "thenewstoday.info": [
       "http://thenewstoday.info/news.rss",
-      "http://thenewstoday.info/opinion.rss",
       "http://www.thenewstoday.info/news.rss",
+      "http://thenewstoday.info/opinion.rss",
       "http://www.thenewstoday.info/opinion.rss"
     ],
     "tiebreakertimes.com.ph": [
@@ -606,18 +422,14 @@
       "https://tonite.abante.com.ph/feed/"
     ],
     "travelpulse.com": [
-      "https://www.travelpulse.com/rss/deals.rss",
       "https://www.travelpulse.com/rss/news.rss",
       "https://www.travelpulse.com/rss/news.rss?category=5124",
       "https://www.travelpulse.com/rss/news.rss?category=5129",
+      "https://www.travelpulse.com/rss/deals.rss",
       "https://www.travelpulse.com/rss/opinions.rss",
       "https://www.travelpulse.com/rss/videos.rss"
     ],
-    "tribune.net.ph": [
-      "https://prod-qt-images.s3.amazonaws.com/production/tribune/feed.xml"
-    ],
     "ukandeu.ac.uk": [
-      "http://ukandeu.ac.uk/feed/",
       "https://ukandeu.ac.uk/feed/"
     ],
     "upd.edu.ph": [
@@ -634,9 +446,9 @@
       "https://verafiles.org/topic/podcast/feed",
       "https://verafiles.org/topic/whatthef-podcast/feed",
       "https://verafiles.org/feed",
+      "https://verafiles.org/section/podcast/feed",
       "https://verafiles.org/section/multimedia/podcast/feed",
-      "https://verafiles.org/section/multimedia/podcast/what-the-f/feed",
-      "https://verafiles.org/section/podcast/feed"
+      "https://verafiles.org/section/multimedia/podcast/what-the-f/feed"
     ],
     "vigan.bomboradyo.com": [
       "https://vigan.bomboradyo.com/feed/"
@@ -645,17 +457,16 @@
       "https://visayandailystar.com/feed/"
     ],
     "visayas.politiko.com.ph": [
-      "https://visayas.politiko.com.ph/category/daily-feed/feed/",
-      "https://visayas.politiko.com.ph/feed/"
+      "https://visayas.politiko.com.ph/feed/",
+      "https://visayas.politiko.com.ph/category/daily-feed/feed/"
     ],
     "wfneurology.org": [
       "https://wfneurology.org/news_events/neurology-news?method_call=showRSS"
     ],
     "winknews.com": [
-      "http://www.winknews.com/feed/",
       "https://winknews.com/feed/",
-      "https://winknews.com/web-stories/feed/",
-      "https://www.winknews.com/feed/"
+      "https://www.winknews.com/feed/",
+      "https://winknews.com/web-stories/feed/"
     ],
     "wmagazine.com": [
       "https://www.wmagazine.com/rss"
@@ -663,65 +474,41 @@
     "wordonfire.org": [
       "https://www.wordonfire.org/articles/feed/",
       "https://www.wordonfire.org/feed/",
-      "https://www.wordonfire.org/feed/article/",
-      "https://www.wordonfire.org/feed/blog/",
       "https://www.wordonfire.org/resources/category/blog/feed/",
+      "https://www.wordonfire.org/videos/sermons/feed/",
       "https://www.wordonfire.org/videos/evangelization-and-culture-podcast/feed/",
-      "https://www.wordonfire.org/videos/sermons/feed/"
+      "https://www.wordonfire.org/feed/article/",
+      "https://www.wordonfire.org/feed/blog/"
     ],
     "www.adb.org": [
-      "http://feeds.feedburner.com/adb-advanced-notices",
-      "http://feeds.feedburner.com/adb-contracts-awarded",
-      "http://feeds.feedburner.com/adb-csrn",
-      "http://feeds.feedburner.com/adb-invitation-for-bids",
-      "http://feeds.feedburner.com/adb-invitation-for-prequalification",
-      "http://feeds.feedburner.com/adb_blogs",
-      "http://feeds.feedburner.com/adb_evaluation",
-      "http://feeds.feedburner.com/adb_features",
-      "http://feeds.feedburner.com/adb_jobs",
-      "http://feeds.feedburner.com/adb_news",
-      "http://feeds.feedburner.com/adb_prcs",
-      "http://feeds.feedburner.com/adb_publications",
-      "http://feeds.feedburner.com/adb_water",
-      "http://feeds.feedburner.com/adb_whatsnew",
-      "http://feeds.feedburner.com/approved-projects",
-      "http://feeds.feedburner.com/procurement-notices",
-      "http://feeds.feedburner.com/proposed-projects",
-      "http://feeds.feedburner.com/research-publications",
       "https://feeds.feedburner.com/adb_blogs",
       "https://feeds.feedburner.com/adb_evaluation",
       "https://feeds.feedburner.com/adb_features",
       "https://feeds.feedburner.com/adb_jobs",
       "https://feeds.feedburner.com/adb_news",
       "https://feeds.feedburner.com/adb_prcs",
-      "https://feeds.feedburner.com/adb_publications",
       "https://feeds.feedburner.com/adb_water",
-      "https://feeds.feedburner.com/adb_whatsnew",
-      "https://feeds.feedburner.com/approved-projects",
-      "https://feeds.feedburner.com/procurement-notices",
-      "https://feeds.feedburner.com/proposed-projects",
-      "https://feeds.feedburner.com/research-publications"
+      "https://feeds.feedburner.com/adb_whatsnew"
     ],
     "www.adobomagazine.com": [
-      "http://www.adobomagazine.com/feed/",
       "https://www.adobomagazine.com/feed/",
       "https://www.adobomagazine.com/tag/adobotalks-podcast/feed/"
     ],
     "www.autoindustriya.com": [
-      "https://www.autoindustriya.com/rss_updates.php?type=rss;action=.xml"
+      "https://www.autoindustriya.com/rss_updates.php?type=rss%3Baction%3D.xml"
     ],
     "www.business.com": [
       "https://www.business.com/feed/latest/"
     ],
     "www.bworldonline.com": [
-      "https://www.bworldonline.com/category/corporate/feed/",
       "https://www.bworldonline.com/corporate/feed/",
       "https://www.bworldonline.com/feed/",
+      "https://www.bworldonline.com/category/corporate/feed/",
       "https://www.bworldonline.com/feed/json/"
     ],
     "www.cbs42.com": [
-      "https://www.cbs42.com/feed/",
-      "https://www.cbs42.com/news/local/feed/"
+      "https://www.cbs42.com/news/local/feed/",
+      "https://www.cbs42.com/feed/"
     ],
     "www.dswd.gov.ph": [
       "https://www.dswd.gov.ph/feed/"
@@ -730,16 +517,15 @@
       "https://www.earthday.org/feed/"
     ],
     "www.essentiallysports.com": [
-      "https://www.essentiallysports.com/category/f1/feed/",
-      "https://www.essentiallysports.com/feed/"
+      "https://www.essentiallysports.com/feed/",
+      "https://www.essentiallysports.com/category/f1/feed/"
     ],
     "www.euromoney.com": [
       "https://www.euromoney.com/feed/"
     ],
     "www.hiv.gov": [
-      "https://www.hiv.gov/provider-visits-and-lab-tests.xml",
       "https://www.hiv.gov/taxonomy/term/433/feed",
-      "https://www.hiv.gov:443/provider-visits-and-lab-tests.xml"
+      "https://www.hiv.gov/provider-visits-and-lab-tests.xml"
     ],
     "www.iba.sport": [
       "https://www.iba.sport/feed/",
@@ -749,64 +535,27 @@
       "https://www.ittf.com/feed/"
     ],
     "www.kaspersky.com": [
+      "https://www.kaspersky.com/blog/category/business/feed/",
+      "https://www.kaspersky.com/blog/category/technology/feed/",
       "https://latam.kaspersky.com/blog/feed/",
       "https://me-en.kaspersky.com/blog/feed/",
       "https://usa.kaspersky.com/blog/feed/",
-      "https://usa.kaspersky.com/blog/tag/passwords/feed/",
-      "https://www.kaspersky.com.cn/blog/category/news/feed/",
-      "https://www.kaspersky.com.cn/blog/feed/",
-      "https://www.kaspersky.com.cn/blog/tag/%E8%87%AA%E5%8A%A8%E5%8F%96%E6%AC%BE%E6%9C%BA/feed/",
-      "https://www.kaspersky.com.tr/blog/category/news/feed/",
-      "https://www.kaspersky.com.tr/blog/feed/",
-      "https://www.kaspersky.com/blog/author/alexander-moiseev/feed/",
-      "https://www.kaspersky.com/blog/author/anastasiyastarikova/feed/",
-      "https://www.kaspersky.com/blog/author/andreydoukhvalov/feed/",
-      "https://www.kaspersky.com/blog/author/bmess/feed/",
-      "https://www.kaspersky.com/blog/author/editorialteam/feed/",
-      "https://www.kaspersky.com/blog/author/hughaver/feed/",
-      "https://www.kaspersky.com/blog/author/iljashatilin/feed/",
-      "https://www.kaspersky.com/blog/author/ivankwiatkowski/feed/",
-      "https://www.kaspersky.com/blog/author/kasperskyteam/feed/",
-      "https://www.kaspersky.com/blog/author/olga-svistunova/feed/",
-      "https://www.kaspersky.com/blog/category/business/feed/",
-      "https://www.kaspersky.com/blog/category/privacy/feed/",
-      "https://www.kaspersky.com/blog/category/products/feed/",
-      "https://www.kaspersky.com/blog/category/technology/feed/",
-      "https://www.kaspersky.com/blog/category/threats/feed/",
-      "https://www.kaspersky.com/blog/category/tips/feed/",
       "https://www.kaspersky.com/blog/feed/",
-      "https://www.kaspersky.com/blog/secure-futures-magazine/feed/",
-      "https://www.kaspersky.com/blog/tag/anti-ransomware-day/feed/",
       "https://www.kaspersky.com/blog/tag/apt/feed/",
-      "https://www.kaspersky.com/blog/tag/authentication/feed/",
-      "https://www.kaspersky.com/blog/tag/cars/feed/",
-      "https://www.kaspersky.com/blog/tag/industrial-cybersecurity/feed/",
-      "https://www.kaspersky.com/blog/tag/iphone/feed/",
-      "https://www.kaspersky.com/blog/tag/privacy/feed/",
-      "https://www.kaspersky.com/blog/tag/ransomware/feed/",
-      "https://www.kaspersky.com/blog/tag/social-engineering/feed/",
-      "https://www.kaspersky.com/blog/tag/tips/feed/",
-      "https://www.kaspersky.com/blog/tag/websites/feed/"
+      "https://usa.kaspersky.com/blog/tag/passwords/feed/"
     ],
     "www.kedglobal.com": [
       "https://www.kedglobal.com/newsRss"
     ],
     "www.kens5.com": [
-      "https://www.kens5.com/feeds/syndication/rss/about-us",
-      "https://www.kens5.com/feeds/syndication/rss/entertainment/television/great-day-sa",
-      "https://www.kens5.com/feeds/syndication/rss/features",
       "https://www.kens5.com/feeds/syndication/rss/news",
-      "https://www.kens5.com/feeds/syndication/rss/news/education/in-our-schools",
       "https://www.kens5.com/feeds/syndication/rss/news/health",
-      "https://www.kens5.com/feeds/syndication/rss/news/investigations",
       "https://www.kens5.com/feeds/syndication/rss/news/local",
-      "https://www.kens5.com/feeds/syndication/rss/news/local/public-safety",
       "https://www.kens5.com/feeds/syndication/rss/news/politics",
       "https://www.kens5.com/feeds/syndication/rss/news/weird",
-      "https://www.kens5.com/feeds/syndication/rss/sports",
-      "https://www.kens5.com/feeds/syndication/rss/sports/NFL/cowboys",
-      "https://www.kens5.com/feeds/syndication/rss/sports/college",
-      "https://www.kens5.com/feeds/syndication/rss/sports/nba/spurs"
+      "https://www.kens5.com/feeds/syndication/rss/news/education/in-our-schools",
+      "https://www.kens5.com/feeds/syndication/rss/news/investigations",
+      "https://www.kens5.com/feeds/syndication/rss/news/local/public-safety"
     ],
     "www.ncregister.com": [
       "https://www.ncregister.com/feeds/general-news.xml",
@@ -820,96 +569,40 @@
       "https://www.nia.nih.gov/taxonomy/term/3374/feed",
       "https://www.nia.nih.gov/taxonomy/term/3377/feed",
       "https://www.nia.nih.gov/taxonomy/term/3378/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3380/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3389/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3392/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3396/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3423/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3424/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3426/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3439/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3453/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3466/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3475/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3534/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3539/feed",
-      "https://www.nia.nih.gov/taxonomy/term/3546/feed",
-      "https://www.nia.nih.gov/taxonomy/term/4079/feed",
-      "https://www.nia.nih.gov/taxonomy/term/4248/feed",
-      "https://www.nia.nih.gov/taxonomy/term/4249/feed",
-      "https://www.nia.nih.gov/taxonomy/term/4331/feed"
+      "https://www.nia.nih.gov/taxonomy/term/3380/feed"
     ],
     "www.noaa.gov": [
-      "https://oceanservice.noaa.gov/newsroom/nosmedia.xml",
-      "https://oceanservice.noaa.gov/rss/aaupdates.xml",
-      "https://oceanservice.noaa.gov/rss/divingdeeper.xml",
-      "https://oceanservice.noaa.gov/rss/makingwaves.xml",
-      "https://oceanservice.noaa.gov/rss/noaa-ocean-podcast.xml",
-      "https://oceanservice.noaa.gov/rss/nosnews.xml",
-      "https://oceanservice.noaa.gov/rss/oceanfacts.xml",
-      "https://oceanservice.noaa.gov/rss/oceanshorts.xml",
       "https://www.noaa.gov/rss.xml",
       "https://www.noaa.gov/taxonomy/term/105/feed",
-      "https://www.noaa.gov/taxonomy/term/105/rss.xml",
       "https://www.noaa.gov/taxonomy/term/2198/feed",
-      "https://www.noaa.gov/taxonomy/term/2198/rss.xml",
       "https://www.noaa.gov/taxonomy/term/248/feed",
-      "https://www.noaa.gov/taxonomy/term/248/rss.xml",
       "https://www.noaa.gov/taxonomy/term/872/feed",
-      "https://www.noaa.gov/taxonomy/term/872/rss.xml"
+      "https://www.noaa.gov/taxonomy/term/105/rss.xml",
+      "https://www.noaa.gov/taxonomy/term/2198/rss.xml",
+      "https://www.noaa.gov/taxonomy/term/248/rss.xml"
     ],
     "www.onefc.com": [
       "https://www.onefc.com/feed/"
     ],
     "www.philstar.com": [
       "https://interaksyon.philstar.com/breaking-news/2018/05/30/127747/atom-araullo-mike-de-leon-facebook-post/feed/",
-      "https://interaksyon.philstar.com/celebrities/2025/08/21/300860/maine-mendoza-basher-chatgpt-aldub-podcast-explanation/feed/",
-      "https://interaksyon.philstar.com/celebrities/feed/",
-      "https://interaksyon.philstar.com/entertainment/2018/02/26/121138/atom-araullo-on-making-news-with-his-personal-pursuits/feed/",
-      "https://interaksyon.philstar.com/feed/",
-      "https://interaksyon.philstar.com/hobbies-interests/feed/",
       "https://interaksyon.philstar.com/politics-issues/feed/",
+      "https://interaksyon.philstar.com/celebrities/2025/08/21/300860/maine-mendoza-basher-chatgpt-aldub-podcast-explanation/feed/",
+      "https://interaksyon.philstar.com/feed/",
+      "https://interaksyon.philstar.com/celebrities/feed/",
+      "https://interaksyon.philstar.com/hobbies-interests/feed/",
       "https://interaksyon.philstar.com/rumor-cop/feed/",
-      "https://interaksyon.philstar.com/tag/atom-araullo/feed/",
-      "https://interaksyon.philstar.com/tag/tamang-panahon-podcast/feed/",
-      "https://interaksyon.philstar.com/trends-spotlights/2025/12/02/305807/2013-clip-atom-araullo-zen-hernandez-resurfaces-confirms-being-in-relationship/feed/",
-      "https://interaksyon.philstar.com/trends-spotlights/feed/",
-      "https://www.philstar.com/rss/banat",
-      "https://www.philstar.com/rss/business",
-      "https://www.philstar.com/rss/entertainment",
-      "https://www.philstar.com/rss/headlines",
-      "https://www.philstar.com/rss/lifestyle",
-      "https://www.philstar.com/rss/nation",
-      "https://www.philstar.com/rss/opinion",
-      "https://www.philstar.com/rss/pang-masa",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/bansa",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/metro",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/opinyon",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/palaro",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/probinsiya",
-      "https://www.philstar.com/rss/pilipino-star-ngayon/showbiz",
-      "https://www.philstar.com/rss/sports",
-      "https://www.philstar.com/rss/the-freeman",
-      "https://www.philstar.com/rss/world"
+      "https://interaksyon.philstar.com/tag/atom-araullo/feed/"
     ],
     "www.piie.com": [
-      "https://www.piie.com/blogs/china-economic-watch/feed",
-      "https://www.piie.com/blogs/north-korea-witness-transformation/feed",
-      "https://www.piie.com/blogs/realtime-economic-issues-watch/feed",
-      "https://www.piie.com/blogs/trade-investment-policy-watch/feed",
-      "https://www.piie.com/blogs/zhong-wen/feed",
       "https://www.piie.com/rss.xml",
-      "https://www.piie.com/rss/contributor/1653",
-      "https://www.piie.com/rss/contributor/1865",
-      "https://www.piie.com/rss/update.xml",
-      "https://www.piie.com/taxonomy/term/1/RealTime-Economic-Issues-Watch/feed",
-      "https://www.piie.com/taxonomy/term/2/North-Korea-Witness-to-Tranformation/feed",
-      "https://www.piie.com/taxonomy/term/3/China-Economic-Watch/feed",
+      "https://www.piie.com/blogs/zhong-wen/feed",
       "https://www.piie.com/taxonomy/term/3/feed",
-      "https://www.piie.com/taxonomy/term/357/Zhong-Wen/feed",
-      "https://www.piie.com/taxonomy/term/5/Trade-Investment-Policy-Watch/feed",
       "https://www.piie.com/taxonomy/term/5/feed",
-      "https://www.piie.com/zh-hans/blogs/realtime-economic-issues-watch/feed"
+      "https://www.piie.com/blogs/china-economic-watch/feed",
+      "https://www.piie.com/taxonomy/term/357/Zhong-Wen/feed",
+      "https://www.piie.com/blogs/north-korea-witness-transformation/feed",
+      "https://www.piie.com/blogs/realtime-economic-issues-watch/feed"
     ],
     "www.pna.gov.ph": [
       "https://feeds.pna.gov.ph/atom",
@@ -927,71 +620,14 @@
       "https://www.purdueexponent.org/search/?q=&t=article&l=25&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=campus*&f=rss"
     ],
     "www.rappler.com": [
-      "http://feeds.feedburner.com/rappler",
-      "http://feeds.feedburner.com/rappler/business",
-      "http://feeds.feedburner.com/rappler/entertainment",
-      "http://feeds.feedburner.com/rappler/life-and-style",
-      "http://feeds.feedburner.com/rappler/move-ph",
-      "http://feeds.feedburner.com/rappler/news",
-      "http://feeds.feedburner.com/rappler/newsbreak",
-      "http://feeds.feedburner.com/rappler/sports",
-      "http://feeds.feedburner.com/rappler/technology",
-      "http://feeds.feedburner.com/rappler/video",
-      "http://feeds.feedburner.com/rappler/views",
-      "https://www.rappler.com/about/freedom-from-the-feed-independence-day-2024/feed/",
-      "https://www.rappler.com/entertainment/music/spotify-ph-names-podcast-awardees-2023-wrapped-campaign/feed/",
-      "https://www.rappler.com/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-1-beat-building-youtuber-gio-san-pedro/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-2-marketing-environmental-movement-arvin-alvarez/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-3-gaming-streaming-noctile/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-6-thrifting-vintage-clothing-season-pass/feed/",
-      "https://www.rappler.com/life-and-style/careers/teach-me-senpai-podcast-episode-writing-directing-films-rae-red/feed/",
-      "https://www.rappler.com/moveph/indigenous-people-community-pantries-work-together-feed-cities/feed/",
-      "https://www.rappler.com/philippines/feed/",
-      "https://www.rappler.com/section/voices/rappler-blogs/feed/",
       "https://www.rappler.com/topic/rappler-podcasts/feed/",
       "https://www.rappler.com/topic/teach-me-senpai-podcast/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/analysis-metro-manila-film-festival-box-office-2024/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/arguing-british-boss-rekindled-love-philippines-independence-day-2025/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/biking-ilocos-sur-mountain-province/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/bizsights-explainer-kpop-demon-hunters-phenomenon/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/bizsights-lessons-alex-eala-great/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/bizsights-making-case-pinoy-fried-chicken/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/bizsights-philippine-middle-class-levels-up/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/bizsights-pinoy-pride-injap-sia-tony-tan-caktiong-milestone-hotel101-nasdaq/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/bizsights-volkswagen-beetle-fitting-symbol-corruption-scandal/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/bizsights-when-rappler-met-michelle-yeoh-husband-jean-todt/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/chelsea-manalo-black-pearl-philippine-ace-miss-universe-2024/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/duterte-arrest-philippines-hard-lesson-international-law/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/dying-gently-weeps-all-saints-souls-day/feed/",
+      "https://www.rappler.com/feed/",
+      "https://www.rappler.com/philippines/feed/",
+      "https://www.rappler.com/section/voices/rappler-blogs/feed/",
       "https://www.rappler.com/voices/rappler-blogs/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/four-steps-dealing-problems-caused-by-big-tech/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/manila-walkability-ranking-reality/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/maria-ressa-nobel-peace-prize-about-all-filipinos-media/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/noynoy-aquino-story-interactions-reporter-camille-elemia/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-are-we-remembering-wrong-thing-martial-law-marcos/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-beat-the-patriarchy-blame-anthony-jennings-too/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-best-thing-you-can-do-lgbtq-ally/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-clark-international-airport-badly-underutilized/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-dear-face-shield-i-hate-you/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-defining-creativity-philippine-government-sorry-lack-of-it/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-forgetting-not-healing-cebuano-journalist-recalls-odette/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-forgetting-to-remember-marielle-domequil/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-guilt-being-born-raised-filipino-english-first-language/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-have-stars-aligned-icc-justice-duterte/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-how-nobel-peace-prize-winner-helped-me-overcome-eczema/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-julian-martir-unending-anxiety-attack-imposed-youth/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-no-meaningful-change-within-duterte-government-drug-war-killings/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-open-letter-persons-hurt-philippines-elections-2022/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/opinion-reading-self-help-books/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/run-experience-kayapa-nueva-vizcaya/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/tribute-journalist-aries-rufo-fellowship-program/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/ukraine-brutality-fight-existence-russia-war/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/victor-corpus-what-are-americans-doing-in-vietnam/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/video-teacher-rubilyn-skits/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/why-i-fought-back-congressman-michael-aglipay-after-being-removed-viber-group/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/why-japan-home-centre-accepting-onions-payment/feed/",
-      "https://www.rappler.com/voices/rappler-blogs/why-september-has-most-live-births-philippines/feed/"
+      "https://www.rappler.com/about/freedom-from-the-feed-independence-day-2024/feed/",
+      "https://www.rappler.com/voices/rappler-blogs/biking-ilocos-sur-mountain-province/feed/"
     ],
     "www.spin.ph": [
       "https://www.spin.ph/feed/rss1"
@@ -1009,46 +645,41 @@
       "https://www.technicianonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.travelpulse.com": [
-      "https://admin.travelpulse.com/Content/rss/default.ashx?ptgpk=58561577&requrl=/rss/news.rss&category=5124&preview=1",
-      "https://admin.travelpulse.com/Content/rss/default.ashx?ptgpk=58561577&requrl=/rss/news.rss&category=5129&preview=1",
-      "https://admin.travelpulse.com/Content/rss/default.ashx?ptgpk=58561577&requrl=/rss/news.rss&preview=1",
-      "https://www.travelpulse.com/rss/deals.rss",
       "https://www.travelpulse.com/rss/news.rss",
       "https://www.travelpulse.com/rss/news.rss?category=5124",
       "https://www.travelpulse.com/rss/news.rss?category=5129",
+      "https://www.travelpulse.com/rss/deals.rss",
       "https://www.travelpulse.com/rss/opinions.rss",
-      "https://www.travelpulse.com/rss/videos.rss"
+      "https://admin.travelpulse.com/Content/rss/default.ashx?ptgpk=58561577&requrl=%2Frss%2Fnews.rss&preview=1",
+      "https://admin.travelpulse.com/Content/rss/default.ashx?ptgpk=58561577&requrl=%2Frss%2Fnews.rss&category=5124&preview=1",
+      "https://admin.travelpulse.com/Content/rss/default.ashx?ptgpk=58561577&requrl=%2Frss%2Fnews.rss&category=5129&preview=1"
     ],
     "www.ust.edu.ph": [
       "https://www.ust.edu.ph/feed/"
     ],
     "www.winknews.com": [
-      "http://www.winknews.com/feed/",
       "https://winknews.com/feed/",
-      "https://winknews.com/web-stories/feed/",
-      "https://www.winknews.com/feed/"
+      "https://www.winknews.com/feed/",
+      "https://winknews.com/web-stories/feed/"
     ],
     "www.wmagazine.com": [
       "https://www.wmagazine.com/rss"
     ],
     "www.wordonfire.org": [
-      "https://feeds.libsyn.com/225704/rss",
-      "https://rss.libsyn.com/shows/225704/destinations/1656026.xml",
       "https://www.wordonfire.org/articles/feed/",
       "https://www.wordonfire.org/feed/",
-      "https://www.wordonfire.org/feed/article/",
-      "https://www.wordonfire.org/feed/blog/",
       "https://www.wordonfire.org/resources/category/blog/feed/",
+      "https://www.wordonfire.org/videos/sermons/feed/",
       "https://www.wordonfire.org/videos/evangelization-and-culture-podcast/feed/",
-      "https://www.wordonfire.org/videos/sermons/feed/"
+      "https://www.wordonfire.org/feed/article/",
+      "https://www.wordonfire.org/feed/blog/"
     ],
     "yehey.com": [
-      "https://www.yehey.com/feeds/posts/default",
-      "https://www.yehey.com/feeds/posts/default?alt=rss",
       "https://yehey.com/feed/",
       "https://yehey.com/category/blog/feed/",
-      "https://www.blogger.com/feeds/7965315700021150302/posts/default",
-      "https://feeds.feedburner.com/gimikcom"
+      "https://www.yehey.com/feeds/posts/default",
+      "https://feeds.feedburner.com/gimikcom",
+      "https://www.yehey.com/feeds/posts/default?alt=rss"
     ]
   }
 }

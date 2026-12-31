@@ -1,20 +1,41 @@
 {
   "country_code": "NP",
   "language_code": "EN",
-  "total_domains": 4,
-  "total_feeds": 4,
+  "total_domains": 11,
+  "total_feeds": 11,
   "feeds": {
+    "english.onlinekhabar.com": [
+      "https://english.onlinekhabar.com/feed"
+    ],
     "himalmag.com": [
       "https://www.himalmag.com/rss/"
     ],
     "hknepal.com": [
       "https://hknepal.com/deshbidesh/feed"
     ],
+    "kathmandupost.com": [
+      "https://kathmandupost.com/rss"
+    ],
+    "khabarhub.com": [
+      "https://khabarhub.com/feed/"
+    ],
+    "myrepublica.nagariknetwork.com": [
+      "https://news.google.com/rss/search?q=site:myrepublica.nagariknetwork.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "nepalitimes.com": [
+      "https://nepalitimes.com/feed"
+    ],
+    "risingnepaldaily.com": [
+      "https://risingnepaldaily.com/rss"
+    ],
     "saptahik.com.np": [
       "https://saptahik.com.np/rss"
     ],
     "spotlightnepal.com": [
       "https://www.spotlightnepal.com/feed"
+    ],
+    "thehimalayantimes.com": [
+      "https://news.google.com/rss/search?q=site:thehimalayantimes.com&hl=en&gl=NP&ceid=NP:en"
     ]
   }
 }

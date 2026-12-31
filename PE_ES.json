@@ -2,10 +2,9 @@
   "country_code": "PE",
   "language_code": "ES",
   "total_domains": 45,
-  "total_feeds": 159,
+  "total_feeds": 121,
   "feeds": {
     "agroperu.pe": [
-      "http://www.agroperu.pe/feed/",
       "https://www.agroperu.pe/feed/"
     ],
     "buenazo.pe": [
@@ -20,11 +19,11 @@
       "https://caretas.pe/pagina-de-ejemplo/feed/"
     ],
     "chequeado.com": [
+      "https://chequeado.com/feed/",
       "https://chequeado.com/category/blog-educacion/feed/",
       "https://chequeado.com/category/blog-medios/feed/",
       "https://chequeado.com/chequeado-lanzo-un-podcast-diario/feed/",
-      "https://chequeado.com/esta-escrito-pasalo-a-audio-asi-usamos-notebooklm-para-crear-un-podcast/feed/",
-      "https://chequeado.com/feed/"
+      "https://chequeado.com/esta-escrito-pasalo-a-audio-asi-usamos-notebooklm-para-crear-un-podcast/feed/"
     ],
     "clarin.com": [
       "https://www.clarin.com/rss/deportes",
@@ -35,8 +34,8 @@
     ],
     "computerhoy.20minutos.es": [
       "https://computerhoy.20minutos.es/rss/",
-      "https://computerhoy.20minutos.es/rss/ultimas-noticias/",
-      "https://computerhoy.20minutos.es/rss/ultimo"
+      "https://computerhoy.20minutos.es/rss/ultimo",
+      "https://computerhoy.20minutos.es/rss/ultimas-noticias/"
     ],
     "content.elpais.com.uy": [
       "https://content.elpais.com.uy/feed/"
@@ -45,18 +44,18 @@
       "https://cosas.pe/feed/"
     ],
     "depor.com": [
-      "https://depor.com/arc/outboundfeeds/rss/?outputType=xml",
-      "https://depor.com/arcio/rss/"
+      "https://depor.com/arcio/rss/",
+      "https://depor.com/arc/outboundfeeds/rss/?outputType=xml"
     ],
     "diariocorreo.pe": [
-      "https://diariocorreo.pe/arc/outboundfeeds/rss/?outputType=xml",
       "https://diariocorreo.pe/arcio/rss/",
+      "https://diariocorreo.pe/arc/outboundfeeds/rss/?outputType=xml",
       "https://diariocorreo.pe/arcio/rss/category/edicion/arequipa/",
       "https://diariocorreo.pe/feeds/?outputType=fb-instant-article"
     ],
     "diarioelpueblo.com.pe": [
-      "https://diarioelpueblo.com.pe/feed/",
-      "https://diarioelpueblo.com.pe/index.php/feed/"
+      "https://diarioelpueblo.com.pe/index.php/feed/",
+      "https://diarioelpueblo.com.pe/feed/"
     ],
     "diariovoces.com.pe": [
       "https://diariovoces.com.pe/feed/",
@@ -66,23 +65,21 @@
       "https://elbuho.pe/feed/"
     ],
     "elcomercio.pe": [
-      "https://elcomercio.pe/arc/outboundfeeds/google-news-feed/category/peru/?outputType=xml",
+      "https://elcomercio.pe/arcio/rss/",
       "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
       "https://elcomercio.pe/arcio/google-news-feed/category/peru/",
-      "https://elcomercio.pe/arcio/rss/",
-      "https://elcomercio.pe/arcio/rss/category/tecnologia/actualidad/"
+      "https://elcomercio.pe/arcio/rss/category/tecnologia/actualidad/",
+      "https://elcomercio.pe/arc/outboundfeeds/google-news-feed/category/peru/?outputType=xml"
     ],
     "elpopular.pe": [
+      "https://elpopular.pe/rss/home.xml",
       "https://elpopular.pe/rss/actualidad.xml",
       "https://elpopular.pe/rss/deportes.xml",
       "https://elpopular.pe/rss/educacion.xml",
       "https://elpopular.pe/rss/espectaculos.xml",
-      "https://elpopular.pe/rss/home.xml",
       "https://elpopular.pe/rss/horoscopo.xml",
       "https://elpopular.pe/rss/mundo.xml",
-      "https://elpopular.pe/rss/vida.xml",
-      "https://elpopular.pe/rss/videos.xml",
-      "https://elpopular.pe/rss/virales.xml"
+      "https://elpopular.pe/rss/vida.xml"
     ],
     "exitosanoticias.pe": [
       "https://exitosanoticias.pe/v1/feed/",
@@ -90,18 +87,18 @@
       "https://www.exitosanoticias.pe/radio-en-vivo-2020/feed/"
     ],
     "gestion.pe": [
-      "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
       "https://gestion.pe/arcio/rss/",
+      "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
       "https://gestion.pe/feeds/?outputType=fb-instant-article"
     ],
     "gob.pe": [
       "https://www.gob.pe/busquedas.rss"
     ],
     "larepublica.pe": [
-      "https://larepublica.pe/noticiasfeed.xml?outputType=rss",
       "https://larepublica.pe/rss/home.xml",
       "https://larepublica.pe/rss/home.xml?outputType=rss",
-      "https://larepublica.pe/rss/tecnologia.xml"
+      "https://larepublica.pe/rss/tecnologia.xml",
+      "https://larepublica.pe/noticiasfeed.xml?outputType=rss"
     ],
     "latinanoticias.pe": [
       "https://latinanoticias.pe/feed"
@@ -114,11 +111,7 @@
       "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc53f8563a328080986128c",
       "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc53fee38fd1020ee608dd5",
       "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/600b423efd7d4d08b34fbf4a",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/6067368cada68a0800f4111b",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/60c61db1ebbd190844744c85",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/624e1cf24e55d8083e29797d",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/631f6c65c3910f0851258fbc",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/64358ea826d1072a02e38515"
+      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/6067368cada68a0800f4111b"
     ],
     "mercadonegro.pe": [
       "https://www.mercadonegro.pe/feed/"
@@ -133,35 +126,22 @@
       "https://pe.usembassy.gov/feed/"
     ],
     "peru21.pe": [
-      "https://peru21.pe/arc/outboundfeeds/rss/?outputType=xml",
-      "https://peru21.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml",
       "https://peru21.pe/arcio/rss/",
+      "https://peru21.pe/rss/",
+      "https://peru21.pe/arc/outboundfeeds/rss/?outputType=xml",
+      "https://peru21.pe/rss/economia",
       "https://peru21.pe/arcio/rss/category/economia/",
       "https://peru21.pe/feeds/?outputType=fb-instant-article",
-      "https://peru21.pe/rss/",
-      "https://peru21.pe/rss/economia",
-      "https://peru21.pe/rss/economia/"
+      "https://peru21.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml"
     ],
     "portalinnova.cl": [
       "https://portalinnova.cl/feed/"
     ],
     "rpp.pe": [
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc5333947f8e307d60dd3fc",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc539752e40850826923377",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc53c077b0a9407c76a1dac",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc53ed217d32e06da800b39",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc53f8563a328080986128c",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc53fee38fd1020ee608dd5",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/600b423efd7d4d08b34fbf4a",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/6067368cada68a0800f4111b",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/60c61db1ebbd190844744c85",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/624e1cf24e55d8083e29797d",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/631f6c65c3910f0851258fbc",
-      "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/64358ea826d1072a02e38515",
+      "https://rpp.pe/rss",
       "https://rpp.pe/feed/blog/el-critico",
       "https://rpp.pe/feed/blog/el-cuarto-de-seiya",
-      "https://rpp.pe/feed/blog/mas-consolas",
-      "https://rpp.pe/rss"
+      "https://rpp.pe/feed/blog/mas-consolas"
     ],
     "tnews.com.pe": [
       "https://tnews.com.pe/feed/"
@@ -177,28 +157,19 @@
       "https://www.ulima.edu.pe/taxonomy/term/3466/feed",
       "https://www.ulima.edu.pe/taxonomy/term/3469/feed",
       "https://www.ulima.edu.pe/taxonomy/term/3508/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3509/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3514/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3524/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3525/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3549/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3552/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3609/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3610/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3623/feed"
+      "https://www.ulima.edu.pe/taxonomy/term/3509/feed"
     ],
     "verlanga.com": [
       "https://verlanga.com/feed/"
     ],
     "viapais.com.ar": [
-      "https://viapais.com.ar/arc/outboundfeeds/rss/?outputType=xml",
-      "https://viapais.com.ar/arcio/rss/"
+      "https://viapais.com.ar/arcio/rss/",
+      "https://viapais.com.ar/arc/outboundfeeds/rss/?outputType=xml"
     ],
     "willax.pe": [
       "https://willax.pe/feed"
     ],
     "www.agroperu.pe": [
-      "http://www.agroperu.pe/feed/",
       "https://www.agroperu.pe/feed/"
     ],
     "www.businessempresarial.com.pe": [
@@ -236,16 +207,7 @@
       "https://www.ulima.edu.pe/taxonomy/term/3466/feed",
       "https://www.ulima.edu.pe/taxonomy/term/3469/feed",
       "https://www.ulima.edu.pe/taxonomy/term/3508/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3509/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3514/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3524/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3525/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3549/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3552/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3609/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3610/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3623/feed",
-      "https://www.ulima.edu.pe/taxonomy/term/3796/feed"
+      "https://www.ulima.edu.pe/taxonomy/term/3509/feed"
     ],
     "www.ytuqueplanes.com": [
       "https://www.ytuqueplanes.com/rss/feed"

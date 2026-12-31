@@ -1,28 +1,56 @@
 {
   "country_code": "QA",
   "language_code": "AR",
-  "total_domains": 1,
-  "total_feeds": 18,
+  "total_domains": 13,
+  "total_feeds": 22,
   "feeds": {
+    "al-sharq.com": [
+      "https://news.google.com/rss/search?q=site:al-sharq.com&hl=ar&gl=QA&ceid=QA:ar"
+    ],
+    "al-watan.com": [
+      "https://news.google.com/rss/search?q=site:al-watan.com&hl=ar&gl=QA&ceid=QA:ar"
+    ],
+    "alaraby.co.uk": [
+      "https://www.alaraby.co.uk/rss",
+      "https://www.alaraby.co.uk/rss?current=/tag/39383/Mogadishu_airport"
+    ],
+    "alaraby.tv": [
+      "https://www.alaraby.com/rss.xml",
+      "https://www.alaraby.com/rss/news"
+    ],
+    "aljazeera.net": [
+      "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"
+    ],
+    "aljazeeramubasher.net": [
+      "https://news.google.com/rss/search?q=site:aljazeeramubasher.net&hl=ar&gl=QA&ceid=QA:ar"
+    ],
+    "alkass.net": [
+      "https://news.google.com/rss/search?q=site:alkass.net&hl=ar&gl=QA&ceid=QA:ar"
+    ],
+    "dohainstitute.edu.qa": [
+      "https://news.google.com/rss/search?q=site:dohainstitute.edu.qa&hl=ar&gl=QA&ceid=QA:ar"
+    ],
+    "lusailnews.net": [
+      "https://news.google.com/rss/search?q=site:lusailnews.net&hl=ar&gl=QA&ceid=QA:ar"
+    ],
     "marsalqatar.qa": [
+      "https://marsalqatar.qa/rss/category/all",
       "https://marsalqatar.qa/rss/category/11",
       "https://marsalqatar.qa/rss/category/12",
       "https://marsalqatar.qa/rss/category/14",
       "https://marsalqatar.qa/rss/category/15",
       "https://marsalqatar.qa/rss/category/16",
       "https://marsalqatar.qa/rss/category/33",
-      "https://marsalqatar.qa/rss/category/34",
-      "https://marsalqatar.qa/rss/category/35",
-      "https://marsalqatar.qa/rss/category/36",
-      "https://marsalqatar.qa/rss/category/37",
-      "https://marsalqatar.qa/rss/category/38",
-      "https://marsalqatar.qa/rss/category/4",
-      "https://marsalqatar.qa/rss/category/40",
-      "https://marsalqatar.qa/rss/category/5",
-      "https://marsalqatar.qa/rss/category/6",
-      "https://marsalqatar.qa/rss/category/8",
-      "https://marsalqatar.qa/rss/category/9",
-      "https://marsalqatar.qa/rss/category/all"
+      "https://marsalqatar.qa/rss/category/34"
+    ],
+    "qatarliving.com": [
+      "https://news.google.com/rss/search?q=site:qatarliving.com&hl=ar&gl=QA&ceid=QA:ar"
+    ],
+    "qna.org.qa": [
+      "https://news.google.com/rss/search?q=site:qna.org.qa&hl=ar&gl=QA&ceid=QA:ar"
+    ],
+    "raya.com": [
+      "https://news.google.com/rss/search?q=site:raya.com&hl=ar&gl=QA&ceid=QA:ar"
     ]
   }
 }

@@ -1,11 +1,17 @@
 {
   "country_code": "SC",
   "language_code": "EN",
-  "total_domains": 2,
-  "total_feeds": 2,
+  "total_domains": 4,
+  "total_feeds": 4,
   "feeds": {
+    "nation.sc": [
+      "https://news.google.com/rss/search?q=site:nation.sc&hl=en&gl=SC&ceid=SC:en"
+    ],
     "sbc.sc": [
       "https://www.sbc.sc/feed/"
+    ],
+    "seychellesnewsagency.com": [
+      "https://news.google.com/rss/search?q=site:seychellesnewsagency.com&hl=en&gl=SC&ceid=SC:en"
     ],
     "seychellesweekly.com": [
       "https://www.seychellesweekly.com/feed/"

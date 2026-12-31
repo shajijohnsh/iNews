@@ -1,11 +1,10 @@
 {
   "country_code": "SK",
   "language_code": "SK",
-  "total_domains": 266,
-  "total_feeds": 835,
+  "total_domains": 264,
+  "total_feeds": 589,
   "feeds": {
     "24hod.sk": [
-      "http://www.24hod.sk/rss/24hod.xml",
       "https://www.24hod.sk/rss/24hod.xml"
     ],
     "7sport.sk": [
@@ -35,25 +34,24 @@
     ],
     "auto.sme.sk": [
       "https://auto.sme.sk/rss",
-      "https://auto.sme.sk/rss-title",
-      "https://auto.sme.sk/t/5110/za-volantom-tyzdenny-podcast-o-autach/rss"
+      "https://auto.sme.sk/t/5110/za-volantom-tyzdenny-podcast-o-autach/rss",
+      "https://auto.sme.sk/rss-title"
     ],
     "autobazar.eu": [
       "https://www.autobazar.eu/feed/googlenews.php"
     ],
     "automagazin.sk": [
-      "https://automagazin.sk/2024/11/17/blog-to-musi-najprv-niekto-zomriet/feed/",
+      "https://automagazin.sk/feed/",
       "https://automagazin.sk/category/magazin/blog-am/feed/",
-      "https://automagazin.sk/feed/"
+      "https://automagazin.sk/2024/11/17/blog-to-musi-najprv-niekto-zomriet/feed/"
     ],
     "autozurnal.com": [
       "https://autozurnal.com/feed",
-      "https://www.autozurnal.com/feed",
-      "https://www.autozurnal.com/feed/"
+      "https://www.autozurnal.com/feed"
     ],
     "bbonline.sk": [
-      "https://bbonline.sk/blog/feed/",
-      "https://bbonline.sk/feed/"
+      "https://bbonline.sk/feed/",
+      "https://bbonline.sk/blog/feed/"
     ],
     "blog.infovojna.bz": [
       "https://blog.infovojna.bz/feed/"
@@ -63,12 +61,12 @@
       "https://blog.pravda.sk/wp-content/recent-global-posts-feed.php"
     ],
     "blog.sme.sk": [
+      "https://blog.sme.sk/rss",
       "https://blog.sme.sk/adamvalcek/rss",
       "https://blog.sme.sk/antonkovalcik/rss",
       "https://blog.sme.sk/antonsladek/rss",
       "https://blog.sme.sk/petermrazik/rss",
-      "https://blog.sme.sk/peterpasteka/rss",
-      "https://blog.sme.sk/rss"
+      "https://blog.sme.sk/peterpasteka/rss"
     ],
     "brainee.hnonline.sk": [
       "https://brainee.hnonline.sk/notsorry/feed"
@@ -77,8 +75,7 @@
       "https://bratislavskykraj.sk/feed/",
       "https://bratislavskykraj.sk/podujatia/feed/",
       "https://bratislavskykraj.sk/tag/aktualne-spravy/feed/",
-      "https://bratislavskykraj.sk/tag/tlacova-sprava/feed/",
-      "https://zmluvy.egov.sk/egov/rss/place:223/type:zmluvy"
+      "https://bratislavskykraj.sk/tag/tlacova-sprava/feed/"
     ],
     "bystrica.dnes24.sk": [
       "https://bystrica.dnes24.sk/rss/"
@@ -94,14 +91,14 @@
       "https://www.centrumher.eu/rss/feed"
     ],
     "cestovanie.sme.sk": [
+      "https://cestovanie.sme.sk/rss",
+      "https://www.sme.sk/rss",
       "https://blog.sme.sk/stastnadomacnost/rss",
       "https://blog.sme.sk/symptomedica/rss",
-      "https://cestovanie.sme.sk/rss",
-      "https://cestovanie.sme.sk/rss-title",
       "https://www.sme.sk/cestovanie/rss",
-      "https://www.sme.sk/cestovanie/rss-title",
-      "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title"
+      "https://www.sme.sk/rss-title",
+      "https://cestovanie.sme.sk/rss-title",
+      "https://www.sme.sk/cestovanie/rss-title"
     ],
     "chinaplanet.sk": [
       "https://chinaplanet.sk/feed/"
@@ -112,10 +109,10 @@
     "closer.sme.sk": [
       "https://blog.sme.sk/rss",
       "https://closer.sme.sk/rss",
-      "https://closer.sme.sk/rss-title",
-      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
       "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title"
+      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
+      "https://www.sme.sk/rss-title",
+      "https://closer.sme.sk/rss-title"
     ],
     "cybersec.sk": [
       "https://cybersec.sk/feed/"
@@ -133,45 +130,31 @@
     ],
     "diva.aktuality.sk": [
       "https://diva.aktuality.sk/rss/",
+      "https://diva.aktuality.sk/rss/news/",
       "https://diva.aktuality.sk/rss/horoskopy/",
       "https://diva.aktuality.sk/rss/lifestyle/",
       "https://diva.aktuality.sk/rss/moda-a-krasa/",
-      "https://diva.aktuality.sk/rss/news/",
       "https://diva.aktuality.sk/rss/sex-a-laska/",
       "https://diva.aktuality.sk/rss/zdravie-a-chudnutie/"
     ],
     "dobrenoviny.sk": [
       "https://www.dobrenoviny.sk/rss",
+      "https://www.dobrenoviny.sk/rss/top",
       "https://www.dobrenoviny.sk/rss/auto-moto",
       "https://www.dobrenoviny.sk/rss/cestovanie",
       "https://www.dobrenoviny.sk/rss/ekonomika",
       "https://www.dobrenoviny.sk/rss/komentare",
       "https://www.dobrenoviny.sk/rss/kultura",
-      "https://www.dobrenoviny.sk/rss/regiony",
-      "https://www.dobrenoviny.sk/rss/regiony/banska-bystrica",
-      "https://www.dobrenoviny.sk/rss/regiony/bratislava",
-      "https://www.dobrenoviny.sk/rss/regiony/kosice",
-      "https://www.dobrenoviny.sk/rss/regiony/nitra",
-      "https://www.dobrenoviny.sk/rss/regiony/presov",
-      "https://www.dobrenoviny.sk/rss/regiony/trencin",
-      "https://www.dobrenoviny.sk/rss/regiony/trnava",
-      "https://www.dobrenoviny.sk/rss/regiony/zilina",
-      "https://www.dobrenoviny.sk/rss/slovensko",
-      "https://www.dobrenoviny.sk/rss/sport",
-      "https://www.dobrenoviny.sk/rss/svet",
-      "https://www.dobrenoviny.sk/rss/top",
-      "https://www.dobrenoviny.sk/rss/veda-technika",
-      "https://www.dobrenoviny.sk/rss/zaujimavosti",
-      "https://www.dobrenoviny.sk/rss/zdravie"
+      "https://www.dobrenoviny.sk/rss/regiony"
     ],
     "domov.sme.sk": [
       "https://blog.sme.sk/rss",
       "https://domov.sme.sk/rss",
-      "https://domov.sme.sk/rss-title",
-      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
-      "https://www.sme.sk/domov/rss-title",
       "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title"
+      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
+      "https://www.sme.sk/rss-title",
+      "https://domov.sme.sk/rss-title",
+      "https://www.sme.sk/domov/rss-title"
     ],
     "dubravka.dnes24.sk": [
       "https://dubravka.dnes24.sk/rss/"
@@ -192,8 +175,7 @@
       "https://www.ephoto.sk/rss/"
     ],
     "ereport.sk": [
-      "https://ereport.sk/feed",
-      "https://ereport.sk/feed/"
+      "https://ereport.sk/feed"
     ],
     "euractiv.sk": [
       "https://euractiv.sk/feed/"
@@ -270,19 +252,19 @@
     ],
     "index.sme.sk": [
       "https://index.sme.sk/rss",
-      "https://index.sme.sk/rss-title",
-      "https://index.sme.sk/t/5086/index-tyzdenny-ekonomicky-podcast/rss"
+      "https://index.sme.sk/t/5086/index-tyzdenny-ekonomicky-podcast/rss",
+      "https://index.sme.sk/rss-title"
     ],
     "info.sk": [
       "https://www.info.sk/rss/"
     ],
     "interez.sk": [
-      "https://www.interez.sk/blog/feed/",
-      "https://www.interez.sk/feed/"
+      "https://www.interez.sk/feed/",
+      "https://www.interez.sk/blog/feed/"
     ],
     "jankratky.blog.pravda.sk": [
-      "https://jankratky.blog.pravda.sk/category/vecnost/feed/",
-      "https://jankratky.blog.pravda.sk/feed/"
+      "https://jankratky.blog.pravda.sk/feed/",
+      "https://jankratky.blog.pravda.sk/category/vecnost/feed/"
     ],
     "javor52.blog.pravda.sk": [
       "https://javor52.blog.pravda.sk/feed/"
@@ -296,57 +278,41 @@
       "https://www.kezmarok.sk/feed/atom/"
     ],
     "koktail.pravda.sk": [
+      "https://koktail.pravda.sk/rss/xml/",
       "https://koktail.pravda.sk/hviezdne-kauzy/rss/xml/",
       "https://koktail.pravda.sk/influenceri/rss/xml/",
       "https://koktail.pravda.sk/na-cervenom-koberci/rss/xml/",
-      "https://koktail.pravda.sk/rss/xml/",
       "https://koktail.pravda.sk/sexi-soubiznis/rss/xml/"
     ],
     "komentare.sme.sk": [
       "https://blog.sme.sk/rss",
-      "https://blog.sme.sk/stastnadomacnost/rss",
       "https://domov.sme.sk/rss",
-      "https://domov.sme.sk/rss-title",
-      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
       "https://komentare.sme.sk/rss",
-      "https://komentare.sme.sk/rss-title",
       "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title"
+      "https://blog.sme.sk/stastnadomacnost/rss",
+      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
+      "https://www.sme.sk/rss-title",
+      "https://domov.sme.sk/rss-title"
     ],
     "kosice.dnes24.sk": [
       "https://kosice.dnes24.sk/rss/"
     ],
     "kosice.korzar.sme.sk": [
+      "https://www.sme.sk/rss",
       "https://blog.sme.sk/stastnadomacnost/rss",
       "https://blog.sme.sk/symptomedica/rss",
       "https://kosice.korzar.sme.sk/rss",
-      "https://kosice.korzar.sme.sk/rss-title",
-      "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title"
+      "https://www.sme.sk/rss-title",
+      "https://kosice.korzar.sme.sk/rss-title"
     ],
     "kosice.sk": [
-      "https://www.kosice.sk/rss/aktuality",
-      "https://www.kosice.sk/rss/aktuality-umr",
-      "https://www.kosice.sk/rss/aktualne-oznamy-odd-uha/atom",
-      "https://www.kosice.sk/rss/cinnost-msp",
       "https://www.kosice.sk/rss/cinnost-msp/atom",
+      "https://www.kosice.sk/rss/aktualne-oznamy-odd-uha/atom",
       "https://www.kosice.sk/rss/formulare-a-ziadosti/atom",
-      "https://www.kosice.sk/rss/ine-aktivity",
-      "https://www.kosice.sk/rss/komisie-mestskeho-zastupitelstva/atom",
-      "https://www.kosice.sk/rss/navrhy-na-nove-vzn-a-zmenu-vzn",
-      "https://www.kosice.sk/rss/navrhy-na-nove-vzn-a-zmenu-vzn/atom",
-      "https://www.kosice.sk/rss/odborne-stanoviska-hlavneho-kontrolora",
       "https://www.kosice.sk/rss/preventivne-aktivity/atom",
-      "https://www.kosice.sk/rss/projekty-mesta",
       "https://www.kosice.sk/rss/projekty-mesta/atom",
       "https://www.kosice.sk/rss/socialna-oblast/atom",
-      "https://www.kosice.sk/rss/spravy-o-cinnosti-hkmk",
       "https://www.kosice.sk/rss/spravy-o-cinnosti-hkmk/atom",
-      "https://www.kosice.sk/rss/spravy-z-kontrolnej-cinnosti-uhk",
-      "https://www.kosice.sk/rss/uzemne-plany-zon",
-      "https://www.kosice.sk/rss/verejne-sutaze-a-drazby",
-      "https://www.kosice.sk/rss/zamery-priameho-prenajmu-a-prevodu-majetku",
-      "https://www.kosice.sk/rss/zamery-priameho-prenajmu-a-prevodu-majetku/atom",
       "https://www.kosice.sk/rss/zivotne-prostredie/atom"
     ],
     "kosicednes.sk": [
@@ -357,24 +323,20 @@
     ],
     "kultura.pravda.sk": [
       "https://kultura.pravda.sk/divadlo/rss/xml/",
-      "https://kultura.pravda.sk/film-a-televizia/rss/xml/",
       "https://kultura.pravda.sk/hudba/rss/xml/",
       "https://kultura.pravda.sk/rss/xml/",
+      "https://kultura.pravda.sk/film-a-televizia/rss/xml/",
       "https://leto.pravda.sk/kultura-v-lete/rss/xml/"
     ],
     "kultura.sme.sk": [
+      "https://kultura.sme.sk/rss",
+      "https://www.sme.sk/domov/rss",
+      "https://www.sme.sk/rss",
       "https://blog.sme.sk/stastnadomacnost/rss",
       "https://blog.sme.sk/symptomedica/rss",
-      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
-      "https://kultura.sme.sk/rss",
-      "https://kultura.sme.sk/rss-title",
       "https://tlacovespravy.sme.sk/rss",
-      "https://www.sme.sk/domov/rss",
-      "https://www.sme.sk/domov/rss-title",
       "https://www.sme.sk/kultura/rss",
-      "https://www.sme.sk/kultura/rss-title",
-      "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title"
+      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss"
     ],
     "kulturistika.com": [
       "https://www.kulturistika.com/rss"
@@ -396,10 +358,9 @@
       "https://www.levoca.sk/feed/atom/"
     ],
     "magazin.autobazar.eu": [
-      "http://magazin.autobazar.eu/rss.xml",
       "https://magazin.autobazar.eu/rss.xml",
-      "https://www.autobazar.eu/feed/googlenews.php",
-      "https://www.autobazar.eu/sk/rss.xml"
+      "https://www.autobazar.eu/sk/rss.xml",
+      "https://www.autobazar.eu/feed/googlenews.php"
     ],
     "magnetpress.online": [
       "https://magnetpress.online/feed/"
@@ -414,8 +375,8 @@
       "https://www.mhsr.sk/feed"
     ],
     "minedu.sk": [
-      "https://www.minedu.sk/rss-spravodajstvo/",
-      "https://www.minedu.sk/rss/"
+      "https://www.minedu.sk/rss/",
+      "https://www.minedu.sk/rss-spravodajstvo/"
     ],
     "mojakultura.sk": [
       "https://mojakultura.sk/feed/"
@@ -448,12 +409,12 @@
       "https://myhornanitra.sme.sk/rss-title"
     ],
     "mynovohrad.sme.sk": [
+      "https://mynovohrad.sme.sk/rss",
+      "https://www.sme.sk/rss",
       "https://blog.sme.sk/stastnadomacnost/rss",
       "https://blog.sme.sk/symptomedica/rss",
-      "https://mynovohrad.sme.sk/rss",
-      "https://mynovohrad.sme.sk/rss-title",
-      "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title"
+      "https://www.sme.sk/rss-title",
+      "https://mynovohrad.sme.sk/rss-title"
     ],
     "mytrencin.sme.sk": [
       "https://mytrencin.sme.sk/rss",
@@ -492,14 +453,14 @@
       "https://www.nitrak.sk/rss"
     ],
     "nitralive.sk": [
-      "https://nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=atom",
-      "https://nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=rss",
       "https://nitralive.sk/blog?format=feed&type=atom",
       "https://nitralive.sk/blog?format=feed&type=rss",
-      "https://www.nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=atom",
-      "https://www.nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=rss",
       "https://www.nitralive.sk/blog?format=feed&type=atom",
-      "https://www.nitralive.sk/blog?format=feed&type=rss"
+      "https://www.nitralive.sk/blog?format=feed&type=rss",
+      "https://nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=atom",
+      "https://nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=rss",
+      "https://www.nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=atom",
+      "https://www.nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=rss"
     ],
     "noveslovo.eu": [
       "https://noveslovo.eu/feed/"
@@ -521,23 +482,18 @@
     "odzadu.sk": [
       "https://www.odzadu.sk/feed/"
     ],
-    "odzadu.startitup.sk": [
-      "https://www.odzadu.sk/feed/"
-    ],
     "openiazoch.zoznam.sk": [
       "https://openiazoch.zoznam.sk/feed/"
     ],
     "openpetition.de": [
+      "https://www.openpetition.de/blog/feed",
+      "https://www.openpetition.de/liste/feed",
       "https://www.openpetition.de/blog/blog/category/buendnis-kooperationen/feed",
-      "https://www.openpetition.de/blog/blog/category/demokratische-online-wahlen/feed",
       "https://www.openpetition.de/blog/blog/category/grundgesetz/feed",
       "https://www.openpetition.de/blog/blog/category/meilenstein/feed",
       "https://www.openpetition.de/blog/blog/category/opendemokratie/feed",
       "https://www.openpetition.de/blog/blog/category/pressemitteilung/feed",
-      "https://www.openpetition.de/blog/blog/category/ratgeber/feed",
-      "https://www.openpetition.de/blog/blog/category/volksabstimmung/feed",
-      "https://www.openpetition.de/blog/feed",
-      "https://www.openpetition.de/liste/feed"
+      "https://www.openpetition.de/blog/blog/category/ratgeber/feed"
     ],
     "peterpasteka.blog.sme.sk": [
       "https://peterpasteka.blog.sme.sk/rss"
@@ -559,8 +515,8 @@
     ],
     "pnky.sk": [
       "https://www.pnky.sk/feed/",
-      "https://www.pnky.sk/tag/blog-tomasa-hudcovica/feed/",
-      "https://www.pnky.sk/tag/blog/feed/"
+      "https://www.pnky.sk/tag/blog/feed/",
+      "https://www.pnky.sk/tag/blog-tomasa-hudcovica/feed/"
     ],
     "pocasie.sme.sk": [
       "https://blog.sme.sk/rss",
@@ -584,16 +540,13 @@
       "https://presov.dnes24.sk/rss/"
     ],
     "presov.korzar.sme.sk": [
+      "https://domov.sme.sk/rss",
+      "https://www.sme.sk/domov/rss",
+      "https://www.sme.sk/rss",
       "https://blog.sme.sk/stastnadomacnost/rss",
       "https://blog.sme.sk/symptomedica/rss",
-      "https://domov.sme.sk/rss",
-      "https://domov.sme.sk/rss-title",
-      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
       "https://presov.korzar.sme.sk/rss",
-      "https://presov.korzar.sme.sk/rss-title",
-      "https://www.sme.sk/domov/rss",
-      "https://www.sme.sk/domov/rss-title",
-      "https://www.sme.sk/rss",
+      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
       "https://www.sme.sk/rss-title"
     ],
     "reality.trend.sk": [
@@ -625,13 +578,13 @@
       "https://www.senec.sk/feed/atom/"
     ],
     "senica.sk": [
-      "https://senica.sk/esam/rss/uradna-tabula",
       "https://senica.sk/rss",
       "https://senica.sk/rss/kultura",
+      "https://senica.sk/esam/rss/uradna-tabula",
       "https://senica.sk/rss/pozvanky",
-      "https://senica.sk/rss/sportove-spravodajstvo",
       "https://senica.sk/rss/spravodajstvo",
-      "https://senica.sk/rss/zo-zapisnika-msp"
+      "https://senica.sk/rss/zo-zapisnika-msp",
+      "https://senica.sk/rss/sportove-spravodajstvo"
     ],
     "seredsity.sk": [
       "https://seredsity.sk/feed/"
@@ -643,35 +596,20 @@
       "https://www.sme.sk/rss-title"
     ],
     "spectator.sme.sk": [
-      "https://spectator.sme.sk/culture-and-lifestyle/spectacular-slovakia-travel-podcast/rss",
       "https://spectator.sme.sk/rss",
-      "https://spectator.sme.sk/rss-title",
-      "https://spectator.sme.sk/t/5358/spectacular-slovakia-travel-podcast/rss"
+      "https://spectator.sme.sk/t/5358/spectacular-slovakia-travel-podcast/rss",
+      "https://spectator.sme.sk/culture-and-lifestyle/spectacular-slovakia-travel-podcast/rss",
+      "https://spectator.sme.sk/rss-title"
     ],
     "sport.aktuality.sk": [
-      "http://sport.aktuality.sk/rss",
-      "http://sport.aktuality.sk/rss/hokej",
+      "https://sport.aktuality.sk/rss",
       "https://sport.aktuality.sk/api/rss",
-      "https://sport.aktuality.sk/api/rss/cyklistika",
+      "https://sport.aktuality.sk/rss/hokej",
       "https://sport.aktuality.sk/api/rss/futbal",
       "https://sport.aktuality.sk/api/rss/hokej",
       "https://sport.aktuality.sk/api/rss/motosport",
-      "https://sport.aktuality.sk/api/rss/ostatne-sporty",
       "https://sport.aktuality.sk/api/rss/tenis",
-      "https://sport.aktuality.sk/rss",
-      "https://sport.aktuality.sk/rss/",
-      "https://sport.aktuality.sk/rss/cyklistika",
-      "https://sport.aktuality.sk/rss/cyklistika/",
-      "https://sport.aktuality.sk/rss/futbal",
-      "https://sport.aktuality.sk/rss/futbal/",
-      "https://sport.aktuality.sk/rss/hokej",
-      "https://sport.aktuality.sk/rss/hokej/",
-      "https://sport.aktuality.sk/rss/motorsport/",
-      "https://sport.aktuality.sk/rss/ostatne-sporty",
-      "https://sport.aktuality.sk/rss/ostatne-sporty/",
-      "https://sport.aktuality.sk/rss/ostatne/",
-      "https://sport.aktuality.sk/rss/tenis",
-      "https://sport.aktuality.sk/rss/tenis/"
+      "https://sport.aktuality.sk/rss/cyklistika"
     ],
     "sport7.dnes24.sk": [
       "https://sport7.dnes24.sk/rss.xml"
@@ -683,56 +621,39 @@
       "https://sportnet.sme.sk/rss/"
     ],
     "sportweb.pravda.sk": [
-      "https://sportweb.pravda.sk/cyklistika/rss/xml/",
       "https://sportweb.pravda.sk/futbal/rss/xml/",
       "https://sportweb.pravda.sk/hokej/rss/xml/",
+      "https://sportweb.pravda.sk/rss/xml/",
+      "https://sportweb.pravda.sk/cyklistika/rss/xml/",
       "https://sportweb.pravda.sk/loptove-hry/rss/xml/",
       "https://sportweb.pravda.sk/motorizmus/rss/xml/",
       "https://sportweb.pravda.sk/ostatne-sporty/rss/xml/",
-      "https://sportweb.pravda.sk/rss/xml/",
       "https://sportweb.pravda.sk/zimne-sporty/rss/xml/"
     ],
     "spravy.pravda.sk": [
+      "https://spravy.pravda.sk/rss/xml/",
       "https://spravy.pravda.sk/regiony/rss/xml/banska-bystrica/",
       "https://spravy.pravda.sk/regiony/rss/xml/bratislava/",
       "https://spravy.pravda.sk/regiony/rss/xml/kosice/",
       "https://spravy.pravda.sk/regiony/rss/xml/nitra/",
       "https://spravy.pravda.sk/regiony/rss/xml/presov/",
-      "https://spravy.pravda.sk/regiony/rss/xml/trencin/",
-      "https://spravy.pravda.sk/rss/xml/"
+      "https://spravy.pravda.sk/regiony/rss/xml/trencin/"
     ],
     "spravy.stvr.sk": [
       "https://spravy.stvr.sk/feed/"
     ],
     "standard.sk": [
-      "https://standard.sk/feed",
-      "https://standard.sk/feed/"
+      "https://standard.sk/feed"
     ],
     "startitup.sk": [
       "https://www.startitup.sk/feed/",
+      "https://www.startitup.sk/videa/feed/",
       "https://www.startitup.sk/kategoria/architektura/feed/",
       "https://www.startitup.sk/kategoria/biznis-startupy/feed/",
-      "https://www.startitup.sk/kategoria/biznis-startupy/foodbiznis/feed/",
       "https://www.startitup.sk/kategoria/cestovanie/feed/",
       "https://www.startitup.sk/kategoria/inovacie-eko/feed/",
       "https://www.startitup.sk/kategoria/koronavirus-sr/feed/",
-      "https://www.startitup.sk/kategoria/rozhovory/feed/",
-      "https://www.startitup.sk/kategoria/vojna-na-ukrajine/feed/",
-      "https://www.startitup.sk/kategoria/zaujimavosti/feed/",
-      "https://www.startitup.sk/kategoria/zaujimavosti/kvizy/feed/",
-      "https://www.startitup.sk/kategoria/zo-slovenska/feed/",
-      "https://www.startitup.sk/kategoria/zo-sveta/feed/",
-      "https://www.startitup.sk/videa-zaner/aktualne-o-situacii-na-ukrajine/feed/",
-      "https://www.startitup.sk/videa-zaner/ankety/feed/",
-      "https://www.startitup.sk/videa-zaner/bez-vyhovoriek/feed/",
-      "https://www.startitup.sk/videa-zaner/diskusny-klub-sport/feed/",
-      "https://www.startitup.sk/videa-zaner/diskusny-klub/feed/",
-      "https://www.startitup.sk/videa-zaner/lets-talk-business/feed/",
-      "https://www.startitup.sk/videa-zaner/ranne-kakao/feed/",
-      "https://www.startitup.sk/videa-zaner/startitup-news/feed/",
-      "https://www.startitup.sk/videa-zaner/stryc-food/feed/",
-      "https://www.startitup.sk/videa-zaner/zmupovane/feed/",
-      "https://www.startitup.sk/videa/feed/"
+      "https://www.startitup.sk/kategoria/rozhovory/feed/"
     ],
     "startstop.sk": [
       "https://www.startstop.sk/feed/"
@@ -745,23 +666,18 @@
       "https://svet.sme.sk/rss-title"
     ],
     "svetapple.sk": [
-      "https://svetapple.sk/domov/feed/",
-      "https://svetapple.sk/feed/"
+      "https://svetapple.sk/feed/",
+      "https://svetapple.sk/domov/feed/"
     ],
     "ta3.com": [
-      "https://www.ta3.com/rss/14/novinky-z-ekonomiky",
-      "https://www.ta3.com/rss/15/novinky-z-domova",
-      "https://www.ta3.com/rss/17/novinky-zo-sportu",
-      "https://www.ta3.com/rss/18/novinky-zo-zahranicia",
-      "https://www.ta3.com/rss/2/posledne-relacie-publicistiky.html",
-      "https://www.ta3.com/rss/3/novinky-z-domova.html",
-      "https://www.ta3.com/rss/4/novinky-zo-zahranicia.html",
-      "https://www.ta3.com/rss/5/novinky-z-ekonomiky.html",
-      "https://www.ta3.com/rss/6/novinky-zo-sportu.html",
-      "https://www.ta3.com/rss/all/vsetky-novinky.html",
-      "https://www.ta3.com/rss/posledne-relacie-publicistiky",
       "https://www.ta3.com/rss/top-spravy",
-      "https://www.ta3.com/rss/vsetky-novinky"
+      "https://www.ta3.com/rss/all/vsetky-novinky.html",
+      "https://www.ta3.com/rss/15/novinky-z-domova",
+      "https://www.ta3.com/rss/vsetky-novinky",
+      "https://www.ta3.com/rss/14/novinky-z-ekonomiky",
+      "https://www.ta3.com/rss/18/novinky-zo-zahranicia",
+      "https://www.ta3.com/rss/3/novinky-z-domova.html",
+      "https://www.ta3.com/rss/4/novinky-zo-zahranicia.html"
     ],
     "techbox.sk": [
       "https://www.techbox.sk/feed"
@@ -777,23 +693,7 @@
       "https://www.teraz.sk/rss/magazin.rss",
       "https://www.teraz.sk/rss/regiony.rss",
       "https://www.teraz.sk/rss/rss-ekonomika.rss",
-      "https://www.teraz.sk/rss/rss-fotodennik.rss",
-      "https://www.teraz.sk/rss/rss-knihy.rss",
-      "https://www.teraz.sk/rss/rss-kultura.rss",
-      "https://www.teraz.sk/rss/rss-magazin.rss",
-      "https://www.teraz.sk/rss/rss-regiony.rss",
-      "https://www.teraz.sk/rss/rss-slovensko.rss",
-      "https://www.teraz.sk/rss/rss-sport.rss",
-      "https://www.teraz.sk/rss/rss-video.rss",
-      "https://www.teraz.sk/rss/rss-vsetky-spravy.rss",
-      "https://www.teraz.sk/rss/rss-zahranicie.rss",
-      "https://www.teraz.sk/rss/rss-zdravie.rss",
-      "https://www.teraz.sk/rss/slovensko.rss",
-      "https://www.teraz.sk/rss/sport.rss",
-      "https://www.teraz.sk/rss/video.rss",
-      "https://www.teraz.sk/rss/vsetky-spravy.rss",
-      "https://www.teraz.sk/rss/zahranicie.rss",
-      "https://www.teraz.sk/rss/zdravie.rss"
+      "https://www.teraz.sk/rss/rss-fotodennik.rss"
     ],
     "teslamagazin.sk": [
       "https://www.teslamagazin.sk/feed/"
@@ -809,14 +709,13 @@
     ],
     "topspeed.sk": [
       "https://www.topspeed.sk/rss/autorecenzie.php",
-      "https://www.topspeed.sk/rss/najcitanejsie_clanky.php",
       "https://www.topspeed.sk/rss/novinky",
       "https://www.topspeed.sk/rss/novinky.php",
-      "https://www.topspeed.sk/rss/testy"
+      "https://www.topspeed.sk/rss/testy",
+      "https://www.topspeed.sk/rss/najcitanejsie_clanky.php"
     ],
     "touchit.sk": [
-      "https://touchit.sk/feed",
-      "https://touchit.sk/feed/"
+      "https://touchit.sk/feed"
     ],
     "trencin.sk": [
       "https://trencin.sk/feed/"
@@ -849,99 +748,40 @@
       "https://vosveteit.zoznam.sk/feed/"
     ],
     "voxeurop.eu": [
-      "https://voxeurop.eu/cs/feed/",
-      "https://voxeurop.eu/cs/typology/blog-cs/feed/",
-      "https://voxeurop.eu/de/typology/blog-de/feed/",
-      "https://voxeurop.eu/en/feed/",
-      "https://voxeurop.eu/en/feed/rss/all.xml",
-      "https://voxeurop.eu/en/feed/rss/article.xml",
-      "https://voxeurop.eu/en/feed/rss/picture.xml",
+      "https://voxeurop.eu/en/topics/politics/feed",
       "https://voxeurop.eu/en/topics/culture/feed",
       "https://voxeurop.eu/en/topics/economy/feed",
+      "https://voxeurop.eu/en/topics/leisure/feed",
+      "https://voxeurop.eu/en/topics/people/feed",
       "https://voxeurop.eu/en/topics/eu-policies/feed",
       "https://voxeurop.eu/en/topics/euro-and-single-market/feed",
-      "https://voxeurop.eu/en/topics/europe-abroad/feed",
-      "https://voxeurop.eu/en/topics/institutions/feed",
-      "https://voxeurop.eu/en/topics/law-and-justice/feed",
-      "https://voxeurop.eu/en/topics/leisure/feed",
-      "https://voxeurop.eu/en/topics/looking-europe/feed",
-      "https://voxeurop.eu/en/topics/people/feed",
-      "https://voxeurop.eu/en/topics/political-issues/feed",
-      "https://voxeurop.eu/en/topics/politics/feed",
-      "https://voxeurop.eu/en/topics/social-issues/feed",
-      "https://voxeurop.eu/en/topics/social-policy/feed",
-      "https://voxeurop.eu/en/topics/trade-and-industry/feed",
-      "https://voxeurop.eu/en/typology/blog-fr/feed/",
-      "https://voxeurop.eu/es/feed/",
-      "https://voxeurop.eu/es/typology/blog-es/feed/",
-      "https://voxeurop.eu/feed/",
-      "https://voxeurop.eu/fr/feed/",
-      "https://voxeurop.eu/fr/typology/blog/feed/",
-      "https://voxeurop.eu/it/typology/blog-it/feed/",
-      "https://voxeurop.eu/nl/feed/",
-      "https://voxeurop.eu/nl/typology/blog-nl/feed/",
-      "https://voxeurop.eu/pl/feed/",
-      "https://voxeurop.eu/pl/typology/blog-pl/feed/",
-      "https://voxeurop.eu/pt-pt/feed/",
-      "https://voxeurop.eu/pt-pt/typology/blog-pt-pt/feed/",
-      "https://voxeurop.eu/ro/typology/blog-ro/feed/"
+      "https://voxeurop.eu/en/topics/europe-abroad/feed"
     ],
     "vysetrenie.zoznam.sk": [
       "https://vysetrenie.zoznam.sk/rss/1000636/Vysetrenie"
     ],
     "webmagazin.teraz.sk": [
+      "https://webmagazin.teraz.sk/rss/technologie.rss",
       "https://webmagazin.teraz.sk/rss/auta.rss",
       "https://webmagazin.teraz.sk/rss/biznis.rss",
-      "https://webmagazin.teraz.sk/rss/cestovanie.rss",
       "https://webmagazin.teraz.sk/rss/rss-auta.rss",
-      "https://webmagazin.teraz.sk/rss/rss-biznis.rss",
-      "https://webmagazin.teraz.sk/rss/rss-cestovanie.rss",
       "https://webmagazin.teraz.sk/rss/rss-styl.rss",
-      "https://webmagazin.teraz.sk/rss/rss-technologie.rss",
-      "https://webmagazin.teraz.sk/rss/rss-vsetky-spravy.rss",
-      "https://webmagazin.teraz.sk/rss/rss-zdravie.rss",
-      "https://webmagazin.teraz.sk/rss/rss-zivot.rss",
       "https://webmagazin.teraz.sk/rss/styl.rss",
-      "https://webmagazin.teraz.sk/rss/technologie.rss",
-      "https://webmagazin.teraz.sk/rss/vsetky-spravy.rss",
       "https://webmagazin.teraz.sk/rss/zdravie.rss",
       "https://webmagazin.teraz.sk/rss/zivot.rss"
     ],
     "www.24hod.sk": [
-      "http://www.24hod.sk/rss/24hod.xml",
       "https://www.24hod.sk/rss/24hod.xml"
     ],
     "www.aktuality.sk": [
-      "https://sport.aktuality.sk/api/rss",
-      "https://sport.aktuality.sk/api/rss/cyklistika",
-      "https://sport.aktuality.sk/api/rss/futbal",
-      "https://sport.aktuality.sk/api/rss/hokej",
-      "https://sport.aktuality.sk/api/rss/motosport",
-      "https://sport.aktuality.sk/api/rss/ostatne-sporty",
-      "https://sport.aktuality.sk/api/rss/tenis",
-      "https://sport.aktuality.sk/rss",
-      "https://sport.aktuality.sk/rss/",
-      "https://sport.aktuality.sk/rss/cyklistika",
-      "https://sport.aktuality.sk/rss/cyklistika/",
-      "https://sport.aktuality.sk/rss/futbal",
-      "https://sport.aktuality.sk/rss/futbal/",
-      "https://sport.aktuality.sk/rss/hokej",
-      "https://sport.aktuality.sk/rss/hokej/",
-      "https://sport.aktuality.sk/rss/motorsport/",
-      "https://sport.aktuality.sk/rss/ostatne-sporty",
-      "https://sport.aktuality.sk/rss/ostatne-sporty/",
-      "https://sport.aktuality.sk/rss/tenis",
-      "https://sport.aktuality.sk/rss/tenis/",
       "https://www.aktuality.sk/rss/",
+      "https://sport.aktuality.sk/api/rss",
+      "https://sport.aktuality.sk/rss",
       "https://www.aktuality.sk/rss/domace/",
       "https://www.aktuality.sk/rss/ekonomika/",
       "https://www.aktuality.sk/rss/koktejl/",
       "https://www.aktuality.sk/rss/krimi/",
-      "https://www.aktuality.sk/rss/najcitanejsie/",
-      "https://www.aktuality.sk/rss/navyse/",
-      "https://www.aktuality.sk/rss/zahranicne/",
-      "https://zive.aktuality.sk/rss/mobilmania/",
-      "https://zive.aktuality.sk/rss/najnovsie/"
+      "https://www.aktuality.sk/rss/najcitanejsie/"
     ],
     "www.asb.sk": [
       "https://www.asb.sk/feed"
@@ -951,8 +791,7 @@
     ],
     "www.autozurnal.com": [
       "https://autozurnal.com/feed",
-      "https://www.autozurnal.com/feed",
-      "https://www.autozurnal.com/feed/"
+      "https://www.autozurnal.com/feed"
     ],
     "www.biker.sk": [
       "https://www.biker.sk/feed/"
@@ -973,27 +812,13 @@
     ],
     "www.dobrenoviny.sk": [
       "https://www.dobrenoviny.sk/rss",
+      "https://www.dobrenoviny.sk/rss/top",
       "https://www.dobrenoviny.sk/rss/auto-moto",
       "https://www.dobrenoviny.sk/rss/cestovanie",
       "https://www.dobrenoviny.sk/rss/ekonomika",
       "https://www.dobrenoviny.sk/rss/komentare",
       "https://www.dobrenoviny.sk/rss/kultura",
-      "https://www.dobrenoviny.sk/rss/regiony",
-      "https://www.dobrenoviny.sk/rss/regiony/banska-bystrica",
-      "https://www.dobrenoviny.sk/rss/regiony/bratislava",
-      "https://www.dobrenoviny.sk/rss/regiony/kosice",
-      "https://www.dobrenoviny.sk/rss/regiony/nitra",
-      "https://www.dobrenoviny.sk/rss/regiony/presov",
-      "https://www.dobrenoviny.sk/rss/regiony/trencin",
-      "https://www.dobrenoviny.sk/rss/regiony/trnava",
-      "https://www.dobrenoviny.sk/rss/regiony/zilina",
-      "https://www.dobrenoviny.sk/rss/slovensko",
-      "https://www.dobrenoviny.sk/rss/sport",
-      "https://www.dobrenoviny.sk/rss/svet",
-      "https://www.dobrenoviny.sk/rss/top",
-      "https://www.dobrenoviny.sk/rss/veda-technika",
-      "https://www.dobrenoviny.sk/rss/zaujimavosti",
-      "https://www.dobrenoviny.sk/rss/zdravie"
+      "https://www.dobrenoviny.sk/rss/regiony"
     ],
     "www.economy.gov.sk": [
       "https://www.economy.gov.sk/feed"
@@ -1041,36 +866,21 @@
       "https://blog.infovojna.bz/feed/"
     ],
     "www.interez.sk": [
-      "https://www.interez.sk/blog/feed/",
-      "https://www.interez.sk/feed/"
+      "https://www.interez.sk/feed/",
+      "https://www.interez.sk/blog/feed/"
     ],
     "www.kezmarok.sk": [
       "https://www.kezmarok.sk/feed/",
       "https://www.kezmarok.sk/feed/atom/"
     ],
     "www.kosice.sk": [
-      "https://www.kosice.sk/rss/aktuality",
-      "https://www.kosice.sk/rss/aktuality-umr",
-      "https://www.kosice.sk/rss/aktualne-oznamy-odd-uha/atom",
-      "https://www.kosice.sk/rss/cinnost-msp",
       "https://www.kosice.sk/rss/cinnost-msp/atom",
+      "https://www.kosice.sk/rss/aktualne-oznamy-odd-uha/atom",
       "https://www.kosice.sk/rss/formulare-a-ziadosti/atom",
-      "https://www.kosice.sk/rss/ine-aktivity",
-      "https://www.kosice.sk/rss/komisie-mestskeho-zastupitelstva/atom",
-      "https://www.kosice.sk/rss/navrhy-na-nove-vzn-a-zmenu-vzn",
-      "https://www.kosice.sk/rss/navrhy-na-nove-vzn-a-zmenu-vzn/atom",
-      "https://www.kosice.sk/rss/odborne-stanoviska-hlavneho-kontrolora",
       "https://www.kosice.sk/rss/preventivne-aktivity/atom",
-      "https://www.kosice.sk/rss/projekty-mesta",
       "https://www.kosice.sk/rss/projekty-mesta/atom",
       "https://www.kosice.sk/rss/socialna-oblast/atom",
-      "https://www.kosice.sk/rss/spravy-o-cinnosti-hkmk",
       "https://www.kosice.sk/rss/spravy-o-cinnosti-hkmk/atom",
-      "https://www.kosice.sk/rss/spravy-z-kontrolnej-cinnosti-uhk",
-      "https://www.kosice.sk/rss/uzemne-plany-zon",
-      "https://www.kosice.sk/rss/verejne-sutaze-a-drazby",
-      "https://www.kosice.sk/rss/zamery-priameho-prenajmu-a-prevodu-majetku",
-      "https://www.kosice.sk/rss/zamery-priameho-prenajmu-a-prevodu-majetku/atom",
       "https://www.kosice.sk/rss/zivotne-prostredie/atom"
     ],
     "www.kulturistika.com": [
@@ -1084,11 +894,10 @@
       "https://www.mhsr.sk/feed"
     ],
     "www.minedu.sk": [
-      "https://www.minedu.sk/rss-spravodajstvo/",
-      "https://www.minedu.sk/rss/"
+      "https://www.minedu.sk/rss/",
+      "https://www.minedu.sk/rss-spravodajstvo/"
     ],
     "www.mojandroid.sk": [
-      "https://mojandroidsk.disqus.com/latest.rss",
       "https://www.mojandroid.sk/feed/",
       "https://www.mojandroid.sk/feed/atom/"
     ],
@@ -1107,37 +916,28 @@
     "www.nazahori.sk": [
       "https://www.nazahori.sk/feed/"
     ],
-    "www.nextech.sk": [
-      "http://www.titans.sk/sk/rss-feed/",
-      "https://www.titans.sk/sk/blog/c/it-novinky/feed",
-      "https://www.titans.sk/sk/rss-feed",
-      "https://www.titans.sk/sk/rss-feed/"
-    ],
     "www.nitrak.sk": [
       "https://www.nitrak.sk/rss"
     ],
     "www.nitralive.sk": [
-      "https://nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=atom",
-      "https://nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=rss",
       "https://nitralive.sk/blog?format=feed&type=atom",
       "https://nitralive.sk/blog?format=feed&type=rss",
-      "https://www.nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=atom",
-      "https://www.nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=rss",
       "https://www.nitralive.sk/blog?format=feed&type=atom",
-      "https://www.nitralive.sk/blog?format=feed&type=rss"
+      "https://www.nitralive.sk/blog?format=feed&type=rss",
+      "https://nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=atom",
+      "https://nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=rss",
+      "https://www.nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=atom",
+      "https://www.nitralive.sk/blog/fungujuca-nitra-s-igorom-krsiakom?format=feed&type=rss"
     ],
     "www.openpetition.de": [
+      "https://www.openpetition.de/blog/feed",
+      "https://www.openpetition.de/liste/feed",
       "https://www.openpetition.de/blog/blog/category/advocacy/feed",
       "https://www.openpetition.de/blog/blog/category/buendnis-kooperationen/feed",
-      "https://www.openpetition.de/blog/blog/category/demokratische-online-wahlen/feed",
       "https://www.openpetition.de/blog/blog/category/grundgesetz/feed",
       "https://www.openpetition.de/blog/blog/category/meilenstein/feed",
       "https://www.openpetition.de/blog/blog/category/opendemokratie/feed",
-      "https://www.openpetition.de/blog/blog/category/pressemitteilung/feed",
-      "https://www.openpetition.de/blog/blog/category/ratgeber/feed",
-      "https://www.openpetition.de/blog/blog/category/volksabstimmung/feed",
-      "https://www.openpetition.de/blog/feed",
-      "https://www.openpetition.de/liste/feed"
+      "https://www.openpetition.de/blog/blog/category/pressemitteilung/feed"
     ],
     "www.ozskolstva.sk": [
       "http://feeds.feedburner.com/ozpsav"
@@ -1150,8 +950,8 @@
     ],
     "www.pnky.sk": [
       "https://www.pnky.sk/feed/",
-      "https://www.pnky.sk/tag/blog-tomasa-hudcovica/feed/",
-      "https://www.pnky.sk/tag/blog/feed/"
+      "https://www.pnky.sk/tag/blog/feed/",
+      "https://www.pnky.sk/tag/blog-tomasa-hudcovica/feed/"
     ],
     "www.podnikajte.sk": [
       "https://www.podnikajte.sk/rss",
@@ -1183,64 +983,37 @@
       "https://www.senec.sk/feed/atom/"
     ],
     "www.sme.sk": [
+      "https://blog.sme.sk/rss",
+      "https://domov.sme.sk/rss",
+      "https://www.sme.sk/rss",
       "https://antonsladek.blog.sme.sk/rss",
       "https://blog.sme.sk/adamvalcek/rss",
       "https://blog.sme.sk/antonkovalcik/rss",
       "https://blog.sme.sk/antonsladek/rss",
-      "https://blog.sme.sk/petermrazik/rss",
-      "https://blog.sme.sk/peterpasteka/rss",
-      "https://blog.sme.sk/rss",
-      "https://domov.sme.sk/rss",
-      "https://domov.sme.sk/rss-title",
-      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
-      "https://feed.podbean.com/dobrerano/feed.xml",
-      "https://peterpasteka.blog.sme.sk/rss",
-      "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title"
+      "https://blog.sme.sk/petermrazik/rss"
     ],
     "www.startitup.sk": [
       "https://www.startitup.sk/feed/",
+      "https://www.startitup.sk/videa/feed/",
       "https://www.startitup.sk/kategoria/architektura/feed/",
       "https://www.startitup.sk/kategoria/biznis-startupy/feed/",
-      "https://www.startitup.sk/kategoria/biznis-startupy/foodbiznis/feed/",
       "https://www.startitup.sk/kategoria/cestovanie/feed/",
       "https://www.startitup.sk/kategoria/inovacie-eko/feed/",
       "https://www.startitup.sk/kategoria/koronavirus-sr/feed/",
-      "https://www.startitup.sk/kategoria/rozhovory/feed/",
-      "https://www.startitup.sk/kategoria/vojna-na-ukrajine/feed/",
-      "https://www.startitup.sk/kategoria/zaujimavosti/feed/",
-      "https://www.startitup.sk/kategoria/zaujimavosti/kvizy/feed/",
-      "https://www.startitup.sk/kategoria/zo-slovenska/feed/",
-      "https://www.startitup.sk/kategoria/zo-sveta/feed/",
-      "https://www.startitup.sk/videa-zaner/aktualne-o-situacii-na-ukrajine/feed/",
-      "https://www.startitup.sk/videa-zaner/ankety/feed/",
-      "https://www.startitup.sk/videa-zaner/bez-vyhovoriek/feed/",
-      "https://www.startitup.sk/videa-zaner/diskusny-klub-sport/feed/",
-      "https://www.startitup.sk/videa-zaner/diskusny-klub/feed/",
-      "https://www.startitup.sk/videa-zaner/lets-talk-business/feed/",
-      "https://www.startitup.sk/videa-zaner/ranne-kakao/feed/",
-      "https://www.startitup.sk/videa-zaner/startitup-news/feed/",
-      "https://www.startitup.sk/videa-zaner/stryc-food/feed/",
-      "https://www.startitup.sk/videa-zaner/zmupovane/feed/",
-      "https://www.startitup.sk/videa/feed/"
+      "https://www.startitup.sk/kategoria/rozhovory/feed/"
     ],
     "www.startstop.sk": [
       "https://www.startstop.sk/feed/"
     ],
     "www.ta3.com": [
-      "https://www.ta3.com/rss/14/novinky-z-ekonomiky",
-      "https://www.ta3.com/rss/15/novinky-z-domova",
-      "https://www.ta3.com/rss/17/novinky-zo-sportu",
-      "https://www.ta3.com/rss/18/novinky-zo-zahranicia",
-      "https://www.ta3.com/rss/2/posledne-relacie-publicistiky.html",
-      "https://www.ta3.com/rss/3/novinky-z-domova.html",
-      "https://www.ta3.com/rss/4/novinky-zo-zahranicia.html",
-      "https://www.ta3.com/rss/5/novinky-z-ekonomiky.html",
-      "https://www.ta3.com/rss/6/novinky-zo-sportu.html",
-      "https://www.ta3.com/rss/all/vsetky-novinky.html",
-      "https://www.ta3.com/rss/posledne-relacie-publicistiky",
       "https://www.ta3.com/rss/top-spravy",
-      "https://www.ta3.com/rss/vsetky-novinky"
+      "https://www.ta3.com/rss/all/vsetky-novinky.html",
+      "https://www.ta3.com/rss/15/novinky-z-domova",
+      "https://www.ta3.com/rss/vsetky-novinky",
+      "https://www.ta3.com/rss/14/novinky-z-ekonomiky",
+      "https://www.ta3.com/rss/18/novinky-zo-zahranicia",
+      "https://www.ta3.com/rss/3/novinky-z-domova.html",
+      "https://www.ta3.com/rss/4/novinky-zo-zahranicia.html"
     ],
     "www.techbox.sk": [
       "https://www.techbox.sk/feed"
@@ -1256,37 +1029,20 @@
       "https://www.teraz.sk/rss/magazin.rss",
       "https://www.teraz.sk/rss/regiony.rss",
       "https://www.teraz.sk/rss/rss-ekonomika.rss",
-      "https://www.teraz.sk/rss/rss-fotodennik.rss",
-      "https://www.teraz.sk/rss/rss-knihy.rss",
-      "https://www.teraz.sk/rss/rss-kultura.rss",
-      "https://www.teraz.sk/rss/rss-magazin.rss",
-      "https://www.teraz.sk/rss/rss-regiony.rss",
-      "https://www.teraz.sk/rss/rss-slovensko.rss",
-      "https://www.teraz.sk/rss/rss-sport.rss",
-      "https://www.teraz.sk/rss/rss-video.rss",
-      "https://www.teraz.sk/rss/rss-vsetky-spravy.rss",
-      "https://www.teraz.sk/rss/rss-zahranicie.rss",
-      "https://www.teraz.sk/rss/rss-zdravie.rss",
-      "https://www.teraz.sk/rss/slovensko.rss",
-      "https://www.teraz.sk/rss/sport.rss",
-      "https://www.teraz.sk/rss/video.rss",
-      "https://www.teraz.sk/rss/vsetky-spravy.rss",
-      "https://www.teraz.sk/rss/zahranicie.rss",
-      "https://www.teraz.sk/rss/zdravie.rss"
+      "https://www.teraz.sk/rss/rss-fotodennik.rss"
     ],
     "www.teslamagazin.sk": [
       "https://www.teslamagazin.sk/feed/"
     ],
     "www.topky.sk": [
-      "https://www.topky.sk/rss/8/TOPKY",
-      "https://www.topky.sk/rss/8/Topky"
+      "https://www.topky.sk/rss/8/TOPKY"
     ],
     "www.topspeed.sk": [
       "https://www.topspeed.sk/rss/autorecenzie.php",
-      "https://www.topspeed.sk/rss/najcitanejsie_clanky.php",
       "https://www.topspeed.sk/rss/novinky",
       "https://www.topspeed.sk/rss/novinky.php",
-      "https://www.topspeed.sk/rss/testy"
+      "https://www.topspeed.sk/rss/testy",
+      "https://www.topspeed.sk/rss/najcitanejsie_clanky.php"
     ],
     "www.trencinak.sk": [
       "https://www.trencinak.sk/rss"
@@ -1330,20 +1086,14 @@
       "https://www.zaujimavysvet.sk/stories/feed/"
     ],
     "zena.sme.sk": [
-      "https://blog.sme.sk/stastnadomacnost/rss",
-      "https://domov.sme.sk/rss",
-      "https://domov.sme.sk/rss-title",
-      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss",
-      "https://www.sme.sk/domov/rss",
-      "https://www.sme.sk/domov/rss-title",
       "https://www.sme.sk/index/index-tyzdenny-ekonomicky-podcast/rss",
+      "https://domov.sme.sk/rss",
+      "https://www.sme.sk/domov/rss",
       "https://www.sme.sk/rss",
-      "https://www.sme.sk/rss-title",
       "https://www.sme.sk/zena/rss",
-      "https://www.sme.sk/zena/rss-title",
       "https://zena.sme.sk/rss",
-      "https://zena.sme.sk/rss-title",
-      "https://zena.sme.sk/t/7191/medzi-nami-tyzdenny-podcast-o-zenskych-a-lifestylovych-temach/rss"
+      "https://blog.sme.sk/stastnadomacnost/rss",
+      "https://domov.sme.sk/t/4104/dobre-rano-denny-podcast-dennika-sme/rss"
     ],
     "zenskyweb.sk": [
       "https://www.zenskyweb.sk/feed/"

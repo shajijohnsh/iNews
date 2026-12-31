@@ -1,24 +1,33 @@
 {
   "country_code": "OM",
   "language_code": "EN",
-  "total_domains": 5,
-  "total_feeds": 6,
+  "total_domains": 8,
+  "total_feeds": 9,
   "feeds": {
     "blackandwhiteoman.com": [
       "https://blackandwhiteoman.com/feed/"
     ],
     "facesoman.com": [
-      "https://facesoman.com/feed/",
-      "https://facesoman.com/home/feed/"
+      "https://facesoman.com/home/feed/",
+      "https://facesoman.com/feed/"
     ],
-    "nizwa.com": [
-      "https://www.nizwa.om/feed/"
+    "muscatdaily.com": [
+      "https://news.google.com/rss/search?q=site:muscatdaily.com&hl=en&gl=OM&ceid=OM:en"
     ],
     "omanmagazine.com": [
       "https://omanmagazine.com/feed/"
     ],
+    "omannews.gov.om": [
+      "https://news.google.com/rss/search?q=site:omannews.gov.om&hl=en&gl=OM&ceid=OM:en"
+    ],
+    "omanobserver.om": [
+      "https://news.google.com/rss/search?q=site:omanobserver.om&hl=en&gl=OM&ceid=OM:en"
+    ],
     "radiomerge.fm": [
       "http://radiomerge.fm/merge/feed"
+    ],
+    "timesofoman.com": [
+      "https://timesofoman.com/feed"
     ]
   }
 }

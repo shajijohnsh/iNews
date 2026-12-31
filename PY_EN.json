@@ -2,14 +2,14 @@
   "country_code": "PY",
   "language_code": "EN",
   "total_domains": 14,
-  "total_feeds": 18,
+  "total_feeds": 17,
   "feeds": {
     "5dias.com.py": [
       "http://www.5dias.com.py/feed/"
     ],
     "abc.com.py": [
-      "https://www.abc.com.py/arc/outboundfeeds/rss/nacionales/?outputType=xml",
-      "https://www.abc.com.py/arcio/rss/category/nacionales/"
+      "https://www.abc.com.py/arcio/rss/category/nacionales/",
+      "https://www.abc.com.py/arc/outboundfeeds/rss/nacionales/?outputType=xml"
     ],
     "adndigital.com.py": [
       "https://www.adndigital.com.py/feed/"
@@ -30,8 +30,8 @@
       "https://en.mercopress.com/rss/"
     ],
     "paraguay.com": [
-      "http://www.paraguay.com/feed.rss",
-      "http://www.paraguay.com/feed"
+      "http://www.paraguay.com/feed",
+      "http://www.paraguay.com/feed.rss"
     ],
     "popular.com.py": [
       "https://www.popular.com.py/feed/"
@@ -44,8 +44,7 @@
     ],
     "tnpress.com.py": [
       "https://www.tnpress.com.py/feed/",
-      "https://www.tnpress.com.py/feed/atom/",
-      "https://www.tnpress.com.py/feed/"
+      "https://www.tnpress.com.py/feed/atom/"
     ],
     "ultimahora.com": [
       "https://www.ultimahora.com/rss/UltimoMomento.xml"

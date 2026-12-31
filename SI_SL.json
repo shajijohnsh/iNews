@@ -1,8 +1,8 @@
 {
   "country_code": "SI",
   "language_code": "SL",
-  "total_domains": 174,
-  "total_feeds": 451,
+  "total_domains": 173,
+  "total_feeds": 343,
   "feeds": {
     "24ur.com": [
       "https://www.24ur.com/rss"
@@ -22,15 +22,14 @@
       "https://www.avto.info/rss/Zvezdne_steze/"
     ],
     "avtomanija.com": [
+      "https://www.avtomanija.com/media/rss/f1.xml",
       "https://www.avtomanija.com/media/rss/aeromanija.xml",
       "https://www.avtomanija.com/media/rss/avto.xml",
       "https://www.avtomanija.com/media/rss/avtoblog.xml",
-      "https://www.avtomanija.com/media/rss/avtosport.xml",
-      "https://www.avtomanija.com/media/rss/f1.xml",
       "https://www.avtomanija.com/media/rss/moto.xml",
-      "https://www.avtomanija.com/media/rss/motosport.xml",
       "https://www.avtomanija.com/media/rss/na-tirih.xml",
-      "https://www.avtomanija.com/media/rss/site.xml"
+      "https://www.avtomanija.com/media/rss/site.xml",
+      "https://www.avtomanija.com/media/rss/avtosport.xml"
     ],
     "bechtel.com": [
       "https://www.bechtel.com/media/blog/feed/"
@@ -52,33 +51,25 @@
       "https://www.celje.info/feed/"
     ],
     "citymagazine.si": [
+      "https://citymagazine.si/feed/",
       "https://citymagazine.si/cs/feed/",
       "https://citymagazine.si/da/feed/",
       "https://citymagazine.si/de/feed/",
-      "https://citymagazine.si/feed/",
       "https://citymagazine.si/fi/feed/",
       "https://citymagazine.si/fr/feed/",
       "https://citymagazine.si/hr/feed/",
-      "https://citymagazine.si/ja/feed/",
-      "https://citymagazine.si/ko/feed/",
-      "https://citymagazine.si/nl/feed/",
-      "https://citymagazine.si/pl/feed/",
-      "https://citymagazine.si/pt/feed/",
-      "https://citymagazine.si/sk/feed/",
-      "https://citymagazine.si/sv/feed/",
-      "https://citymagazine.si/zh/feed/"
+      "https://citymagazine.si/ja/feed/"
     ],
     "cosmopolitan.metropolitan.si": [
       "https://cosmopolitan.metropolitan.si/feeds/latest/"
     ],
     "delo.si": [
-      "http://www.delo.si/rss",
       "https://www.delo.si/rss"
     ],
     "demokracija.si": [
+      "https://demokracija.si/feed/",
       "http://www.demokracija.si/?format=feed&type=atom",
-      "http://www.demokracija.si/?format=feed&type=rss",
-      "https://demokracija.si/feed/"
+      "http://www.demokracija.si/?format=feed&type=rss"
     ],
     "dnevnik.si": [
       "https://www.dnevnik.si/rss"
@@ -87,20 +78,18 @@
       "https://www.dominvrt.si/rss"
     ],
     "domovina.je": [
-      "https://www.domovina.je/feed",
-      "https://www.domovina.je/feed/"
+      "https://www.domovina.je/feed"
     ],
     "domzalec.si": [
       "https://domzalec.si/feed/"
     ],
     "drugisvet.com": [
-      "http://www.drugisvet.com/feed",
-      "https://www.drugisvet.com/category/in-blog-veritas/feed",
-      "https://www.drugisvet.com/feed"
+      "https://www.drugisvet.com/feed",
+      "https://www.drugisvet.com/category/in-blog-veritas/feed"
     ],
     "druzina.si": [
-      "http://www.druzina.si/icd/spletnastran.nsf/feed.xml?Open",
-      "https://www.druzina.si/rss"
+      "https://www.druzina.si/rss",
+      "http://www.druzina.si/icd/spletnastran.nsf/feed.xml?Open="
     ],
     "ekipa.svet24.si": [
       "https://ekipa.svet24.si/rss/site.xml"
@@ -133,13 +122,12 @@
       "https://forbes.n1info.si/feed/"
     ],
     "globsec.org": [
+      "https://www.globsec.org/news/feed/",
       "https://www.globsec.org/category/blog/feed/",
       "https://www.globsec.org/events/feed/",
-      "https://www.globsec.org/news/feed/",
       "https://www.globsec.org/publications/feed/"
     ],
     "gorenjskiglas.si": [
-      "http://www.gorenjskiglas.si/rss",
       "https://www.gorenjskiglas.si/rss"
     ],
     "gov.si": [
@@ -149,35 +137,14 @@
       "https://govorise.metropolitan.si/feeds/latest/"
     ],
     "had.si": [
-      "https://www.had.si/blog/2007/06/28/28-junija-1991-je-jla-bombardirala-kum/feed/",
-      "https://www.had.si/blog/2011/05/26/novi-fosili-pogacarjev-trg-ljubljana-fotografije/feed/",
-      "https://www.had.si/blog/2023/11/20/odvzem-krav-druzini-mozgan-ko-desnica-zagovarja-blatno-kopel-za-krave/feed/",
-      "https://www.had.si/blog/2023/11/29/rok-snezic-verjame-da-je-bil-martin-krpan-resnicna-oseba/feed/",
-      "https://www.had.si/blog/category/dogaja-se/nagradne-igre/feed/",
-      "https://www.had.si/blog/category/dogaja-se/napovedi-in-dogodki/feed/",
+      "https://www.had.si/blog/feed/",
       "https://www.had.si/blog/category/pr/feed/",
-      "https://www.had.si/blog/category/zapisi/blog/had-predstavlja/feed/",
+      "https://www.had.si/blog/tag/genocid/feed/",
+      "https://www.had.si/blog/tag/ljubljana/feed/",
       "https://www.had.si/blog/category/zapisi/blog/mediji/feed/",
-      "https://www.had.si/blog/category/zapisi/blog/objavljeno/feed/",
       "https://www.had.si/blog/category/zapisi/blog/politika/feed/",
       "https://www.had.si/blog/category/zapisi/blog/trac/feed/",
-      "https://www.had.si/blog/category/zapisi/hrana/pizza/feed/",
-      "https://www.had.si/blog/category/zapisi/hrana/vegansko/feed/",
-      "https://www.had.si/blog/category/zapisi/internet/blockchain/feed/",
-      "https://www.had.si/blog/category/zapisi/internet/feed/",
-      "https://www.had.si/blog/category/zapisi/internet/foursquare-2/feed/",
-      "https://www.had.si/blog/category/zapisi/prosti-cas/avtomobilizem/feed/",
-      "https://www.had.si/blog/category/zapisi/prosti-cas/feed/",
-      "https://www.had.si/blog/category/zapisi/sport/feed/",
-      "https://www.had.si/blog/category/zapisi/sport/kolesarjenje/feed/",
-      "https://www.had.si/blog/feed/",
-      "https://www.had.si/blog/rsslatest.xml",
-      "https://www.had.si/blog/tag/genocid/feed/",
-      "https://www.had.si/blog/tag/janja-garnbret/feed/",
-      "https://www.had.si/blog/tag/kraski-pust/feed/",
-      "https://www.had.si/blog/tag/ljubljana/feed/",
-      "https://www.had.si/blog/tag/odvzem-krav/feed/",
-      "https://www.had.si/blog/tag/olimpijske-igre/feed/"
+      "https://www.had.si/blog/category/zapisi/hrana/pizza/feed/"
     ],
     "hop.si": [
       "https://hop.si/feed/"
@@ -193,12 +160,7 @@
       "https://img.rtvslo.si/feeds/03.xml",
       "https://img.rtvslo.si/feeds/04.xml",
       "https://img.rtvslo.si/feeds/05.xml",
-      "https://img.rtvslo.si/feeds/06.xml",
-      "https://img.rtvslo.si/feeds/08.xml",
-      "https://img.rtvslo.si/feeds/09.xml",
-      "https://img.rtvslo.si/feeds/12.xml",
-      "https://img.rtvslo.si/feeds/16.xml",
-      "https://img.rtvslo.si/feeds/28.xml"
+      "https://img.rtvslo.si/feeds/06.xml"
     ],
     "kamnik.info": [
       "https://www.kamnik.info/feed/"
@@ -270,17 +232,17 @@
       "https://moja-dolenjska.si/feed/"
     ],
     "mojaobcina.si": [
-      "https://www.mojaobcina.si/rss-novice/aktualno",
-      "https://www.mojaobcina.si/rss-novice/logatec"
+      "https://www.mojaobcina.si/rss-novice/logatec",
+      "https://www.mojaobcina.si/rss-novice/aktualno"
     ],
     "mojeposavje.si": [
       "https://mojeposavje.si/feed/"
     ],
     "monitor.si": [
+      "https://www.monitor.si/rss.php",
       "https://www.monitor.si/media/rss/rss-fb-monitor-clanki.xml",
-      "https://www.monitor.si/media/rss/rss-fb-monitor-komentarji.xml",
       "https://www.monitor.si/media/rss/rss-fb-monitor-novice.xml",
-      "https://www.monitor.si/rss.php"
+      "https://www.monitor.si/media/rss/rss-fb-monitor-komentarji.xml"
     ],
     "morel.si": [
       "http://www.morel.si/rss/AVSTRIJA/",
@@ -291,7 +253,6 @@
       "https://www.moskisvet.com/rss"
     ],
     "n1info.si": [
-      "http://n1info.si/feed/",
       "https://n1info.si/feed/"
     ],
     "nadlani.si": [
@@ -304,7 +265,6 @@
       "https://nijz.si/feed/"
     ],
     "nova24tv.si": [
-      "http://nova24tv.si/feed/",
       "https://nova24tv.si/feed/"
     ],
     "novartis.com": [
@@ -348,8 +308,8 @@
       "https://www.primorski.eu/rss/kolumne",
       "https://www.primorski.eu/rss/kultura",
       "https://www.primorski.eu/rss/se",
-      "https://www.primorski.eu/rss/sport",
-      "https://www.primorski.eu/rss/trzaska"
+      "https://www.primorski.eu/rss/trzaska",
+      "https://www.primorski.eu/rss/sport"
     ],
     "prlekija-on.net": [
       "https://www.prlekija-on.net/rss/"
@@ -359,14 +319,7 @@
       "https://racunalniske-novice.com/rss-novice/novice/"
     ],
     "radio.brezice.eu": [
-      "https://nova24tv.si/feed/",
-      "https://radio.brezice.eu/feed/",
-      "https://www.24ur.com/rss",
-      "https://www.brezice.si/rss/rss.php",
-      "https://www.elektro-celje.si/si/rss.ashx",
-      "https://www.elektro-celje.si:443/si/rss.ashx",
-      "https://www.eposavje.com/feed",
-      "https://www.racunalniske-novice.com/rss-novice/novice/"
+      "https://radio.brezice.eu/feed/"
     ],
     "radioptuj.svet24.si": [
       "https://radioptuj.svet24.si/?format=feed&type=atom",
@@ -382,27 +335,25 @@
       "https://www.robin.si/feed/"
     ],
     "rsf.org": [
-      "https://rsf.org/en/country/rss.xml?country=60",
       "https://rsf.org/en/rss.xml",
-      "https://rsf.org/fr/rss.xml"
+      "https://rsf.org/fr/rss.xml",
+      "https://rsf.org/en/country/rss.xml?country=60"
     ],
     "sensa.metropolitan.si": [
       "https://sensa.metropolitan.si/feeds/latest/"
     ],
     "si.aleteia.org": [
-      "https://si.aleteia.org/feed",
-      "https://si.aleteia.org/feed/"
+      "https://si.aleteia.org/feed"
     ],
     "si21.com": [
+      "https://www.si21.com/rss/IT/",
+      "https://www.si21.com/rss/sl/",
       "https://www.si21.com/rss/Dogodki/",
       "https://www.si21.com/rss/Film/",
       "https://www.si21.com/rss/Glasba/",
       "https://www.si21.com/rss/Gospodarstvo/",
       "https://www.si21.com/rss/INTERVJU/",
-      "https://www.si21.com/rss/IT/",
-      "https://www.si21.com/rss/Sport/",
-      "https://www.si21.com/rss/Svet/",
-      "https://www.si21.com/rss/sl/"
+      "https://www.si21.com/rss/Svet/"
     ],
     "sigic.si": [
       "https://www.sigic.si/aktualno.rss",
@@ -411,13 +362,13 @@
       "https://www.sigic.si/odzven.rss"
     ],
     "siol.net": [
-      "http://siol.net/feeds/section/avtomoto",
-      "http://siol.net/feeds/section/novice",
-      "http://siol.net/feeds/section/sportal",
-      "https://siol.net/feeds/hottest",
       "https://siol.net/feeds/latest",
       "https://siol.net/feeds/latest2",
-      "https://siol.net/feeds/mostread"
+      "https://siol.net/feeds/hottest",
+      "https://siol.net/feeds/mostread",
+      "http://siol.net/feeds/section/avtomoto",
+      "http://siol.net/feeds/section/novice",
+      "http://siol.net/feeds/section/sportal"
     ],
     "sloski.si": [
       "https://sloski.si/feed/"
@@ -452,18 +403,14 @@
       "https://www.tenis-slovenija.si/feed/"
     ],
     "thefirearmblog.com": [
+      "https://www.thefirearmblog.com/blog/feed/",
       "https://www.thefirearmblog.com/blog/author/adam-s/feed/",
       "https://www.thefirearmblog.com/blog/author/eve-f/feed/",
       "https://www.thefirearmblog.com/blog/author/tim-c/feed/",
-      "https://www.thefirearmblog.com/blog/category/guns-gear/rifles/bolt-action/feed/",
-      "https://www.thefirearmblog.com/blog/category/guns-gear/shotguns/feed/",
-      "https://www.thefirearmblog.com/blog/category/shot-show/feed/",
-      "https://www.thefirearmblog.com/blog/category/shows/arms-hunting-expo/arms-hunting-expo-2018/feed/",
-      "https://www.thefirearmblog.com/blog/category/shows/army/feed/",
-      "https://www.thefirearmblog.com/blog/category/shows/nra/feed/",
-      "https://www.thefirearmblog.com/blog/feed/",
       "https://www.thefirearmblog.com/blog/tag/ep9/feed/",
-      "https://www.thefirearmblog.com/blog/tag/shocker/feed/"
+      "https://www.thefirearmblog.com/blog/tag/shocker/feed/",
+      "https://www.thefirearmblog.com/blog/category/guns-gear/shotguns/feed/",
+      "https://www.thefirearmblog.com/blog/category/shot-show/feed/"
     ],
     "tocnoto.si": [
       "https://www.tocnoto.si/feed/"
@@ -472,8 +419,8 @@
       "https://www.tomazgorec.si/feed/"
     ],
     "tv-spored.siol.net": [
-      "https://siol.net/feeds/hottest",
       "https://siol.net/feeds/latest",
+      "https://siol.net/feeds/hottest",
       "https://siol.net/feeds/mostread"
     ],
     "uni-lj.si": [
@@ -486,9 +433,6 @@
       "https://www.vmax.si/feed/"
     ],
     "worldsteel.org": [
-      "http://constructsteel.org/feed/",
-      "https://constructsteel.org/feed/",
-      "https://steeluniversity.org/feed/",
       "https://worldsteel.org/feed/",
       "https://worldsteel.org/zh-hans/feed/"
     ],
@@ -506,15 +450,14 @@
       "https://www.avto.info/rss/Zvezdne_steze/"
     ],
     "www.avtomanija.com": [
+      "https://www.avtomanija.com/media/rss/f1.xml",
       "https://www.avtomanija.com/media/rss/aeromanija.xml",
       "https://www.avtomanija.com/media/rss/avto.xml",
       "https://www.avtomanija.com/media/rss/avtoblog.xml",
-      "https://www.avtomanija.com/media/rss/avtosport.xml",
-      "https://www.avtomanija.com/media/rss/f1.xml",
       "https://www.avtomanija.com/media/rss/moto.xml",
-      "https://www.avtomanija.com/media/rss/motosport.xml",
       "https://www.avtomanija.com/media/rss/na-tirih.xml",
-      "https://www.avtomanija.com/media/rss/site.xml"
+      "https://www.avtomanija.com/media/rss/site.xml",
+      "https://www.avtomanija.com/media/rss/avtosport.xml"
     ],
     "www.bechtel.com": [
       "https://www.bechtel.com/media/blog/feed/"
@@ -527,7 +470,6 @@
       "https://www.celje.info/feed/"
     ],
     "www.delo.si": [
-      "http://www.delo.si/rss",
       "https://www.delo.si/rss"
     ],
     "www.dnevnik.si": [
@@ -537,13 +479,12 @@
       "https://www.dominvrt.si/rss"
     ],
     "www.drugisvet.com": [
-      "http://www.drugisvet.com/feed",
-      "https://www.drugisvet.com/category/in-blog-veritas/feed",
-      "https://www.drugisvet.com/feed"
+      "https://www.drugisvet.com/feed",
+      "https://www.drugisvet.com/category/in-blog-veritas/feed"
     ],
     "www.druzina.si": [
-      "http://www.druzina.si/icd/spletnastran.nsf/feed.xml?Open",
-      "https://www.druzina.si/rss"
+      "https://www.druzina.si/rss",
+      "http://www.druzina.si/icd/spletnastran.nsf/feed.xml?Open="
     ],
     "www.ekodezela.si": [
       "https://www.ekodezela.si/feed/"
@@ -558,62 +499,26 @@
       "https://www.finance.si/xml-servis/finance.rss"
     ],
     "www.globsec.org": [
+      "https://www.globsec.org/news/feed/",
       "https://www.globsec.org/category/blog/feed/",
       "https://www.globsec.org/events/feed/",
-      "https://www.globsec.org/news/feed/",
       "https://www.globsec.org/publications/feed/"
     ],
     "www.gorenjskiglas.si": [
-      "http://www.gorenjskiglas.si/rss",
       "https://www.gorenjskiglas.si/rss"
     ],
     "www.gov.si": [
       "https://www.gov.si/novice/rss"
     ],
     "www.had.si": [
-      "https://www.had.si/blog/2007/06/28/28-junija-1991-je-jla-bombardirala-kum/feed/",
-      "https://www.had.si/blog/2011/05/26/novi-fosili-pogacarjev-trg-ljubljana-fotografije/feed/",
-      "https://www.had.si/blog/2023/11/20/odvzem-krav-druzini-mozgan-ko-desnica-zagovarja-blatno-kopel-za-krave/feed/",
-      "https://www.had.si/blog/2023/11/29/rok-snezic-verjame-da-je-bil-martin-krpan-resnicna-oseba/feed/",
-      "https://www.had.si/blog/category/dogaja-se/feed/",
-      "https://www.had.si/blog/category/dogaja-se/nagradne-igre/feed/",
-      "https://www.had.si/blog/category/dogaja-se/napovedi-in-dogodki/feed/",
-      "https://www.had.si/blog/category/pr/feed/",
-      "https://www.had.si/blog/category/zapisi/blog/had-predstavlja/feed/",
-      "https://www.had.si/blog/category/zapisi/blog/mediji/feed/",
-      "https://www.had.si/blog/category/zapisi/blog/objavljeno/feed/",
-      "https://www.had.si/blog/category/zapisi/blog/politika/feed/",
-      "https://www.had.si/blog/category/zapisi/blog/trac/feed/",
-      "https://www.had.si/blog/category/zapisi/hrana/pizza/feed/",
-      "https://www.had.si/blog/category/zapisi/hrana/vegansko/feed/",
-      "https://www.had.si/blog/category/zapisi/internet/blockchain/feed/",
-      "https://www.had.si/blog/category/zapisi/internet/feed/",
-      "https://www.had.si/blog/category/zapisi/internet/foursquare-2/feed/",
-      "https://www.had.si/blog/category/zapisi/internet/google/feed/",
-      "https://www.had.si/blog/category/zapisi/internet/x/feed/",
-      "https://www.had.si/blog/category/zapisi/prosti-cas/avtomobilizem/feed/",
-      "https://www.had.si/blog/category/zapisi/prosti-cas/feed/",
-      "https://www.had.si/blog/category/zapisi/sport/feed/",
-      "https://www.had.si/blog/category/zapisi/sport/futsal/feed/",
-      "https://www.had.si/blog/category/zapisi/sport/kolesarjenje/feed/",
       "https://www.had.si/blog/feed/",
-      "https://www.had.si/blog/rsslatest.xml",
-      "https://www.had.si/blog/tag/asistiran-samomor/feed/",
-      "https://www.had.si/blog/tag/cryptokitties/feed/",
+      "https://www.had.si/blog/category/pr/feed/",
       "https://www.had.si/blog/tag/desnica/feed/",
       "https://www.had.si/blog/tag/druzina/feed/",
       "https://www.had.si/blog/tag/genocid/feed/",
-      "https://www.had.si/blog/tag/janja-garnbret/feed/",
-      "https://www.had.si/blog/tag/kraski-pust/feed/",
       "https://www.had.si/blog/tag/krave/feed/",
-      "https://www.had.si/blog/tag/kriptovalute/feed/",
       "https://www.had.si/blog/tag/kum/feed/",
-      "https://www.had.si/blog/tag/ljubljana/feed/",
-      "https://www.had.si/blog/tag/marlenka-stupica/feed/",
-      "https://www.had.si/blog/tag/odvzem-krav/feed/",
-      "https://www.had.si/blog/tag/olimpijske-igre/feed/",
-      "https://www.had.si/blog/tag/trobljenje/feed/",
-      "https://www.had.si/blog/tag/vitapur/feed/"
+      "https://www.had.si/blog/tag/ljubljana/feed/"
     ],
     "www.iheart.com": [
       "http://feeds.feedburner.com/iHeartRadioBlog"
@@ -630,14 +535,14 @@
     "www.ljubljana.si": [
       "https://www.ljubljana.si/sl/aktualno/dogodki/rss",
       "https://www.ljubljana.si/sl/aktualno/novice/rss",
-      "https://www.ljubljana.si/sl/aktualno/videoteka/arhiv-posnetkov/rss",
-      "https://www.ljubljana.si/sl/mestni-servis/razpisi-razgrnitve-in-javne-objave/rss",
       "https://www.ljubljana.si/sl/moja-ljubljana/prireditve/rss",
-      "https://www.ljubljana.si/sl/seje-mestnega-sveta-odborov-in-komisij-mestnega-sveta-svetov-cetrtnih-skupnosti/rss"
+      "https://www.ljubljana.si/sl/mestni-servis/razpisi-razgrnitve-in-javne-objave/rss",
+      "https://www.ljubljana.si/sl/seje-mestnega-sveta-odborov-in-komisij-mestnega-sveta-svetov-cetrtnih-skupnosti/rss",
+      "https://www.ljubljana.si/sl/aktualno/videoteka/arhiv-posnetkov/rss"
     ],
     "www.lmit.org": [
-      "https://www.lmit.org/category/blog/feed",
       "https://www.lmit.org/feed",
+      "https://www.lmit.org/category/blog/feed",
       "https://www.lmit.org/feed/atom"
     ],
     "www.lokalec.si": [
@@ -651,23 +556,23 @@
       "https://www.metropolitan.si/feeds/latest/"
     ],
     "www.mirovni-institut.si": [
-      "http://feeds.feedburner.com/mirovni-institut-rss",
       "https://www.mirovni-institut.si/en/feed/",
-      "https://www.mirovni-institut.si/feed/"
+      "https://www.mirovni-institut.si/feed/",
+      "http://feeds.feedburner.com/mirovni-institut-rss"
     ],
     "www.mladina.si": [
       "https://feeds.feedburner.com/Mladina",
       "https://www.mladina.si/media/rss/rss-fb-mladina.xml"
     ],
     "www.mojaobcina.si": [
-      "https://www.mojaobcina.si/rss-novice/aktualno",
-      "https://www.mojaobcina.si/rss-novice/logatec"
+      "https://www.mojaobcina.si/rss-novice/logatec",
+      "https://www.mojaobcina.si/rss-novice/aktualno"
     ],
     "www.monitor.si": [
+      "https://www.monitor.si/rss.php",
       "https://www.monitor.si/media/rss/rss-fb-monitor-clanki.xml",
-      "https://www.monitor.si/media/rss/rss-fb-monitor-komentarji.xml",
       "https://www.monitor.si/media/rss/rss-fb-monitor-novice.xml",
-      "https://www.monitor.si/rss.php"
+      "https://www.monitor.si/media/rss/rss-fb-monitor-komentarji.xml"
     ],
     "www.morel.si": [
       "http://www.morel.si/rss/AVSTRIJA/",
@@ -675,7 +580,6 @@
       "http://www.morel.si/rss/Srbsko-Bosanski-Albanski_Info_desk/"
     ],
     "www.moskisvet.com": [
-      "https://www.24ur.com/rss",
       "https://www.moskisvet.com/rss"
     ],
     "www.nadlani.si": [
@@ -704,8 +608,8 @@
       "https://www.primorski.eu/rss/kolumne",
       "https://www.primorski.eu/rss/kultura",
       "https://www.primorski.eu/rss/se",
-      "https://www.primorski.eu/rss/sport",
-      "https://www.primorski.eu/rss/trzaska"
+      "https://www.primorski.eu/rss/trzaska",
+      "https://www.primorski.eu/rss/sport"
     ],
     "www.prlekija-on.net": [
       "https://www.prlekija-on.net/rss/"
@@ -725,23 +629,17 @@
       "https://img.rtvslo.si/feeds/03.xml",
       "https://img.rtvslo.si/feeds/04.xml",
       "https://img.rtvslo.si/feeds/05.xml",
-      "https://img.rtvslo.si/feeds/06.xml",
-      "https://img.rtvslo.si/feeds/08.xml",
-      "https://img.rtvslo.si/feeds/09.xml",
-      "https://img.rtvslo.si/feeds/12.xml",
-      "https://img.rtvslo.si/feeds/16.xml",
-      "https://img.rtvslo.si/feeds/28.xml"
+      "https://img.rtvslo.si/feeds/06.xml"
     ],
     "www.si21.com": [
+      "https://www.si21.com/rss/IT/",
+      "https://www.si21.com/rss/sl/",
       "https://www.si21.com/rss/Dogodki/",
       "https://www.si21.com/rss/Film/",
       "https://www.si21.com/rss/Glasba/",
       "https://www.si21.com/rss/Gospodarstvo/",
       "https://www.si21.com/rss/INTERVJU/",
-      "https://www.si21.com/rss/IT/",
-      "https://www.si21.com/rss/Sport/",
-      "https://www.si21.com/rss/Svet/",
-      "https://www.si21.com/rss/sl/"
+      "https://www.si21.com/rss/Svet/"
     ],
     "www.sigic.si": [
       "https://www.sigic.si/aktualno.rss",
@@ -750,7 +648,6 @@
       "https://www.sigic.si/odzven.rss"
     ],
     "www.slovenskenovice.si": [
-      "https://slovenskenovice.delo.si/rss",
       "https://www.slovenskenovice.si/rss"
     ],
     "www.student.si": [
@@ -760,18 +657,14 @@
       "https://www.tenis-slovenija.si/feed/"
     ],
     "www.thefirearmblog.com": [
+      "https://www.thefirearmblog.com/blog/feed/",
       "https://www.thefirearmblog.com/blog/author/adam-s/feed/",
       "https://www.thefirearmblog.com/blog/author/eve-f/feed/",
       "https://www.thefirearmblog.com/blog/author/tim-c/feed/",
-      "https://www.thefirearmblog.com/blog/category/guns-gear/rifles/bolt-action/feed/",
-      "https://www.thefirearmblog.com/blog/category/guns-gear/shotguns/feed/",
-      "https://www.thefirearmblog.com/blog/category/shot-show/feed/",
-      "https://www.thefirearmblog.com/blog/category/shows/arms-hunting-expo/arms-hunting-expo-2018/feed/",
-      "https://www.thefirearmblog.com/blog/category/shows/army/feed/",
-      "https://www.thefirearmblog.com/blog/category/shows/nra/feed/",
-      "https://www.thefirearmblog.com/blog/feed/",
       "https://www.thefirearmblog.com/blog/tag/ep9/feed/",
-      "https://www.thefirearmblog.com/blog/tag/shocker/feed/"
+      "https://www.thefirearmblog.com/blog/tag/shocker/feed/",
+      "https://www.thefirearmblog.com/blog/category/guns-gear/shotguns/feed/",
+      "https://www.thefirearmblog.com/blog/category/shot-show/feed/"
     ],
     "www.tocnoto.si": [
       "https://www.tocnoto.si/feed/"
@@ -790,9 +683,6 @@
     ],
     "www.wereldreizigers.nl": [
       "https://wereldreizigers.nl/feed/"
-    ],
-    "www.zadovoljna.si": [
-      "https://www.24ur.com/rss"
     ],
     "www.zurnal24.si": [
       "https://www.zurnal24.si/feeds/latest"

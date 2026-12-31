@@ -2,18 +2,18 @@
   "country_code": "SN",
   "language_code": "EN",
   "total_domains": 32,
-  "total_feeds": 60,
+  "total_feeds": 56,
   "feeds": {
     "actusen.sn": [
       "https://actusen.sn/feed/"
     ],
     "aps.sn": [
-      "http://www.aps.sn/spip.php?page=backend",
-      "https://aps.sn/feed/"
+      "https://aps.sn/feed/",
+      "http://www.aps.sn/spip.php?page=backend"
     ],
     "dakaractu.com": [
-      "https://www.dakaractu.com/index.php?preaction=rss",
       "https://www.dakaractu.com/xml/atom.xml",
+      "https://www.dakaractu.com/index.php?preaction=rss",
       "https://www.dakaractu.com/xml/syndication.rss"
     ],
     "dakarmatin.com": [
@@ -35,16 +35,14 @@
       "https://www.koldanews.com/feed"
     ],
     "laviesenegalaise.com": [
-      "https://laviesenegalaise.com/feed/",
-      "https://laviesenegalaise.com/homepage/feed/"
+      "https://laviesenegalaise.com/homepage/feed/",
+      "https://laviesenegalaise.com/feed/"
     ],
     "lejecos.com": [
-      "https://www.lejecos.com/xml/syndication.rss",
-      "https://www.lejecos.com/xml/atom.xml"
+      "https://www.lejecos.com/xml/atom.xml",
+      "https://www.lejecos.com/xml/syndication.rss"
     ],
     "lequotidien.sn": [
-      "http://lequotidien.sn/feed/",
-      "http://www.lequotidien.sn/feed/",
       "https://lequotidien.sn/feed/",
       "https://www.lequotidien.sn/feed/"
     ],
@@ -58,12 +56,12 @@
       "https://www.metrodakar.net/feed/"
     ],
     "ndarinfo.com": [
-      "https://www.ndarinfo.com/xml/syndication.rss",
-      "https://www.ndarinfo.com/xml/atom.xml"
+      "https://www.ndarinfo.com/xml/atom.xml",
+      "https://www.ndarinfo.com/xml/syndication.rss"
     ],
     "pressafrik.com": [
-      "https://www.pressafrik.com/index.php?preaction=rss",
       "https://www.pressafrik.com/xml/atom.xml",
+      "https://www.pressafrik.com/index.php?preaction=rss",
       "https://www.pressafrik.com/xml/syndication.rss"
     ],
     "rewmi.com": [
@@ -95,11 +93,10 @@
       "https://www.seneweb.com/feed/"
     ],
     "setal.net": [
-      "https://www.setal.net/xml/syndication.rss",
-      "https://www.setal.net/xml/atom.xml"
+      "https://www.setal.net/xml/atom.xml",
+      "https://www.setal.net/xml/syndication.rss"
     ],
     "socialnetlink.org": [
-      "http://www.socialnetlink.org/feed/",
       "https://www.socialnetlink.org/feed/",
       "https://www.socialnetlink.org/feed/atom/"
     ],
@@ -107,19 +104,18 @@
       "https://teranganews.sn/feed/"
     ],
     "vipeoples.net": [
-      "https://www.vipeoples.net/xml/syndication.rss",
-      "https://www.vipeoples.net/xml/atom.xml"
+      "https://www.vipeoples.net/xml/atom.xml",
+      "https://www.vipeoples.net/xml/syndication.rss"
     ],
     "walf-groupe.com": [
       "https://walf-groupe.com/feed/",
       "https://walf-groupe.com/blog/category/societe/feed/",
-      "http://www.walf-groupe.com/feed/",
       "https://walf-groupe.com/blog/tag/parrainage/feed/",
       "https://walf-groupe.com/blog/category/derniere-minute/feed/",
-      "https://walf-groupe.com/blog/tag/election-presidentielle/feed/",
       "https://walf-groupe.com/blog/tag/listes-electorales/feed/",
       "https://walf-groupe.com/blog/tag/macky-sall/feed/",
-      "https://walf-groupe.com/blog/tag/ousmane-sonko/feed/"
+      "https://walf-groupe.com/blog/tag/ousmane-sonko/feed/",
+      "https://walf-groupe.com/blog/tag/election-presidentielle/feed/"
     ],
     "wiwsport.com": [
       "https://wiwsport.com/feed/"

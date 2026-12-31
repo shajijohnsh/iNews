@@ -1,8 +1,8 @@
 {
   "country_code": "NO",
   "language_code": "NO",
-  "total_domains": 319,
-  "total_feeds": 1527,
+  "total_domains": 309,
+  "total_feeds": 536,
   "feeds": {
     "abcnyheter-ws.abcnyheter.no": [
       "https://abcnyheter-ws.abcnyheter.no/api/article.rss",
@@ -19,10 +19,10 @@
     ],
     "aftenposten.no": [
       "https://www.aftenposten.no/rss/",
+      "https://www.aftenposten.no/rss/?kat=oslo",
       "https://www.aftenposten.no/rss/?kat=amagasinet&img=w780c169",
       "https://www.aftenposten.no/rss/?kat=meninger&img=w780c169",
-      "https://www.aftenposten.no/rss/?kat=okonomi&img=w780c169",
-      "https://www.aftenposten.no/rss/?kat=oslo"
+      "https://www.aftenposten.no/rss/?kat=okonomi&img=w780c169"
     ],
     "agderposten.no": [
       "https://www.agderposten.no/feed/",
@@ -48,9 +48,8 @@
       "https://www.an.no/service/rss"
     ],
     "anbud365.no": [
-      "http://www.anbud365.no/feed/",
-      "https://anbud365.no/feed/",
-      "https://www.anbud365.no/feed/"
+      "https://www.anbud365.no/feed/",
+      "https://anbud365.no/feed/"
     ],
     "andalsnes-avis.no": [
       "https://www.andalsnes-avis.no/rss"
@@ -81,127 +80,14 @@
       "https://www.bi.no/rss/nyheter-fra-bi-business-review/"
     ],
     "blogs.prio.org": [
-      "https://blogs.prio.org/2017/01/let-not-your-heart-be-troubled/feed/",
-      "https://blogs.prio.org/2017/07/private-loss-and-public-mourning/feed/",
-      "https://blogs.prio.org/2021/03/the-debate-on-structural-racism-is-far-more-polarized-than-it-needs-to-be/feed/",
-      "https://blogs.prio.org/2021/08/what-happened-to-afghanistans-security-forces/feed/",
-      "https://blogs.prio.org/2021/11/1-in-8-children-are-at-risk-of-being-recruited-by-armed-actors/feed/",
-      "https://blogs.prio.org/2022/06/at-the-100-day-mark-russian-offensive-crawls-toward-eventual-defeat/feed/",
-      "https://blogs.prio.org/ArcticPolitics/feed/",
-      "https://blogs.prio.org/MonitoringSouthSudan/feed/",
-      "https://blogs.prio.org/author/andra-mongmao/feed/",
-      "https://blogs.prio.org/author/anna-nylund/feed/",
-      "https://blogs.prio.org/author/balkissa-daoudadiallo/feed/",
-      "https://blogs.prio.org/author/bjarte-malmedal/feed/",
-      "https://blogs.prio.org/author/christian-joppke/feed/",
-      "https://blogs.prio.org/author/dag-w-aksnes/feed/",
-      "https://blogs.prio.org/author/henrik-buljo-anstorp/feed/",
-      "https://blogs.prio.org/author/jachoi/feed/",
-      "https://blogs.prio.org/author/jahan-zeb-ahmed/feed/",
-      "https://blogs.prio.org/author/jorgen/feed/",
-      "https://blogs.prio.org/author/jorjen/feed/",
-      "https://blogs.prio.org/author/kjolv-egeland/feed/",
-      "https://blogs.prio.org/author/kristin-haugevik/feed/",
-      "https://blogs.prio.org/author/margab/feed/",
-      "https://blogs.prio.org/author/michael/feed/",
-      "https://blogs.prio.org/author/mohammed-sacko/feed/",
-      "https://blogs.prio.org/author/nils-h-korsvoll/feed/",
-      "https://blogs.prio.org/author/per-olav-reinton/feed/",
-      "https://blogs.prio.org/author/prince-de-makele-mounguembou/feed/",
-      "https://blogs.prio.org/author/ragnhild/feed/",
-      "https://blogs.prio.org/author/torewig/feed/",
-      "https://blogs.prio.org/author/vamsok/feed/",
-      "https://blogs.prio.org/category/business-and-peace/feed/",
-      "https://blogs.prio.org/category/civilians-in-conflict/feed/",
-      "https://blogs.prio.org/category/energy-transitions-and-conflict/feed/",
-      "https://blogs.prio.org/category/environment/feed/",
-      "https://blogs.prio.org/category/fieldwork/feed/",
-      "https://blogs.prio.org/category/gender/feed/",
-      "https://blogs.prio.org/category/humanitarianism/feed/",
-      "https://blogs.prio.org/category/media/feed/",
-      "https://blogs.prio.org/category/non-state-conflict-actors/feed/",
-      "https://blogs.prio.org/category/peace-research/feed/",
-      "https://blogs.prio.org/category/peacebuilding/feed/",
-      "https://blogs.prio.org/category/prio-annual-peace-address/feed/",
-      "https://blogs.prio.org/category/religion/feed/",
-      "https://blogs.prio.org/category/research-politics/feed/",
-      "https://blogs.prio.org/category/research-school-on-peace-conflict/feed/",
-      "https://blogs.prio.org/category/security/feed/",
-      "https://blogs.prio.org/category/uncategorized/feed/",
-      "https://blogs.prio.org/category/urbanization-and-environment/feed/",
-      "https://blogs.prio.org/category/violent-organizations/feed/",
-      "https://blogs.prio.org/feed/",
-      "https://blogs.prio.org/tag/a3/feed/",
-      "https://blogs.prio.org/tag/academia/feed/",
-      "https://blogs.prio.org/tag/afghanistan-week-2015/feed/",
-      "https://blogs.prio.org/tag/arms-race/feed/",
-      "https://blogs.prio.org/tag/artificial-intelligence/feed/",
-      "https://blogs.prio.org/tag/asylum-policies/feed/",
-      "https://blogs.prio.org/tag/authoritarianism/feed/",
-      "https://blogs.prio.org/tag/bangladesh/feed/",
-      "https://blogs.prio.org/tag/biafra/feed/",
-      "https://blogs.prio.org/tag/blm/feed/",
-      "https://blogs.prio.org/tag/carbon-emissions/feed/",
-      "https://blogs.prio.org/tag/caucasus/feed/",
-      "https://blogs.prio.org/tag/children-in-conflict/feed/",
-      "https://blogs.prio.org/tag/china/feed/",
-      "https://blogs.prio.org/tag/colombo/feed/",
-      "https://blogs.prio.org/tag/culture/feed/",
-      "https://blogs.prio.org/tag/democracy/feed/",
-      "https://blogs.prio.org/tag/diplomacy/feed/",
-      "https://blogs.prio.org/tag/disinformation/feed/",
-      "https://blogs.prio.org/tag/eid/feed/",
-      "https://blogs.prio.org/tag/ein-hijleh/feed/",
-      "https://blogs.prio.org/tag/environment/feed/",
-      "https://blogs.prio.org/tag/eritrea/feed/",
-      "https://blogs.prio.org/tag/floyd/feed/",
-      "https://blogs.prio.org/tag/gaza/feed/",
-      "https://blogs.prio.org/tag/hong-kong/feed/",
-      "https://blogs.prio.org/tag/humanitarian-aid/feed/",
-      "https://blogs.prio.org/tag/humanitarian-relief/feed/",
-      "https://blogs.prio.org/tag/humanitarianism/feed/",
-      "https://blogs.prio.org/tag/hybrid-warfare/feed/",
-      "https://blogs.prio.org/tag/israel-palestine-crisis/feed/",
-      "https://blogs.prio.org/tag/israeli-palestinian-conflict/feed/",
-      "https://blogs.prio.org/tag/jerusalem/feed/",
-      "https://blogs.prio.org/tag/jordan/feed/",
-      "https://blogs.prio.org/tag/kom-jong-un/feed/",
-      "https://blogs.prio.org/tag/mali/feed/",
-      "https://blogs.prio.org/tag/memory/feed/",
-      "https://blogs.prio.org/tag/militarization/feed/",
-      "https://blogs.prio.org/tag/military-coup/feed/",
-      "https://blogs.prio.org/tag/militias/feed/",
-      "https://blogs.prio.org/tag/myanmar/feed/",
-      "https://blogs.prio.org/tag/nobel-peace-prize/feed/",
-      "https://blogs.prio.org/tag/norwayunsc/feed/",
-      "https://blogs.prio.org/tag/nuclear/feed/",
-      "https://blogs.prio.org/tag/organized-crime/feed/",
-      "https://blogs.prio.org/tag/peace-research/feed/",
-      "https://blogs.prio.org/tag/peace/feed/",
-      "https://blogs.prio.org/tag/pets/feed/",
-      "https://blogs.prio.org/tag/phd/feed/",
-      "https://blogs.prio.org/tag/philosophy/feed/",
-      "https://blogs.prio.org/tag/plo/feed/",
-      "https://blogs.prio.org/tag/political-science/feed/",
-      "https://blogs.prio.org/tag/positivism/feed/",
-      "https://blogs.prio.org/tag/putin/feed/",
-      "https://blogs.prio.org/tag/refugee-crisis/feed/",
-      "https://blogs.prio.org/tag/research-ethics/feed/",
-      "https://blogs.prio.org/tag/save-the-children/feed/",
-      "https://blogs.prio.org/tag/sustainable-development/feed/",
       "https://blogs.prio.org/tag/technology/feed/",
-      "https://blogs.prio.org/tag/terrorism/feed/",
-      "https://blogs.prio.org/tag/turkish-elections/feed/",
-      "https://blogs.prio.org/tag/uffo/feed/",
-      "https://blogs.prio.org/tag/ukraine-war/feed/",
-      "https://blogs.prio.org/tag/ukraine/feed/",
-      "https://blogs.prio.org/tag/united-nations/feed/",
-      "https://blogs.prio.org/tag/us-elections/feed/",
+      "https://blogs.prio.org/category/business-and-peace/feed/",
       "https://blogs.prio.org/tag/world-war-ii/feed/",
-      "https://blogs.prio.org/tag/zelenskyy/feed/"
-    ],
-    "blv.no:443": [
-      "https://www.blv.no:443/feed/"
+      "https://blogs.prio.org/feed/",
+      "https://blogs.prio.org/ArcticPolitics/feed/",
+      "https://blogs.prio.org/author/jachoi/feed/",
+      "https://blogs.prio.org/author/jorgen/feed/",
+      "https://blogs.prio.org/author/jorjen/feed/"
     ],
     "bodo.kommune.no": [
       "https://bodo.kommune.no/rss/nyheter/"
@@ -216,30 +102,25 @@
       "https://www.bondebladet.no/?feed=tunrss"
     ],
     "bt.no": [
-      "http://www.bt.no/rss",
       "https://www.bt.no/rss",
-      "https://www.bt.no/rss/",
       "https://www.bt.no/rss/?kat=utenriks"
     ],
     "budstikka.no": [
       "https://www.budstikka.no/service/rss"
     ],
-    "bygg.no:443": [
-      "https://www.bygg.no:443/feeds/bygg.rss"
-    ],
     "canariajournalen.no": [
-      "https://www.canariajournalen.no/rss.xml?q=/rss.xml",
+      "https://www.canariajournalen.no/rss.xml?q=%2Frss.xml",
       "https://www.canariajournalen.no/taxonomy/term/2299/rss"
     ],
     "dagbladet.no": [
       "https://www.dagbladet.no/?lab_viewport=rss",
-      "https://www.dagbladet.no/emne/utenriks/innenriks?lab_viewport=rss",
       "https://www.dagbladet.no/rss/forsida/",
       "https://www.dagbladet.no/rss/kultur/",
       "https://www.dagbladet.no/rss/musikk",
       "https://www.dagbladet.no/rss/nyheter/",
-      "https://www.dagbladet.no/rss/sport/",
-      "https://www.dagbladet.no/rss/utenriks"
+      "https://www.dagbladet.no/rss/utenriks",
+      "https://www.dagbladet.no/emne/utenriks/innenriks?lab_viewport=rss",
+      "https://www.dagbladet.no/rss/sport/"
     ],
     "dagens.no": [
       "https://www.dagens.no/feeds/rss/articles/latest-news/"
@@ -252,9 +133,9 @@
       "https://www.dagogtid.no/rss-6.2.0.0.3435cd2b38"
     ],
     "dagsavisen.no": [
+      "https://www.dagsavisen.no/rss",
       "https://www.dagsavisen.no/arc/outboundfeeds/rss/",
-      "https://www.dagsavisen.no/arc/outboundfeeds/rss/?outputType=xml",
-      "https://www.dagsavisen.no/rss"
+      "https://www.dagsavisen.no/arc/outboundfeeds/rss/?outputType=xml"
     ],
     "dataforeningen.no": [
       "https://www.dataforeningen.no/feed/"
@@ -263,8 +144,8 @@
       "https://www.datatilsynet.no/Om-Datatilsynet/RSS-feed/?listpage=90&listpage=90"
     ],
     "digi.no": [
-      "https://www.digi.no/feeds/general.xml",
-      "https://www.digi.no/rss"
+      "https://www.digi.no/rss",
+      "https://www.digi.no/feeds/general.xml"
     ],
     "dinbedrift.no": [
       "https://dinbedrift.no/feed/"
@@ -279,17 +160,10 @@
       "https://www.dt.no/service/rss"
     ],
     "e24.no": [
-      "https://e24.no/rss",
-      "https://www.vg.no/rss/feed/?format=rss",
-      "https://www.vg.no/rss/feed/forsiden/?format=atom",
-      "https://www.vg.no/rss/feed/forsiden/?format=rss"
+      "https://e24.no/rss"
     ],
     "economyclassandbeyond.boardingarea.com": [
-      "http://economyclassandbeyond.boardingarea.com/feed/",
       "https://economyclassandbeyond.boardingarea.com/feed/"
-    ],
-    "eiendomswatch.no": [
-      "https://rss-feed-api.aws.jyllands-posten.dk/eiendomswatch.no/latest"
     ],
     "eigersund.kommune.no": [
       "https://www.eigersund.kommune.no/rss.php/cat/148494"
@@ -301,12 +175,10 @@
       "https://elbil.no/feed/"
     ],
     "energi24.no": [
-      "https://energi24.no/feed",
-      "https://petro.no/feed"
+      "https://energi24.no/feed"
     ],
     "energiogklima.no": [
       "https://energiogklima.no/feed",
-      "https://energiogklima.no/feed/",
       "https://www.energiogklima.no/rss.xml"
     ],
     "feeds.thelocal.com": [
@@ -335,11 +207,11 @@
       "https://www.forskning.no/?lab_viewport=rss"
     ],
     "forskningsradet.no": [
+      "https://www.forskningsradet.no/en/news/nyheter-rss-feed/",
+      "https://www.forskningsradet.no/nyheter/nyheter-rss-feed/",
       "https://www.forskningsradet.no/arrangementer/arrangementer---rss/",
       "https://www.forskningsradet.no/en/call-for-proposals/rss-feed-utlysninger/",
       "https://www.forskningsradet.no/en/events/arrangementer---rss/",
-      "https://www.forskningsradet.no/en/news/nyheter-rss-feed/",
-      "https://www.forskningsradet.no/nyheter/nyheter-rss-feed/",
       "https://www.forskningsradet.no/utlysninger/rss-feed-utlysninger/"
     ],
     "foto.no": [
@@ -357,21 +229,17 @@
     "frostingen.no": [
       "https://frostingen.no/feed/"
     ],
-    "frostingen.no:443": [
-      "https://www.frostingen.no:443/feed/"
-    ],
     "fvn.no": [
-      "https://www.fvn.no/rss",
-      "https://www.fvn.no/rss/"
+      "https://www.fvn.no/rss"
     ],
     "gamer.no": [
       "https://www.gamer.no/rss"
     ],
     "gamereactor.no": [
-      "https://www.gamereactor.no/rss/blog.php?user=xxxbloodshooter",
       "https://www.gamereactor.no/rss/grtv.php",
       "https://www.gamereactor.no/rss/rss.php?texttype=4",
-      "https://www.gamereactor.no/rss/rss.php?texttype=4,1,2,3"
+      "https://www.gamereactor.no/rss/blog.php?user=xxxbloodshooter",
+      "https://www.gamereactor.no/rss/rss.php?texttype=4%2C1%2C2%2C3"
     ],
     "gd.no": [
       "https://www.gd.no/service/rss"
@@ -391,9 +259,6 @@
     "hallingdolen.no": [
       "https://www.hallingdolen.no/feed/",
       "https://www.hallingdolen.no/rss"
-    ],
-    "handelswatch.no": [
-      "https://rss-feed-api.aws.jyllands-posten.dk/handelswatch.no/latest"
     ],
     "hangar.no": [
       "https://www.hangar.no/feed/"
@@ -418,8 +283,7 @@
       "https://www.ifinnmark.no/service/rss"
     ],
     "ikt-norge.no": [
-      "https://ikt-norge.no/feed/",
-      "https://teknorge.no/feed/"
+      "https://ikt-norge.no/feed/"
     ],
     "ilaks.no": [
       "https://ilaks.no/feed/"
@@ -443,8 +307,8 @@
       "https://itro.no/feed/"
     ],
     "itromso.no": [
-      "https://www.itromso.no/?widgetName=polarisFeeds&widgetId=6352887&getXmlFeed=true",
-      "https://www.itromso.no/rss"
+      "https://www.itromso.no/rss",
+      "https://www.itromso.no/?widgetName=polarisFeeds&widgetId=6352887&getXmlFeed=true"
     ],
     "k7bulletin.no": [
       "https://k7bulletin.no/feed/"
@@ -459,10 +323,10 @@
       "https://www.kirken.no/nb-NO/rss/"
     ],
     "klartale.no": [
-      "https://www.klartale.no/?lab_viewport=rss",
+      "https://www.klartale.no/rss",
       "https://www.klartale.no/arc/outboundfeeds/rss/",
       "https://www.klartale.no/arc/outboundfeeds/rss/?outputType=xml",
-      "https://www.klartale.no/rss"
+      "https://www.klartale.no/?lab_viewport=rss"
     ],
     "klassekampen.no": [
       "https://www.klassekampen.no/section/rssfeed&template=rss&mime=xml",
@@ -474,8 +338,8 @@
       "https://www.klassekampen.no/section/rssfeed/1034&template=rss&mime=xml"
     ],
     "kommunikasjon.ntb.no": [
-      "https://kommunikasjon.ntb.no/rss/announcements/latest?lang=no",
-      "https://kommunikasjon.ntb.no/rss/releases/latest"
+      "https://kommunikasjon.ntb.no/rss/releases/latest",
+      "https://kommunikasjon.ntb.no/rss/announcements/latest?lang=no"
     ],
     "konkurransetilsynet.no": [
       "https://konkurransetilsynet.no/feed/"
@@ -500,9 +364,9 @@
       "https://landevei.libsyn.com/rss"
     ],
     "liberaleren.no": [
+      "https://www.liberaleren.no/feed/",
       "https://www.liberaleren.no/emne/liberal-aften-podcast/feed/",
-      "https://www.liberaleren.no/emne/liberaleren-podcast/feed/",
-      "https://www.liberaleren.no/feed/"
+      "https://www.liberaleren.no/emne/liberaleren-podcast/feed/"
     ],
     "lokal-avisa.no": [
       "https://www.lokal-avisa.no/feed/"
@@ -512,9 +376,6 @@
     ],
     "marsteinen.no": [
       "https://www.marsteinen.no/rss"
-    ],
-    "medwatch.no": [
-      "https://rss-feed-api.aws.jyllands-posten.dk/medwatch.no/latest"
     ],
     "melkoghonning.no": [
       "https://melkoghonning.no/feed"
@@ -529,17 +390,16 @@
       "https://www.mn24.no/rss"
     ],
     "montages.no": [
-      "https://feed.podbean.com/filmfrelst/feed.xml",
       "https://montages.no/feed/"
     ],
     "morgenbladet.no": [
-      "https://www.morgenbladet.no/?lab_viewport=rss",
       "https://www.morgenbladet.no/arc/outboundfeeds/rss/",
-      "https://www.morgenbladet.no/arc/outboundfeeds/rss/?outputType=xml"
+      "https://www.morgenbladet.no/arc/outboundfeeds/rss/?outputType=xml",
+      "https://www.morgenbladet.no/?lab_viewport=rss"
     ],
     "mre.no": [
-      "http://mre.no/rss.xml",
-      "https://mre.no/atom.xml"
+      "https://mre.no/atom.xml",
+      "http://mre.no/rss.xml"
     ],
     "mrfylke.no": [
       "https://mrfylke.no/nyheiter/rss"
@@ -561,33 +421,16 @@
       "https://www.nordlys.no/service/rss"
     ],
     "nrk.no": [
+      "https://www.nrk.no/toppsaker.rss",
+      "https://www.nrk.no/vestland/toppsaker.rss",
+      "https://www.nrk.no/sport/toppsaker.rss",
       "https://www.nrk.no/nyheiter/siste.rss",
       "https://www.nrk.no/rogaland/siste.rss",
-      "https://www.nrk.no/sport/alpint_kvinner.rss",
-      "https://www.nrk.no/sport/alpint_menn.rss",
-      "https://www.nrk.no/sport/anbefalinger.rss",
-      "https://www.nrk.no/sport/fotballvm.rss",
-      "https://www.nrk.no/sport/friidrett.rss",
-      "https://www.nrk.no/sport/hopp_kvinner.rss",
-      "https://www.nrk.no/sport/hopp_menn.rss",
-      "https://www.nrk.no/sport/kombinert_kvinner_menn.rss",
-      "https://www.nrk.no/sport/langrenn_kvinner.rss",
-      "https://www.nrk.no/sport/langrenn_menn.rss",
-      "https://www.nrk.no/sport/mestsette.rss",
-      "https://www.nrk.no/sport/nyhetsmeldinger.rss",
-      "https://www.nrk.no/sport/siste.rss",
-      "https://www.nrk.no/sport/sjakk.rss",
-      "https://www.nrk.no/sport/skiskyting_kvinner.rss",
-      "https://www.nrk.no/sport/skiskyting_menn.rss",
-      "https://www.nrk.no/sport/toppsaker.rss",
-      "https://www.nrk.no/sport/videoklipp.rss",
-      "https://www.nrk.no/sport/vinter.rss",
-      "https://www.nrk.no/toppsaker.rss",
       "https://www.nrk.no/vestland/siste.rss",
-      "https://www.nrk.no/vestland/toppsaker.rss"
+      "https://www.nrk.no/sport/alpint_kvinner.rss",
+      "https://www.nrk.no/sport/alpint_menn.rss"
     ],
     "nrkbeta.no": [
-      "http://nrkbeta.no/feed/",
       "https://nrkbeta.no/feed/",
       "https://nrkbeta.no/feed/json/"
     ],
@@ -601,47 +444,20 @@
       "https://www.ostforsk.no/feed/"
     ],
     "oyposten.no": [
-      "https://www.oyposten.no/rss",
-      "https://www.oyposten.no/rss/"
+      "https://www.oyposten.no/rss"
     ],
     "p3.no": [
-      "https://p3.no/feed/",
-      "https://podkast.nrk.no/program/andregenerasjonen.rss",
-      "https://podkast.nrk.no/program/filmpolitiet.rss",
-      "https://podkast.nrk.no/program/god_bedring.rss",
-      "https://podkast.nrk.no/program/heia_fotball.rss",
-      "https://podkast.nrk.no/program/juntafil.rss",
-      "https://podkast.nrk.no/program/karakter.rss",
-      "https://podkast.nrk.no/program/karriereveilederen.rss",
-      "https://podkast.nrk.no/program/loerdagsraadet.rss",
-      "https://podkast.nrk.no/program/natt_til_loerdag.rss",
-      "https://podkast.nrk.no/program/p3_dokumentar.rss",
-      "https://podkast.nrk.no/program/p3morgen.rss",
-      "https://podkast.nrk.no/program/paalogga.rss",
-      "https://podkast.nrk.no/program/skampod.rss",
-      "https://podkast.nrk.no/program/the_kaass_furuseths.rss",
-      "https://podkast.nrk.no/program/tore_og_einars_podkast_om_norge.rss",
-      "https://podkast.nrk.no/program/ulrikkes_univers.rss",
-      "https://podkast.nrk.no/program/vg3.rss"
+      "https://p3.no/feed/"
     ],
     "podkast.nrk.no": [
-      "https://podkast.nrk.no/program/andregenerasjonen.rss",
-      "https://podkast.nrk.no/program/filmpolitiet.rss",
-      "https://podkast.nrk.no/program/god_bedring.rss",
-      "https://podkast.nrk.no/program/heia_fotball.rss",
       "https://podkast.nrk.no/program/juntafil.rss",
       "https://podkast.nrk.no/program/karakter.rss",
-      "https://podkast.nrk.no/program/karriereveilederen.rss",
-      "https://podkast.nrk.no/program/loerdagsraadet.rss",
-      "https://podkast.nrk.no/program/natt_til_loerdag.rss",
-      "https://podkast.nrk.no/program/p3_dokumentar.rss",
       "https://podkast.nrk.no/program/p3morgen.rss",
       "https://podkast.nrk.no/program/paalogga.rss",
       "https://podkast.nrk.no/program/skampod.rss",
-      "https://podkast.nrk.no/program/the_kaass_furuseths.rss",
-      "https://podkast.nrk.no/program/tore_og_einars_podkast_om_norge.rss",
-      "https://podkast.nrk.no/program/ulrikkes_univers.rss",
-      "https://podkast.nrk.no/program/vg3.rss"
+      "https://podkast.nrk.no/program/vg3.rss",
+      "https://podkast.nrk.no/program/andregenerasjonen.rss",
+      "https://podkast.nrk.no/program/filmpolitiet.rss"
     ],
     "puls.no": [
       "https://www.puls.no/rssfeed.xml"
@@ -656,8 +472,8 @@
       "https://www.randaberg24.no/rss"
     ],
     "rbnett.no": [
-      "https://www.rbnett.no/?widgetName=polarisFeeds&widgetId=6485383&getXmlFeed=true",
-      "https://www.rbnett.no/rss"
+      "https://www.rbnett.no/rss",
+      "https://www.rbnett.no/?widgetName=polarisFeeds&widgetId=6485383&getXmlFeed=true"
     ],
     "regjeringen.no": [
       "https://www.regjeringen.no/en/rss/Rss/2581966/",
@@ -700,14 +516,13 @@
       "https://www.seher.no/?lab_viewport=rss"
     ],
     "serienytt.no": [
-      "http://serienytt.no/feed/",
       "https://serienytt.no/feed/"
     ],
     "services.dn.no": [
       "https://services.dn.no/api/feed/rss/",
       "https://services.dn.no/api/feed/rss/d2",
-      "https://services.dn.no/api/feed/rss/magasinet",
-      "https://services.dn.no/api/feed/rss/smak"
+      "https://services.dn.no/api/feed/rss/smak",
+      "https://services.dn.no/api/feed/rss/magasinet"
     ],
     "sintef.no": [
       "https://www.sintef.no/en/latest-news/feed/"
@@ -730,18 +545,9 @@
       "https://www.ssb.no/rss/?lang=en",
       "https://www.ssb.no/rss/arbeid-og-lonn",
       "https://www.ssb.no/rss/arbeid-og-lonn+kpi",
-      "https://www.ssb.no/rss/arbeid-og-lonn+kpi?lang=en",
-      "https://www.ssb.no/rss/arbeid-og-lonn?lang=en",
       "https://www.ssb.no/rss/statbank",
-      "https://www.ssb.no/rss/statbank/ppi+kpi?lang=en",
       "https://www.ssb.no/rss/statbank/ppi?lang=en",
-      "https://www.ssb.no/rss/statbank?lang=en",
-      "https://www.ssb.no/rss/statkal",
-      "https://www.ssb.no/rss/statkal?lang=en"
-    ],
-    "ssb.no:443": [
-      "https://www.ssb.no:443/rss/",
-      "https://www.ssb.no:443/rss/statkal"
+      "https://www.ssb.no/rss/statbank?lang=en"
     ],
     "starsinsider.com": [
       "https://www.starsinsider.com/rss/last-minute"
@@ -750,323 +556,23 @@
       "https://www.statsforvalteren.no/nb/portal/Nyheter/rss"
     ],
     "steigan.no": [
-      "http://steigan.no/feed/",
       "https://steigan.no/feed/"
     ],
     "stord24.no": [
       "https://www.stord24.no/rss"
     ],
     "stortinget.no": [
-      "https://stortinget.no/nn/Stottemeny/RSS/Innstillinger-til-Stortinget/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Finansministeren/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utviklingsministeren/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/kultur--og-likestillingsministeren/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Landbruk/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforvaltning/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/nn/Stottemeny/RSS/horingslister/helse--og-omsorgskomiteen/",
-      "https://stortinget.no/nn/Stottemeny/RSS/horingslister/naringskomiteen/",
       "https://stortinget.no/no/Stottemeny/RSS/Aktuelt-saker/",
       "https://stortinget.no/no/Stottemeny/RSS/Horingsliste/",
-      "https://stortinget.no/no/Stottemeny/RSS/Innstillinger-til-Stortinget/",
       "https://stortinget.no/no/Stottemeny/RSS/Lovbeslutninger/",
-      "https://stortinget.no/no/Stottemeny/RSS/Referater-fra-Europautvalget/",
-      "https://stortinget.no/no/Stottemeny/RSS/Referater-fra-Stortinget/",
-      "https://stortinget.no/no/Stottemeny/RSS/Representantforslag/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Arbeids-og-inkluderingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Forsvarsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Interpellasjoner-alle-i-innevarende-sesjon/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Kommunal--og-distriktsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Kommunal--og-regionalministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Landbruk--og-matministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Miljo--og-utviklingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Narings--og-handelsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Olje--og-energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Samferdselsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Utenriksministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/forsknings--og-hoyere-utdanningsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/justis-og-beredskapsministeren-besvarte-interpellasjoner/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/kunnskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Arbeids-og-inkluderingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Finansministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Fiskeri--og-havministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Fiskeri--og-sjomatministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Justis--og-beredskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kommunal--og-distriktsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kunnskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Landbruks-og-matministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Naringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Statsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utviklingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/distrikts--og-digitaliseringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/kultur--og-likestillingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Finansministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Fiskeri--og-havministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Forsvarsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kommunal--og-distriktsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kommunal--og-regionalministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kunnskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Landbruks--og-matministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Miljo--og-utviklingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Narings--og-handelsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Olje--og-energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Samferdselsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Sporretimesporsmal-alle-i-innevarende-sesjon/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Statsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utenriksministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utviklingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/arbeids-og-inkluderingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/justis--og-beredskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/kultur--og-likestillingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Arbeidsliv/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Energi/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Familie/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Finans/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Fiskerier/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Forskning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Forsvar/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Helse/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Kultur/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Landbruk/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Lokalforvaltning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Miljo/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Naringsliv/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Rettsvesen/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforfatning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforvaltning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Trossamfunn/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Utdanning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Utenriks/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/innvandring/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/likestilling/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/menneskerettigheter/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/polaromrader/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samer/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samferdsel/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samfunnssikkerhet/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/trygder/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Interpellasjoner-200-siste-dager-i-innevarende-sesjon/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/kunnskapministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Arbeids--og-inkluderingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Arbeids--og-sosialministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Distrikts--og-digitaliseringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Finansministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Fiskeri--og-havministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Fiskeri--og-sjomatministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Kommunal--og-moderniseringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Landbruk--og-matministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Naringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar-100-siste-dager-i-innevarende-sesjon/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/justis--og-beredskapsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kultur--og-likestillingsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kunnskapsministeren/",
       "https://stortinget.no/no/Stottemeny/RSS/Stortingsvedtak/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/arbeids--og-sosialkomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/energi--og-miljokomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/familie--og-kulturkomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/finanskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/helse--og-omsorgskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/justiskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/kommunal--og-forvaltningskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/kontroll--og-konstitusjonskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/naringskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/stortingets-presidentskap/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/transport--og-kommunikasjonskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/utdannings--og-forskningskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/utenriks--og-forsvarskomiteen/",
       "https://www.stortinget.no/nn/Stottemeny/RSS/Aktuelt-saker/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Innstillinger-til-Stortinget/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Lovbeslutninger/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Referater-fra-Stortinget/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Representantforslag/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Finansministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Interpellasjoner-alle-i-innevarende-sesjon/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Narings--og-handelsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Olje--og-energiministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Samferdselsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/justis-og-beredskapsministeren-besvarte-interpellasjoner/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/kunnskapsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Finansministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Landbruks-og-matministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Naringsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Statsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Finansministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Fiskeri--og-havministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kunnskapsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Landbruks--og-matministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Statsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utviklingsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/arbeids-og-inkluderingsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/justis--og-beredskapsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/kultur--og-likestillingsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Arbeidsliv/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Familie/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Finans/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Forsvar/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Kultur/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Landbruk/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Rettsvesen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforvaltning/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Trossamfunn/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Utdanning/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/innvandring/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/menneskerettigheter/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/samer/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/samfunnssikkerhet/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/trygder/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Olje--og-energiministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Arbeids--og-inkluderingsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Finansministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Naringsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar-100-siste-dager-i-innevarende-sesjon/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Statsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/justis--og-beredskapsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kunnskapsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Stortingsvedtak/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/arbeids--og-sosialkomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/finanskomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/helse--og-omsorgskomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/kontroll--og-konstitusjonskomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/naringskomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/utdannings--og-forskningskomiteen/",
       "https://www.stortinget.no/no/Stottemeny/RSS/Aktuelt-saker/",
       "https://www.stortinget.no/no/Stottemeny/RSS/Horingsliste/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Innstillinger-til-Stortinget/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Lovbeslutninger/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Referater-fra-Europautvalget/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Referater-fra-Stortinget/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Representantforslag/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Finansministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Interpellasjoner-alle-i-innevarende-sesjon/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Samferdselsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/kunnskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Finansministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Fiskeri--og-havministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kunnskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Landbruks-og-matministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Naringsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utviklingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/kultur--og-likestillingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Finansministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Fiskeri--og-havministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Forsvarsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kunnskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Landbruks--og-matministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Miljo--og-utviklingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Narings--og-handelsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Statsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utviklingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/arbeids-og-inkluderingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Arbeidsliv/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Familie/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Finans/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Fiskerier/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Forskning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Forsvar/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Helse/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Kultur/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Lokalforvaltning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Miljo/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Naringsliv/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Rettsvesen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforfatning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforvaltning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Trossamfunn/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Utenriks/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/innvandring/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/likestilling/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/menneskerettigheter/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/polaromrader/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samer/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samferdsel/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samfunnssikkerhet/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/trygder/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Interpellasjoner-200-siste-dager-i-innevarende-sesjon/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/kunnskapministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Finansministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar-100-siste-dager-i-innevarende-sesjon/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Statsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/justis--og-beredskapsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kunnskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Stortingsvedtak/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/arbeids--og-sosialkomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/familie--og-kulturkomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/finanskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/helse--og-omsorgskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/justiskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/kommunal--og-forvaltningskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/kontroll--og-konstitusjonskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/naringskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/transport--og-kommunikasjonskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/utdannings--og-forskningskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/utenriks--og-forsvarskomiteen/"
+      "https://stortinget.no/nn/Stottemeny/RSS/Innstillinger-til-Stortinget/"
     ],
     "strilen.no": [
-      "http://www.strilen.no/rss/",
-      "https://www.strilen.no/rss",
-      "https://www.strilen.no/rss/"
+      "https://www.strilen.no/rss"
     ],
     "studvest.no": [
       "https://www.studvest.no/feed/"
@@ -1106,32 +612,26 @@
       "https://trdby.adressa.no/rss"
     ],
     "tu.no": [
-      "https://www.tu.no/feeds/general.xml",
-      "https://www.tu.no/rss"
+      "https://www.tu.no/rss",
+      "https://www.tu.no/feeds/general.xml"
     ],
     "tungt.no": [
       "https://www.tungt.no/xml/rss2/articles",
       "https://www.tungt.no/xml/rss2/jobs"
     ],
     "tv2.no": [
-      "https://www.tv2.no/rest/cms-feeds-dw-rest/v2/cms/article/",
       "https://www.tv2.no/rss/nyheter",
       "https://www.tv2.no/rss/nyheter/innenriks",
       "https://www.tv2.no/rss/nyheter/utenriks",
-      "https://www.tv2.no/rss/sport",
-      "https://www.tv2.no/rss/sport/esport",
-      "https://www.tv2.no/rss/sport/fotball",
-      "https://www.tv2.no/rss/sport/h%C3%A5ndball",
-      "https://www.tv2.no/rss/sport/ishockey",
-      "https://www.tv2.no/rss/sport/sjakk",
-      "https://www.tv2.no/rss/sport/sykkel",
       "https://www.tv2.no/rss/underholdning",
+      "https://www.tv2.no/rest/cms-feeds-dw-rest/v2/cms/article/",
       "https://www.tv2.no/rss/underholdning/tv2hjelperdeg",
-      "https://www.tv2.no/rss/underholdning/wenches%20oppskrifter"
+      "https://www.tv2.no/rss/underholdning/wenches%20oppskrifter",
+      "https://www.tv2.no/rss/sport"
     ],
     "tynsetingen.no": [
-      "https://www.tynsetingen.no/category/leserinnlegg/feed/",
       "https://www.tynsetingen.no/feed/",
+      "https://www.tynsetingen.no/category/leserinnlegg/feed/",
       "https://www.tynsetingen.no/folk/leserinnlegg/feed/"
     ],
     "uib.no": [
@@ -1145,7 +645,6 @@
       "https://www.utenfilter.no/feed/"
     ],
     "utrop.no": [
-      "http://www.utrop.no/feed/",
       "https://www.utrop.no/feed/"
     ],
     "vaganavisa.no": [
@@ -1168,41 +667,34 @@
       "https://www.vetinst.no/rss-nyheter"
     ],
     "vg.no": [
+      "https://www.vg.no/rss/feed/?format=rss",
       "https://www.vg.no/rss/feed/?categories=&keywords=&format=atom&limit=10",
       "https://www.vg.no/rss/feed/?categories=&keywords=&format=rss&limit=10",
       "https://www.vg.no/rss/feed/?categories=1068&keywords=&format=atom&limit=10",
       "https://www.vg.no/rss/feed/?categories=1068&keywords=&format=rss&limit=10",
       "https://www.vg.no/rss/feed/?categories=1072&keywords=&format=atom&limit=10",
       "https://www.vg.no/rss/feed/?categories=1072&keywords=&format=rss&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1073&keywords=&format=atom&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1073&keywords=&format=rss&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1096&keywords=&format=atom&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1096&keywords=&format=rss&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1102&keywords=&format=atom&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1102&keywords=&format=rss&limit=10",
-      "https://www.vg.no/rss/feed/?format=rss",
-      "https://www.vg.no/rss/feed/forsiden/?format=atom",
-      "https://www.vg.no/rss/feed/forsiden/?format=rss"
+      "https://www.vg.no/rss/feed/?categories=1073&keywords=&format=atom&limit=10"
     ],
     "vikebladet.no": [
       "https://www.vikebladet.no/rss"
     ],
     "vl.no": [
+      "https://www.vl.no/rss",
       "https://www.vl.no/arc/outboundfeeds/rss/",
-      "https://www.vl.no/arc/outboundfeeds/rss/?outputType=xml",
-      "https://www.vl.no/rss"
+      "https://www.vl.no/arc/outboundfeeds/rss/?outputType=xml"
     ],
     "vol.no": [
       "https://www.vol.no/rss"
     ],
     "weather.metoffice.gov.uk": [
-      "https://weather.metoffice.gov.uk/feed/syndication/datapoint-notifications-rss.xml",
-      "https://weather.metoffice.gov.uk/feed/syndication/news-rss.xml"
+      "https://weather.metoffice.gov.uk/feed/syndication/news-rss.xml",
+      "https://weather.metoffice.gov.uk/feed/syndication/datapoint-notifications-rss.xml"
     ],
     "www.abcnyheter.no": [
+      "https://www.abcnyheter.no/api/article.rss",
       "https://abcnyheter-ws.abcnyheter.no/api/article.rss",
-      "https://abcnyheter-ws.abcnyheter.no/api/article.rss?nr=1",
-      "https://www.abcnyheter.no/api/article.rss"
+      "https://abcnyheter-ws.abcnyheter.no/api/article.rss?nr=1"
     ],
     "www.adressa.no": [
       "https://www.adressa.no/rss"
@@ -1212,10 +704,10 @@
     ],
     "www.aftenposten.no": [
       "https://www.aftenposten.no/rss/",
+      "https://www.aftenposten.no/rss/?kat=oslo",
       "https://www.aftenposten.no/rss/?kat=amagasinet&img=w780c169",
       "https://www.aftenposten.no/rss/?kat=meninger&img=w780c169",
-      "https://www.aftenposten.no/rss/?kat=okonomi&img=w780c169",
-      "https://www.aftenposten.no/rss/?kat=oslo"
+      "https://www.aftenposten.no/rss/?kat=okonomi&img=w780c169"
     ],
     "www.agderposten.no": [
       "https://www.agderposten.no/feed/",
@@ -1226,9 +718,6 @@
     ],
     "www.altibox.no": [
       "https://www.altibox.no/feed/"
-    ],
-    "www.altinget.no": [
-      "https://feeds.acast.com/public/shows/68ab0413982c36846e1eb332"
     ],
     "www.an.no": [
       "https://www.an.no/service/rss"
@@ -1249,7 +738,7 @@
       "https://www.bi.no/rss/nyheter-fra-bi-business-review/"
     ],
     "www.blv.no": [
-      "https://www.blv.no:443/feed/"
+      "https://www.blv.no/feed/"
     ],
     "www.bomlo-nytt.no": [
       "https://www.bomlo-nytt.no/rss"
@@ -1258,31 +747,28 @@
       "https://www.bondebladet.no/?feed=tunrss"
     ],
     "www.bt.no": [
-      "http://www.bt.no/rss",
       "https://www.bt.no/rss",
-      "https://www.bt.no/rss/",
       "https://www.bt.no/rss/?kat=utenriks"
     ],
     "www.budstikka.no": [
       "https://www.budstikka.no/service/rss"
     ],
     "www.bygg.no": [
-      "https://www.bygg.no:443/feeds/bygg.rss"
+      "https://www.bygg.no/feeds/bygg.rss"
     ],
     "www.canariajournalen.no": [
-      "https://www.canariajournalen.no/rss.xml?q=/rss.xml",
+      "https://www.canariajournalen.no/rss.xml?q=%2Frss.xml",
       "https://www.canariajournalen.no/taxonomy/term/2299/rss"
     ],
     "www.dagbladet.no": [
       "https://www.dagbladet.no/?lab_viewport=rss",
-      "https://www.dagbladet.no/emne/utenriks/innenriks?lab_viewport=rss",
-      "https://www.dagbladet.no/magasinet?lab_viewport=rss",
       "https://www.dagbladet.no/rss/forsida/",
       "https://www.dagbladet.no/rss/kultur/",
       "https://www.dagbladet.no/rss/musikk",
       "https://www.dagbladet.no/rss/nyheter/",
-      "https://www.dagbladet.no/rss/sport/",
-      "https://www.dagbladet.no/rss/utenriks"
+      "https://www.dagbladet.no/rss/utenriks",
+      "https://www.dagbladet.no/magasinet?lab_viewport=rss",
+      "https://www.dagbladet.no/emne/utenriks/innenriks?lab_viewport=rss"
     ],
     "www.dagens.no": [
       "https://www.dagens.no/feeds/rss/articles/latest-news/"
@@ -1295,10 +781,10 @@
       "https://www.dagogtid.no/rss-6.2.0.0.3435cd2b38"
     ],
     "www.dagsavisen.no": [
-      "https://www.dagsavisen.no/?lab_viewport=rss",
+      "https://www.dagsavisen.no/rss",
       "https://www.dagsavisen.no/arc/outboundfeeds/rss/",
       "https://www.dagsavisen.no/arc/outboundfeeds/rss/?outputType=xml",
-      "https://www.dagsavisen.no/rss"
+      "https://www.dagsavisen.no/?lab_viewport=rss"
     ],
     "www.dataforeningen.no": [
       "https://www.dataforeningen.no/feed/"
@@ -1307,14 +793,14 @@
       "https://www.datatilsynet.no/Om-Datatilsynet/RSS-feed/?listpage=90&listpage=90"
     ],
     "www.digi.no": [
-      "https://www.digi.no/feeds/general.xml",
-      "https://www.digi.no/rss"
+      "https://www.digi.no/rss",
+      "https://www.digi.no/feeds/general.xml"
     ],
     "www.dn.no": [
       "https://services.dn.no/api/feed/rss/",
       "https://services.dn.no/api/feed/rss/d2",
-      "https://services.dn.no/api/feed/rss/magasinet",
-      "https://services.dn.no/api/feed/rss/smak"
+      "https://services.dn.no/api/feed/rss/smak",
+      "https://services.dn.no/api/feed/rss/magasinet"
     ],
     "www.document.no": [
       "https://www.document.no/feed/"
@@ -1333,12 +819,9 @@
     ],
     "www.energiogklima.no": [
       "https://energiogklima.no/feed",
-      "https://energiogklima.no/feed/",
-      "https://feeds.acast.com/public/shows/681ca3015acb8b715f105779",
       "https://www.energiogklima.no/rss.xml"
     ],
     "www.fhi.no": [
-      "https://feeds.acast.com/public/shows/folkehelsepodden",
       "https://www.fhi.no/rss/nyheter/"
     ],
     "www.fjt.no": [
@@ -1352,15 +835,14 @@
       "https://www.folldalsportalen.no/feed/"
     ],
     "www.forbrukerradet.no": [
-      "https://feeds.acast.com/public/shows/64afb6a13cb2b00011ca180b",
       "https://www.forbrukerradet.no/feed/"
     ],
     "www.forskningsradet.no": [
+      "https://www.forskningsradet.no/en/news/nyheter-rss-feed/",
+      "https://www.forskningsradet.no/nyheter/nyheter-rss-feed/",
       "https://www.forskningsradet.no/arrangementer/arrangementer---rss/",
       "https://www.forskningsradet.no/en/call-for-proposals/rss-feed-utlysninger/",
       "https://www.forskningsradet.no/en/events/arrangementer---rss/",
-      "https://www.forskningsradet.no/en/news/nyheter-rss-feed/",
-      "https://www.forskningsradet.no/nyheter/nyheter-rss-feed/",
       "https://www.forskningsradet.no/utlysninger/rss-feed-utlysninger/"
     ],
     "www.foto.no": [
@@ -1371,11 +853,10 @@
     ],
     "www.frostingen.no": [
       "https://frostingen.no/feed/",
-      "https://www.frostingen.no:443/feed/"
+      "https://www.frostingen.no/feed/"
     ],
     "www.fvn.no": [
-      "https://www.fvn.no/rss",
-      "https://www.fvn.no/rss/"
+      "https://www.fvn.no/rss"
     ],
     "www.gamer.no": [
       "https://www.gamer.no/rss"
@@ -1404,8 +885,6 @@
       "https://www.hi.no/hi/rss/nyheter.rss"
     ],
     "www.ht.no": [
-      "http://feeds.soundcloud.com/users/soundcloud:users:582644793/sounds.rss",
-      "https://feeds.soundcloud.com/users/soundcloud:users:582644793/sounds.rss",
       "https://www.ht.no/rss"
     ],
     "www.ifinnmark.no": [
@@ -1415,8 +894,8 @@
       "https://www.innherred.no/rss"
     ],
     "www.itromso.no": [
-      "https://www.itromso.no/?widgetName=polarisFeeds&widgetId=6352887&getXmlFeed=true",
-      "https://www.itromso.no/rss"
+      "https://www.itromso.no/rss",
+      "https://www.itromso.no/?widgetName=polarisFeeds&widgetId=6352887&getXmlFeed=true"
     ],
     "www.khrono.no": [
       "https://www.khrono.no/?lab_viewport=rss"
@@ -1425,11 +904,10 @@
       "https://www.kirken.no/nb-NO/rss/"
     ],
     "www.klartale.no": [
-      "https://feeds.soundcloud.com/users/soundcloud:users:205624409/sounds.rss",
-      "https://www.klartale.no/?lab_viewport=rss",
+      "https://www.klartale.no/rss",
       "https://www.klartale.no/arc/outboundfeeds/rss/",
       "https://www.klartale.no/arc/outboundfeeds/rss/?outputType=xml",
-      "https://www.klartale.no/rss"
+      "https://www.klartale.no/?lab_viewport=rss"
     ],
     "www.kode24.no": [
       "https://rss.kode24.no/"
@@ -1450,15 +928,10 @@
     "www.laerdal.kommune.no": [
       "https://www.laerdal.kommune.no/rss.php/cat/506451"
     ],
-    "www.landevei.no": [
-      "https://feeds.libsyn.com/65680/rss",
-      "https://landevei.libsyn.com/rss",
-      "https://rss.libsyn.com/shows/65680/destinations/262460.xml"
-    ],
     "www.liberaleren.no": [
+      "https://www.liberaleren.no/feed/",
       "https://www.liberaleren.no/emne/liberal-aften-podcast/feed/",
-      "https://www.liberaleren.no/emne/liberaleren-podcast/feed/",
-      "https://www.liberaleren.no/feed/"
+      "https://www.liberaleren.no/emne/liberaleren-podcast/feed/"
     ],
     "www.lokal-avisa.no": [
       "https://www.lokal-avisa.no/feed/"
@@ -1476,9 +949,9 @@
       "https://www.mn24.no/rss"
     ],
     "www.morgenbladet.no": [
-      "https://www.morgenbladet.no/?lab_viewport=rss",
       "https://www.morgenbladet.no/arc/outboundfeeds/rss/",
-      "https://www.morgenbladet.no/arc/outboundfeeds/rss/?outputType=xml"
+      "https://www.morgenbladet.no/arc/outboundfeeds/rss/?outputType=xml",
+      "https://www.morgenbladet.no/?lab_viewport=rss"
     ],
     "www.nationen.no": [
       "https://www.nationen.no/?feed=tunrss"
@@ -1490,34 +963,14 @@
       "https://www.nordlys.no/service/rss"
     ],
     "www.nrk.no": [
-      "https://www.nrk.no/mr/siste.rss",
       "https://www.nrk.no/mr/toppsaker.rss",
+      "https://www.nrk.no/toppsaker.rss",
+      "https://www.nrk.no/vestland/toppsaker.rss",
+      "https://www.nrk.no/sport/toppsaker.rss",
+      "https://www.nrk.no/mr/siste.rss",
       "https://www.nrk.no/mr/vestlandet.rss",
       "https://www.nrk.no/nyheiter/siste.rss",
-      "https://www.nrk.no/rogaland/siste.rss",
-      "https://www.nrk.no/sognogfjordane/siste.rss",
-      "https://www.nrk.no/sport/alpint_kvinner.rss",
-      "https://www.nrk.no/sport/alpint_menn.rss",
-      "https://www.nrk.no/sport/anbefalinger.rss",
-      "https://www.nrk.no/sport/fotballvm.rss",
-      "https://www.nrk.no/sport/friidrett.rss",
-      "https://www.nrk.no/sport/hopp_kvinner.rss",
-      "https://www.nrk.no/sport/hopp_menn.rss",
-      "https://www.nrk.no/sport/kombinert_kvinner_menn.rss",
-      "https://www.nrk.no/sport/langrenn_kvinner.rss",
-      "https://www.nrk.no/sport/langrenn_menn.rss",
-      "https://www.nrk.no/sport/mestsette.rss",
-      "https://www.nrk.no/sport/nyhetsmeldinger.rss",
-      "https://www.nrk.no/sport/siste.rss",
-      "https://www.nrk.no/sport/sjakk.rss",
-      "https://www.nrk.no/sport/skiskyting_kvinner.rss",
-      "https://www.nrk.no/sport/skiskyting_menn.rss",
-      "https://www.nrk.no/sport/toppsaker.rss",
-      "https://www.nrk.no/sport/videoklipp.rss",
-      "https://www.nrk.no/sport/vinter.rss",
-      "https://www.nrk.no/toppsaker.rss",
-      "https://www.nrk.no/vestland/siste.rss",
-      "https://www.nrk.no/vestland/toppsaker.rss"
+      "https://www.nrk.no/rogaland/siste.rss"
     ],
     "www.nyss.no": [
       "https://www.nyss.no/rss"
@@ -1526,128 +979,17 @@
       "https://www.ostforsk.no/feed/"
     ],
     "www.oyposten.no": [
-      "https://www.oyposten.no/rss",
-      "https://www.oyposten.no/rss/"
+      "https://www.oyposten.no/rss"
     ],
     "www.prio.org": [
-      "https://blogs.prio.org/2017/01/let-not-your-heart-be-troubled/feed/",
-      "https://blogs.prio.org/2017/07/private-loss-and-public-mourning/feed/",
-      "https://blogs.prio.org/2021/03/the-debate-on-structural-racism-is-far-more-polarized-than-it-needs-to-be/feed/",
-      "https://blogs.prio.org/2021/08/what-happened-to-afghanistans-security-forces/feed/",
-      "https://blogs.prio.org/2021/11/1-in-8-children-are-at-risk-of-being-recruited-by-armed-actors/feed/",
-      "https://blogs.prio.org/2022/06/at-the-100-day-mark-russian-offensive-crawls-toward-eventual-defeat/feed/",
-      "https://blogs.prio.org/ArcticPolitics/feed/",
-      "https://blogs.prio.org/MonitoringSouthSudan/feed/",
-      "https://blogs.prio.org/author/andra-mongmao/feed/",
-      "https://blogs.prio.org/author/anna-nylund/feed/",
-      "https://blogs.prio.org/author/balkissa-daoudadiallo/feed/",
-      "https://blogs.prio.org/author/bjarte-malmedal/feed/",
-      "https://blogs.prio.org/author/christian-joppke/feed/",
-      "https://blogs.prio.org/author/dag-w-aksnes/feed/",
-      "https://blogs.prio.org/author/henrik-buljo-anstorp/feed/",
-      "https://blogs.prio.org/author/jachoi/feed/",
-      "https://blogs.prio.org/author/jahan-zeb-ahmed/feed/",
-      "https://blogs.prio.org/author/jorgen/feed/",
-      "https://blogs.prio.org/author/jorjen/feed/",
-      "https://blogs.prio.org/author/kjolv-egeland/feed/",
-      "https://blogs.prio.org/author/kristin-haugevik/feed/",
-      "https://blogs.prio.org/author/margab/feed/",
-      "https://blogs.prio.org/author/michael/feed/",
-      "https://blogs.prio.org/author/mohammed-sacko/feed/",
-      "https://blogs.prio.org/author/nils-h-korsvoll/feed/",
-      "https://blogs.prio.org/author/per-olav-reinton/feed/",
-      "https://blogs.prio.org/author/prince-de-makele-mounguembou/feed/",
-      "https://blogs.prio.org/author/ragnhild/feed/",
-      "https://blogs.prio.org/author/torewig/feed/",
-      "https://blogs.prio.org/author/vamsok/feed/",
-      "https://blogs.prio.org/category/business-and-peace/feed/",
-      "https://blogs.prio.org/category/civilians-in-conflict/feed/",
-      "https://blogs.prio.org/category/energy-transitions-and-conflict/feed/",
-      "https://blogs.prio.org/category/environment/feed/",
-      "https://blogs.prio.org/category/fieldwork/feed/",
-      "https://blogs.prio.org/category/gender/feed/",
-      "https://blogs.prio.org/category/humanitarianism/feed/",
-      "https://blogs.prio.org/category/media/feed/",
-      "https://blogs.prio.org/category/non-state-conflict-actors/feed/",
-      "https://blogs.prio.org/category/peace-research/feed/",
-      "https://blogs.prio.org/category/peacebuilding/feed/",
-      "https://blogs.prio.org/category/prio-annual-peace-address/feed/",
-      "https://blogs.prio.org/category/religion/feed/",
-      "https://blogs.prio.org/category/research-politics/feed/",
-      "https://blogs.prio.org/category/research-school-on-peace-conflict/feed/",
-      "https://blogs.prio.org/category/security/feed/",
-      "https://blogs.prio.org/category/uncategorized/feed/",
-      "https://blogs.prio.org/category/urbanization-and-environment/feed/",
-      "https://blogs.prio.org/category/violent-organizations/feed/",
-      "https://blogs.prio.org/feed/",
-      "https://blogs.prio.org/tag/a3/feed/",
-      "https://blogs.prio.org/tag/academia/feed/",
-      "https://blogs.prio.org/tag/afghanistan-week-2015/feed/",
-      "https://blogs.prio.org/tag/arms-race/feed/",
-      "https://blogs.prio.org/tag/artificial-intelligence/feed/",
-      "https://blogs.prio.org/tag/asylum-policies/feed/",
-      "https://blogs.prio.org/tag/authoritarianism/feed/",
-      "https://blogs.prio.org/tag/bangladesh/feed/",
-      "https://blogs.prio.org/tag/biafra/feed/",
-      "https://blogs.prio.org/tag/blm/feed/",
-      "https://blogs.prio.org/tag/carbon-emissions/feed/",
-      "https://blogs.prio.org/tag/caucasus/feed/",
-      "https://blogs.prio.org/tag/children-in-conflict/feed/",
-      "https://blogs.prio.org/tag/china/feed/",
-      "https://blogs.prio.org/tag/colombo/feed/",
-      "https://blogs.prio.org/tag/culture/feed/",
-      "https://blogs.prio.org/tag/democracy/feed/",
-      "https://blogs.prio.org/tag/diplomacy/feed/",
-      "https://blogs.prio.org/tag/disinformation/feed/",
-      "https://blogs.prio.org/tag/eid/feed/",
-      "https://blogs.prio.org/tag/ein-hijleh/feed/",
-      "https://blogs.prio.org/tag/environment/feed/",
-      "https://blogs.prio.org/tag/eritrea/feed/",
-      "https://blogs.prio.org/tag/floyd/feed/",
-      "https://blogs.prio.org/tag/gaza/feed/",
-      "https://blogs.prio.org/tag/hong-kong/feed/",
-      "https://blogs.prio.org/tag/humanitarian-aid/feed/",
-      "https://blogs.prio.org/tag/humanitarian-relief/feed/",
-      "https://blogs.prio.org/tag/humanitarianism/feed/",
-      "https://blogs.prio.org/tag/hybrid-warfare/feed/",
-      "https://blogs.prio.org/tag/israel-palestine-crisis/feed/",
-      "https://blogs.prio.org/tag/israeli-palestinian-conflict/feed/",
-      "https://blogs.prio.org/tag/jerusalem/feed/",
-      "https://blogs.prio.org/tag/jordan/feed/",
-      "https://blogs.prio.org/tag/kom-jong-un/feed/",
-      "https://blogs.prio.org/tag/mali/feed/",
-      "https://blogs.prio.org/tag/memory/feed/",
-      "https://blogs.prio.org/tag/militarization/feed/",
-      "https://blogs.prio.org/tag/military-coup/feed/",
-      "https://blogs.prio.org/tag/militias/feed/",
-      "https://blogs.prio.org/tag/myanmar/feed/",
-      "https://blogs.prio.org/tag/nobel-peace-prize/feed/",
-      "https://blogs.prio.org/tag/norwayunsc/feed/",
-      "https://blogs.prio.org/tag/nuclear/feed/",
-      "https://blogs.prio.org/tag/organized-crime/feed/",
-      "https://blogs.prio.org/tag/peace-research/feed/",
-      "https://blogs.prio.org/tag/peace/feed/",
-      "https://blogs.prio.org/tag/pets/feed/",
-      "https://blogs.prio.org/tag/phd/feed/",
-      "https://blogs.prio.org/tag/philosophy/feed/",
-      "https://blogs.prio.org/tag/plo/feed/",
-      "https://blogs.prio.org/tag/political-science/feed/",
-      "https://blogs.prio.org/tag/positivism/feed/",
-      "https://blogs.prio.org/tag/putin/feed/",
-      "https://blogs.prio.org/tag/refugee-crisis/feed/",
-      "https://blogs.prio.org/tag/research-ethics/feed/",
-      "https://blogs.prio.org/tag/save-the-children/feed/",
-      "https://blogs.prio.org/tag/sustainable-development/feed/",
       "https://blogs.prio.org/tag/technology/feed/",
-      "https://blogs.prio.org/tag/terrorism/feed/",
-      "https://blogs.prio.org/tag/turkish-elections/feed/",
-      "https://blogs.prio.org/tag/uffo/feed/",
-      "https://blogs.prio.org/tag/ukraine-war/feed/",
-      "https://blogs.prio.org/tag/ukraine/feed/",
-      "https://blogs.prio.org/tag/united-nations/feed/",
-      "https://blogs.prio.org/tag/us-elections/feed/",
+      "https://blogs.prio.org/category/business-and-peace/feed/",
       "https://blogs.prio.org/tag/world-war-ii/feed/",
-      "https://blogs.prio.org/tag/zelenskyy/feed/"
+      "https://blogs.prio.org/feed/",
+      "https://blogs.prio.org/ArcticPolitics/feed/",
+      "https://blogs.prio.org/author/jachoi/feed/",
+      "https://blogs.prio.org/author/jorgen/feed/",
+      "https://blogs.prio.org/author/jorjen/feed/"
     ],
     "www.puls.no": [
       "https://www.puls.no/rssfeed.xml"
@@ -1656,8 +998,8 @@
       "https://www.randaberg24.no/rss"
     ],
     "www.rbnett.no": [
-      "https://www.rbnett.no/?widgetName=polarisFeeds&widgetId=6485383&getXmlFeed=true",
-      "https://www.rbnett.no/rss"
+      "https://www.rbnett.no/rss",
+      "https://www.rbnett.no/?widgetName=polarisFeeds&widgetId=6485383&getXmlFeed=true"
     ],
     "www.regjeringen.no": [
       "https://www.regjeringen.no/en/rss/Rss/2581966/",
@@ -1688,17 +1030,9 @@
       "https://www.ssb.no/rss/?lang=en",
       "https://www.ssb.no/rss/arbeid-og-lonn",
       "https://www.ssb.no/rss/arbeid-og-lonn+kpi",
-      "https://www.ssb.no/rss/arbeid-og-lonn+kpi?lang=en",
-      "https://www.ssb.no/rss/arbeid-og-lonn?lang=en",
       "https://www.ssb.no/rss/statbank",
-      "https://www.ssb.no/rss/statbank/ppi+kpi?lang=en",
       "https://www.ssb.no/rss/statbank/ppi?lang=en",
-      "https://www.ssb.no/rss/statbank?lang=en",
-      "https://www.ssb.no/rss/statkal",
-      "https://www.ssb.no/rss/statkal?lang=en",
-      "https://www.ssb.no:443/rss",
-      "https://www.ssb.no:443/rss/",
-      "https://www.ssb.no:443/rss/statkal"
+      "https://www.ssb.no/rss/statbank?lang=en"
     ],
     "www.statsforvalteren.no": [
       "https://www.statsforvalteren.no/nb/portal/Nyheter/rss"
@@ -1707,341 +1041,17 @@
       "https://www.stord24.no/rss"
     ],
     "www.stortinget.no": [
-      "https://stortinget.no/nn/Stottemeny/RSS/Innstillinger-til-Stortinget/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Finansministeren/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utviklingsministeren/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/kultur--og-likestillingsministeren/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Landbruk/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforvaltning/",
-      "https://stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/nn/Stottemeny/RSS/horingslister/helse--og-omsorgskomiteen/",
-      "https://stortinget.no/nn/Stottemeny/RSS/horingslister/naringskomiteen/",
       "https://stortinget.no/no/Stottemeny/RSS/Aktuelt-saker/",
       "https://stortinget.no/no/Stottemeny/RSS/Horingsliste/",
-      "https://stortinget.no/no/Stottemeny/RSS/Innstillinger-til-Stortinget/",
       "https://stortinget.no/no/Stottemeny/RSS/Lovbeslutninger/",
-      "https://stortinget.no/no/Stottemeny/RSS/Referater-fra-Europautvalget/",
-      "https://stortinget.no/no/Stottemeny/RSS/Referater-fra-Stortinget/",
-      "https://stortinget.no/no/Stottemeny/RSS/Representantforslag/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Arbeids-og-inkluderingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Forsvarsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Interpellasjoner-alle-i-innevarende-sesjon/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Kommunal--og-distriktsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Kommunal--og-regionalministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Landbruk--og-matministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Miljo--og-utviklingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Narings--og-handelsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Olje--og-energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Samferdselsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Utenriksministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/forsknings--og-hoyere-utdanningsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/justis-og-beredskapsministeren-besvarte-interpellasjoner/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/kunnskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Arbeids-og-inkluderingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Finansministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Fiskeri--og-havministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Fiskeri--og-sjomatministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Justis--og-beredskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kommunal--og-distriktsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kunnskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Landbruks-og-matministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Naringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Statsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utviklingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/distrikts--og-digitaliseringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/kultur--og-likestillingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Finansministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Fiskeri--og-havministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Forsvarsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kommunal--og-distriktsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kommunal--og-regionalministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kunnskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Landbruks--og-matministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Miljo--og-utviklingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Narings--og-handelsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Olje--og-energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Samferdselsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Sporretimesporsmal-alle-i-innevarende-sesjon/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Statsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utenriksministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utviklingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/arbeids-og-inkluderingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/justis--og-beredskapsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/kultur--og-likestillingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Arbeidsliv/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Energi/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Familie/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Finans/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Fiskerier/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Forskning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Forsvar/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Helse/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Kultur/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Landbruk/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Lokalforvaltning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Miljo/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Naringsliv/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Rettsvesen/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforfatning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforvaltning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Trossamfunn/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Utdanning/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Utenriks/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/innvandring/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/likestilling/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/menneskerettigheter/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/polaromrader/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samer/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samferdsel/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samfunnssikkerhet/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/trygder/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Interpellasjoner-200-siste-dager-i-innevarende-sesjon/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/kunnskapministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Arbeids--og-inkluderingsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Arbeids--og-sosialministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Distrikts--og-digitaliseringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Finansministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Fiskeri--og-havministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Fiskeri--og-sjomatministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Kommunal--og-moderniseringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Landbruk--og-matministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Naringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar-100-siste-dager-i-innevarende-sesjon/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/justis--og-beredskapsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kultur--og-likestillingsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kunnskaps--og-integreringsministeren/",
-      "https://stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kunnskapsministeren/",
       "https://stortinget.no/no/Stottemeny/RSS/Stortingsvedtak/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/arbeids--og-sosialkomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/energi--og-miljokomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/familie--og-kulturkomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/finanskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/helse--og-omsorgskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/justiskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/kommunal--og-forvaltningskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/kontroll--og-konstitusjonskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/naringskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/stortingets-presidentskap/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/transport--og-kommunikasjonskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/utdannings--og-forskningskomiteen/",
-      "https://stortinget.no/no/Stottemeny/RSS/horingslister/utenriks--og-forsvarskomiteen/",
-      "https://www.stortinget.no/Stottemeny/RSS/Innstillinger-til-Stortinget/",
-      "https://www.stortinget.no/Stottemeny/RSS/Referater-fra-Stortinget/",
-      "https://www.stortinget.no/Stottemeny/RSS/Rss-lister-for-hovedtema/Finans/",
       "https://www.stortinget.no/nn/Stottemeny/RSS/Aktuelt-saker/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Innstillinger-til-Stortinget/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Lovbeslutninger/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Referater-fra-Stortinget/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Representantforslag/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Finansministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Interpellasjoner-alle-i-innevarende-sesjon/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Narings--og-handelsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Olje--og-energiministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Samferdselsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/justis-og-beredskapsministeren-besvarte-interpellasjoner/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/kunnskapsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Finansministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Landbruks-og-matministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Naringsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Statsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Finansministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Fiskeri--og-havministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kunnskapsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Landbruks--og-matministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Statsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utviklingsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/arbeids-og-inkluderingsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/justis--og-beredskapsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/kultur--og-likestillingsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Arbeidsliv/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Familie/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Finans/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Forsvar/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Kultur/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Landbruk/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Rettsvesen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforvaltning/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Trossamfunn/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/Utdanning/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/innvandring/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/menneskerettigheter/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/samer/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/samfunnssikkerhet/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-hovedtema/trygder/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Olje--og-energiministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Arbeids--og-inkluderingsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Finansministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Naringsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar-100-siste-dager-i-innevarende-sesjon/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Statsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/justis--og-beredskapsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kunnskapsministeren/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/Stortingsvedtak/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/arbeids--og-sosialkomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/finanskomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/helse--og-omsorgskomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/kontroll--og-konstitusjonskomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/naringskomiteen/",
-      "https://www.stortinget.no/nn/Stottemeny/RSS/horingslister/utdannings--og-forskningskomiteen/",
       "https://www.stortinget.no/no/Stottemeny/RSS/Aktuelt-saker/",
       "https://www.stortinget.no/no/Stottemeny/RSS/Horingsliste/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Innstillinger-til-Stortinget/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Lovbeslutninger/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Referater-fra-Europautvalget/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Referater-fra-Stortinget/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Representantforslag/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Finansministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Interpellasjoner-alle-i-innevarende-sesjon/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Miljo--og-utviklingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Samferdselsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/Utenriksministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Interpellasjoner/kunnskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Arbeids-og-inkluderingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Finansministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Fiskeri--og-havministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Justis--og-beredskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Kunnskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Landbruks-og-matministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Naringsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Statsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/Utviklingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Skriftlige-sporsmal/kultur--og-likestillingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Finansministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Fiskeri--og-havministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Forsvarsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Kunnskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Landbruks--og-matministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Miljo--og-utviklingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Narings--og-handelsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Sporretimesporsmal-alle-i-innevarende-sesjon/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Statsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/Utviklingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/arbeids-og-inkluderingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/forsknings--og-hoyere-utdanningsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/justis--og-beredskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-besvarte-sporsmal/Sporretimesporsmal/kultur--og-likestillingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Arbeidsliv/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Energi/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Familie/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Finans/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Fiskerier/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Forskning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Forsvar/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Helse/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Kultur/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Landbruk/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Lokalforvaltning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Miljo/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Naringsliv/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Rettsvesen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforfatning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Statsforvaltning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Trossamfunn/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Utdanning/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/Utenriks/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/innvandring/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/likestilling/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/menneskerettigheter/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/polaromrader/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samer/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samferdsel/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/samfunnssikkerhet/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-hovedtema/trygder/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Forsvarsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Interpellasjoner-200-siste-dager-i-innevarende-sesjon/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Interpellasjoner/kunnskapministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Arbeids--og-inkluderingsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Finansministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Forsvarsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Helse--og-omsorgsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Klima--og-miljoministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Kommunal--og-distriktsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Landbruk--og-matministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Olje--og-energiministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Samferdselsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Skriftlige-sporsmal-og-svar-100-siste-dager-i-innevarende-sesjon/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Statsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/Utenriksministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/barne--og-familieministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/justis--og-beredskapsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kultur--og-likestillingsministeren-skriftlige-sporsmal-som-venter-besvarelse/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Rss-lister-for-sporsmal-som-venter-besvarelse1/Skriftlige-sporsmal/kunnskapsministeren/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/Stortingsvedtak/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/arbeids--og-sosialkomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/energi--og-miljokomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/familie--og-kulturkomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/finanskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/helse--og-omsorgskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/justiskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/kommunal--og-forvaltningskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/kontroll--og-konstitusjonskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/naringskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/transport--og-kommunikasjonskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/utdannings--og-forskningskomiteen/",
-      "https://www.stortinget.no/no/Stottemeny/RSS/horingslister/utenriks--og-forsvarskomiteen/"
+      "https://stortinget.no/nn/Stottemeny/RSS/Innstillinger-til-Stortinget/"
     ],
     "www.strilen.no": [
-      "http://www.strilen.no/rss/",
-      "https://www.strilen.no/rss",
-      "https://www.strilen.no/rss/"
+      "https://www.strilen.no/rss"
     ],
     "www.studvest.no": [
       "https://www.studvest.no/feed/"
@@ -2066,43 +1076,30 @@
       "https://thebarentsobserver.com/en/rss",
       "https://thebarentsobserver.com/ru/taxonomy/term/44/feed"
     ],
-    "www.thelocal.no": [
-      "https://feeds.thelocal.com",
-      "https://feeds.thelocal.com/rss/builder/no"
-    ],
     "www.tk.no": [
       "https://www.tk.no/service/rss"
     ],
     "www.tu.no": [
-      "https://www.tu.no/feeds/general.xml",
-      "https://www.tu.no/rss"
+      "https://www.tu.no/rss",
+      "https://www.tu.no/feeds/general.xml"
     ],
     "www.tungt.no": [
       "https://www.tungt.no/xml/rss2/articles",
       "https://www.tungt.no/xml/rss2/jobs"
     ],
     "www.tv2.no": [
-      "https://api.tv2.no/articles/sport",
-      "https://www.tv2.no/rest/cms-feeds-dw-rest/v2/cms/article/",
       "https://www.tv2.no/rss/nyheter",
       "https://www.tv2.no/rss/nyheter/innenriks",
       "https://www.tv2.no/rss/nyheter/utenriks",
-      "https://www.tv2.no/rss/sport",
-      "https://www.tv2.no/rss/sport/esport",
-      "https://www.tv2.no/rss/sport/fotball",
-      "https://www.tv2.no/rss/sport/h%C3%A5ndball",
-      "https://www.tv2.no/rss/sport/ishockey",
-      "https://www.tv2.no/rss/sport/sjakk",
-      "https://www.tv2.no/rss/sport/sykkel",
       "https://www.tv2.no/rss/underholdning",
+      "https://www.tv2.no/rest/cms-feeds-dw-rest/v2/cms/article/",
       "https://www.tv2.no/rss/underholdning/tv2hjelperdeg",
-      "https://www.tv2.no/rss/underholdning/wenches%20oppskrifter"
+      "https://www.tv2.no/rss/underholdning/wenches%20oppskrifter",
+      "https://www.tv2.no/rss/sport"
     ],
     "www.tynsetingen.no": [
-      "https://www.alvdalmiv.no/feed/",
-      "https://www.alvdalmiv.no/folk/leserinnlegg/feed/",
-      "https://www.tynsetingen.no/category/leserinnlegg/feed/",
       "https://www.tynsetingen.no/feed/",
+      "https://www.tynsetingen.no/category/leserinnlegg/feed/",
       "https://www.tynsetingen.no/folk/leserinnlegg/feed/"
     ],
     "www.uib.no": [
@@ -2116,7 +1113,6 @@
       "https://www.utenfilter.no/feed/"
     ],
     "www.utrop.no": [
-      "http://www.utrop.no/feed/",
       "https://www.utrop.no/feed/"
     ],
     "www.vaganavisa.no": [
@@ -2136,38 +1132,31 @@
       "https://www.vetinst.no/rss-nyheter"
     ],
     "www.vg.no": [
+      "https://www.vg.no/rss/feed/?format=rss",
       "https://www.vg.no/rss/feed/?categories=&keywords=&format=atom&limit=10",
       "https://www.vg.no/rss/feed/?categories=&keywords=&format=rss&limit=10",
       "https://www.vg.no/rss/feed/?categories=1068&keywords=&format=atom&limit=10",
       "https://www.vg.no/rss/feed/?categories=1068&keywords=&format=rss&limit=10",
       "https://www.vg.no/rss/feed/?categories=1072&keywords=&format=atom&limit=10",
       "https://www.vg.no/rss/feed/?categories=1072&keywords=&format=rss&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1073&keywords=&format=atom&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1073&keywords=&format=rss&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1096&keywords=&format=atom&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1096&keywords=&format=rss&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1102&keywords=&format=atom&limit=10",
-      "https://www.vg.no/rss/feed/?categories=1102&keywords=&format=rss&limit=10",
-      "https://www.vg.no/rss/feed/?format=rss",
-      "https://www.vg.no/rss/feed/forsiden/?format=atom",
-      "https://www.vg.no/rss/feed/forsiden/?format=rss"
+      "https://www.vg.no/rss/feed/?categories=1073&keywords=&format=atom&limit=10"
     ],
     "www.vikebladet.no": [
       "https://www.vikebladet.no/rss"
     ],
     "www.vl.no": [
-      "http://rss.vl.no/vl-forsiden",
+      "https://www.vl.no/rss",
       "https://www.vl.no/arc/outboundfeeds/rss/",
       "https://www.vl.no/arc/outboundfeeds/rss/?outputType=xml",
-      "https://www.vl.no/rss"
+      "http://rss.vl.no/vl-forsiden"
     ],
     "www.vol.no": [
       "https://www.vol.no/rss"
     ],
     "xn--bodposten-n8a.no": [
+      "https://xn--bodposten-n8a.no/feed/",
       "https://feeds.feedburner.com/bodoposten",
-      "https://feeds.feedburner.com/ranapostenno",
-      "https://xn--bodposten-n8a.no/feed/"
+      "https://feeds.feedburner.com/ranapostenno"
     ]
   }
 }

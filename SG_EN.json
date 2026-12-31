@@ -1,143 +1,48 @@
 {
   "country_code": "SG",
   "language_code": "EN",
-  "total_domains": 85,
-  "total_feeds": 420,
+  "total_domains": 83,
+  "total_feeds": 194,
   "feeds": {
     "8days.sg": [
       "https://www.8days.sg/api/v1/rss-outbound-feed?_format=xml"
     ],
     "arstechnica.com": [
-      "http://feeds.arstechnica.com/arstechnica/apple",
-      "http://feeds.arstechnica.com/arstechnica/apple.com",
-      "http://feeds.arstechnica.com/arstechnica/apple/",
-      "http://feeds.arstechnica.com/arstechnica/business",
-      "http://feeds.arstechnica.com/arstechnica/cardboard",
-      "http://feeds.arstechnica.com/arstechnica/cars",
-      "http://feeds.arstechnica.com/arstechnica/everything",
-      "http://feeds.arstechnica.com/arstechnica/features",
-      "http://feeds.arstechnica.com/arstechnica/gadgets",
-      "http://feeds.arstechnica.com/arstechnica/gaming",
-      "http://feeds.arstechnica.com/arstechnica/gaming/",
-      "http://feeds.arstechnica.com/arstechnica/index",
-      "http://feeds.arstechnica.com/arstechnica/index.com",
-      "http://feeds.arstechnica.com/arstechnica/index/",
-      "http://feeds.arstechnica.com/arstechnica/microsoft",
-      "http://feeds.arstechnica.com/arstechnica/multiverse",
-      "http://feeds.arstechnica.com/arstechnica/open-source",
-      "http://feeds.arstechnica.com/arstechnica/science",
-      "http://feeds.arstechnica.com/arstechnica/security",
-      "http://feeds.arstechnica.com/arstechnica/software",
-      "http://feeds.arstechnica.com/arstechnica/staff-blogs",
-      "http://feeds.arstechnica.com/arstechnica/tech-policy",
-      "http://feeds.arstechnica.com/arstechnica/technology-lab",
-      "http://feeds.arstechnica.com/arstechnica/telecom",
-      "http://feeds.arstechnica.com/arstechnica/web",
-      "https://arstechnica.com/author/jon-brodkin/feed/",
-      "https://arstechnica.com/author/kevinpurdy/feed/",
-      "https://arstechnica.com/author/ronamadeo/feed/",
-      "https://arstechnica.com/author/scharonharding/feed/",
-      "https://arstechnica.com/civis/forums/-/index.rss",
+      "https://arstechnica.com/tag/technology/feed/",
       "https://arstechnica.com/feed/",
       "https://arstechnica.com/gaming/feed/",
-      "https://arstechnica.com/information-technology/feed/",
       "https://arstechnica.com/science/feed/",
       "https://arstechnica.com/security/feed/",
       "https://arstechnica.com/tag/duckduckgo/feed/",
-      "https://arstechnica.com/tag/technology/feed/",
-      "https://feeds.arstechnica.com/arstechnica/apple",
-      "https://feeds.arstechnica.com/arstechnica/cardboard",
-      "https://feeds.arstechnica.com/arstechnica/cars",
-      "https://feeds.arstechnica.com/arstechnica/features",
-      "https://feeds.arstechnica.com/arstechnica/gadgets",
-      "https://feeds.arstechnica.com/arstechnica/gaming",
-      "https://feeds.arstechnica.com/arstechnica/index",
-      "https://feeds.arstechnica.com/arstechnica/index.com",
-      "https://feeds.arstechnica.com/arstechnica/science",
-      "https://feeds.arstechnica.com/arstechnica/staff-blogs",
-      "https://feeds.arstechnica.com/arstechnica/tech-policy",
-      "https://feeds.arstechnica.com/arstechnica/technology-lab"
+      "https://arstechnica.com/author/jon-brodkin/feed/",
+      "https://arstechnica.com/author/kevinpurdy/feed/"
     ],
     "asianscientist.com": [
-      "https://www.asianscientist.com/feed/",
-      "https://www.asianscientist.com/home-2-2/feed/"
+      "https://www.asianscientist.com/home-2-2/feed/",
+      "https://www.asianscientist.com/feed/"
     ],
     "augustman.com": [
       "https://www.augustman.com/sg/feed/"
     ],
     "blog.marketsandmarkets.com": [
-      "https://blog.marketsandmarkets.com/category/uncategorized/feed/",
-      "https://blog.marketsandmarkets.com/feed/",
-      "https://blog.marketsandmarkets.com/tag/aerospace-and-defence/feed/",
-      "https://blog.marketsandmarkets.com/tag/aiops/feed/",
-      "https://blog.marketsandmarkets.com/tag/artificial-intelligence/feed/",
-      "https://blog.marketsandmarkets.com/tag/automotive-and-transportation/feed/",
       "https://blog.marketsandmarkets.com/tag/business-intelligence-market/feed/",
       "https://blog.marketsandmarkets.com/tag/business-intelligence/feed/",
-      "https://blog.marketsandmarkets.com/tag/cloud-cognitive-software/feed/",
-      "https://blog.marketsandmarkets.com/tag/cloud-platform/feed/",
-      "https://blog.marketsandmarkets.com/tag/competitive-intelligence/feed/",
-      "https://blog.marketsandmarkets.com/tag/consumer-healthcare-products/feed/",
-      "https://blog.marketsandmarkets.com/tag/digital-transformations/feed/",
-      "https://blog.marketsandmarkets.com/tag/information-and-communications-technology/feed/",
-      "https://blog.marketsandmarkets.com/tag/market-intelligence/feed/",
-      "https://blog.marketsandmarkets.com/tag/market-shrinking/feed/",
-      "https://blog.marketsandmarkets.com/tag/pfizer-mylan-merger/feed/",
-      "https://blog.marketsandmarkets.com/tag/pharmaceuticals/feed/",
-      "https://blog.marketsandmarkets.com/tag/shore-power-market/feed/",
-      "https://blog.marketsandmarkets.com/tag/shore-power-service/feed/",
-      "https://blog.marketsandmarkets.com/tag/shore-power/feed/",
       "https://blog.marketsandmarkets.com/tag/technology-and-platform-innovations/feed/",
+      "https://blog.marketsandmarkets.com/feed/",
+      "https://blog.marketsandmarkets.com/tag/aiops/feed/",
+      "https://blog.marketsandmarkets.com/tag/cloud-platform/feed/",
+      "https://blog.marketsandmarkets.com/tag/shore-power/feed/",
       "https://blog.marketsandmarkets.com/tag/vr/feed/"
     ],
     "businesstimes.com.sg": [
-      "https://www.businesstimes.com.sg/rss/asean-business",
-      "https://www.businesstimes.com.sg/rss/banking-finance",
-      "https://www.businesstimes.com.sg/rss/capital-markets-currencies",
-      "https://www.businesstimes.com.sg/rss/columns",
-      "https://www.businesstimes.com.sg/rss/companies-markets",
-      "https://www.businesstimes.com.sg/rss/consumer",
-      "https://www.businesstimes.com.sg/rss/consumer-healthcare",
-      "https://www.businesstimes.com.sg/rss/dining-out",
-      "https://www.businesstimes.com.sg/rss/economy-policy",
-      "https://www.businesstimes.com.sg/rss/energy-commodities",
-      "https://www.businesstimes.com.sg/rss/esg",
-      "https://www.businesstimes.com.sg/rss/features",
-      "https://www.businesstimes.com.sg/rss/garage",
-      "https://www.businesstimes.com.sg/rss/global-enterprise",
-      "https://www.businesstimes.com.sg/rss/government-economy",
-      "https://www.businesstimes.com.sg/rss/international",
-      "https://www.businesstimes.com.sg/rss/life-culture",
-      "https://www.businesstimes.com.sg/rss/lifestyle",
-      "https://www.businesstimes.com.sg/rss/lifestyle-weekly",
-      "https://www.businesstimes.com.sg/rss/lifestyle/arts",
-      "https://www.businesstimes.com.sg/rss/lifestyle/design",
-      "https://www.businesstimes.com.sg/rss/lifestyle/feature",
-      "https://www.businesstimes.com.sg/rss/lifestyle/food-drink",
-      "https://www.businesstimes.com.sg/rss/lifestyle/jaimeeats",
-      "https://www.businesstimes.com.sg/rss/lifestyle/style",
-      "https://www.businesstimes.com.sg/rss/lifestyle/travel",
-      "https://www.businesstimes.com.sg/rss/opinion",
-      "https://www.businesstimes.com.sg/rss/opinion-features",
-      "https://www.businesstimes.com.sg/rss/property",
-      "https://www.businesstimes.com.sg/rss/real-estate",
-      "https://www.businesstimes.com.sg/rss/reits-property",
-      "https://www.businesstimes.com.sg/rss/sgsme",
-      "https://www.businesstimes.com.sg/rss/singapore",
-      "https://www.businesstimes.com.sg/rss/sme",
-      "https://www.businesstimes.com.sg/rss/startups",
-      "https://www.businesstimes.com.sg/rss/startups-tech",
-      "https://www.businesstimes.com.sg/rss/stocks",
-      "https://www.businesstimes.com.sg/rss/technology",
-      "https://www.businesstimes.com.sg/rss/telcos-media-tech",
-      "https://www.businesstimes.com.sg/rss/the-raffles-conversation",
       "https://www.businesstimes.com.sg/rss/top-stories",
-      "https://www.businesstimes.com.sg/rss/transport",
-      "https://www.businesstimes.com.sg/rss/transport-logistics",
-      "https://www.businesstimes.com.sg/rss/wealth",
-      "https://www.businesstimes.com.sg/rss/wealth-investing",
-      "https://www.businesstimes.com.sg/rss/weekend",
-      "https://www.businesstimes.com.sg/rss/working-life"
+      "https://www.businesstimes.com.sg/rss/technology",
+      "https://www.businesstimes.com.sg/rss/columns",
+      "https://www.businesstimes.com.sg/rss/esg",
+      "https://www.businesstimes.com.sg/rss/garage",
+      "https://www.businesstimes.com.sg/rss/opinion",
+      "https://www.businesstimes.com.sg/rss/sgsme",
+      "https://www.businesstimes.com.sg/rss/sme"
     ],
     "campus.sg": [
       "https://www.campus.sg/feed/"
@@ -147,10 +52,10 @@
     ],
     "channelnewsasia.com": [
       "https://www.channelnewsasia.com/api/v1/rss-outbound-feed",
-      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
-      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416",
       "https://www.channelnewsasia.com/rssfeeds/8395986",
-      "https://www.channelnewsasia.com/rssfeeds/8396082"
+      "https://www.channelnewsasia.com/rssfeeds/8396082",
+      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416"
     ],
     "console.kr-asia.com": [
       "https://console.kr-asia.com/feed"
@@ -168,57 +73,29 @@
       "https://www.epicureasia.com/feed/"
     ],
     "feeds.arstechnica.com": [
-      "http://feeds.arstechnica.com/arstechnica/apple",
-      "http://feeds.arstechnica.com/arstechnica/apple/",
-      "http://feeds.arstechnica.com/arstechnica/business",
-      "http://feeds.arstechnica.com/arstechnica/cardboard",
-      "http://feeds.arstechnica.com/arstechnica/cars",
-      "http://feeds.arstechnica.com/arstechnica/everything",
-      "http://feeds.arstechnica.com/arstechnica/features",
-      "http://feeds.arstechnica.com/arstechnica/gadgets",
-      "http://feeds.arstechnica.com/arstechnica/gaming",
-      "http://feeds.arstechnica.com/arstechnica/gaming/",
-      "http://feeds.arstechnica.com/arstechnica/index",
-      "http://feeds.arstechnica.com/arstechnica/index/",
-      "http://feeds.arstechnica.com/arstechnica/microsoft",
-      "http://feeds.arstechnica.com/arstechnica/multiverse",
-      "http://feeds.arstechnica.com/arstechnica/open-source",
-      "http://feeds.arstechnica.com/arstechnica/science",
-      "http://feeds.arstechnica.com/arstechnica/security",
-      "http://feeds.arstechnica.com/arstechnica/software",
-      "http://feeds.arstechnica.com/arstechnica/staff-blogs",
-      "http://feeds.arstechnica.com/arstechnica/tech-policy",
-      "http://feeds.arstechnica.com/arstechnica/technology-lab",
-      "http://feeds.arstechnica.com/arstechnica/telecom",
-      "http://feeds.arstechnica.com/arstechnica/web",
+      "https://feeds.arstechnica.com/arstechnica/index",
+      "https://feeds.arstechnica.com/arstechnica/tech-policy",
+      "https://feeds.arstechnica.com/arstechnica/technology-lab",
       "https://feeds.arstechnica.com/arstechnica/apple",
+      "http://feeds.arstechnica.com/arstechnica/business",
       "https://feeds.arstechnica.com/arstechnica/cardboard",
       "https://feeds.arstechnica.com/arstechnica/cars",
-      "https://feeds.arstechnica.com/arstechnica/features",
-      "https://feeds.arstechnica.com/arstechnica/gadgets",
-      "https://feeds.arstechnica.com/arstechnica/gaming",
-      "https://feeds.arstechnica.com/arstechnica/index",
-      "https://feeds.arstechnica.com/arstechnica/science",
-      "https://feeds.arstechnica.com/arstechnica/staff-blogs",
-      "https://feeds.arstechnica.com/arstechnica/tech-policy",
-      "https://feeds.arstechnica.com/arstechnica/technology-lab"
+      "https://feeds.arstechnica.com/arstechnica/features"
     ],
     "femalemag.com.sg": [
-      "https://www.femalemag.com.sg/feed/",
-      "https://www.fzine.com/_plat/api/rss.xml"
+      "https://www.femalemag.com.sg/feed/"
     ],
     "finews.asia": [
       "https://www.finews.asia/?format=feed&type=atom",
       "https://www.finews.asia/?format=feed&type=rss"
     ],
     "fintechnews.sg": [
-      "https://fintechnews.sg/61697/crypto/binance-pay-picks-triplea-as-its-global-cryptocurrency-payment-gateway/feed/",
-      "https://fintechnews.sg/e-commerce-fraud-blog/feed/",
       "https://fintechnews.sg/feed/",
-      "https://fintechnews.sg/web-stories/feed/"
+      "https://fintechnews.sg/web-stories/feed/",
+      "https://fintechnews.sg/e-commerce-fraud-blog/feed/",
+      "https://fintechnews.sg/61697/crypto/binance-pay-picks-triplea-as-its-global-cryptocurrency-payment-gateway/feed/"
     ],
     "focustaiwan.tw": [
-      "http://feeds.feedburner.com/rsscna/engnews",
       "https://feeds.feedburner.com/rsscna/engnews/"
     ],
     "fulcrum.sg": [
@@ -231,28 +108,23 @@
       "https://grazia.sg/feed/"
     ],
     "gurufocus.com": [
+      "https://www.gurufocus.com/rss.php",
       "https://www.gurufocus.com/feed/guru_portfolio_feed.php",
-      "https://www.gurufocus.com/feed/rss_podcast.php",
-      "https://www.gurufocus.com/rss.php"
+      "https://www.gurufocus.com/feed/rss_podcast.php"
     ],
     "hardwarezone.com.sg": [
       "https://www.hardwarezone.com.sg/_plat/api/rss/all.xml",
+      "https://feeds.feedburner.com/hardwarezone/all",
       "https://www.hardwarezone.com.sg/_plat/api/rss/news.xml",
+      "https://feeds.feedburner.com/hardwarezone/news",
+      "https://feeds.feedburner.com/hardwarezone/tv",
       "https://www.hardwarezone.com.sg/_plat/api/rss/features.xml",
       "https://www.hardwarezone.com.sg/_plat/api/rss/blogs.xml",
-      "https://www.hardwarezone.com.sg/_plat/api/rss/gaming.xml",
-      "https://www.hardwarezone.com.sg/_plat/api/rss/tv.xml",
-      "https://feeds.feedburner.com/hardwarezone/all",
-      "https://feeds.feedburner.com/hardwarezone/blogs",
-      "https://feeds.feedburner.com/hardwarezone/features",
-      "https://feeds.feedburner.com/hardwarezone/gameaxis",
-      "https://feeds.feedburner.com/hardwarezone/news",
-      "https://feeds.feedburner.com/hardwarezone/price-lists",
-      "https://feeds.feedburner.com/hardwarezone/tv"
+      "https://www.hardwarezone.com.sg/_plat/api/rss/gaming.xml"
     ],
     "harpersbazaar.com.sg": [
-      "https://www.harpersbazaar.com.sg/_plat/api/rss.xml",
-      "https://www.harpersbazaar.com.sg/feed/"
+      "https://www.harpersbazaar.com.sg/feed/",
+      "https://www.harpersbazaar.com.sg/_plat/api/rss.xml"
     ],
     "herworld.com": [
       "https://www.herworld.com/_plat/api/rss.xml",
@@ -262,33 +134,27 @@
       "https://hrmasia.com/feed/"
     ],
     "iconsingapore.com": [
-      "https://www.iconsingapore.com/_plat/api/rss.xml",
-      "https://www.iconsingapore.com/feed/"
+      "https://www.iconsingapore.com/feed/",
+      "https://www.iconsingapore.com/_plat/api/rss.xml"
     ],
     "iseas.edu.sg": [
       "https://www.iseas.edu.sg/feed/",
       "https://www.iseas.edu.sg/library/blog/archives/feed/",
+      "https://www.iseas.edu.sg/library/blog/tags/indonesia/feed/",
+      "https://www.iseas.edu.sg/library/blog/tags/visit/feed/",
       "https://www.iseas.edu.sg/library/blog/tags/book-highlights/feed/",
       "https://www.iseas.edu.sg/library/blog/tags/collections/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/indonesia/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/photographs/feed/",
       "https://www.iseas.edu.sg/library/blog/tags/private-papers/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/search-tips/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/travelogues/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/visit/feed/"
+      "https://www.iseas.edu.sg/library/blog/tags/search-tips/feed/"
     ],
     "koreaboo.com": [
-      "https://www.koreaboo.com/feed/",
-      "https://www.koreaboo.com/news/feed/"
-    ],
-    "koreaboo.com:443": [
-      "https://www.koreaboo.com:443/feed/"
+      "https://www.koreaboo.com/news/feed/",
+      "https://www.koreaboo.com/feed/"
     ],
     "kr-asia.com": [
       "https://console.kr-asia.com/feed"
     ],
     "littledayout.com": [
-      "http://www.littledayout.com/feed/",
       "https://www.littledayout.com/feed/"
     ],
     "lupin.com": [
@@ -304,7 +170,6 @@
       "https://milelion.com/feed/"
     ],
     "mingtiandi.com": [
-      "http://www.mingtiandi.com/feed/",
       "https://www.mingtiandi.com/feed/"
     ],
     "misstamchiak.com": [
@@ -320,8 +185,8 @@
       "https://www.nea.gov.sg/rss/tender_notices_update"
     ],
     "novaramedia.com": [
-      "https://novaramedia.com/category/articles/analysis/feed/",
-      "https://novaramedia.com/feed/"
+      "https://novaramedia.com/feed/",
+      "https://novaramedia.com/category/articles/analysis/feed/"
     ],
     "nuyou.com.sg": [
       "https://www.nuyou.com.sg/_plat/api/rss.xml",
@@ -368,25 +233,14 @@
       "https://theindependent.co/feed/"
     ],
     "theindependent.sg": [
-      "https://theindependent.co/feed.atom",
-      "https://theindependent.co/feed.json",
-      "https://theindependent.co/feed.xml",
-      "https://theindependent.co/feed/",
-      "https://theindependent.sg/feed/",
-      "https://www.sportsry.com/feed",
-      "https://www.sportsry.com/feed/",
-      "https://www.sportsry.com/web-stories/feed/"
+      "https://theindependent.sg/feed/"
     ],
     "thenewageparents.com": [
       "https://thenewageparents.com/feed/"
     ],
     "thepeakmagazine.com.sg": [
-      "https://www.thepeakmagazine.com.sg/_plat/api/rss.xml",
-      "https://www.thepeakmagazine.com.sg/feed/"
-    ],
-    "thepeakmagazine.com.sg:443": [
-      "https://www.thepeakmagazine.com.sg:443/_plat/api/rss.xml",
-      "https://www.thepeakmagazine.com.sg:443/feed/"
+      "https://www.thepeakmagazine.com.sg/feed/",
+      "https://www.thepeakmagazine.com.sg/_plat/api/rss.xml"
     ],
     "tripurastarnews.com": [
       "https://www.tripurastarnews.com/feed/"
@@ -395,10 +249,6 @@
       "https://vogue.sg/feed/"
     ],
     "weather.gov.sg": [
-      "http://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
-      "http://www.weather.gov.sg/files/rss/rss2HrForecast.xml",
-      "http://www.weather.gov.sg/files/rss/rss4day.xml",
-      "http://www.weather.gov.sg/files/rss/rssHeavyRain_new.xml",
       "https://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
       "https://www.weather.gov.sg/files/rss/rss2HrForecast.xml",
       "https://www.weather.gov.sg/files/rss/rss4day.xml",
@@ -411,144 +261,75 @@
       "https://www.8days.sg/api/v1/rss-outbound-feed?_format=xml"
     ],
     "www.businesstimes.com.sg": [
-      "https://www.businesstimes.com.sg/rss/asean-business",
-      "https://www.businesstimes.com.sg/rss/banking-finance",
-      "https://www.businesstimes.com.sg/rss/capital-markets-currencies",
-      "https://www.businesstimes.com.sg/rss/columns",
-      "https://www.businesstimes.com.sg/rss/companies-markets",
-      "https://www.businesstimes.com.sg/rss/consumer",
-      "https://www.businesstimes.com.sg/rss/consumer-healthcare",
-      "https://www.businesstimes.com.sg/rss/dining-out",
-      "https://www.businesstimes.com.sg/rss/economy-policy",
-      "https://www.businesstimes.com.sg/rss/energy-commodities",
-      "https://www.businesstimes.com.sg/rss/esg",
-      "https://www.businesstimes.com.sg/rss/features",
-      "https://www.businesstimes.com.sg/rss/garage",
-      "https://www.businesstimes.com.sg/rss/global-enterprise",
-      "https://www.businesstimes.com.sg/rss/government-economy",
-      "https://www.businesstimes.com.sg/rss/international",
-      "https://www.businesstimes.com.sg/rss/life-culture",
-      "https://www.businesstimes.com.sg/rss/lifestyle",
-      "https://www.businesstimes.com.sg/rss/lifestyle-weekly",
-      "https://www.businesstimes.com.sg/rss/lifestyle/arts",
-      "https://www.businesstimes.com.sg/rss/lifestyle/design",
-      "https://www.businesstimes.com.sg/rss/lifestyle/feature",
-      "https://www.businesstimes.com.sg/rss/lifestyle/food-drink",
-      "https://www.businesstimes.com.sg/rss/lifestyle/jaimeeats",
-      "https://www.businesstimes.com.sg/rss/lifestyle/style",
-      "https://www.businesstimes.com.sg/rss/lifestyle/travel",
-      "https://www.businesstimes.com.sg/rss/opinion",
-      "https://www.businesstimes.com.sg/rss/opinion-features",
-      "https://www.businesstimes.com.sg/rss/property",
-      "https://www.businesstimes.com.sg/rss/real-estate",
-      "https://www.businesstimes.com.sg/rss/reits-property",
-      "https://www.businesstimes.com.sg/rss/sgsme",
-      "https://www.businesstimes.com.sg/rss/singapore",
-      "https://www.businesstimes.com.sg/rss/sme",
-      "https://www.businesstimes.com.sg/rss/startups",
-      "https://www.businesstimes.com.sg/rss/startups-tech",
-      "https://www.businesstimes.com.sg/rss/stocks",
-      "https://www.businesstimes.com.sg/rss/technology",
-      "https://www.businesstimes.com.sg/rss/telcos-media-tech",
-      "https://www.businesstimes.com.sg/rss/the-raffles-conversation",
       "https://www.businesstimes.com.sg/rss/top-stories",
-      "https://www.businesstimes.com.sg/rss/transport",
-      "https://www.businesstimes.com.sg/rss/transport-logistics",
-      "https://www.businesstimes.com.sg/rss/wealth",
-      "https://www.businesstimes.com.sg/rss/wealth-investing",
-      "https://www.businesstimes.com.sg/rss/weekend",
-      "https://www.businesstimes.com.sg/rss/working-life"
+      "https://www.businesstimes.com.sg/rss/technology",
+      "https://www.businesstimes.com.sg/rss/columns",
+      "https://www.businesstimes.com.sg/rss/esg",
+      "https://www.businesstimes.com.sg/rss/garage",
+      "https://www.businesstimes.com.sg/rss/opinion",
+      "https://www.businesstimes.com.sg/rss/sgsme",
+      "https://www.businesstimes.com.sg/rss/sme"
     ],
     "www.channelnewsasia.com": [
       "https://www.channelnewsasia.com/api/v1/rss-outbound-feed",
-      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
-      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416",
       "https://www.channelnewsasia.com/rssfeeds/8395986",
-      "https://www.channelnewsasia.com/rssfeeds/8396082"
+      "https://www.channelnewsasia.com/rssfeeds/8396082",
+      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+      "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416"
     ],
     "www.finews.asia": [
       "https://www.finews.asia/?format=feed&type=atom",
       "https://www.finews.asia/?format=feed&type=rss"
     ],
     "www.gurufocus.com": [
+      "https://www.gurufocus.com/rss.php",
       "https://www.gurufocus.com/feed/guru_portfolio_feed.php",
-      "https://www.gurufocus.com/feed/rss_podcast.php",
-      "https://www.gurufocus.com/rss.php"
+      "https://www.gurufocus.com/feed/rss_podcast.php"
     ],
     "www.hardwarezone.com.sg": [
       "https://feeds.feedburner.com/hardwarezone/all",
+      "https://feeds.feedburner.com/hardwarezone/news",
+      "https://feeds.feedburner.com/hardwarezone/tv",
       "https://feeds.feedburner.com/hardwarezone/blogs",
       "https://feeds.feedburner.com/hardwarezone/features",
       "https://feeds.feedburner.com/hardwarezone/gameaxis",
-      "https://feeds.feedburner.com/hardwarezone/news",
-      "https://feeds.feedburner.com/hardwarezone/price-lists",
-      "https://feeds.feedburner.com/hardwarezone/tv"
+      "https://feeds.feedburner.com/hardwarezone/price-lists"
     ],
     "www.harpersbazaar.com.sg": [
-      "https://www.harpersbazaar.com.sg/_plat/api/rss.xml",
-      "https://www.harpersbazaar.com.sg/feed/"
+      "https://www.harpersbazaar.com.sg/feed/",
+      "https://www.harpersbazaar.com.sg/_plat/api/rss.xml"
     ],
     "www.iseas.edu.sg": [
       "https://www.iseas.edu.sg/feed/",
       "https://www.iseas.edu.sg/library/blog/archives/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/antiquarian/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/book-highlights/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/collections/feed/",
       "https://www.iseas.edu.sg/library/blog/tags/indonesia/feed/",
       "https://www.iseas.edu.sg/library/blog/tags/japan/feed/",
       "https://www.iseas.edu.sg/library/blog/tags/malaysia/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/photographs/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/private-papers/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/search-tips/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/travelogues/feed/",
-      "https://www.iseas.edu.sg/library/blog/tags/visit/feed/"
+      "https://www.iseas.edu.sg/library/blog/tags/visit/feed/",
+      "https://www.iseas.edu.sg/library/blog/tags/antiquarian/feed/",
+      "https://www.iseas.edu.sg/library/blog/tags/book-highlights/feed/"
     ],
     "www.koreaboo.com": [
-      "https://www.koreaboo.com/feed/",
       "https://www.koreaboo.com/news/feed/",
-      "https://www.koreaboo.com:443/feed/"
+      "https://www.koreaboo.com/feed/"
     ],
     "www.littledayout.com": [
-      "http://www.littledayout.com/feed/",
       "https://www.littledayout.com/feed/"
     ],
     "www.lupin.com": [
       "https://www.lupin.com/feed/"
     ],
     "www.marketsandmarkets.com": [
-      "https://blog.marketsandmarkets.com/category/uncategorized/feed/",
-      "https://blog.marketsandmarkets.com/feed/",
-      "https://blog.marketsandmarkets.com/tag/aerospace-and-defence/feed/",
-      "https://blog.marketsandmarkets.com/tag/ai/feed/",
-      "https://blog.marketsandmarkets.com/tag/aiops/feed/",
-      "https://blog.marketsandmarkets.com/tag/artificial-intelligence/feed/",
-      "https://blog.marketsandmarkets.com/tag/automotive-and-transportation/feed/",
-      "https://blog.marketsandmarkets.com/tag/autonomous-flying-taxi/feed/",
       "https://blog.marketsandmarkets.com/tag/business-intelligence-market/feed/",
       "https://blog.marketsandmarkets.com/tag/business-intelligence/feed/",
-      "https://blog.marketsandmarkets.com/tag/cloud-cognitive-software/feed/",
-      "https://blog.marketsandmarkets.com/tag/cloud-platform/feed/",
-      "https://blog.marketsandmarkets.com/tag/competitive-intelligence/feed/",
-      "https://blog.marketsandmarkets.com/tag/consumer-healthcare-products/feed/",
-      "https://blog.marketsandmarkets.com/tag/cybersecurity/feed/",
-      "https://blog.marketsandmarkets.com/tag/digital-transformations/feed/",
-      "https://blog.marketsandmarkets.com/tag/energy-and-power/feed/",
-      "https://blog.marketsandmarkets.com/tag/global-business-services-gbs/feed/",
-      "https://blog.marketsandmarkets.com/tag/information-and-communications-technology/feed/",
-      "https://blog.marketsandmarkets.com/tag/market-intelligence/feed/",
-      "https://blog.marketsandmarkets.com/tag/market-shrinking/feed/",
-      "https://blog.marketsandmarkets.com/tag/pfizer-mylan-merger/feed/",
-      "https://blog.marketsandmarkets.com/tag/pharmaceuticals/feed/",
-      "https://blog.marketsandmarkets.com/tag/power-connectivity/feed/",
-      "https://blog.marketsandmarkets.com/tag/shore-power-market/feed/",
-      "https://blog.marketsandmarkets.com/tag/shore-power-service/feed/",
-      "https://blog.marketsandmarkets.com/tag/shore-power/feed/",
       "https://blog.marketsandmarkets.com/tag/technology-and-platform-innovations/feed/",
-      "https://blog.marketsandmarkets.com/tag/vr/feed/",
-      "https://www.marketsandmarkets.com/feeds/feeds.xml"
+      "https://blog.marketsandmarkets.com/feed/",
+      "https://blog.marketsandmarkets.com/tag/ai/feed/",
+      "https://blog.marketsandmarkets.com/tag/aiops/feed/",
+      "https://blog.marketsandmarkets.com/tag/cloud-platform/feed/",
+      "https://blog.marketsandmarkets.com/tag/cybersecurity/feed/"
     ],
     "www.mingtiandi.com": [
-      "http://www.mingtiandi.com/feed/",
       "https://www.mingtiandi.com/feed/"
     ],
     "www.misstamchiak.com": [
@@ -556,37 +337,26 @@
       "https://www.misstamchiak.com/feed/"
     ],
     "www.nea.gov.sg": [
-      "http://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
-      "http://www.weather.gov.sg/files/rss/rss2HrForecast.xml",
-      "http://www.weather.gov.sg/files/rss/rss4day.xml",
-      "http://www.weather.gov.sg/files/rss/rssHeavyRain_new.xml",
       "https://www.nea.gov.sg/rss/news_update",
-      "https://www.nea.gov.sg/rss/tender_notices_update",
-      "https://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
-      "https://www.weather.gov.sg/files/rss/rss2HrForecast.xml",
-      "https://www.weather.gov.sg/files/rss/rss4day.xml",
-      "https://www.weather.gov.sg/files/rss/rssHeavyRain_new.xml"
+      "https://www.nea.gov.sg/rss/tender_notices_update"
     ],
     "www.perenews.com": [
-      "https://www.perenews.com/content_types/video/feed/",
       "https://www.perenews.com/feed/",
+      "https://www.perenews.com/content_types/video/feed/",
       "https://www.perenews.com/tag/the-pere-podcast/feed/"
     ],
     "www.philippine-embassy.org.sg": [
       "https://www.philippine-embassy.org.sg/feed/"
     ],
     "www.shout.sg": [
-      "http://www.shout.sg/feed/",
       "https://www.shout.sg/feed/"
     ],
     "www.tech.gov.sg": [
       "https://www.tech.gov.sg/feed.xml"
     ],
     "www.thepeakmagazine.com.sg": [
-      "https://www.thepeakmagazine.com.sg/_plat/api/rss.xml",
       "https://www.thepeakmagazine.com.sg/feed/",
-      "https://www.thepeakmagazine.com.sg:443/_plat/api/rss.xml",
-      "https://www.thepeakmagazine.com.sg:443/feed/"
+      "https://www.thepeakmagazine.com.sg/_plat/api/rss.xml"
     ],
     "www.tripurastarnews.com": [
       "https://www.tripurastarnews.com/feed/"

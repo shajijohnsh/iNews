@@ -1,15 +1,27 @@
 {
   "country_code": "OM",
   "language_code": "AR",
-  "total_domains": 4,
-  "total_feeds": 6,
+  "total_domains": 8,
+  "total_feeds": 10,
   "feeds": {
+    "alwatan.om": [
+      "https://news.google.com/rss/search?q=site:alwatan.om&hl=ar&gl=OM&ceid=OM:ar"
+    ],
+    "atheer.om": [
+      "https://news.google.com/rss/search?q=site:atheer.om&hl=ar&gl=OM&ceid=OM:ar"
+    ],
     "cairolive24.com": [
       "https://www.cairolive24.com/rss.aspx"
     ],
     "omandaily.om": [
       "https://www.omandaily.om/?feed=rss2",
       "https://www.omandaily.om/rssFeed/72"
+    ],
+    "omannews.gov.om": [
+      "https://news.google.com/rss/search?q=site:omannews.gov.om&hl=ar&gl=OM&ceid=OM:ar"
+    ],
+    "shabiba.com": [
+      "https://news.google.com/rss/search?q=site:shabiba.com&hl=ar&gl=OM&ceid=OM:ar"
     ],
     "www.cairolive24.com": [
       "https://www.cairolive24.com/rss.aspx"

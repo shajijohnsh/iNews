@@ -1,12 +1,12 @@
 {
   "country_code": "NG",
   "language_code": "EN",
-  "total_domains": 96,
-  "total_feeds": 336,
+  "total_domains": 93,
+  "total_feeds": 218,
   "feeds": {
     "36ng.ng": [
-      "https://www.36ng.ng/feed/atom/",
-      "https://www.36ng.ng/feed/"
+      "https://www.36ng.ng/feed/",
+      "https://www.36ng.ng/feed/atom/"
     ],
     "abc10.com": [
       "https://www.abc10.com/feeds/syndication/rss/news"
@@ -21,34 +21,29 @@
       "https://anambrastate.gov.ng/feed/"
     ],
     "arise.tv": [
-      "https://www.arise.tv/feed/",
-      "https://www.arise.tv/politics/feed/"
+      "https://www.arise.tv/politics/feed/",
+      "https://www.arise.tv/feed/"
     ],
     "asirimagazine.com": [
       "https://asirimagazine.com/feed/"
     ],
     "bangkokpost.com": [
+      "https://www.bangkokpost.com/rss/data/topstories.xml",
       "https://www.bangkokpost.com/rss/data/business.xml",
+      "https://www.bangkokpost.com/rss/data/world.xml",
       "https://www.bangkokpost.com/rss/data/learning.xml",
       "https://www.bangkokpost.com/rss/data/life.xml",
       "https://www.bangkokpost.com/rss/data/most-recent.xml",
       "https://www.bangkokpost.com/rss/data/opinion.xml",
-      "https://www.bangkokpost.com/rss/data/photos.xml",
-      "https://www.bangkokpost.com/rss/data/property.xml",
-      "https://www.bangkokpost.com/rss/data/sports.xml",
-      "https://www.bangkokpost.com/rss/data/thailand.xml",
-      "https://www.bangkokpost.com/rss/data/topstories.xml",
-      "https://www.bangkokpost.com/rss/data/travel.xml",
-      "https://www.bangkokpost.com/rss/data/video.xml",
-      "https://www.bangkokpost.com/rss/data/world.xml"
+      "https://www.bangkokpost.com/rss/data/property.xml"
     ],
     "barcablaugranes.com": [
       "https://www.barcablaugranes.com/rss/current.xml"
     ],
     "bellanaija.com": [
       "https://www.bellanaija.com/feed/",
-      "https://www.bellanaija.com/relationships/feed/",
       "https://www.bellanaija.com/style/feed/",
+      "https://www.bellanaija.com/relationships/feed/",
       "https://www.bellanaija.com/tag/i-said-what-i-said-podcast/feed/"
     ],
     "bellanaijaweddings.com": [
@@ -70,59 +65,47 @@
       "https://castles.com.ng/feed/"
     ],
     "championnews.com.ng": [
-      "http://championnews.com.ng/feed/",
-      "http://www.championnews.com.ng/feed/",
-      "https://championnews.com.ng/feed/"
+      "https://championnews.com.ng/feed/",
+      "http://www.championnews.com.ng/feed/"
     ],
     "channelstv.com": [
-      "https://www.channelstv.com/category/sports/feed/",
-      "https://www.channelstv.com/feed/"
+      "https://www.channelstv.com/feed/",
+      "https://www.channelstv.com/category/sports/feed/"
     ],
     "culturecustodian.com": [
-      "https://culturecustodian.com/asa-asika-shares-his-story-on-the-made-in-nigeria-podcast/feed/",
       "https://culturecustodian.com/feed/",
+      "https://culturecustodian.com/tag/4th-republic-podcast/feed/",
       "https://culturecustodian.com/made-in-nigeria-podcast-launches-with-trailer-episode/feed/",
-      "https://culturecustodian.com/tag/4th-republic-podcast/feed/"
+      "https://culturecustodian.com/asa-asika-shares-his-story-on-the-made-in-nigeria-podcast/feed/"
     ],
     "dailypost.ng": [
-      "https://dailypost.ng/education/feed/",
-      "https://dailypost.ng/feed/"
+      "https://dailypost.ng/feed/",
+      "https://dailypost.ng/education/feed/"
     ],
     "economicconfidential.com": [
       "https://economicconfidential.com/feed/"
     ],
     "en.as.com": [
+      "https://feeds.as.com/mrss-s/pages/as/site/en.as.com/section/latest_news/portada/",
       "https://feeds.as.com/mrss-s/list/as/site/en.as.com/section/meristation/subsection/news/",
-      "https://feeds.as.com/mrss-s/pages/as/site/en.as.com/portada/",
-      "https://feeds.as.com/mrss-s/pages/as/site/en.as.com/section/latest_news/portada/"
+      "https://feeds.as.com/mrss-s/pages/as/site/en.as.com/portada/"
     ],
     "encomium.ng": [
-      "https://encomium.ng/feed/",
-      "http://encomium.ng/feed/"
+      "https://encomium.ng/feed/"
     ],
     "farmersreviewafrica.com": [
       "https://farmersreviewafrica.com/feed/",
       "https://farmersreviewafrica.com/tag/feeds/feed/"
     ],
     "fbi.gov": [
-      "https://www.fbi.gov/atom.xml",
-      "https://www.fbi.gov/itunes.xml",
       "https://www.fbi.gov/news/press-releases/RSS",
-      "https://www.fbi.gov/news/press-releases/atom.xml",
-      "https://www.fbi.gov/news/press-releases/rss.xml",
       "https://www.fbi.gov/news/pressrel/RSS",
       "https://www.fbi.gov/news/pressrel/atom.xml",
       "https://www.fbi.gov/news/pressrel/rss.xml",
       "https://www.fbi.gov/news/speeches/RSS",
       "https://www.fbi.gov/news/speeches/atom.xml",
       "https://www.fbi.gov/news/speeches/rss.xml",
-      "https://www.fbi.gov/news/stories/RSS",
-      "https://www.fbi.gov/news/stories/atom.xml",
-      "https://www.fbi.gov/news/stories/rss.xml",
-      "https://www.fbi.gov/news/testimony/RSS",
-      "https://www.fbi.gov/news/testimony/atom.xml",
-      "https://www.fbi.gov/news/testimony/rss.xml",
-      "https://www.fbi.gov/rss.xml"
+      "https://www.fbi.gov/news/stories/RSS"
     ],
     "fmino.gov.ng": [
       "https://fmino.gov.ng/feed/"
@@ -131,19 +114,15 @@
       "https://football-talk.co.uk/feed/"
     ],
     "fourfourtwo.com": [
-      "https://www.fourfourtwo.com/feeds.xml",
       "https://www.fourfourtwo.com/rss.xml",
+      "https://www.fourfourtwo.com/feeds.xml",
       "https://www.fourfourtwo.com/us/feeds/articletype/blog"
     ],
     "g20.org": [
       "https://g20.org/feed/"
     ],
     "gazettengr.com": [
-      "https://gazettengr.com/feed/",
-      "https://gazettengr.com:443/feed/"
-    ],
-    "gazettengr.com:443": [
-      "https://gazettengr.com:443/feed/"
+      "https://gazettengr.com/feed/"
     ],
     "geeky.com.ng": [
       "https://geeky.com.ng/feed/",
@@ -154,67 +133,41 @@
       "https://www.givemesport.com/feed/football/"
     ],
     "guardian.ng": [
-      "http://guardian.ng/category/technology/feed/",
-      "http://guardian.ng/feed/",
-      "https://guardian.ng/category/business-services/feed/",
-      "https://guardian.ng/category/life/style/feed/",
-      "https://guardian.ng/category/technology/feed/",
       "https://guardian.ng/features/top-rated-meme-coins-of-2022-dogecoin-doge-floki-inu-floki-and-roboape-token-rba/feed/",
+      "https://guardian.ng/category/technology/feed/",
+      "https://guardian.ng/category/business-services/feed/",
       "https://guardian.ng/news/farmers-express-readiness-to-feed-nigeria-despite-covid-19-pandemic/feed/",
-      "https://guardian.ng/opinion/a-harrowing-road-excursion-across-okunland-2/feed/"
+      "https://guardian.ng/category/life/style/feed/",
+      "https://guardian.ng/opinion/a-harrowing-road-excursion-across-okunland-2/feed/",
+      "http://guardian.ng/feed/"
     ],
     "icpc.gov.ng": [
       "https://icpc.gov.ng/feed/?doing_wp_cron=1702153304.7013590335845947265625"
     ],
     "independent.ng": [
-      "https://independent.ng/category/views/blog/feed/",
       "https://independent.ng/feed/",
       "https://independent.ng/feed/atom/",
-      "https://www.independent.ng/feed/"
+      "https://www.independent.ng/feed/",
+      "https://independent.ng/category/views/blog/feed/"
     ],
     "lailasnews.com": [
       "https://lailasnews.com/feed/"
     ],
     "leadership.ng": [
-      "https://blog.anchor.fm/create/rss.xml",
-      "https://blog.anchor.fm/grow/rss.xml",
-      "https://blog.anchor.fm/share/rss.xml",
-      "https://blog.anchor.fm/updates/rss.xml",
-      "https://de.blog.anchor.fm/create/rss.xml",
-      "https://de.blog.anchor.fm/grow/rss.xml",
-      "https://de.blog.anchor.fm/share/rss.xml",
-      "https://de.blog.anchor.fm/updates/rss.xml",
-      "https://es.blog.anchor.fm/create/rss.xml",
-      "https://es.blog.anchor.fm/grow/rss.xml",
-      "https://es.blog.anchor.fm/share/rss.xml",
-      "https://es.blog.anchor.fm/updates/rss.xml",
-      "https://fr.blog.anchor.fm/create/rss.xml",
-      "https://fr.blog.anchor.fm/grow/rss.xml",
-      "https://fr.blog.anchor.fm/share/rss.xml",
-      "https://id.blog.anchor.fm/create/rss.xml",
-      "https://id.blog.anchor.fm/grow/rss.xml",
-      "https://id.blog.anchor.fm/share/rss.xml",
-      "https://id.blog.anchor.fm/updates/rss.xml",
-      "https://it.blog.anchor.fm/create/rss.xml",
-      "https://it.blog.anchor.fm/grow/rss.xml",
-      "https://it.blog.anchor.fm/share/rss.xml",
-      "https://it.blog.anchor.fm/updates/rss.xml",
       "https://leadership.ng/feed/"
     ],
     "livingchurch.org": [
-      "http://livingchurch.org/feed/",
       "https://livingchurch.org/feed/"
     ],
     "naijagists.com": [
       "https://naijagists.com/feed/"
     ],
     "nairametrics.com": [
-      "http://nairametrics.com/feed/",
-      "https://nairametrics.com/2014/09/29/new-season-moneymetro-investment-and-personal-finance-show-download-podcast/feed/",
-      "https://nairametrics.com/2014/10/13/new-podcast-exclusive-analysts-opinion-on-which-nigerian-banks-stocks-are-hot-or-not/feed/",
-      "https://nairametrics.com/2022/05/13/nigerias-sec-issues-rules-to-govern-transactions-in-cryptocurrency-nft-other-digital-assets/feed/",
+      "https://nairametrics.com/feed/",
       "https://nairametrics.com/2022/05/30/new-week-bitcoin-cross-psychological-30k-mark-boosting-other-altcoins/feed/",
-      "https://nairametrics.com/feed/"
+      "https://nairametrics.com/2022/05/13/nigerias-sec-issues-rules-to-govern-transactions-in-cryptocurrency-nft-other-digital-assets/feed/",
+      "https://nairametrics.com/2014/09/29/new-season-moneymetro-investment-and-personal-finance-show-download-podcast/feed/",
+      "https://nairametrics.com/2014/10/13/new-podcast-exclusive-analysts-opinion-on-which-nigerian-banks-stocks-are-hot-or-not/feed/"
     ],
     "nannews.ng": [
       "https://nannews.ng/feed/"
@@ -227,10 +180,10 @@
       "https://newswatchngr.com/feed/"
     ],
     "opportunitiesforafricans.com": [
-      "https://www.opportunitiesforafricans.com/category/blog/feed/",
-      "https://www.opportunitiesforafricans.com/category/fellowships/feed/",
       "https://www.opportunitiesforafricans.com/feed/",
-      "https://www.opportunitiesforafricans.com/feed/atom/"
+      "https://www.opportunitiesforafricans.com/feed/atom/",
+      "https://www.opportunitiesforafricans.com/category/blog/feed/",
+      "https://www.opportunitiesforafricans.com/category/fellowships/feed/"
     ],
     "osundefender.com": [
       "https://osundefender.com/feed/"
@@ -239,7 +192,6 @@
       "https://www.ovationinternational.com/feed/"
     ],
     "persecondnews.com": [
-      "http://persecondnews.com/feed/",
       "https://persecondnews.com/feed/"
     ],
     "premiumtimesng.com": [
@@ -256,27 +208,14 @@
       "https://www.pulse.ng/rss-articles.xml"
     ],
     "punchng.com": [
+      "https://rss.punchng.com/v1/category/latest_news",
       "https://rss.punchng.com/v1/category/business",
+      "https://rss.punchng.com/v1/category/politics",
+      "https://rss.punchng.com/v1/category/technology",
       "https://rss.punchng.com/v1/category/columns",
-      "https://rss.punchng.com/v1/category/editorial",
-      "https://rss.punchng.com/v1/category/education",
-      "https://rss.punchng.com/v1/category/entertainment",
       "https://rss.punchng.com/v1/category/featured",
       "https://rss.punchng.com/v1/category/health",
-      "https://rss.punchng.com/v1/category/healthwise",
-      "https://rss.punchng.com/v1/category/incase_you_missed_it",
-      "https://rss.punchng.com/v1/category/interactive",
-      "https://rss.punchng.com/v1/category/interview",
-      "https://rss.punchng.com/v1/category/latest_news",
-      "https://rss.punchng.com/v1/category/metro_plus",
-      "https://rss.punchng.com/v1/category/opinion",
-      "https://rss.punchng.com/v1/category/panorama",
-      "https://rss.punchng.com/v1/category/politics",
-      "https://rss.punchng.com/v1/category/sex_and_relationship",
-      "https://rss.punchng.com/v1/category/special_feature",
-      "https://rss.punchng.com/v1/category/sports",
-      "https://rss.punchng.com/v1/category/technology",
-      "https://rss.punchng.com/v1/category/videos"
+      "https://rss.punchng.com/v1/category/opinion"
     ],
     "radianthealthmag.com": [
       "https://www.radianthealthmag.com/blog/feed/"
@@ -289,63 +228,31 @@
       "https://realnewsmagazine.net/feed/"
     ],
     "rss.punchng.com": [
+      "https://rss.punchng.com/v1/category/latest_news",
       "https://rss.punchng.com/v1/category/business",
+      "https://rss.punchng.com/v1/category/politics",
+      "https://rss.punchng.com/v1/category/technology",
       "https://rss.punchng.com/v1/category/columns",
-      "https://rss.punchng.com/v1/category/editorial",
-      "https://rss.punchng.com/v1/category/education",
-      "https://rss.punchng.com/v1/category/entertainment",
       "https://rss.punchng.com/v1/category/featured",
       "https://rss.punchng.com/v1/category/health",
-      "https://rss.punchng.com/v1/category/healthwise",
-      "https://rss.punchng.com/v1/category/incase_you_missed_it",
-      "https://rss.punchng.com/v1/category/interactive",
-      "https://rss.punchng.com/v1/category/interview",
-      "https://rss.punchng.com/v1/category/latest_news",
-      "https://rss.punchng.com/v1/category/metro_plus",
-      "https://rss.punchng.com/v1/category/opinion",
-      "https://rss.punchng.com/v1/category/panorama",
-      "https://rss.punchng.com/v1/category/politics",
-      "https://rss.punchng.com/v1/category/sex_and_relationship",
-      "https://rss.punchng.com/v1/category/special_feature",
-      "https://rss.punchng.com/v1/category/sports",
-      "https://rss.punchng.com/v1/category/technology",
-      "https://rss.punchng.com/v1/category/videos"
+      "https://rss.punchng.com/v1/category/opinion"
     ],
     "saharareporters.com": [
-      "http://saharareporters.com/feeds/business/feed",
-      "http://saharareporters.com/feeds/documents/feed",
-      "http://saharareporters.com/feeds/entertainment/feed",
-      "http://saharareporters.com/feeds/latest/feed",
-      "http://saharareporters.com/feeds/lifestyle/feed",
-      "http://saharareporters.com/feeds/news/feed",
-      "http://saharareporters.com/feeds/opinion/feed",
-      "http://saharareporters.com/feeds/photos/feed",
-      "http://saharareporters.com/feeds/politics/feed",
-      "http://saharareporters.com/feeds/reports/feed",
-      "http://saharareporters.com/feeds/sports/feed",
-      "http://saharareporters.com/feeds/technology/feed",
-      "http://saharareporters.com/feeds/vidoes/feed",
-      "https://saharareporters.com/articles/rss-feed",
-      "https://saharareporters.com/feeds/business/feed",
-      "https://saharareporters.com/feeds/documents/feed",
-      "https://saharareporters.com/feeds/entertainment/feed",
       "https://saharareporters.com/feeds/latest/feed",
-      "https://saharareporters.com/feeds/lifestyle/feed",
       "https://saharareporters.com/feeds/news/feed",
-      "https://saharareporters.com/feeds/opinion/feed",
-      "https://saharareporters.com/feeds/photos/feed",
+      "https://saharareporters.com/feeds/business/feed",
       "https://saharareporters.com/feeds/politics/feed",
-      "https://saharareporters.com/feeds/reports/feed",
-      "https://saharareporters.com/feeds/sports/feed",
       "https://saharareporters.com/feeds/technology/feed",
-      "https://saharareporters.com/feeds/vidoes/feed"
+      "https://saharareporters.com/feeds/documents/feed",
+      "https://saharareporters.com/feeds/lifestyle/feed",
+      "https://saharareporters.com/feeds/opinion/feed"
     ],
     "sports247.ng": [
       "https://www.sports247.ng/feed/"
     ],
     "supplemagazine.org": [
-      "http://www.supplemagazine.org/rsslatest.xml",
-      "http://www.supplemagazine.org/feed/"
+      "http://www.supplemagazine.org/feed/",
+      "http://www.supplemagazine.org/rsslatest.xml"
     ],
     "techcabal.com": [
       "https://techcabal.com/feed/"
@@ -359,20 +266,14 @@
       "https://www.tell.ng/views-news/blog/feed/",
       "http://feeds.feedburner.com/tell/LykJ"
     ],
-    "thenetnaija.net": [
-      "https://feeds.anodanet.com/netnaija"
-    ],
     "thenewsnigeria.com.ng": [
-      "https://thenewsnigeria.com.ng/feed/",
-      "http://thenewsnigeria.com.ng/feed/"
+      "https://thenewsnigeria.com.ng/feed/"
     ],
     "thenff.com": [
-      "http://thenff.com/category/blog/feed/",
-      "http://thenff.com/feed/",
-      "http://www.thenff.com/category/blog/feed/",
-      "http://www.thenff.com/feed/",
+      "https://www.thenff.com/feed/",
       "https://www.thenff.com/category/blog/feed/",
-      "https://www.thenff.com/feed/"
+      "http://thenff.com/feed/",
+      "http://thenff.com/category/blog/feed/"
     ],
     "thesourceng.com": [
       "https://thesourceng.com/feed/"
@@ -381,12 +282,12 @@
       "https://www.thinkersnewsng.com/feed/"
     ],
     "uschamber.com": [
-      "https://www.uschamber.com/rss/feed.rss",
-      "https://www.uschamber.com/rss/topic/13569/feed.rss"
+      "https://www.uschamber.com/rss/topic/13569/feed.rss",
+      "https://www.uschamber.com/rss/feed.rss"
     ],
     "uwmpost.com": [
-      "https://uwmpost.com/category/special-projects/uwms-dna-podcast/feed",
-      "https://uwmpost.com/feed"
+      "https://uwmpost.com/feed",
+      "https://uwmpost.com/category/special-projects/uwms-dna-podcast/feed"
     ],
     "vanguardngr.com": [
       "https://www.vanguardngr.com/category/business/feed/",
@@ -410,34 +311,29 @@
       "https://www.abc10.com/feeds/syndication/rss/news"
     ],
     "www.arise.tv": [
-      "https://www.arise.tv/come-lets-discuss-nigerian-government-tells-labour-after-14-day-strike-notice/feed/",
+      "https://www.arise.tv/politics/feed/",
       "https://www.arise.tv/feed/",
-      "https://www.arise.tv/politics/feed/"
+      "https://www.arise.tv/come-lets-discuss-nigerian-government-tells-labour-after-14-day-strike-notice/feed/"
     ],
     "www.bangkokpost.com": [
+      "https://www.bangkokpost.com/rss/data/topstories.xml",
       "https://www.bangkokpost.com/rss/data/business.xml",
+      "https://www.bangkokpost.com/rss/data/world.xml",
       "https://www.bangkokpost.com/rss/data/learning.xml",
       "https://www.bangkokpost.com/rss/data/life.xml",
       "https://www.bangkokpost.com/rss/data/most-recent.xml",
       "https://www.bangkokpost.com/rss/data/opinion.xml",
-      "https://www.bangkokpost.com/rss/data/photos.xml",
-      "https://www.bangkokpost.com/rss/data/property.xml",
-      "https://www.bangkokpost.com/rss/data/sports.xml",
-      "https://www.bangkokpost.com/rss/data/thailand.xml",
-      "https://www.bangkokpost.com/rss/data/topstories.xml",
-      "https://www.bangkokpost.com/rss/data/travel.xml",
-      "https://www.bangkokpost.com/rss/data/video.xml",
-      "https://www.bangkokpost.com/rss/data/world.xml"
+      "https://www.bangkokpost.com/rss/data/property.xml"
     ],
     "www.barcablaugranes.com": [
+      "https://www.barcablaugranes.com/rss/index.xml",
       "https://www.barcablaugranes.com/rss/cant-del-blog-barcelona-opinion/index.xml",
-      "https://www.barcablaugranes.com/rss/current.xml",
-      "https://www.barcablaugranes.com/rss/index.xml"
+      "https://www.barcablaugranes.com/rss/current.xml"
     ],
     "www.bellanaija.com": [
       "https://www.bellanaija.com/feed/",
-      "https://www.bellanaija.com/relationships/feed/",
       "https://www.bellanaija.com/style/feed/",
+      "https://www.bellanaija.com/relationships/feed/",
       "https://www.bellanaija.com/tag/i-said-what-i-said-podcast/feed/"
     ],
     "www.bellanaijaweddings.com": [
@@ -448,34 +344,22 @@
       "https://www.brila.net/feed/"
     ],
     "www.channelstv.com": [
-      "https://www.channelstv.com/category/sports/feed/",
-      "https://www.channelstv.com/feed/"
+      "https://www.channelstv.com/feed/",
+      "https://www.channelstv.com/category/sports/feed/"
     ],
     "www.fbi.gov": [
-      "https://www.fbi.gov/atom.xml",
-      "https://www.fbi.gov/feeds/fbi-in-the-news/rss.xml",
-      "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
-      "https://www.fbi.gov/itunes.xml",
       "https://www.fbi.gov/news/press-releases/RSS",
-      "https://www.fbi.gov/news/press-releases/atom.xml",
-      "https://www.fbi.gov/news/press-releases/rss.xml",
       "https://www.fbi.gov/news/pressrel/RSS",
       "https://www.fbi.gov/news/pressrel/atom.xml",
       "https://www.fbi.gov/news/pressrel/rss.xml",
       "https://www.fbi.gov/news/speeches/RSS",
       "https://www.fbi.gov/news/speeches/atom.xml",
       "https://www.fbi.gov/news/speeches/rss.xml",
-      "https://www.fbi.gov/news/stories/RSS",
-      "https://www.fbi.gov/news/stories/atom.xml",
-      "https://www.fbi.gov/news/stories/rss.xml",
-      "https://www.fbi.gov/news/testimony/RSS",
-      "https://www.fbi.gov/news/testimony/atom.xml",
-      "https://www.fbi.gov/news/testimony/rss.xml",
-      "https://www.fbi.gov/rss.xml"
+      "https://www.fbi.gov/news/stories/RSS"
     ],
     "www.fourfourtwo.com": [
-      "https://www.fourfourtwo.com/feeds.xml",
       "https://www.fourfourtwo.com/rss.xml",
+      "https://www.fourfourtwo.com/feeds.xml",
       "https://www.fourfourtwo.com/us/feeds/articletype/blog"
     ],
     "www.givemesport.com": [
@@ -484,16 +368,16 @@
     ],
     "www.news-journal.com": [
       "https://www.news-journal.com/search/?f=rss&t=article&c=&l=50&s=start_time&sd=desc",
-      "https://www.news-journal.com/search/?f=rss&t=article&c=features/lifestyle&l=50&s=start_time&sd=desc",
-      "https://www.news-journal.com/search/?f=rss&t=article&c=opinion/editorials&l=50&s=start_time&sd=desc",
+      "https://www.news-journal.com/search/?f=rss&t=article&c=features%2Flifestyle&l=50&s=start_time&sd=desc",
+      "https://www.news-journal.com/search/?f=rss&t=article&c=opinion%2Feditorials&l=50&s=start_time&sd=desc",
       "https://www.news-journal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
-      "https://www.news-journal.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news/local,news/local/*&f=rss"
+      "https://www.news-journal.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news%2Flocal%2Cnews%2Flocal%2F*&f=rss"
     ],
     "www.opportunitiesforafricans.com": [
-      "https://www.opportunitiesforafricans.com/category/blog/feed/",
-      "https://www.opportunitiesforafricans.com/category/fellowships/feed/",
       "https://www.opportunitiesforafricans.com/feed/",
-      "https://www.opportunitiesforafricans.com/feed/atom/"
+      "https://www.opportunitiesforafricans.com/feed/atom/",
+      "https://www.opportunitiesforafricans.com/category/blog/feed/",
+      "https://www.opportunitiesforafricans.com/category/fellowships/feed/"
     ],
     "www.premiumtimesng.com": [
       "https://www.premiumtimesng.com/feed"
@@ -506,8 +390,8 @@
       "https://www.sports247.ng/feed/"
     ],
     "www.uschamber.com": [
-      "https://www.uschamber.com/rss/feed.rss",
-      "https://www.uschamber.com/rss/topic/13569/feed.rss"
+      "https://www.uschamber.com/rss/topic/13569/feed.rss",
+      "https://www.uschamber.com/rss/feed.rss"
     ],
     "www.vanguardngr.com": [
       "https://www.vanguardngr.com/category/business/feed/",
@@ -515,16 +399,8 @@
       "https://www.vanguardngr.com/category/technology/feed/",
       "https://www.vanguardngr.com/feed/"
     ],
-    "www.verywellmind.com": [
-      "https://feeds-api.dotdashmeredith.com/v1/rss/google/16385a17-56e3-40a2-b61d-b29e3f7684d6",
-      "https://feeds-api.dotdashmeredith.com/v1/rss/standard/c7a3ce82-d355-48e6-a680-6cd07d67c049",
-      "https://feeds.buzzsprout.com/1307449.rss",
-      "https://feeds.distribution.dotdashmeredith.com/v3/rss/62ec07ff-0689-45ac-b8d7-c1a04b8b6737",
-      "https://feeds.megaphone.fm/verywellmindpodcast"
-    ],
     "www.wapt.com": [
-      "https://www.wapt.com/topstories-rss",
-      "https://www.wjcl.com/topstories-rss"
+      "https://www.wapt.com/topstories-rss"
     ],
     "www.wgrz.com": [
       "https://www.wgrz.com/feeds/syndication/rss/news"

@@ -1,8 +1,8 @@
 {
   "country_code": "RO",
   "language_code": "RO",
-  "total_domains": 380,
-  "total_feeds": 1061,
+  "total_domains": 379,
+  "total_feeds": 582,
   "feeds": {
     "1asig.ro": [
       "https://www.1asig.ro/rss/"
@@ -20,26 +20,19 @@
       "https://a1.ro/rss/"
     ],
     "actualdecluj.ro": [
-      "https://actualdecluj.ro/feed/",
-      "https://www.g4media.ro/feed",
-      "https://www.g4media.ro/feed-your-brain/feed"
+      "https://actualdecluj.ro/feed/"
     ],
     "adevarul.ro": [
-      "http://adevarul.ro/rss/",
       "https://adevarul.ro/rss/",
       "https://adevarul.ro/rss/index",
-      "https://adevarul.ro/rss/stiri-externe/republica-moldova",
-      "https://adevarul.ro/rss/stiri-locale/sibiu"
+      "https://adevarul.ro/rss/stiri-locale/sibiu",
+      "https://adevarul.ro/rss/stiri-externe/republica-moldova"
     ],
     "adpm.ro": [
       "https://adpm.ro/feed/"
     ],
-    "agerpres.ro": [
-      "https://agerpres-ro.directorylib.com/?/home.rss"
-    ],
     "agrointel.ro": [
-      "https://agrointel.ro/feed",
-      "https://agrointel.ro/feed/"
+      "https://agrointel.ro/feed"
     ],
     "airportcluj.ro": [
       "https://www.airportcluj.ro/feed/"
@@ -83,9 +76,7 @@
       "https://ardeal24.ro/feed"
     ],
     "arenait.ro": [
-      "https://arenait.ro/feed/",
-      "https://electromobilitate.com/feed/",
-      "https://electromobilitate.com/forum/feed"
+      "https://arenait.ro/feed/"
     ],
     "argespress.ro": [
       "https://argespress.ro/feed/"
@@ -100,7 +91,6 @@
       "https://www.autocritica.ro/feed/"
     ],
     "automarket.ro": [
-      "http://www.automarket.ro/rss/",
       "https://www.automarket.ro/rss/"
     ],
     "avantaje.ro": [
@@ -140,28 +130,23 @@
       "https://brasovmetropolitan.ro/feed/"
     ],
     "bucurestibusiness.ro": [
-      "http://bucurestibusiness.ro/feed/",
       "https://bucurestibusiness.ro/feed/"
     ],
     "bucurestifm.ro": [
-      "http://www.bucurestifm.ro/feed/",
       "https://www.bucurestifm.ro/feed/"
     ],
     "bugetul.ro": [
       "https://www.bugetul.ro/feed/"
     ],
     "bursa.ro": [
-      "http://www.bursa.ro/_rss/?t=ens",
-      "http://www.bursa.ro/_rss/?t=tzs",
       "https://www.bursa.ro/_rss/?t=ens",
-      "https://www.bursa.ro/_rss/?t=pcaps",
-      "https://www.bursa.ro/_rss/?t=tzs"
+      "https://www.bursa.ro/_rss/?t=tzs",
+      "https://www.bursa.ro/_rss/?t=pcaps"
     ],
     "businessmagazin.ro": [
-      "https://www.businessmagazin.ro/rss-feed.xml?5541"
+      "https://www.businessmagazin.ro/rss-feed.xml?5541="
     ],
     "businesspress.ro": [
-      "http://www.businesspress.ro/feed/",
       "https://www.businesspress.ro/feed/"
     ],
     "bzi.ro": [
@@ -187,97 +172,42 @@
       "https://cluj24.ro/feed"
     ],
     "cluju.ro": [
-      "http://cluju.ro/feed/",
       "https://cluju.ro/feed/"
     ],
     "clujulcultural.ro": [
       "https://clujulcultural.ro/feed/"
     ],
     "comunicatedepresa.ro": [
-      "https://www.comunicatedepresa.ro/atom/comunicate/agricultura.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/arhitectura-design.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/banci-asigurari.xml",
       "https://www.comunicatedepresa.ro/atom/comunicate/csr.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/cursuri.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/educatie-cultura.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/energie.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/farmaceutic.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/finante-contabilitate.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/industrie.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/internet.xml",
       "https://www.comunicatedepresa.ro/atom/comunicate/it-c.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/juridic.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/logistica-transport.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/media-publicitate.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/religie.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/tehnologie.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate-evenimente.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/administratie-publica.xml",
       "https://www.comunicatedepresa.ro/rss/comunicate/afaceri.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/arhitectura-design.xml",
       "https://www.comunicatedepresa.ro/rss/comunicate/auto.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/banci-asigurari.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/comunicate-de-top.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/comunicatele-zilei.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/constructii.xml",
       "https://www.comunicatedepresa.ro/rss/comunicate/csr.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/csrcovid19.xml",
       "https://www.comunicatedepresa.ro/rss/comunicate/cursuri.xml",
       "https://www.comunicatedepresa.ro/rss/comunicate/energie.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/institutii-publice.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/internet.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/it-c.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/juridic.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/media-publicitate.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/monden-lifestyle.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/ong.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/religie.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/retail.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/sanatate.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/social.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/stiinta-cercetare.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/tehnologie.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/administratie-publica.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/agricultura.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/arta-entertainment.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/auto.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/constructii.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/energie.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/finante-contabilitate.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/horeca.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/internet.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/it-c.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/juridic.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/media-publicitate.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/religie.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/social.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/sport.xml"
+      "https://www.comunicatedepresa.ro/rss/comunicate/it-c.xml"
     ],
     "connect.ro": [
-      "http://www.connect.ro/feed/",
       "https://www.connect.ro/feed/"
     ],
     "constantabusiness.ro": [
       "http://constantabusiness.ro/feed/"
     ],
     "constantafinanciara.ro": [
-      "https://constantafinanciara.ro/feed/",
-      "https://www.ct100.ro/feed/"
+      "https://constantafinanciara.ro/feed/"
     ],
     "constructiismart.ro": [
       "https://constructiismart.ro/feed/"
     ],
     "contributors.ro": [
-      "http://www.contributors.ro/feed/",
       "https://www.contributors.ro/feed/"
     ],
     "cotidianul.ro": [
+      "https://www.cotidianul.ro/feed/",
       "https://www.cotidianul.ro/articole/actualitate/feed/",
       "https://www.cotidianul.ro/articole/cultura/feed/",
       "https://www.cotidianul.ro/articole/editorial/feed/",
-      "https://www.cotidianul.ro/articole/politica/feed/",
-      "https://www.cotidianul.ro/feed/"
+      "https://www.cotidianul.ro/articole/politica/feed/"
     ],
     "criticarad.ro": [
       "https://www.criticarad.ro/feed/"
@@ -290,8 +220,8 @@
       "https://www.csid.ro/rss/"
     ],
     "ct100.ro": [
-      "https://www.ct100.ro/ct100-ro-stiri-din-constanta-la-un-click-distanta/feed/",
-      "https://www.ct100.ro/feed/"
+      "https://www.ct100.ro/feed/",
+      "https://www.ct100.ro/ct100-ro-stiri-din-constanta-la-un-click-distanta/feed/"
     ],
     "cugetliber.ro": [
       "https://cugetliber.ro/rss/actual/",
@@ -301,25 +231,7 @@
       "https://cugetliber.ro/rss/eveniment/",
       "https://cugetliber.ro/rss/fun/",
       "https://cugetliber.ro/rss/interviu/",
-      "https://cugetliber.ro/rss/politica-administratie/",
-      "https://cugetliber.ro/rss/sanatate/",
-      "https://cugetliber.ro/rss/social/",
-      "https://cugetliber.ro/rss/sport/",
-      "https://cugetliber.ro/rss/titlurile-zilei/",
-      "https://cugetliber.ro/rss/ultima-ora/",
-      "https://www.cugetliber.ro/rss/actual/",
-      "https://www.cugetliber.ro/rss/anunturi/",
-      "https://www.cugetliber.ro/rss/cultura-educatie/",
-      "https://www.cugetliber.ro/rss/economie/",
-      "https://www.cugetliber.ro/rss/eveniment/",
-      "https://www.cugetliber.ro/rss/fun/",
-      "https://www.cugetliber.ro/rss/politica-administratie/",
-      "https://www.cugetliber.ro/rss/sanatate/",
-      "https://www.cugetliber.ro/rss/social/",
-      "https://www.cugetliber.ro/rss/sport/",
-      "https://www.cugetliber.ro/rss/titlurile-zilei/",
-      "https://www.cugetliber.ro/rss/today/",
-      "https://www.cugetliber.ro/rss/ultima-ora/"
+      "https://cugetliber.ro/rss/sanatate/"
     ],
     "culturaladuba.ro": [
       "https://culturaladuba.ro/feed/"
@@ -328,8 +240,7 @@
       "https://curatorial.ro/feed/"
     ],
     "curierulnational.ro": [
-      "https://curierulnational.ro/feed/",
-      "https://moneybuzz.ro/feed/"
+      "https://curierulnational.ro/feed/"
     ],
     "cursdeguvernare.ro": [
       "https://cursdeguvernare.ro/feed"
@@ -371,7 +282,6 @@
       "https://dobrogealive.ro/feed/"
     ],
     "dollo.ro": [
-      "http://www.dollo.ro/feed/",
       "https://www.dollo.ro/feed/"
     ],
     "ebihoreanul.ro": [
@@ -394,17 +304,17 @@
       "https://epitesti.ro/feed"
     ],
     "euractiv.ro": [
-      "http://www.euractiv.ro/rss",
-      "https://www.euractiv.ro/rss.xml"
+      "https://www.euractiv.ro/rss.xml",
+      "http://www.euractiv.ro/rss"
     ],
     "europafm.ro": [
-      "https://www.europafm.ro/category/cea-mai-buna-muzica/stiri-din-muzica/feed/",
+      "https://www.europafm.ro/category/stiri/feed/",
       "https://www.europafm.ro/category/concursuri/feed/",
       "https://www.europafm.ro/category/programe/desteptarea/feed/",
-      "https://www.europafm.ro/category/programe/primele-stiri/feed/",
-      "https://www.europafm.ro/category/stiri/feed/",
       "https://www.europafm.ro/category/stiri/life/feed/",
-      "https://www.europafm.ro/tag/coronavirus/feed/"
+      "https://www.europafm.ro/tag/coronavirus/feed/",
+      "https://www.europafm.ro/category/programe/primele-stiri/feed/",
+      "https://www.europafm.ro/category/cea-mai-buna-muzica/stiri-din-muzica/feed/"
     ],
     "evenimentvalcean.ro": [
       "https://evenimentvalcean.ro/feed/"
@@ -417,13 +327,11 @@
       "https://www.fanatik.ro/feed"
     ],
     "feeds.monitorulsv.ro": [
-      "http://feeds.monitorulsv.ro/AnunturiOnlineMonitorulDeSuceava",
-      "http://feeds.monitorulsv.ro/MonitorulDeSuceava",
       "http://feeds.monitorulsv.ro/MonitorulTV",
-      "http://feeds.monitorulsv.ro/MonitoruldeSuceava"
+      "http://feeds.monitorulsv.ro/MonitorulDeSuceava",
+      "http://feeds.monitorulsv.ro/AnunturiOnlineMonitorulDeSuceava"
     ],
     "financialintelligence.ro": [
-      "http://financialintelligence.ro/feed/",
       "https://financialintelligence.ro/feed/"
     ],
     "focus-energetic.ro": [
@@ -437,28 +345,27 @@
       "https://www.fonduri-structurale.ro/rss.aspx"
     ],
     "forbes.ro": [
-      "http://www.forbes.ro/feed",
       "https://www.forbes.ro/feed"
     ],
     "frf.ro": [
       "https://www.frf.ro/feed/"
     ],
     "funkytravel.ro": [
-      "https://funkytravel.ro/2017/10/11/vacanta-porto-experiente-funky-travel-blog-sfaturi-turistice-portugalia/feed/",
+      "https://funkytravel.ro/feed/",
       "https://funkytravel.ro/category/experiente-vacante-calatorii-travel-blog-funky/feed/",
-      "https://funkytravel.ro/category/funky-spicy-podcast/feed/",
-      "https://funkytravel.ro/feed/"
+      "https://funkytravel.ro/2017/10/11/vacanta-porto-experiente-funky-travel-blog-sfaturi-turistice-portugalia/feed/",
+      "https://funkytravel.ro/category/funky-spicy-podcast/feed/"
     ],
     "g4media.ro": [
       "https://www.g4media.ro/feed"
     ],
     "gadget.ro": [
-      "https://feeds.feedburner.com/gadgetro",
-      "https://gadget.ro/feed/"
+      "https://gadget.ro/feed/",
+      "https://feeds.feedburner.com/gadgetro"
     ],
     "gandul.ro": [
-      "https://www.gandul.ro/emisiuni/altceva-podcast/feed",
-      "https://www.gandul.ro/feed"
+      "https://www.gandul.ro/feed",
+      "https://www.gandul.ro/emisiuni/altceva-podcast/feed"
     ],
     "gazetadambovitei.ro": [
       "https://www.gazetadambovitei.ro/feed/"
@@ -467,7 +374,6 @@
       "https://gazetadecluj.ro/feed/"
     ],
     "gazetademaramures.ro": [
-      "http://www.gazetademaramures.ro/rss",
       "https://www.gazetademaramures.ro/rss"
     ],
     "gds.ro": [
@@ -480,7 +386,6 @@
       "https://www.go4it.ro/feed/"
     ],
     "golazo.ro": [
-      "http://golazo.ro/rss-sports.xml",
       "https://golazo.ro/rss-sports.xml"
     ],
     "gorjeanul.ro": [
@@ -489,60 +394,20 @@
     ],
     "gsp.ro": [
       "https://www.gsp.ro/rss.xml",
+      "https://www.gsp.ro/usr/feed/index20.xml",
       "https://www.gsp.ro/rss/fotbal-99.xml",
       "https://www.gsp.ro/rss/fotbal/liga-1-100.xml",
-      "https://www.gsp.ro/rss/fotbal/liga-2-101.xml",
-      "https://www.gsp.ro/usr/feed/index20.xml"
+      "https://www.gsp.ro/rss/fotbal/liga-2-101.xml"
     ],
     "hotnews.ro": [
-      "http://alerg.ro/acasa/feed",
-      "http://alerg.ro/feed",
-      "http://romaniadeieri.blogspot.com/feeds/posts/default",
-      "http://travelzoom.ro/feed/",
-      "http://www.dollo.ro/feed/",
-      "http://www.hotnews.ro/rss",
-      "http://www.hotnews.ro/rss/actualitate",
-      "http://www.hotnews.ro/rss/economie",
-      "http://www.hotnews.ro/rss/english",
-      "http://www.hotnews.ro/rss/life",
-      "http://www.hotnews.ro/rss/politic",
-      "http://www.hotnews.ro/rss/revista",
-      "http://www.hotnews.ro/rss/sport",
-      "https://feeds.feedburner.com/hotnews/yvoq",
-      "https://feher.live/feed/",
-      "https://hotnews.ro/feed",
-      "https://lacoltulstrazii.wordpress.com/category/hb/feed/",
-      "https://travelzoom.ro/feed/",
-      "https://www.blogger.com/feeds/5435447451078983050/posts/default",
-      "https://www.dollo.ro/feed/",
-      "https://www.hotnews.ro//rss/comentarii_articol_23587058/HOTNEWS_PODCASTS_Caia_Bejan_Calatorii_Episodul_1_Prejudecati_love_hotelurile_din_Japonia_Cuba_Libre",
-      "https://www.hotnews.ro//rss/comentarii_articol_23611835/HOTNEWS_PODCASTS_Caia_Bejan_Calatorii_Episodul_2_Iran_trebuie_stii_daca_vrei_calatoresti_turist_tara_ayatollahilor",
-      "https://www.hotnews.ro//rss/comentarii_articol_23640219/HOTNEWS_PODCASTS_Caia_Bejan_Calatorii_Episodul_3_Turist_inghesuiala_plajele_din_Thailanda_distruse_celebritate_protestele_din_Barcelona_Venetia_impotriva_turismului",
-      "https://www.hotnews.ro//rss/comentarii_articol_23698070/Turism_coronavirus_Caia_Bejan_Calatorii_Episodul_5_Mai_plecam_vacanta_sau_renuntam",
-      "https://www.hotnews.ro//rss/comentarii_articol_24204706/Caia_Bejan_Calatorii_Episodul_7_Este_pregatita_Romania_pentru_localizarea_turismului",
-      "https://www.hotnews.ro//rss/comentarii_articol_24231561/Caia_Bejan_Calatorii_Episodul_9_Liban_gasesti_dincolo_catastrofe_crize_sociale_plus_povestea_lui_Pepe_Abed_parintele_petrecerilor_plaja",
-      "https://www.hotnews.ro//rss/comentarii_articol_24475313/HOTNEWS_PODCASTS_5G_Superputerile_tehnologiei_Episodul_1",
-      "https://www.hotnews.ro//rss/comentarii_articol_24489924/HOTNEWS_PODCASTS_5G_Superputerile_tehnologiei_Episodul_2_Cum_putea_Europa_ajunga_din_urma_Asia_SUA_ceea_priveste_5G",
-      "https://www.hotnews.ro//rss/comentarii_articol_24532299/HOTNEWS_PODCASTS_5G_Superputerile_tehnologiei_Episodul_3_5G_made_Romania_interviu_Dragos_Rebegea_country_manager_Ericsson",
       "https://www.hotnews.ro/rss",
+      "https://hotnews.ro/feed",
       "https://www.hotnews.ro/rss/actualitate",
       "https://www.hotnews.ro/rss/economie",
       "https://www.hotnews.ro/rss/english",
-      "https://www.hotnews.ro/rss/espanol",
       "https://www.hotnews.ro/rss/life",
       "https://www.hotnews.ro/rss/politic",
-      "https://www.hotnews.ro/rss/revista",
-      "https://www.hotnews.ro/rss/science",
-      "https://www.hotnews.ro/rss/sport",
-      "https://www.hotnews.ro/rss/student",
-      "https://www.hotnews.ro:443/rss",
-      "https://www.hotnews.ro:443/rss/actualitate",
-      "https://www.hotnews.ro:443/rss/economie",
-      "https://www.hotnews.ro:443/rss/english",
-      "https://www.hotnews.ro:443/rss/life",
-      "https://www.hotnews.ro:443/rss/politic",
-      "https://www.hotnews.ro:443/rss/revista",
-      "https://www.hotnews.ro:443/rss/sport"
+      "https://www.hotnews.ro/rss/revista"
     ],
     "iasitvlife.ro": [
       "https://iasitvlife.ro/feed/"
@@ -563,62 +428,27 @@
       "https://infooradea.ro/feed/"
     ],
     "informatia-zilei.ro": [
-      "http://informatia-zilei.ro/categoria/actualitatea/feed/",
-      "http://informatia-zilei.ro/categoria/economic/feed/",
-      "http://informatia-zilei.ro/categoria/editorial/feed/",
+      "https://informatia-zilei.ro/feed/",
       "http://informatia-zilei.ro/categoria/locale/feed/",
-      "http://informatia-zilei.ro/categoria/politic/feed/",
-      "http://informatia-zilei.ro/categoria/social/feed/",
-      "http://informatia-zilei.ro/categoria/sport/feed/",
-      "http://informatia-zilei.ro/feed/",
-      "http://informatia-zilei.ro/feed/atom/",
-      "http://www.informatia-zilei.ro/sm/categoria/actualitatea/feed/",
-      "http://www.informatia-zilei.ro/sm/categoria/economic/feed/",
-      "http://www.informatia-zilei.ro/sm/categoria/editorial/feed/",
       "http://www.informatia-zilei.ro/sm/categoria/locale/feed/",
-      "http://www.informatia-zilei.ro/sm/categoria/politic/feed/",
-      "http://www.informatia-zilei.ro/sm/categoria/social/feed/",
-      "http://www.informatia-zilei.ro/sm/categoria/sport/feed/",
+      "http://informatia-zilei.ro/feed/atom/",
       "http://www.informatia-zilei.ro/sm/feed/",
       "http://www.informatia-zilei.ro/sm/feed/atom/",
-      "https://informatia-zilei.ro/feed/"
+      "http://informatia-zilei.ro/categoria/actualitatea/feed/",
+      "http://informatia-zilei.ro/categoria/economic/feed/"
     ],
     "investenergy.ro": [
       "https://www.investenergy.ro/feed/"
     ],
     "iqads.ro": [
+      "https://www.iqads.ro/feed/home.rss",
+      "https://www.iqads.ro/feeds",
       "https://www.iqads.ro/feed/adnews.rss",
       "https://www.iqads.ro/feed/ads.rss",
       "https://www.iqads.ro/feed/alte-creatii.rss",
       "https://www.iqads.ro/feed/ambient.rss",
       "https://www.iqads.ro/feed/articole.rss",
-      "https://www.iqads.ro/feed/books.rss",
-      "https://www.iqads.ro/feed/branding.rss",
-      "https://www.iqads.ro/feed/case-studies.rss",
-      "https://www.iqads.ro/feed/cinema.rss",
-      "https://www.iqads.ro/feed/clipuri-tv.rss",
-      "https://www.iqads.ro/feed/collective.rss",
-      "https://www.iqads.ro/feed/direct-marketing.rss",
-      "https://www.iqads.ro/feed/english.rss",
-      "https://www.iqads.ro/feed/evenimente.rss",
-      "https://www.iqads.ro/feed/expo.rss",
-      "https://www.iqads.ro/feed/home.rss",
-      "https://www.iqads.ro/feed/insider.rss",
-      "https://www.iqads.ro/feed/materiale-video.rss",
-      "https://www.iqads.ro/feed/mobile.rss",
-      "https://www.iqads.ro/feed/neconventional.rss",
-      "https://www.iqads.ro/feed/online.rss",
-      "https://www.iqads.ro/feed/ooh.rss",
-      "https://www.iqads.ro/feed/packaging.rss",
-      "https://www.iqads.ro/feed/posm.rss",
-      "https://www.iqads.ro/feed/printuri.rss",
-      "https://www.iqads.ro/feed/product-placement.rss",
-      "https://www.iqads.ro/feed/spotlight.rss",
-      "https://www.iqads.ro/feed/spoturi-radio.rss",
-      "https://www.iqads.ro/feed/update.rss",
-      "https://www.iqads.ro/feed/user-generated-content.rss",
-      "https://www.iqads.ro/feeds",
-      "https://www.iqads.ro/feeds.rss"
+      "https://www.iqads.ro/feed/books.rss"
     ],
     "juridice.ro": [
       "https://www.juridice.ro/feed"
@@ -628,101 +458,15 @@
     ],
     "jurnalul.antena3.ro": [
       "https://jurnalul.antena3.ro/rss",
+      "https://jurnalul.antena3.ro/rss/tech.xml",
       "https://jurnalul.antena3.ro/rss/anchete.xml",
-      "https://jurnalul.antena3.ro/rss/arte-vizuale.xml",
       "https://jurnalul.antena3.ro/rss/auto.xml",
-      "https://jurnalul.antena3.ro/rss/bani-afaceri.xml",
-      "https://jurnalul.antena3.ro/rss/calatorii.xml",
       "https://jurnalul.antena3.ro/rss/carte.xml",
       "https://jurnalul.antena3.ro/rss/casa.xml",
-      "https://jurnalul.antena3.ro/rss/constructii-proprietati.xml",
       "https://jurnalul.antena3.ro/rss/culinar.xml",
-      "https://jurnalul.antena3.ro/rss/cultura.xml",
-      "https://jurnalul.antena3.ro/rss/economia.xml",
-      "https://jurnalul.antena3.ro/rss/editoriale.xml",
-      "https://jurnalul.antena3.ro/rss/externe.xml",
-      "https://jurnalul.antena3.ro/rss/extrasport.xml",
-      "https://jurnalul.antena3.ro/rss/fashion.xml",
-      "https://jurnalul.antena3.ro/rss/film.xml",
-      "https://jurnalul.antena3.ro/rss/fotbal-intern.xml",
-      "https://jurnalul.antena3.ro/rss/fotbal-international.xml",
-      "https://jurnalul.antena3.ro/rss/frumos-si-sanatos.xml",
-      "https://jurnalul.antena3.ro/rss/gadget.xml",
-      "https://jurnalul.antena3.ro/rss/hobby.xml",
-      "https://jurnalul.antena3.ro/rss/interviuri.xml",
-      "https://jurnalul.antena3.ro/rss/investitii.xml",
-      "https://jurnalul.antena3.ro/rss/medicul-de-familie.xml",
-      "https://jurnalul.antena3.ro/rss/monden.xml",
-      "https://jurnalul.antena3.ro/rss/muzica.xml",
-      "https://jurnalul.antena3.ro/rss/observator.xml",
-      "https://jurnalul.antena3.ro/rss/piata-muncii.xml",
-      "https://jurnalul.antena3.ro/rss/politica.xml",
-      "https://jurnalul.antena3.ro/rss/reportaje.xml",
-      "https://jurnalul.antena3.ro/rss/sanatatea-copilului.xml",
-      "https://jurnalul.antena3.ro/rss/sanatatea-familiei.xml",
-      "https://jurnalul.antena3.ro/rss/special.xml",
-      "https://jurnalul.antena3.ro/rss/sport.xml",
-      "https://jurnalul.antena3.ro/rss/sporturi.xml",
-      "https://jurnalul.antena3.ro/rss/starea-de-sanatate.xml",
-      "https://jurnalul.antena3.ro/rss/stiinta.xml",
-      "https://jurnalul.antena3.ro/rss/stiri.xml",
-      "https://jurnalul.antena3.ro/rss/teatru.xml",
-      "https://jurnalul.antena3.ro/rss/tech.xml",
-      "https://jurnalul.antena3.ro/rss/terapii-complementare.xml",
-      "https://jurnalul.antena3.ro/rss/timp-liber.xml",
-      "https://jurnalul.antena3.ro/rss/trup--minte--suflet.xml",
-      "https://jurnalul.antena3.ro/rss/viata-sanatoasa.xml",
-      "https://jurnalul.antena3.ro/rss/video.xml",
-      "https://jurnalul.antena3.ro/rss/vremea.xml"
+      "https://jurnalul.antena3.ro/rss/cultura.xml"
     ],
     "jurnalul.ro": [
-      "https://jurnalul.antena3.ro/rss",
-      "https://jurnalul.antena3.ro/rss/anchete.xml",
-      "https://jurnalul.antena3.ro/rss/arte-vizuale.xml",
-      "https://jurnalul.antena3.ro/rss/auto.xml",
-      "https://jurnalul.antena3.ro/rss/bani-afaceri.xml",
-      "https://jurnalul.antena3.ro/rss/calatorii.xml",
-      "https://jurnalul.antena3.ro/rss/carte.xml",
-      "https://jurnalul.antena3.ro/rss/casa.xml",
-      "https://jurnalul.antena3.ro/rss/constructii-proprietati.xml",
-      "https://jurnalul.antena3.ro/rss/culinar.xml",
-      "https://jurnalul.antena3.ro/rss/cultura.xml",
-      "https://jurnalul.antena3.ro/rss/economia.xml",
-      "https://jurnalul.antena3.ro/rss/editoriale.xml",
-      "https://jurnalul.antena3.ro/rss/externe.xml",
-      "https://jurnalul.antena3.ro/rss/extrasport.xml",
-      "https://jurnalul.antena3.ro/rss/fashion.xml",
-      "https://jurnalul.antena3.ro/rss/film.xml",
-      "https://jurnalul.antena3.ro/rss/fotbal-intern.xml",
-      "https://jurnalul.antena3.ro/rss/fotbal-international.xml",
-      "https://jurnalul.antena3.ro/rss/frumos-si-sanatos.xml",
-      "https://jurnalul.antena3.ro/rss/gadget.xml",
-      "https://jurnalul.antena3.ro/rss/hobby.xml",
-      "https://jurnalul.antena3.ro/rss/interviuri.xml",
-      "https://jurnalul.antena3.ro/rss/investitii.xml",
-      "https://jurnalul.antena3.ro/rss/medicul-de-familie.xml",
-      "https://jurnalul.antena3.ro/rss/monden.xml",
-      "https://jurnalul.antena3.ro/rss/muzica.xml",
-      "https://jurnalul.antena3.ro/rss/observator.xml",
-      "https://jurnalul.antena3.ro/rss/piata-muncii.xml",
-      "https://jurnalul.antena3.ro/rss/politica.xml",
-      "https://jurnalul.antena3.ro/rss/reportaje.xml",
-      "https://jurnalul.antena3.ro/rss/sanatatea-copilului.xml",
-      "https://jurnalul.antena3.ro/rss/sanatatea-familiei.xml",
-      "https://jurnalul.antena3.ro/rss/special.xml",
-      "https://jurnalul.antena3.ro/rss/sport.xml",
-      "https://jurnalul.antena3.ro/rss/sporturi.xml",
-      "https://jurnalul.antena3.ro/rss/starea-de-sanatate.xml",
-      "https://jurnalul.antena3.ro/rss/stiinta.xml",
-      "https://jurnalul.antena3.ro/rss/stiri.xml",
-      "https://jurnalul.antena3.ro/rss/teatru.xml",
-      "https://jurnalul.antena3.ro/rss/tech.xml",
-      "https://jurnalul.antena3.ro/rss/terapii-complementare.xml",
-      "https://jurnalul.antena3.ro/rss/timp-liber.xml",
-      "https://jurnalul.antena3.ro/rss/trup--minte--suflet.xml",
-      "https://jurnalul.antena3.ro/rss/viata-sanatoasa.xml",
-      "https://jurnalul.antena3.ro/rss/video.xml",
-      "https://jurnalul.antena3.ro/rss/vremea.xml",
       "https://jurnalul.ro/rss",
       "https://jurnalul.ro/rss/anchete.xml",
       "https://jurnalul.ro/rss/arte-vizuale.xml",
@@ -730,42 +474,7 @@
       "https://jurnalul.ro/rss/bani-afaceri.xml",
       "https://jurnalul.ro/rss/calatorii.xml",
       "https://jurnalul.ro/rss/carte.xml",
-      "https://jurnalul.ro/rss/casa.xml",
-      "https://jurnalul.ro/rss/constructii-proprietati.xml",
-      "https://jurnalul.ro/rss/culinar.xml",
-      "https://jurnalul.ro/rss/cultura.xml",
-      "https://jurnalul.ro/rss/economia.xml",
-      "https://jurnalul.ro/rss/externe.xml",
-      "https://jurnalul.ro/rss/extrasport.xml",
-      "https://jurnalul.ro/rss/fashion.xml",
-      "https://jurnalul.ro/rss/film.xml",
-      "https://jurnalul.ro/rss/fotbal-intern.xml",
-      "https://jurnalul.ro/rss/fotbal-international.xml",
-      "https://jurnalul.ro/rss/frumos-si-sanatos.xml",
-      "https://jurnalul.ro/rss/hobby.xml",
-      "https://jurnalul.ro/rss/interviuri.xml",
-      "https://jurnalul.ro/rss/investitii.xml",
-      "https://jurnalul.ro/rss/it.xml",
-      "https://jurnalul.ro/rss/medicul-de-familie.xml",
-      "https://jurnalul.ro/rss/monden.xml",
-      "https://jurnalul.ro/rss/muzica.xml",
-      "https://jurnalul.ro/rss/observator.xml",
-      "https://jurnalul.ro/rss/piata-muncii.xml",
-      "https://jurnalul.ro/rss/politica.xml",
-      "https://jurnalul.ro/rss/reportaje.xml",
-      "https://jurnalul.ro/rss/sanatatea-copilului.xml",
-      "https://jurnalul.ro/rss/sanatatea-familiei.xml",
-      "https://jurnalul.ro/rss/sport.xml",
-      "https://jurnalul.ro/rss/sporturi.xml",
-      "https://jurnalul.ro/rss/starea-de-sanatate.xml",
-      "https://jurnalul.ro/rss/stiinta.xml",
-      "https://jurnalul.ro/rss/stiri.xml",
-      "https://jurnalul.ro/rss/teatru.xml",
-      "https://jurnalul.ro/rss/terapii-complementare.xml",
-      "https://jurnalul.ro/rss/timp-liber.xml",
-      "https://jurnalul.ro/rss/viata-sanatoasa.xml",
-      "https://jurnalul.ro/rss/video.xml",
-      "https://jurnalul.ro/rss/vremea.xml"
+      "https://jurnalul.ro/rss/casa.xml"
     ],
     "jurnaluldearges.ro": [
       "https://jurnaluldearges.ro/feed/"
@@ -792,17 +501,9 @@
       "https://www.mediafax.ro/rss/comunicate/",
       "https://www.mediafax.ro/rss/cultura-media/",
       "https://www.mediafax.ro/rss/economic",
-      "https://www.mediafax.ro/rss/economic/",
       "https://www.mediafax.ro/rss/evenimente/",
       "https://www.mediafax.ro/rss/externe",
-      "https://www.mediafax.ro/rss/externe/",
-      "https://www.mediafax.ro/rss/justitie/",
-      "https://www.mediafax.ro/rss/life-inedit/",
-      "https://www.mediafax.ro/rss/politic/",
-      "https://www.mediafax.ro/rss/revista-presei/",
-      "https://www.mediafax.ro/rss/social",
-      "https://www.mediafax.ro/rss/social/",
-      "https://www.mediafax.ro/rss/sport/"
+      "https://www.mediafax.ro/rss/justitie/"
     ],
     "medicalmanager.ro": [
       "https://www.medicalmanager.ro/feed/"
@@ -826,7 +527,6 @@
       "https://moneymoney.ro/feed/"
     ],
     "monitorulcj.ro": [
-      "http://www.monitorulcj.ro/rss/",
       "https://www.monitorulcj.ro/rss"
     ],
     "monitoruldesalaj.ro": [
@@ -863,7 +563,6 @@
       "https://www.nwradu.ro/feed/"
     ],
     "obiectivdesuceava.ro": [
-      "http://www.obiectivdesuceava.ro/feed/",
       "https://www.obiectivdesuceava.ro/feed/"
     ],
     "observatorcultural.ro": [
@@ -906,11 +605,9 @@
       "https://www.peroz.ro/rss"
     ],
     "piatafinanciara.ro": [
-      "http://www.piatafinanciara.ro/feed/",
       "https://www.piatafinanciara.ro/feed/"
     ],
     "playtech.ro": [
-      "http://playtech.ro/feed/",
       "https://playtech.ro/feed/",
       "https://playtech.ro/stiri/feed"
     ],
@@ -924,7 +621,6 @@
       "https://www.prahovamedicala.ro/feed/"
     ],
     "pressalert.ro": [
-      "http://www.pressalert.ro/feed/",
       "https://www.pressalert.ro/feed/"
     ],
     "presshub.ro": [
@@ -947,7 +643,6 @@
       "https://www.protv.ro/stiri/rss"
     ],
     "punctul.ro": [
-      "http://punctul.ro/feed/",
       "https://punctul.ro/feed/",
       "https://www.punctul.ro/feed/"
     ],
@@ -959,7 +654,6 @@
       "https://www.qmagazine.ro/feed/atom/"
     ],
     "radiocluj.ro": [
-      "http://www.radiocluj.ro/feed/",
       "https://www.radiocluj.ro/feed/"
     ],
     "radioconstanta.ro": [
@@ -984,8 +678,7 @@
       "https://reper24.ro/feed/"
     ],
     "replicaonline.ro": [
-      "https://www.replicaonline.ro/rss",
-      "https://www.replicaonline.ro/rss/"
+      "https://www.replicaonline.ro/rss"
     ],
     "republica.ro": [
       "https://republica.ro/rss"
@@ -1001,8 +694,8 @@
       "https://revistacariere.ro/feed/"
     ],
     "revistaprogresiv.ro": [
-      "https://revistaprogresiv.ro/news.xml",
-      "https://revistaprogresiv.ro/rss/index.xml"
+      "https://revistaprogresiv.ro/rss/index.xml",
+      "https://revistaprogresiv.ro/news.xml"
     ],
     "ripostapenet.ro": [
       "https://ripostapenet.ro/feed/"
@@ -1014,8 +707,6 @@
       "http://www.romaniapozitiva.ro/feed/"
     ],
     "rss.stirileprotv.ro": [
-      "http://rss.stirileprotv.ro",
-      "http://rss.stirileprotv.ro/",
       "https://rss.stirileprotv.ro/"
     ],
     "rugbyromania.ro": [
@@ -1049,15 +740,14 @@
       "https://spotmedia.ro/feed"
     ],
     "spynews.ro": [
-      "https://spynews.ro/rss/",
-      "https://spynews.ro/rss//"
+      "https://spynews.ro/rss/"
     ],
     "start-up.ro": [
       "https://start-up.ro/feed/",
+      "https://www.start-up.ro/feed/",
       "https://start-up.ro/subiecte/google-podcasts/feed/",
       "https://start-up.ro/subiecte/nohack-podcast/feed/",
-      "https://start-up.ro/subiecte/work-in-progress-podcast/feed/",
-      "https://www.start-up.ro/feed/"
+      "https://start-up.ro/subiecte/work-in-progress-podcast/feed/"
     ],
     "startupcafe.ro": [
       "https://startupcafe.ro/feed"
@@ -1069,12 +759,9 @@
       "https://stiridetimisoara.ro/feed"
     ],
     "stiriest.ro": [
-      "http://stiriest.ro/feed/",
       "https://stiriest.ro/feed/"
     ],
     "stirileprotv.ro": [
-      "http://rss.stirileprotv.ro",
-      "http://rss.stirileprotv.ro/",
       "https://rss.stirileprotv.ro/"
     ],
     "stiripesurse.ro": [
@@ -1090,7 +777,6 @@
       "https://www.thediplomat.ro/feed/"
     ],
     "timisplus.ro": [
-      "http://timisplus.ro/feed/",
       "https://timisplus.ro/feed/"
     ],
     "timponline.ro": [
@@ -1109,7 +795,6 @@
       "https://transport-business.ro/feed/"
     ],
     "travelzoom.ro": [
-      "http://travelzoom.ro/feed/",
       "https://travelzoom.ro/feed/"
     ],
     "tvmania.ro": [
@@ -1178,7 +863,6 @@
       "https://www.autocritica.ro/feed/"
     ],
     "www.automarket.ro": [
-      "http://www.automarket.ro/rss/",
       "https://www.automarket.ro/rss/"
     ],
     "www.avantaje.ro": [
@@ -1201,32 +885,27 @@
       "https://www.bizbrasov.ro/feed/"
     ],
     "www.bucurestifm.ro": [
-      "http://www.bucurestifm.ro/feed/",
       "https://www.bucurestifm.ro/feed/"
     ],
     "www.bugetul.ro": [
       "https://www.bugetul.ro/feed/"
     ],
     "www.bursa.ro": [
-      "http://www.bursa.ro/_rss/?t=ens",
-      "http://www.bursa.ro/_rss/?t=tz",
-      "http://www.bursa.ro/_rss/?t=tzs",
       "https://www.bursa.ro/_rss/?t=ens",
+      "https://www.bursa.ro/_rss/?t=tzs",
       "https://www.bursa.ro/_rss/?t=pcaps",
-      "https://www.bursa.ro/_rss/?t=tzs"
+      "http://www.bursa.ro/_rss/?t=tz"
     ],
     "www.businessmagazin.ro": [
-      "https://www.businessmagazin.ro/rss-feed.xml?5539",
-      "https://www.businessmagazin.ro/rss-feed.xml?5541"
+      "https://www.businessmagazin.ro/rss-feed.xml?5539=",
+      "https://www.businessmagazin.ro/rss-feed.xml?5541="
     ],
     "www.businesspress.ro": [
-      "http://www.businesspress.ro/feed/",
       "https://www.businesspress.ro/feed/"
     ],
     "www.bzi.ro": [
-      "http://www.bzi.ro/rss",
-      "https://www.bzi.ro/feed",
-      "https://www.bzi.ro/rss"
+      "https://www.bzi.ro/rss",
+      "https://www.bzi.ro/feed"
     ],
     "www.cancan.ro": [
       "https://www.cancan.ro/feed"
@@ -1237,130 +916,35 @@
     "www.christianpost.com": [
       "https://www.christianpost.com/business/rss",
       "https://www.christianpost.com/category/business/rss",
-      "https://www.christianpost.com/category/church-ministries/rss",
-      "https://www.christianpost.com/category/education/rss",
-      "https://www.christianpost.com/category/entertainment/rss",
-      "https://www.christianpost.com/category/featured-news/rss",
-      "https://www.christianpost.com/category/living/rss",
       "https://www.christianpost.com/category/politics/rss",
-      "https://www.christianpost.com/category/sports/rss",
-      "https://www.christianpost.com/category/us/rss",
       "https://www.christianpost.com/category/world/rss",
       "https://www.christianpost.com/feed.xml",
       "https://www.christianpost.com/opinion/rss",
       "https://www.christianpost.com/rss",
-      "https://www.christianpost.com/rss/feed/",
-      "https://www.christianpost.com:443/business/rss",
-      "https://www.christianpost.com:443/category/business/rss",
-      "https://www.christianpost.com:443/category/church-ministries/rss",
-      "https://www.christianpost.com:443/category/education/rss",
-      "https://www.christianpost.com:443/category/entertainment/rss",
-      "https://www.christianpost.com:443/category/featured-news/rss",
-      "https://www.christianpost.com:443/category/living/rss",
-      "https://www.christianpost.com:443/category/politics/rss",
-      "https://www.christianpost.com:443/category/sports/rss",
-      "https://www.christianpost.com:443/category/us/rss",
-      "https://www.christianpost.com:443/category/world/rss",
-      "https://www.christianpost.com:443/opinion/rss",
-      "https://www.christianpost.com:443/rss",
-      "https://www.christianpost.com:443/rss/feed/"
+      "https://www.christianpost.com/rss/feed/"
     ],
     "www.comunicatedepresa.ro": [
-      "https://www.comunicatedepresa.ro/atom/comunicate/administratie-publica.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/agricultura.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/arhitectura-design.xml",
       "https://www.comunicatedepresa.ro/atom/comunicate/auto.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/banci-asigurari.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/constructii.xml",
       "https://www.comunicatedepresa.ro/atom/comunicate/csr.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/cursuri.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/educatie-cultura.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/energie.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/farmaceutic.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/finante-contabilitate.xml",
       "https://www.comunicatedepresa.ro/atom/comunicate/hr.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/industrie.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/institutii-publice.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/internet.xml",
       "https://www.comunicatedepresa.ro/atom/comunicate/it-c.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/juridic.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/logistica-transport.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/media-publicitate.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/monden-lifestyle.xml",
       "https://www.comunicatedepresa.ro/atom/comunicate/ong.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/religie.xml",
       "https://www.comunicatedepresa.ro/atom/comunicate/retail.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/sanatate.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/sport.xml",
-      "https://www.comunicatedepresa.ro/atom/comunicate/tehnologie.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate-evenimente.xml",
       "https://www.comunicatedepresa.ro/rss/comunicate.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/administratie-publica.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/afaceri.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/agricultura.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/arhitectura-design.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/auto.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/banci-asigurari.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/comunicate-de-top.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/comunicatele-zilei.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/constructii.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/csr.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/csrcovid19.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/cursuri.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/educatie-cultura.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/energie.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/horeca.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/industrie.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/institutii-publice.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/internet.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/it-c.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/juridic.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/logistica-transport.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/media-publicitate.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/monden-lifestyle.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/ong.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/religie.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/retail.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/sanatate.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/social.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/sport.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/stiinta-cercetare.xml",
-      "https://www.comunicatedepresa.ro/rss/comunicate/tehnologie.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/administratie-publica.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/agricultura.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/arta-entertainment.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/auto.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/constructii.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/educatie-cultura.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/energie.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/finante-contabilitate.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/horeca.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/imobiliare.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/internet.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/it-c.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/juridic.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/logistica-transport.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/media-publicitate.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/religie.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/social.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/sport.xml",
-      "https://www.comunicatedepresa.ro/rss/evenimente/turism.xml"
+      "https://www.comunicatedepresa.ro/rss/comunicate/afaceri.xml"
     ],
     "www.connect.ro": [
-      "http://www.connect.ro/feed/",
       "https://www.connect.ro/feed/"
     ],
     "www.contributors.ro": [
-      "http://www.contributors.ro/feed/",
       "https://www.contributors.ro/feed/"
     ],
     "www.cotidianul.ro": [
+      "https://www.cotidianul.ro/feed/",
       "https://www.cotidianul.ro/articole/actualitate/feed/",
       "https://www.cotidianul.ro/articole/cultura/feed/",
       "https://www.cotidianul.ro/articole/editorial/feed/",
-      "https://www.cotidianul.ro/articole/politica/feed/",
-      "https://www.cotidianul.ro/feed/"
+      "https://www.cotidianul.ro/articole/politica/feed/"
     ],
     "www.criticarad.ro": [
       "https://www.criticarad.ro/feed/"
@@ -1370,8 +954,8 @@
       "https://www.csid.ro/rss/"
     ],
     "www.ct100.ro": [
-      "https://www.ct100.ro/ct100-ro-stiri-din-constanta-la-un-click-distanta/feed/",
-      "https://www.ct100.ro/feed/"
+      "https://www.ct100.ro/feed/",
+      "https://www.ct100.ro/ct100-ro-stiri-din-constanta-la-un-click-distanta/feed/"
     ],
     "www.descopera.ro": [
       "https://www.descopera.ro/feed"
@@ -1406,17 +990,17 @@
       "https://www.elle.ro/feed"
     ],
     "www.euractiv.ro": [
-      "http://www.euractiv.ro/rss",
-      "https://www.euractiv.ro/rss.xml"
+      "https://www.euractiv.ro/rss.xml",
+      "http://www.euractiv.ro/rss"
     ],
     "www.europafm.ro": [
-      "https://www.europafm.ro/category/cea-mai-buna-muzica/stiri-din-muzica/feed/",
+      "https://www.europafm.ro/category/stiri/feed/",
       "https://www.europafm.ro/category/concursuri/feed/",
       "https://www.europafm.ro/category/programe/desteptarea/feed/",
-      "https://www.europafm.ro/category/programe/primele-stiri/feed/",
-      "https://www.europafm.ro/category/stiri/feed/",
       "https://www.europafm.ro/category/stiri/life/feed/",
-      "https://www.europafm.ro/tag/coronavirus/feed/"
+      "https://www.europafm.ro/tag/coronavirus/feed/",
+      "https://www.europafm.ro/category/programe/primele-stiri/feed/",
+      "https://www.europafm.ro/category/cea-mai-buna-muzica/stiri-din-muzica/feed/"
     ],
     "www.fanatik.ro": [
       "https://www.fanatik.ro/feed"
@@ -1429,7 +1013,6 @@
       "https://www.fonduri-structurale.ro/rss.aspx"
     ],
     "www.forbes.ro": [
-      "http://www.forbes.ro/feed",
       "https://www.forbes.ro/feed"
     ],
     "www.frf.ro": [
@@ -1440,14 +1023,13 @@
       "https://www.g4media.ro/feed-your-brain/feed"
     ],
     "www.gandul.ro": [
-      "https://www.gandul.ro/emisiuni/altceva-podcast/feed",
-      "https://www.gandul.ro/feed"
+      "https://www.gandul.ro/feed",
+      "https://www.gandul.ro/emisiuni/altceva-podcast/feed"
     ],
     "www.gazetadambovitei.ro": [
       "https://www.gazetadambovitei.ro/feed/"
     ],
     "www.gazetademaramures.ro": [
-      "http://www.gazetademaramures.ro/rss",
       "https://www.gazetademaramures.ro/rss"
     ],
     "www.gds.ro": [
@@ -1461,10 +1043,10 @@
     ],
     "www.gsp.ro": [
       "https://www.gsp.ro/rss.xml",
+      "https://www.gsp.ro/usr/feed/index20.xml",
       "https://www.gsp.ro/rss/fotbal-99.xml",
       "https://www.gsp.ro/rss/fotbal/liga-1-100.xml",
-      "https://www.gsp.ro/rss/fotbal/liga-2-101.xml",
-      "https://www.gsp.ro/usr/feed/index20.xml"
+      "https://www.gsp.ro/rss/fotbal/liga-2-101.xml"
     ],
     "www.idevice.ro": [
       "https://www.idevice.ro/feed/"
@@ -1476,39 +1058,14 @@
       "https://www.investenergy.ro/feed/"
     ],
     "www.iqads.ro": [
+      "https://www.iqads.ro/feed/home.rss",
+      "https://www.iqads.ro/feeds",
       "https://www.iqads.ro/feed/adnews.rss",
       "https://www.iqads.ro/feed/ads.rss",
       "https://www.iqads.ro/feed/alte-creatii.rss",
       "https://www.iqads.ro/feed/ambient.rss",
       "https://www.iqads.ro/feed/articole.rss",
-      "https://www.iqads.ro/feed/books.rss",
-      "https://www.iqads.ro/feed/branding.rss",
-      "https://www.iqads.ro/feed/case-studies.rss",
-      "https://www.iqads.ro/feed/cinema.rss",
-      "https://www.iqads.ro/feed/clipuri-tv.rss",
-      "https://www.iqads.ro/feed/collective.rss",
-      "https://www.iqads.ro/feed/direct-marketing.rss",
-      "https://www.iqads.ro/feed/emm.rss",
-      "https://www.iqads.ro/feed/english.rss",
-      "https://www.iqads.ro/feed/evenimente.rss",
-      "https://www.iqads.ro/feed/expo.rss",
-      "https://www.iqads.ro/feed/home.rss",
-      "https://www.iqads.ro/feed/insider.rss",
-      "https://www.iqads.ro/feed/materiale-video.rss",
-      "https://www.iqads.ro/feed/mobile.rss",
-      "https://www.iqads.ro/feed/neconventional.rss",
-      "https://www.iqads.ro/feed/online.rss",
-      "https://www.iqads.ro/feed/ooh.rss",
-      "https://www.iqads.ro/feed/packaging.rss",
-      "https://www.iqads.ro/feed/posm.rss",
-      "https://www.iqads.ro/feed/printuri.rss",
-      "https://www.iqads.ro/feed/product-placement.rss",
-      "https://www.iqads.ro/feed/spotlight.rss",
-      "https://www.iqads.ro/feed/spoturi-radio.rss",
-      "https://www.iqads.ro/feed/update.rss",
-      "https://www.iqads.ro/feed/user-generated-content.rss",
-      "https://www.iqads.ro/feeds",
-      "https://www.iqads.ro/feeds.rss"
+      "https://www.iqads.ro/feed/books.rss"
     ],
     "www.juridice.ro": [
       "https://www.juridice.ro/feed"
@@ -1521,54 +1078,40 @@
       "https://www.mai.gov.ro/feed/"
     ],
     "www.mediafax.ro": [
-      "https://www.mediafax.ro/english/feed",
       "https://www.mediafax.ro/feed",
       "https://www.mediafax.ro/rss",
+      "https://zoom.mediafax.ro/rss/",
+      "https://www.mediafax.ro/english/feed",
       "https://www.mediafax.ro/rss.com/feed",
       "https://www.mediafax.ro/rss/comunicate/",
       "https://www.mediafax.ro/rss/cultura-media/",
-      "https://www.mediafax.ro/rss/economic",
-      "https://www.mediafax.ro/rss/economic/",
-      "https://www.mediafax.ro/rss/evenimente/",
-      "https://www.mediafax.ro/rss/externe",
-      "https://www.mediafax.ro/rss/externe/",
-      "https://www.mediafax.ro/rss/justitie/",
-      "https://www.mediafax.ro/rss/life-inedit/",
-      "https://www.mediafax.ro/rss/politic/",
-      "https://www.mediafax.ro/rss/revista-presei/",
-      "https://www.mediafax.ro/rss/social",
-      "https://www.mediafax.ro/rss/social/",
-      "https://www.mediafax.ro/rss/sport/",
-      "https://zoom.mediafax.ro/rss/"
+      "https://www.mediafax.ro/rss/economic"
     ],
     "www.medicalmanager.ro": [
       "https://www.medicalmanager.ro/feed/"
     ],
     "www.mobilissimo.ro": [
-      "http://feeds.feedburner.com/mobilissimo-stiri-telefoane",
-      "https://feeds.feedburner.com/ceasuri-inteligente-mobilissimo",
-      "https://feeds.feedburner.com/galerii-foto-mobilissimo",
-      "https://feeds.feedburner.com/galerii-video-mobilissimo",
       "https://feeds.feedburner.com/mobilissimo-stiri-telefoane",
+      "https://feeds.feedburner.com/galerii-foto-mobilissimo",
       "https://feeds.feedburner.com/recenzii-mobilissimo",
       "https://feeds.feedburner.com/tablete-mobilissimo",
-      "https://feeds.feedburner.com/telefoane-mobilissimo"
+      "https://feeds.feedburner.com/telefoane-mobilissimo",
+      "https://feeds.feedburner.com/ceasuri-inteligente-mobilissimo",
+      "https://feeds.feedburner.com/galerii-video-mobilissimo"
     ],
     "www.mobzine.ro": [
       "https://www.mobzine.ro/feed/"
     ],
     "www.monitorulcj.ro": [
-      "http://www.monitorulcj.ro/rss/",
       "https://www.monitorulcj.ro/rss"
     ],
     "www.monitorulexpres.ro": [
       "https://www.monitorulexpres.ro/feed/"
     ],
     "www.monitorulsv.ro": [
-      "http://feeds.monitorulsv.ro/AnunturiOnlineMonitorulDeSuceava",
-      "http://feeds.monitorulsv.ro/MonitorulDeSuceava",
       "http://feeds.monitorulsv.ro/MonitorulTV",
-      "http://feeds.monitorulsv.ro/MonitoruldeSuceava"
+      "http://feeds.monitorulsv.ro/MonitorulDeSuceava",
+      "http://feeds.monitorulsv.ro/AnunturiOnlineMonitorulDeSuceava"
     ],
     "www.national.ro": [
       "https://www.national.ro/feed/"
@@ -1583,7 +1126,6 @@
       "https://www.nwradu.ro/feed/"
     ],
     "www.obiectivdesuceava.ro": [
-      "http://www.obiectivdesuceava.ro/feed/",
       "https://www.obiectivdesuceava.ro/feed/"
     ],
     "www.observatorcultural.ro": [
@@ -1609,24 +1151,12 @@
       "https://www.peroz.ro/rss"
     ],
     "www.piatafinanciara.ro": [
-      "http://www.piatafinanciara.ro/feed/",
       "https://www.piatafinanciara.ro/feed/"
     ],
     "www.prahovabusiness.ro": [
-      "http://bucurestibusiness.ro/feed/",
-      "http://constantabusiness.ro/feed/",
-      "https://bucurestibusiness.ro/feed/",
-      "https://clinic-online.ro/feed/",
-      "https://constructiismart.ro/feed/",
-      "https://expertmedical.info/feed/",
-      "https://newsmedical.ro/feed/",
-      "https://www.prahovabusiness.ro/feed/",
-      "https://www.prahovamedicala.ro/feed/",
-      "https://www.reusita.ro/feed.xml",
-      "https://www.reusita.ro/news.xml"
+      "https://www.prahovabusiness.ro/feed/"
     ],
     "www.pressalert.ro": [
-      "http://www.pressalert.ro/feed/",
       "https://www.pressalert.ro/feed/"
     ],
     "www.presshub.ro": [
@@ -1650,7 +1180,6 @@
       "https://www.qmagazine.ro/feed/atom/"
     ],
     "www.radiocluj.ro": [
-      "http://www.radiocluj.ro/feed/",
       "https://www.radiocluj.ro/feed/"
     ],
     "www.radioconstanta.ro": [
@@ -1666,12 +1195,11 @@
       "https://www.rador.ro/feed/"
     ],
     "www.replicaonline.ro": [
-      "https://www.replicaonline.ro/rss",
-      "https://www.replicaonline.ro/rss/"
+      "https://www.replicaonline.ro/rss"
     ],
     "www.retail-fmcg.ro": [
-      "http://feeds.feedburner.com/RetailFmcg",
-      "https://www.retail-fmcg.ro/feed"
+      "https://www.retail-fmcg.ro/feed",
+      "http://feeds.feedburner.com/RetailFmcg"
     ],
     "www.revistabiz.ro": [
       "https://www.revistabiz.ro/feed/"
@@ -1718,15 +1246,13 @@
       "https://www.wall-street.ro/rssfeeds/index.xml"
     ],
     "www.zf.ro": [
-      "http://www.zf.ro/rss.xml",
-      "http://www.zf.ro/rss/banci-si-asigurari/",
+      "https://www.zf.ro/rss.xml",
       "http://www.zf.ro/rss/business-hi-tech/",
-      "http://www.zf.ro/rss/companii/",
       "http://www.zf.ro/rss/zf-24/",
-      "https://www.zf.ro/rss.xml"
+      "http://www.zf.ro/rss/banci-si-asigurari/",
+      "http://www.zf.ro/rss/companii/"
     ],
     "www.zhd.ro": [
-      "http://www.zhd.ro/feed/",
       "https://www.zhd.ro/feed/"
     ],
     "www.zi-de-zi.ro": [
@@ -1736,7 +1262,6 @@
       "https://www.ziaruldeiasi.ro/rss"
     ],
     "www.ziarulmetropolis.ro": [
-      "http://www.ziarulmetropolis.ro/feed/",
       "https://www.ziarulmetropolis.ro/feed/"
     ],
     "www.ziarulzigzag.ro": [
@@ -1750,7 +1275,6 @@
       "https://www.ziuaconstanta.ro/rss/toate-stirile.html"
     ],
     "www.ziuadevest.ro": [
-      "http://www.ziuadevest.ro/rsslatest.xml",
       "https://www.ziuadevest.ro/feed/",
       "https://www.ziuadevest.ro/rsslatest.xml"
     ],
@@ -1761,15 +1285,13 @@
       "https://zcj.ro/feed/"
     ],
     "zf.ro": [
-      "http://www.zf.ro/rss.xml",
-      "http://www.zf.ro/rss/banci-si-asigurari/",
+      "https://www.zf.ro/rss.xml",
       "http://www.zf.ro/rss/business-hi-tech/",
-      "http://www.zf.ro/rss/companii/",
       "http://www.zf.ro/rss/zf-24/",
-      "https://www.zf.ro/rss.xml"
+      "http://www.zf.ro/rss/banci-si-asigurari/",
+      "http://www.zf.ro/rss/companii/"
     ],
     "zhd.ro": [
-      "http://www.zhd.ro/feed/",
       "https://www.zhd.ro/feed/"
     ],
     "zi-de-zi.ro": [
@@ -1794,7 +1316,6 @@
       "https://ziarullumina.ro/rss"
     ],
     "ziarulmetropolis.ro": [
-      "http://www.ziarulmetropolis.ro/feed/",
       "https://www.ziarulmetropolis.ro/feed/"
     ],
     "ziarulunirea.ro": [
@@ -1811,12 +1332,10 @@
       "https://www.ziuaconstanta.ro/rss/toate-stirile.html"
     ],
     "ziuadevest.ro": [
-      "http://www.ziuadevest.ro/rsslatest.xml",
       "https://www.ziuadevest.ro/feed/",
       "https://www.ziuadevest.ro/rsslatest.xml"
     ],
     "zonait.ro": [
-      "https://moneymoney.ro/feed/",
       "https://zonait.ro/feed/"
     ],
     "zoom.mediafax.ro": [

@@ -2,7 +2,7 @@
   "country_code": "RO",
   "language_code": "EN",
   "total_domains": 39,
-  "total_feeds": 50,
+  "total_feeds": 48,
   "feeds": {
     "amsonline.ro": [
       "https://amsonline.ro/feed/"
@@ -14,7 +14,7 @@
       "https://www.baniinostri.ro/feed/"
     ],
     "businessmagazin.ro": [
-      "https://www.businessmagazin.ro/rss-feed.xml?5541"
+      "https://www.businessmagazin.ro/rss-feed.xml?5541="
     ],
     "capital.ro": [
       "https://www.capital.ro/feed"
@@ -23,8 +23,8 @@
       "https://ciao.ro/feed/"
     ],
     "coolgirl.ro": [
-      "https://coolgirl.ro/feed/",
-      "https://coolgirl.ro/home/feed/"
+      "https://coolgirl.ro/home/feed/",
+      "https://coolgirl.ro/feed/"
     ],
     "descopera.ro": [
       "https://www.descopera.ro/feed"
@@ -33,8 +33,8 @@
       "https://dilemaveche.ro/rss/index"
     ],
     "e-joy.ro": [
-      "https://e-joy.ro/feed/",
-      "https://e-joy.ro/home/feed/"
+      "https://e-joy.ro/home/feed/",
+      "https://e-joy.ro/feed/"
     ],
     "elle.ro": [
       "https://www.elle.ro/feed"
@@ -43,12 +43,11 @@
       "https://www.femeia.ro/feed/"
     ],
     "forbes.ro": [
-      "http://www.forbes.ro/feed",
       "https://www.forbes.ro/feed"
     ],
     "formula-as.ro": [
-      "https://www.formula-as.ro/feed/",
-      "https://www.formula-as.ro/home-desktop-mobile/feed/"
+      "https://www.formula-as.ro/home-desktop-mobile/feed/",
+      "https://www.formula-as.ro/feed/"
     ],
     "historia.ro": [
       "https://historia.ro/rss/index"
@@ -69,7 +68,6 @@
       "https://www.opiniastudenteasca.ro/feed"
     ],
     "piatafinanciara.ro": [
-      "http://www.piatafinanciara.ro/feed/",
       "https://www.piatafinanciara.ro/feed/"
     ],
     "promotor.ro": [

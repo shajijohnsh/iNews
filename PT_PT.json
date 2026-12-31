@@ -1,8 +1,8 @@
 {
   "country_code": "PT",
   "language_code": "PT",
-  "total_domains": 317,
-  "total_feeds": 1087,
+  "total_domains": 314,
+  "total_feeds": 643,
   "feeds": {
     "24.sapo.pt": [
       "https://24.sapo.pt/feed",
@@ -28,8 +28,8 @@
       "https://www.agendalx.pt/feed/"
     ],
     "agroportal.pt": [
-      "https://www.agroportal.pt/categoria/blogs/feed/",
-      "https://www.agroportal.pt/feed/"
+      "https://www.agroportal.pt/feed/",
+      "https://www.agroportal.pt/categoria/blogs/feed/"
     ],
     "airinformacao.pt": [
       "https://www.airinformacao.pt/feed/"
@@ -97,11 +97,10 @@
       "https://www.cascais.pt/rss.xml"
     ],
     "cgtp.pt": [
-      "http://www.cgtp.pt/?format=feed&type=rss",
+      "https://www.cgtp.pt/?format=feed&type=rss",
       "https://cgtp.pt/?format=feed&type=atom",
       "https://cgtp.pt/?format=feed&type=rss",
-      "https://www.cgtp.pt/?format=feed&type=atom",
-      "https://www.cgtp.pt/?format=feed&type=rss"
+      "https://www.cgtp.pt/?format=feed&type=atom"
     ],
     "chmagazine.pt": [
       "http://feeds.feedburner.com/canelaehortela2"
@@ -133,17 +132,9 @@
       "https://www.cm-valongo.pt/pages/546.rss",
       "https://www.cm-valongo.pt/pages/547.rss"
     ],
-    "cm-valongo.pt:443": [
-      "https://www.cm-valongo.pt:443/pages/546.rss",
-      "https://www.cm-valongo.pt:443/pages/547.rss"
-    ],
     "cm-viladoconde.pt": [
       "https://www.cm-viladoconde.pt/pages/rss-feed%2Frss-eventos.rss",
       "https://www.cm-viladoconde.pt/pages/rss-feed%2Frss-noticias.rss"
-    ],
-    "cm-viladoconde.pt:443": [
-      "https://www.cm-viladoconde.pt:443/pages/rss-feed%2Frss-eventos.rss",
-      "https://www.cm-viladoconde.pt:443/pages/rss-feed%2Frss-noticias.rss"
     ],
     "cm-viseu.pt": [
       "https://cm-viseu.pt/pt/noticias/rss.php",
@@ -156,8 +147,8 @@
       "https://cnnportugal.iol.pt/rss.xml"
     ],
     "comumonline.com": [
-      "https://www.comumonline.com/algo-esta-a-acontecer-por-aqui/feed/",
-      "https://www.comumonline.com/feed/"
+      "https://www.comumonline.com/feed/",
+      "https://www.comumonline.com/algo-esta-a-acontecer-por-aqui/feed/"
     ],
     "construir.pt": [
       "https://www.construir.pt/feed/rss"
@@ -182,7 +173,6 @@
       "https://sapo.pt/rss/desporto/ultimas"
     ],
     "dge.mec.pt": [
-      "http://www.dge.mec.pt/rss.xml",
       "https://www.dge.mec.pt/rss.xml"
     ],
     "diariocoimbra.pt": [
@@ -199,10 +189,10 @@
       "https://www.distribuicaohoje.com/feed/"
     ],
     "dnoticias.pt": [
-      "https://www.dnoticias.pt/rss/casos-do-dia.xml",
       "https://www.dnoticias.pt/rss/home.xml",
       "https://www.dnoticias.pt/rss/madeira.xml",
-      "https://www.dnoticias.pt/rss/pais.xml"
+      "https://www.dnoticias.pt/rss/pais.xml",
+      "https://www.dnoticias.pt/rss/casos-do-dia.xml"
     ],
     "e-global.pt": [
       "https://e-global.pt/feed/",
@@ -215,9 +205,8 @@
     "eixos.com.br": [
       "https://eixos.com.br/feed/",
       "https://eixos.com.br/tag/industria-naval/feed/",
-      "https://eixos.com.br/videos-e-podcasts/ao-vivo/feed/",
       "https://eixos.com.br/videos-e-podcasts/feed/",
-      "https://feeds.soundcloud.com/users/soundcloud:users:301601281/sounds.rss"
+      "https://eixos.com.br/videos-e-podcasts/ao-vivo/feed/"
     ],
     "emotionsinbeiras.blogs.sapo.pt": [
       "https://emotionsinbeiras.blogs.sapo.pt/data/atom",
@@ -243,58 +232,43 @@
     ],
     "eurogamer.pt": [
       "https://www.eurogamer.pt/feed",
+      "https://www.eurogamer.pt/feed/news",
       "https://www.eurogamer.pt/feed/blogs",
       "https://www.eurogamer.pt/feed/competitions",
       "https://www.eurogamer.pt/feed/deals",
       "https://www.eurogamer.pt/feed/face-offs",
       "https://www.eurogamer.pt/feed/features",
-      "https://www.eurogamer.pt/feed/galleries",
-      "https://www.eurogamer.pt/feed/guides",
-      "https://www.eurogamer.pt/feed/interviews",
-      "https://www.eurogamer.pt/feed/news",
-      "https://www.eurogamer.pt/feed/opinions",
-      "https://www.eurogamer.pt/feed/previews",
-      "https://www.eurogamer.pt/feed/promotion",
-      "https://www.eurogamer.pt/feed/reviews",
-      "https://www.eurogamer.pt/feed/videos"
+      "https://www.eurogamer.pt/feed/galleries"
     ],
     "executivedigest.sapo.pt": [
       "https://executivedigest.sapo.pt/feed/"
     ],
     "expresso.pt": [
-      "http://feeds.feedburner.com/expresso-geral",
       "https://feeds.feedburner.com/tribuna-ultimas",
-      "https://rss.impresa.pt/feed/latest/expresso.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT&limit=20&pubsubhub=true",
-      "https://rss.impresa.pt/feed/latest/expresso.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT,NEWSLETTER&limit=20&pubsubhub=true",
-      "https://rss.impresa.pt/feed/latest/olimpia.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT,NEWSLETTER&limit=20&pubsubhub=true"
+      "http://feeds.feedburner.com/expresso-geral"
     ],
     "famashow.pt": [
-      "https://famashow.pt/feed/",
-      "https://rss.impresa.pt/feed/latest/famashow.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT,NEWSLETTER&limit=20&pubsubhub=true"
+      "https://famashow.pt/feed/"
     ],
     "feeds.dn.pt": [
       "http://feeds.dn.pt/DN-Artes",
-      "http://feeds.dn.pt/DN-Desporto",
-      "http://feeds.dn.pt/DN-Economia",
       "http://feeds.dn.pt/DN-Globo",
       "http://feeds.dn.pt/DN-Media",
       "http://feeds.dn.pt/DN-Opiniao",
-      "http://feeds.dn.pt/DN-Politica",
-      "http://feeds.dn.pt/DN-Portugal",
       "http://feeds.dn.pt/DN-Ultimas",
-      "http://feeds.dn.pt/dialogos-saudefuturo-podcast"
+      "http://feeds.dn.pt/DN-Economia",
+      "http://feeds.dn.pt/DN-Politica",
+      "http://feeds.dn.pt/DN-Portugal"
     ],
     "feeds.jn.pt": [
-      "http://feeds.jn.pt/JN-Desporto",
-      "http://feeds.jn.pt/JN-Economia",
       "http://feeds.jn.pt/JN-Gente",
       "http://feeds.jn.pt/JN-Justica",
       "http://feeds.jn.pt/JN-Mundo",
-      "http://feeds.jn.pt/JN-Nacional",
       "http://feeds.jn.pt/JN-Pais",
-      "http://feeds.jn.pt/JN-Tecnologia",
       "http://feeds.jn.pt/JN-ULTIMAS",
-      "http://feeds.jn.pt/JN-Ultimas"
+      "http://feeds.jn.pt/JN-Economia",
+      "http://feeds.jn.pt/JN-Nacional",
+      "http://feeds.jn.pt/JN-Tecnologia"
     ],
     "feeds.ojogo.pt": [
       "http://feeds.ojogo.pt/OJ-Benfica",
@@ -304,21 +278,17 @@
       "http://feeds.ojogo.pt/OJ-Opiniao",
       "http://feeds.ojogo.pt/OJ-Porto",
       "http://feeds.ojogo.pt/OJ-RevistaJ",
-      "http://feeds.ojogo.pt/OJ-Sporting",
-      "http://feeds.ojogo.pt/OJ-ULTIMAS",
-      "http://feeds.ojogo.pt/OJ-Ultimas"
+      "http://feeds.ojogo.pt/OJ-ULTIMAS"
     ],
     "feeds.tsf.pt": [
-      "http://feeds.tsf.pt/TSF-Desporto",
+      "http://feeds.tsf.pt/TSF-Mundo",
       "http://feeds.tsf.pt/TSF-Destaques",
       "http://feeds.tsf.pt/TSF-Futuro",
-      "http://feeds.tsf.pt/TSF-Mundo",
       "http://feeds.tsf.pt/TSF-Portugal",
       "http://feeds.tsf.pt/TSF-TuboEnsaio",
       "http://feeds.tsf.pt/TSF-Ultimas",
       "http://feeds.tsf.pt/Tsf-BlocoCentral",
-      "http://feeds.tsf.pt/Tsf-MundoDigital",
-      "http://feeds.tsf.pt/Tsf-SinaisT"
+      "http://feeds.tsf.pt/Tsf-MundoDigital"
     ],
     "felgueirasmagazine.pt": [
       "https://www.felgueirasmagazine.pt/feed/"
@@ -347,9 +317,9 @@
     ],
     "gamereactor.pt": [
       "https://www.gamereactor.pt/rss/allnewcontent.php",
-      "https://www.gamereactor.pt/rss/blog.php?user=parantes",
       "https://www.gamereactor.pt/rss/grtv.php",
-      "https://www.gamereactor.pt/rss/rss.php?texttype=4,1,2,3"
+      "https://www.gamereactor.pt/rss/blog.php?user=parantes",
+      "https://www.gamereactor.pt/rss/rss.php?texttype=4%2C1%2C2%2C3"
     ],
     "gazetadascaldas.pt": [
       "https://gazetadascaldas.pt/feed/"
@@ -361,7 +331,6 @@
       "https://girodociclismo.com.br/feed/"
     ],
     "glam-magazine.pt": [
-      "http://glam-magazine.pt/feed/",
       "https://glam-magazine.pt/feed/"
     ],
     "gqportugal.pt": [
@@ -381,7 +350,6 @@
     "hipersuper.pt": [
       "https://www.hipersuper.pt/feed/",
       "https://www.hipersuper.pt/feed/atom",
-      "https://www.hipersuper.pt/feed/atom/",
       "https://www.hipersuper.pt/feed/rss"
     ],
     "human.pt": [
@@ -400,8 +368,8 @@
     "infarmed.pt": [
       "https://www.infarmed.pt/web/infarmed/rss-agenda/-/asset_publisher/p30dUPCgMZh6/rss",
       "https://www.infarmed.pt/web/infarmed/rss-alertas/-/asset_publisher/grlvtkM7UJK8/rss",
-      "https://www.infarmed.pt/web/infarmed/rss-comunicados-de-imprensa/-/asset_publisher/19JAuDBUnYuY/rss",
-      "https://www.infarmed.pt/web/infarmed/rss-noticias/-/asset_publisher/zQws9cSRmjar/rss"
+      "https://www.infarmed.pt/web/infarmed/rss-noticias/-/asset_publisher/zQws9cSRmjar/rss",
+      "https://www.infarmed.pt/web/infarmed/rss-comunicados-de-imprensa/-/asset_publisher/19JAuDBUnYuY/rss"
     ],
     "infofranchising.pt": [
       "https://www.infofranchising.pt/feed/"
@@ -410,15 +378,14 @@
       "https://inimigo.publico.pt/feed/"
     ],
     "ipp.pt": [
-      "https://www.ipp.pt/RSS",
-      "https://www.ipp.pt/atom.xml",
       "https://www.ipp.pt/newsletters/RSS",
       "https://www.ipp.pt/newsletters/atom.xml",
       "https://www.ipp.pt/newsletters/rss.xml",
+      "https://www.ipp.pt/RSS",
+      "https://www.ipp.pt/atom.xml",
       "https://www.ipp.pt/rss.xml",
       "https://www.ipp.pt/rss/RSS",
-      "https://www.ipp.pt/rss/atom.xml",
-      "https://www.ipp.pt/rss/rss.xml"
+      "https://www.ipp.pt/rss/atom.xml"
     ],
     "jamachadosemterra.blogs.sapo.pt": [
       "https://jamachadosemterra.blogs.sapo.pt/data/atom",
@@ -438,9 +405,8 @@
       "https://www.jornaldenegocios.pt/rss?idCat=54"
     ],
     "jornaldoalgarve.pt": [
-      "http://jornaldoalgarve.pt/feed/",
-      "https://feeds.feedburner.com/jornaldoalgarve/",
-      "https://jornaldoalgarve.pt/feed/"
+      "https://jornaldoalgarve.pt/feed/",
+      "https://feeds.feedburner.com/jornaldoalgarve/"
     ],
     "jornaldocentro.pt": [
       "https://www.jornaldocentro.pt/feed/"
@@ -449,27 +415,18 @@
       "https://www.jornaldosclassicos.com/feed/"
     ],
     "jornaleconomico.pt": [
-      "https://jornaleconomico.pt/categoria/je-podcasts/feed",
-      "https://jornaleconomico.pt/categoria/je-podcasts/feed/",
       "https://jornaleconomico.pt/feed",
-      "https://jornaleconomico.pt/feed/"
+      "https://jornaleconomico.pt/categoria/je-podcasts/feed"
     ],
     "jornaleconomico.sapo.pt": [
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/a-arte-da-guerra/feed/",
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/a-quem-de-direito/feed/",
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/atlantic-connection/feed/",
+      "https://jornaleconomico.sapo.pt/feed",
+      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/feed",
       "https://jornaleconomico.sapo.pt/categoria/je-podcasts/boa-governanca/feed/",
       "https://jornaleconomico.sapo.pt/categoria/je-podcasts/cinco-minutos/feed/",
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/conversas-com-norte/feed/",
       "https://jornaleconomico.sapo.pt/categoria/je-podcasts/dito-ao-ouvido/feed/",
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/feed",
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/feed/",
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/maquiavel-para-principiantes/feed/",
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/mercados-em-acao/feed/",
-      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/programa-podcast/feed/",
       "https://jornaleconomico.sapo.pt/categoria/je-podcasts/talk-the-tax/feed/",
-      "https://jornaleconomico.sapo.pt/feed",
-      "https://jornaleconomico.sapo.pt/feed/"
+      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/a-arte-da-guerra/feed/",
+      "https://jornaleconomico.sapo.pt/categoria/je-podcasts/a-quem-de-direito/feed/"
     ],
     "k3f3w3f8.blogs.sapo.pt": [
       "https://k3f3w3f8.blogs.sapo.pt/data/atom",
@@ -487,12 +444,11 @@
     ],
     "lifestyle.sapo.pt": [
       "https://lifestyle.sapo.pt/feed/",
+      "https://sapo.pt/rss/destaques",
       "https://sapo.pt/rss/cultura-lifestyle/destaques",
-      "https://sapo.pt/rss/cultura-lifestyle/ultimas",
-      "https://sapo.pt/rss/destaques"
+      "https://sapo.pt/rss/cultura-lifestyle/ultimas"
     ],
     "linktoleaders.com": [
-      "http://linktoleaders.com/feed/",
       "https://linktoleaders.com/feed/"
     ],
     "lisboasecreta.co": [
@@ -509,9 +465,9 @@
       "https://sapo.pt/rss/cultura-lifestyle/ultimas"
     ],
     "maisfutebol.iol.pt": [
-      "http://feeds.feedburner.com/iol/maisfutebol",
+      "https://maisfutebol.iol.pt/rss.xml",
       "https://maisfutebol.iol.pt/rss.php",
-      "https://maisfutebol.iol.pt/rss.xml"
+      "http://feeds.feedburner.com/iol/maisfutebol"
     ],
     "maisguimaraes.pt": [
       "https://maisguimaraes.pt/feed/"
@@ -537,56 +493,14 @@
       "https://motormais.pt/feed/"
     ],
     "motorsport.uol.com.br": [
-      "https://motorsport.uol.com.br/rss/F4-brasil/news/",
-      "https://motorsport.uol.com.br/rss/F4-brasil/photos/",
       "https://motorsport.uol.com.br/rss/all/news/",
       "https://motorsport.uol.com.br/rss/all/photos/",
       "https://motorsport.uol.com.br/rss/all/videos/",
-      "https://motorsport.uol.com.br/rss/category/endurance/news/",
-      "https://motorsport.uol.com.br/rss/category/endurance/photos/",
-      "https://motorsport.uol.com.br/rss/category/endurance/videos/",
-      "https://motorsport.uol.com.br/rss/category/formulas/news/",
-      "https://motorsport.uol.com.br/rss/category/formulas/photos/",
-      "https://motorsport.uol.com.br/rss/category/formulas/videos/",
-      "https://motorsport.uol.com.br/rss/category/outras/photos/",
-      "https://motorsport.uol.com.br/rss/category/outras/videos/",
-      "https://motorsport.uol.com.br/rss/category/porsche-gt3-cup/news/",
-      "https://motorsport.uol.com.br/rss/category/porsche-gt3-cup/photos/",
-      "https://motorsport.uol.com.br/rss/category/porsche-gt3-cup/videos/",
-      "https://motorsport.uol.com.br/rss/category/tcr-south-america/news/",
-      "https://motorsport.uol.com.br/rss/category/tcr-south-america/photos/",
-      "https://motorsport.uol.com.br/rss/category/turismo/news/",
-      "https://motorsport.uol.com.br/rss/category/turismo/photos/",
-      "https://motorsport.uol.com.br/rss/category/turismo/videos/",
-      "https://motorsport.uol.com.br/rss/copa-shell-hb20/news/",
-      "https://motorsport.uol.com.br/rss/copa-shell-hb20/photos/",
-      "https://motorsport.uol.com.br/rss/copa-shell-hb20/videos/",
       "https://motorsport.uol.com.br/rss/f1/news/",
-      "https://motorsport.uol.com.br/rss/f1/photos/",
-      "https://motorsport.uol.com.br/rss/f1/videos/",
-      "https://motorsport.uol.com.br/rss/fia-f2/news/",
-      "https://motorsport.uol.com.br/rss/fia-f2/videos/",
-      "https://motorsport.uol.com.br/rss/formula-e/news/",
-      "https://motorsport.uol.com.br/rss/formula-e/photos/",
-      "https://motorsport.uol.com.br/rss/formula-e/videos/",
-      "https://motorsport.uol.com.br/rss/gt-sprint-race/news/",
-      "https://motorsport.uol.com.br/rss/gt-sprint-race/photos/",
-      "https://motorsport.uol.com.br/rss/gt-sprint-race/videos/",
-      "https://motorsport.uol.com.br/rss/indycar/news/",
-      "https://motorsport.uol.com.br/rss/indycar/videos/",
-      "https://motorsport.uol.com.br/rss/motogp/news/",
-      "https://motorsport.uol.com.br/rss/motogp/photos/",
-      "https://motorsport.uol.com.br/rss/motogp/videos/",
-      "https://motorsport.uol.com.br/rss/nascar-brasil-series/news/",
-      "https://motorsport.uol.com.br/rss/nascar-brasil-series/videos/",
-      "https://motorsport.uol.com.br/rss/nascar-brasil-sprint-race/news/",
-      "https://motorsport.uol.com.br/rss/nascar-brasil-sprint-race/photos/",
-      "https://motorsport.uol.com.br/rss/nascar-brasil-sprint-race/videos/",
-      "https://motorsport.uol.com.br/rss/porsche/news/",
-      "https://motorsport.uol.com.br/rss/porsche/videos/",
-      "https://motorsport.uol.com.br/rss/stockcar-br/news/",
-      "https://motorsport.uol.com.br/rss/stockcar-br/photos/",
-      "https://motorsport.uol.com.br/rss/stockcar-br/videos/"
+      "https://motorsport.uol.com.br/rss/F4-brasil/news/",
+      "https://motorsport.uol.com.br/rss/category/endurance/news/",
+      "https://motorsport.uol.com.br/rss/category/formulas/news/",
+      "https://motorsport.uol.com.br/rss/category/turismo/news/"
     ],
     "naomecansodisto.blogs.sapo.pt": [
       "https://naomecansodisto.blogs.sapo.pt/data/rss"
@@ -610,7 +524,6 @@
       "https://newinseixal.nit.pt/feed"
     ],
     "newsavia.com": [
-      "http://newsavia.com/feed/",
       "https://newsavia.com/feed/"
     ],
     "nit.pt": [
@@ -620,16 +533,14 @@
       "https://noticias.up.pt/feed/"
     ],
     "noticiasdecoimbra.pt": [
-      "http://www.noticiasdecoimbra.pt/feed/",
       "https://www.noticiasdecoimbra.pt/feed/"
     ],
     "noticiasdeviseu.com": [
       "https://www.noticiasdeviseu.com/feed/"
     ],
     "observador.pt": [
-      "https://feeds.feedburner.com/obs-ultimas",
       "https://observador.pt/feed/",
-      "https://observador.pt:443/feed/"
+      "https://feeds.feedburner.com/obs-ultimas"
     ],
     "observatoriodocinema.com.br": [
       "https://observatoriodocinema.com.br/feed/",
@@ -649,22 +560,14 @@
       "https://olharesdelisboa.pt/feed/"
     ],
     "oliberal.com": [
-      "https://www.oliberal.com/cmlink/bel%C3%A9m-oliberal-com-1.336648",
-      "https://www.oliberal.com/cmlink/clube-do-remo-oliberal-com-1.420347",
-      "https://www.oliberal.com/cmlink/cultura-oliberal-com-1.332278",
-      "https://www.oliberal.com/cmlink/economia-oliberal-com-1.336639",
       "https://www.oliberal.com/cmlink/empregos-concursos-1.643778",
-      "https://www.oliberal.com/cmlink/esporte-oliberal-com-1.304184",
-      "https://www.oliberal.com/cmlink/futebol-oliberal-com-1.969299",
       "https://www.oliberal.com/cmlink/noticias-alexa-1.443501",
       "https://www.oliberal.com/cmlink/oliberal-com-1.169551",
       "https://www.oliberal.com/cmlink/oliberal-com-ia-1.542172",
-      "https://www.oliberal.com/cmlink/par%C3%A1-o-liberal-com-1.332273",
-      "https://www.oliberal.com/cmlink/paysandu-sport-club-oliberal-com-1.420354",
-      "https://www.oliberal.com/cmlink/pol%C3%ADcia-oliberal-com-1.332270",
-      "https://www.oliberal.com/cmlink/politica-oliberal-com-1.332277",
       "https://www.oliberal.com/cmlink/receitas-e-dietas-1.643292",
-      "https://www.oliberal.com/cmlink/rss-da-editoria-amazonia-1.631493"
+      "https://www.oliberal.com/cmlink/bel%C3%A9m-oliberal-com-1.336648",
+      "https://www.oliberal.com/cmlink/clube-do-remo-oliberal-com-1.420347",
+      "https://www.oliberal.com/cmlink/cultura-oliberal-com-1.332278"
     ],
     "ominho.pt": [
       "https://ominho.pt/feed/"
@@ -706,11 +609,7 @@
       "https://portal.cm-espinho.pt/pt/noticias/rss.php"
     ],
     "portalleodias.com": [
-      "https://portalleodias.com/feed",
-      "https://portalleodias.com:443/feed"
-    ],
-    "portalleodias.com:443": [
-      "https://portalleodias.com:443/feed"
+      "https://portalleodias.com/feed"
     ],
     "portugaltextil.com": [
       "https://portugaltextil.com/feed/"
@@ -722,11 +621,11 @@
       "https://posvenda.pt/feed/"
     ],
     "pplware.sapo.pt": [
+      "https://pplware.sapo.pt/feed/",
       "https://pplware.sapo.pt/category/apple/feed/",
       "https://pplware.sapo.pt/category/linux/feed/",
       "https://pplware.sapo.pt/category/smartphones/android/feed/",
-      "https://pplware.sapo.pt/category/truques-dicas/feed/",
-      "https://pplware.sapo.pt/feed/"
+      "https://pplware.sapo.pt/category/truques-dicas/feed/"
     ],
     "presidencia.pt": [
       "https://www.presidencia.pt/rss-feed/"
@@ -742,28 +641,17 @@
       "https://pt.fashionnetwork.com/rss/feed/pt,10,12.xml",
       "https://pt.fashionnetwork.com/rss/feed/pt,10,15.xml",
       "https://pt.fashionnetwork.com/rss/feed/pt,10,5.xml",
-      "https://pt.fashionnetwork.com/rss/feed/pt,10,50.xml",
-      "https://pt.fashionnetwork.com/rss/feed/pt,10,60.xml",
-      "https://pt.fashionnetwork.com/rss/feed/pt,10,70.xml",
-      "https://pt.fashionnetwork.com/rss/feed/pt,10,80.xml",
-      "https://pt.fashionnetwork.com/rss/feed/pt,10,90.xml",
-      "https://pt.fashionnetwork.com/rss/feed/pt,10,95.xml",
-      "https://pt.fashionnetwork.com/rss/feed/pt,10.xml",
-      "https://pt.fashionnetwork.com/rss/feed/pt,17.xml"
+      "https://pt.fashionnetwork.com/rss/feed/pt,10,50.xml"
     ],
     "pt.ign.com": [
-      "https://pt.ign.com/article.xml",
-      "https://pt.ign.com/entertainment.xml",
       "https://pt.ign.com/feed.xml",
-      "https://pt.ign.com/gallery.xml",
-      "https://pt.ign.com/ign-portugal.xml",
       "https://pt.ign.com/news.xml",
+      "https://pt.ign.com/tech.xml",
       "https://pt.ign.com/ps4.xml",
       "https://pt.ign.com/review.xml",
-      "https://pt.ign.com/tech.xml",
-      "https://pt.ign.com/video.xml",
       "https://pt.ign.com/wii-u.xml",
-      "https://pt.ign.com/xbox-one.xml"
+      "https://pt.ign.com/article.xml",
+      "https://pt.ign.com/ign-portugal.xml"
     ],
     "publituris.pt": [
       "https://www.publituris.pt/feed/rss"
@@ -775,11 +663,10 @@
       "https://radioaltominho.pt/feed/?post_type=noticias"
     ],
     "razaoautomovel.com": [
-      "https://www.razaoautomovel.com/etiqueta/auto-radio-podcast/feed/",
-      "https://www.razaoautomovel.com/feed/"
+      "https://www.razaoautomovel.com/feed/",
+      "https://www.razaoautomovel.com/etiqueta/auto-radio-podcast/feed/"
     ],
     "record.pt": [
-      "http://www.record.pt/rss/",
       "https://www.record.pt/rss"
     ],
     "regiao-sul.pt": [
@@ -790,31 +677,30 @@
       "https://revistamonet.globo.com/rss/monet"
     ],
     "rhmagazine.pt": [
-      "https://feed.ausha.co/NkzXvcangVVa",
       "https://rhmagazine.pt/feed/"
     ],
     "rna.ao": [
       "https://rna.ao/rna.ao/feed/"
     ],
     "rr.pt": [
-      "https://rr.pt/rss/rssfeed.aspx?section=section_noticias",
-      "https://rr.pt/rssfeed-ultimas"
+      "https://rr.pt/rssfeed-ultimas",
+      "https://rr.pt/rss/rssfeed.aspx?section=section_noticias"
     ],
     "rss.impresa.pt": [
-      "https://rss.impresa.pt/feed/latest/expresso.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT&limit=20&pubsubhub=true",
-      "https://rss.impresa.pt/feed/latest/olimpia.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT,NEWSLETTER&limit=20&pubsubhub=true"
+      "https://rss.impresa.pt/feed/latest/expresso.rss?type=ARTICLE%2CVIDEO%2CGALLERY%2CSTREAM%2CPLAYLIST%2CEVENT&limit=20&pubsubhub=true",
+      "https://rss.impresa.pt/feed/latest/olimpia.rss?type=ARTICLE%2CVIDEO%2CGALLERY%2CSTREAM%2CPLAYLIST%2CEVENT%2CNEWSLETTER&limit=20&pubsubhub=true"
     ],
     "rss.tugatech.com.pt": [
       "https://rss.tugatech.com.pt/"
     ],
     "rtp.pt": [
       "https://www.rtp.pt/noticias/rss",
-      "https://www.rtp.pt/noticias/rss/audios",
       "https://www.rtp.pt/noticias/rss/cultura",
-      "https://www.rtp.pt/noticias/rss/desporto",
       "https://www.rtp.pt/noticias/rss/economia",
       "https://www.rtp.pt/noticias/rss/mundo",
       "https://www.rtp.pt/noticias/rss/pais",
+      "https://www.rtp.pt/noticias/rss/audios",
+      "https://www.rtp.pt/noticias/rss/desporto",
       "https://www.rtp.pt/noticias/rss/videos"
     ],
     "sabado.pt": [
@@ -830,11 +716,10 @@
       "https://setubalmais.pt/feed/"
     ],
     "shoppingspirit.pt": [
-      "http://feeds.feedburner.com/shoppingspirit",
-      "https://shoppingspirit.pt/feed/"
+      "https://shoppingspirit.pt/feed/",
+      "http://feeds.feedburner.com/shoppingspirit"
     ],
     "sic.pt": [
-      "https://rss.impresa.pt/feed/latest/sic.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT,NEWSLETTER&limit=20&pubsubhub=true",
       "https://sic.pt/feed/"
     ],
     "sol.sapo.pt": [
@@ -869,8 +754,8 @@
       "https://www.tempo.pt/feed/"
     ],
     "terranova.pt": [
-      "https://terranova.pt/noticias/rss",
-      "https://terranova.pt/rss.xml"
+      "https://terranova.pt/rss.xml",
+      "https://terranova.pt/noticias/rss"
     ],
     "terraruiva.pt": [
       "http://www.terraruiva.pt/feed/"
@@ -897,16 +782,16 @@
       "https://www.tveuropa.pt/feed/"
     ],
     "tvi.iol.pt": [
+      "https://tvi.iol.pt/rss.xml",
       "https://tvi.iol.pt/otriangulo/rss.xml",
-      "https://tvi.iol.pt/rss.html",
-      "https://tvi.iol.pt/rss.xml"
+      "https://tvi.iol.pt/rss.html"
     ],
     "ulisboa.pt": [
       "https://www.ulisboa.pt/rss.xml"
     ],
     "ultimaparagem.blogs.sapo.pt": [
-      "https://ultimaparagem.blogs.sapo.pt/data/atom",
-      "https://ultimaparagem.blogs.sapo.pt/data/rss"
+      "https://ultimaparagem.blogs.sapo.pt/data/rss",
+      "https://ultimaparagem.blogs.sapo.pt/data/atom"
     ],
     "valorinveste.globo.com": [
       "https://pox.globo.com/rss/valorinveste/"
@@ -924,8 +809,8 @@
     ],
     "www.abola.pt": [
       "https://www.abola.pt/api/rss",
-      "https://www.abola.pt/rss-articles.xml",
       "https://www.abola.pt/rss/index.aspx",
+      "https://www.abola.pt/rss-articles.xml",
       "https://www.abola.pt/rss/internacional",
       "https://www.abola.pt/rss/modalidades",
       "https://www.abola.pt/rss/motores",
@@ -935,8 +820,8 @@
       "https://www.agendalx.pt/feed/"
     ],
     "www.agroportal.pt": [
-      "https://www.agroportal.pt/categoria/blogs/feed/",
-      "https://www.agroportal.pt/feed/"
+      "https://www.agroportal.pt/feed/",
+      "https://www.agroportal.pt/categoria/blogs/feed/"
     ],
     "www.airinformacao.pt": [
       "https://www.airinformacao.pt/feed/"
@@ -948,8 +833,8 @@
       "https://www.ambientemagazine.com/feed/"
     ],
     "www.asbeiras.pt": [
-      "https://feeds.feedburner.com/asbeiras",
-      "https://www.asbeiras.pt/feed/"
+      "https://www.asbeiras.pt/feed/",
+      "https://feeds.feedburner.com/asbeiras"
     ],
     "www.autonews.pt": [
       "https://www.autonews.pt/feed/"
@@ -971,39 +856,23 @@
       "https://www.briefing.pt/feed/"
     ],
     "www.cartacapital.com.br": [
+      "https://www.cartacapital.com.br/blogs/feed/",
+      "https://www.cartacapital.com.br/feed/",
       "https://www.cartacapital.com.br/author/mino-carta/feed/",
       "https://www.cartacapital.com.br/blogs/augusto-diniz/feed/",
       "https://www.cartacapital.com.br/blogs/blog-do-socio/feed/",
       "https://www.cartacapital.com.br/blogs/br-cidades/feed/",
       "https://www.cartacapital.com.br/blogs/change-org/feed/",
-      "https://www.cartacapital.com.br/blogs/daniel-camargos/feed/",
-      "https://www.cartacapital.com.br/blogs/dialogos-da-fe/feed/",
-      "https://www.cartacapital.com.br/blogs/fashion-revolution/feed/",
-      "https://www.cartacapital.com.br/blogs/feed/",
-      "https://www.cartacapital.com.br/blogs/fora-da-faria/feed/",
-      "https://www.cartacapital.com.br/blogs/fora-da-politica/feed/",
-      "https://www.cartacapital.com.br/blogs/intervozes/feed/",
-      "https://www.cartacapital.com.br/blogs/lado/feed/",
-      "https://www.cartacapital.com.br/blogs/observatorio-banco-central/feed/",
-      "https://www.cartacapital.com.br/blogs/observatorio-da-economia-contemporanea/feed/",
-      "https://www.cartacapital.com.br/blogs/pantagruel/feed/",
-      "https://www.cartacapital.com.br/blogs/psicodelicamente/feed/",
-      "https://www.cartacapital.com.br/blogs/sampape/feed/",
-      "https://www.cartacapital.com.br/blogs/saude-capital/feed/",
-      "https://www.cartacapital.com.br/blogs/saudelgbt/feed/",
-      "https://www.cartacapital.com.br/blogs/venes/feed/",
-      "https://www.cartacapital.com.br/blogs/zumbido-justica-antirracista/feed/",
-      "https://www.cartacapital.com.br/feed/"
+      "https://www.cartacapital.com.br/blogs/daniel-camargos/feed/"
     ],
     "www.cascais.pt": [
       "https://www.cascais.pt/rss.xml"
     ],
     "www.cgtp.pt": [
-      "http://www.cgtp.pt/?format=feed&type=rss",
+      "https://www.cgtp.pt/?format=feed&type=rss",
       "https://cgtp.pt/?format=feed&type=atom",
       "https://cgtp.pt/?format=feed&type=rss",
-      "https://www.cgtp.pt/?format=feed&type=atom",
-      "https://www.cgtp.pt/?format=feed&type=rss"
+      "https://www.cgtp.pt/?format=feed&type=atom"
     ],
     "www.cig.gov.pt": [
       "http://feeds.feedburner.com/ciggovpt"
@@ -1029,25 +898,17 @@
     ],
     "www.cm-valongo.pt": [
       "https://www.cm-valongo.pt/pages/546.rss",
-      "https://www.cm-valongo.pt/pages/547.rss",
-      "https://www.cm-valongo.pt:443/pages/546.rss",
-      "https://www.cm-valongo.pt:443/pages/547.rss"
+      "https://www.cm-valongo.pt/pages/547.rss"
     ],
     "www.cm-viana-castelo.pt": [
       "https://www.cm-viana-castelo.pt/pages/321.rss",
-      "https://www.cm-viana-castelo.pt/pages/322.rss",
-      "https://www.cm-viana-castelo.pt:443/pages/321.rss",
-      "https://www.cm-viana-castelo.pt:443/pages/322.rss"
+      "https://www.cm-viana-castelo.pt/pages/322.rss"
     ],
     "www.cm-viladoconde.pt": [
-      "https://www.cm-viladoconde.pt/pages/ficha-tecnica%2Frss-feed%2Frss-eventos.rss",
-      "https://www.cm-viladoconde.pt/pages/ficha-tecnica%2Frss-feed%2Frss-noticias.rss",
       "https://www.cm-viladoconde.pt/pages/rss-feed%2Frss-eventos.rss",
       "https://www.cm-viladoconde.pt/pages/rss-feed%2Frss-noticias.rss",
-      "https://www.cm-viladoconde.pt:443/pages/ficha-tecnica%2Frss-feed%2Frss-eventos.rss",
-      "https://www.cm-viladoconde.pt:443/pages/ficha-tecnica%2Frss-feed%2Frss-noticias.rss",
-      "https://www.cm-viladoconde.pt:443/pages/rss-feed%2Frss-eventos.rss",
-      "https://www.cm-viladoconde.pt:443/pages/rss-feed%2Frss-noticias.rss"
+      "https://www.cm-viladoconde.pt/pages/ficha-tecnica%2Frss-feed%2Frss-eventos.rss",
+      "https://www.cm-viladoconde.pt/pages/ficha-tecnica%2Frss-feed%2Frss-noticias.rss"
     ],
     "www.cm-viseu.pt": [
       "https://cm-viseu.pt/pt/noticias/rss.php",
@@ -1057,242 +918,27 @@
       "https://www.cmjornal.pt/rss"
     ],
     "www.comumonline.com": [
-      "https://www.comumonline.com/algo-esta-a-acontecer-por-aqui/feed/",
-      "https://www.comumonline.com/feed/"
+      "https://www.comumonline.com/feed/",
+      "https://www.comumonline.com/algo-esta-a-acontecer-por-aqui/feed/"
     ],
     "www.construir.pt": [
       "https://www.construir.pt/feed/rss"
     ],
     "www.correiobraziliense.com.br": [
-      "http://blogs.correiobraziliense.com.br/cbpoder/tag/mascara/feed/",
-      "http://blogs.correiobraziliense.com.br/denise/feed/",
-      "http://blogs.correiobraziliense.com.br/dribledecorpo/feed/",
-      "http://blogs.correiobraziliense.com.br/papodeconcurseiro/feed/",
-      "http://blogs.correiobraziliense.com.br/proximocapitulo/feed/",
-      "http://blogs.correiobraziliense.com.br/servidor/feed/",
-      "https://blogs.correiobraziliense.com.br/aricunha/author/circecunha/feed/",
-      "https://blogs.correiobraziliense.com.br/aricunha/category/integra/feed/",
+      "https://blogs.correiobraziliense.com.br/denise/feed/",
+      "https://blogs.correiobraziliense.com.br/dribledecorpo/feed/",
+      "https://blogs.correiobraziliense.com.br/servidor/feed/",
       "https://blogs.correiobraziliense.com.br/aricunha/feed/",
       "https://blogs.correiobraziliense.com.br/azedo/feed/",
       "https://blogs.correiobraziliense.com.br/blogaodoze/feed/",
       "https://blogs.correiobraziliense.com.br/candangando/feed/",
-      "https://blogs.correiobraziliense.com.br/candangando/u2-esteve-duas-vezes-em-brasilia-onde-fez-turismo/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/category/coluna-capital-s-a/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/abras/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/alimentacao/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/anahickmann/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/arthurlira/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/cldf/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/comercio/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/congresso/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/disque180/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/economia/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/reajuste/feed/",
-      "https://blogs.correiobraziliense.com.br/capital-sa/tag/sindiatacadista/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/author/cbpoder/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/author/thaysmartins/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/category/cb-poder/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/category/coluna-brasilia-df/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/category/noticias/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/tag/cldf/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/tag/delegaco/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/tag/governo/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/tag/keka-bagno/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/tag/lgbtwqia/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/tag/mulheres-no-topo/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/tag/seguranca/feed/",
-      "https://blogs.correiobraziliense.com.br/cbpoder/tag/stf/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/author/maracisantana/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/category/psicologia/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/category/relacionamento-abusivo/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/tag/abuso/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/tag/indecisao/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/tag/mulher/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/tag/mundo/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/tag/relacionamento-abusivo/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/tag/relacionamento/feed/",
-      "https://blogs.correiobraziliense.com.br/consultoriosentimental/tag/suicidio/feed/",
-      "https://blogs.correiobraziliense.com.br/conversandosobrevinho/category/duvidas-mais-frequentes/feed/",
-      "https://blogs.correiobraziliense.com.br/conversandosobrevinho/feed/",
-      "https://blogs.correiobraziliense.com.br/dad/feed/",
-      "https://blogs.correiobraziliense.com.br/daquilo/author/humbertorezende/feed/",
-      "https://blogs.correiobraziliense.com.br/daquilo/category/entrevista/feed/",
-      "https://blogs.correiobraziliense.com.br/daquilo/category/noticias/feed/",
-      "https://blogs.correiobraziliense.com.br/daquilo/feed/",
-      "https://blogs.correiobraziliense.com.br/daquilo/tag/penis/feed/",
-      "https://blogs.correiobraziliense.com.br/daquilo/tag/prazer/feed/",
-      "https://blogs.correiobraziliense.com.br/daquilo/tag/sexo-anal/feed/",
-      "https://blogs.correiobraziliense.com.br/daquilo/tag/traicao/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/author/deniserothenburg/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/author/robertofonseca/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/author/talitadesouza/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/author/thaysmartins/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/category/camara-dos-deputados/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/category/coluna-brasilia-df/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/category/governo-lula/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/category/orcamento/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/category/politica/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/category/senado/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/tag/alexandre-silveira/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/tag/banco-central/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/tag/campos-neto/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/tag/congresso/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/tag/flavio-dino/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/tag/governo/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/tag/lula/feed/",
-      "https://blogs.correiobraziliense.com.br/denise/tag/rodrigo-pacheco/feed/",
-      "https://blogs.correiobraziliense.com.br/diarioradioativo/category/eventos/feed/",
-      "https://blogs.correiobraziliense.com.br/diarioradioativo/category/series/feed/",
-      "https://blogs.correiobraziliense.com.br/diarioradioativo/feed/",
-      "https://blogs.correiobraziliense.com.br/diarioradioativo/tag/vingadores/feed/",
-      "https://blogs.correiobraziliense.com.br/diarioradioativo/tag/warner/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/author/marcospaulo/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/category/esporte/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/argentina/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/cbf/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/copa-america/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/dani-olmo/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/ednaldo-rodrigues/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/emiliano-dibu-martinez/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/equador/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/espanha/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/flamengo/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/kaio-jorge/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/liminar/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/paulo-emilio-dantas-nazare/feed/",
-      "https://blogs.correiobraziliense.com.br/dribledecorpo/tag/rodada-3/feed/",
-      "https://blogs.correiobraziliense.com.br/eixocapital/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/category/olimpiadas/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/category/sem-categoria/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/category/volei/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/tag/brasileirao-feminino/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/tag/copa-da-russia/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/tag/jogos-olimpicos/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/tag/marta/feed/",
-      "https://blogs.correiobraziliense.com.br/elasnoataque/tag/selecao/feed/",
-      "https://blogs.correiobraziliense.com.br/igualdade/category/estupro-infanto-juvenil/feed/",
-      "https://blogs.correiobraziliense.com.br/igualdade/category/genero-nas-artes/feed/",
-      "https://blogs.correiobraziliense.com.br/igualdade/feed/",
-      "https://blogs.correiobraziliense.com.br/igualdade/mulheres-nao-sao-incubadoras-nem-mercadorias/feed/",
-      "https://blogs.correiobraziliense.com.br/leiodetudo/feed/",
-      "https://blogs.correiobraziliense.com.br/leiodetudo/tag/ritmolouco/feed/",
-      "https://blogs.correiobraziliense.com.br/lianasabo/category/bufes/feed/",
-      "https://blogs.correiobraziliense.com.br/lianasabo/category/confeitaria/feed/",
-      "https://blogs.correiobraziliense.com.br/lianasabo/category/culinaria-internacional/feed/",
-      "https://blogs.correiobraziliense.com.br/lianasabo/category/festival-gastronomico/feed/",
-      "https://blogs.correiobraziliense.com.br/lianasabo/category/hamburguer/feed/",
-      "https://blogs.correiobraziliense.com.br/lianasabo/category/sem-categoria/feed/",
-      "https://blogs.correiobraziliense.com.br/lianasabo/feed/",
-      "https://blogs.correiobraziliense.com.br/lianasabo/tag/pontao-do-lago-sul/feed/",
-      "https://blogs.correiobraziliense.com.br/maisbichos/feed/",
-      "https://blogs.correiobraziliense.com.br/marcas-e-negocios/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/author/marizasoares/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/category/cultura/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/tag/a-forma-da-agua/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/tag/apresentacao/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/tag/avianca/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/tag/cabelo/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/tag/justin-timberlake/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/tag/rabanada/feed/",
-      "https://blogs.correiobraziliense.com.br/mariza/tag/tender/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/author/cilenevieira/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/category/conversas/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/category/o-grito/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/category/pessoas/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/category/voce-sabia/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/conversas/sobre-janeiro/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/pessoas/ser-feliz-e-uma-decisao/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/tag/hiphop/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/tag/radio-familiadoradio/feed/",
-      "https://blogs.correiobraziliense.com.br/nosso-parque-da-cidade/voce-sabia/o-radio-tira-voce-da-solidao/feed/",
-      "https://blogs.correiobraziliense.com.br/nqv/feed/",
-      "https://blogs.correiobraziliense.com.br/papodeconcurseiro/author/papodeconcurseiro/feed/",
-      "https://blogs.correiobraziliense.com.br/papodeconcurseiro/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/category/cronica/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/bebida/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/capivara/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/cinema/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/cultura/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/imprensa/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/janot/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/jk/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/joesley/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/lingua/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/poesia/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/politicamente-correto/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/rock/feed/",
-      "https://blogs.correiobraziliense.com.br/paulopestana/tag/samba/feed/",
-      "https://blogs.correiobraziliense.com.br/primeirainfancia/2019/09/11/crianca-feliz-vence-o-wise-awards-por-inovacao/feed/",
-      "https://blogs.correiobraziliense.com.br/primeirainfancia/author/ronayrenunes/feed/",
-      "https://blogs.correiobraziliense.com.br/primeirainfancia/category/artigo-de-opiniao/feed/",
-      "https://blogs.correiobraziliense.com.br/primeirainfancia/feed/",
-      "https://blogs.correiobraziliense.com.br/primeirainfancia/tag/correio-braziliense/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/category/documentario/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/category/entrevista/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/category/filmes/acao/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/category/filmes/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/category/reality-show/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/category/sem-categoria/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/category/streaming/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/tag/hbo-max/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/tag/machismo/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/tag/multishow/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/tag/novela/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/tag/segunda-temporada/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/tag/tv/feed/",
-      "https://blogs.correiobraziliense.com.br/proximocapitulo/tag/viva/feed/",
-      "https://blogs.correiobraziliense.com.br/segurancapublica/author/rsdlima/feed/",
-      "https://blogs.correiobraziliense.com.br/segurancapublica/category/rio-sob-intervencao/feed/",
-      "https://blogs.correiobraziliense.com.br/segurancapublica/feed/",
-      "https://blogs.correiobraziliense.com.br/segurancapublica/tag/financiamento/feed/",
-      "https://blogs.correiobraziliense.com.br/segurancapublica/tag/seguranca/feed/",
-      "https://blogs.correiobraziliense.com.br/servidor/feed/",
-      "https://blogs.correiobraziliense.com.br/severino/feed/",
-      "https://blogs.correiobraziliense.com.br/tecnoveste/feed/",
-      "https://blogs.correiobraziliense.com.br/trilhasonora/feed/",
-      "https://blogs.correiobraziliense.com.br/trilhasonora/tag/beatles/feed/",
-      "https://blogs.correiobraziliense.com.br/trilhasonora/tag/festa-junina/feed/",
-      "https://blogs.correiobraziliense.com.br/trilhasonora/tag/fim-de-semana/feed/",
-      "https://blogs.correiobraziliense.com.br/trilhasonora/tag/ivete-sangalo/feed/",
-      "https://blogs.correiobraziliense.com.br/trilhasonora/tag/rock/feed/",
-      "https://blogs.correiobraziliense.com.br/trilhasonora/tag/turne/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/3/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/banco-central/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/calotes/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/ciro-gomes/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/corte/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/eleicoes-2022/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/inadimplencial-cartao/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/investigacoes/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/juros/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/nacao-brbfla/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/rodrigo-pacheco/feed/",
-      "https://blogs.correiobraziliense.com.br/vicente/tag/servicos/feed/",
-      "https://newblogs.correiobraziliense.com.br/blog-da-rosana-hessel/feed/",
-      "https://oantagonista.com.br/feed/",
-      "https://www.correiobraziliense.com.br/brasil/rss.xml",
-      "https://www.correiobraziliense.com.br/cidades-df/rss.xml",
-      "https://www.correiobraziliense.com.br/ciencia-e-saude/rss.xml",
-      "https://www.correiobraziliense.com.br/economia/rss.xml",
-      "https://www.correiobraziliense.com.br/mundo/rss.xml"
+      "https://blogs.correiobraziliense.com.br/capital-sa/feed/"
     ],
     "www.dailynerd.com.br": [
       "https://dailynerd.com.br/feed/",
       "https://www.dailynerd.com.br/feed/"
     ],
     "www.dge.mec.pt": [
-      "http://www.dge.mec.pt/rss.xml",
       "https://www.dge.mec.pt/rss.xml"
     ],
     "www.diarioaveiro.pt": [
@@ -1303,7 +949,6 @@
       "https://www.diariocoimbra.pt/rss"
     ],
     "www.digitaldevizela.com": [
-      "https://www.blogger.com/feeds/5379684047526030133/posts/default",
       "https://www.digitaldevizela.com/feeds/posts/default"
     ],
     "www.distribuicaohoje.com": [
@@ -1311,21 +956,19 @@
     ],
     "www.dn.pt": [
       "http://feeds.dn.pt/DN-Artes",
-      "http://feeds.dn.pt/DN-Desporto",
-      "http://feeds.dn.pt/DN-Economia",
       "http://feeds.dn.pt/DN-Globo",
       "http://feeds.dn.pt/DN-Media",
       "http://feeds.dn.pt/DN-Opiniao",
-      "http://feeds.dn.pt/DN-Politica",
-      "http://feeds.dn.pt/DN-Portugal",
       "http://feeds.dn.pt/DN-Ultimas",
-      "http://feeds.dn.pt/dialogos-saudefuturo-podcast"
+      "http://feeds.dn.pt/DN-Economia",
+      "http://feeds.dn.pt/DN-Politica",
+      "http://feeds.dn.pt/DN-Portugal"
     ],
     "www.dnoticias.pt": [
-      "https://www.dnoticias.pt/rss/casos-do-dia.xml",
       "https://www.dnoticias.pt/rss/home.xml",
       "https://www.dnoticias.pt/rss/madeira.xml",
-      "https://www.dnoticias.pt/rss/pais.xml"
+      "https://www.dnoticias.pt/rss/pais.xml",
+      "https://www.dnoticias.pt/rss/casos-do-dia.xml"
     ],
     "www.ensp.unl.pt": [
       "https://www.ensp.unl.pt/feed/",
@@ -1339,50 +982,25 @@
       "https://esquerda.net/rss/opinioes",
       "https://esquerda.net/rss/quatro-vinte",
       "https://esquerda.net/rss/radio",
-      "https://esquerda.net/rss/videos",
-      "https://interiordoavesso.pt/feed/",
-      "https://www.esquerda.net/rss/alta-voz",
-      "https://www.esquerda.net/rss/alta-voz2.xml",
-      "https://www.esquerda.net/rss/artigos-dossier",
-      "https://www.esquerda.net/rss/cantos-casa2.xml",
-      "https://www.esquerda.net/rss/cantos-da-casa",
-      "https://www.esquerda.net/rss/fora-de-orbita.xml",
-      "https://www.esquerda.net/rss/geral",
-      "https://www.esquerda.net/rss/mais-esquerda",
-      "https://www.esquerda.net/rss/mais-esquerda2.xml",
-      "https://www.esquerda.net/rss/opinioes",
-      "https://www.esquerda.net/rss/quatro-vinte",
-      "https://www.esquerda.net/rss/quatro-vinte2.xml",
-      "https://www.esquerda.net/rss/radio",
-      "https://www.esquerda.net/rss/videos"
+      "https://www.esquerda.net/rss/alta-voz"
     ],
     "www.esscvp.eu": [
       "https://www.esscvp.eu/feed/"
     ],
     "www.eurogamer.pt": [
       "https://www.eurogamer.pt/feed",
+      "https://www.eurogamer.pt/feed/news",
       "https://www.eurogamer.pt/feed/blogs",
       "https://www.eurogamer.pt/feed/competitions",
       "https://www.eurogamer.pt/feed/deals",
       "https://www.eurogamer.pt/feed/face-offs",
       "https://www.eurogamer.pt/feed/features",
-      "https://www.eurogamer.pt/feed/galleries",
-      "https://www.eurogamer.pt/feed/guides",
-      "https://www.eurogamer.pt/feed/interviews",
-      "https://www.eurogamer.pt/feed/news",
-      "https://www.eurogamer.pt/feed/opinions",
-      "https://www.eurogamer.pt/feed/previews",
-      "https://www.eurogamer.pt/feed/promotion",
-      "https://www.eurogamer.pt/feed/reviews",
-      "https://www.eurogamer.pt/feed/tag/games/roblox",
-      "https://www.eurogamer.pt/feed/videos"
+      "https://www.eurogamer.pt/feed/galleries"
     ],
     "www.felgueirasmagazine.pt": [
       "https://www.felgueirasmagazine.pt/feed/"
     ],
     "www.flad.pt": [
-      "https://feeds.soundcloud.com/users/soundcloud:users:1163790355/sounds.rss",
-      "https://feeds.soundcloud.com/users/soundcloud:users:835907038/sounds.rss",
       "https://www.flad.pt/en/feed/",
       "https://www.flad.pt/feed/"
     ],
@@ -1394,9 +1012,9 @@
     ],
     "www.gamereactor.pt": [
       "https://www.gamereactor.pt/rss/allnewcontent.php",
-      "https://www.gamereactor.pt/rss/blog.php?user=parantes",
       "https://www.gamereactor.pt/rss/grtv.php",
-      "https://www.gamereactor.pt/rss/rss.php?texttype=4,1,2,3"
+      "https://www.gamereactor.pt/rss/blog.php?user=parantes",
+      "https://www.gamereactor.pt/rss/rss.php?texttype=4%2C1%2C2%2C3"
     ],
     "www.gazetadelimeira.com.br": [
       "https://www.gazetadelimeira.com.br/?format=feed&type=rss"
@@ -1407,7 +1025,6 @@
     "www.hipersuper.pt": [
       "https://www.hipersuper.pt/feed/",
       "https://www.hipersuper.pt/feed/atom",
-      "https://www.hipersuper.pt/feed/atom/",
       "https://www.hipersuper.pt/feed/rss"
     ],
     "www.human.pt": [
@@ -1426,41 +1043,33 @@
     "www.infarmed.pt": [
       "https://www.infarmed.pt/web/infarmed/rss-agenda/-/asset_publisher/p30dUPCgMZh6/rss",
       "https://www.infarmed.pt/web/infarmed/rss-alertas/-/asset_publisher/grlvtkM7UJK8/rss",
-      "https://www.infarmed.pt/web/infarmed/rss-alertas/-/asset_publisher/grlvtkM7UJK8/rss?p_p_cacheability=cacheLevelFull&_101_INSTANCE_grlvtkM7UJK8_currentURL=/web/infarmed/rss-alertas&_101_INSTANCE_grlvtkM7UJK8_currentURL=/web/infarmed/rss-alertas&_101_INSTANCE_grlvtkM7UJK8_currentURL=/web/infarmed/rss-alertas&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1",
-      "https://www.infarmed.pt/web/infarmed/rss-comunicados-de-imprensa/-/asset_publisher/19JAuDBUnYuY/rss",
       "https://www.infarmed.pt/web/infarmed/rss-noticias/-/asset_publisher/zQws9cSRmjar/rss",
-      "https://www.infarmed.pt/web/infarmed/rss-noticias/-/asset_publisher/zQws9cSRmjar/rss?p_p_cacheability=cacheLevelFull&_101_INSTANCE_zQws9cSRmjar_currentURL=/web/infarmed/rss-noticias&_101_INSTANCE_zQws9cSRmjar_currentURL=/web/infarmed/rss-noticias&_101_INSTANCE_zQws9cSRmjar_currentURL=/web/infarmed/rss-noticias&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1",
-      "https://www.infarmed.pt:443/web/infarmed/rss-agenda/-/asset_publisher/p30dUPCgMZh6/rss",
-      "https://www.infarmed.pt:443/web/infarmed/rss-alertas/-/asset_publisher/grlvtkM7UJK8/rss?p_p_cacheability=cacheLevelFull&_101_INSTANCE_grlvtkM7UJK8_currentURL=/web/infarmed/rss-alertas&_101_INSTANCE_grlvtkM7UJK8_currentURL=/web/infarmed/rss-alertas&_101_INSTANCE_grlvtkM7UJK8_currentURL=/web/infarmed/rss-alertas&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1",
-      "https://www.infarmed.pt:443/web/infarmed/rss-comunicados-de-imprensa/-/asset_publisher/19JAuDBUnYuY/rss",
-      "https://www.infarmed.pt:443/web/infarmed/rss-noticias/-/asset_publisher/zQws9cSRmjar/rss?p_p_cacheability=cacheLevelFull&_101_INSTANCE_zQws9cSRmjar_currentURL=/web/infarmed/rss-noticias&_101_INSTANCE_zQws9cSRmjar_currentURL=/web/infarmed/rss-noticias&_101_INSTANCE_zQws9cSRmjar_currentURL=/web/infarmed/rss-noticias&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1"
+      "https://www.infarmed.pt/web/infarmed/rss-comunicados-de-imprensa/-/asset_publisher/19JAuDBUnYuY/rss",
+      "https://www.infarmed.pt/web/infarmed/rss-alertas/-/asset_publisher/grlvtkM7UJK8/rss?p_p_cacheability=cacheLevelFull&_101_INSTANCE_grlvtkM7UJK8_currentURL=%2Fweb%2Finfarmed%2Frss-alertas&_101_INSTANCE_grlvtkM7UJK8_currentURL=%2Fweb%2Finfarmed%2Frss-alertas&_101_INSTANCE_grlvtkM7UJK8_currentURL=%2Fweb%2Finfarmed%2Frss-alertas&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1&_101_INSTANCE_grlvtkM7UJK8_portletAjaxable=1",
+      "https://www.infarmed.pt/web/infarmed/rss-noticias/-/asset_publisher/zQws9cSRmjar/rss?p_p_cacheability=cacheLevelFull&_101_INSTANCE_zQws9cSRmjar_currentURL=%2Fweb%2Finfarmed%2Frss-noticias&_101_INSTANCE_zQws9cSRmjar_currentURL=%2Fweb%2Finfarmed%2Frss-noticias&_101_INSTANCE_zQws9cSRmjar_currentURL=%2Fweb%2Finfarmed%2Frss-noticias&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1&_101_INSTANCE_zQws9cSRmjar_portletAjaxable=1"
     ],
     "www.infofranchising.pt": [
       "https://www.infofranchising.pt/feed/"
     ],
     "www.ipp.pt": [
-      "https://www.ipp.pt/RSS",
-      "https://www.ipp.pt/atom.xml",
       "https://www.ipp.pt/newsletters/RSS",
       "https://www.ipp.pt/newsletters/atom.xml",
       "https://www.ipp.pt/newsletters/rss.xml",
-      "https://www.ipp.pt/noticias/rss.xml",
+      "https://www.ipp.pt/RSS",
+      "https://www.ipp.pt/atom.xml",
       "https://www.ipp.pt/rss.xml",
       "https://www.ipp.pt/rss/RSS",
-      "https://www.ipp.pt/rss/atom.xml",
-      "https://www.ipp.pt/rss/rss.xml"
+      "https://www.ipp.pt/noticias/rss.xml"
     ],
     "www.jn.pt": [
-      "http://feeds.jn.pt/JN-Desporto",
-      "http://feeds.jn.pt/JN-Economia",
       "http://feeds.jn.pt/JN-Gente",
       "http://feeds.jn.pt/JN-Justica",
       "http://feeds.jn.pt/JN-Mundo",
-      "http://feeds.jn.pt/JN-Nacional",
       "http://feeds.jn.pt/JN-Pais",
-      "http://feeds.jn.pt/JN-Tecnologia",
       "http://feeds.jn.pt/JN-ULTIMAS",
-      "http://feeds.jn.pt/JN-Ultimas"
+      "http://feeds.jn.pt/JN-Economia",
+      "http://feeds.jn.pt/JN-Nacional",
+      "http://feeds.jn.pt/JN-Tecnologia"
     ],
     "www.jornaldeleiria.pt": [
       "https://www.jornaldeleiria.pt/feed",
@@ -1501,20 +1110,16 @@
       "https://www.noticiasagricolas.com.br/conteudo.rss"
     ],
     "www.noticiasaominuto.com": [
+      "https://www.noticiasaominuto.com/rss/tech",
       "https://www.noticiasaominuto.com/rss/auto",
       "https://www.noticiasaominuto.com/rss/cultura",
-      "https://www.noticiasaominuto.com/rss/desporto",
-      "https://www.noticiasaominuto.com/rss/economia",
       "https://www.noticiasaominuto.com/rss/fama",
-      "https://www.noticiasaominuto.com/rss/lifestyle",
       "https://www.noticiasaominuto.com/rss/mundo",
       "https://www.noticiasaominuto.com/rss/pais",
-      "https://www.noticiasaominuto.com/rss/politica",
-      "https://www.noticiasaominuto.com/rss/tech",
-      "https://www.noticiasaominuto.com/rss/ultima-hora"
+      "https://www.noticiasaominuto.com/rss/economia",
+      "https://www.noticiasaominuto.com/rss/lifestyle"
     ],
     "www.noticiasdecoimbra.pt": [
-      "http://www.noticiasdecoimbra.pt/feed/",
       "https://www.noticiasdecoimbra.pt/feed/"
     ],
     "www.noticiasdeviseu.com": [
@@ -1535,27 +1140,17 @@
       "http://feeds.ojogo.pt/OJ-Opiniao",
       "http://feeds.ojogo.pt/OJ-Porto",
       "http://feeds.ojogo.pt/OJ-RevistaJ",
-      "http://feeds.ojogo.pt/OJ-Sporting",
-      "http://feeds.ojogo.pt/OJ-ULTIMAS",
-      "http://feeds.ojogo.pt/OJ-Ultimas"
+      "http://feeds.ojogo.pt/OJ-ULTIMAS"
     ],
     "www.oliberal.com": [
-      "https://www.oliberal.com/cmlink/bel%C3%A9m-oliberal-com-1.336648",
-      "https://www.oliberal.com/cmlink/clube-do-remo-oliberal-com-1.420347",
-      "https://www.oliberal.com/cmlink/cultura-oliberal-com-1.332278",
-      "https://www.oliberal.com/cmlink/economia-oliberal-com-1.336639",
       "https://www.oliberal.com/cmlink/empregos-concursos-1.643778",
-      "https://www.oliberal.com/cmlink/esporte-oliberal-com-1.304184",
-      "https://www.oliberal.com/cmlink/futebol-oliberal-com-1.969299",
       "https://www.oliberal.com/cmlink/noticias-alexa-1.443501",
       "https://www.oliberal.com/cmlink/oliberal-com-1.169551",
       "https://www.oliberal.com/cmlink/oliberal-com-ia-1.542172",
-      "https://www.oliberal.com/cmlink/par%C3%A1-o-liberal-com-1.332273",
-      "https://www.oliberal.com/cmlink/paysandu-sport-club-oliberal-com-1.420354",
-      "https://www.oliberal.com/cmlink/pol%C3%ADcia-oliberal-com-1.332270",
-      "https://www.oliberal.com/cmlink/politica-oliberal-com-1.332277",
       "https://www.oliberal.com/cmlink/receitas-e-dietas-1.643292",
-      "https://www.oliberal.com/cmlink/rss-da-editoria-amazonia-1.631493"
+      "https://www.oliberal.com/cmlink/bel%C3%A9m-oliberal-com-1.336648",
+      "https://www.oliberal.com/cmlink/clube-do-remo-oliberal-com-1.420347",
+      "https://www.oliberal.com/cmlink/cultura-oliberal-com-1.332278"
     ],
     "www.otakupt.com": [
       "https://www.otakupt.com/feed/",
@@ -1571,29 +1166,27 @@
       "https://www.presidencia.pt/rss-feed/"
     ],
     "www.publico.pt": [
-      "http://feeds.feedburner.com/PublicoRSS",
-      "https://feeds.feedburner.com/PublicoRSS",
-      "https://inimigo.publico.pt/feed/"
+      "https://inimigo.publico.pt/feed/",
+      "https://feeds.feedburner.com/PublicoRSS"
     ],
     "www.publituris.pt": [
       "https://www.publituris.pt/feed/rss"
     ],
     "www.razaoautomovel.com": [
-      "https://www.razaoautomovel.com/etiqueta/auto-radio-podcast/feed/",
-      "https://www.razaoautomovel.com/feed/"
+      "https://www.razaoautomovel.com/feed/",
+      "https://www.razaoautomovel.com/etiqueta/auto-radio-podcast/feed/"
     ],
     "www.record.pt": [
-      "http://www.record.pt/rss/",
       "https://www.record.pt/rss"
     ],
     "www.rtp.pt": [
       "https://www.rtp.pt/noticias/rss",
-      "https://www.rtp.pt/noticias/rss/audios",
       "https://www.rtp.pt/noticias/rss/cultura",
-      "https://www.rtp.pt/noticias/rss/desporto",
       "https://www.rtp.pt/noticias/rss/economia",
       "https://www.rtp.pt/noticias/rss/mundo",
       "https://www.rtp.pt/noticias/rss/pais",
+      "https://www.rtp.pt/noticias/rss/audios",
+      "https://www.rtp.pt/noticias/rss/desporto",
       "https://www.rtp.pt/noticias/rss/videos"
     ],
     "www.sabado.pt": [
@@ -1603,51 +1196,14 @@
       "http://www.saberviver.pt/feed/"
     ],
     "www.sapo.pt": [
-      "https://agatachristie.blogs.sapo.pt/data/atom",
       "https://agatachristie.blogs.sapo.pt/data/rss",
       "https://aquem-tejo.blogs.sapo.pt/data/atom",
       "https://aquem-tejo.blogs.sapo.pt/data/rss",
-      "https://blogs.sapo.pt/commentsrss.bml?blog=ocadernodelinhas",
-      "https://boralaviajar.com/data/atom",
-      "https://boralaviajar.com/data/rss",
-      "https://delitodeopiniao.blogs.sapo.pt/data/atom",
-      "https://delitodeopiniao.blogs.sapo.pt/data/rss",
-      "https://designingmydreamlife.blogs.sapo.pt/data/atom",
-      "https://designingmydreamlife.blogs.sapo.pt/data/rss",
       "https://edepoisdos30.blogs.sapo.pt/data/atom",
       "https://edepoisdos30.blogs.sapo.pt/data/rss",
-      "https://emotionsinbeiras.blogs.sapo.pt/data/atom",
-      "https://emotionsinbeiras.blogs.sapo.pt/data/rss",
       "https://greenideas.blogs.sapo.pt/data/atom",
       "https://greenideas.blogs.sapo.pt/data/rss",
-      "https://jamachadosemterra.blogs.sapo.pt/data/atom",
-      "https://jamachadosemterra.blogs.sapo.pt/data/rss",
-      "https://k3f3w3f8.blogs.sapo.pt/data/atom",
-      "https://k3f3w3f8.blogs.sapo.pt/data/rss",
-      "https://ladosab.blogs.sapo.pt/data/atom",
-      "https://ladosab.blogs.sapo.pt/data/rss",
-      "https://leiturasimprovaveis.blogs.sapo.pt/data/atom",
-      "https://leiturasimprovaveis.blogs.sapo.pt/data/rss",
-      "https://livrosecoisasdavida.blogs.sapo.pt/data/atom",
-      "https://livrosecoisasdavida.blogs.sapo.pt/data/rss",
-      "https://naomecansodisto.blogs.sapo.pt/data/atom",
-      "https://naomecansodisto.blogs.sapo.pt/data/rss",
-      "https://ocadernodelinhas.blogs.sapo.pt/data/atom",
-      "https://ocadernodelinhas.blogs.sapo.pt/data/rss",
-      "https://oquevoulerhoje.blogs.sapo.pt/data/atom",
-      "https://oquevoulerhoje.blogs.sapo.pt/data/rss",
-      "https://presidiario.blogs.sapo.pt/data/atom",
-      "https://presidiario.blogs.sapo.pt/data/rss",
-      "https://quintaemenda.blogs.sapo.pt/data/atom",
-      "https://quintaemenda.blogs.sapo.pt/data/rss",
-      "https://sardinhasemlata.blogs.sapo.pt/data/atom",
-      "https://sardinhasemlata.blogs.sapo.pt/data/rss",
-      "https://slade.blogs.sapo.pt/data/atom",
-      "https://slade.blogs.sapo.pt/data/rss",
-      "https://twiceaweek.blogs.sapo.pt/data/atom",
-      "https://twiceaweek.blogs.sapo.pt/data/rss",
-      "https://ultimaparagem.blogs.sapo.pt/data/atom",
-      "https://ultimaparagem.blogs.sapo.pt/data/rss"
+      "https://k3f3w3f8.blogs.sapo.pt/data/atom"
     ],
     "www.spms.min-saude.pt": [
       "https://www.spms.min-saude.pt/feed/"
@@ -1671,7 +1227,6 @@
       "https://www.tempo.pt/feed/"
     ],
     "www.terraruiva.pt": [
-      "http://www.terraruiva.pt/feed/",
       "https://www.terraruiva.pt/feed/"
     ],
     "www.timeout.pt": [
@@ -1681,17 +1236,14 @@
       "https://www.topcycling.pt/feed/"
     ],
     "www.tsf.pt": [
-      "http://feeds.tsf.pt/TSF-Desporto",
+      "http://feeds.tsf.pt/TSF-Mundo",
       "http://feeds.tsf.pt/TSF-Destaques",
       "http://feeds.tsf.pt/TSF-Futuro",
-      "http://feeds.tsf.pt/TSF-Mundo",
       "http://feeds.tsf.pt/TSF-Portugal",
       "http://feeds.tsf.pt/TSF-TuboEnsaio",
       "http://feeds.tsf.pt/TSF-Ultimas",
       "http://feeds.tsf.pt/Tsf-BlocoCentral",
-      "http://feeds.tsf.pt/Tsf-MundoDigital",
-      "http://feeds.tsf.pt/Tsf-NegEmpresasM-Podcast",
-      "http://feeds.tsf.pt/Tsf-SinaisT"
+      "http://feeds.tsf.pt/Tsf-MundoDigital"
     ],
     "www.tveuropa.pt": [
       "https://www.tveuropa.pt/feed/"
@@ -1703,7 +1255,6 @@
       "https://www.zerozero.pt/rss-sai-a-jogar",
       "https://www.zerozero.pt/rss/blog.php",
       "https://www.zerozero.pt/rss/noticias.php",
-      "https://www.zerozero.pt/rss/playmakerstats.php",
       "https://www.zerozero.pt/rss/proxjogos.php",
       "https://www.zerozero.pt/rss/resultados.php",
       "https://www.zerozero.pt/rss/transfers.php",
@@ -1718,7 +1269,6 @@
       "https://www.zerozero.pt/rss-sai-a-jogar",
       "https://www.zerozero.pt/rss/blog.php",
       "https://www.zerozero.pt/rss/noticias.php",
-      "https://www.zerozero.pt/rss/playmakerstats.php",
       "https://www.zerozero.pt/rss/proxjogos.php",
       "https://www.zerozero.pt/rss/resultados.php",
       "https://www.zerozero.pt/rss/transfers.php",

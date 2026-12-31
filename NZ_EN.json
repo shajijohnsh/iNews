@@ -1,28 +1,24 @@
 {
   "country_code": "NZ",
   "language_code": "EN",
-  "total_domains": 85,
-  "total_feeds": 289,
+  "total_domains": 84,
+  "total_feeds": 198,
   "feeds": {
     "13thfloor.co.nz": [
       "https://13thfloor.co.nz/feed/"
     ],
     "ashburtoncourier.co.nz": [
-      "https://www.odt.co.nz/sitemaps/odt/rss",
       "https://www.ashburtoncourier.co.nz/feed/"
     ],
     "auckland.scoop.co.nz": [
+      "https://auckland.scoop.co.nz/feed/",
       "https://auckland.scoop.co.nz/category/article/feed/",
-      "https://auckland.scoop.co.nz/category/auckland-business-news/feed/",
-      "https://auckland.scoop.co.nz/category/auckland-education-news/feed/",
-      "https://auckland.scoop.co.nz/category/auckland-health-news/feed/",
-      "https://auckland.scoop.co.nz/category/auckland-politics-news/feed/",
-      "https://auckland.scoop.co.nz/category/entertainment/feed/",
       "https://auckland.scoop.co.nz/category/police/feed/",
       "https://auckland.scoop.co.nz/category/pressrelease/feed/",
       "https://auckland.scoop.co.nz/category/supercity/feed/",
       "https://auckland.scoop.co.nz/category/uncategorized/feed/",
-      "https://auckland.scoop.co.nz/feed/"
+      "https://auckland.scoop.co.nz/category/auckland-business-news/feed/",
+      "https://auckland.scoop.co.nz/category/auckland-education-news/feed/"
     ],
     "blenheimsun.co.nz": [
       "https://blenheimsun.co.nz/feed/"
@@ -56,28 +52,26 @@
     ],
     "goodreturns.co.nz": [
       "https://www.goodreturns.co.nz/rss/all.xml",
+      "https://www.goodreturns.co.nz/rss/news.xml",
+      "https://www.goodreturns.co.nz/rss/news-bites.xml",
       "https://www.goodreturns.co.nz/rss/blog.xml",
       "https://www.goodreturns.co.nz/rss/diary.xml",
+      "https://www.goodreturns.co.nz/rss/people.xml",
       "https://www.goodreturns.co.nz/rss/features.xml",
-      "https://www.goodreturns.co.nz/rss/insurance.xml",
-      "https://www.goodreturns.co.nz/rss/kiwisaver.xml",
-      "https://www.goodreturns.co.nz/rss/mortgages.xml",
-      "https://www.goodreturns.co.nz/rss/news-bites.xml",
-      "https://www.goodreturns.co.nz/rss/news.xml",
-      "https://www.goodreturns.co.nz/rss/people.xml"
+      "https://www.goodreturns.co.nz/rss/insurance.xml"
     ],
     "greystar.co.nz": [
       "https://www.greystar.co.nz/feed/"
     ],
     "guardianonline.co.nz": [
       "https://www.guardianonline.co.nz/news/rss/",
+      "https://www.guardianonline.co.nz/news/feed/",
       "https://www.guardianonline.co.nz/feed/",
-      "https://www.guardianonline.co.nz/rss/",
-      "https://www.guardianonline.co.nz/news/feed/"
+      "https://www.guardianonline.co.nz/rss/"
     ],
     "hbrc.govt.nz": [
-      "https://www.hbrc.govt.nz/our-council/careers/job-vacancies/rss",
-      "https://www.hbrc.govt.nz/our-council/news/rss"
+      "https://www.hbrc.govt.nz/our-council/news/rss",
+      "https://www.hbrc.govt.nz/our-council/careers/job-vacancies/rss"
     ],
     "indianweekender.co.nz": [
       "https://feeds2.feedburner.com/IW_TopStories?format=xml"
@@ -86,12 +80,11 @@
       "https://insidegovernment.co.nz/feed/"
     ],
     "insideretail.co.nz": [
-      "https://insideretail.co.nz/category/e-commerce/feed/",
-      "https://insideretail.co.nz/feed/"
+      "https://insideretail.co.nz/feed/",
+      "https://insideretail.co.nz/category/e-commerce/feed/"
     ],
     "interest.co.nz": [
-      "https://www.interest.co.nz/rss",
-      "https://feeds.simplecast.com/7q_9dkHi"
+      "https://www.interest.co.nz/rss"
     ],
     "itbrief.co.nz": [
       "https://itbrief.co.nz/feed"
@@ -105,8 +98,8 @@
       "https://www.kjrh.com/news/local-news/broken-arrow.rss"
     ],
     "kuksamachar.co.nz": [
-      "https://www.kuksamachar.co.nz/feed/",
-      "https://www.kuksamachar.co.nz/news/feed/"
+      "https://www.kuksamachar.co.nz/news/feed/",
+      "https://www.kuksamachar.co.nz/feed/"
     ],
     "localmatters.co.nz": [
       "https://www.localmatters.co.nz/feed/"
@@ -124,49 +117,27 @@
       "https://motorsport.org.au/feed/"
     ],
     "mpi.govt.nz": [
-      "https://www.mpi.govt.nz/consultations/rss",
-      "https://www.mpi.govt.nz/news/media-releases/rss"
+      "https://www.mpi.govt.nz/news/media-releases/rss",
+      "https://www.mpi.govt.nz/consultations/rss"
     ],
     "nbcbayarea.com": [
-      "https://www.nbcbayarea.com/?rss=y",
-      "https://www.nbcbayarea.com/news/local/?rss=y&embedThumb=y&summary=y",
       "https://www.nbcbayarea.com/news/local/feed/",
       "https://www.nbcbayarea.com/tag/daly-city-police/feed/",
-      "https://www.nbcbayarea.com/tag/vacaville/feed/"
+      "https://www.nbcbayarea.com/tag/vacaville/feed/",
+      "https://www.nbcbayarea.com/news/local/?rss=y&embedThumb=y&summary=y",
+      "https://www.nbcbayarea.com/?rss=y"
     ],
     "nbr.co.nz": [
-      "https://www.nbr.co.nz/appointments/rss",
-      "https://www.nbr.co.nz/rss.xml",
-      "https://www.nbr.co.nz/investment/rss",
-      "https://www.nbr.co.nz/analysis/rss",
       "https://www.nbr.co.nz/business/rss",
-      "https://www.nbr.co.nz/comings-and-goings/rss",
-      "https://www.nbr.co.nz/law/rss",
-      "https://www.nbr.co.nz/opinion/rss",
       "https://www.nbr.co.nz/politics/rss",
-      "https://www.nbr.co.nz/property/rss",
       "https://www.nbr.co.nz/tech/rss",
-      "https://www.nbr.co.nz/business/rss/",
-      "https://www.nbr.co.nz/investment/rss/",
-      "https://www.nbr.co.nz/politics/rss/",
-      "https://www.nbr.co.nz/analysis/rss/",
+      "https://www.nbr.co.nz/category/tech/rss.xml",
       "https://www.nbr.co.nz/category/business/rss.xml",
-      "https://www.nbr.co.nz/category/investment/rss.xml",
-      "https://www.nbr.co.nz/comings-and-goings/rss/",
-      "https://www.nbr.co.nz/law/rss/",
-      "https://www.nbr.co.nz/opinion/rss/",
-      "https://www.nbr.co.nz/property/rss/",
-      "https://www.nbr.co.nz/tech/rss/",
       "https://www.nbr.co.nz/category/politics/rss.xml",
-      "https://www.nbr.co.nz/category/analysis/rss.xml",
-      "https://www.nbr.co.nz/category/appointments/rss.xml",
-      "https://www.nbr.co.nz/category/law/rss.xml",
-      "https://www.nbr.co.nz/category/opinion/rss.xml",
-      "https://www.nbr.co.nz/category/property/rss.xml",
-      "https://www.nbr.co.nz/category/tech/rss.xml"
+      "https://www.nbr.co.nz/rss.xml",
+      "https://www.nbr.co.nz/law/rss"
     ],
     "newsroom.co.nz": [
-      "https://feeds.acast.com/public/shows/63a3db2a69c77e00110ce156",
       "https://newsroom.co.nz/feed/",
       "https://newsroom.co.nz/tag/sass-talk-podcast/feed/",
       "https://www.newsroom.co.nz/feed/rss"
@@ -179,11 +150,11 @@
     ],
     "nzherald.co.nz": [
       "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/business/?outputType=xml&_website=nzh",
-      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/entertainment/?outputType=xml",
-      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/lifestyle/?outputType=xml",
-      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=bay-of-plenty-times",
       "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=hawkes-bay-today",
-      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=the-country"
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=the-country",
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=bay-of-plenty-times",
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/lifestyle/?outputType=xml",
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/entertainment/?outputType=xml"
     ],
     "nzkoreapost.com": [
       "https://www.nzkoreapost.com/rss/rss.php"
@@ -194,22 +165,12 @@
     "ourauckland.aucklandcouncil.govt.nz": [
       "https://ourauckland.aucklandcouncil.govt.nz/rss/",
       "https://ourauckland.aucklandcouncil.govt.nz/rss/all/",
+      "https://ourauckland.aucklandcouncil.govt.nz/rss/news/",
+      "https://ourauckland.aucklandcouncil.govt.nz/rss/events/",
+      "https://ourauckland.aucklandcouncil.govt.nz/rss/housing/",
       "https://ourauckland.aucklandcouncil.govt.nz/rss/central-auckland-events/",
       "https://ourauckland.aucklandcouncil.govt.nz/rss/central-auckland-news/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/east-auckland-events/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/east-auckland-news/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/events/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/hauraki-gulf-islands-events/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/hauraki-gulf-islands-news/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/housing/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/news/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/north-auckland-events/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/north-auckland-news/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/south-auckland-events/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/south-auckland-news/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/transport/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/west-auckland-events/",
-      "https://ourauckland.aucklandcouncil.govt.nz/rss/west-auckland-news/"
+      "https://ourauckland.aucklandcouncil.govt.nz/rss/east-auckland-events/"
     ],
     "pacific.scoop.co.nz": [
       "https://pacific.scoop.co.nz/feed/"
@@ -221,9 +182,9 @@
       "http://pacificmediacentre.blogspot.com/feeds/posts/default"
     ],
     "parliament.nz": [
-      "https://www.parliament.nz/en/channellisting/rss/1447/0cae94d4-4194-4266-84a4-28229a7e62a2",
+      "https://www.parliament.nz/en/submissionslisting/rss/4456",
       "https://www.parliament.nz/en/highvolumegenericlisting/rss/1667",
-      "https://www.parliament.nz/en/submissionslisting/rss/4456"
+      "https://www.parliament.nz/en/channellisting/rss/1447/0cae94d4-4194-4266-84a4-28229a7e62a2"
     ],
     "ponsonbynews.co.nz": [
       "https://ponsonbynews.co.nz/blogs/news.atom"
@@ -232,17 +193,16 @@
       "https://www.raglanchronicle.co.nz/feed/"
     ],
     "rnz.co.nz": [
-      "https://www.rnz.co.nz/oggcasts/nzwars-tainui.rss",
-      "https://www.rnz.co.nz/rss/national.xml"
+      "https://www.rnz.co.nz/rss/national.xml",
+      "https://www.rnz.co.nz/oggcasts/nzwars-tainui.rss"
     ],
     "rss.nzherald.co.nz": [
-      "http://rss.nzherald.co.nz/rss/xml/nzhrsscid_000000003.xml",
-      "http://rss.nzherald.co.nz/rss/xml/nzhtsrsscid_000000698.xml",
-      "https://rss.nzherald.co.nz/rss/xml/nzhtsrsscid_000000698.xml"
+      "https://rss.nzherald.co.nz/rss/xml/nzhtsrsscid_000000698.xml",
+      "http://rss.nzherald.co.nz/rss/xml/nzhrsscid_000000003.xml"
     ],
     "sciencemediacentre.co.nz": [
-      "https://www.sciencemediacentre.co.nz/category/blog/feed/",
-      "https://www.sciencemediacentre.co.nz/feed/"
+      "https://www.sciencemediacentre.co.nz/feed/",
+      "https://www.sciencemediacentre.co.nz/category/blog/feed/"
     ],
     "scoop.co.nz": [
       "https://www.scoop.co.nz/storyindex/index.rss?s.c=AK",
@@ -269,20 +229,15 @@
       "https://theinformer.co.nz/feed/"
     ],
     "thespinoff.co.nz": [
-      "https://feeds.acast.com/public/shows/71178703-42bf-40a7-9647-914f2a4e94fd",
-      "https://feeds.megaphone.fm/TSO1066540655",
-      "https://rss.acast.com/the-fold",
-      "https://thespinoff.co.nz/author/papercuts-podcast/feed/",
       "https://thespinoff.co.nz/feed",
-      "https://thespinoff.co.nz/feed/",
-      "https://thespinoff.co.nz:443/feed"
+      "https://thespinoff.co.nz/author/papercuts-podcast/feed/"
     ],
     "times-age.co.nz": [
       "https://times-age.co.nz/feed/"
     ],
     "times.co.nz": [
-      "https://www.times.co.nz/feed/",
       "https://www.times.co.nz/news/feed/",
+      "https://www.times.co.nz/feed/",
       "https://www.times.co.nz/zh/feed/"
     ],
     "voxy.co.nz": [
@@ -290,46 +245,37 @@
     ],
     "waihekegulfnews.co.nz": [
       "https://waihekegulfnews.co.nz/feed/",
-      "https://www.waihekegulfnews.co.nz/feed/",
-      "http://www.waihekegulfnews.co.nz/feed/"
+      "https://www.waihekegulfnews.co.nz/feed/"
     ],
     "waikato.ac.nz": [
       "https://www.waikato.ac.nz/news-opinion/rss.xml"
     ],
     "wellington.scoop.co.nz": [
-      "http://wellington.scoop.co.nz/?cat=6062&feed=rss2",
-      "http://wellington.scoop.co.nz/?feed=rss2",
-      "https://wellington.scoop.co.nz/?cat=6062&feed=rss2",
-      "https://wellington.scoop.co.nz/?feed=rss2"
-    ],
-    "www.consumer.org.nz": [
-      "https://feeds.acast.com/public/shows/consume-this"
+      "https://wellington.scoop.co.nz/?feed=rss2",
+      "https://wellington.scoop.co.nz/?cat=6062&feed=rss2"
     ],
     "www.ejiltalk.org": [
       "https://www.ejiltalk.org/feed/"
     ],
     "www.goodreturns.co.nz": [
       "https://www.goodreturns.co.nz/rss/all.xml",
+      "https://www.goodreturns.co.nz/rss/news.xml",
+      "https://www.goodreturns.co.nz/rss/news-bites.xml",
       "https://www.goodreturns.co.nz/rss/blog.xml",
       "https://www.goodreturns.co.nz/rss/diary.xml",
+      "https://www.goodreturns.co.nz/rss/people.xml",
       "https://www.goodreturns.co.nz/rss/features.xml",
-      "https://www.goodreturns.co.nz/rss/insurance.xml",
-      "https://www.goodreturns.co.nz/rss/kiwisaver.xml",
-      "https://www.goodreturns.co.nz/rss/mortgages.xml",
-      "https://www.goodreturns.co.nz/rss/news-bites.xml",
-      "https://www.goodreturns.co.nz/rss/news.xml",
-      "https://www.goodreturns.co.nz/rss/people.xml"
+      "https://www.goodreturns.co.nz/rss/insurance.xml"
     ],
     "www.hbrc.govt.nz": [
-      "https://www.hbrc.govt.nz/our-council/careers/job-vacancies/rss",
-      "https://www.hbrc.govt.nz/our-council/news/rss"
+      "https://www.hbrc.govt.nz/our-council/news/rss",
+      "https://www.hbrc.govt.nz/our-council/careers/job-vacancies/rss"
     ],
     "www.health.govt.nz": [
       "https://www.health.govt.nz/feeds/media-atom.xml",
       "https://www.health.govt.nz/feeds/publications-atom.xml"
     ],
     "www.interest.co.nz": [
-      "https://feeds.simplecast.com/7q_9dkHi",
       "https://www.interest.co.nz/rss"
     ],
     "www.kjrh.com": [
@@ -338,65 +284,50 @@
       "https://www.kjrh.com/news/local-news/broken-arrow.rss"
     ],
     "www.mad-daily.com": [
-      "https://www.mad-daily.co.nz/feed/",
       "https://www.mad-daily.com/feed/"
     ],
     "www.mbie.govt.nz": [
       "https://www.mbie.govt.nz/about/news/rss"
     ],
     "www.mpi.govt.nz": [
-      "https://www.mpi.govt.nz/consultations/rss",
-      "https://www.mpi.govt.nz/consultations/rss/",
       "https://www.mpi.govt.nz/news/media-releases/rss",
-      "https://www.mpi.govt.nz/news/media-releases/rss/"
+      "https://www.mpi.govt.nz/consultations/rss"
     ],
     "www.nbcbayarea.com": [
-      "https://www.nbcbayarea.com/?rss=y",
-      "https://www.nbcbayarea.com/news/local/?rss=y&embedThumb=y&summary=y",
       "https://www.nbcbayarea.com/news/local/feed/",
       "https://www.nbcbayarea.com/tag/49ers-live-blog/feed/",
       "https://www.nbcbayarea.com/tag/daly-city-police/feed/",
-      "https://www.nbcbayarea.com/tag/vacaville/feed/"
+      "https://www.nbcbayarea.com/tag/vacaville/feed/",
+      "https://www.nbcbayarea.com/news/local/?rss=y&embedThumb=y&summary=y",
+      "https://www.nbcbayarea.com/?rss=y"
     ],
     "www.nzdoctor.co.nz": [
       "https://www.nzdoctor.co.nz/rss.xml"
     ],
     "www.nzherald.co.nz": [
-      "http://rss.nzherald.co.nz/rss/xml/nzhrsscid_000000003.xml",
-      "http://rss.nzherald.co.nz/rss/xml/nzhtsrsscid_000000698.xml",
-      "https://rss.nzherald.co.nz/rss/xml/nzhtsrsscid_000000698.xml",
       "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/business/?outputType=xml&_website=nzh",
-      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/entertainment/?outputType=xml",
-      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/lifestyle/?outputType=xml",
-      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=bay-of-plenty-times",
       "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=hawkes-bay-today",
-      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=the-country"
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=the-country",
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/news/?outputType=xml&_website=bay-of-plenty-times",
+      "https://rss.nzherald.co.nz/rss/xml/nzhtsrsscid_000000698.xml",
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/lifestyle/?outputType=xml",
+      "http://rss.nzherald.co.nz/rss/xml/nzhrsscid_000000003.xml",
+      "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/entertainment/?outputType=xml"
     ],
     "www.odt.co.nz": [
       "https://www.odt.co.nz/news/feed"
     ],
     "www.parliament.nz": [
-      "https://www.parliament.nz/en/channellisting/rss/1447/0cae94d4-4194-4266-84a4-28229a7e62a2",
+      "https://www.parliament.nz/en/submissionslisting/rss/4456",
       "https://www.parliament.nz/en/highvolumegenericlisting/rss/1667",
-      "https://www.parliament.nz/en/submissionslisting/rss/4456"
+      "https://www.parliament.nz/en/channellisting/rss/1447/0cae94d4-4194-4266-84a4-28229a7e62a2"
     ],
     "www.rnz.co.nz": [
-      "https://www.rnz.co.nz/oggcasts/nzwars-tainui.rss",
       "https://www.rnz.co.nz/rss/business.xml",
-      "https://www.rnz.co.nz/rss/national.xml"
+      "https://www.rnz.co.nz/rss/national.xml",
+      "https://www.rnz.co.nz/oggcasts/nzwars-tainui.rss"
     ],
     "www.ruralnewsgroup.co.nz": [
-      "http://feeds.feedburner.com/DairyNewsNZ",
-      "http://feeds.feedburner.com/RuralNews",
-      "http://feeds.feedburner.com/dnagribusiness",
-      "http://feeds.feedburner.com/dnanimalhealth",
-      "http://feeds.feedburner.com/dnlatest",
-      "http://feeds.feedburner.com/dnmanagement",
-      "http://feeds.feedburner.com/rnagribusiness",
-      "http://feeds.feedburner.com/rnanimalhealth",
-      "http://feeds.feedburner.com/rnlatest",
-      "http://feeds.feedburner.com/rnmanagement",
-      "http://feeds.feedburner.com/rss-trending-wg",
       "https://feeds.feedburner.com/DairyNewsNZ",
       "https://feeds.feedburner.com/RuralNews",
       "https://feeds.feedburner.com/dnagribusiness",
@@ -404,61 +335,37 @@
       "https://feeds.feedburner.com/dnlatest",
       "https://feeds.feedburner.com/dnmanagement",
       "https://feeds.feedburner.com/rnagribusiness",
-      "https://feeds.feedburner.com/rnanimalhealth",
-      "https://feeds.feedburner.com/rnlatest",
-      "https://feeds.feedburner.com/rnmanagement",
-      "https://feeds.feedburner.com/rss-trending-wg"
+      "https://feeds.feedburner.com/rnanimalhealth"
     ],
     "www.sciencemediacentre.co.nz": [
-      "https://www.sciencemediacentre.co.nz/category/blog/feed/",
-      "https://www.sciencemediacentre.co.nz/feed/"
+      "https://www.sciencemediacentre.co.nz/feed/",
+      "https://www.sciencemediacentre.co.nz/category/blog/feed/"
     ],
     "www.scoop.co.nz": [
-      "http://cafepacific.blogspot.com/feeds/posts/default",
-      "http://pacificmediacentre.blogspot.com/feeds/posts/default",
-      "http://wellington.scoop.co.nz/?cat=6062&feed=rss2",
-      "http://wellington.scoop.co.nz/?feed=rss2",
-      "https://globalvoices.org/-/topics/media-journalism/feed/",
       "https://pacific.scoop.co.nz/feed/",
-      "https://pacificfreedomforum.blogspot.com/feeds/posts/default",
-      "https://tewahanui.info/wordpress2/?feed=rss2",
-      "https://wellington.scoop.co.nz/?cat=6062&feed=rss2",
-      "https://wellington.scoop.co.nz/?feed=rss2",
-      "https://www.blogger.com/feeds/2145743014382006425/posts/default",
-      "https://www.blogger.com/feeds/3609228880193757894/posts/default",
-      "https://www.blogger.com/feeds/8733171329357760107/posts/default",
       "https://www.scoop.co.nz/storyindex/index.rss?s.c=AK",
       "https://www.scoop.co.nz/storyindex/index.rss?s.c=BU",
       "https://www.scoop.co.nz/storyindex/index.rss?s.c=PA",
       "https://www.scoop.co.nz/storyindex/index.rss?s.c=PO",
       "https://www.scoop.co.nz/storyindex/index.rss?s.c=WO",
-      "https://www.theatreview.org.nz/feed/",
-      "https://www.theatreview.org.nz/feed/reviews-region"
+      "https://wellington.scoop.co.nz/?feed=rss2",
+      "https://wellington.scoop.co.nz/?cat=6062&feed=rss2"
     ],
     "www.stuff.co.nz": [
-      "https://feeds.megaphone.fm/OUAOS2406477597",
-      "https://feeds.megaphone.fm/OUAOS2600460627",
-      "https://feeds.megaphone.fm/OUAOS4347787120",
-      "https://feeds.megaphone.fm/OUAOS5205724295",
-      "https://feeds.megaphone.fm/OUAOS5272210614",
-      "https://feeds.megaphone.fm/OUAOS5591167324",
-      "https://feeds.megaphone.fm/OUAOS7230766635",
-      "https://feeds.megaphone.fm/OUAOS7588136719",
-      "https://feeds.megaphone.fm/OUAOS9690334310",
       "https://www.stuff.co.nz/feed",
       "https://www.stuff.co.nz/rss",
       "https://www.stuff.co.nz/rss/national/politics",
       "https://www.stuff.co.nz/rss/sport/league"
     ],
     "www.times.co.nz": [
-      "https://www.times.co.nz/feed/",
       "https://www.times.co.nz/news/feed/",
+      "https://www.times.co.nz/feed/",
       "https://www.times.co.nz/zh/feed/"
     ],
     "www.undertheradar.co.nz": [
+      "http://feeds.feedburner.com/co/SrKN",
       "http://feeds.feedburner.com/UndertheradarconzNews",
-      "http://feeds.feedburner.com/UndertheradarconzShows",
-      "http://feeds.feedburner.com/co/SrKN"
+      "http://feeds.feedburner.com/UndertheradarconzShows"
     ],
     "www.waikato.ac.nz": [
       "https://www.waikato.ac.nz/news-opinion/rss.xml"
