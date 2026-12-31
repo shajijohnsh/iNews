@@ -1,20 +1,18 @@
 {
   "country_code": "ID",
   "language_code": "ID",
-  "total_domains": 418,
-  "total_feeds": 2047,
+  "total_domains": 415,
+  "total_feeds": 920,
   "feeds": {
     "a.bola.net": [
+      "https://a.bola.net/newsfeed/discover_italia/",
+      "https://a.bola.net/newsfeed/discover_uefa/",
       "https://a.bola.net/newsfeed/discover_bola_dunia_lainnya/",
       "https://a.bola.net/newsfeed/discover_bolatainment/",
       "https://a.bola.net/newsfeed/discover_champions/",
       "https://a.bola.net/newsfeed/discover_indonesia/",
       "https://a.bola.net/newsfeed/discover_inggris/",
-      "https://a.bola.net/newsfeed/discover_italia/",
-      "https://a.bola.net/newsfeed/discover_piala_dunia/",
-      "https://a.bola.net/newsfeed/discover_piala_eropa/",
-      "https://a.bola.net/newsfeed/discover_spanyol/",
-      "https://a.bola.net/newsfeed/discover_uefa/"
+      "https://a.bola.net/newsfeed/discover_piala_dunia/"
     ],
     "a1news.co.id": [
       "https://a1news.co.id/index.php/feed/"
@@ -42,137 +40,18 @@
       "https://www.antarafoto.com/rss/latest.xml"
     ],
     "antaranews.com": [
-      "https://www.antaranews.com/rss/dunia",
-      "https://www.antaranews.com/rss/dunia-asean",
-      "https://www.antaranews.com/rss/dunia-asean.xml",
-      "https://www.antaranews.com/rss/dunia-internasional",
-      "https://www.antaranews.com/rss/dunia-internasional-corner",
-      "https://www.antaranews.com/rss/dunia-internasional-corner.xml",
-      "https://www.antaranews.com/rss/dunia-internasional.xml",
-      "https://www.antaranews.com/rss/dunia.xml",
-      "https://www.antaranews.com/rss/ekonomi",
-      "https://www.antaranews.com/rss/ekonomi-bisnis",
-      "https://www.antaranews.com/rss/ekonomi-bisnis.xml",
-      "https://www.antaranews.com/rss/ekonomi-bumn-untuk-indonesia.xml",
-      "https://www.antaranews.com/rss/ekonomi-bumn-untuk-negeri",
-      "https://www.antaranews.com/rss/ekonomi-bursa",
-      "https://www.antaranews.com/rss/ekonomi-bursa.xml",
-      "https://www.antaranews.com/rss/ekonomi-finansial",
-      "https://www.antaranews.com/rss/ekonomi-finansial.xml",
-      "https://www.antaranews.com/rss/ekonomi.xml",
-      "https://www.antaranews.com/rss/hiburan",
-      "https://www.antaranews.com/rss/hiburan-antarakustik",
-      "https://www.antaranews.com/rss/hiburan-antarakustik.xml",
-      "https://www.antaranews.com/rss/hiburan-k-pop.xml",
-      "https://www.antaranews.com/rss/hiburan-musik",
-      "https://www.antaranews.com/rss/hiburan-musik.xml",
-      "https://www.antaranews.com/rss/hiburan-pentas",
-      "https://www.antaranews.com/rss/hiburan-pentas.xml",
-      "https://www.antaranews.com/rss/hiburan-sinema",
-      "https://www.antaranews.com/rss/hiburan-sinema.xml",
-      "https://www.antaranews.com/rss/hiburan.xml",
-      "https://www.antaranews.com/rss/hukum",
-      "https://www.antaranews.com/rss/hukum.xml",
-      "https://www.antaranews.com/rss/humaniora",
-      "https://www.antaranews.com/rss/humaniora.xml",
-      "https://www.antaranews.com/rss/lifestyle",
-      "https://www.antaranews.com/rss/lifestyle-beauty",
-      "https://www.antaranews.com/rss/lifestyle-beauty.xml",
-      "https://www.antaranews.com/rss/lifestyle-bugar",
-      "https://www.antaranews.com/rss/lifestyle-bugar.xml",
-      "https://www.antaranews.com/rss/lifestyle-fashion",
-      "https://www.antaranews.com/rss/lifestyle-fashion.xml",
-      "https://www.antaranews.com/rss/lifestyle-kuliner",
-      "https://www.antaranews.com/rss/lifestyle-kuliner.xml",
-      "https://www.antaranews.com/rss/lifestyle-review",
-      "https://www.antaranews.com/rss/lifestyle-review.xml",
-      "https://www.antaranews.com/rss/lifestyle-travel",
-      "https://www.antaranews.com/rss/lifestyle-travel.xml",
-      "https://www.antaranews.com/rss/lifestyle.xml",
-      "https://www.antaranews.com/rss/metro",
-      "https://www.antaranews.com/rss/metro-kriminalitas",
-      "https://www.antaranews.com/rss/metro-kriminalitas.xml",
-      "https://www.antaranews.com/rss/metro-lenggang-jakarta",
-      "https://www.antaranews.com/rss/metro-lenggang-jakarta.xml",
-      "https://www.antaranews.com/rss/metro-lintas-kota",
-      "https://www.antaranews.com/rss/metro-lintas-kota.xml",
-      "https://www.antaranews.com/rss/metro.xml",
-      "https://www.antaranews.com/rss/olahraga",
-      "https://www.antaranews.com/rss/olahraga-all-sport",
-      "https://www.antaranews.com/rss/olahraga-all-sport.xml",
-      "https://www.antaranews.com/rss/olahraga-balap",
-      "https://www.antaranews.com/rss/olahraga-balap.xml",
-      "https://www.antaranews.com/rss/olahraga-bola-basket",
-      "https://www.antaranews.com/rss/olahraga-bola-basket.xml",
-      "https://www.antaranews.com/rss/olahraga-bulutangkis",
-      "https://www.antaranews.com/rss/olahraga-bulutangkis.xml",
-      "https://www.antaranews.com/rss/olahraga-e-sport",
-      "https://www.antaranews.com/rss/olahraga-e-sport.xml",
-      "https://www.antaranews.com/rss/olahraga-sportainment",
-      "https://www.antaranews.com/rss/olahraga-sportainment.xml",
-      "https://www.antaranews.com/rss/olahraga-tenis",
-      "https://www.antaranews.com/rss/olahraga-tenis.xml",
-      "https://www.antaranews.com/rss/olahraga.xml",
-      "https://www.antaranews.com/rss/otomotif",
-      "https://www.antaranews.com/rss/otomotif-go-green",
-      "https://www.antaranews.com/rss/otomotif-go-green.xml",
-      "https://www.antaranews.com/rss/otomotif-prototype",
-      "https://www.antaranews.com/rss/otomotif-prototype.xml",
-      "https://www.antaranews.com/rss/otomotif-review",
-      "https://www.antaranews.com/rss/otomotif-review.xml",
-      "https://www.antaranews.com/rss/otomotif-umum",
-      "https://www.antaranews.com/rss/otomotif-umum.xml",
-      "https://www.antaranews.com/rss/otomotif.xml",
-      "https://www.antaranews.com/rss/photo.xml",
-      "https://www.antaranews.com/rss/politik",
-      "https://www.antaranews.com/rss/politik.xml",
-      "https://www.antaranews.com/rss/rilis-pers",
-      "https://www.antaranews.com/rss/rilis-pers.xml",
-      "https://www.antaranews.com/rss/sepakbola",
-      "https://www.antaranews.com/rss/sepakbola-bintang",
-      "https://www.antaranews.com/rss/sepakbola-bintang.xml",
-      "https://www.antaranews.com/rss/sepakbola-internasional",
-      "https://www.antaranews.com/rss/sepakbola-internasional.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-champions",
-      "https://www.antaranews.com/rss/sepakbola-liga-champions.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-indonesia",
-      "https://www.antaranews.com/rss/sepakbola-liga-indonesia.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-inggris-premier",
-      "https://www.antaranews.com/rss/sepakbola-liga-inggris-premier.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-italia-seri-a",
-      "https://www.antaranews.com/rss/sepakbola-liga-italia-seri-a.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-jerman",
-      "https://www.antaranews.com/rss/sepakbola-liga-jerman.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-liga-dunia",
-      "https://www.antaranews.com/rss/sepakbola-liga-liga-dunia.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-prancis",
-      "https://www.antaranews.com/rss/sepakbola-liga-prancis.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-spanyol",
-      "https://www.antaranews.com/rss/sepakbola-liga-spanyol.xml",
-      "https://www.antaranews.com/rss/sepakbola.xml",
-      "https://www.antaranews.com/rss/tekno",
-      "https://www.antaranews.com/rss/tekno-aplikasi",
-      "https://www.antaranews.com/rss/tekno-aplikasi.xml",
-      "https://www.antaranews.com/rss/tekno-gadget",
-      "https://www.antaranews.com/rss/tekno-gadget.xml",
-      "https://www.antaranews.com/rss/tekno-game",
-      "https://www.antaranews.com/rss/tekno-game.xml",
-      "https://www.antaranews.com/rss/tekno-review",
-      "https://www.antaranews.com/rss/tekno-review.xml",
-      "https://www.antaranews.com/rss/tekno-umum",
-      "https://www.antaranews.com/rss/tekno-umum.xml",
-      "https://www.antaranews.com/rss/tekno.xml",
-      "https://www.antaranews.com/rss/terkini",
-      "https://www.antaranews.com/rss/terkini.xml",
       "https://www.antaranews.com/rss/top-news",
       "https://www.antaranews.com/rss/top-news.xml",
-      "https://www.antaranews.com/rss/video.xml",
-      "https://www.antaranews.com/rss/warta-bumi",
-      "https://www.antaranews.com/rss/warta-bumi.xml"
+      "https://www.antaranews.com/rss/dunia",
+      "https://www.antaranews.com/rss/dunia-asean",
+      "https://www.antaranews.com/rss/dunia.xml",
+      "https://www.antaranews.com/rss/ekonomi",
+      "https://www.antaranews.com/rss/ekonomi-bursa",
+      "https://www.antaranews.com/rss/ekonomi.xml"
     ],
     "aosfirdaus.blog.unas.ac.id": [
-      "http://aosfirdaus.blog.unas.ac.id/author/aosfirdaus/feed/",
       "http://aosfirdaus.blog.unas.ac.id/feed/",
+      "http://aosfirdaus.blog.unas.ac.id/author/aosfirdaus/feed/",
       "http://aosfirdaus.blog.unas.ac.id/uncategorized/hello-world/feed/"
     ],
     "apeksi.id": [
@@ -187,33 +66,12 @@
     "babelpos.disway.id": [
       "https://babelpos.disway.id/rss/bangka",
       "https://babelpos.disway.id/rss/bangka-barat",
-      "https://babelpos.disway.id/rss/bangka-selatan",
       "https://babelpos.disway.id/rss/bangka-tengah",
       "https://babelpos.disway.id/rss/belitung",
-      "https://babelpos.disway.id/rss/belitung-timur",
       "https://babelpos.disway.id/rss/berita-kota",
       "https://babelpos.disway.id/rss/berita-utama",
-      "https://babelpos.disway.id/rss/catatan-politik",
-      "https://babelpos.disway.id/rss/catatan-ringan",
       "https://babelpos.disway.id/rss/daerah",
-      "https://babelpos.disway.id/rss/diskominfo-babel",
-      "https://babelpos.disway.id/rss/hiburan",
-      "https://babelpos.disway.id/rss/histori",
-      "https://babelpos.disway.id/rss/kemenkum-babel",
-      "https://babelpos.disway.id/rss/kriminal",
-      "https://babelpos.disway.id/rss/lifestyle-kesehatan",
-      "https://babelpos.disway.id/rss/literasi",
-      "https://babelpos.disway.id/rss/menyapa-indonesia",
-      "https://babelpos.disway.id/rss/nasional",
-      "https://babelpos.disway.id/rss/olahraga",
-      "https://babelpos.disway.id/rss/opini",
-      "https://babelpos.disway.id/rss/pangkalpinang",
-      "https://babelpos.disway.id/rss/politik",
-      "https://babelpos.disway.id/rss/probis",
-      "https://babelpos.disway.id/rss/pt-timah-tbk",
-      "https://babelpos.disway.id/rss/siswa-menulis",
-      "https://babelpos.disway.id/rss/tajuk-bastra",
-      "https://babelpos.disway.id/rss/teknologi"
+      "https://babelpos.disway.id/rss/hiburan"
     ],
     "bacamalang.com": [
       "https://bacamalang.com/feed/"
@@ -232,16 +90,14 @@
       "https://bangka.tribunnews.com/rss"
     ],
     "banten.antaranews.com": [
+      "https://banten.antaranews.com/rss/top-news.xml",
+      "https://banten.antaranews.com/rss/kesra.xml",
       "https://banten.antaranews.com/rss/ekonomi.xml",
       "https://banten.antaranews.com/rss/gaya-hidup.xml",
-      "https://banten.antaranews.com/rss/kesra.xml",
       "https://banten.antaranews.com/rss/nasional.xml",
       "https://banten.antaranews.com/rss/olahraga.xml",
-      "https://banten.antaranews.com/rss/photo.xml",
       "https://banten.antaranews.com/rss/polhukam.xml",
-      "https://banten.antaranews.com/rss/seputar-banten.xml",
-      "https://banten.antaranews.com/rss/terkini.xml",
-      "https://banten.antaranews.com/rss/top-news.xml"
+      "https://banten.antaranews.com/rss/seputar-banten.xml"
     ],
     "bantennews.co.id": [
       "https://www.bantennews.co.id/feed/"
@@ -277,21 +133,21 @@
       "https://blog.goodnewsfromindonesia.id/rss/"
     ],
     "blog.indodax.com": [
+      "https://blog.indodax.com/feed",
       "https://blog.indodax.com/author/ajie/feed/",
       "https://blog.indodax.com/author/aninda/feed/",
       "https://blog.indodax.com/author/riski/feed/",
-      "https://blog.indodax.com/category/pengumuman/feed/",
       "https://blog.indodax.com/en_US/feed",
-      "https://blog.indodax.com/feed"
+      "https://blog.indodax.com/category/pengumuman/feed/"
     ],
     "blog.unas.ac.id": [
-      "http://blog.unas.ac.id/category/weblog-unas/feed/",
       "http://blog.unas.ac.id/feed/",
       "http://blog.unas.ac.id/feed/atom/",
       "http://blog.unas.ac.id/tag/panduan/feed/",
+      "http://blog.unas.ac.id/category/weblog-unas/feed/",
+      "http://blog.unas.ac.id/weblog-unas/weblog-unas-2/feed/",
       "http://blog.unas.ac.id/weblog-unas/ayo-bergabung-di-weblog-unas-2/feed/",
-      "http://blog.unas.ac.id/weblog-unas/panduan-weblog-unas-2/feed/",
-      "http://blog.unas.ac.id/weblog-unas/weblog-unas-2/feed/"
+      "http://blog.unas.ac.id/weblog-unas/panduan-weblog-unas-2/feed/"
     ],
     "blog.undip.ac.id": [
       "https://blog.undip.ac.id/category/blog/feed/",
@@ -312,9 +168,6 @@
     ],
     "bola.net": [
       "https://www.bola.net/feed/"
-    ],
-    "bola.net:443": [
-      "https://www.bola.net:443/feed/"
     ],
     "bola.okezone.com": [
       "https://sindikasi.okezone.com/index.php/rss/0/RSS2.0",
@@ -340,30 +193,24 @@
       "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0"
     ],
     "cnbcindonesia.com": [
-      "https://www.cnbcindonesia.com/cuap-cuap-cuan/rss",
-      "https://www.cnbcindonesia.com/entrepreneur/rss",
+      "https://www.cnbcindonesia.com/news/rss",
+      "https://www.cnbcindonesia.com/tech/rss",
       "https://www.cnbcindonesia.com/lifestyle/rss",
       "https://www.cnbcindonesia.com/market/rss",
       "https://www.cnbcindonesia.com/mymoney/rss",
-      "https://www.cnbcindonesia.com/news/rss",
       "https://www.cnbcindonesia.com/opini/rss",
       "https://www.cnbcindonesia.com/research/rss",
-      "https://www.cnbcindonesia.com/rss",
-      "https://www.cnbcindonesia.com/syariah/rss",
-      "https://www.cnbcindonesia.com/tech/rss"
+      "https://www.cnbcindonesia.com/rss"
     ],
     "cnnindonesia.com": [
       "https://www.cnnindonesia.com/edukasi/rss",
       "https://www.cnnindonesia.com/ekonomi/rss",
       "https://www.cnnindonesia.com/gaya-hidup/rss",
       "https://www.cnnindonesia.com/hiburan/rss",
-      "https://www.cnnindonesia.com/internasional/rss",
       "https://www.cnnindonesia.com/nasional/rss",
       "https://www.cnnindonesia.com/olahraga/rss",
       "https://www.cnnindonesia.com/otomotif/rss",
-      "https://www.cnnindonesia.com/rss",
-      "https://www.cnnindonesia.com/teknologi/rss",
-      "https://www.cnnindonesia.com/tv/rss"
+      "https://www.cnnindonesia.com/rss"
     ],
     "communication.uii.ac.id": [
       "https://communication.uii.ac.id/feed/"
@@ -378,7 +225,6 @@
       "https://daerah.sindonews.com/rss"
     ],
     "darilaut.id": [
-      "http://darilaut.id/feed",
       "https://darilaut.id/feed"
     ],
     "datapost.id": [
@@ -430,58 +276,23 @@
     ],
     "feed.fimela.com": [
       "https://feed.fimela.com/rss/beauty",
-      "https://feed.fimela.com/rss/entertainment",
-      "https://feed.fimela.com/rss/fashion",
       "https://feed.fimela.com/rss/fimelahood",
       "https://feed.fimela.com/rss/food",
       "https://feed.fimela.com/rss/health",
       "https://feed.fimela.com/rss/info",
       "https://feed.fimela.com/rss/lifestyle",
       "https://feed.fimela.com/rss/parenting",
-      "https://feed.fimela.com/rss/photo",
       "https://feed.fimela.com/rss/relationship"
     ],
     "feed.liputan6.com": [
+      "https://feed.liputan6.com/rss/news",
       "https://feed.liputan6.com/rss/apps",
       "https://feed.liputan6.com/rss/asian-games",
-      "https://feed.liputan6.com/rss/asian-para-games",
       "https://feed.liputan6.com/rss/belanja",
       "https://feed.liputan6.com/rss/bisnis",
       "https://feed.liputan6.com/rss/bola",
       "https://feed.liputan6.com/rss/cek-fakta",
-      "https://feed.liputan6.com/rss/citizen6",
-      "https://feed.liputan6.com/rss/crypto",
-      "https://feed.liputan6.com/rss/diary-paskibraka",
-      "https://feed.liputan6.com/rss/disabilitas",
-      "https://feed.liputan6.com/rss/en",
-      "https://feed.liputan6.com/rss/fashion-beauty",
-      "https://feed.liputan6.com/rss/feeds",
-      "https://feed.liputan6.com/rss/global",
-      "https://feed.liputan6.com/rss/haji",
-      "https://feed.liputan6.com/rss/health",
-      "https://feed.liputan6.com/rss/hot",
-      "https://feed.liputan6.com/rss/islami",
-      "https://feed.liputan6.com/rss/jateng",
-      "https://feed.liputan6.com/rss/jatim",
-      "https://feed.liputan6.com/rss/lifestyle",
-      "https://feed.liputan6.com/rss/liputan-khusus",
-      "https://feed.liputan6.com/rss/news",
-      "https://feed.liputan6.com/rss/on-off",
-      "https://feed.liputan6.com/rss/opini",
-      "https://feed.liputan6.com/rss/otomotif",
-      "https://feed.liputan6.com/rss/pemilu",
-      "https://feed.liputan6.com/rss/photo",
-      "https://feed.liputan6.com/rss/pileg",
-      "https://feed.liputan6.com/rss/pilkada",
-      "https://feed.liputan6.com/rss/pilpres",
-      "https://feed.liputan6.com/rss/properti",
-      "https://feed.liputan6.com/rss/ramadan",
-      "https://feed.liputan6.com/rss/regional",
-      "https://feed.liputan6.com/rss/saham",
-      "https://feed.liputan6.com/rss/showbiz",
-      "https://feed.liputan6.com/rss/surabaya",
-      "https://feed.liputan6.com/rss/tekno",
-      "https://feed.liputan6.com/rss/tv"
+      "https://feed.liputan6.com/rss/citizen6"
     ],
     "finance.detik.com": [
       "https://finance.detik.com/rss"
@@ -527,8 +338,7 @@
       "https://haliyora.id/feed/"
     ],
     "halosemarang.id": [
-      "https://halosemarang.id/feed",
-      "https://halosemarang.id/feed/"
+      "https://halosemarang.id/feed"
     ],
     "harian.fajar.co.id": [
       "https://harian.fajar.co.id/feed/"
@@ -553,8 +363,7 @@
       "https://sindikasi.okezone.com/index.php/rss/13/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/14/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/16/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/482/RSS2.0"
+      "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0"
     ],
     "hybrid.co.id": [
       "https://hybrid.co.id/feed/"
@@ -563,146 +372,59 @@
       "https://hypeabis.id/rss.xml"
     ],
     "iainpare.ac.id": [
-      "https://www.iainpare.ac.id/blog/berita-1/feed",
-      "https://www.iainpare.ac.id/blog/kerja-sama-6/feed",
       "https://www.iainpare.ac.id/blog/opini-5/feed",
       "https://www.iainpare.ac.id/blog/riset-4/feed",
+      "https://www.iainpare.ac.id/blog/berita-1/feed",
+      "https://www.iainpare.ac.id/blog/kerja-sama-6/feed",
       "https://www.iainpare.ac.id/en/blog/announcement-2/feed",
       "https://www.iainpare.ac.id/en/blog/opinion-5/feed"
     ],
     "id.motor1.com": [
-      "https://id.motor1.com/rss/articles/all/",
-      "https://id.motor1.com/rss/category/entertainment/",
-      "https://id.motor1.com/rss/category/industri-bisnis/",
-      "https://id.motor1.com/rss/category/klasik/",
-      "https://id.motor1.com/rss/category/komunitas/",
-      "https://id.motor1.com/rss/category/mobil-baru/",
-      "https://id.motor1.com/rss/category/mobil-ramah-lingkungan/",
-      "https://id.motor1.com/rss/category/modifikasi/",
-      "https://id.motor1.com/rss/category/motor1-announcements/",
-      "https://id.motor1.com/rss/category/news/",
-      "https://id.motor1.com/rss/category/official/",
-      "https://id.motor1.com/rss/category/product-reviews/",
-      "https://id.motor1.com/rss/category/rendering/",
-      "https://id.motor1.com/rss/category/rumors/",
-      "https://id.motor1.com/rss/category/sepeda-motor-/",
-      "https://id.motor1.com/rss/category/sport/",
-      "https://id.motor1.com/rss/category/spy-photos/",
-      "https://id.motor1.com/rss/category/supercars/",
-      "https://id.motor1.com/rss/category/teknologi/",
-      "https://id.motor1.com/rss/category/test-drives/",
-      "https://id.motor1.com/rss/category/tips-dan-trik/",
-      "https://id.motor1.com/rss/category/video/",
-      "https://id.motor1.com/rss/features/all/",
       "https://id.motor1.com/rss/news/all/",
+      "https://id.motor1.com/rss/articles/all/",
+      "https://id.motor1.com/rss/features/all/",
       "https://id.motor1.com/rss/reviews/all/",
+      "https://id.motor1.com/rss/category/news/",
       "https://id.motor1.com/rss/videos/all/",
-      "https://id.motor1.com:443/rss/articles/all/",
-      "https://id.motor1.com:443/rss/category/entertainment/",
-      "https://id.motor1.com:443/rss/category/industri-bisnis/",
-      "https://id.motor1.com:443/rss/category/klasik/",
-      "https://id.motor1.com:443/rss/category/komunitas/",
-      "https://id.motor1.com:443/rss/category/mobil-baru/",
-      "https://id.motor1.com:443/rss/category/mobil-ramah-lingkungan/",
-      "https://id.motor1.com:443/rss/category/modifikasi/",
-      "https://id.motor1.com:443/rss/category/motor1-announcements/",
-      "https://id.motor1.com:443/rss/category/news/",
-      "https://id.motor1.com:443/rss/category/official/",
-      "https://id.motor1.com:443/rss/category/product-reviews/",
-      "https://id.motor1.com:443/rss/category/rendering/",
-      "https://id.motor1.com:443/rss/category/rumors/",
-      "https://id.motor1.com:443/rss/category/sepeda-motor-/",
-      "https://id.motor1.com:443/rss/category/sport/",
-      "https://id.motor1.com:443/rss/category/spy-photos/",
-      "https://id.motor1.com:443/rss/category/supercars/",
-      "https://id.motor1.com:443/rss/category/teknologi/",
-      "https://id.motor1.com:443/rss/category/test-drives/",
-      "https://id.motor1.com:443/rss/category/tips-dan-trik/",
-      "https://id.motor1.com:443/rss/category/video/",
-      "https://id.motor1.com:443/rss/features/all/",
-      "https://id.motor1.com:443/rss/news/all/",
-      "https://id.motor1.com:443/rss/reviews/all/",
-      "https://id.motor1.com:443/rss/videos/all/"
+      "https://id.motor1.com/rss/category/klasik/",
+      "https://id.motor1.com/rss/category/official/"
     ],
     "id.motor1.com:443": [
-      "https://id.motor1.com:443/rss/articles/all/",
-      "https://id.motor1.com:443/rss/category/entertainment/",
-      "https://id.motor1.com:443/rss/category/industri-bisnis/",
-      "https://id.motor1.com:443/rss/category/klasik/",
-      "https://id.motor1.com:443/rss/category/komunitas/",
-      "https://id.motor1.com:443/rss/category/mobil-baru/",
-      "https://id.motor1.com:443/rss/category/mobil-ramah-lingkungan/",
-      "https://id.motor1.com:443/rss/category/modifikasi/",
-      "https://id.motor1.com:443/rss/category/motor1-announcements/",
-      "https://id.motor1.com:443/rss/category/news/",
-      "https://id.motor1.com:443/rss/category/official/",
-      "https://id.motor1.com:443/rss/category/product-reviews/",
-      "https://id.motor1.com:443/rss/category/rendering/",
-      "https://id.motor1.com:443/rss/category/rumors/",
-      "https://id.motor1.com:443/rss/category/sepeda-motor-/",
-      "https://id.motor1.com:443/rss/category/sport/",
-      "https://id.motor1.com:443/rss/category/spy-photos/",
-      "https://id.motor1.com:443/rss/category/supercars/",
-      "https://id.motor1.com:443/rss/category/teknologi/",
-      "https://id.motor1.com:443/rss/category/test-drives/",
-      "https://id.motor1.com:443/rss/category/tips-dan-trik/",
-      "https://id.motor1.com:443/rss/category/video/",
-      "https://id.motor1.com:443/rss/features/all/",
-      "https://id.motor1.com:443/rss/news/all/",
-      "https://id.motor1.com:443/rss/reviews/all/",
-      "https://id.motor1.com:443/rss/videos/all/"
+      "https://id.motor1.com/rss/news/all/",
+      "https://id.motor1.com/rss/articles/all/",
+      "https://id.motor1.com/rss/features/all/",
+      "https://id.motor1.com/rss/reviews/all/",
+      "https://id.motor1.com/rss/category/news/",
+      "https://id.motor1.com/rss/videos/all/",
+      "https://id.motor1.com/rss/category/klasik/",
+      "https://id.motor1.com/rss/category/official/"
     ],
     "id.motorsport.com": [
       "https://id.motorsport.com/rss/all/news/",
       "https://id.motorsport.com/rss/all/photos/",
       "https://id.motorsport.com/rss/all/videos/",
-      "https://id.motorsport.com/rss/category/car/news/",
-      "https://id.motorsport.com/rss/category/car/photos/",
-      "https://id.motorsport.com/rss/category/car/videos/",
-      "https://id.motorsport.com/rss/category/esports/news/",
-      "https://id.motorsport.com/rss/category/esports/photos/",
-      "https://id.motorsport.com/rss/category/esports/videos/",
-      "https://id.motorsport.com/rss/category/motogp/news/",
-      "https://id.motorsport.com/rss/category/motogp/photos/",
-      "https://id.motorsport.com/rss/category/motogp/videos/",
-      "https://id.motorsport.com/rss/category/motor/news/",
-      "https://id.motorsport.com/rss/category/motor/photos/",
-      "https://id.motorsport.com/rss/category/motor/videos/",
-      "https://id.motorsport.com/rss/category/open-wheel/news/",
-      "https://id.motorsport.com/rss/category/open-wheel/photos/",
-      "https://id.motorsport.com/rss/category/open-wheel/videos/",
-      "https://id.motorsport.com/rss/category/other/news/",
-      "https://id.motorsport.com/rss/category/other/photos/",
-      "https://id.motorsport.com/rss/category/other/videos/",
-      "https://id.motorsport.com/rss/category/pembalap%20indonesia/news/",
-      "https://id.motorsport.com/rss/category/pembalap%20indonesia/photos/",
-      "https://id.motorsport.com/rss/category/pembalap%20indonesia/videos/",
-      "https://id.motorsport.com/rss/category/wsbk/news/",
-      "https://id.motorsport.com/rss/category/wsbk/photos/",
-      "https://id.motorsport.com/rss/category/wsbk/videos/",
       "https://id.motorsport.com/rss/f1/news/",
-      "https://id.motorsport.com/rss/f1/photos/",
-      "https://id.motorsport.com/rss/f1/videos/",
-      "https://id.motorsport.com/rss/google/"
+      "https://id.motorsport.com/rss/category/car/news/",
+      "https://id.motorsport.com/rss/category/esports/news/",
+      "https://id.motorsport.com/rss/category/motogp/news/",
+      "https://id.motorsport.com/rss/category/motor/news/"
     ],
     "id.techinasia.com": [
-      "http://id.techinasia.com/feed",
       "https://id.techinasia.com/feed"
     ],
     "iesr.or.id": [
-      "https://iesr.or.id/feed",
-      "https://iesr.or.id/feed/"
+      "https://iesr.or.id/feed"
     ],
     "indepthnews.id": [
       "https://indepthnews.id/feed/"
     ],
     "indodax.com": [
+      "https://blog.indodax.com/feed",
       "https://blog.indodax.com/author/ajie/feed/",
       "https://blog.indodax.com/author/aninda/feed/",
       "https://blog.indodax.com/author/riski/feed/",
-      "https://blog.indodax.com/category/pengumuman/feed/",
       "https://blog.indodax.com/en_US/feed",
-      "https://blog.indodax.com/feed"
+      "https://blog.indodax.com/category/pengumuman/feed/"
     ],
     "indomedia.co": [
       "https://www.indomedia.co/feed/index.php"
@@ -748,11 +470,8 @@
       "https://islam.nu.or.id/rss.xml"
     ],
     "itb.ac.id": [
-      "https://itb.ac.id:443/rss/feed",
+      "https://itb.ac.id/rss/feed",
       "https://www.itb.ac.id/rss/feed"
-    ],
-    "itb.ac.id:443": [
-      "https://itb.ac.id:443/rss/feed"
     ],
     "itera.ac.id": [
       "https://www.itera.ac.id/feed/"
@@ -770,69 +489,24 @@
       "https://jakartasatu.com/feed/"
     ],
     "jateng.antaranews.com": [
-      "https://jateng.antaranews.com/rss/artikel.xml",
       "https://jateng.antaranews.com/rss/bola.xml",
+      "https://jateng.antaranews.com/rss/artikel.xml",
       "https://jateng.antaranews.com/rss/ekonomi.xml",
       "https://jateng.antaranews.com/rss/hiburan.xml",
       "https://jateng.antaranews.com/rss/internasional.xml",
       "https://jateng.antaranews.com/rss/jawa-tengah.xml",
       "https://jateng.antaranews.com/rss/nasional.xml",
-      "https://jateng.antaranews.com/rss/olahraga.xml",
-      "https://jateng.antaranews.com/rss/otomotif.xml",
-      "https://jateng.antaranews.com/rss/peristiwa.xml",
-      "https://jateng.antaranews.com/rss/teknologi.xml",
-      "https://jateng.antaranews.com/rss/terkini.xml"
+      "https://jateng.antaranews.com/rss/olahraga.xml"
     ],
     "jatim.antaranews.com": [
-      "https://jatim.antaranews.com/rss/advertorial.xml",
+      "https://jatim.antaranews.com/rss/top-news.xml",
+      "https://jatim.antaranews.com/rss/news-in-english.xml",
       "https://jatim.antaranews.com/rss/blitar.xml",
-      "https://jatim.antaranews.com/rss/bojonegoro.xml",
-      "https://jatim.antaranews.com/rss/bondowoso.xml",
       "https://jatim.antaranews.com/rss/ekonomi.xml",
-      "https://jatim.antaranews.com/rss/gawai-ti.xml",
       "https://jatim.antaranews.com/rss/gresik.xml",
       "https://jatim.antaranews.com/rss/hiburan.xml",
-      "https://jatim.antaranews.com/rss/internasional.xml",
       "https://jatim.antaranews.com/rss/jember.xml",
-      "https://jatim.antaranews.com/rss/jombang.xml",
-      "https://jatim.antaranews.com/rss/kab-kediri.xml",
-      "https://jatim.antaranews.com/rss/kab-madiun.xml",
-      "https://jatim.antaranews.com/rss/kabar-jatim.xml",
-      "https://jatim.antaranews.com/rss/karkhas.xml",
-      "https://jatim.antaranews.com/rss/kediri.xml",
-      "https://jatim.antaranews.com/rss/kota-madiun.xml",
-      "https://jatim.antaranews.com/rss/kuliner.xml",
-      "https://jatim.antaranews.com/rss/lamongan.xml",
-      "https://jatim.antaranews.com/rss/lintas-daerah.xml",
-      "https://jatim.antaranews.com/rss/lumajang.xml",
-      "https://jatim.antaranews.com/rss/madura-raya.xml",
-      "https://jatim.antaranews.com/rss/magetan.xml",
-      "https://jatim.antaranews.com/rss/malang-raya.xml",
-      "https://jatim.antaranews.com/rss/mlaku-mlaku.xml",
-      "https://jatim.antaranews.com/rss/mojokerto.xml",
-      "https://jatim.antaranews.com/rss/nasional.xml",
-      "https://jatim.antaranews.com/rss/news-in-english.xml",
-      "https://jatim.antaranews.com/rss/nganjuk.xml",
-      "https://jatim.antaranews.com/rss/ngawi.xml",
-      "https://jatim.antaranews.com/rss/olahraga.xml",
-      "https://jatim.antaranews.com/rss/otomotif.xml",
-      "https://jatim.antaranews.com/rss/pacitan.xml",
-      "https://jatim.antaranews.com/rss/pasuruan.xml",
-      "https://jatim.antaranews.com/rss/pemprov-jatim.xml",
-      "https://jatim.antaranews.com/rss/photo.xml",
-      "https://jatim.antaranews.com/rss/ponorogo.xml",
-      "https://jatim.antaranews.com/rss/probolinggo.xml",
-      "https://jatim.antaranews.com/rss/sepak-bola.xml",
-      "https://jatim.antaranews.com/rss/sidoarjo.xml",
-      "https://jatim.antaranews.com/rss/situbondo.xml",
-      "https://jatim.antaranews.com/rss/sport.xml",
-      "https://jatim.antaranews.com/rss/surabaya.xml",
-      "https://jatim.antaranews.com/rss/tajuk.xml",
-      "https://jatim.antaranews.com/rss/terkini.xml",
-      "https://jatim.antaranews.com/rss/top-news.xml",
-      "https://jatim.antaranews.com/rss/trenggalek.xml",
-      "https://jatim.antaranews.com/rss/tuban.xml",
-      "https://jatim.antaranews.com/rss/tulungagung.xml"
+      "https://jatim.antaranews.com/rss/jombang.xml"
     ],
     "jatimnow.com": [
       "https://jatimnow.com/feed"
@@ -841,26 +515,22 @@
       "https://javasatu.com/feed/"
     ],
     "jawapos.com": [
-      "https://www.jawapos.com/ekonomi/feed/",
       "https://www.jawapos.com/feed/",
+      "https://www.jawapos.com/ekonomi/feed/",
       "https://www.jawapos.com/nasional/feed/"
     ],
     "jejakprofil.com": [
-      "http://jejakprofil.com/feed/",
       "https://jejakprofil.com/feed/"
     ],
     "jogja.antaranews.com": [
+      "https://jogja.antaranews.com/rss/top-news.xml",
       "https://jogja.antaranews.com/rss/ekonomi.xml",
       "https://jogja.antaranews.com/rss/hiburan.xml",
-      "https://jogja.antaranews.com/rss/jogja-terkini.xml",
-      "https://jogja.antaranews.com/rss/olahraga.xml",
-      "https://jogja.antaranews.com/rss/pariwisata-budaya.xml",
-      "https://jogja.antaranews.com/rss/pendidikan.xml",
-      "https://jogja.antaranews.com/rss/peristiwa.xml",
-      "https://jogja.antaranews.com/rss/photo.xml",
       "https://jogja.antaranews.com/rss/politik.xml",
       "https://jogja.antaranews.com/rss/terkini.xml",
-      "https://jogja.antaranews.com/rss/top-news.xml"
+      "https://jogja.antaranews.com/rss/jogja-terkini.xml",
+      "https://jogja.antaranews.com/rss/olahraga.xml",
+      "https://jogja.antaranews.com/rss/pariwisata-budaya.xml"
     ],
     "jpnn.com": [
       "https://www.jpnn.com/index.php?mib=rss",
@@ -872,8 +542,8 @@
       "https://ugm.ac.id/id/feed/"
     ],
     "jupran.blog.unas.ac.id": [
-      "http://jupran.blog.unas.ac.id/category/uncategorized/feed/",
-      "http://jupran.blog.unas.ac.id/feed/"
+      "http://jupran.blog.unas.ac.id/feed/",
+      "http://jupran.blog.unas.ac.id/category/uncategorized/feed/"
     ],
     "jurnalpost.com": [
       "https://jurnalpost.com/feed/"
@@ -913,37 +583,14 @@
       "https://kalimantanpost.com/feed/"
     ],
     "kalsel.antaranews.com": [
-      "https://kalsel.antaranews.com/rss/balangan.xml",
+      "https://kalsel.antaranews.com/rss/top-news.xml",
       "https://kalsel.antaranews.com/rss/banjar.xml",
+      "https://kalsel.antaranews.com/rss/tapin.xml",
+      "https://kalsel.antaranews.com/rss/umum.xml",
+      "https://kalsel.antaranews.com/rss/balangan.xml",
       "https://kalsel.antaranews.com/rss/banjarbaru.xml",
       "https://kalsel.antaranews.com/rss/banjarmasin.xml",
-      "https://kalsel.antaranews.com/rss/barito-kuala.xml",
-      "https://kalsel.antaranews.com/rss/berita-ulm.xml",
-      "https://kalsel.antaranews.com/rss/dprd-balangan.xml",
-      "https://kalsel.antaranews.com/rss/dprd-kalsel.xml",
-      "https://kalsel.antaranews.com/rss/dprd-kotabaru.xml",
-      "https://kalsel.antaranews.com/rss/english-news.xml",
-      "https://kalsel.antaranews.com/rss/hulu-sungai-selatan.xml",
-      "https://kalsel.antaranews.com/rss/hulu-sungai-tengah.xml",
-      "https://kalsel.antaranews.com/rss/hulu-sungai-utara.xml",
-      "https://kalsel.antaranews.com/rss/kotabaru.xml",
-      "https://kalsel.antaranews.com/rss/nasional.xml",
-      "https://kalsel.antaranews.com/rss/olahraga.xml",
-      "https://kalsel.antaranews.com/rss/pariwisata-lingkungan-hidup.xml",
-      "https://kalsel.antaranews.com/rss/pemprov-kalsel.xml",
-      "https://kalsel.antaranews.com/rss/pendidikan.xml",
-      "https://kalsel.antaranews.com/rss/photo.xml",
-      "https://kalsel.antaranews.com/rss/poliban-banjarmasin.xml",
-      "https://kalsel.antaranews.com/rss/seputar-kalsel.xml",
-      "https://kalsel.antaranews.com/rss/tabalong.xml",
-      "https://kalsel.antaranews.com/rss/tanah-bumbu.xml",
-      "https://kalsel.antaranews.com/rss/tanah-laut.xml",
-      "https://kalsel.antaranews.com/rss/tapin.xml",
-      "https://kalsel.antaranews.com/rss/terkini.xml",
-      "https://kalsel.antaranews.com/rss/top-news.xml",
-      "https://kalsel.antaranews.com/rss/umum.xml",
-      "https://kalsel.antaranews.com/rss/yayasan-adaro-bangun-negeri.xml",
-      "https://kalsel.antaranews.com/rss/yayasan-amanah-bangun-negeri.xml"
+      "https://kalsel.antaranews.com/rss/barito-kuala.xml"
     ],
     "kalteng.co": [
       "https://kalteng.co/feed/"
@@ -952,39 +599,27 @@
       "https://kalteng.tribunnews.com/rss"
     ],
     "kaltim.antaranews.com": [
+      "https://kaltim.antaranews.com/rss/top-news.xml",
+      "https://kaltim.antaranews.com/rss/ikn.xml",
+      "https://kaltim.antaranews.com/rss/paser.xml",
+      "https://kaltim.antaranews.com/rss/umum.xml",
       "https://kaltim.antaranews.com/rss/balikpapan.xml",
       "https://kaltim.antaranews.com/rss/diskominfo-kaltim.xml",
       "https://kaltim.antaranews.com/rss/dprd-kaltim.xml",
-      "https://kaltim.antaranews.com/rss/ekonomi-dan-pariwisata.xml",
-      "https://kaltim.antaranews.com/rss/ikn.xml",
-      "https://kaltim.antaranews.com/rss/kutai-kartanegara.xml",
-      "https://kaltim.antaranews.com/rss/kutai-timur.xml",
-      "https://kaltim.antaranews.com/rss/nasional.xml",
-      "https://kaltim.antaranews.com/rss/olahraga.xml",
-      "https://kaltim.antaranews.com/rss/paser.xml",
-      "https://kaltim.antaranews.com/rss/penajam-paser-utara.xml",
-      "https://kaltim.antaranews.com/rss/photo.xml",
-      "https://kaltim.antaranews.com/rss/samarinda.xml",
-      "https://kaltim.antaranews.com/rss/seputar-kaltim.xml",
-      "https://kaltim.antaranews.com/rss/terkini.xml",
-      "https://kaltim.antaranews.com/rss/top-news.xml",
-      "https://kaltim.antaranews.com/rss/umum.xml"
+      "https://kaltim.antaranews.com/rss/kutai-kartanegara.xml"
     ],
     "kanalinspirasi.com": [
       "https://www.kanalinspirasi.com/feed?ticket=turveu1este"
     ],
     "kapanlagi.com": [
       "https://www.kapanlagi.com/feed/",
-      "https://www.kapanlagi.com/feed/entertainment.xml",
-      "https://www.kapanlagi.com/feed/music.xml",
       "https://www.kapanlagi.com/newsfeed/kategori-bollywood/",
       "https://www.kapanlagi.com/newsfeed/kategori-film/",
       "https://www.kapanlagi.com/newsfeed/kategori-hollywood/",
       "https://www.kapanlagi.com/newsfeed/kategori-korea/",
       "https://www.kapanlagi.com/newsfeed/kategori-musik/",
       "https://www.kapanlagi.com/newsfeed/kategori-plus/",
-      "https://www.kapanlagi.com/newsfeed/kategori-selebriti/",
-      "https://www.kapanlagi.com/newsfeed/kategori-video/"
+      "https://www.kapanlagi.com/newsfeed/kategori-selebriti/"
     ],
     "katakabar.com": [
       "https://www.katakabar.com/rss.xml"
@@ -1006,55 +641,20 @@
       "https://www.kemenkopmk.go.id/rss.xml"
     ],
     "kemkes.go.id": [
-      "https://kemkes.go.id/eng/rss/article/artikel-kesehatan",
-      "https://kemkes.go.id/eng/rss/article/kegiatan-kemenkes",
-      "https://kemkes.go.id/eng/rss/article/kinerja-kemenkes",
-      "https://kemkes.go.id/eng/rss/article/profil-kementerian-kesehatan",
-      "https://kemkes.go.id/eng/rss/article/rilis-berita",
-      "https://kemkes.go.id/eng/rss/article/tips-kesehatan",
       "https://kemkes.go.id/eng/rss/media/bingkai",
       "https://kemkes.go.id/eng/rss/media/infarkes",
       "https://kemkes.go.id/eng/rss/media/infodatin",
-      "https://kemkes.go.id/eng/rss/media/infografis",
-      "https://kemkes.go.id/eng/rss/media/infografis-kesehatan-indonesia",
       "https://kemkes.go.id/eng/rss/media/lainnya",
-      "https://kemkes.go.id/eng/rss/media/laporan-keuangan",
       "https://kemkes.go.id/eng/rss/media/materi",
-      "https://kemkes.go.id/eng/rss/media/media-publikasi",
-      "https://kemkes.go.id/eng/rss/media/media-unit-kemenkes",
       "https://kemkes.go.id/eng/rss/media/mediakom",
       "https://kemkes.go.id/eng/rss/media/pedoman",
-      "https://kemkes.go.id/eng/rss/media/peraturan-dan-undang-undang",
-      "https://kemkes.go.id/eng/rss/media/profil-kesehatan",
-      "https://kemkes.go.id/eng/rss/media/warta-yankes",
-      "https://kemkes.go.id/id/rss/article/artikel-kesehatan",
-      "https://kemkes.go.id/id/rss/article/kegiatan-kemenkes",
-      "https://kemkes.go.id/id/rss/article/kinerja-kemenkes",
-      "https://kemkes.go.id/id/rss/article/profil-kementerian-kesehatan",
-      "https://kemkes.go.id/id/rss/article/rilis-berita",
-      "https://kemkes.go.id/id/rss/article/tips-kesehatan",
-      "https://kemkes.go.id/id/rss/media/bingkai",
-      "https://kemkes.go.id/id/rss/media/infarkes",
-      "https://kemkes.go.id/id/rss/media/infodatin",
-      "https://kemkes.go.id/id/rss/media/infografis",
-      "https://kemkes.go.id/id/rss/media/infografis-kesehatan-indonesia",
-      "https://kemkes.go.id/id/rss/media/lainnya",
-      "https://kemkes.go.id/id/rss/media/laporan-keuangan",
-      "https://kemkes.go.id/id/rss/media/materi",
-      "https://kemkes.go.id/id/rss/media/media-publikasi",
-      "https://kemkes.go.id/id/rss/media/media-unit-kemenkes",
-      "https://kemkes.go.id/id/rss/media/mediakom",
-      "https://kemkes.go.id/id/rss/media/pedoman",
-      "https://kemkes.go.id/id/rss/media/peraturan-dan-undang-undang",
-      "https://kemkes.go.id/id/rss/media/profil-kesehatan",
-      "https://kemkes.go.id/id/rss/media/warta-yankes"
+      "https://kemkes.go.id/id/rss/media/bingkai"
     ],
     "klasika.kompas.id": [
       "https://klasika.kompas.id/feed/"
     ],
     "klikjatim.com": [
-      "https://klikjatim.com/feed",
-      "https://klikjatim.com/feed/"
+      "https://klikjatim.com/feed"
     ],
     "klikmu.co": [
       "https://klikmu.co/feed/"
@@ -1084,7 +684,6 @@
       "https://kuninganmass.com/feed/"
     ],
     "kupang.tribunnews.com": [
-      "http://kupang.tribunnews.com/rss",
       "https://kupang.tribunnews.com/rss"
     ],
     "lampost.co": [
@@ -1127,16 +726,14 @@
       "https://marwahkepri.com/feed/"
     ],
     "mataram.antaranews.com": [
+      "https://mataram.antaranews.com/rss/top-news.xml",
       "https://mataram.antaranews.com/rss/ekonomi-bisnis.xml",
       "https://mataram.antaranews.com/rss/hukum-kriminal.xml",
       "https://mataram.antaranews.com/rss/kabar-ntb-ntb.xml",
       "https://mataram.antaranews.com/rss/kabar-ntb.xml",
       "https://mataram.antaranews.com/rss/olahraga.xml",
-      "https://mataram.antaranews.com/rss/photo.xml",
       "https://mataram.antaranews.com/rss/politik.xml",
-      "https://mataram.antaranews.com/rss/sepakbola.xml",
-      "https://mataram.antaranews.com/rss/terkini.xml",
-      "https://mataram.antaranews.com/rss/top-news.xml"
+      "https://mataram.antaranews.com/rss/sepakbola.xml"
     ],
     "mattanews.co": [
       "https://mattanews.co/feed/"
@@ -1169,28 +766,18 @@
       "https://www.mediasulsel.com/feed/"
     ],
     "mediata.id": [
-      "https://mediata.id/category/blog/feed/",
-      "https://mediata.id/feed/"
+      "https://mediata.id/feed/",
+      "https://mediata.id/category/blog/feed/"
     ],
     "megapolitan.antaranews.com": [
+      "https://megapolitan.antaranews.com/rss/top-news.xml",
       "https://megapolitan.antaranews.com/rss/artikel.xml",
       "https://megapolitan.antaranews.com/rss/bekasi-update.xml",
       "https://megapolitan.antaranews.com/rss/bogor-update.xml",
       "https://megapolitan.antaranews.com/rss/depok-update.xml",
       "https://megapolitan.antaranews.com/rss/ekonomi.xml",
       "https://megapolitan.antaranews.com/rss/internasional.xml",
-      "https://megapolitan.antaranews.com/rss/iptek.xml",
-      "https://megapolitan.antaranews.com/rss/kabar-daerah.xml",
-      "https://megapolitan.antaranews.com/rss/kesehatan.xml",
-      "https://megapolitan.antaranews.com/rss/lingkungan-hidup.xml",
-      "https://megapolitan.antaranews.com/rss/nasional.xml",
-      "https://megapolitan.antaranews.com/rss/olahraga.xml",
-      "https://megapolitan.antaranews.com/rss/photo.xml",
-      "https://megapolitan.antaranews.com/rss/purwasuka-update.xml",
-      "https://megapolitan.antaranews.com/rss/sukabumi-update.xml",
-      "https://megapolitan.antaranews.com/rss/terkini.xml",
-      "https://megapolitan.antaranews.com/rss/top-news.xml",
-      "https://megapolitan.antaranews.com/rss/wisata.xml"
+      "https://megapolitan.antaranews.com/rss/iptek.xml"
     ],
     "menaraindonesia.com": [
       "https://menaraindonesia.com/feed/"
@@ -1206,23 +793,7 @@
       "https://www.merdeka.com/rss/gaya",
       "https://www.merdeka.com/rss/histori",
       "https://www.merdeka.com/rss/jabar",
-      "https://www.merdeka.com/rss/jakarta",
-      "https://www.merdeka.com/rss/jateng",
-      "https://www.merdeka.com/rss/jatim",
-      "https://www.merdeka.com/rss/khas",
-      "https://www.merdeka.com/rss/olahraga",
-      "https://www.merdeka.com/rss/opini",
-      "https://www.merdeka.com/rss/otomotif",
-      "https://www.merdeka.com/rss/perbankan",
-      "https://www.merdeka.com/rss/peristiwa",
-      "https://www.merdeka.com/rss/politik",
-      "https://www.merdeka.com/rss/sehat",
-      "https://www.merdeka.com/rss/sepakbola",
-      "https://www.merdeka.com/rss/sumut",
-      "https://www.merdeka.com/rss/teknologi",
-      "https://www.merdeka.com/rss/travel",
-      "https://www.merdeka.com/rss/trending",
-      "https://www.merdeka.com/rss/uang"
+      "https://www.merdeka.com/rss/jakarta"
     ],
     "mojok.co": [
       "https://mojok.co/terminal/feed/"
@@ -1231,8 +802,8 @@
       "https://mommiesdaily.com/feed/"
     ],
     "monitor.co.id": [
-      "https://monitor.co.id/feed/",
-      "https://monitor.co.id/home/feed/"
+      "https://monitor.co.id/home/feed/",
+      "https://monitor.co.id/feed/"
     ],
     "motomobinews.id": [
       "https://motomobinews.id/feed/"
@@ -1248,8 +819,7 @@
       "https://sindikasi.okezone.com/index.php/rss/13/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/14/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/16/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/613/RSS2.0"
+      "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0"
     ],
     "mylesat.com": [
       "https://mylesat.com/feed/"
@@ -1264,8 +834,8 @@
       "https://rss.tempo.co/"
     ],
     "news.bsi.ac.id": [
-      "https://news.bsi.ac.id/category/blog/feed/",
-      "https://news.bsi.ac.id/feed/"
+      "https://news.bsi.ac.id/feed/",
+      "https://news.bsi.ac.id/category/blog/feed/"
     ],
     "news.detik.com": [
       "https://news.detik.com/berita/rss",
@@ -1307,23 +877,17 @@
       "https://otodriver.com/rss/news/daftar-harga",
       "https://otodriver.com/rss/news/first-drive",
       "https://otodriver.com/rss/news/komparasi",
-      "https://otodriver.com/rss/news/mobil-listrik",
-      "https://otodriver.com/rss/news/pickup",
-      "https://otodriver.com/rss/news/tips",
-      "https://otodriver.com/rss/news/truck",
-      "https://otodriver.com/rss/news/used-car",
-      "https://otodriver.com/rss/news/van",
-      "https://otodriver.com/rss/review"
+      "https://otodriver.com/rss/news/mobil-listrik"
     ],
     "otojatim.com": [
       "https://www.otojatim.com/feeds/posts/default"
     ],
     "paltv.disway.id": [
       "https://paltv.disway.id/rss/ekonomi",
-      "https://paltv.disway.id/rss/gaya-hidup-dan-inspirasi",
       "https://paltv.disway.id/rss/khazanah",
       "https://paltv.disway.id/rss/otomotif",
-      "https://paltv.disway.id/rss/sumsel"
+      "https://paltv.disway.id/rss/sumsel",
+      "https://paltv.disway.id/rss/gaya-hidup-dan-inspirasi"
     ],
     "parepos.fajar.co.id": [
       "https://parepos.fajar.co.id/feed/"
@@ -1351,8 +915,8 @@
     ],
     "photo.sindonews.com": [
       "https://media.sindonews.com/rss",
-      "https://media.sindonews.com/rss/foto",
-      "https://photo.sindonews.com/rss"
+      "https://photo.sindonews.com/rss",
+      "https://media.sindonews.com/rss/foto"
     ],
     "pilar.id": [
       "https://www.pilar.id/feed/"
@@ -1391,35 +955,14 @@
       "https://www.radarbanten.co.id/feed/"
     ],
     "radarbanyumas.disway.id": [
-      "https://radarbanyumas.disway.id/rss/banjarnegara",
       "https://radarbanyumas.disway.id/rss/banyumas",
       "https://radarbanyumas.disway.id/rss/berita",
       "https://radarbanyumas.disway.id/rss/cilacap",
       "https://radarbanyumas.disway.id/rss/desa",
       "https://radarbanyumas.disway.id/rss/expresi",
       "https://radarbanyumas.disway.id/rss/features",
-      "https://radarbanyumas.disway.id/rss/fokus-utama",
-      "https://radarbanyumas.disway.id/rss/fotomotif",
-      "https://radarbanyumas.disway.id/rss/iain-purwokerto",
-      "https://radarbanyumas.disway.id/rss/kampuskita",
       "https://radarbanyumas.disway.id/rss/kebumen",
-      "https://radarbanyumas.disway.id/rss/komunitas",
-      "https://radarbanyumas.disway.id/rss/metrobis",
-      "https://radarbanyumas.disway.id/rss/mobil",
-      "https://radarbanyumas.disway.id/rss/motor",
-      "https://radarbanyumas.disway.id/rss/olahraga",
-      "https://radarbanyumas.disway.id/rss/otomotif",
-      "https://radarbanyumas.disway.id/rss/purbalingga",
-      "https://radarbanyumas.disway.id/rss/purwokerto",
-      "https://radarbanyumas.disway.id/rss/serba-serbi",
-      "https://radarbanyumas.disway.id/rss/sosok",
-      "https://radarbanyumas.disway.id/rss/stikes-harapan-bangsa",
-      "https://radarbanyumas.disway.id/rss/ump",
-      "https://radarbanyumas.disway.id/rss/umum",
-      "https://radarbanyumas.disway.id/rss/unsoed",
-      "https://radarbanyumas.disway.id/rss/video",
-      "https://radarbanyumas.disway.id/rss/visite",
-      "https://radarbanyumas.disway.id/rss/wanita"
+      "https://radarbanyumas.disway.id/rss/metrobis"
     ],
     "radarbekasi.id": [
       "https://radarbekasi.id/feed/"
@@ -1431,55 +974,14 @@
       "https://radarindramayu.disway.id/rss/olahraga"
     ],
     "radarlampung.disway.id": [
-      "https://radarlampung.disway.id/rss/advertorial",
-      "https://radarlampung.disway.id/rss/bandar-lampung",
-      "https://radarlampung.disway.id/rss/berita-lainnya",
-      "https://radarlampung.disway.id/rss/biro-adpim-pemprov-lampung",
+      "https://radarlampung.disway.id/rss/news",
       "https://radarlampung.disway.id/rss/blitz",
-      "https://radarlampung.disway.id/rss/ekonomi-bisnis",
-      "https://radarlampung.disway.id/rss/english-version",
-      "https://radarlampung.disway.id/rss/entertainment",
       "https://radarlampung.disway.id/rss/health",
-      "https://radarlampung.disway.id/rss/hukum-kriminal",
-      "https://radarlampung.disway.id/rss/hutama-karya",
       "https://radarlampung.disway.id/rss/iklan",
       "https://radarlampung.disway.id/rss/inspirasi",
-      "https://radarlampung.disway.id/rss/internasional",
-      "https://radarlampung.disway.id/rss/lampung-barat",
-      "https://radarlampung.disway.id/rss/lampung-raya",
-      "https://radarlampung.disway.id/rss/lampung-selatan",
-      "https://radarlampung.disway.id/rss/lampung-tengah",
-      "https://radarlampung.disway.id/rss/lampung-timur",
-      "https://radarlampung.disway.id/rss/lampung-utara",
       "https://radarlampung.disway.id/rss/lifestyle",
-      "https://radarlampung.disway.id/rss/lowongan-kerja",
       "https://radarlampung.disway.id/rss/mesuji",
-      "https://radarlampung.disway.id/rss/metro",
-      "https://radarlampung.disway.id/rss/nasional",
-      "https://radarlampung.disway.id/rss/news",
-      "https://radarlampung.disway.id/rss/opini",
-      "https://radarlampung.disway.id/rss/otomotif",
-      "https://radarlampung.disway.id/rss/pendidikan",
-      "https://radarlampung.disway.id/rss/pertanian",
-      "https://radarlampung.disway.id/rss/pesawaran",
-      "https://radarlampung.disway.id/rss/pesisir-barat",
-      "https://radarlampung.disway.id/rss/politika",
-      "https://radarlampung.disway.id/rss/pringsewu",
-      "https://radarlampung.disway.id/rss/provinsi-lampung",
-      "https://radarlampung.disway.id/rss/seni-budaya",
-      "https://radarlampung.disway.id/rss/sports",
-      "https://radarlampung.disway.id/rss/tanggamus",
-      "https://radarlampung.disway.id/rss/teknologi",
-      "https://radarlampung.disway.id/rss/tips",
-      "https://radarlampung.disway.id/rss/tokoh-lampung",
-      "https://radarlampung.disway.id/rss/tulang-bawang",
-      "https://radarlampung.disway.id/rss/tulang-bawang-barat",
-      "https://radarlampung.disway.id/rss/uin-ril-green-campus",
-      "https://radarlampung.disway.id/rss/universitas-lampung",
-      "https://radarlampung.disway.id/rss/universitas-teknokrat-indonesi",
-      "https://radarlampung.disway.id/rss/viral-video",
-      "https://radarlampung.disway.id/rss/waykanan",
-      "https://radarlampung.disway.id/rss/wisata-kuliner"
+      "https://radarlampung.disway.id/rss/metro"
     ],
     "radarsukabumi.com": [
       "https://radarsukabumi.com/feed/"
@@ -1504,27 +1006,15 @@
     ],
     "republika.co.id": [
       "https://www.republika.co.id/rss",
-      "https://www.republika.co.id/rss/",
+      "https://www.republika.co.id/rss/ekonomi/",
+      "https://www.republika.co.id/rss/dunia-islam",
+      "https://www.republika.co.id/rss/trendtek",
       "https://www.republika.co.id/rss/dunia-islam/hikmah",
       "https://www.republika.co.id/rss/dunia-islam/khazanah",
-      "https://www.republika.co.id/rss/ekonomi/",
       "https://www.republika.co.id/rss/internasional/",
-      "https://www.republika.co.id/rss/video",
-      "https://www.republika.co.id:443/rss",
-      "https://www.republika.co.id:443/rss/dunia-islam",
-      "https://www.republika.co.id:443/rss/dunia-islam/hikmah",
-      "https://www.republika.co.id:443/rss/dunia-islam/khazanah",
-      "https://www.republika.co.id:443/rss/trendtek"
-    ],
-    "republika.co.id:443": [
-      "https://www.republika.co.id:443/rss",
-      "https://www.republika.co.id:443/rss/dunia-islam",
-      "https://www.republika.co.id:443/rss/dunia-islam/hikmah",
-      "https://www.republika.co.id:443/rss/dunia-islam/khazanah",
-      "https://www.republika.co.id:443/rss/trendtek"
+      "https://www.republika.co.id/rss/video"
     ],
     "riauaktual.com": [
-      "http://riauaktual.com/rss",
       "https://riauaktual.com/rss"
     ],
     "rm.id": [
@@ -1532,26 +1022,16 @@
       "https://rm.id/rss-rakyat-merdeka/arus-bawah",
       "https://rm.id/rss-rakyat-merdeka/bibir-mer",
       "https://rm.id/rss-rakyat-merdeka/food",
-      "https://rm.id/rss-rakyat-merdeka/government-action",
       "https://rm.id/rss-rakyat-merdeka/humaniora",
       "https://rm.id/rss-rakyat-merdeka/kemen-lhk",
       "https://rm.id/rss-rakyat-merdeka/kemnaker",
-      "https://rm.id/rss-rakyat-merdeka/kolom",
-      "https://rm.id/rss-rakyat-merdeka/kontroversi",
-      "https://rm.id/rss-rakyat-merdeka/life-style",
-      "https://rm.id/rss-rakyat-merdeka/muda",
-      "https://rm.id/rss-rakyat-merdeka/parlemen",
-      "https://rm.id/rss-rakyat-merdeka/pemilu",
-      "https://rm.id/rss-rakyat-merdeka/pilkada",
-      "https://rm.id/rss-rakyat-merdeka/tips-and-tricks",
-      "https://rm.id/rss-rakyat-merdeka/vox-populi",
-      "https://rm.id/rss-rakyat-merdeka/zona-sport"
+      "https://rm.id/rss-rakyat-merdeka/kolom"
     ],
     "rmolsumsel.id": [
       "https://www.rmolsumsel.id/rss/category/berita-foto"
     ],
     "rss.detik.com": [
-      "http://rss.detik.com"
+      "http://rss.detik.com/"
     ],
     "ruangenergi.com": [
       "https://www.ruangenergi.com/feed/"
@@ -1566,8 +1046,8 @@
       "https://sawitindonesia.com/feed/"
     ],
     "sehatnegeriku.kemkes.go.id": [
-      "https://sehatnegeriku.kemkes.go.id/feed/",
-      "https://sehatnegeriku.kemkes.go.id/topik/blog/feed/"
+      "https://sehatnegeriku.kemkes.go.id/topik/blog/feed/",
+      "https://sehatnegeriku.kemkes.go.id/feed/"
     ],
     "seputarsumut.com": [
       "https://seputarsumut.com/feed/"
@@ -1592,10 +1072,7 @@
       "https://sindikasi.okezone.com/index.php/rss/13/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/14/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/16/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/25/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/482/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/613/RSS2.0"
+      "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0"
     ],
     "sindomakassar.com": [
       "https://sindomakassar.com/feed"
@@ -1624,38 +1101,26 @@
     ],
     "suara.com": [
       "https://www.suara.com/rss",
+      "https://www.suara.com/rss/topstory",
+      "https://www.suara.com/rss/news",
       "https://www.suara.com/rss/bisnis",
       "https://www.suara.com/rss/bola",
-      "https://www.suara.com/rss/entertainment",
       "https://www.suara.com/rss/foto",
       "https://www.suara.com/rss/health",
-      "https://www.suara.com/rss/lifestyle",
-      "https://www.suara.com/rss/mostpopular",
-      "https://www.suara.com/rss/news",
-      "https://www.suara.com/rss/otomotif",
-      "https://www.suara.com/rss/pressrelease",
-      "https://www.suara.com/rss/tekno",
-      "https://www.suara.com/rss/topstory",
-      "https://www.suara.com/rss/video",
-      "https://www.suara.com/rss/wawancara",
-      "https://www.suara.com/rss/yoursay"
+      "https://www.suara.com/rss/lifestyle"
     ],
     "suaraindonesia.co.id": [
       "https://suaraindonesia.co.id/feed"
     ],
     "suarajatimpost.com": [
+      "https://suarajatimpost.com/rss/latest-posts",
       "https://suarajatimpost.com/rss/category/e-koran",
       "https://suarajatimpost.com/rss/category/ekonomi",
-      "https://suarajatimpost.com/rss/category/entertainment",
       "https://suarajatimpost.com/rss/category/hukum-kriminal",
       "https://suarajatimpost.com/rss/category/lifestyle",
       "https://suarajatimpost.com/rss/category/olahraga",
       "https://suarajatimpost.com/rss/category/opini",
-      "https://suarajatimpost.com/rss/category/pendidikan",
-      "https://suarajatimpost.com/rss/category/politik",
-      "https://suarajatimpost.com/rss/category/program-sjp",
-      "https://suarajatimpost.com/rss/category/video",
-      "https://suarajatimpost.com/rss/latest-posts"
+      "https://suarajatimpost.com/rss/category/pendidikan"
     ],
     "suarapemerintah.id": [
       "https://suarapemerintah.id/feed/"
@@ -1670,44 +1135,14 @@
       "https://sudutkalteng.com/feed/"
     ],
     "sulteng.antaranews.com": [
+      "https://sulteng.antaranews.com/rss/top-news.xml",
       "https://sulteng.antaranews.com/rss/advetorial-rilis.xml",
       "https://sulteng.antaranews.com/rss/artikel-opini.xml",
       "https://sulteng.antaranews.com/rss/artikel-profil.xml",
       "https://sulteng.antaranews.com/rss/artikel.xml",
-      "https://sulteng.antaranews.com/rss/ekonomi-keuangan-bisnis.xml",
-      "https://sulteng.antaranews.com/rss/ekonomi-keuangan-investasi-sulteng.xml",
-      "https://sulteng.antaranews.com/rss/ekonomi-keuangan-kuliner.xml",
-      "https://sulteng.antaranews.com/rss/ekonomi-keuangan-wisata.xml",
       "https://sulteng.antaranews.com/rss/ekonomi-keuangan.xml",
-      "https://sulteng.antaranews.com/rss/humaniora-kesehatan-lingkungan-hidup.xml",
       "https://sulteng.antaranews.com/rss/humaniora-olahraga.xml",
-      "https://sulteng.antaranews.com/rss/humaniora-pendidikan-iptek.xml",
-      "https://sulteng.antaranews.com/rss/humaniora-seni-budaya.xml",
-      "https://sulteng.antaranews.com/rss/humaniora-sosial-keagamaan.xml",
-      "https://sulteng.antaranews.com/rss/humaniora.xml",
-      "https://sulteng.antaranews.com/rss/jurnalisme-warga.xml",
-      "https://sulteng.antaranews.com/rss/lintas-jagad.xml",
-      "https://sulteng.antaranews.com/rss/nasional.xml",
-      "https://sulteng.antaranews.com/rss/photo.xml",
-      "https://sulteng.antaranews.com/rss/polhukam-hukum-keamanan.xml",
-      "https://sulteng.antaranews.com/rss/polhukam-politik.xml",
-      "https://sulteng.antaranews.com/rss/polhukam.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-banggai-kepulauan.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-banggai-laut.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-banggai.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-buol.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-kabupaten-donggala.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-kota-palu.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-morowali-utara.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-morowali.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-parigi-moutong.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-poso.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-sigi.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-tojo-una-una.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng-tolitoli.xml",
-      "https://sulteng.antaranews.com/rss/seputar-sulteng.xml",
-      "https://sulteng.antaranews.com/rss/terkini.xml",
-      "https://sulteng.antaranews.com/rss/top-news.xml"
+      "https://sulteng.antaranews.com/rss/humaniora.xml"
     ],
     "sultratop.com": [
       "https://sultratop.com/feed/"
@@ -1716,53 +1151,27 @@
       "https://sumaterapost.co/feed/"
     ],
     "sumbar.antaranews.com": [
-      "https://sumbar.antaranews.com/rss/bukittinggi.xml",
-      "https://sumbar.antaranews.com/rss/ekonomi-bisnis.xml",
-      "https://sumbar.antaranews.com/rss/internasional.xml",
-      "https://sumbar.antaranews.com/rss/kab-agam.xml",
-      "https://sumbar.antaranews.com/rss/kab-dharmasraya.xml",
-      "https://sumbar.antaranews.com/rss/kab-lima-puluh-kota.xml",
-      "https://sumbar.antaranews.com/rss/kab-mentawai.xml",
-      "https://sumbar.antaranews.com/rss/kab-padang-pariaman.xml",
-      "https://sumbar.antaranews.com/rss/kab-pasaman-barat.xml",
-      "https://sumbar.antaranews.com/rss/kab-pasaman.xml",
-      "https://sumbar.antaranews.com/rss/kab-pesisir-selatan.xml",
-      "https://sumbar.antaranews.com/rss/kab-sijunjung.xml",
-      "https://sumbar.antaranews.com/rss/kab-solok-selatan.xml",
-      "https://sumbar.antaranews.com/rss/kab-solok.xml",
-      "https://sumbar.antaranews.com/rss/kab-tanah-datar.xml",
-      "https://sumbar.antaranews.com/rss/olahraga.xml",
-      "https://sumbar.antaranews.com/rss/padang-panjang.xml",
+      "https://sumbar.antaranews.com/rss/top-news.xml",
       "https://sumbar.antaranews.com/rss/padang.xml",
-      "https://sumbar.antaranews.com/rss/pariaman.xml",
-      "https://sumbar.antaranews.com/rss/pariwisata.xml",
-      "https://sumbar.antaranews.com/rss/payakumbuh.xml",
-      "https://sumbar.antaranews.com/rss/pendidikan.xml",
-      "https://sumbar.antaranews.com/rss/polhukam.xml",
       "https://sumbar.antaranews.com/rss/ragam.xml",
-      "https://sumbar.antaranews.com/rss/regional.xml",
-      "https://sumbar.antaranews.com/rss/sawahlunto.xml",
       "https://sumbar.antaranews.com/rss/solok.xml",
       "https://sumbar.antaranews.com/rss/sosial.xml",
       "https://sumbar.antaranews.com/rss/sumbar.xml",
-      "https://sumbar.antaranews.com/rss/terkini.xml",
-      "https://sumbar.antaranews.com/rss/top-news.xml"
+      "https://sumbar.antaranews.com/rss/bukittinggi.xml",
+      "https://sumbar.antaranews.com/rss/ekonomi-bisnis.xml"
     ],
     "sumut24.co": [
       "https://www.sumut24.co/feed/index.php"
     ],
     "sutikman.blog.unas.ac.id": [
+      "http://sutikman.blog.unas.ac.id/feed/",
       "http://sutikman.blog.unas.ac.id/category/artikel/feed/",
       "http://sutikman.blog.unas.ac.id/category/berita/feed/",
       "http://sutikman.blog.unas.ac.id/category/serba-serbi/feed/",
-      "http://sutikman.blog.unas.ac.id/category/sport/feed/",
-      "http://sutikman.blog.unas.ac.id/feed/",
       "http://sutikman.blog.unas.ac.id/tag/bojonegoro/feed/",
       "http://sutikman.blog.unas.ac.id/tag/cendono/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/mikul-dhuwur-mendhem-njero/feed/",
       "http://sutikman.blog.unas.ac.id/tag/padangan/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/wayang-kulit/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/web-blog/feed/"
+      "http://sutikman.blog.unas.ac.id/tag/wayang-kulit/feed/"
     ],
     "sv.ugm.ac.id": [
       "https://sv.ugm.ac.id/feed/",
@@ -1792,144 +1201,12 @@
     "tni-au.mil.id": [
       "https://tni-au.mil.id/rss-feed/pusat",
       "https://tni-au.mil.id/rss-feed/satuan",
-      "https://tni-au.mil.id/rss/5-kali-berturut-kemhan-raih-wtp-prabowo-langkah-nyata-akuntabilitas",
-      "https://tni-au.mil.id/rss/aksi-spektakuler-jat-tim-aerobatik-kebanggaan-tni-au-pukau-ribuan-penonton-di-pembukaan-lima-2025",
-      "https://tni-au.mil.id/rss/apresiasi-kasau-untuk-danlanud-rsa-dan-media-natuna-dalam-kasau-awards-2025",
-      "https://tni-au.mil.id/rss/babinpotdirga-lanud-yku-timika-bantu-petani-tanam-jagung-dorong-kemandirian-pangan",
-      "https://tni-au.mil.id/rss/babinpotdirga-lanud-yku-timika-hadiri-musyawarah-desa-khusus-pembentukan-koperasi-merah-putih",
-      "https://tni-au.mil.id/rss/babinter-lanud-sulaiman-dampingi-penanaman-padi-di-lahan-ketahanan-pangan",
-      "https://tni-au.mil.id/rss/dansekkau-pimpin-kesiapan-prodik-ta-2026-dan-pendidikan-sekkau-penyetaraan",
-      "https://tni-au.mil.id/rss/dengan-semangat-tni-au-ampuh-dispsiau-menyelenggarakan-webinar-secara-hybrid-terkait-penanganan-gangguan-adiksi-judi-online",
-      "https://tni-au.mil.id/rss/dpn-apresiasi-pelaksanaan-mbg-di-belitung-tegaskan-penguatan-program-nasional-dan-ketahanan-wilayah",
-      "https://tni-au.mil.id/rss/dukung-program-hanpangan-babinter-lanud-yku-timika-dampingi-petani-panen-kacang-panjang-dan-terong-ungu",
-      "https://tni-au.mil.id/rss/forum-ilmiah-dan-strategis-pengkajian-antariksa-exercise-palapa-pasis-sekkau-a-117",
-      "https://tni-au.mil.id/rss/gagal-raih-pmn-2024-kementerian-bumn-dorong-wika-cari-investasi",
-      "https://tni-au.mil.id/rss/gelar-panen-jagung-lanud-sjamsudin-noor-perkuat-program-ketahanan-pangan",
-      "https://tni-au.mil.id/rss/gubernur-aau-sambut-kunjungan-deputi-bgn-ri-perkuat-sinergi-pendidikan-dan-ketahanan-gizi-nsional",
-      "https://tni-au.mil.id/rss/jelang-penutupan-pendidikan-kasau-berikan-pembekalan-untuk-bangkitkan-semangat-juang-pasis-seskoau-dan-sesau",
-      "https://tni-au.mil.id/rss/kadispotdirga-lanud-sultan-hasanuddin-laksanakan-audiensi-di-kantor-bupati-pinrang",
-      "https://tni-au.mil.id/rss/kasau-apresiasi-atraksi-sukhoi-panglima-tudm-di-lima-2025",
-      "https://tni-au.mil.id/rss/kasau-awards-2025-wujud-penghargaan-dan-apresiasi-tni-au-kepada-jurnalis-bangsa",
-      "https://tni-au.mil.id/rss/kasau-berbagi-inspirasi-dengan-siswa-sma-pradita-dirgantara",
-      "https://tni-au.mil.id/rss/kasau-hadiri-agenda-tahunan-bank-indonesia",
-      "https://tni-au.mil.id/rss/kasau-lantik-148-perwira-lulusan-setukpa-a-33-tunjukkan-integritas-loyalitas-dan-dedikasi-tinggi",
-      "https://tni-au.mil.id/rss/kasau-serahkan-tali-asih-di-ponpes-fisabilillah-wujud-tni-au-humanis",
-      "https://tni-au.mil.id/rss/kasau-terima-laporan-kenaikan-pangkat-20-pati-tni-angkatan-udara",
-      "https://tni-au.mil.id/rss/kasau-terima-laporan-kenkat-25-pati-tni-au",
-      "https://tni-au.mil.id/rss/kepak-sayap-dirgantara-indonesia-menjangkau-dunia",
-      "https://tni-au.mil.id/rss/kompi-produksi-lanud-sdm-gencar-wujudkan-ketahanan-pangan-nasional",
-      "https://tni-au.mil.id/rss/lanud-adi-soemarno-panen-250-kg-komoditas-sayur-kangkung",
-      "https://tni-au.mil.id/rss/lanud-adisutjipto-distribusikan-ratusan-porsi-makan-bergizi-gratis-untuk-anak-usia-dini",
-      "https://tni-au.mil.id/rss/lanud-adisutjipto-salurkan-145-000-porsi-makan-bergizi-gratis-ke-15-sekolah",
-      "https://tni-au.mil.id/rss/lanud-smh-kirimkan-14-ton-bantuan-kemanusiaan-bencana-alam-untuk-provinsi-aceh-sumatera-utara-dan-sumatera-barat",
-      "https://tni-au.mil.id/rss/lanud-smh-persiapkan-pengamanan-bandara-smh-ii-palembang-dalam-rangka-natal-2025-dan-tahun-baru-2026",
-      "https://tni-au.mil.id/rss/lanud-soewondo-disesaki-ribuan-pengunjung-sambut-kehadiran-jupiter-aerobatic-team-usai-misi-internasional-di-lima-2025",
-      "https://tni-au.mil.id/rss/lima-2025-jupiter-aerobatic-team-tampilkan-manuver-ekstrem-pada-latihan-kedua",
-      "https://tni-au.mil.id/rss/marsda-tni-dr-jorry-s-koloay-tampilkan-wawasan-strategis-indonesia-dalam-malaysia-maritime-conference-2025",
-      "https://tni-au.mil.id/rss/panen-jagung-manis-kebun-mustang-lanud-rsn-mantapkan-komitmen-dukung-ketahanan-pangan",
-      "https://tni-au.mil.id/rss/pangkoopsud-i-resmikan-sppg-lanud-rsn-dukung-program-pemerintah-makan-bergizi-gratis",
-      "https://tni-au.mil.id/rss/pangkoopsud-ill-pimpin-sertijab-danlanud-dominicus-dumatubun",
-      "https://tni-au.mil.id/rss/peduli-kesehatan-pelajar-babinpotdirga-lanud-yku-timika-bagikan-2000-masker",
-      "https://tni-au.mil.id/rss/penerbang-f-16-lanud-rsn-sukses-jalankan-misi-aar-tunjukkan-profesionalisme-tni-au-ampuh-di-latma-elang-indopura-xxiii-25",
-      "https://tni-au.mil.id/rss/perkuat-diplomasi-pertahanan-kawasan-wakasau-terima-kunjungan-delegasi-angkatan-udara-thailand",
-      "https://tni-au.mil.id/rss/personel-lanud-sulaiman-terjun-bantu-warga-pulihkan-kampung-ciharum-usai-banjir-terparah-sejak-2010",
-      "https://tni-au.mil.id/rss/personel-wingdik-300-teknik-dan-jajaran-laksanakan-tes-samapta-semester-1",
-      "https://tni-au.mil.id/rss/personel-wingdik-800-pasgat-ikuti-sosialisasi-gas-lpg-dari-pertamina",
-      "https://tni-au.mil.id/rss/perwira-menengah-tni-au-raih-gelar-doktor-terbaik-di-umj",
-      "https://tni-au.mil.id/rss/perwira-tni-au-raih-overall-best-international-student-pada-us-army-aviation-captains-career-course",
-      "https://tni-au.mil.id/rss/pia-ardhya-garini-cab-16-d-ii-lanud-jenderal-besar-soedirman-gelar-syukuran-hut-ke-69-pia-ardhya-garini",
-      "https://tni-au.mil.id/rss/pusterau-kerjasama-teritorial-dengan-ugm",
-      "https://tni-au.mil.id/rss/rapat-anggota-tahunan-primkop-pusdiklat-hanudnas-wingdik-700-hanud-tahun-buku-2024",
-      "https://tni-au.mil.id/rss/rapat-evaluasi-pembinaan-teritorial-angkatan-udara-ta-2025",
-      "https://tni-au.mil.id/rss/resmikan-sppg-ini-kata-panglima-koopsud-i",
-      "https://tni-au.mil.id/rss/ringankan-beban-ekonomi-warga-lanud-yku-timika-gelar-gerakan-pangan-murah-500-kg-beras-sphp",
-      "https://tni-au.mil.id/rss/sekkau-gelar-rapat-penjelasan-thor-forum-kajian-ilmiah-tentang-ai",
-      "https://tni-au.mil.id/rss/sinergritas-tni-polri-lanud-hang-nadim-silaturahmi-ke-polda-kepri",
-      "https://tni-au.mil.id/rss/skomlekau-gelar-rapat-evaluasi-komunikasi-dan-elektronika-tni-angkatan-udara",
-      "https://tni-au.mil.id/rss/tanamkan-wawasan-kedirgantaraan-ratusan-siswa-kb-dan-tk-kunjungi-lanud-supadio",
-      "https://tni-au.mil.id/rss/tingkatkan-kualitas-pendidikan-ditdik-kodiklatau-gelar-rapat-evaluasi-ta-2025",
-      "https://tni-au.mil.id/rss/tk-ar-raudah-goes-to-lanud-outing-class-dan-belajar-seru-di-pangkalan-tni-au-yohanis-kapiyau-timika",
-      "https://tni-au.mil.id/rss/tni-au-ampuh-perkuat-ketahanan-gizi-pelajar-melalui-penyaluran-3-032-paket-makanan-bergizi-di-lanud-abdulrachman-saleh",
-      "https://tni-au.mil.id/rss/tni-au-dan-rsaf-gelar-bakti-sosial-wujud-tni-au-ampuh-di-tengah-latma-elang-indopura-xxiii",
-      "https://tni-au.mil.id/rss/tni-au-dan-us-air-force-gelar-pelatihan-emergency-airfield-lighting-tingkatkan-kesiapsiagaan-operasi-yang-ampuh",
-      "https://tni-au.mil.id/rss/tni-au-media-massa-perkuat-sinergi-melalui-sambung-rasa",
-      "https://tni-au.mil.id/rss/tni-au-rsaf-perkuat-kerja-sama-melalui-intelligence-exchange",
-      "https://tni-au.mil.id/rss/tni-au-sukses-tuntaskan-misi-pilot-pick-up-2025-di-guam-amerika-serikat",
-      "https://tni-au.mil.id/rss/turki-tunjukkan-kembali-kemajuan-teknologi-dirgantara-bikin-jet-tempur-tak-berawak-anka-3",
-      "https://tni-au.mil.id/rss/wakapusgeosau-dan-pns-pusgeosau-laksanakan-bakti-sosial-hut-ke-54-korpri-tahun-2025",
-      "https://tni-au.mil.id/rss/wakasau-hadiri-acceptance-ceremony-pesawat-tempur-mrca-rafale-batch-pertama-tni-au-dari-dassault-aviation",
-      "https://tni-au.mil.id/rss/wara-sekkau-ikuti-sosialisasi-skrining-kanker-leher-rahim-dengan-metode-pemeriksaan-hpv-dna-secara-daring",
-      "https://tni-au.mil.id/rss/wujudkan-ketahanan-pangan-lanud-anang-busra-panen-buah-melon-dan-cabai",
       "https://www.tni-au.mil.id/rss-feed/pusat",
       "https://www.tni-au.mil.id/rss-feed/satuan",
-      "https://www.tni-au.mil.id/rss/5-kali-berturut-kemhan-raih-wtp-prabowo-langkah-nyata-akuntabilitas",
-      "https://www.tni-au.mil.id/rss/aksi-spektakuler-jat-tim-aerobatik-kebanggaan-tni-au-pukau-ribuan-penonton-di-pembukaan-lima-2025",
-      "https://www.tni-au.mil.id/rss/apresiasi-kasau-untuk-danlanud-rsa-dan-media-natuna-dalam-kasau-awards-2025",
-      "https://www.tni-au.mil.id/rss/babinpotdirga-lanud-yku-timika-bantu-petani-tanam-jagung-dorong-kemandirian-pangan",
-      "https://www.tni-au.mil.id/rss/babinpotdirga-lanud-yku-timika-hadiri-musyawarah-desa-khusus-pembentukan-koperasi-merah-putih",
-      "https://www.tni-au.mil.id/rss/babinter-lanud-sulaiman-dampingi-penanaman-padi-di-lahan-ketahanan-pangan",
-      "https://www.tni-au.mil.id/rss/dansekkau-pimpin-kesiapan-prodik-ta-2026-dan-pendidikan-sekkau-penyetaraan",
-      "https://www.tni-au.mil.id/rss/dengan-semangat-tni-au-ampuh-dispsiau-menyelenggarakan-webinar-secara-hybrid-terkait-penanganan-gangguan-adiksi-judi-online",
-      "https://www.tni-au.mil.id/rss/dpn-apresiasi-pelaksanaan-mbg-di-belitung-tegaskan-penguatan-program-nasional-dan-ketahanan-wilayah",
-      "https://www.tni-au.mil.id/rss/dukung-program-hanpangan-babinter-lanud-yku-timika-dampingi-petani-panen-kacang-panjang-dan-terong-ungu",
-      "https://www.tni-au.mil.id/rss/forum-ilmiah-dan-strategis-pengkajian-antariksa-exercise-palapa-pasis-sekkau-a-117",
-      "https://www.tni-au.mil.id/rss/gagal-raih-pmn-2024-kementerian-bumn-dorong-wika-cari-investasi",
-      "https://www.tni-au.mil.id/rss/gelar-panen-jagung-lanud-sjamsudin-noor-perkuat-program-ketahanan-pangan",
-      "https://www.tni-au.mil.id/rss/gubernur-aau-sambut-kunjungan-deputi-bgn-ri-perkuat-sinergi-pendidikan-dan-ketahanan-gizi-nsional",
-      "https://www.tni-au.mil.id/rss/jelang-penutupan-pendidikan-kasau-berikan-pembekalan-untuk-bangkitkan-semangat-juang-pasis-seskoau-dan-sesau",
-      "https://www.tni-au.mil.id/rss/kadispotdirga-lanud-sultan-hasanuddin-laksanakan-audiensi-di-kantor-bupati-pinrang",
-      "https://www.tni-au.mil.id/rss/kasau-apresiasi-atraksi-sukhoi-panglima-tudm-di-lima-2025",
-      "https://www.tni-au.mil.id/rss/kasau-awards-2025-wujud-penghargaan-dan-apresiasi-tni-au-kepada-jurnalis-bangsa",
-      "https://www.tni-au.mil.id/rss/kasau-berbagi-inspirasi-dengan-siswa-sma-pradita-dirgantara",
-      "https://www.tni-au.mil.id/rss/kasau-hadiri-agenda-tahunan-bank-indonesia",
-      "https://www.tni-au.mil.id/rss/kasau-lantik-148-perwira-lulusan-setukpa-a-33-tunjukkan-integritas-loyalitas-dan-dedikasi-tinggi",
-      "https://www.tni-au.mil.id/rss/kasau-serahkan-tali-asih-di-ponpes-fisabilillah-wujud-tni-au-humanis",
-      "https://www.tni-au.mil.id/rss/kasau-terima-laporan-kenaikan-pangkat-20-pati-tni-angkatan-udara",
-      "https://www.tni-au.mil.id/rss/kasau-terima-laporan-kenkat-25-pati-tni-au",
-      "https://www.tni-au.mil.id/rss/kepak-sayap-dirgantara-indonesia-menjangkau-dunia",
-      "https://www.tni-au.mil.id/rss/kompi-produksi-lanud-sdm-gencar-wujudkan-ketahanan-pangan-nasional",
-      "https://www.tni-au.mil.id/rss/lanud-adi-soemarno-panen-250-kg-komoditas-sayur-kangkung",
-      "https://www.tni-au.mil.id/rss/lanud-adisutjipto-distribusikan-ratusan-porsi-makan-bergizi-gratis-untuk-anak-usia-dini",
-      "https://www.tni-au.mil.id/rss/lanud-adisutjipto-salurkan-145-000-porsi-makan-bergizi-gratis-ke-15-sekolah",
-      "https://www.tni-au.mil.id/rss/lanud-smh-kirimkan-14-ton-bantuan-kemanusiaan-bencana-alam-untuk-provinsi-aceh-sumatera-utara-dan-sumatera-barat",
-      "https://www.tni-au.mil.id/rss/lanud-smh-persiapkan-pengamanan-bandara-smh-ii-palembang-dalam-rangka-natal-2025-dan-tahun-baru-2026",
-      "https://www.tni-au.mil.id/rss/lanud-soewondo-disesaki-ribuan-pengunjung-sambut-kehadiran-jupiter-aerobatic-team-usai-misi-internasional-di-lima-2025",
-      "https://www.tni-au.mil.id/rss/lima-2025-jupiter-aerobatic-team-tampilkan-manuver-ekstrem-pada-latihan-kedua",
-      "https://www.tni-au.mil.id/rss/marsda-tni-dr-jorry-s-koloay-tampilkan-wawasan-strategis-indonesia-dalam-malaysia-maritime-conference-2025",
-      "https://www.tni-au.mil.id/rss/panen-jagung-manis-kebun-mustang-lanud-rsn-mantapkan-komitmen-dukung-ketahanan-pangan",
-      "https://www.tni-au.mil.id/rss/pangkoopsud-i-resmikan-sppg-lanud-rsn-dukung-program-pemerintah-makan-bergizi-gratis",
-      "https://www.tni-au.mil.id/rss/pangkoopsud-ill-pimpin-sertijab-danlanud-dominicus-dumatubun",
-      "https://www.tni-au.mil.id/rss/peduli-kesehatan-pelajar-babinpotdirga-lanud-yku-timika-bagikan-2000-masker",
-      "https://www.tni-au.mil.id/rss/penerbang-f-16-lanud-rsn-sukses-jalankan-misi-aar-tunjukkan-profesionalisme-tni-au-ampuh-di-latma-elang-indopura-xxiii-25",
-      "https://www.tni-au.mil.id/rss/perkuat-diplomasi-pertahanan-kawasan-wakasau-terima-kunjungan-delegasi-angkatan-udara-thailand",
-      "https://www.tni-au.mil.id/rss/personel-lanud-sulaiman-terjun-bantu-warga-pulihkan-kampung-ciharum-usai-banjir-terparah-sejak-2010",
-      "https://www.tni-au.mil.id/rss/personel-wingdik-300-teknik-dan-jajaran-laksanakan-tes-samapta-semester-1",
-      "https://www.tni-au.mil.id/rss/personel-wingdik-800-pasgat-ikuti-sosialisasi-gas-lpg-dari-pertamina",
-      "https://www.tni-au.mil.id/rss/perwira-menengah-tni-au-raih-gelar-doktor-terbaik-di-umj",
-      "https://www.tni-au.mil.id/rss/perwira-tni-au-raih-overall-best-international-student-pada-us-army-aviation-captains-career-course",
-      "https://www.tni-au.mil.id/rss/pia-ardhya-garini-cab-16-d-ii-lanud-jenderal-besar-soedirman-gelar-syukuran-hut-ke-69-pia-ardhya-garini",
-      "https://www.tni-au.mil.id/rss/pusterau-kerjasama-teritorial-dengan-ugm",
-      "https://www.tni-au.mil.id/rss/rapat-anggota-tahunan-primkop-pusdiklat-hanudnas-wingdik-700-hanud-tahun-buku-2024",
-      "https://www.tni-au.mil.id/rss/rapat-evaluasi-pembinaan-teritorial-angkatan-udara-ta-2025",
-      "https://www.tni-au.mil.id/rss/resmikan-sppg-ini-kata-panglima-koopsud-i",
-      "https://www.tni-au.mil.id/rss/ringankan-beban-ekonomi-warga-lanud-yku-timika-gelar-gerakan-pangan-murah-500-kg-beras-sphp",
-      "https://www.tni-au.mil.id/rss/sekkau-gelar-rapat-penjelasan-thor-forum-kajian-ilmiah-tentang-ai",
-      "https://www.tni-au.mil.id/rss/sinergritas-tni-polri-lanud-hang-nadim-silaturahmi-ke-polda-kepri",
-      "https://www.tni-au.mil.id/rss/skomlekau-gelar-rapat-evaluasi-komunikasi-dan-elektronika-tni-angkatan-udara",
-      "https://www.tni-au.mil.id/rss/tanamkan-wawasan-kedirgantaraan-ratusan-siswa-kb-dan-tk-kunjungi-lanud-supadio",
-      "https://www.tni-au.mil.id/rss/tingkatkan-kualitas-pendidikan-ditdik-kodiklatau-gelar-rapat-evaluasi-ta-2025",
-      "https://www.tni-au.mil.id/rss/tk-ar-raudah-goes-to-lanud-outing-class-dan-belajar-seru-di-pangkalan-tni-au-yohanis-kapiyau-timika",
-      "https://www.tni-au.mil.id/rss/tni-au-ampuh-perkuat-ketahanan-gizi-pelajar-melalui-penyaluran-3-032-paket-makanan-bergizi-di-lanud-abdulrachman-saleh",
-      "https://www.tni-au.mil.id/rss/tni-au-dan-rsaf-gelar-bakti-sosial-wujud-tni-au-ampuh-di-tengah-latma-elang-indopura-xxiii",
-      "https://www.tni-au.mil.id/rss/tni-au-dan-us-air-force-gelar-pelatihan-emergency-airfield-lighting-tingkatkan-kesiapsiagaan-operasi-yang-ampuh",
-      "https://www.tni-au.mil.id/rss/tni-au-media-massa-perkuat-sinergi-melalui-sambung-rasa",
-      "https://www.tni-au.mil.id/rss/tni-au-rsaf-perkuat-kerja-sama-melalui-intelligence-exchange",
-      "https://www.tni-au.mil.id/rss/tni-au-sukses-tuntaskan-misi-pilot-pick-up-2025-di-guam-amerika-serikat",
-      "https://www.tni-au.mil.id/rss/turki-tunjukkan-kembali-kemajuan-teknologi-dirgantara-bikin-jet-tempur-tak-berawak-anka-3",
-      "https://www.tni-au.mil.id/rss/wakapusgeosau-dan-pns-pusgeosau-laksanakan-bakti-sosial-hut-ke-54-korpri-tahun-2025",
-      "https://www.tni-au.mil.id/rss/wakasau-hadiri-acceptance-ceremony-pesawat-tempur-mrca-rafale-batch-pertama-tni-au-dari-dassault-aviation",
-      "https://www.tni-au.mil.id/rss/wara-sekkau-ikuti-sosialisasi-skrining-kanker-leher-rahim-dengan-metode-pemeriksaan-hpv-dna-secara-daring",
-      "https://www.tni-au.mil.id/rss/wujudkan-ketahanan-pangan-lanud-anang-busra-panen-buah-melon-dan-cabai"
+      "https://tni-au.mil.id/rss/kasau-hadiri-agenda-tahunan-bank-indonesia",
+      "https://tni-au.mil.id/rss/kasau-terima-laporan-kenkat-25-pati-tni-au",
+      "https://tni-au.mil.id/rss/pusterau-kerjasama-teritorial-dengan-ugm",
+      "https://tni-au.mil.id/rss/resmikan-sppg-ini-kata-panglima-koopsud-i"
     ],
     "travel.okezone.com": [
       "https://sindikasi.okezone.com/index.php/rss/0/RSS2.0",
@@ -1939,8 +1216,7 @@
       "https://sindikasi.okezone.com/index.php/rss/13/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/14/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/16/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0",
-      "https://sindikasi.okezone.com/index.php/rss/25/RSS2.0"
+      "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0"
     ],
     "tribratanews.jabar.polri.go.id": [
       "https://tribratanews.jabar.polri.go.id/feed/"
@@ -1953,12 +1229,12 @@
       "https://www.tribunnews.com/rss"
     ],
     "tutorial.blog.unas.ac.id": [
-      "http://tutorial.blog.unas.ac.id/category/tutorial/feed/",
-      "http://tutorial.blog.unas.ac.id/feed/"
+      "http://tutorial.blog.unas.ac.id/feed/",
+      "http://tutorial.blog.unas.ac.id/category/tutorial/feed/"
     ],
     "ugm.ac.id": [
-      "https://ugm.ac.id/id/feed/",
-      "https://ugm.ac.id/id/news/feed.xml"
+      "https://ugm.ac.id/id/news/feed.xml",
+      "https://ugm.ac.id/id/feed/"
     ],
     "uii.ac.id": [
       "https://www.uii.ac.id/feed/"
@@ -1973,8 +1249,8 @@
       "https://uinsgd.ac.id/feed/"
     ],
     "uinsu.ac.id": [
-      "https://uinsu.ac.id/feed/",
-      "https://uinsu.ac.id/index.php/feed/"
+      "https://uinsu.ac.id/index.php/feed/",
+      "https://uinsu.ac.id/feed/"
     ],
     "um.ac.id": [
       "https://um.ac.id/feed/",
@@ -2001,46 +1277,20 @@
       "https://www.unas.ac.id/feed/"
     ],
     "undip.ac.id": [
-      "https://blog.undip.ac.id/category/blog/feed/",
-      "https://blog.undip.ac.id/feed/",
       "https://undip.ac.id/feed",
-      "https://www.undip.ac.id/feed"
+      "https://www.undip.ac.id/feed",
+      "https://blog.undip.ac.id/category/blog/feed/",
+      "https://blog.undip.ac.id/feed/"
     ],
     "unej.ac.id": [
+      "https://unej.ac.id/feed/",
       "https://unej.ac.id/blog/author/bmn/feed/",
       "https://unej.ac.id/blog/author/dedypy/feed/",
       "https://unej.ac.id/blog/author/htl/feed/",
       "https://unej.ac.id/blog/author/humas/feed/",
-      "https://unej.ac.id/blog/category/akademik/akademik-dan-evaluasi/feed/",
-      "https://unej.ac.id/blog/category/akademik/akademik-dan-evaluasi/layanan-evaluasi/feed/",
-      "https://unej.ac.id/blog/category/akademik/feed/",
-      "https://unej.ac.id/blog/category/akademik/registrasi-dan-statistik/layanan-regstat/ssc/feed/",
-      "https://unej.ac.id/blog/category/akademik/registrasi-dan-statistik/pendaftaran/alih-jenis/feed/",
-      "https://unej.ac.id/blog/category/akademik/registrasi-dan-statistik/pendaftaran/feed/",
-      "https://unej.ac.id/blog/category/akademik/registrasi-dan-statistik/pendaftaran/mandiri/feed/",
-      "https://unej.ac.id/blog/category/akademik/registrasi-dan-statistik/pendaftaran/nasional/feed/",
-      "https://unej.ac.id/blog/category/akademik/registrasi-dan-statistik/pendaftaran/pasca/feed/",
-      "https://unej.ac.id/blog/category/akademik/registrasi-dan-statistik/pendaftaran/program-profesi/feed/",
-      "https://unej.ac.id/blog/category/berita/feed/",
       "https://unej.ac.id/blog/category/blog/feed/",
       "https://unej.ac.id/blog/category/bmn/feed/",
-      "https://unej.ac.id/blog/category/bmn/peraturan-menteri-keuangan/feed/",
-      "https://unej.ac.id/blog/category/data-dan-informasi-keuangan/feed/",
-      "https://unej.ac.id/blog/category/data-informasi/feed/",
-      "https://unej.ac.id/blog/category/data-informasi/layanan-informasi/mahasiswa-aktif/feed/",
-      "https://unej.ac.id/blog/category/kemahasiswaan/feed/",
-      "https://unej.ac.id/blog/category/kemahasiswaan/mbpi/feed/",
-      "https://unej.ac.id/blog/category/keputusan-rektor-2023/feed/",
-      "https://unej.ac.id/blog/category/laporan-keuangan/feed/",
-      "https://unej.ac.id/blog/category/pengumuman/feed/",
-      "https://unej.ac.id/blog/category/peraturan-rektor-2023/feed/",
-      "https://unej.ac.id/blog/category/peraturan-sedang-disusun/feed/",
-      "https://unej.ac.id/blog/category/perencanaan/feed/",
-      "https://unej.ac.id/blog/category/program-kegiatan-kemahasiswaan/feed/",
-      "https://unej.ac.id/blog/category/rilis/feed/",
-      "https://unej.ac.id/blog/category/riset/hibah/feed/",
-      "https://unej.ac.id/blog/tag/prestasi/feed/",
-      "https://unej.ac.id/feed/"
+      "https://unej.ac.id/blog/category/rilis/feed/"
     ],
     "unj.ac.id": [
       "https://unj.ac.id/feed/"
@@ -2079,21 +1329,15 @@
       "https://www.viva.co.id/get/all",
       "https://www.viva.co.id/get/blog",
       "https://www.viva.co.id/get/budaya",
-      "https://www.viva.co.id/get/entertainment",
       "https://www.viva.co.id/get/international",
       "https://www.viva.co.id/get/kesehatan",
       "https://www.viva.co.id/get/lainnya",
       "https://www.viva.co.id/get/lifestyle",
-      "https://www.viva.co.id/get/nasional",
-      "https://www.viva.co.id/get/santap",
-      "https://www.viva.co.id/get/sastra",
-      "https://www.viva.co.id/get/sosial",
-      "https://www.viva.co.id/get/teknologi",
-      "https://www.viva.co.id/get/tips-blog"
+      "https://www.viva.co.id/get/nasional"
     ],
     "voaindonesia.com": [
-      "https://www.voaindonesia.com/api/",
-      "https://www.voaindonesia.com/rss/"
+      "https://www.voaindonesia.com/rss/",
+      "https://www.voaindonesia.com/api/"
     ],
     "voi.id": [
       "https://voi.id/rss/latest"
@@ -2121,133 +1365,14 @@
       "https://www.antarafoto.com/rss/latest.xml"
     ],
     "www.antaranews.com": [
-      "https://www.antaranews.com/rss/dunia",
-      "https://www.antaranews.com/rss/dunia-asean",
-      "https://www.antaranews.com/rss/dunia-asean.xml",
-      "https://www.antaranews.com/rss/dunia-internasional",
-      "https://www.antaranews.com/rss/dunia-internasional-corner",
-      "https://www.antaranews.com/rss/dunia-internasional-corner.xml",
-      "https://www.antaranews.com/rss/dunia-internasional.xml",
-      "https://www.antaranews.com/rss/dunia.xml",
-      "https://www.antaranews.com/rss/ekonomi",
-      "https://www.antaranews.com/rss/ekonomi-bisnis",
-      "https://www.antaranews.com/rss/ekonomi-bisnis.xml",
-      "https://www.antaranews.com/rss/ekonomi-bumn-untuk-indonesia.xml",
-      "https://www.antaranews.com/rss/ekonomi-bumn-untuk-negeri",
-      "https://www.antaranews.com/rss/ekonomi-bursa",
-      "https://www.antaranews.com/rss/ekonomi-bursa.xml",
-      "https://www.antaranews.com/rss/ekonomi-finansial",
-      "https://www.antaranews.com/rss/ekonomi-finansial.xml",
-      "https://www.antaranews.com/rss/ekonomi.xml",
-      "https://www.antaranews.com/rss/hiburan",
-      "https://www.antaranews.com/rss/hiburan-antarakustik",
-      "https://www.antaranews.com/rss/hiburan-antarakustik.xml",
-      "https://www.antaranews.com/rss/hiburan-k-pop.xml",
-      "https://www.antaranews.com/rss/hiburan-musik",
-      "https://www.antaranews.com/rss/hiburan-musik.xml",
-      "https://www.antaranews.com/rss/hiburan-pentas",
-      "https://www.antaranews.com/rss/hiburan-pentas.xml",
-      "https://www.antaranews.com/rss/hiburan-sinema",
-      "https://www.antaranews.com/rss/hiburan-sinema.xml",
-      "https://www.antaranews.com/rss/hiburan.xml",
-      "https://www.antaranews.com/rss/hukum",
-      "https://www.antaranews.com/rss/hukum.xml",
-      "https://www.antaranews.com/rss/humaniora",
-      "https://www.antaranews.com/rss/humaniora.xml",
-      "https://www.antaranews.com/rss/lifestyle",
-      "https://www.antaranews.com/rss/lifestyle-beauty",
-      "https://www.antaranews.com/rss/lifestyle-beauty.xml",
-      "https://www.antaranews.com/rss/lifestyle-bugar",
-      "https://www.antaranews.com/rss/lifestyle-bugar.xml",
-      "https://www.antaranews.com/rss/lifestyle-fashion",
-      "https://www.antaranews.com/rss/lifestyle-fashion.xml",
-      "https://www.antaranews.com/rss/lifestyle-kuliner",
-      "https://www.antaranews.com/rss/lifestyle-kuliner.xml",
-      "https://www.antaranews.com/rss/lifestyle-review",
-      "https://www.antaranews.com/rss/lifestyle-review.xml",
-      "https://www.antaranews.com/rss/lifestyle-travel",
-      "https://www.antaranews.com/rss/lifestyle-travel.xml",
-      "https://www.antaranews.com/rss/lifestyle.xml",
-      "https://www.antaranews.com/rss/metro",
-      "https://www.antaranews.com/rss/metro-kriminalitas",
-      "https://www.antaranews.com/rss/metro-kriminalitas.xml",
-      "https://www.antaranews.com/rss/metro-lenggang-jakarta",
-      "https://www.antaranews.com/rss/metro-lenggang-jakarta.xml",
-      "https://www.antaranews.com/rss/metro-lintas-kota",
-      "https://www.antaranews.com/rss/metro-lintas-kota.xml",
-      "https://www.antaranews.com/rss/metro.xml",
-      "https://www.antaranews.com/rss/olahraga",
-      "https://www.antaranews.com/rss/olahraga-all-sport",
-      "https://www.antaranews.com/rss/olahraga-all-sport.xml",
-      "https://www.antaranews.com/rss/olahraga-balap",
-      "https://www.antaranews.com/rss/olahraga-balap.xml",
-      "https://www.antaranews.com/rss/olahraga-bola-basket",
-      "https://www.antaranews.com/rss/olahraga-bola-basket.xml",
-      "https://www.antaranews.com/rss/olahraga-bulutangkis",
-      "https://www.antaranews.com/rss/olahraga-bulutangkis.xml",
-      "https://www.antaranews.com/rss/olahraga-e-sport",
-      "https://www.antaranews.com/rss/olahraga-e-sport.xml",
-      "https://www.antaranews.com/rss/olahraga-sportainment",
-      "https://www.antaranews.com/rss/olahraga-sportainment.xml",
-      "https://www.antaranews.com/rss/olahraga-tenis",
-      "https://www.antaranews.com/rss/olahraga-tenis.xml",
-      "https://www.antaranews.com/rss/olahraga.xml",
-      "https://www.antaranews.com/rss/otomotif",
-      "https://www.antaranews.com/rss/otomotif-go-green",
-      "https://www.antaranews.com/rss/otomotif-go-green.xml",
-      "https://www.antaranews.com/rss/otomotif-prototype",
-      "https://www.antaranews.com/rss/otomotif-prototype.xml",
-      "https://www.antaranews.com/rss/otomotif-review",
-      "https://www.antaranews.com/rss/otomotif-review.xml",
-      "https://www.antaranews.com/rss/otomotif-umum",
-      "https://www.antaranews.com/rss/otomotif-umum.xml",
-      "https://www.antaranews.com/rss/otomotif.xml",
-      "https://www.antaranews.com/rss/photo.xml",
-      "https://www.antaranews.com/rss/politik",
-      "https://www.antaranews.com/rss/politik.xml",
-      "https://www.antaranews.com/rss/rilis-pers",
-      "https://www.antaranews.com/rss/rilis-pers.xml",
-      "https://www.antaranews.com/rss/sepakbola",
-      "https://www.antaranews.com/rss/sepakbola-bintang",
-      "https://www.antaranews.com/rss/sepakbola-bintang.xml",
-      "https://www.antaranews.com/rss/sepakbola-internasional",
-      "https://www.antaranews.com/rss/sepakbola-internasional.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-champions",
-      "https://www.antaranews.com/rss/sepakbola-liga-champions.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-indonesia",
-      "https://www.antaranews.com/rss/sepakbola-liga-indonesia.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-inggris-premier",
-      "https://www.antaranews.com/rss/sepakbola-liga-inggris-premier.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-italia-seri-a",
-      "https://www.antaranews.com/rss/sepakbola-liga-italia-seri-a.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-jerman",
-      "https://www.antaranews.com/rss/sepakbola-liga-jerman.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-liga-dunia",
-      "https://www.antaranews.com/rss/sepakbola-liga-liga-dunia.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-prancis",
-      "https://www.antaranews.com/rss/sepakbola-liga-prancis.xml",
-      "https://www.antaranews.com/rss/sepakbola-liga-spanyol",
-      "https://www.antaranews.com/rss/sepakbola-liga-spanyol.xml",
-      "https://www.antaranews.com/rss/sepakbola.xml",
-      "https://www.antaranews.com/rss/tekno",
-      "https://www.antaranews.com/rss/tekno-aplikasi",
-      "https://www.antaranews.com/rss/tekno-aplikasi.xml",
-      "https://www.antaranews.com/rss/tekno-gadget",
-      "https://www.antaranews.com/rss/tekno-gadget.xml",
-      "https://www.antaranews.com/rss/tekno-game",
-      "https://www.antaranews.com/rss/tekno-game.xml",
-      "https://www.antaranews.com/rss/tekno-review",
-      "https://www.antaranews.com/rss/tekno-review.xml",
-      "https://www.antaranews.com/rss/tekno-umum",
-      "https://www.antaranews.com/rss/tekno-umum.xml",
-      "https://www.antaranews.com/rss/tekno.xml",
-      "https://www.antaranews.com/rss/terkini",
-      "https://www.antaranews.com/rss/terkini.xml",
       "https://www.antaranews.com/rss/top-news",
       "https://www.antaranews.com/rss/top-news.xml",
-      "https://www.antaranews.com/rss/video.xml",
-      "https://www.antaranews.com/rss/warta-bumi",
-      "https://www.antaranews.com/rss/warta-bumi.xml"
+      "https://www.antaranews.com/rss/dunia",
+      "https://www.antaranews.com/rss/dunia-asean",
+      "https://www.antaranews.com/rss/dunia.xml",
+      "https://www.antaranews.com/rss/ekonomi",
+      "https://www.antaranews.com/rss/ekonomi-bursa",
+      "https://www.antaranews.com/rss/ekonomi.xml"
     ],
     "www.baliekbis.com": [
       "https://www.baliekbis.com/feed/"
@@ -2276,50 +1401,40 @@
       "https://www.bloombergtechnoz.com/rss-video"
     ],
     "www.bola.net": [
+      "https://www.bola.net/feed/",
+      "https://a.bola.net/newsfeed/discover_italia/",
+      "https://a.bola.net/newsfeed/discover_uefa/",
       "https://a.bola.net/newsfeed/discover_bola_dunia_lainnya/",
       "https://a.bola.net/newsfeed/discover_bolatainment/",
       "https://a.bola.net/newsfeed/discover_champions/",
       "https://a.bola.net/newsfeed/discover_indonesia/",
-      "https://a.bola.net/newsfeed/discover_inggris/",
-      "https://a.bola.net/newsfeed/discover_italia/",
-      "https://a.bola.net/newsfeed/discover_piala_dunia/",
-      "https://a.bola.net/newsfeed/discover_piala_eropa/",
-      "https://a.bola.net/newsfeed/discover_spanyol/",
-      "https://a.bola.net/newsfeed/discover_uefa/",
-      "https://www.bola.net/feed/",
-      "https://www.bola.net:443/feed/"
+      "https://a.bola.net/newsfeed/discover_inggris/"
     ],
     "www.cnbcindonesia.com": [
-      "https://www.cnbcindonesia.com/cuap-cuap-cuan/rss",
-      "https://www.cnbcindonesia.com/entrepreneur/rss",
+      "https://www.cnbcindonesia.com/news/rss",
+      "https://www.cnbcindonesia.com/tech/rss",
       "https://www.cnbcindonesia.com/lifestyle/rss",
       "https://www.cnbcindonesia.com/market/rss",
       "https://www.cnbcindonesia.com/mymoney/rss",
-      "https://www.cnbcindonesia.com/news/rss",
       "https://www.cnbcindonesia.com/opini/rss",
       "https://www.cnbcindonesia.com/research/rss",
-      "https://www.cnbcindonesia.com/rss",
-      "https://www.cnbcindonesia.com/syariah/rss",
-      "https://www.cnbcindonesia.com/tech/rss"
+      "https://www.cnbcindonesia.com/rss"
     ],
     "www.cnnindonesia.com": [
       "https://www.cnnindonesia.com/edukasi/rss",
       "https://www.cnnindonesia.com/ekonomi/rss",
       "https://www.cnnindonesia.com/gaya-hidup/rss",
       "https://www.cnnindonesia.com/hiburan/rss",
-      "https://www.cnnindonesia.com/internasional/rss",
       "https://www.cnnindonesia.com/nasional/rss",
       "https://www.cnnindonesia.com/olahraga/rss",
       "https://www.cnnindonesia.com/otomotif/rss",
-      "https://www.cnnindonesia.com/rss",
-      "https://www.cnnindonesia.com/teknologi/rss",
-      "https://www.cnnindonesia.com/tv/rss"
+      "https://www.cnnindonesia.com/rss"
     ],
     "www.cultura.id": [
       "https://www.cultura.id/feed"
     ],
     "www.detik.com": [
-      "http://rss.detik.com"
+      "http://rss.detik.com/"
     ],
     "www.ditjenpas.go.id": [
       "http://www.ditjenpas.go.id/rss/popular-posts"
@@ -2329,25 +1444,21 @@
     ],
     "www.fimela.com": [
       "https://feed.fimela.com/rss/beauty",
-      "https://feed.fimela.com/rss/entertainment",
-      "https://feed.fimela.com/rss/fashion",
       "https://feed.fimela.com/rss/fimelahood",
       "https://feed.fimela.com/rss/fimelamom",
       "https://feed.fimela.com/rss/food",
       "https://feed.fimela.com/rss/health",
       "https://feed.fimela.com/rss/info",
       "https://feed.fimela.com/rss/lifestyle",
-      "https://feed.fimela.com/rss/parenting",
-      "https://feed.fimela.com/rss/photo",
-      "https://feed.fimela.com/rss/relationship"
+      "https://feed.fimela.com/rss/parenting"
     ],
     "www.g-news.id": [
       "https://www.g-news.id/feed/"
     ],
     "www.gamereactor.asia": [
-      "https://www.gamereactor.asia/rss/blog.php?user=jonas",
       "https://www.gamereactor.asia/rss/grtv.php",
-      "https://www.gamereactor.asia/rss/rss.php"
+      "https://www.gamereactor.asia/rss/rss.php",
+      "https://www.gamereactor.asia/rss/blog.php?user=jonas"
     ],
     "www.ganto.co": [
       "https://www.ganto.co/feed/"
@@ -2356,7 +1467,6 @@
       "https://www.garduoto.com/feed/"
     ],
     "www.gelora.co": [
-      "https://www.blogger.com/feeds/6611013162495397307/posts/default",
       "https://www.gelora.co/feeds/posts/default?alt=rss"
     ],
     "www.goodnewsfromindonesia.id": [
@@ -2379,18 +1489,14 @@
       "https://www.harianaceh.co.id/feed/"
     ],
     "www.iainpare.ac.id": [
-      "https://www.iainpare.ac.id/ar/blog/%D8%A7%D8%B9%D9%84%D8%A7%D9%86-2/feed",
-      "https://www.iainpare.ac.id/ar/blog/%D8%A8%D8%AD%D8%AB-4/feed",
-      "https://www.iainpare.ac.id/ar/blog/%D8%B1%D8%A7%D9%8A-5/feed",
+      "https://www.iainpare.ac.id/blog/opini-5/feed",
+      "https://www.iainpare.ac.id/blog/riset-4/feed",
       "https://www.iainpare.ac.id/blog/berita-1/feed",
       "https://www.iainpare.ac.id/blog/kerja-sama-6/feed",
-      "https://www.iainpare.ac.id/blog/opini-5/feed",
       "https://www.iainpare.ac.id/blog/pengumuman-2/feed",
-      "https://www.iainpare.ac.id/blog/riset-4/feed",
       "https://www.iainpare.ac.id/en/blog/announcement-2/feed",
       "https://www.iainpare.ac.id/en/blog/cooperation-6/feed",
-      "https://www.iainpare.ac.id/en/blog/opinion-5/feed",
-      "https://www.iainpare.ac.id/en/blog/research-4/feed"
+      "https://www.iainpare.ac.id/en/blog/opinion-5/feed"
     ],
     "www.idxchannel.com": [
       "https://sindikasi.idxchannel.com/rss",
@@ -2413,8 +1519,8 @@
       "https://www.its.ac.id/feed/"
     ],
     "www.jawapos.com": [
-      "https://www.jawapos.com/ekonomi/feed/",
       "https://www.jawapos.com/feed/",
+      "https://www.jawapos.com/ekonomi/feed/",
       "https://www.jawapos.com/nasional/feed/"
     ],
     "www.jpnn.com": [
@@ -2429,16 +1535,13 @@
     ],
     "www.kapanlagi.com": [
       "https://www.kapanlagi.com/feed/",
-      "https://www.kapanlagi.com/feed/entertainment.xml",
-      "https://www.kapanlagi.com/feed/music.xml",
       "https://www.kapanlagi.com/newsfeed/kategori-bollywood/",
       "https://www.kapanlagi.com/newsfeed/kategori-film/",
       "https://www.kapanlagi.com/newsfeed/kategori-hollywood/",
       "https://www.kapanlagi.com/newsfeed/kategori-korea/",
       "https://www.kapanlagi.com/newsfeed/kategori-musik/",
       "https://www.kapanlagi.com/newsfeed/kategori-plus/",
-      "https://www.kapanlagi.com/newsfeed/kategori-selebriti/",
-      "https://www.kapanlagi.com/newsfeed/kategori-video/"
+      "https://www.kapanlagi.com/newsfeed/kategori-selebriti/"
     ],
     "www.katakabar.com": [
       "https://www.katakabar.com/rss.xml"
@@ -2454,48 +1557,14 @@
       "https://www.krusial.com/feed/"
     ],
     "www.liputan6.com": [
+      "https://feed.liputan6.com/rss/news",
       "https://feed.liputan6.com/rss/apps",
       "https://feed.liputan6.com/rss/asian-games",
-      "https://feed.liputan6.com/rss/asian-para-games",
       "https://feed.liputan6.com/rss/belanja",
       "https://feed.liputan6.com/rss/bisnis",
       "https://feed.liputan6.com/rss/bola",
       "https://feed.liputan6.com/rss/cek-fakta",
-      "https://feed.liputan6.com/rss/citizen6",
-      "https://feed.liputan6.com/rss/crypto",
-      "https://feed.liputan6.com/rss/diary-paskibraka",
-      "https://feed.liputan6.com/rss/disabilitas",
-      "https://feed.liputan6.com/rss/en",
-      "https://feed.liputan6.com/rss/fashion-beauty",
-      "https://feed.liputan6.com/rss/feeds",
-      "https://feed.liputan6.com/rss/global",
-      "https://feed.liputan6.com/rss/haji",
-      "https://feed.liputan6.com/rss/health",
-      "https://feed.liputan6.com/rss/hot",
-      "https://feed.liputan6.com/rss/islami",
-      "https://feed.liputan6.com/rss/jateng",
-      "https://feed.liputan6.com/rss/jatim",
-      "https://feed.liputan6.com/rss/lifestyle",
-      "https://feed.liputan6.com/rss/liputan-khusus",
-      "https://feed.liputan6.com/rss/news",
-      "https://feed.liputan6.com/rss/on-off",
-      "https://feed.liputan6.com/rss/opini",
-      "https://feed.liputan6.com/rss/otomotif",
-      "https://feed.liputan6.com/rss/otosia",
-      "https://feed.liputan6.com/rss/pemilu",
-      "https://feed.liputan6.com/rss/photo",
-      "https://feed.liputan6.com/rss/pileg",
-      "https://feed.liputan6.com/rss/pilkada",
-      "https://feed.liputan6.com/rss/pilpres",
-      "https://feed.liputan6.com/rss/properti",
-      "https://feed.liputan6.com/rss/ramadan",
-      "https://feed.liputan6.com/rss/regional",
-      "https://feed.liputan6.com/rss/saham",
-      "https://feed.liputan6.com/rss/showbiz",
-      "https://feed.liputan6.com/rss/spotlight",
-      "https://feed.liputan6.com/rss/surabaya",
-      "https://feed.liputan6.com/rss/tekno",
-      "https://feed.liputan6.com/rss/tv"
+      "https://feed.liputan6.com/rss/citizen6"
     ],
     "www.malukuterkini.com": [
       "https://www.malukuterkini.com/feed/"
@@ -2520,23 +1589,7 @@
       "https://www.merdeka.com/rss/gaya",
       "https://www.merdeka.com/rss/histori",
       "https://www.merdeka.com/rss/jabar",
-      "https://www.merdeka.com/rss/jakarta",
-      "https://www.merdeka.com/rss/jateng",
-      "https://www.merdeka.com/rss/jatim",
-      "https://www.merdeka.com/rss/khas",
-      "https://www.merdeka.com/rss/olahraga",
-      "https://www.merdeka.com/rss/opini",
-      "https://www.merdeka.com/rss/otomotif",
-      "https://www.merdeka.com/rss/perbankan",
-      "https://www.merdeka.com/rss/peristiwa",
-      "https://www.merdeka.com/rss/politik",
-      "https://www.merdeka.com/rss/sehat",
-      "https://www.merdeka.com/rss/sepakbola",
-      "https://www.merdeka.com/rss/sumut",
-      "https://www.merdeka.com/rss/teknologi",
-      "https://www.merdeka.com/rss/travel",
-      "https://www.merdeka.com/rss/trending",
-      "https://www.merdeka.com/rss/uang"
+      "https://www.merdeka.com/rss/jakarta"
     ],
     "www.naikmotor.com": [
       "https://www.naikmotor.com/feed/"
@@ -2548,8 +1601,6 @@
       "https://www.nu.or.id/rss.xml"
     ],
     "www.otojatim.com": [
-      "https://www.blogger.com/feeds/2438356510803926607/posts/default",
-      "https://www.blogger.com/feeds/3742440686948651000/posts/default",
       "https://www.otojatim.com/feeds/posts/default"
     ],
     "www.pawartajatim.com": [
@@ -2559,7 +1610,6 @@
       "https://www.pilar.id/feed/"
     ],
     "www.postkotantb.com": [
-      "https://www.blogger.com/feeds/3902004176473313213/posts/default",
       "https://www.postkotantb.com/feeds/posts/default"
     ],
     "www.propertynbank.com": [
@@ -2587,7 +1637,6 @@
       "https://www.ruangenergi.com/feed/"
     ],
     "www.sambar.id": [
-      "https://www.blogger.com/feeds/6536700993256118711/posts/default",
       "https://www.sambar.id/feeds/posts/default"
     ],
     "www.satelitnews.com": [
@@ -2608,21 +1657,13 @@
     ],
     "www.suara.com": [
       "https://www.suara.com/rss",
+      "https://www.suara.com/rss/topstory",
+      "https://www.suara.com/rss/news",
       "https://www.suara.com/rss/bisnis",
       "https://www.suara.com/rss/bola",
-      "https://www.suara.com/rss/entertainment",
       "https://www.suara.com/rss/foto",
       "https://www.suara.com/rss/health",
-      "https://www.suara.com/rss/lifestyle",
-      "https://www.suara.com/rss/mostpopular",
-      "https://www.suara.com/rss/news",
-      "https://www.suara.com/rss/otomotif",
-      "https://www.suara.com/rss/pressrelease",
-      "https://www.suara.com/rss/tekno",
-      "https://www.suara.com/rss/topstory",
-      "https://www.suara.com/rss/video",
-      "https://www.suara.com/rss/wawancara",
-      "https://www.suara.com/rss/yoursay"
+      "https://www.suara.com/rss/lifestyle"
     ],
     "www.sumut24.co": [
       "https://www.sumut24.co/feed/index.php"
@@ -2634,15 +1675,12 @@
       "https://www.tanganrakyat.id/feed/"
     ],
     "www.tempo.co": [
-      "http://rss.tempo.co",
-      "http://rss.tempo.co/bisnis",
-      "http://rss.tempo.co/nasional",
-      "https://pustaka-api.tempo.co/single-brand/rss/free/",
-      "https://pustaka-api.tempo.co/single-brand/rss/free/digital",
-      "https://pustaka-api.tempo.co/single-brand/rss/vip/",
       "https://rss.tempo.co/",
       "https://rss.tempo.co/bisnis",
-      "https://rss.tempo.co/nasional"
+      "https://rss.tempo.co/nasional",
+      "https://pustaka-api.tempo.co/single-brand/rss/free/",
+      "https://pustaka-api.tempo.co/single-brand/rss/free/digital",
+      "https://pustaka-api.tempo.co/single-brand/rss/vip/"
     ],
     "www.theiconomics.com": [
       "https://www.theiconomics.com/feed/"
@@ -2650,144 +1688,12 @@
     "www.tni-au.mil.id": [
       "https://tni-au.mil.id/rss-feed/pusat",
       "https://tni-au.mil.id/rss-feed/satuan",
-      "https://tni-au.mil.id/rss/5-kali-berturut-kemhan-raih-wtp-prabowo-langkah-nyata-akuntabilitas",
-      "https://tni-au.mil.id/rss/aksi-spektakuler-jat-tim-aerobatik-kebanggaan-tni-au-pukau-ribuan-penonton-di-pembukaan-lima-2025",
-      "https://tni-au.mil.id/rss/apresiasi-kasau-untuk-danlanud-rsa-dan-media-natuna-dalam-kasau-awards-2025",
-      "https://tni-au.mil.id/rss/babinpotdirga-lanud-yku-timika-bantu-petani-tanam-jagung-dorong-kemandirian-pangan",
-      "https://tni-au.mil.id/rss/babinpotdirga-lanud-yku-timika-hadiri-musyawarah-desa-khusus-pembentukan-koperasi-merah-putih",
-      "https://tni-au.mil.id/rss/babinter-lanud-sulaiman-dampingi-penanaman-padi-di-lahan-ketahanan-pangan",
-      "https://tni-au.mil.id/rss/dansekkau-pimpin-kesiapan-prodik-ta-2026-dan-pendidikan-sekkau-penyetaraan",
-      "https://tni-au.mil.id/rss/dengan-semangat-tni-au-ampuh-dispsiau-menyelenggarakan-webinar-secara-hybrid-terkait-penanganan-gangguan-adiksi-judi-online",
-      "https://tni-au.mil.id/rss/dpn-apresiasi-pelaksanaan-mbg-di-belitung-tegaskan-penguatan-program-nasional-dan-ketahanan-wilayah",
-      "https://tni-au.mil.id/rss/dukung-program-hanpangan-babinter-lanud-yku-timika-dampingi-petani-panen-kacang-panjang-dan-terong-ungu",
-      "https://tni-au.mil.id/rss/forum-ilmiah-dan-strategis-pengkajian-antariksa-exercise-palapa-pasis-sekkau-a-117",
-      "https://tni-au.mil.id/rss/gagal-raih-pmn-2024-kementerian-bumn-dorong-wika-cari-investasi",
-      "https://tni-au.mil.id/rss/gelar-panen-jagung-lanud-sjamsudin-noor-perkuat-program-ketahanan-pangan",
-      "https://tni-au.mil.id/rss/gubernur-aau-sambut-kunjungan-deputi-bgn-ri-perkuat-sinergi-pendidikan-dan-ketahanan-gizi-nsional",
-      "https://tni-au.mil.id/rss/jelang-penutupan-pendidikan-kasau-berikan-pembekalan-untuk-bangkitkan-semangat-juang-pasis-seskoau-dan-sesau",
-      "https://tni-au.mil.id/rss/kadispotdirga-lanud-sultan-hasanuddin-laksanakan-audiensi-di-kantor-bupati-pinrang",
-      "https://tni-au.mil.id/rss/kasau-apresiasi-atraksi-sukhoi-panglima-tudm-di-lima-2025",
-      "https://tni-au.mil.id/rss/kasau-awards-2025-wujud-penghargaan-dan-apresiasi-tni-au-kepada-jurnalis-bangsa",
-      "https://tni-au.mil.id/rss/kasau-berbagi-inspirasi-dengan-siswa-sma-pradita-dirgantara",
-      "https://tni-au.mil.id/rss/kasau-hadiri-agenda-tahunan-bank-indonesia",
-      "https://tni-au.mil.id/rss/kasau-lantik-148-perwira-lulusan-setukpa-a-33-tunjukkan-integritas-loyalitas-dan-dedikasi-tinggi",
-      "https://tni-au.mil.id/rss/kasau-serahkan-tali-asih-di-ponpes-fisabilillah-wujud-tni-au-humanis",
-      "https://tni-au.mil.id/rss/kasau-terima-laporan-kenaikan-pangkat-20-pati-tni-angkatan-udara",
-      "https://tni-au.mil.id/rss/kasau-terima-laporan-kenkat-25-pati-tni-au",
-      "https://tni-au.mil.id/rss/kepak-sayap-dirgantara-indonesia-menjangkau-dunia",
-      "https://tni-au.mil.id/rss/kompi-produksi-lanud-sdm-gencar-wujudkan-ketahanan-pangan-nasional",
-      "https://tni-au.mil.id/rss/lanud-adi-soemarno-panen-250-kg-komoditas-sayur-kangkung",
-      "https://tni-au.mil.id/rss/lanud-adisutjipto-distribusikan-ratusan-porsi-makan-bergizi-gratis-untuk-anak-usia-dini",
-      "https://tni-au.mil.id/rss/lanud-adisutjipto-salurkan-145-000-porsi-makan-bergizi-gratis-ke-15-sekolah",
-      "https://tni-au.mil.id/rss/lanud-smh-kirimkan-14-ton-bantuan-kemanusiaan-bencana-alam-untuk-provinsi-aceh-sumatera-utara-dan-sumatera-barat",
-      "https://tni-au.mil.id/rss/lanud-smh-persiapkan-pengamanan-bandara-smh-ii-palembang-dalam-rangka-natal-2025-dan-tahun-baru-2026",
-      "https://tni-au.mil.id/rss/lanud-soewondo-disesaki-ribuan-pengunjung-sambut-kehadiran-jupiter-aerobatic-team-usai-misi-internasional-di-lima-2025",
-      "https://tni-au.mil.id/rss/lima-2025-jupiter-aerobatic-team-tampilkan-manuver-ekstrem-pada-latihan-kedua",
-      "https://tni-au.mil.id/rss/marsda-tni-dr-jorry-s-koloay-tampilkan-wawasan-strategis-indonesia-dalam-malaysia-maritime-conference-2025",
-      "https://tni-au.mil.id/rss/panen-jagung-manis-kebun-mustang-lanud-rsn-mantapkan-komitmen-dukung-ketahanan-pangan",
-      "https://tni-au.mil.id/rss/pangkoopsud-i-resmikan-sppg-lanud-rsn-dukung-program-pemerintah-makan-bergizi-gratis",
-      "https://tni-au.mil.id/rss/pangkoopsud-ill-pimpin-sertijab-danlanud-dominicus-dumatubun",
-      "https://tni-au.mil.id/rss/peduli-kesehatan-pelajar-babinpotdirga-lanud-yku-timika-bagikan-2000-masker",
-      "https://tni-au.mil.id/rss/penerbang-f-16-lanud-rsn-sukses-jalankan-misi-aar-tunjukkan-profesionalisme-tni-au-ampuh-di-latma-elang-indopura-xxiii-25",
-      "https://tni-au.mil.id/rss/perkuat-diplomasi-pertahanan-kawasan-wakasau-terima-kunjungan-delegasi-angkatan-udara-thailand",
-      "https://tni-au.mil.id/rss/personel-lanud-sulaiman-terjun-bantu-warga-pulihkan-kampung-ciharum-usai-banjir-terparah-sejak-2010",
-      "https://tni-au.mil.id/rss/personel-wingdik-300-teknik-dan-jajaran-laksanakan-tes-samapta-semester-1",
-      "https://tni-au.mil.id/rss/personel-wingdik-800-pasgat-ikuti-sosialisasi-gas-lpg-dari-pertamina",
-      "https://tni-au.mil.id/rss/perwira-menengah-tni-au-raih-gelar-doktor-terbaik-di-umj",
-      "https://tni-au.mil.id/rss/perwira-tni-au-raih-overall-best-international-student-pada-us-army-aviation-captains-career-course",
-      "https://tni-au.mil.id/rss/pia-ardhya-garini-cab-16-d-ii-lanud-jenderal-besar-soedirman-gelar-syukuran-hut-ke-69-pia-ardhya-garini",
-      "https://tni-au.mil.id/rss/pusterau-kerjasama-teritorial-dengan-ugm",
-      "https://tni-au.mil.id/rss/rapat-anggota-tahunan-primkop-pusdiklat-hanudnas-wingdik-700-hanud-tahun-buku-2024",
-      "https://tni-au.mil.id/rss/rapat-evaluasi-pembinaan-teritorial-angkatan-udara-ta-2025",
-      "https://tni-au.mil.id/rss/resmikan-sppg-ini-kata-panglima-koopsud-i",
-      "https://tni-au.mil.id/rss/ringankan-beban-ekonomi-warga-lanud-yku-timika-gelar-gerakan-pangan-murah-500-kg-beras-sphp",
-      "https://tni-au.mil.id/rss/sekkau-gelar-rapat-penjelasan-thor-forum-kajian-ilmiah-tentang-ai",
-      "https://tni-au.mil.id/rss/sinergritas-tni-polri-lanud-hang-nadim-silaturahmi-ke-polda-kepri",
-      "https://tni-au.mil.id/rss/skomlekau-gelar-rapat-evaluasi-komunikasi-dan-elektronika-tni-angkatan-udara",
-      "https://tni-au.mil.id/rss/tanamkan-wawasan-kedirgantaraan-ratusan-siswa-kb-dan-tk-kunjungi-lanud-supadio",
-      "https://tni-au.mil.id/rss/tingkatkan-kualitas-pendidikan-ditdik-kodiklatau-gelar-rapat-evaluasi-ta-2025",
-      "https://tni-au.mil.id/rss/tk-ar-raudah-goes-to-lanud-outing-class-dan-belajar-seru-di-pangkalan-tni-au-yohanis-kapiyau-timika",
-      "https://tni-au.mil.id/rss/tni-au-ampuh-perkuat-ketahanan-gizi-pelajar-melalui-penyaluran-3-032-paket-makanan-bergizi-di-lanud-abdulrachman-saleh",
-      "https://tni-au.mil.id/rss/tni-au-dan-rsaf-gelar-bakti-sosial-wujud-tni-au-ampuh-di-tengah-latma-elang-indopura-xxiii",
-      "https://tni-au.mil.id/rss/tni-au-dan-us-air-force-gelar-pelatihan-emergency-airfield-lighting-tingkatkan-kesiapsiagaan-operasi-yang-ampuh",
-      "https://tni-au.mil.id/rss/tni-au-media-massa-perkuat-sinergi-melalui-sambung-rasa",
-      "https://tni-au.mil.id/rss/tni-au-rsaf-perkuat-kerja-sama-melalui-intelligence-exchange",
-      "https://tni-au.mil.id/rss/tni-au-sukses-tuntaskan-misi-pilot-pick-up-2025-di-guam-amerika-serikat",
-      "https://tni-au.mil.id/rss/turki-tunjukkan-kembali-kemajuan-teknologi-dirgantara-bikin-jet-tempur-tak-berawak-anka-3",
-      "https://tni-au.mil.id/rss/wakapusgeosau-dan-pns-pusgeosau-laksanakan-bakti-sosial-hut-ke-54-korpri-tahun-2025",
-      "https://tni-au.mil.id/rss/wakasau-hadiri-acceptance-ceremony-pesawat-tempur-mrca-rafale-batch-pertama-tni-au-dari-dassault-aviation",
-      "https://tni-au.mil.id/rss/wara-sekkau-ikuti-sosialisasi-skrining-kanker-leher-rahim-dengan-metode-pemeriksaan-hpv-dna-secara-daring",
-      "https://tni-au.mil.id/rss/wujudkan-ketahanan-pangan-lanud-anang-busra-panen-buah-melon-dan-cabai",
       "https://www.tni-au.mil.id/rss-feed/pusat",
       "https://www.tni-au.mil.id/rss-feed/satuan",
-      "https://www.tni-au.mil.id/rss/5-kali-berturut-kemhan-raih-wtp-prabowo-langkah-nyata-akuntabilitas",
-      "https://www.tni-au.mil.id/rss/aksi-spektakuler-jat-tim-aerobatik-kebanggaan-tni-au-pukau-ribuan-penonton-di-pembukaan-lima-2025",
-      "https://www.tni-au.mil.id/rss/apresiasi-kasau-untuk-danlanud-rsa-dan-media-natuna-dalam-kasau-awards-2025",
-      "https://www.tni-au.mil.id/rss/babinpotdirga-lanud-yku-timika-bantu-petani-tanam-jagung-dorong-kemandirian-pangan",
-      "https://www.tni-au.mil.id/rss/babinpotdirga-lanud-yku-timika-hadiri-musyawarah-desa-khusus-pembentukan-koperasi-merah-putih",
-      "https://www.tni-au.mil.id/rss/babinter-lanud-sulaiman-dampingi-penanaman-padi-di-lahan-ketahanan-pangan",
-      "https://www.tni-au.mil.id/rss/dansekkau-pimpin-kesiapan-prodik-ta-2026-dan-pendidikan-sekkau-penyetaraan",
-      "https://www.tni-au.mil.id/rss/dengan-semangat-tni-au-ampuh-dispsiau-menyelenggarakan-webinar-secara-hybrid-terkait-penanganan-gangguan-adiksi-judi-online",
-      "https://www.tni-au.mil.id/rss/dpn-apresiasi-pelaksanaan-mbg-di-belitung-tegaskan-penguatan-program-nasional-dan-ketahanan-wilayah",
-      "https://www.tni-au.mil.id/rss/dukung-program-hanpangan-babinter-lanud-yku-timika-dampingi-petani-panen-kacang-panjang-dan-terong-ungu",
-      "https://www.tni-au.mil.id/rss/forum-ilmiah-dan-strategis-pengkajian-antariksa-exercise-palapa-pasis-sekkau-a-117",
-      "https://www.tni-au.mil.id/rss/gagal-raih-pmn-2024-kementerian-bumn-dorong-wika-cari-investasi",
-      "https://www.tni-au.mil.id/rss/gelar-panen-jagung-lanud-sjamsudin-noor-perkuat-program-ketahanan-pangan",
-      "https://www.tni-au.mil.id/rss/gubernur-aau-sambut-kunjungan-deputi-bgn-ri-perkuat-sinergi-pendidikan-dan-ketahanan-gizi-nsional",
-      "https://www.tni-au.mil.id/rss/jelang-penutupan-pendidikan-kasau-berikan-pembekalan-untuk-bangkitkan-semangat-juang-pasis-seskoau-dan-sesau",
-      "https://www.tni-au.mil.id/rss/kadispotdirga-lanud-sultan-hasanuddin-laksanakan-audiensi-di-kantor-bupati-pinrang",
-      "https://www.tni-au.mil.id/rss/kasau-apresiasi-atraksi-sukhoi-panglima-tudm-di-lima-2025",
-      "https://www.tni-au.mil.id/rss/kasau-awards-2025-wujud-penghargaan-dan-apresiasi-tni-au-kepada-jurnalis-bangsa",
-      "https://www.tni-au.mil.id/rss/kasau-berbagi-inspirasi-dengan-siswa-sma-pradita-dirgantara",
-      "https://www.tni-au.mil.id/rss/kasau-hadiri-agenda-tahunan-bank-indonesia",
-      "https://www.tni-au.mil.id/rss/kasau-lantik-148-perwira-lulusan-setukpa-a-33-tunjukkan-integritas-loyalitas-dan-dedikasi-tinggi",
-      "https://www.tni-au.mil.id/rss/kasau-serahkan-tali-asih-di-ponpes-fisabilillah-wujud-tni-au-humanis",
-      "https://www.tni-au.mil.id/rss/kasau-terima-laporan-kenaikan-pangkat-20-pati-tni-angkatan-udara",
-      "https://www.tni-au.mil.id/rss/kasau-terima-laporan-kenkat-25-pati-tni-au",
-      "https://www.tni-au.mil.id/rss/kepak-sayap-dirgantara-indonesia-menjangkau-dunia",
-      "https://www.tni-au.mil.id/rss/kompi-produksi-lanud-sdm-gencar-wujudkan-ketahanan-pangan-nasional",
-      "https://www.tni-au.mil.id/rss/lanud-adi-soemarno-panen-250-kg-komoditas-sayur-kangkung",
-      "https://www.tni-au.mil.id/rss/lanud-adisutjipto-distribusikan-ratusan-porsi-makan-bergizi-gratis-untuk-anak-usia-dini",
-      "https://www.tni-au.mil.id/rss/lanud-adisutjipto-salurkan-145-000-porsi-makan-bergizi-gratis-ke-15-sekolah",
-      "https://www.tni-au.mil.id/rss/lanud-smh-kirimkan-14-ton-bantuan-kemanusiaan-bencana-alam-untuk-provinsi-aceh-sumatera-utara-dan-sumatera-barat",
-      "https://www.tni-au.mil.id/rss/lanud-smh-persiapkan-pengamanan-bandara-smh-ii-palembang-dalam-rangka-natal-2025-dan-tahun-baru-2026",
-      "https://www.tni-au.mil.id/rss/lanud-soewondo-disesaki-ribuan-pengunjung-sambut-kehadiran-jupiter-aerobatic-team-usai-misi-internasional-di-lima-2025",
-      "https://www.tni-au.mil.id/rss/lima-2025-jupiter-aerobatic-team-tampilkan-manuver-ekstrem-pada-latihan-kedua",
-      "https://www.tni-au.mil.id/rss/marsda-tni-dr-jorry-s-koloay-tampilkan-wawasan-strategis-indonesia-dalam-malaysia-maritime-conference-2025",
-      "https://www.tni-au.mil.id/rss/panen-jagung-manis-kebun-mustang-lanud-rsn-mantapkan-komitmen-dukung-ketahanan-pangan",
-      "https://www.tni-au.mil.id/rss/pangkoopsud-i-resmikan-sppg-lanud-rsn-dukung-program-pemerintah-makan-bergizi-gratis",
-      "https://www.tni-au.mil.id/rss/pangkoopsud-ill-pimpin-sertijab-danlanud-dominicus-dumatubun",
-      "https://www.tni-au.mil.id/rss/peduli-kesehatan-pelajar-babinpotdirga-lanud-yku-timika-bagikan-2000-masker",
-      "https://www.tni-au.mil.id/rss/penerbang-f-16-lanud-rsn-sukses-jalankan-misi-aar-tunjukkan-profesionalisme-tni-au-ampuh-di-latma-elang-indopura-xxiii-25",
-      "https://www.tni-au.mil.id/rss/perkuat-diplomasi-pertahanan-kawasan-wakasau-terima-kunjungan-delegasi-angkatan-udara-thailand",
-      "https://www.tni-au.mil.id/rss/personel-lanud-sulaiman-terjun-bantu-warga-pulihkan-kampung-ciharum-usai-banjir-terparah-sejak-2010",
-      "https://www.tni-au.mil.id/rss/personel-wingdik-300-teknik-dan-jajaran-laksanakan-tes-samapta-semester-1",
-      "https://www.tni-au.mil.id/rss/personel-wingdik-800-pasgat-ikuti-sosialisasi-gas-lpg-dari-pertamina",
-      "https://www.tni-au.mil.id/rss/perwira-menengah-tni-au-raih-gelar-doktor-terbaik-di-umj",
-      "https://www.tni-au.mil.id/rss/perwira-tni-au-raih-overall-best-international-student-pada-us-army-aviation-captains-career-course",
-      "https://www.tni-au.mil.id/rss/pia-ardhya-garini-cab-16-d-ii-lanud-jenderal-besar-soedirman-gelar-syukuran-hut-ke-69-pia-ardhya-garini",
-      "https://www.tni-au.mil.id/rss/pusterau-kerjasama-teritorial-dengan-ugm",
-      "https://www.tni-au.mil.id/rss/rapat-anggota-tahunan-primkop-pusdiklat-hanudnas-wingdik-700-hanud-tahun-buku-2024",
-      "https://www.tni-au.mil.id/rss/rapat-evaluasi-pembinaan-teritorial-angkatan-udara-ta-2025",
-      "https://www.tni-au.mil.id/rss/resmikan-sppg-ini-kata-panglima-koopsud-i",
-      "https://www.tni-au.mil.id/rss/ringankan-beban-ekonomi-warga-lanud-yku-timika-gelar-gerakan-pangan-murah-500-kg-beras-sphp",
-      "https://www.tni-au.mil.id/rss/sekkau-gelar-rapat-penjelasan-thor-forum-kajian-ilmiah-tentang-ai",
-      "https://www.tni-au.mil.id/rss/sinergritas-tni-polri-lanud-hang-nadim-silaturahmi-ke-polda-kepri",
-      "https://www.tni-au.mil.id/rss/skomlekau-gelar-rapat-evaluasi-komunikasi-dan-elektronika-tni-angkatan-udara",
-      "https://www.tni-au.mil.id/rss/tanamkan-wawasan-kedirgantaraan-ratusan-siswa-kb-dan-tk-kunjungi-lanud-supadio",
-      "https://www.tni-au.mil.id/rss/tingkatkan-kualitas-pendidikan-ditdik-kodiklatau-gelar-rapat-evaluasi-ta-2025",
-      "https://www.tni-au.mil.id/rss/tk-ar-raudah-goes-to-lanud-outing-class-dan-belajar-seru-di-pangkalan-tni-au-yohanis-kapiyau-timika",
-      "https://www.tni-au.mil.id/rss/tni-au-ampuh-perkuat-ketahanan-gizi-pelajar-melalui-penyaluran-3-032-paket-makanan-bergizi-di-lanud-abdulrachman-saleh",
-      "https://www.tni-au.mil.id/rss/tni-au-dan-rsaf-gelar-bakti-sosial-wujud-tni-au-ampuh-di-tengah-latma-elang-indopura-xxiii",
-      "https://www.tni-au.mil.id/rss/tni-au-dan-us-air-force-gelar-pelatihan-emergency-airfield-lighting-tingkatkan-kesiapsiagaan-operasi-yang-ampuh",
-      "https://www.tni-au.mil.id/rss/tni-au-media-massa-perkuat-sinergi-melalui-sambung-rasa",
-      "https://www.tni-au.mil.id/rss/tni-au-rsaf-perkuat-kerja-sama-melalui-intelligence-exchange",
-      "https://www.tni-au.mil.id/rss/tni-au-sukses-tuntaskan-misi-pilot-pick-up-2025-di-guam-amerika-serikat",
-      "https://www.tni-au.mil.id/rss/turki-tunjukkan-kembali-kemajuan-teknologi-dirgantara-bikin-jet-tempur-tak-berawak-anka-3",
-      "https://www.tni-au.mil.id/rss/wakapusgeosau-dan-pns-pusgeosau-laksanakan-bakti-sosial-hut-ke-54-korpri-tahun-2025",
-      "https://www.tni-au.mil.id/rss/wakasau-hadiri-acceptance-ceremony-pesawat-tempur-mrca-rafale-batch-pertama-tni-au-dari-dassault-aviation",
-      "https://www.tni-au.mil.id/rss/wara-sekkau-ikuti-sosialisasi-skrining-kanker-leher-rahim-dengan-metode-pemeriksaan-hpv-dna-secara-daring",
-      "https://www.tni-au.mil.id/rss/wujudkan-ketahanan-pangan-lanud-anang-busra-panen-buah-melon-dan-cabai"
+      "https://tni-au.mil.id/rss/kasau-hadiri-agenda-tahunan-bank-indonesia",
+      "https://tni-au.mil.id/rss/kasau-terima-laporan-kenkat-25-pati-tni-au",
+      "https://tni-au.mil.id/rss/pusterau-kerjasama-teritorial-dengan-ugm",
+      "https://tni-au.mil.id/rss/resmikan-sppg-ini-kata-panglima-koopsud-i"
     ],
     "www.tribunnews.com": [
       "https://www.tribunnews.com/rss"
@@ -2803,49 +1709,17 @@
       "https://www.ums.ac.id/rss/id.xml"
     ],
     "www.umy.ac.id": [
-      "https://www.umy.ac.id/feed",
-      "https://www.umy.ac.id/feed/"
+      "https://www.umy.ac.id/feed"
     ],
     "www.unas.ac.id": [
+      "https://www.unas.ac.id/feed/",
+      "http://blog.unas.ac.id/feed/",
       "http://adilitapramanti.blog.unas.ac.id/feed/",
       "http://agneswirdayanti.blog.unas.ac.id/feed/",
-      "http://agneswirdayanti.blog.unas.ac.id/uncategorized/hello-world/feed/",
-      "http://aosfirdaus.blog.unas.ac.id/author/aosfirdaus/feed/",
       "http://aosfirdaus.blog.unas.ac.id/feed/",
-      "http://aosfirdaus.blog.unas.ac.id/uncategorized/hello-world/feed/",
       "http://asgar.blog.unas.ac.id/feed/",
-      "http://asgar.blog.unas.ac.id/uncategorized/hello-world/feed/",
       "http://blog.unas.ac.id/author/admints/feed/",
-      "http://blog.unas.ac.id/category/weblog-unas/feed/",
-      "http://blog.unas.ac.id/feed/",
-      "http://blog.unas.ac.id/feed/atom/",
-      "http://blog.unas.ac.id/tag/panduan/feed/",
-      "http://blog.unas.ac.id/weblog-unas/ayo-bergabung-di-weblog-unas-2/feed/",
-      "http://blog.unas.ac.id/weblog-unas/panduan-weblog-unas-2/feed/",
-      "http://blog.unas.ac.id/weblog-unas/weblog-unas-2/feed/",
-      "http://irmaindrayani.blog.unas.ac.id/feed/",
-      "http://irmaindrayani.blog.unas.ac.id/uncategorized/hello-world/feed/",
-      "http://jupran.blog.unas.ac.id/category/uncategorized/feed/",
-      "http://jupran.blog.unas.ac.id/feed/",
-      "http://niaelvina.blog.unas.ac.id/feed/",
-      "http://niaelvina.blog.unas.ac.id/uncategorized/hello-world/feed/",
-      "http://sutikman.blog.unas.ac.id/category/artikel/feed/",
-      "http://sutikman.blog.unas.ac.id/category/berita/feed/",
-      "http://sutikman.blog.unas.ac.id/category/serba-serbi/feed/",
-      "http://sutikman.blog.unas.ac.id/category/sport/feed/",
-      "http://sutikman.blog.unas.ac.id/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/bancaan/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/bojonegoro/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/cendono/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/mikul-dhuwur-mendhem-njero/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/padangan/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/wayang-kulit/feed/",
-      "http://sutikman.blog.unas.ac.id/tag/web-blog/feed/",
-      "http://tutorial.blog.unas.ac.id/category/tutorial/feed/",
-      "http://tutorial.blog.unas.ac.id/feed/",
-      "http://yayusriwartini.blog.unas.ac.id/feed/",
-      "http://yayusriwartini.blog.unas.ac.id/uncategorized/hello-world/feed/",
-      "https://www.unas.ac.id/feed/"
+      "http://blog.unas.ac.id/feed/atom/"
     ],
     "www.unpad.ac.id": [
       "https://www.unpad.ac.id/feed/"
@@ -2858,24 +1732,17 @@
       "https://www.viva.co.id/get/all",
       "https://www.viva.co.id/get/blog",
       "https://www.viva.co.id/get/budaya",
-      "https://www.viva.co.id/get/entertainment",
       "https://www.viva.co.id/get/international",
       "https://www.viva.co.id/get/kesehatan",
       "https://www.viva.co.id/get/lainnya",
       "https://www.viva.co.id/get/lifestyle",
-      "https://www.viva.co.id/get/nasional",
-      "https://www.viva.co.id/get/santap",
-      "https://www.viva.co.id/get/sastra",
-      "https://www.viva.co.id/get/sosial",
-      "https://www.viva.co.id/get/teknologi",
-      "https://www.viva.co.id/get/tips-blog"
+      "https://www.viva.co.id/get/nasional"
     ],
     "www.voaindonesia.com": [
-      "https://www.voaindonesia.com/api/",
-      "https://www.voaindonesia.com/rss/"
+      "https://www.voaindonesia.com/rss/",
+      "https://www.voaindonesia.com/api/"
     ],
     "www.wartalive.co.id": [
-      "http://www.wartalive.co.id/feed/",
       "https://www.wartalive.co.id/feed/"
     ],
     "www.wartatasik.com": [

@@ -2,7 +2,7 @@
   "country_code": "ID",
   "language_code": "EN",
   "total_domains": 9,
-  "total_feeds": 20,
+  "total_feeds": 17,
   "feeds": {
     "daman.co.id": [
       "https://daman.co.id/feed/",
@@ -32,14 +32,11 @@
       "https://swa.co.id/feed"
     ],
     "tempo.co": [
-      "http://rss.tempo.co",
-      "https://pustaka-api.tempo.co/single-brand/rss/free/",
-      "https://pustaka-api.tempo.co/single-brand/rss/vip/",
-      "http://rss.tempo.co/nasional",
       "https://rss.tempo.co/",
-      "http://rss.tempo.co/bisnis",
       "https://rss.tempo.co/nasional",
       "https://rss.tempo.co/bisnis",
+      "https://pustaka-api.tempo.co/single-brand/rss/free/",
+      "https://pustaka-api.tempo.co/single-brand/rss/vip/",
       "https://pustaka-api.tempo.co/single-brand/rss/free/digital"
     ]
   }

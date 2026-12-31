@@ -1,20 +1,35 @@
 {
   "country_code": "IN",
   "language_code": "BN",
-  "total_domains": 24,
-  "total_feeds": 74,
+  "total_domains": 31,
+  "total_feeds": 67,
   "feeds": {
+    "aajkaal.in": [
+      "https://www.aajkaal.in/rss.xml"
+    ],
+    "anandabazar.com": [
+      "https://news.google.com/rss/search?q=site:anandabazar.com&hl=bn&gl=IN&ceid=IN:bn"
+    ],
     "asomiyapratidin.in": [
       "https://www.asomiyapratidin.in/rss"
     ],
+    "bartamanpatrika.com": [
+      "https://news.google.com/rss/search?q=site:bartamanpatrika.com&hl=bn&gl=IN&ceid=IN:bn"
+    ],
     "bbc.com": [
-      "http://www.bbc.com/culture/feed.rss",
-      "http://www.bbc.com/future/feed.rss",
-      "http://www.bbc.com/travel/feed.rss",
       "https://www.bbc.com/culture/feed.rss",
       "https://www.bbc.com/future/feed.rss",
       "https://www.bbc.com/travel/feed.rss",
       "https://www.bbc.com/worklife/feed.rss"
+    ],
+    "bengali.abplive.com": [
+      "https://news.google.com/rss/search?q=site:bengali.abplive.com&hl=bn&gl=IN&ceid=IN:bn"
+    ],
+    "bengali.news18.com": [
+      "https://news.google.com/rss/search?q=site:bengali.news18.com&hl=bn&gl=IN&ceid=IN:bn"
+    ],
+    "bengali.oneindia.com": [
+      "https://news.google.com/rss/search?q=site:bengali.oneindia.com&hl=bn&gl=IN&ceid=IN:bn"
     ],
     "biswabanglasangbad.com": [
       "https://biswabanglasangbad.com/feed/",
@@ -24,8 +39,8 @@
       "https://cpimwb.org.in/feed/"
     ],
     "dainandinbartagroup.in": [
-      "https://www.dainandinbartagroup.in/feed/",
       "https://www.dainandinbartagroup.in/homepage/feed/",
+      "https://www.dainandinbartagroup.in/feed/",
       "https://www.dainandinbartagroup.in/web-stories/feed/"
     ],
     "drishtibhongi.in": [
@@ -37,15 +52,15 @@
     ],
     "housing.com": [
       "https://housing.com/news/feed/",
+      "https://housing.com/news/web-stories/feed/",
       "https://housing.com/news/tag/housing-com-podcast/feed/",
-      "https://housing.com/news/tag/housing-podcast-episode-76/feed/",
       "https://housing.com/news/tag/housing-podcast/feed/",
-      "https://housing.com/news/web-stories/feed/"
+      "https://housing.com/news/tag/housing-podcast-episode-76/feed/"
     ],
     "kolkata24x7.in": [
-      "https://feeds.feedburner.com//kolkata24x7bengali",
       "https://kolkata24x7.in/feed/",
-      "https://kolkata24x7.in/web-stories/feed/"
+      "https://kolkata24x7.in/web-stories/feed/",
+      "https://feeds.feedburner.com//kolkata24x7bengali"
     ],
     "newschecker.in": [
       "https://newschecker.in/feed/",
@@ -60,10 +75,10 @@
       "https://www.nilkantho.in/tag/bengali-blog/feed/"
     ],
     "prathamkhabartv.com": [
-      "https://prathamkhabartv.com/feed/",
-      "https://prathamkhabartv.com/feed/json/",
       "https://prathamkhabartv.com/news/rss-chief-mohan-bhagwat/feed/",
-      "https://prathamkhabartv.com/news/rss-chief-mohan-bhagwat/feed/json/"
+      "https://prathamkhabartv.com/feed/",
+      "https://prathamkhabartv.com/news/rss-chief-mohan-bhagwat/feed/json/",
+      "https://prathamkhabartv.com/feed/json/"
     ],
     "puberkalom.com": [
       "https://www.puberkalom.com/feed/"
@@ -71,12 +86,15 @@
     "rashifal.nilkantho.in": [
       "https://rashifal.nilkantho.in/feed/",
       "https://www.nilkantho.in/category/blog/feed/",
-      "https://www.nilkantho.in/category/horoscope/feed/",
       "https://www.nilkantho.in/feed/",
-      "https://www.nilkantho.in/tag/bengali-blog/feed/"
+      "https://www.nilkantho.in/tag/bengali-blog/feed/",
+      "https://www.nilkantho.in/category/horoscope/feed/"
     ],
     "sangbadpratidin.in": [
       "https://www.sangbadpratidin.in/feed/"
+    ],
+    "tv9bangla.com": [
+      "https://tv9bangla.com/feed"
     ],
     "uttarbangasambad.com": [
       "https://uttarbangasambad.com/feed/"
@@ -86,13 +104,12 @@
       "https://wbpay.in/web-stories/feed/"
     ],
     "www.asomiyapratidin.in": [
-      "https://prod-qt-images.s3.amazonaws.com/production/asomiyapratidin/feed.xml",
       "https://www.asomiyapratidin.in/feed/",
       "https://www.asomiyapratidin.in/rss"
     ],
     "www.dainandinbartagroup.in": [
-      "https://www.dainandinbartagroup.in/feed/",
       "https://www.dainandinbartagroup.in/homepage/feed/",
+      "https://www.dainandinbartagroup.in/feed/",
       "https://www.dainandinbartagroup.in/web-stories/feed/"
     ],
     "www.nilkantho.in": [
@@ -107,24 +124,14 @@
       "https://www.sangbadpratidin.in/feed/"
     ],
     "zeenews.india.com": [
-      "https://zeenews.india.com/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/hindi/rss.xml",
-      "https://zeenews.india.com/rss/asia-news.xml",
-      "https://zeenews.india.com/rss/blog-news.xml",
+      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/rss/business.xml",
-      "https://zeenews.india.com/rss/entertainment-news.xml",
-      "https://zeenews.india.com/rss/health-news.xml",
-      "https://zeenews.india.com/rss/india-national-news.xml",
       "https://zeenews.india.com/rss/india-news.xml",
-      "https://zeenews.india.com/rss/science-environment-news.xml",
-      "https://zeenews.india.com/rss/sports-news.xml",
-      "https://zeenews.india.com/rss/technology-news.xml",
       "https://zeenews.india.com/rss/world-news.xml",
-      "https://zeenews.india.com:443/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com:443/rss/business.xml",
-      "https://zeenews.india.com:443/rss/science-environment-news.xml",
-      "https://zeenews.india.com:443/rss/world-news.xml"
+      "https://zeenews.india.com/rss/india-national-news.xml",
+      "https://zeenews.india.com/rss/technology-news.xml",
+      "https://zeenews.india.com/rss/asia-news.xml"
     ]
   }
 }

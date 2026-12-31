@@ -2,7 +2,7 @@
   "country_code": "HN",
   "language_code": "EN",
   "total_domains": 26,
-  "total_feeds": 37,
+  "total_feeds": 34,
   "feeds": {
     "contracorriente.red": [
       "https://contracorriente.red/feed/"
@@ -14,8 +14,8 @@
       "https://diarioroatan.com/feed/"
     ],
     "eldiario.hn": [
-      "https://www.eldiario.hn/feed/",
-      "https://www.eldiario.hn/home/feed/"
+      "https://www.eldiario.hn/home/feed/",
+      "https://www.eldiario.hn/feed/"
     ],
     "elheraldo.hn": [
       "https://www.elheraldo.hn/rss/portada.xml"
@@ -30,24 +30,22 @@
       "https://www.elpais.hn/feed/"
     ],
     "elpatriota.hn": [
-      "https://elpatriota.hn/feed/",
-      "https://elpatriota.hn/news/feed/"
+      "https://elpatriota.hn/news/feed/",
+      "https://elpatriota.hn/feed/"
     ],
     "elperiodico.hn": [
-      "https://elperiodico.hn/feed/",
-      "http://elperiodico.hn/feed/"
+      "https://elperiodico.hn/feed/"
     ],
     "enaltavoz.com": [
-      "https://enaltavoz.com/feed/",
-      "https://enaltavoz.com/news/feed/"
+      "https://enaltavoz.com/news/feed/",
+      "https://enaltavoz.com/feed/"
     ],
     "hondudiario.com": [
       "https://www.hondudiario.com/feed/",
       "https://www.hondudiario.com/noticias-de-honduras/feed/"
     ],
     "hondurasnews.com": [
-      "https://www.hondurasnews.com/feed/",
-      "http://www.hondurasnews.com/feed/"
+      "https://www.hondurasnews.com/feed/"
     ],
     "hondurastips.hn": [
       "https://www.hondurastips.hn/feed/"
@@ -78,10 +76,10 @@
       "https://roatanet.com/sample-page/feed/"
     ],
     "televicentro.com": [
+      "https://www.televicentro.com/rss/gente.xml",
       "https://www.televicentro.com/rss/trending-tvc.xml",
       "https://www.televicentro.com/rss/corporativo.xml",
-      "https://www.televicentro.com/rss/especiales.xml",
-      "https://www.televicentro.com/rss/gente.xml"
+      "https://www.televicentro.com/rss/especiales.xml"
     ],
     "tencanal10.tv": [
       "https://tencanal10.tv/feed/"
@@ -90,8 +88,7 @@
       "https://tiempo.hn/feed/"
     ],
     "tnh.gob.hn": [
-      "https://tnh.gob.hn/feed/",
-      "http://tnh.gob.hn/feed/"
+      "https://tnh.gob.hn/feed/"
     ]
   }
 }

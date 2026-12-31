@@ -2,16 +2,16 @@
   "country_code": "IL",
   "language_code": "HE",
   "total_domains": 125,
-  "total_feeds": 786,
+  "total_feeds": 331,
   "feeds": {
     "1075.fm": [
       "https://1075.fm/feed/"
     ],
     "a.kikar.co.il": [
+      "https://a.kikar.co.il/v1/rss/articles/latest/rss2",
       "https://a.kikar.co.il/v1/rss/articles/221/rss2",
       "https://a.kikar.co.il/v1/rss/articles/233/rss2",
-      "https://a.kikar.co.il/v1/rss/articles/327/rss2",
-      "https://a.kikar.co.il/v1/rss/articles/latest/rss2"
+      "https://a.kikar.co.il/v1/rss/articles/327/rss2"
     ],
     "ashdod10.co.il": [
       "https://ashdod10.co.il/feed/"
@@ -34,22 +34,15 @@
       "https://www.be106.net/rss/city/233/posts.xml",
       "https://www.be106.net/rss/city/238/posts.xml",
       "https://www.be106.net/rss/city/255/posts.xml",
-      "https://www.be106.net/rss/city/280/posts.xml",
-      "https://www.be106.net/rss/city/281/posts.xml",
-      "https://www.be106.net/rss/city/282/posts.xml",
-      "https://www.be106.net/rss/city/49/posts.xml",
-      "https://www.be106.net/rss/city/52/posts.xml",
-      "https://www.be106.net/rss/city/55/posts.xml",
-      "https://www.be106.net/rss/city/87/posts.xml"
+      "https://www.be106.net/rss/city/280/posts.xml"
     ],
     "besacenter.org": [
-      "http://besacenter.org/feed/",
       "https://besacenter.org/feed/"
     ],
     "bhol.co.il": [
-      "https://www.bhol.co.il/RssPage.aspx?src=site",
       "https://www.bhol.co.il/rss/index.xml",
-      "https://www.bhol.co.il/rss/index.xml?src=site"
+      "https://www.bhol.co.il/rss/index.xml?src=site",
+      "https://www.bhol.co.il/RssPage.aspx?src=site"
     ],
     "bizportal.co.il": [
       "https://www.bizportal.co.il/shukhahon/messRss2.xml",
@@ -63,20 +56,19 @@
     ],
     "calcalist.co.il": [
       "https://www.calcalist.co.il/GeneralRSS/0,16335,L-14,00.xml",
-      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3674,00.xml",
-      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3928,00.xml",
       "https://www.calcalist.co.il/GeneralRSS/0,16335,L-4,00.xml",
       "https://www.calcalist.co.il/GeneralRSS/0,16335,L-7,00.xml",
       "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml",
-      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-9,00.xml"
+      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-9,00.xml",
+      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3674,00.xml",
+      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3928,00.xml"
     ],
     "cartube.co.il": [
+      "https://www.cartube.co.il/index.php?format=feed&type=rss",
       "https://www.cartube.co.il/?format=feed&type=atom",
-      "https://www.cartube.co.il/?format=feed&type=rss",
-      "https://www.cartube.co.il/index.php?format=feed&type=rss"
+      "https://www.cartube.co.il/?format=feed&type=rss"
     ],
     "ch10.co.il": [
-      "http://ch10.co.il/feed/",
       "https://ch10.co.il/feed/"
     ],
     "chiportal.co.il": [
@@ -117,26 +109,25 @@
       "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=607"
     ],
     "goitem.co.il": [
+      "https://goitem.co.il/feed/",
       "https://goitem.co.il/blog/category/%D7%98%D7%95%D7%A8-%D7%93%D7%A2%D7%94/feed/",
-      "https://goitem.co.il/blog/category/batyam/%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA-%D7%91%D7%AA-%D7%99%D7%9D/feed/",
       "https://goitem.co.il/blog/category/holon/%D7%A4%D7%9C%D7%99%D7%9C%D7%99%D7%9D/feed/",
+      "https://goitem.co.il/blog/category/batyam/%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA-%D7%91%D7%AA-%D7%99%D7%9D/feed/",
       "https://goitem.co.il/blog/category/holon/%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%97%D7%95%D7%9C%D7%95%D7%9F/feed/",
       "https://goitem.co.il/blog/category/recipes/feed/",
       "https://goitem.co.il/blog/category/rishonlezion/%D7%9B%D7%9C%D7%9B%D7%9C%D7%94-%D7%95%D7%A0%D7%93%D7%9C%D7%9F-%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F/feed/",
-      "https://goitem.co.il/blog/category/rishonlezion/%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%95%D7%A4%D7%A0%D7%90%D7%99-%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F/feed/",
-      "https://goitem.co.il/blog/category/transportation/feed/",
-      "https://goitem.co.il/feed/"
+      "https://goitem.co.il/blog/category/rishonlezion/%D7%AA%D7%A8%D7%91%D7%95%D7%AA-%D7%95%D7%A4%D7%A0%D7%90%D7%99-%D7%A8%D7%90%D7%A9%D7%95%D7%9F-%D7%9C%D7%A6%D7%99%D7%95%D7%9F/feed/"
     ],
     "ha-makom.co.il": [
       "https://www.ha-makom.co.il/feed/"
     ],
     "haaretz.co.il": [
-      "https://www.haaretz.co.il/cmlink/%D7%90%D7%95%D7%9C%D7%99-%D7%A4%D7%A1%D7%A4%D7%A1%D7%AA%D7%9D-1.9245472",
-      "https://www.haaretz.co.il/cmlink/%D7%A1%D7%91%D7%99%D7%91%D7%94-%D7%95%D7%91%D7%A2%D7%9C%D7%99-%D7%97%D7%99%D7%99%D7%9D-1.9243353",
       "https://www.haaretz.co.il/cmlink/developer-facebook-rss-1.2900942",
       "https://www.haaretz.co.il/cmlink/editors-dashboard-htz-1.8225589",
       "https://www.haaretz.co.il/cmlink/facebook-rss-feed-1.10403504",
-      "https://www.haaretz.co.il/cmlink/o-facebook-rss-feed-1.2884490"
+      "https://www.haaretz.co.il/cmlink/o-facebook-rss-feed-1.2884490",
+      "https://www.haaretz.co.il/cmlink/%D7%90%D7%95%D7%9C%D7%99-%D7%A4%D7%A1%D7%A4%D7%A1%D7%AA%D7%9D-1.9245472",
+      "https://www.haaretz.co.il/cmlink/%D7%A1%D7%91%D7%99%D7%91%D7%94-%D7%95%D7%91%D7%A2%D7%9C%D7%99-%D7%97%D7%99%D7%99%D7%9D-1.9243353"
     ],
     "harish.co.il": [
       "https://www.harish.co.il/feed"
@@ -164,24 +155,24 @@
       "https://jcpa.org.il/feed/"
     ],
     "jdn.co.il": [
+      "https://www.jdn.co.il/feed/",
       "https://www.jdn.co.il/blog/2257163/feed/",
       "https://www.jdn.co.il/blog/2288200/feed/",
       "https://www.jdn.co.il/blog/2292511/feed/",
       "https://www.jdn.co.il/blog/2292546/feed/",
       "https://www.jdn.co.il/blog/2292718/feed/",
       "https://www.jdn.co.il/blog/2417101/feed/",
-      "https://www.jdn.co.il/category/blog/feed/",
-      "https://www.jdn.co.il/feed/"
+      "https://www.jdn.co.il/category/blog/feed/"
     ],
     "jewishagency.org": [
       "https://www.jewishagency.org/feed/"
     ],
     "kipa.co.il": [
+      "https://www.kipa.co.il/rss.xml",
       "http://www.kipa.co.il/feed/",
-      "http://www.kipa.co.il/feed/%D7%97%D7%93%D7%A9%D7%95%D7%AA/",
-      "https://www.kipa.co.il/!bilder/_xml/jew.xml",
       "https://www.kipa.co.il/!bilder/_xml/news.xml",
-      "https://www.kipa.co.il/rss.xml"
+      "https://www.kipa.co.il/!bilder/_xml/jew.xml",
+      "http://www.kipa.co.il/feed/%D7%97%D7%93%D7%A9%D7%95%D7%AA/"
     ],
     "kvishim.co.il": [
       "https://kvishim.co.il/feed/"
@@ -192,74 +183,9 @@
       "https://www.maariv.co.il/Rss/RssCoronaIsrael",
       "https://www.maariv.co.il/Rss/RssCoronaWorld",
       "https://www.maariv.co.il/Rss/RssEducation",
-      "https://www.maariv.co.il/Rss/RssElections2021",
-      "https://www.maariv.co.il/Rss/RssElections2022",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%93%D7%A2%D7%95%D7%AA",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%94%D7%95%D7%AA%D7%99%D7%A7%D7%99%D7%9D%D7%94%D7%97%D7%93%D7%A9%D7%99%D7%9D",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%94%D7%A4%D7%A8%D7%9C%D7%9E%D7%A0%D7%98",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%97%D7%99%D7%99%D7%9D%D7%91%D7%A8%D7%99%D7%90%D7%99%D7%9D",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%9E%D7%98%D7%91-%D7%9E%D7%97%D7%96%D7%99%D7%A8%D7%99%D7%9D%D7%90%D7%94%D7%91%D7%94",
-      "https://www.maariv.co.il/Rss/RssFeedsAllNews?id=msn",
-      "https://www.maariv.co.il/Rss/RssFeedsAnafimNosafim",
       "https://www.maariv.co.il/Rss/RssFeedsAsakim",
-      "https://www.maariv.co.il/Rss/RssFeedsAsakimBaOlam",
-      "https://www.maariv.co.il/Rss/RssFeedsAstrology",
-      "https://www.maariv.co.il/Rss/RssFeedsBetweenNews",
-      "https://www.maariv.co.il/Rss/RssFeedsBriotVeYeoz",
-      "https://www.maariv.co.il/Rss/RssFeedsChadashotBaArez",
-      "https://www.maariv.co.il/Rss/RssFeedsChadashotBaOlam",
-      "https://www.maariv.co.il/Rss/RssFeedsDafHabit",
       "https://www.maariv.co.il/Rss/RssFeedsDiy",
-      "https://www.maariv.co.il/Rss/RssFeedsEnvironment",
-      "https://www.maariv.co.il/Rss/RssFeedsHanivcheret",
-      "https://www.maariv.co.il/Rss/RssFeedsHanivcheret?BeforeArticleID=0",
-      "https://www.maariv.co.il/Rss/RssFeedsKadoregelIsreal",
-      "https://www.maariv.co.il/Rss/RssFeedsKadoregelOlami",
-      "https://www.maariv.co.il/Rss/RssFeedsKadorsal",
-      "https://www.maariv.co.il/Rss/RssFeedsKalkalaBaArez",
-      "https://www.maariv.co.il/Rss/RssFeedsKolnoa",
-      "https://www.maariv.co.il/Rss/RssFeedsLayfStyle",
-      "https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot",
-      "https://www.maariv.co.il/Rss/RssFeedsMozika",
-      "https://www.maariv.co.il/Rss/RssFeedsNadlan",
-      "https://www.maariv.co.il/Rss/RssFeedsNewParents",
-      "https://www.maariv.co.il/Rss/RssFeedsNewThe-Experts",
-      "https://www.maariv.co.il/Rss/RssFeedsOchel",
-      "https://www.maariv.co.il/Rss/RssFeedsOfna",
-      "https://www.maariv.co.il/Rss/RssFeedsOmanotVeBama",
-      "https://www.maariv.co.il/Rss/RssFeedsOpinions",
-      "https://www.maariv.co.il/Rss/RssFeedsPolitiMedini",
-      "https://www.maariv.co.il/Rss/RssFeedsRechev",
-      "https://www.maariv.co.il/Rss/RssFeedsSafrot",
-      "https://www.maariv.co.il/Rss/RssFeedsSport",
-      "https://www.maariv.co.il/Rss/RssFeedsTMI",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIBidurNews",
-      "https://www.maariv.co.il/Rss/RssFeedsTMICelebsNews",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIFashion",
-      "https://www.maariv.co.il/Rss/RssFeedsTMILounge",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIRedCarpet",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIStyle",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIWorldCelebs",
-      "https://www.maariv.co.il/Rss/RssFeedsTarbot",
-      "https://www.maariv.co.il/Rss/RssFeedsTayarot",
-      "https://www.maariv.co.il/Rss/RssFeedsTechnologeya",
-      "https://www.maariv.co.il/Rss/RssFeedsTechnologeya?BeforeArticleID=0",
-      "https://www.maariv.co.il/Rss/RssFeedsTelevizya",
-      "https://www.maariv.co.il/Rss/RssFeedsUSElections",
-      "https://www.maariv.co.il/Rss/RssFeedsWeather",
-      "https://www.maariv.co.il/Rss/RssFeedsZarchanot",
-      "https://www.maariv.co.il/Rss/RssFeedsZavaVeBetachon",
-      "https://www.maariv.co.il/Rss/RssFeedssignonmaariv",
-      "https://www.maariv.co.il/Rss/RssHamekomon",
-      "https://www.maariv.co.il/Rss/RssInvestmentHouse",
-      "https://www.maariv.co.il/Rss/RssMishpat",
-      "https://www.maariv.co.il/Rss/RssPoalim",
-      "https://www.maariv.co.il/Rss/RssSanedrink",
-      "https://www.maariv.co.il/Rss/Rssjewishism",
-      "https://www.maariv.co.il/Rss/RssjewishismBlessing",
-      "https://www.maariv.co.il/Rss/RssjewishismHolidays",
-      "https://www.maariv.co.il/Rss/RssjewishismParashatHasavua",
-      "https://www.maariv.co.il/Rss/Rsswomen"
+      "https://www.maariv.co.il/Rss/RssFeedsKolnoa"
     ],
     "makorrishon.co.il": [
       "https://www.makorrishon.co.il/feed/"
@@ -271,52 +197,32 @@
       "https://mida.org.il/feed/"
     ],
     "mobile.mako.co.il": [
+      "https://rcs.mako.co.il/rss/food-cooking_magazine.xml",
+      "https://rcs.mako.co.il/rss/food-restaurants.xml",
       "https://rcs.mako.co.il/rss/12bce76404864110VgnVCM1000004801000aRCRD.xml",
       "https://rcs.mako.co.il/rss/3280f8e4874a5110VgnVCM1000004801000aRCRD.xml",
       "https://rcs.mako.co.il/rss/46bbe76404864110VgnVCM1000004801000aRCRD.xml",
       "https://rcs.mako.co.il/rss/57bce76404864110VgnVCM1000004801000aRCRD.xml",
       "https://rcs.mako.co.il/rss/5e636ce74879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/664fc865ef6ac510VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/bd6aef0ee879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/c3496ce74879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/c7250a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/c7a987610879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/dac23afee62ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/e6f4709fe5c3c110VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/f6750a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/food-cooking_magazine.xml",
-      "https://rcs.mako.co.il/rss/food-recipes.xml",
-      "https://rcs.mako.co.il/rss/food-restaurants.xml",
-      "https://storage.googleapis.com/mako-sitemaps/breaking-news.xml",
-      "https://storage.googleapis.com/mako-sitemaps/rss-fashionforward.xml",
-      "https://storage.googleapis.com/mako-sitemaps/rssWebSub.xml",
-      "https://storage.googleapis.com/mako-sitemaps/video-rss-mako.xml"
+      "https://rcs.mako.co.il/rss/664fc865ef6ac510VgnVCM2000002a0c10acRCRD.xml"
     ],
     "nadlancenter.co.il": [
+      "https://www.nadlancenter.co.il/rss/main",
+      "https://www.nadlancenter.co.il/rss/main_new/398",
+      "https://www.nadlancenter.co.il/rss/vod",
       "https://www.nadlancenter.co.il/rss/category/1762",
       "https://www.nadlancenter.co.il/rss/category/1764",
       "https://www.nadlancenter.co.il/rss/category/1765",
       "https://www.nadlancenter.co.il/rss/category/1766",
-      "https://www.nadlancenter.co.il/rss/category/1768",
-      "https://www.nadlancenter.co.il/rss/category/182",
-      "https://www.nadlancenter.co.il/rss/category/23",
-      "https://www.nadlancenter.co.il/rss/category/24",
-      "https://www.nadlancenter.co.il/rss/category/25",
-      "https://www.nadlancenter.co.il/rss/category/3",
-      "https://www.nadlancenter.co.il/rss/category/398",
-      "https://www.nadlancenter.co.il/rss/category/520",
-      "https://www.nadlancenter.co.il/rss/category/574",
-      "https://www.nadlancenter.co.il/rss/main",
-      "https://www.nadlancenter.co.il/rss/main_new/398",
-      "https://www.nadlancenter.co.il/rss/vod"
+      "https://www.nadlancenter.co.il/rss/category/1768"
     ],
     "new-techonline.com": [
       "https://www.new-techonline.com/category/latest-news/feed/",
+      "https://www.new-techonline.com/feed/",
       "https://www.new-techonline.com/category/new-products/feed/",
-      "https://www.new-techonline.com/category/new-tech-magazine/feed/",
-      "https://www.new-techonline.com/category/new-tech-military-magazine/feed/",
       "https://www.new-techonline.com/category/start-up/feed/",
-      "https://www.new-techonline.com/feed/"
+      "https://www.new-techonline.com/category/new-tech-magazine/feed/",
+      "https://www.new-techonline.com/category/new-tech-military-magazine/feed/"
     ],
     "news08.net": [
       "https://www.news08.net/feed/"
@@ -334,8 +240,8 @@
       "https://nziv.net/feed/"
     ],
     "one.co.il": [
-      "https://www.one.co.il/RSS/Winner",
-      "https://www.one.co.il/cat/coop/xml/rss/newsfeed.aspx"
+      "https://www.one.co.il/cat/coop/xml/rss/newsfeed.aspx",
+      "https://www.one.co.il/RSS/Winner"
     ],
     "ononews.co.il": [
       "https://ononews.co.il/feed/"
@@ -359,113 +265,22 @@
       "https://www.ptnews.co.il/feed"
     ],
     "rcs.mako.co.il": [
-      "https://rcs.mako.co.il/rss/01d6f746ac06a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/02b84648d8935310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/0507916206b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/0adecd1ad4980310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/0dace76404864110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/0e09846fe904e310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/102121c49d4fb310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/11a8a3b9d6b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/12bce76404864110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/1369950ef2666110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/1724492c28b99310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/17cb5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/1974a359d166a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/1fb01f1cf23ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/3048a3b9d6b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/31750a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/3280f8e4874a5110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/33450a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/402bc3bdc7f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/46bbe76404864110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/483b5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/4b0a5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/57bce76404864110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/57f04f3e3a42e210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/5c015aadbb04e310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/5e636ce74879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/664fc865ef6ac510VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/6b7d25e732e7f110VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/6c311f1cf23ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/6f72069920929310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/70d04f3e3a42e210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/7489373c71380310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/75b6903202288210VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/75c54ce0c957a210VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/7dfd5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/87b50a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/8edf6a16b298a210VgnVCM2000002a0c10acRCRD.xml",
       "https://rcs.mako.co.il/rss/MainSliderRss.xml",
-      "https://rcs.mako.co.il/rss/Sports-football-il.xml",
-      "https://rcs.mako.co.il/rss/Sports-football-world.xml",
-      "https://rcs.mako.co.il/rss/a6066a16b298a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/ac76916206b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/ac8c5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/ae121f1cf23ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/ae850a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/b3bf20b1f9349310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/b7e21f1cf23ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/b7f7bb4ad8893210VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/bb43a03e22e78110VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/bd6aef0ee879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/be214f3e3a42e210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/bip.xml",
-      "https://rcs.mako.co.il/rss/c178a3b9d6b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/c3496ce74879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/c7250a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/c7a987610879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/c827a3ef43336410VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/cd0c4e8fc83b8310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/cf404569c706a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/d15366647c929310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/d228a3b9d6b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/d32c18c53a893210VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/d77fef0d59880310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/da4c5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/dac23afee62ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/e660f6707b04e310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/e6f4709fe5c3c110VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/f6750a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/food-cooking_magazine.xml",
-      "https://rcs.mako.co.il/rss/food-cooking_school.xml",
-      "https://rcs.mako.co.il/rss/food-recipes.xml",
-      "https://rcs.mako.co.il/rss/food-restaurants.xml",
       "https://rcs.mako.co.il/rss/home-family-babies.xml",
       "https://rcs.mako.co.il/rss/home-family-kids.xml",
       "https://rcs.mako.co.il/rss/home-family-relationship.xml",
       "https://rcs.mako.co.il/rss/home-family-toddlers.xml",
-      "https://rcs.mako.co.il/rss/makoTVNewest.xml",
-      "https://rcs.mako.co.il/rss/makoTVPopular.xml",
-      "https://rcs.mako.co.il/rss/men-magazine.xml",
-      "https://rcs.mako.co.il/rss/men-mirror.xml",
-      "https://rcs.mako.co.il/rss/men-sex.xml",
-      "https://rcs.mako.co.il/rss/music-Magazine.xml",
       "https://rcs.mako.co.il/rss/news-channel2.xml",
       "https://rcs.mako.co.il/rss/news-israel.xml",
-      "https://rcs.mako.co.il/rss/news-law.xml",
-      "https://rcs.mako.co.il/rss/news-money.xml",
-      "https://rcs.mako.co.il/rss/news-world.xml",
-      "https://rcs.mako.co.il/rss/ninemonth.xml",
-      "https://rcs.mako.co.il/rss/spirituality-newage.xml",
-      "https://rcs.mako.co.il/rss/spirituality-popular_culture.xml",
-      "https://rcs.mako.co.il/rss/spirituality-self-improvement.xml",
-      "https://rcs.mako.co.il/rss/travel-israel.xml",
-      "https://rcs.mako.co.il/rss/travel-news.xml",
-      "https://rcs.mako.co.il/rss/tv-bigbrother.xml",
-      "https://rcs.mako.co.il/rss/tv-erez-nehederet.xml",
-      "https://rcs.mako.co.il/rss/tv-ilana_dayan.xml",
-      "https://rcs.mako.co.il/rss/tv-starisborn.xml",
-      "https://rcs.mako.co.il/rss/women-beauty.xml",
-      "https://rcs.mako.co.il/rss/women-sex_and_love.xml"
+      "https://rcs.mako.co.il/rss/news-law.xml"
     ],
     "recordeuropa.com": [
-      "https://recordeuropa.com/blogs/bom-garfo/feed",
+      "https://recordeuropa.com/feed",
       "https://recordeuropa.com/blogs/feed",
+      "https://recordeuropa.com/blogs/bom-garfo/feed",
       "https://recordeuropa.com/blogs/lingua-afiada/feed",
       "https://recordeuropa.com/blogs/personal-chef/feed",
-      "https://recordeuropa.com/blogs/shot-de-beleza/feed",
-      "https://recordeuropa.com/feed"
+      "https://recordeuropa.com/blogs/shot-de-beleza/feed"
     ],
     "rehovot.news": [
       "https://rehovot.news/feed/"
@@ -477,38 +292,35 @@
       "https://shavvim.co.il/feed/"
     ],
     "sponser.co.il": [
-      "http://www.sponser.co.il/Content_rss_articles.aspx?CatId=7",
-      "http://www.sponser.co.il/rss/rssForum.xml",
-      "https://www.sponser.co.il/Content_rss_articles.aspx?CatId=7"
+      "https://www.sponser.co.il/Content_rss_articles.aspx?CatId=7",
+      "http://www.sponser.co.il/rss/rssForum.xml"
     ],
     "srugim.co.il": [
-      "http://www.srugim.co.il/feed",
       "https://www.srugim.co.il/feed"
     ],
     "storage.googleapis.com": [
       "https://storage.googleapis.com/mako-sitemaps/breaking-news.xml",
-      "https://storage.googleapis.com/mako-sitemaps/rss-fashionforward.xml",
       "https://storage.googleapis.com/mako-sitemaps/rssWebSub.xml",
+      "https://storage.googleapis.com/mako-sitemaps/rss-fashionforward.xml",
       "https://storage.googleapis.com/mako-sitemaps/video-rss-mako.xml"
     ],
     "techtime.co.il": [
       "https://techtime.co.il/feed/"
     ],
     "tgspot.co.il": [
+      "https://www.tgspot.co.il/category/world-wide-web/feed/",
+      "https://www.tgspot.co.il/feed/",
+      "https://www.tgspot.co.il/feed/atom/",
       "https://www.tgspot.co.il/category/cellular/feed/",
       "https://www.tgspot.co.il/category/gadgets/feed/",
       "https://www.tgspot.co.il/category/gaming/feed/",
       "https://www.tgspot.co.il/category/laptops-and-tablets/feed/",
-      "https://www.tgspot.co.il/category/software/feed/",
-      "https://www.tgspot.co.il/category/wearable-computing/feed/",
-      "https://www.tgspot.co.il/category/world-wide-web/feed/",
-      "https://www.tgspot.co.il/feed/",
-      "https://www.tgspot.co.il/feed/atom/"
+      "https://www.tgspot.co.il/category/software/feed/"
     ],
     "the7eye.org.il": [
+      "https://www.the7eye.org.il/topic/the-seventh-eye-in-english/feed",
       "https://www.the7eye.org.il/feed",
-      "https://www.the7eye.org.il/feed?filtered",
-      "https://www.the7eye.org.il/topic/the-seventh-eye-in-english/feed"
+      "https://www.the7eye.org.il/feed?filtered="
     ],
     "themarker.com": [
       "http://www.themarker.com/cmlink/author-rss-1.143/1.436",
@@ -538,18 +350,12 @@
       "https://www.be106.net/rss/city/233/posts.xml",
       "https://www.be106.net/rss/city/238/posts.xml",
       "https://www.be106.net/rss/city/255/posts.xml",
-      "https://www.be106.net/rss/city/280/posts.xml",
-      "https://www.be106.net/rss/city/281/posts.xml",
-      "https://www.be106.net/rss/city/282/posts.xml",
-      "https://www.be106.net/rss/city/49/posts.xml",
-      "https://www.be106.net/rss/city/52/posts.xml",
-      "https://www.be106.net/rss/city/55/posts.xml",
-      "https://www.be106.net/rss/city/87/posts.xml"
+      "https://www.be106.net/rss/city/280/posts.xml"
     ],
     "www.bhol.co.il": [
-      "https://www.bhol.co.il/RssPage.aspx?src=site",
       "https://www.bhol.co.il/rss/index.xml",
-      "https://www.bhol.co.il/rss/index.xml?src=site"
+      "https://www.bhol.co.il/rss/index.xml?src=site",
+      "https://www.bhol.co.il/RssPage.aspx?src=site"
     ],
     "www.bizportal.co.il": [
       "https://www.bizportal.co.il/shukhahon/messRss2.xml",
@@ -557,17 +363,17 @@
     ],
     "www.calcalist.co.il": [
       "https://www.calcalist.co.il/GeneralRSS/0,16335,L-14,00.xml",
-      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3674,00.xml",
-      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3928,00.xml",
       "https://www.calcalist.co.il/GeneralRSS/0,16335,L-4,00.xml",
       "https://www.calcalist.co.il/GeneralRSS/0,16335,L-7,00.xml",
       "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml",
-      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-9,00.xml"
+      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-9,00.xml",
+      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3674,00.xml",
+      "https://www.calcalist.co.il/GeneralRSS/0,16335,L-3928,00.xml"
     ],
     "www.cartube.co.il": [
+      "https://www.cartube.co.il/index.php?format=feed&type=rss",
       "https://www.cartube.co.il/?format=feed&type=atom",
-      "https://www.cartube.co.il/?format=feed&type=rss",
-      "https://www.cartube.co.il/index.php?format=feed&type=rss"
+      "https://www.cartube.co.il/?format=feed&type=rss"
     ],
     "www.davar1.co.il": [
       "https://www.davar1.co.il/feed/"
@@ -586,33 +392,33 @@
       "https://www.geektime.co.il/feed/"
     ],
     "www.globes.co.il": [
-      "https://www.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederKeyword?iID=1397",
       "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225",
       "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585",
       "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=607",
-      "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=821"
+      "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=821",
+      "https://www.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederKeyword?iID=1397"
     ],
     "www.ha-makom.co.il": [
       "https://www.ha-makom.co.il/feed/"
     ],
     "www.haaretz.co.il": [
-      "https://www.haaretz.co.il/cmlink/%D7%90%D7%95%D7%9C%D7%99-%D7%A4%D7%A1%D7%A4%D7%A1%D7%AA%D7%9D-1.9245472",
-      "https://www.haaretz.co.il/cmlink/%D7%A1%D7%91%D7%99%D7%91%D7%94-%D7%95%D7%91%D7%A2%D7%9C%D7%99-%D7%97%D7%99%D7%99%D7%9D-1.9243353",
       "https://www.haaretz.co.il/cmlink/developer-facebook-rss-1.2900942",
       "https://www.haaretz.co.il/cmlink/editors-dashboard-htz-1.8225589",
       "https://www.haaretz.co.il/cmlink/facebook-rss-feed-1.10403504",
-      "https://www.haaretz.co.il/cmlink/o-facebook-rss-feed-1.2884490"
+      "https://www.haaretz.co.il/cmlink/o-facebook-rss-feed-1.2884490",
+      "https://www.haaretz.co.il/cmlink/%D7%90%D7%95%D7%9C%D7%99-%D7%A4%D7%A1%D7%A4%D7%A1%D7%AA%D7%9D-1.9245472",
+      "https://www.haaretz.co.il/cmlink/%D7%A1%D7%91%D7%99%D7%91%D7%94-%D7%95%D7%91%D7%A2%D7%9C%D7%99-%D7%97%D7%99%D7%99%D7%9D-1.9243353"
     ],
     "www.harish.co.il": [
       "https://www.harish.co.il/feed"
     ],
     "www.hayadan.org.il": [
+      "https://www.hayadan.org.il/category/technology/feed",
+      "https://www.hayadan.org.il/feed",
       "https://www.hayadan.org.il/category/biology/brain/feed",
       "https://www.hayadan.org.il/category/biology/medicine/feed",
       "https://www.hayadan.org.il/category/society/history/feed",
-      "https://www.hayadan.org.il/category/technology/feed",
-      "https://www.hayadan.org.il/erez-ezion-podcast-jan-2025/feed",
-      "https://www.hayadan.org.il/feed"
+      "https://www.hayadan.org.il/erez-ezion-podcast-jan-2025/feed"
     ],
     "www.ias.co.il": [
       "https://www.ias.co.il/feed/"
@@ -628,31 +434,30 @@
       "https://www.israelhayom.co.il/rss.xml"
     ],
     "www.jdn.co.il": [
+      "https://www.jdn.co.il/feed/",
       "https://www.jdn.co.il/blog/2257163/feed/",
       "https://www.jdn.co.il/blog/2288200/feed/",
       "https://www.jdn.co.il/blog/2292511/feed/",
       "https://www.jdn.co.il/blog/2292546/feed/",
       "https://www.jdn.co.il/blog/2292718/feed/",
       "https://www.jdn.co.il/blog/2417101/feed/",
-      "https://www.jdn.co.il/blog/2529070/feed/",
-      "https://www.jdn.co.il/category/blog/feed/",
-      "https://www.jdn.co.il/feed/"
+      "https://www.jdn.co.il/blog/2529070/feed/"
     ],
     "www.jewishagency.org": [
       "https://www.jewishagency.org/feed/"
     ],
     "www.kikar.co.il": [
+      "https://a.kikar.co.il/v1/rss/articles/latest/rss2",
       "https://a.kikar.co.il/v1/rss/articles/221/rss2",
       "https://a.kikar.co.il/v1/rss/articles/233/rss2",
-      "https://a.kikar.co.il/v1/rss/articles/327/rss2",
-      "https://a.kikar.co.il/v1/rss/articles/latest/rss2"
+      "https://a.kikar.co.il/v1/rss/articles/327/rss2"
     ],
     "www.kipa.co.il": [
+      "https://www.kipa.co.il/rss.xml",
       "http://www.kipa.co.il/feed/",
-      "http://www.kipa.co.il/feed/%D7%97%D7%93%D7%A9%D7%95%D7%AA/",
-      "https://www.kipa.co.il/!bilder/_xml/jew.xml",
       "https://www.kipa.co.il/!bilder/_xml/news.xml",
-      "https://www.kipa.co.il/rss.xml"
+      "https://www.kipa.co.il/!bilder/_xml/jew.xml",
+      "http://www.kipa.co.il/feed/%D7%97%D7%93%D7%A9%D7%95%D7%AA/"
     ],
     "www.kolhair.co.il": [
       "https://www.kolhair.co.il/%D7%A2%D7%9E%D7%95%D7%93-%D7%94%D7%91%D7%99%D7%AA/feed/"
@@ -663,258 +468,19 @@
       "https://www.maariv.co.il/Rss/RssCoronaIsrael",
       "https://www.maariv.co.il/Rss/RssCoronaWorld",
       "https://www.maariv.co.il/Rss/RssEducation",
-      "https://www.maariv.co.il/Rss/RssElections2021",
-      "https://www.maariv.co.il/Rss/RssElections2022",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%93%D7%A2%D7%95%D7%AA",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%94%D7%95%D7%AA%D7%99%D7%A7%D7%99%D7%9D%D7%94%D7%97%D7%93%D7%A9%D7%99%D7%9D",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%94%D7%A4%D7%A8%D7%9C%D7%9E%D7%A0%D7%98",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%97%D7%99%D7%99%D7%9D%D7%91%D7%A8%D7%99%D7%90%D7%99%D7%9D",
-      "https://www.maariv.co.il/Rss/RssFeeds%D7%9E%D7%98%D7%91-%D7%9E%D7%97%D7%96%D7%99%D7%A8%D7%99%D7%9D%D7%90%D7%94%D7%91%D7%94",
-      "https://www.maariv.co.il/Rss/RssFeedsAllNews?id=msn",
-      "https://www.maariv.co.il/Rss/RssFeedsAnafimNosafim",
       "https://www.maariv.co.il/Rss/RssFeedsAsakim",
-      "https://www.maariv.co.il/Rss/RssFeedsAsakimBaOlam",
-      "https://www.maariv.co.il/Rss/RssFeedsAstrology",
-      "https://www.maariv.co.il/Rss/RssFeedsBetweenNews",
-      "https://www.maariv.co.il/Rss/RssFeedsBriotVeYeoz",
-      "https://www.maariv.co.il/Rss/RssFeedsChadashotBaArez",
-      "https://www.maariv.co.il/Rss/RssFeedsChadashotBaOlam",
-      "https://www.maariv.co.il/Rss/RssFeedsDafHabit",
       "https://www.maariv.co.il/Rss/RssFeedsDiy",
-      "https://www.maariv.co.il/Rss/RssFeedsEnvironment",
-      "https://www.maariv.co.il/Rss/RssFeedsHanivcheret",
-      "https://www.maariv.co.il/Rss/RssFeedsHanivcheret?BeforeArticleID=0",
-      "https://www.maariv.co.il/Rss/RssFeedsKadoregelIsreal",
-      "https://www.maariv.co.il/Rss/RssFeedsKadoregelOlami",
-      "https://www.maariv.co.il/Rss/RssFeedsKadorsal",
-      "https://www.maariv.co.il/Rss/RssFeedsKalkalaBaArez",
-      "https://www.maariv.co.il/Rss/RssFeedsKolnoa",
-      "https://www.maariv.co.il/Rss/RssFeedsLayfStyle",
-      "https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot",
-      "https://www.maariv.co.il/Rss/RssFeedsMozika",
-      "https://www.maariv.co.il/Rss/RssFeedsNadlan",
-      "https://www.maariv.co.il/Rss/RssFeedsNewParents",
-      "https://www.maariv.co.il/Rss/RssFeedsNewThe-Experts",
-      "https://www.maariv.co.il/Rss/RssFeedsOchel",
-      "https://www.maariv.co.il/Rss/RssFeedsOfna",
-      "https://www.maariv.co.il/Rss/RssFeedsOmanotVeBama",
-      "https://www.maariv.co.il/Rss/RssFeedsOpinions",
-      "https://www.maariv.co.il/Rss/RssFeedsPolitiMedini",
-      "https://www.maariv.co.il/Rss/RssFeedsRechev",
-      "https://www.maariv.co.il/Rss/RssFeedsSafrot",
-      "https://www.maariv.co.il/Rss/RssFeedsSport",
-      "https://www.maariv.co.il/Rss/RssFeedsTMI",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIBidurNews",
-      "https://www.maariv.co.il/Rss/RssFeedsTMICelebsNews",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIFashion",
-      "https://www.maariv.co.il/Rss/RssFeedsTMILounge",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIRedCarpet",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIStyle",
-      "https://www.maariv.co.il/Rss/RssFeedsTMIWorldCelebs",
-      "https://www.maariv.co.il/Rss/RssFeedsTarbot",
-      "https://www.maariv.co.il/Rss/RssFeedsTayarot",
-      "https://www.maariv.co.il/Rss/RssFeedsTechnologeya",
-      "https://www.maariv.co.il/Rss/RssFeedsTechnologeya?BeforeArticleID=0",
-      "https://www.maariv.co.il/Rss/RssFeedsTelevizya",
-      "https://www.maariv.co.il/Rss/RssFeedsUSElections",
-      "https://www.maariv.co.il/Rss/RssFeedsWeather",
-      "https://www.maariv.co.il/Rss/RssFeedsZarchanot",
-      "https://www.maariv.co.il/Rss/RssFeedsZavaVeBetachon",
-      "https://www.maariv.co.il/Rss/RssFeedssignonmaariv",
-      "https://www.maariv.co.il/Rss/RssFoodNews",
-      "https://www.maariv.co.il/Rss/RssHamekomon",
-      "https://www.maariv.co.il/Rss/RssInvestmentHouse",
-      "https://www.maariv.co.il/Rss/RssMishpat",
-      "https://www.maariv.co.il/Rss/RssPoalim",
-      "https://www.maariv.co.il/Rss/RssSanedrink",
-      "https://www.maariv.co.il/Rss/Rssjewishism",
-      "https://www.maariv.co.il/Rss/RssjewishismBlessing",
-      "https://www.maariv.co.il/Rss/RssjewishismHolidays",
-      "https://www.maariv.co.il/Rss/RssjewishismParashatHasavua",
-      "https://www.maariv.co.il/Rss/Rsswomen",
-      "https://www.maariv.co.il/rss/rsschadashot",
-      "https://www.maariv.co.il/rss/rsscorona",
-      "https://www.maariv.co.il/rss/rsscoronaisrael",
-      "https://www.maariv.co.il/rss/rsscoronaworld",
-      "https://www.maariv.co.il/rss/rsseducation",
-      "https://www.maariv.co.il/rss/rsselections2021",
-      "https://www.maariv.co.il/rss/rsselections2022",
-      "https://www.maariv.co.il/rss/rssfeedsallnews?id=msn",
-      "https://www.maariv.co.il/rss/rssfeedsanafimnosafim",
-      "https://www.maariv.co.il/rss/rssfeedsasakim",
-      "https://www.maariv.co.il/rss/rssfeedsasakimbaolam",
-      "https://www.maariv.co.il/rss/rssfeedsastrology",
-      "https://www.maariv.co.il/rss/rssfeedsbetweennews",
-      "https://www.maariv.co.il/rss/rssfeedsbriotveyeoz",
-      "https://www.maariv.co.il/rss/rssfeedschadashotbaarez",
-      "https://www.maariv.co.il/rss/rssfeedschadashotbaolam",
-      "https://www.maariv.co.il/rss/rssfeedsdiy",
-      "https://www.maariv.co.il/rss/rssfeedsenvironment",
-      "https://www.maariv.co.il/rss/rssfeedshanivcheret?BeforeArticleID=0",
-      "https://www.maariv.co.il/rss/rssfeedskadoregelisreal",
-      "https://www.maariv.co.il/rss/rssfeedskadoregelolami",
-      "https://www.maariv.co.il/rss/rssfeedskadorsal",
-      "https://www.maariv.co.il/rss/rssfeedskalkalabaarez",
-      "https://www.maariv.co.il/rss/rssfeedskolnoa",
-      "https://www.maariv.co.il/rss/rssfeedslayfstyle",
-      "https://www.maariv.co.il/rss/rssfeedsmivzakichadashot",
-      "https://www.maariv.co.il/rss/rssfeedsmozika",
-      "https://www.maariv.co.il/rss/rssfeedsnadlan",
-      "https://www.maariv.co.il/rss/rssfeedsnewparents",
-      "https://www.maariv.co.il/rss/rssfeedsnewthe-experts",
-      "https://www.maariv.co.il/rss/rssfeedsochel",
-      "https://www.maariv.co.il/rss/rssfeedsofna",
-      "https://www.maariv.co.il/rss/rssfeedsomanotvebama",
-      "https://www.maariv.co.il/rss/rssfeedsopinions",
-      "https://www.maariv.co.il/rss/rssfeedspolitimedini",
-      "https://www.maariv.co.il/rss/rssfeedsrechev",
-      "https://www.maariv.co.il/rss/rssfeedssafrot",
-      "https://www.maariv.co.il/rss/rssfeedssignonmaariv",
-      "https://www.maariv.co.il/rss/rssfeedssport",
-      "https://www.maariv.co.il/rss/rssfeedstarbot",
-      "https://www.maariv.co.il/rss/rssfeedstayarot",
-      "https://www.maariv.co.il/rss/rssfeedstechnologeya",
-      "https://www.maariv.co.il/rss/rssfeedstelevizya",
-      "https://www.maariv.co.il/rss/rssfeedstmi",
-      "https://www.maariv.co.il/rss/rssfeedstmibidurnews",
-      "https://www.maariv.co.il/rss/rssfeedstmicelebsnews",
-      "https://www.maariv.co.il/rss/rssfeedstmifashion",
-      "https://www.maariv.co.il/rss/rssfeedstmilounge",
-      "https://www.maariv.co.il/rss/rssfeedstmiredcarpet",
-      "https://www.maariv.co.il/rss/rssfeedstmistyle",
-      "https://www.maariv.co.il/rss/rssfeedstmiworldcelebs",
-      "https://www.maariv.co.il/rss/rssfeedsuselections",
-      "https://www.maariv.co.il/rss/rssfeedsweather",
-      "https://www.maariv.co.il/rss/rssfeedszarchanot",
-      "https://www.maariv.co.il/rss/rssfeedszavavebetachon",
-      "https://www.maariv.co.il/rss/rssfoodnews",
-      "https://www.maariv.co.il/rss/rsshamekomon",
-      "https://www.maariv.co.il/rss/rssinvestmenthouse",
-      "https://www.maariv.co.il/rss/rssjewishism",
-      "https://www.maariv.co.il/rss/rssjewishismblessing",
-      "https://www.maariv.co.il/rss/rssjewishismholidays",
-      "https://www.maariv.co.il/rss/rssjewishismparashathasavua",
-      "https://www.maariv.co.il/rss/rssmishpat",
-      "https://www.maariv.co.il/rss/rsspoalim",
-      "https://www.maariv.co.il/rss/rsssanedrink",
-      "https://www.maariv.co.il/rss/rsswomen"
+      "https://www.maariv.co.il/Rss/RssFeedsKolnoa"
     ],
     "www.mako.co.il": [
       "https://fashionforward.mako.co.il/feed/",
-      "https://fashionforward.mako.co.il:443/feed/",
-      "https://rcs.mako.co.il/rss/01d6f746ac06a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/02b84648d8935310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/0507916206b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/0adecd1ad4980310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/0dace76404864110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/0e09846fe904e310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/102121c49d4fb310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/11a8a3b9d6b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/12bce76404864110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/1369950ef2666110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/1724492c28b99310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/17cb5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/1974a359d166a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/1fb01f1cf23ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/225ead847806a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/28350a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/3048a3b9d6b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/31750a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/3280f8e4874a5110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/33450a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/402bc3bdc7f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/44460a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/46bbe76404864110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/483b5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/4b0a5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/57bce76404864110VgnVCM1000004801000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/57f04f3e3a42e210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/58f6ef0d59880310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/5c015aadbb04e310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/5e636ce74879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/664fc865ef6ac510VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/6b7d25e732e7f110VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/6c311f1cf23ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/6f72069920929310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/70d04f3e3a42e210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/7489373c71380310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/75b6903202288210VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/75c54ce0c957a210VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/7dfd5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/87b50a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/888f9edb29436110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/8edf6a16b298a210VgnVCM2000002a0c10acRCRD.xml",
       "https://rcs.mako.co.il/rss/MainSliderRss.xml",
-      "https://rcs.mako.co.il/rss/Sports-football-il.xml",
-      "https://rcs.mako.co.il/rss/Sports-football-world.xml",
-      "https://rcs.mako.co.il/rss/a6066a16b298a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/ac76916206b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/ac8c5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/ae121f1cf23ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/ae850a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/b3bf20b1f9349310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/b7e21f1cf23ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/b7f7bb4ad8893210VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/bb43a03e22e78110VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/bd6aef0ee879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/be214f3e3a42e210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/bip.xml",
-      "https://rcs.mako.co.il/rss/c178a3b9d6b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/c3496ce74879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/c7250a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/c7a987610879a310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/c827a3ef43336410VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/cd0c4e8fc83b8310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/cf404569c706a210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/d15366647c929310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/d228a3b9d6b54310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/d32c18c53a893210VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/d77fef0d59880310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/da4c5d1571675310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/dac23afee62ff210VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/dea47c3250daf110VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/e660f6707b04e310VgnVCM2000002a0c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/e6f4709fe5c3c110VgnVCM100000290c10acRCRD.xml",
-      "https://rcs.mako.co.il/rss/f6750a2610f26110VgnVCM1000005201000aRCRD.xml",
-      "https://rcs.mako.co.il/rss/food-cooking_magazine.xml",
-      "https://rcs.mako.co.il/rss/food-cooking_school.xml",
-      "https://rcs.mako.co.il/rss/food-recipes.xml",
-      "https://rcs.mako.co.il/rss/food-restaurants.xml",
       "https://rcs.mako.co.il/rss/home-family-babies.xml",
       "https://rcs.mako.co.il/rss/home-family-kids.xml",
       "https://rcs.mako.co.il/rss/home-family-relationship.xml",
       "https://rcs.mako.co.il/rss/home-family-toddlers.xml",
-      "https://rcs.mako.co.il/rss/makoTVNewest.xml",
-      "https://rcs.mako.co.il/rss/makoTVPopular.xml",
-      "https://rcs.mako.co.il/rss/men-magazine.xml",
-      "https://rcs.mako.co.il/rss/men-mirror.xml",
-      "https://rcs.mako.co.il/rss/men-sex.xml",
-      "https://rcs.mako.co.il/rss/music-Magazine.xml",
       "https://rcs.mako.co.il/rss/news-channel2.xml",
-      "https://rcs.mako.co.il/rss/news-israel.xml",
-      "https://rcs.mako.co.il/rss/news-law.xml",
-      "https://rcs.mako.co.il/rss/news-military.xml",
-      "https://rcs.mako.co.il/rss/news-money.xml",
-      "https://rcs.mako.co.il/rss/news-weather.xml",
-      "https://rcs.mako.co.il/rss/news-world.xml",
-      "https://rcs.mako.co.il/rss/ninemonth.xml",
-      "https://rcs.mako.co.il/rss/spirituality-newage.xml",
-      "https://rcs.mako.co.il/rss/spirituality-popular_culture.xml",
-      "https://rcs.mako.co.il/rss/spirituality-self-improvement.xml",
-      "https://rcs.mako.co.il/rss/travel-israel.xml",
-      "https://rcs.mako.co.il/rss/travel-news.xml",
-      "https://rcs.mako.co.il/rss/travel-world.xml",
-      "https://rcs.mako.co.il/rss/tv-bigbrother.xml",
-      "https://rcs.mako.co.il/rss/tv-erez-nehederet.xml",
-      "https://rcs.mako.co.il/rss/tv-ilana_dayan.xml",
-      "https://rcs.mako.co.il/rss/tv-starisborn.xml",
-      "https://rcs.mako.co.il/rss/women-beauty.xml",
-      "https://rcs.mako.co.il/rss/women-sex_and_love.xml",
-      "https://storage.googleapis.com/mako-sitemaps/MRSS.XML",
-      "https://storage.googleapis.com/mako-sitemaps/breaking-news.xml",
-      "https://storage.googleapis.com/mako-sitemaps/rss-fashionforward.xml",
-      "https://storage.googleapis.com/mako-sitemaps/rssWebSub.xml",
-      "https://storage.googleapis.com/mako-sitemaps/video-rss-mako.xml"
+      "https://rcs.mako.co.il/rss/news-israel.xml"
     ],
     "www.makorrishon.co.il": [
       "https://www.makorrishon.co.il/feed/"
@@ -923,37 +489,29 @@
       "https://www.mekomit.co.il/feed/"
     ],
     "www.nadlancenter.co.il": [
+      "https://www.nadlancenter.co.il/rss/main",
+      "https://www.nadlancenter.co.il/rss/main_new/398",
+      "https://www.nadlancenter.co.il/rss/vod",
       "https://www.nadlancenter.co.il/rss/category/1762",
       "https://www.nadlancenter.co.il/rss/category/1764",
       "https://www.nadlancenter.co.il/rss/category/1765",
       "https://www.nadlancenter.co.il/rss/category/1766",
-      "https://www.nadlancenter.co.il/rss/category/1768",
-      "https://www.nadlancenter.co.il/rss/category/182",
-      "https://www.nadlancenter.co.il/rss/category/23",
-      "https://www.nadlancenter.co.il/rss/category/24",
-      "https://www.nadlancenter.co.il/rss/category/25",
-      "https://www.nadlancenter.co.il/rss/category/3",
-      "https://www.nadlancenter.co.il/rss/category/398",
-      "https://www.nadlancenter.co.il/rss/category/520",
-      "https://www.nadlancenter.co.il/rss/category/574",
-      "https://www.nadlancenter.co.il/rss/main",
-      "https://www.nadlancenter.co.il/rss/main_new/398",
-      "https://www.nadlancenter.co.il/rss/vod"
+      "https://www.nadlancenter.co.il/rss/category/1768"
     ],
     "www.new-techonline.com": [
       "https://www.new-techonline.com/category/latest-news/feed/",
+      "https://www.new-techonline.com/feed/",
       "https://www.new-techonline.com/category/new-products/feed/",
-      "https://www.new-techonline.com/category/new-tech-magazine/feed/",
-      "https://www.new-techonline.com/category/new-tech-military-magazine/feed/",
       "https://www.new-techonline.com/category/start-up/feed/",
-      "https://www.new-techonline.com/feed/"
+      "https://www.new-techonline.com/category/new-tech-magazine/feed/",
+      "https://www.new-techonline.com/category/new-tech-military-magazine/feed/"
     ],
     "www.news08.net": [
       "https://www.news08.net/feed/"
     ],
     "www.one.co.il": [
-      "https://www.one.co.il/RSS/Winner",
-      "https://www.one.co.il/cat/coop/xml/rss/newsfeed.aspx"
+      "https://www.one.co.il/cat/coop/xml/rss/newsfeed.aspx",
+      "https://www.one.co.il/RSS/Winner"
     ],
     "www.parks.org.il": [
       "https://www.parks.org.il/feed/"
@@ -971,29 +529,26 @@
       "https://www.ptnews.co.il/feed"
     ],
     "www.sponser.co.il": [
-      "http://www.sponser.co.il/Content_rss_articles.aspx?CatId=7",
-      "http://www.sponser.co.il/rss/rssForum.xml",
-      "https://www.sponser.co.il/Content_rss_articles.aspx?CatId=7"
+      "https://www.sponser.co.il/Content_rss_articles.aspx?CatId=7",
+      "http://www.sponser.co.il/rss/rssForum.xml"
     ],
     "www.srugim.co.il": [
-      "http://www.srugim.co.il/feed",
       "https://www.srugim.co.il/feed"
     ],
     "www.tgspot.co.il": [
+      "https://www.tgspot.co.il/category/world-wide-web/feed/",
+      "https://www.tgspot.co.il/feed/",
+      "https://www.tgspot.co.il/feed/atom/",
       "https://www.tgspot.co.il/category/cellular/feed/",
       "https://www.tgspot.co.il/category/gadgets/feed/",
       "https://www.tgspot.co.il/category/gaming/feed/",
       "https://www.tgspot.co.il/category/laptops-and-tablets/feed/",
-      "https://www.tgspot.co.il/category/software/feed/",
-      "https://www.tgspot.co.il/category/wearable-computing/feed/",
-      "https://www.tgspot.co.il/category/world-wide-web/feed/",
-      "https://www.tgspot.co.il/feed/",
-      "https://www.tgspot.co.il/feed/atom/"
+      "https://www.tgspot.co.il/category/software/feed/"
     ],
     "www.the7eye.org.il": [
+      "https://www.the7eye.org.il/topic/the-seventh-eye-in-english/feed",
       "https://www.the7eye.org.il/feed",
-      "https://www.the7eye.org.il/feed?filtered",
-      "https://www.the7eye.org.il/topic/the-seventh-eye-in-english/feed"
+      "https://www.the7eye.org.il/feed?filtered="
     ],
     "www.themarker.com": [
       "http://www.themarker.com/cmlink/author-rss-1.143/1.436",
@@ -1006,33 +561,23 @@
       "https://www.vgames.co.il/rss"
     ],
     "www.ynet.co.il": [
-      "http://www.ynet.co.il/Integration/StoryRss1854.xml",
-      "http://www.ynet.co.il/Integration/StoryRss2.xml",
-      "http://www.ynet.co.il/Integration/StoryRss3082.xml",
-      "http://www.ynet.co.il/Integration/StoryRss3254.xml",
-      "http://www.ynet.co.il/Integration/StoryRss544.xml",
-      "http://www.ynet.co.il/Integration/StoryRss6.xml",
       "https://www.ynet.co.il/Integration/StoryRss1854.xml",
       "https://www.ynet.co.il/Integration/StoryRss2.xml",
       "https://www.ynet.co.il/Integration/StoryRss3082.xml",
       "https://www.ynet.co.il/Integration/StoryRss544.xml",
-      "https://www.ynet.co.il/Integration/StoryRss6.xml"
+      "https://www.ynet.co.il/Integration/StoryRss6.xml",
+      "http://www.ynet.co.il/Integration/StoryRss3254.xml"
     ],
     "www.zman.co.il": [
       "https://www.zman.co.il/feed/"
     ],
     "ynet.co.il": [
-      "http://www.ynet.co.il/Integration/StoryRss1854.xml",
-      "http://www.ynet.co.il/Integration/StoryRss2.xml",
-      "http://www.ynet.co.il/Integration/StoryRss3082.xml",
-      "http://www.ynet.co.il/Integration/StoryRss3254.xml",
-      "http://www.ynet.co.il/Integration/StoryRss544.xml",
-      "http://www.ynet.co.il/Integration/StoryRss6.xml",
       "https://www.ynet.co.il/Integration/StoryRss1854.xml",
       "https://www.ynet.co.il/Integration/StoryRss2.xml",
       "https://www.ynet.co.il/Integration/StoryRss3082.xml",
       "https://www.ynet.co.il/Integration/StoryRss544.xml",
-      "https://www.ynet.co.il/Integration/StoryRss6.xml"
+      "https://www.ynet.co.il/Integration/StoryRss6.xml",
+      "http://www.ynet.co.il/Integration/StoryRss3254.xml"
     ],
     "zman.co.il": [
       "https://www.zman.co.il/feed/"

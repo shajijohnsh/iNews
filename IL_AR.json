@@ -2,12 +2,11 @@
   "country_code": "IL",
   "language_code": "AR",
   "total_domains": 1,
-  "total_feeds": 3,
+  "total_feeds": 2,
   "feeds": {
     "mofa.gov.iq": [
-      "http://www.mofa.gov.iq/feed",
-      "https://mofa.gov.iq/ar/feed/",
-      "https://www.mofa.gov.iq/feed"
+      "https://www.mofa.gov.iq/feed",
+      "https://mofa.gov.iq/ar/feed/"
     ]
   }
 }

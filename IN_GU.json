@@ -1,17 +1,17 @@
 {
   "country_code": "IN",
   "language_code": "GU",
-  "total_domains": 31,
-  "total_feeds": 144,
+  "total_domains": 39,
+  "total_feeds": 101,
   "feeds": {
     "abtakmedia.com": [
       "https://www.abtakmedia.com/feed/",
       "https://www.abtakmedia.com/web-stories/feed/"
     ],
+    "akilanews.com": [
+      "https://news.google.com/rss/search?q=site:akilanews.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "bbc.com": [
-      "http://www.bbc.com/culture/feed.rss",
-      "http://www.bbc.com/future/feed.rss",
-      "http://www.bbc.com/travel/feed.rss",
       "https://www.bbc.com/culture/feed.rss",
       "https://www.bbc.com/future/feed.rss",
       "https://www.bbc.com/travel/feed.rss",
@@ -21,6 +21,9 @@
       "https://bombaysamachar.com/feed/",
       "https://bombaysamachar.com/web-stories/feed/"
     ],
+    "deshgujarat.com": [
+      "https://deshgujarat.com/feed/"
+    ],
     "divyabhaskar.co.in": [
       "https://www.divyabhaskar.co.in/rss-feed/1035/",
       "https://www.divyabhaskar.co.in/rss-v1--category-1035.xml",
@@ -29,28 +32,7 @@
       "https://www.divyabhaskar.co.in/rss-v1--category-10695.xml",
       "https://www.divyabhaskar.co.in/rss-v1--category-11256.xml",
       "https://www.divyabhaskar.co.in/rss-v1--category-11879.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-12042.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-14936.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-14980.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-5029.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-7453.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-969.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-970.xml"
-    ],
-    "divyabhaskar.co.in:443": [
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-1035.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-1037.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-1038.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-10695.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-11256.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-11879.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-12042.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-14936.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-14980.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-5029.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-7453.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-969.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-970.xml"
+      "https://www.divyabhaskar.co.in/rss-v1--category-12042.xml"
     ],
     "gstv.in": [
       "https://www.gstv.in/feed/"
@@ -58,6 +40,9 @@
     "gujaratfirst.com": [
       "https://www.gujaratfirst.com/feed/",
       "https://www.gujaratfirst.com/feed/atom/"
+    ],
+    "gujarati.abplive.com": [
+      "https://news.google.com/rss/search?q=site:gujarati.abplive.com&hl=gu&gl=IN&ceid=IN:gu"
     ],
     "gujarati.connectgujarat.com": [
       "https://gujarati.connectgujarat.com/rss",
@@ -69,18 +54,27 @@
       "https://gujarati.connectgujarat.com/rss/tags/rushi-dave-blog"
     ],
     "gujarati.indianexpress.com": [
+      "https://gujarati.indianexpress.com/latest-news/feed/rssfeed/",
       "https://gujarati.indianexpress.com/business/feed/rssfeed/",
+      "https://gujarati.indianexpress.com/national-news/feed/rssfeed/",
       "https://gujarati.indianexpress.com/career/feed/rssfeed/",
       "https://gujarati.indianexpress.com/dharma/feed/rssfeed/",
-      "https://gujarati.indianexpress.com/entertainment/feed/rssfeed/",
       "https://gujarati.indianexpress.com/gujarat/feed/rssfeed/",
-      "https://gujarati.indianexpress.com/latest-news/feed/rssfeed/",
       "https://gujarati.indianexpress.com/lifestyle/feed/rssfeed/",
-      "https://gujarati.indianexpress.com/national-news/feed/rssfeed/",
       "https://gujarati.indianexpress.com/sports/feed/rssfeed/"
+    ],
+    "gujarati.news18.com": [
+      "https://news.google.com/rss/search?q=site:gujarati.news18.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
+    "gujarati.oneindia.com": [
+      "https://news.google.com/rss/search?q=site:gujarati.oneindia.com&hl=gu&gl=IN&ceid=IN:gu"
     ],
     "gujaratsamachar.com": [
       "https://www.gujaratsamachar.com/rss/top-stories"
+    ],
+    "iamgujarat.com": [
+      "https://www.iamgujarat.com/langapi/sitemap/gstandrssfeed.xml",
+      "https://www.iamgujarat.com/sitemap/rssfeed.xml"
     ],
     "jk24x7news.tv": [
       "https://jk24x7news.tv/feed/"
@@ -95,6 +89,9 @@
     "lokpatrika.in": [
       "https://lokpatrika.in/feed/"
     ],
+    "navgujaratsamay.com": [
+      "https://news.google.com/rss/search?q=site:navgujaratsamay.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "newschecker.in": [
       "https://newschecker.in/feed/",
       "https://newschecker.in/web-stories/feed/"
@@ -105,11 +102,11 @@
       "https://www.newscontinuous.com/web-stories/feed/"
     ],
     "newsonair.gov.in": [
-      "https://newsonair.gov.in/International_rss.aspx",
+      "https://newsonair.gov.in/Top_rss.aspx",
       "https://newsonair.gov.in/National_rss.aspx",
       "https://newsonair.gov.in/State_rss.aspx",
-      "https://newsonair.gov.in/Top_rss.aspx",
-      "https://newsonair.gov.in/business_rss.aspx"
+      "https://newsonair.gov.in/business_rss.aspx",
+      "https://newsonair.gov.in/International_rss.aspx"
     ],
     "rajkotmirrornews.com": [
       "https://rajkotmirrornews.com/feed/",
@@ -118,19 +115,24 @@
     "rakhewaldaily.com": [
       "https://rakhewaldaily.com/feed.xml"
     ],
+    "sandesh.com": [
+      "https://news.google.com/rss/search?q=site:sandesh.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "thenewsmill.com": [
-      "https://feeds.feedburner.com/thenewsmill",
-      "https://thenewsmill.com/blog/feed/",
       "https://thenewsmill.com/feed/",
-      "https://thenewsmill.com/web-stories/feed/"
+      "https://thenewsmill.com/blog/feed/",
+      "https://thenewsmill.com/web-stories/feed/",
+      "https://feeds.feedburner.com/thenewsmill"
     ],
     "trishulnews.com": [
       "https://trishulnews.com/feed/",
       "https://trishulnews.com/web-stories/feed/"
     ],
     "tv9gujarati.com": [
-      "https://tv9gujarati.com/feed",
-      "https://www.tv9hindi.com/feed/gn"
+      "https://tv9gujarati.com/feed"
+    ],
+    "vtvgujarati.com": [
+      "https://news.google.com/rss/search?q=site:vtvgujarati.com&hl=gu&gl=IN&ceid=IN:gu"
     ],
     "www.abtakmedia.com": [
       "https://www.abtakmedia.com/feed/",
@@ -144,26 +146,7 @@
       "https://www.divyabhaskar.co.in/rss-v1--category-10695.xml",
       "https://www.divyabhaskar.co.in/rss-v1--category-11256.xml",
       "https://www.divyabhaskar.co.in/rss-v1--category-11879.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-12042.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-14936.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-14980.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-5029.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-7453.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-969.xml",
-      "https://www.divyabhaskar.co.in/rss-v1--category-970.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-1035.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-1037.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-1038.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-10695.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-11256.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-11879.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-12042.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-14936.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-14980.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-5029.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-7453.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-969.xml",
-      "https://www.divyabhaskar.co.in:443/rss-v1--category-970.xml"
+      "https://www.divyabhaskar.co.in/rss-v1--category-12042.xml"
     ],
     "www.gstv.in": [
       "https://www.gstv.in/feed/"
@@ -184,31 +167,21 @@
       "https://www.newscontinuous.com/web-stories/feed/"
     ],
     "www.newsonair.gov.in": [
-      "https://newsonair.gov.in/International_rss.aspx",
+      "https://newsonair.gov.in/Top_rss.aspx",
       "https://newsonair.gov.in/National_rss.aspx",
       "https://newsonair.gov.in/State_rss.aspx",
-      "https://newsonair.gov.in/Top_rss.aspx",
-      "https://newsonair.gov.in/business_rss.aspx"
+      "https://newsonair.gov.in/business_rss.aspx",
+      "https://newsonair.gov.in/International_rss.aspx"
     ],
     "zeenews.india.com": [
-      "https://zeenews.india.com/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/hindi/rss.xml",
-      "https://zeenews.india.com/rss/asia-news.xml",
-      "https://zeenews.india.com/rss/blog-news.xml",
+      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/rss/business.xml",
-      "https://zeenews.india.com/rss/entertainment-news.xml",
-      "https://zeenews.india.com/rss/health-news.xml",
-      "https://zeenews.india.com/rss/india-national-news.xml",
       "https://zeenews.india.com/rss/india-news.xml",
-      "https://zeenews.india.com/rss/science-environment-news.xml",
-      "https://zeenews.india.com/rss/sports-news.xml",
-      "https://zeenews.india.com/rss/technology-news.xml",
       "https://zeenews.india.com/rss/world-news.xml",
-      "https://zeenews.india.com:443/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com:443/rss/business.xml",
-      "https://zeenews.india.com:443/rss/science-environment-news.xml",
-      "https://zeenews.india.com:443/rss/world-news.xml"
+      "https://zeenews.india.com/rss/india-national-news.xml",
+      "https://zeenews.india.com/rss/technology-news.xml",
+      "https://zeenews.india.com/rss/asia-news.xml"
     ]
   }
 }

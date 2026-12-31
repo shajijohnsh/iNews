@@ -1,30 +1,25 @@
 {
   "country_code": "HT",
   "language_code": "FR",
-  "total_domains": 8,
-  "total_feeds": 28,
+  "total_domains": 7,
+  "total_feeds": 23,
   "feeds": {
     "avem.fr": [
       "https://www.avem.fr/feed/"
     ],
     "foot-national.com": [
-      "https://www.foot-national.com/rss/coupes.html",
-      "https://www.foot-national.com/rss/foot-amateur.html",
       "https://www.foot-national.com/rss/index.html",
-      "https://www.foot-national.com/rss/ligue-1.html",
-      "https://www.foot-national.com/rss/ligue-2.html",
       "https://www.foot-national.com/rss/national-2.html",
       "https://www.foot-national.com/rss/national-3.html",
       "https://www.foot-national.com/rss/national.html",
       "https://www.foot-national.com/rss/u-19.html",
-      "https://www.foot-national.com/rss/videos.html"
+      "https://www.foot-national.com/rss/coupes.html",
+      "https://www.foot-national.com/rss/foot-amateur.html",
+      "https://www.foot-national.com/rss/ligue-1.html"
     ],
     "mind.eu.com": [
-      "https://www.mind.eu.com/?feed=rss2",
-      "https://www.mind.eu.com/feed/"
-    ],
-    "news.maxifoot.fr": [
-      "http://rss.maxifoot.com/football-general.xml"
+      "https://www.mind.eu.com/feed/",
+      "https://www.mind.eu.com/?feed=rss2"
     ],
     "rss.maxifoot.com": [
       "http://rss.maxifoot.com/football-general.xml"
@@ -33,20 +28,18 @@
       "https://www.avem.fr/feed/"
     ],
     "www.foot-national.com": [
-      "https://www.foot-national.com/rss/coupes.html",
-      "https://www.foot-national.com/rss/foot-amateur.html",
       "https://www.foot-national.com/rss/index.html",
-      "https://www.foot-national.com/rss/ligue-1.html",
-      "https://www.foot-national.com/rss/ligue-2.html",
       "https://www.foot-national.com/rss/national-2.html",
       "https://www.foot-national.com/rss/national-3.html",
       "https://www.foot-national.com/rss/national.html",
       "https://www.foot-national.com/rss/u-19.html",
-      "https://www.foot-national.com/rss/videos.html"
+      "https://www.foot-national.com/rss/coupes.html",
+      "https://www.foot-national.com/rss/foot-amateur.html",
+      "https://www.foot-national.com/rss/ligue-1.html"
     ],
     "www.mind.eu.com": [
-      "https://www.mind.eu.com/?feed=rss2",
-      "https://www.mind.eu.com/feed/"
+      "https://www.mind.eu.com/feed/",
+      "https://www.mind.eu.com/?feed=rss2"
     ]
   }
 }

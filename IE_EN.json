@@ -1,14 +1,14 @@
 {
   "country_code": "IE",
   "language_code": "EN",
-  "total_domains": 199,
-  "total_feeds": 759,
+  "total_domains": 193,
+  "total_feeds": 440,
   "feeds": {
     "agriland.ie": [
-      "https://www.agriland.ie/farming-news/tag/agrifocus-podcasts/feed/",
-      "https://www.agriland.ie/farming-news/tag/the-farming-week-podcasts/feed/",
+      "https://www.agriland.ie/feed/",
       "https://www.agriland.ie/farming-podcasts/feed/",
-      "https://www.agriland.ie/feed/"
+      "https://www.agriland.ie/farming-news/tag/agrifocus-podcasts/feed/",
+      "https://www.agriland.ie/farming-news/tag/the-farming-week-podcasts/feed/"
     ],
     "anphoblacht.com": [
       "https://www.anphoblacht.com/feed"
@@ -28,56 +28,24 @@
       "https://www.bisnow.com/rss"
     ],
     "blog.classichits.ie": [
+      "https://blog.classichits.ie/feed/",
+      "https://blog.classichits.ie/tag/jnlr/feed/",
+      "https://blog.classichits.ie/tag/raap/feed/",
       "https://blog.classichits.ie/category/charity/feed/",
       "https://blog.classichits.ie/category/cork/feed/",
       "https://blog.classichits.ie/category/dab/feed/",
       "https://blog.classichits.ie/category/galway/feed/",
-      "https://blog.classichits.ie/category/jnlr/feed/",
-      "https://blog.classichits.ie/category/limerick/feed/",
-      "https://blog.classichits.ie/category/recruitment/feed/",
-      "https://blog.classichits.ie/category/sales/feed/",
-      "https://blog.classichits.ie/category/sponsorship/feed/",
-      "https://blog.classichits.ie/feed/",
-      "https://blog.classichits.ie/tag/aidan-walsh/feed/",
-      "https://blog.classichits.ie/tag/bike-world/feed/",
-      "https://blog.classichits.ie/tag/coldtober/feed/",
-      "https://blog.classichits.ie/tag/galway-advertiser/feed/",
-      "https://blog.classichits.ie/tag/garrett-gunnigle/feed/",
-      "https://blog.classichits.ie/tag/helplink/feed/",
-      "https://blog.classichits.ie/tag/jnlr/feed/",
-      "https://blog.classichits.ie/tag/jobs-expo-galway/feed/",
-      "https://blog.classichits.ie/tag/killian-mcdonald/feed/",
-      "https://blog.classichits.ie/tag/kim-wilde/feed/",
-      "https://blog.classichits.ie/tag/lisa-gernon/feed/",
-      "https://blog.classichits.ie/tag/lucy-kennedy/feed/",
-      "https://blog.classichits.ie/tag/marie-keating-foundation/feed/",
-      "https://blog.classichits.ie/tag/mcd-promotions/feed/",
-      "https://blog.classichits.ie/tag/noyex-newmans/feed/",
-      "https://blog.classichits.ie/tag/raap/feed/",
-      "https://blog.classichits.ie/tag/sean-kelly/feed/",
-      "https://blog.classichits.ie/tag/three-counties-cycle/feed/",
-      "https://blog.classichits.ie/tag/trina-mara/feed/"
+      "https://blog.classichits.ie/category/jnlr/feed/"
     ],
     "blog.nova.ie": [
-      "https://blog.nova.ie/author/newadmin/feed/",
-      "https://blog.nova.ie/category/appointments/feed/",
       "https://blog.nova.ie/category/general/feed/",
+      "https://blog.nova.ie/author/newadmin/feed/",
       "https://blog.nova.ie/category/nova-ie/feed/",
       "https://blog.nova.ie/category/outdoor/feed/",
-      "https://blog.nova.ie/category/programmes/feed/",
-      "https://blog.nova.ie/category/recruitment/feed/",
       "https://blog.nova.ie/category/tgi/feed/",
       "https://blog.nova.ie/tag/bray/feed/",
       "https://blog.nova.ie/tag/brent-pope/feed/",
-      "https://blog.nova.ie/tag/imro-radio-awards/feed/",
-      "https://blog.nova.ie/tag/imro/feed/",
-      "https://blog.nova.ie/tag/kits-for-christmas/feed/",
-      "https://blog.nova.ie/tag/morning-glory-with-pj-jim/feed/",
-      "https://blog.nova.ie/tag/morning-glory/feed/",
-      "https://blog.nova.ie/tag/north-wicklow/feed/",
-      "https://blog.nova.ie/tag/secret-santa/feed/",
-      "https://blog.nova.ie/tag/the-rolling-stones/feed/",
-      "https://blog.nova.ie/tag/transport-infrastructure-ireland/feed/"
+      "https://blog.nova.ie/tag/imro/feed/"
     ],
     "bray.ie": [
       "https://bray.ie/feed/"
@@ -86,9 +54,9 @@
       "https://www.breakingnews.ie/feed/all.rss"
     ],
     "business.dcu.ie": [
-      "https://business.dcu.ie/category/blogs/accounting/feed/",
+      "https://business.dcu.ie/feed/",
       "https://business.dcu.ie/category/blogs/feed/",
-      "https://business.dcu.ie/feed/"
+      "https://business.dcu.ie/category/blogs/accounting/feed/"
     ],
     "businessplus.ie": [
       "https://businessplus.ie/feed/"
@@ -101,8 +69,8 @@
       "https://carlow-nationalist.ie/feed/"
     ],
     "clare.fm": [
-      "https://www.clare.fm/blog/morningfocusblog/feed/",
-      "https://www.clare.fm/feed/"
+      "https://www.clare.fm/feed/",
+      "https://www.clare.fm/blog/morningfocusblog/feed/"
     ],
     "clarechampion.ie": [
       "https://clarechampion.ie/feed/"
@@ -111,7 +79,6 @@
       "https://www.clarelive.ie/rss.jsp"
     ],
     "connachttribune.ie": [
-      "http://connachttribune.ie/feed/",
       "https://connachttribune.ie/feed/",
       "https://connachttribune.ie/tag/farming-rss-schemes/feed/"
     ],
@@ -122,9 +89,9 @@
       "https://www.donegaldaily.com/feed/"
     ],
     "donegaletb.ie": [
-      "https://donegaletb.ie/blog/category/parents-guardians/feed/",
       "https://donegaletb.ie/blog/feed/",
-      "https://www.donegaletb.ie/feed/"
+      "https://www.donegaletb.ie/feed/",
+      "https://donegaletb.ie/blog/category/parents-guardians/feed/"
     ],
     "donegallive.ie": [
       "https://www.donegallive.ie/rss.jsp",
@@ -143,8 +110,7 @@
       "https://www.dublinlive.ie/?service=rss"
     ],
     "dublinnews.com": [
-      "https://feeds.dublinnews.com/rss/7344653b7bc16d1e",
-      "http://feeds.dublinnews.com/rss/7344653b7bc16d1e"
+      "https://feeds.dublinnews.com/rss/7344653b7bc16d1e"
     ],
     "dublinpeople.com": [
       "https://dublinpeople.com/local-dublin-newspapers-the-northside-and-southside-people/feed/"
@@ -170,21 +136,21 @@
       "https://www.fai.ie/rss.xml"
     ],
     "feeds.breakingnews.ie": [
-      "https://feeds.breakingnews.ie/bnsport",
       "https://feeds.breakingnews.ie/bntopstories",
+      "https://feeds.breakingnews.ie/bnworld",
       "https://feeds.breakingnews.ie/bntopstories?format=xml",
-      "https://feeds.breakingnews.ie/bnworld"
+      "https://feeds.breakingnews.ie/bnsport"
     ],
     "feeds.examiner.ie": [
       "https://feeds.examiner.ie/iebusiness",
       "https://feeds.examiner.ie/ieireland",
-      "https://feeds.examiner.ie/iesport",
       "https://feeds.examiner.ie/ietopstories",
-      "https://feeds.examiner.ie/ieworld"
+      "https://feeds.examiner.ie/ieworld",
+      "https://feeds.examiner.ie/iesport"
     ],
     "fleetnews.co.uk": [
-      "https://www.fleetnews.co.uk/RSS.xml?SectionID=3&ArticleType=news",
-      "https://www.fleetnews.co.uk/news/latest-fleet-news/rss.xml"
+      "https://www.fleetnews.co.uk/news/latest-fleet-news/rss.xml",
+      "https://www.fleetnews.co.uk/RSS.xml?SectionID=3&ArticleType=news"
     ],
     "forsa.ie": [
       "https://www.forsa.ie/feed/"
@@ -207,7 +173,6 @@
       "https://www.her.ie/feed"
     ],
     "highlandradio.com": [
-      "http://highlandradio.com/feed/",
       "https://highlandradio.com/feed/",
       "https://www.highlandradio.com/feed/"
     ],
@@ -221,53 +186,25 @@
       "https://www.image.ie/feed"
     ],
     "imt.ie": [
-      "https://www.imt.ie/blogs/feed/",
-      "https://www.imt.ie/blogs/hospital-medicine/feed/",
-      "https://www.imt.ie/feed/",
       "https://www.imt.ie/news/feed/",
+      "https://www.imt.ie/feed/",
+      "https://www.imt.ie/blogs/feed/",
       "https://www.imt.ie/tag/blog/feed/",
-      "https://www.imt.ie/tag/vaccines-blog/feed/"
+      "https://www.imt.ie/tag/vaccines-blog/feed/",
+      "https://www.imt.ie/blogs/hospital-medicine/feed/"
     ],
     "independent.ie": [
-      "https://www.independent.ie//rss/section/01721b2f-3f42-43d2-84a8-d6d432ec069d",
       "https://www.independent.ie/breaking-news/rss/",
-      "https://www.independent.ie/business/irish/rss/",
       "https://www.independent.ie/business/rss/",
+      "https://www.independent.ie/news/rss/",
+      "https://www.independent.ie/business/irish/rss/",
       "https://www.independent.ie/business/world/rss/",
-      "https://www.independent.ie/entertainment/rss/",
-      "https://www.independent.ie/irish-news/education/exams/rss/",
-      "https://www.independent.ie/irish-news/education/going-to-college/rss/",
       "https://www.independent.ie/irish-news/rss/",
       "https://www.independent.ie/life/rss/",
-      "https://www.independent.ie/life/travel/rss/",
-      "https://www.independent.ie/news/rss/",
-      "https://www.independent.ie/opinion/rss/",
-      "https://www.independent.ie/regionals/herald/rss/",
-      "https://www.independent.ie/regionals/louth/dundalk-news/rss/",
-      "https://www.independent.ie/regionals/wexford/new-ross-news/rss/",
-      "https://www.independent.ie/regionals/wexford/rss/",
-      "https://www.independent.ie/regionals/wicklow/rss/",
-      "https://www.independent.ie/rss/",
-      "https://www.independent.ie/rss/section/01721b2f-3f42-43d2-84a8-d6d432ec069d",
-      "https://www.independent.ie/rss/section/08ab5b80-306a-423f-8dd1-e0d34d6e953c",
-      "https://www.independent.ie/rss/section/3ff6ca2b-30a7-458b-8a2a-bcd15d522351",
-      "https://www.independent.ie/rss/section/50b5fc50-eff1-4634-b024-d04cdeea933f",
-      "https://www.independent.ie/rss/section/6575f8a7-6b9a-4b0a-b0bf-12fe36cfaa3d",
-      "https://www.independent.ie/rss/section/7228826a-1f38-48a1-8a44-3da7fdeba85d",
-      "https://www.independent.ie/rss/section/7a2275b4-6483-422e-9c11-4c3dfd5ba3e2",
-      "https://www.independent.ie/rss/section/94f75f21-b391-4ed2-b5fc-dce9ab8feb1a",
-      "https://www.independent.ie/rss/section/ada62966-6b00-4ead-a0ba-2c179a0730b0",
-      "https://www.independent.ie/rss/section/b8e75f41-4b25-4e3e-9d50-94167111f436",
-      "https://www.independent.ie/rss/section/d0f67320-5c3b-451a-aacc-4d7111f4f6fb",
-      "https://www.independent.ie/rss/section/d6816ad6-ecde-4927-96c8-7dfeaa25f9da",
-      "https://www.independent.ie/sport/rss/",
-      "https://www.independent.ie/sport/rugby/the-left-wing/rss/",
-      "https://www.independent.ie/style/rss/"
+      "https://www.independent.ie/life/travel/rss/"
     ],
     "insideireland.ie": [
-      "https://insideireland.ie/feed/",
-      "https://gokerry.ie/feed/",
-      "https://cliffhome.ie/feed/"
+      "https://insideireland.ie/feed/"
     ],
     "irishcentral.com": [
       "https://www.irishcentral.com/feeds/section-articles.atom"
@@ -290,56 +227,19 @@
       "https://www.irishmirror.ie/?service=rss"
     ],
     "irishpost.com": [
-      "https://www.irishpost.com/feed",
-      "https://www.irishpost.com/feed/"
+      "https://www.irishpost.com/feed"
     ],
     "irishsun.com": [
-      "https://feeds.irishsun.com/rss/aba4168066a10b8d",
-      "http://feeds.irishsun.com/rss/aba4168066a10b8d"
+      "https://feeds.irishsun.com/rss/aba4168066a10b8d"
     ],
     "irishtimes.com": [
-      "https://www.irishtimes.com/arc/outboundfeeds/business-today-columnists/?from=0&size=20",
       "https://www.irishtimes.com/arc/outboundfeeds/digest-resolver/homepage-top/?from=0&size=15",
+      "https://www.irishtimes.com/arc/outboundfeeds/business-today-columnists/?from=0&size=20",
       "https://www.irishtimes.com/arc/outboundfeeds/editors-note-summary-text-resolver/business-today-editors-note/",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-business-work/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-business/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-culture/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-life-style/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-politics/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-property-commercial-property/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-property-not-commercial-property/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-sport-rugby/?from=0&size=20",
-      "https://www.irishtimes.com/arc/outboundfeeds/feed-sport/?from=0&size=20",
-      "https://www.irishtimes.com/cmlink/irish-times-politics-rss-1.1315953",
-      "https://www.irishtimes.com/rss/activecampaign-business-digest-opinion-1.3174693",
-      "https://www.irishtimes.com/rss/activecampaign-business-today-digest-more-from-business-1.3180340",
-      "https://www.irishtimes.com/rss/activecampaign-business-today-editors-note-1.3175762",
-      "https://www.irishtimes.com/rss/activecampaign-business-today-todays-columnist-1.3175583",
-      "https://www.irishtimes.com/rss/activecampaign-business-today-top-stories-1.3180275",
       "https://www.irishtimes.com/rss/apple-rss-1.2384003",
-      "https://www.irishtimes.com/rss/commercial-property-rss-1.3020524",
       "https://www.irishtimes.com/rss/construction-rss-1.3020527",
-      "https://www.irishtimes.com/rss/culture-next-few-days-1.4015991",
-      "https://www.irishtimes.com/rss/cultureart-deswign-feed-for-google-doc-1.4028652",
-      "https://www.irishtimes.com/rss/culturebooks-feed-for-google-doc-1.4028649",
-      "https://www.irishtimes.com/rss/cultureheritage-feed-for-google-doc-1.4028654",
-      "https://www.irishtimes.com/rss/culturemedia-feed-for-google-doc-1.4028653",
-      "https://www.irishtimes.com/rss/culturemusic-feed-for-google-doc-1.4028651",
-      "https://www.irishtimes.com/rss/culturestage-feed-for-google-doc-1.4028650",
-      "https://www.irishtimes.com/rss/culturetuarascail-feed-for-google-doc-1.4028648",
-      "https://www.irishtimes.com/rss/editors-picks-feed-1.1904962?localLinksEnabled=false",
-      "https://www.irishtimes.com/rss/irish-times-education-1.1364623",
-      "https://www.irishtimes.com/rss/irish-times-politics-rss-1.1315953",
-      "https://www.irishtimes.com/rss/irish-times-top-10-stories-1.4019566",
       "https://www.irishtimes.com/rss/noa-rss-1.3093339",
       "https://www.irishtimes.com/rss/test-rss-feed-1.4094403",
-      "https://www.irishtimes.com/rss/the-irish-times-business-1.1319195",
-      "https://www.irishtimes.com/rss/the-irish-times-culture-1.1319213",
-      "https://www.irishtimes.com/rss/the-irish-times-life-style-1.1319214",
-      "https://www.irishtimes.com/rss/the-irish-times-news-1.1319192",
-      "https://www.irishtimes.com/rss/the-irish-times-rugby-1.1531827",
-      "https://www.irishtimes.com/rss/the-irish-times-sport-1.1319194",
       "https://www.irishtimes.com/rss/work-rss-1.2458565"
     ],
     "ittn.ie": [
@@ -391,16 +291,14 @@
       "https://maynoothuniversity.ie/rss.xml"
     ],
     "mayonews.ie": [
-      "http://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=rss",
       "https://www.mayonews.ie/rss.jsp",
-      "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=atom",
-      "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=rss"
+      "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=rss",
+      "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=atom"
     ],
     "midwestradio.ie": [
       "https://www.midwestradio.ie/feed/"
     ],
     "munster-express.ie": [
-      "http://www.munster-express.ie/feed/",
       "https://www.munster-express.ie/feed/"
     ],
     "munster.gaa.ie": [
@@ -414,8 +312,8 @@
       "https://www.nova.ie/feed/"
     ],
     "oceanfm.ie": [
-      "https://www.oceanfm.ie/category/donegal-gaa-podcast/feed/",
-      "https://www.oceanfm.ie/feed/"
+      "https://www.oceanfm.ie/feed/",
+      "https://www.oceanfm.ie/category/donegal-gaa-podcast/feed/"
     ],
     "offalyexpress.ie": [
       "https://www.offalyexpress.ie/rss.jsp",
@@ -428,8 +326,8 @@
       "https://www.oireachtas.ie/en/rss/seanad-schedule.xml"
     ],
     "oklahomawatch.org": [
-      "https://oklahomawatch.org/category/okwatch-podcasts/feed/",
       "https://oklahomawatch.org/feed/",
+      "https://oklahomawatch.org/category/okwatch-podcasts/feed/",
       "https://oklahomawatch.org/series/long-story-short-podcast/feed/"
     ],
     "olympics.ie": [
@@ -443,11 +341,11 @@
       "https://www.radiokerry.ie/feed/"
     ],
     "realtor.com": [
-      "https://www.realtor.com/advice/feed/",
-      "https://www.realtor.com/feed/",
-      "https://www.realtor.com/news/celebrity-real-estate/feed/",
       "https://www.realtor.com/news/feed/",
+      "https://www.realtor.com/news/celebrity-real-estate/feed/",
       "https://www.realtor.com/news/real-estate-news/feed/",
+      "https://www.realtor.com/feed/",
+      "https://www.realtor.com/advice/feed/",
       "https://www.realtor.com/research/feed/"
     ],
     "rebelnews.ie": [
@@ -455,8 +353,8 @@
       "https://rebelnews.ie/feed/atom/"
     ],
     "republican-news.org": [
-      "http://republican-news.org/current/news/index.xml",
-      "http://republican-news.org/current/news/atom.xml"
+      "http://republican-news.org/current/news/atom.xml",
+      "http://republican-news.org/current/news/index.xml"
     ],
     "roscommonherald.ie": [
       "https://roscommonherald.ie/feed/"
@@ -468,11 +366,11 @@
       "https://www.rsvplive.ie/?service=rss"
     ],
     "rte.ie": [
-      "https://www.rte.ie/feeds/rss/?index=/kids/",
-      "https://www.rte.ie/feeds/rss/?index=/news/",
-      "https://www.rte.ie/feeds/rss/?index=/news/&limit=20",
-      "https://www.rte.ie/feeds/rss/?index=/news/business/&limit=20",
-      "https://www.rte.ie/feeds/rss/?index=/sport/&limit=20"
+      "https://www.rte.ie/feeds/rss/?index=%2Fkids%2F",
+      "https://www.rte.ie/feeds/rss/?index=%2Fnews%2F",
+      "https://www.rte.ie/feeds/rss/?index=%2Fnews%2F&limit=20",
+      "https://www.rte.ie/feeds/rss/?index=%2Fnews%2Fbusiness%2F&limit=20",
+      "https://www.rte.ie/feeds/rss/?index=%2Fsport%2F&limit=20"
     ],
     "saoirse.info": [
       "https://saoirse.info/feed/"
@@ -487,39 +385,14 @@
       "https://www.shamrockrovers.ie/feed/"
     ],
     "siliconrepublic.com": [
+      "https://www.siliconrepublic.com/topics/e-commerce/feed",
       "https://www.siliconrepublic.com/category/business/feed",
-      "https://www.siliconrepublic.com/category/business/feed/",
+      "https://www.siliconrepublic.com/category/technology/feed/",
+      "https://www.siliconrepublic.com/feed",
       "https://www.siliconrepublic.com/category/careers/feed",
-      "https://www.siliconrepublic.com/category/careers/feed/",
       "https://www.siliconrepublic.com/category/climate/feed/",
       "https://www.siliconrepublic.com/category/comms/feed",
-      "https://www.siliconrepublic.com/category/comms/feed/",
-      "https://www.siliconrepublic.com/category/companies/feed",
-      "https://www.siliconrepublic.com/category/discovery/feed",
-      "https://www.siliconrepublic.com/category/earth-science/feed",
-      "https://www.siliconrepublic.com/category/enterprise/feed",
-      "https://www.siliconrepublic.com/category/enterprise/feed/",
-      "https://www.siliconrepublic.com/category/gear/feed",
-      "https://www.siliconrepublic.com/category/gear/feed/",
-      "https://www.siliconrepublic.com/category/innovation/feed",
-      "https://www.siliconrepublic.com/category/innovation/feed/",
-      "https://www.siliconrepublic.com/category/life/feed",
-      "https://www.siliconrepublic.com/category/life/feed/",
-      "https://www.siliconrepublic.com/category/machines/feed",
-      "https://www.siliconrepublic.com/category/machines/feed/",
-      "https://www.siliconrepublic.com/category/play/feed",
-      "https://www.siliconrepublic.com/category/play/feed/",
-      "https://www.siliconrepublic.com/category/portfolio/feed/",
-      "https://www.siliconrepublic.com/category/science/feed/",
-      "https://www.siliconrepublic.com/category/start-ups/feed",
-      "https://www.siliconrepublic.com/category/start-ups/feed/",
-      "https://www.siliconrepublic.com/category/technology/feed/",
-      "https://www.siliconrepublic.com/category/trending/feed",
-      "https://www.siliconrepublic.com/category/trending/feed/",
-      "https://www.siliconrepublic.com/feed",
-      "https://www.siliconrepublic.com/feed/",
-      "https://www.siliconrepublic.com/topics/e-commerce/feed",
-      "https://www.siliconrepublic.com/topics/e-commerce/feed/"
+      "https://www.siliconrepublic.com/category/companies/feed"
     ],
     "sinnfein.ie": [
       "https://www.sinnfein.ie/feed"
@@ -537,14 +410,9 @@
     "southeastradio.ie": [
       "https://www.southeastradio.ie/feed/"
     ],
-    "southernstar.ie": [
-      "https://southern-star.podomatic.com/rss2.xml",
-      "https://feeds.acast.com/public/shows/639c3b8ebcab760012fb6a72",
-      "https://rss.podomatic.net/rss/southern-star.podomatic.com/rss2.xml"
-    ],
     "sportforbusiness.com": [
-      "https://sportforbusiness.com/category/sport-for-business-podcasts/feed/",
-      "https://sportforbusiness.com/feed/"
+      "https://sportforbusiness.com/feed/",
+      "https://sportforbusiness.com/category/sport-for-business-podcasts/feed/"
     ],
     "stellar.ie": [
       "https://stellar.ie/feed",
@@ -563,9 +431,6 @@
     "the42.ie": [
       "https://www.the42.ie/feed/"
     ],
-    "the42.ie:443": [
-      "https://www.the42.ie:443/feed/"
-    ],
     "thecork.ie": [
       "https://www.thecork.ie/feed/"
     ],
@@ -579,39 +444,33 @@
       "https://www.theirishworld.com/feed/"
     ],
     "thejournal.ie": [
+      "https://www.thejournal.ie/topic/north-korea/feed/",
+      "https://www.thejournal.ie/topic/tgip-podcast/feed/",
       "https://www.thejournal.ie/feed/",
       "https://www.thejournal.ie/good-information-podcast-china-5772498-May2022//feed/",
       "https://www.thejournal.ie/good-information-podcast-gender-equality-5784461-Jun2022//feed/",
-      "https://www.thejournal.ie/good-information-podcast-public-transport-5777327-May2022//feed/",
       "https://www.thejournal.ie/the-good-information-podcast-3-5772806-May2022//feed/",
-      "https://www.thejournal.ie/the-good-information-podcast-ireland-space-race-5777579-Jun2022//feed/",
-      "https://www.thejournal.ie/the-good-information-podcast-irish-language-5786516-Jun2022//feed/",
-      "https://www.thejournal.ie/the-good-information-podcast-new-digital-age-5784470-Jun2022//feed/",
-      "https://www.thejournal.ie/topic/north-korea/feed/",
-      "https://www.thejournal.ie/topic/tgip-podcast/feed/"
-    ],
-    "thejournal.ie:443": [
-      "https://www.thejournal.ie:443/feed/"
+      "https://www.thejournal.ie/good-information-podcast-public-transport-5777327-May2022//feed/",
+      "https://www.thejournal.ie/the-good-information-podcast-ireland-space-race-5777579-Jun2022//feed/"
     ],
     "thesun.ie": [
-      "https://www.thesun.ie/feed/",
-      "https://www.thesun.ie/topic/live-blogs/feed/"
+      "https://www.thesun.ie/topic/live-blogs/feed/",
+      "https://www.thesun.ie/feed/"
     ],
     "tipperarylive.ie": [
       "https://www.tipperarylive.ie/rss.jsp?sezione=826",
       "https://www.tipperarylive.ie/rss.jsp?sezione=832"
     ],
     "traleetoday.ie": [
-      "http://traleetoday.ie/blog/feed/",
-      "http://traleetoday.ie/feed/",
-      "https://traleetoday.ie/feed/"
+      "https://traleetoday.ie/feed/",
+      "http://traleetoday.ie/blog/feed/"
     ],
     "uniquemedia.ie": [
       "https://uniquemedia.ie/feed/"
     ],
     "universitytimes.ie": [
-      "http://www.universitytimes.ie/feed/",
-      "https://universitytimes.ie/feed/"
+      "https://universitytimes.ie/feed/",
+      "http://www.universitytimes.ie/feed/"
     ],
     "voicemedia.ie": [
       "https://www.voicemedia.ie/waterford-today/feed/"
@@ -629,25 +488,20 @@
       "https://www.williamfry.com/feed/"
     ],
     "wnycstudios.org": [
+      "https://www.wnycstudios.org/feeds/shows/politics-amy-walter",
+      "https://www.wnycstudios.org/feeds/shows/otm",
       "https://www.wnycstudios.org/feeds/shows/anxiety",
       "https://www.wnycstudios.org/feeds/shows/aria-code",
-      "https://www.wnycstudios.org/feeds/shows/bl-daily-politics-podcast",
       "https://www.wnycstudios.org/feeds/shows/blindspot",
       "https://www.wnycstudios.org/feeds/shows/deathsexmoney",
-      "https://www.wnycstudios.org/feeds/shows/dolly-partons-america",
       "https://www.wnycstudios.org/feeds/shows/experiment",
-      "https://www.wnycstudios.org/feeds/shows/helga",
-      "https://www.wnycstudios.org/feeds/shows/open-ears-project",
-      "https://www.wnycstudios.org/feeds/shows/otm",
-      "https://www.wnycstudios.org/feeds/shows/politics-amy-walter",
-      "https://www.wnycstudios.org/feeds/shows/radiolab",
-      "https://www.wnycstudios.org/feeds/shows/science-diction"
+      "https://www.wnycstudios.org/feeds/shows/helga"
     ],
     "www.agriland.ie": [
-      "https://www.agriland.ie/farming-news/tag/agrifocus-podcasts/feed/",
-      "https://www.agriland.ie/farming-news/tag/the-farming-week-podcasts/feed/",
+      "https://www.agriland.ie/feed/",
       "https://www.agriland.ie/farming-podcasts/feed/",
-      "https://www.agriland.ie/feed/"
+      "https://www.agriland.ie/farming-news/tag/agrifocus-podcasts/feed/",
+      "https://www.agriland.ie/farming-news/tag/the-farming-week-podcasts/feed/"
     ],
     "www.arthurcox.com": [
       "https://www.arthurcox.com/feed/"
@@ -661,54 +515,31 @@
       "https://www.bisnow.com/rss"
     ],
     "www.breakingnews.ie": [
-      "https://feeds.breakingnews.ie/bnsport",
+      "https://www.breakingnews.ie/feed/all.rss",
       "https://feeds.breakingnews.ie/bntopstories",
-      "https://feeds.breakingnews.ie/bntopstories?format=xml",
       "https://feeds.breakingnews.ie/bnworld",
-      "https://www.breakingnews.ie/feed/all.rss"
+      "https://feeds.breakingnews.ie/bntopstories?format=xml",
+      "https://feeds.breakingnews.ie/bnsport"
     ],
     "www.carlow-nationalist.ie": [
       "https://carlow-nationalist.ie/feed/"
     ],
     "www.clare.fm": [
-      "https://www.clare.fm/blog/morningfocusblog/feed/",
-      "https://www.clare.fm/feed/"
+      "https://www.clare.fm/feed/",
+      "https://www.clare.fm/blog/morningfocusblog/feed/"
     ],
     "www.clarelive.ie": [
       "https://www.clarelive.ie/rss.jsp"
     ],
     "www.classichits.ie": [
+      "https://blog.classichits.ie/feed/",
+      "https://blog.classichits.ie/tag/jnlr/feed/",
+      "https://blog.classichits.ie/tag/raap/feed/",
       "https://blog.classichits.ie/category/charity/feed/",
       "https://blog.classichits.ie/category/cork/feed/",
       "https://blog.classichits.ie/category/dab/feed/",
       "https://blog.classichits.ie/category/galway/feed/",
-      "https://blog.classichits.ie/category/jnlr/feed/",
-      "https://blog.classichits.ie/category/limerick/feed/",
-      "https://blog.classichits.ie/category/recruitment/feed/",
-      "https://blog.classichits.ie/category/sales/feed/",
-      "https://blog.classichits.ie/category/sponsorship/feed/",
-      "https://blog.classichits.ie/feed/",
-      "https://blog.classichits.ie/tag/aidan-walsh/feed/",
-      "https://blog.classichits.ie/tag/bike-world/feed/",
-      "https://blog.classichits.ie/tag/coldtober/feed/",
-      "https://blog.classichits.ie/tag/galway-advertiser/feed/",
-      "https://blog.classichits.ie/tag/garrett-gunnigle/feed/",
-      "https://blog.classichits.ie/tag/helplink/feed/",
-      "https://blog.classichits.ie/tag/jnlr/feed/",
-      "https://blog.classichits.ie/tag/jobs-expo-galway/feed/",
-      "https://blog.classichits.ie/tag/killian-mcdonald/feed/",
-      "https://blog.classichits.ie/tag/kim-wilde/feed/",
-      "https://blog.classichits.ie/tag/lisa-gernon/feed/",
-      "https://blog.classichits.ie/tag/lucy-kennedy/feed/",
-      "https://blog.classichits.ie/tag/marie-keating-foundation/feed/",
-      "https://blog.classichits.ie/tag/mcd-promotions/feed/",
-      "https://blog.classichits.ie/tag/noyex-newmans/feed/",
-      "https://blog.classichits.ie/tag/raap/feed/",
-      "https://blog.classichits.ie/tag/sean-kelly/feed/",
-      "https://blog.classichits.ie/tag/three-counties-cycle/feed/",
-      "https://blog.classichits.ie/tag/trina-mara/feed/",
-      "https://feed.podbean.com/the-niall-boylan-podcast/feed.xml",
-      "https://rss.podplaystudio.com/2872.xml"
+      "https://blog.classichits.ie/category/jnlr/feed/"
     ],
     "www.corkbeo.ie": [
       "https://www.corkbeo.ie/?service=rss"
@@ -717,18 +548,14 @@
       "https://www.donegaldaily.com/feed/"
     ],
     "www.donegaletb.ie": [
+      "https://donegaletb.ie/blog/feed/",
+      "https://www.donegaletb.ie/feed/",
       "https://donegaletb.ie/blog/author/sandrabuchanan/feed/",
       "https://donegaletb.ie/blog/category/blog/feed/",
-      "https://donegaletb.ie/blog/category/employer-experience/feed/",
       "https://donegaletb.ie/blog/category/funders/feed/",
-      "https://donegaletb.ie/blog/category/organisation-initiatives/feed/",
       "https://donegaletb.ie/blog/category/parents-guardians/feed/",
       "https://donegaletb.ie/blog/category/partners/feed/",
-      "https://donegaletb.ie/blog/category/staff-experience/feed/",
-      "https://donegaletb.ie/blog/category/student-initiatives/feed/",
-      "https://donegaletb.ie/blog/category/teaching-and-learning/feed/",
-      "https://donegaletb.ie/blog/feed/",
-      "https://www.donegaletb.ie/feed/"
+      "https://donegaletb.ie/blog/category/staff-experience/feed/"
     ],
     "www.donegallive.ie": [
       "https://www.donegallive.ie/rss.jsp",
@@ -752,8 +579,8 @@
       "https://www.fai.ie/rss.xml"
     ],
     "www.fleetnews.co.uk": [
-      "https://www.fleetnews.co.uk/RSS.xml?SectionID=3&ArticleType=news",
-      "https://www.fleetnews.co.uk/news/latest-fleet-news/rss.xml"
+      "https://www.fleetnews.co.uk/news/latest-fleet-news/rss.xml",
+      "https://www.fleetnews.co.uk/RSS.xml?SectionID=3&ArticleType=news"
     ],
     "www.forsa.ie": [
       "https://www.forsa.ie/feed/"
@@ -778,55 +605,24 @@
       "https://www.image.ie/feed"
     ],
     "www.imt.ie": [
-      "https://www.imt.ie/blogs/feed/",
-      "https://www.imt.ie/blogs/hospital-medicine/feed/",
-      "https://www.imt.ie/feed/",
       "https://www.imt.ie/news/feed/",
+      "https://www.imt.ie/feed/",
+      "https://www.imt.ie/blogs/feed/",
       "https://www.imt.ie/tag/blog/feed/",
-      "https://www.imt.ie/tag/vaccines-blog/feed/"
+      "https://www.imt.ie/tag/vaccines-blog/feed/",
+      "https://www.imt.ie/blogs/hospital-medicine/feed/"
     ],
     "www.independent.ie": [
-      "https://www.independent.ie//rss/section/01721b2f-3f42-43d2-84a8-d6d432ec069d",
       "https://www.independent.ie/breaking-news/rss/",
-      "https://www.independent.ie/business/irish/rss/",
       "https://www.independent.ie/business/rss/",
+      "https://www.independent.ie/news/rss/",
+      "https://www.independent.ie/business/irish/rss/",
       "https://www.independent.ie/business/world/rss/",
-      "https://www.independent.ie/entertainment/rss/",
-      "https://www.independent.ie/irish-news/education/exams/rss/",
-      "https://www.independent.ie/irish-news/education/going-to-college/rss/",
       "https://www.independent.ie/irish-news/rss/",
       "https://www.independent.ie/life/rss/",
-      "https://www.independent.ie/life/travel/rss/",
-      "https://www.independent.ie/news/rss/",
-      "https://www.independent.ie/opinion/rss/",
-      "https://www.independent.ie/regionals/herald/rss/",
-      "https://www.independent.ie/regionals/louth/dundalk-news/rss/",
-      "https://www.independent.ie/regionals/wexford/new-ross-news/rss/",
-      "https://www.independent.ie/regionals/wexford/rss/",
-      "https://www.independent.ie/regionals/wicklow/rss/",
-      "https://www.independent.ie/rss/",
-      "https://www.independent.ie/rss/section/01721b2f-3f42-43d2-84a8-d6d432ec069d",
-      "https://www.independent.ie/rss/section/08ab5b80-306a-423f-8dd1-e0d34d6e953c",
-      "https://www.independent.ie/rss/section/3ff6ca2b-30a7-458b-8a2a-bcd15d522351",
-      "https://www.independent.ie/rss/section/50b5fc50-eff1-4634-b024-d04cdeea933f",
-      "https://www.independent.ie/rss/section/6575f8a7-6b9a-4b0a-b0bf-12fe36cfaa3d",
-      "https://www.independent.ie/rss/section/7228826a-1f38-48a1-8a44-3da7fdeba85d",
-      "https://www.independent.ie/rss/section/7a2275b4-6483-422e-9c11-4c3dfd5ba3e2",
-      "https://www.independent.ie/rss/section/94f75f21-b391-4ed2-b5fc-dce9ab8feb1a",
-      "https://www.independent.ie/rss/section/ada62966-6b00-4ead-a0ba-2c179a0730b0",
-      "https://www.independent.ie/rss/section/b8e75f41-4b25-4e3e-9d50-94167111f436",
-      "https://www.independent.ie/rss/section/d0f67320-5c3b-451a-aacc-4d7111f4f6fb",
-      "https://www.independent.ie/rss/section/d6816ad6-ecde-4927-96c8-7dfeaa25f9da",
-      "https://www.independent.ie/sport/rss/",
-      "https://www.independent.ie/sport/rugby/the-left-wing/rss/",
-      "https://www.independent.ie/style/rss/"
+      "https://www.independent.ie/life/travel/rss/"
     ],
     "www.irishexaminer.com": [
-      "https://feeds.examiner.ie/iebusiness",
-      "https://feeds.examiner.ie/ieireland",
-      "https://feeds.examiner.ie/iesport",
-      "https://feeds.examiner.ie/ietopstories",
-      "https://feeds.examiner.ie/ieworld",
       "https://www.irishexaminer.com/feed/17-business.xml",
       "https://www.irishexaminer.com/feed/35-top_news.xml"
     ],
@@ -843,8 +639,8 @@
     ],
     "www.laoistoday.ie": [
       "https://www.laoistoday.ie/feed/",
-      "https://www.laoistoday.ie/tag/laois-football-podcast/feed/",
       "https://www.laoistoday.ie/tag/live-blog/feed/",
+      "https://www.laoistoday.ie/tag/laois-football-podcast/feed/",
       "https://www.laoistoday.ie/tag/lovelaois-podcast/feed/"
     ],
     "www.leinsterexpress.ie": [
@@ -865,62 +661,23 @@
       "https://www.longfordleader.ie/rss.jsp?sezione=135"
     ],
     "www.manilatimes.net": [
-      "https://www.manilatimes.net/business/agribusiness/feed/",
-      "https://www.manilatimes.net/business/boardroom-watch/feed/",
-      "https://www.manilatimes.net/business/corporate-news/feed/",
-      "https://www.manilatimes.net/business/feed/",
-      "https://www.manilatimes.net/business/foreign-business/feed/",
-      "https://www.manilatimes.net/business/green-industries/feed/",
-      "https://www.manilatimes.net/business/maritime/feed/",
-      "https://www.manilatimes.net/business/real-estate-and-property/feed/",
-      "https://www.manilatimes.net/business/stock-watch/feed/",
-      "https://www.manilatimes.net/business/sunday-business-&-it/feed/",
       "https://www.manilatimes.net/business/top-business/feed/",
-      "https://www.manilatimes.net/campus-press/feed/",
-      "https://www.manilatimes.net/category/business/feed/",
-      "https://www.manilatimes.net/entertainment-lifestyle/feed/",
-      "https://www.manilatimes.net/entertainment-lifestyle/life-times/feed/",
-      "https://www.manilatimes.net/entertainment-lifestyle/show-times/feed/",
-      "https://www.manilatimes.net/expats-diplomats/feed/",
-      "https://www.manilatimes.net/fast-times/feed/",
-      "https://www.manilatimes.net/feed/",
       "https://www.manilatimes.net/latest-stories/feed/",
-      "https://www.manilatimes.net/legal-advice/feed/",
+      "https://www.manilatimes.net/business/feed/",
       "https://www.manilatimes.net/news/feed/",
-      "https://www.manilatimes.net/news/national/feed/",
       "https://www.manilatimes.net/news/world/feed/",
-      "https://www.manilatimes.net/opinion/columns/feed/",
-      "https://www.manilatimes.net/opinion/editorial-cartoon/feed/",
-      "https://www.manilatimes.net/opinion/editorial/feed/",
-      "https://www.manilatimes.net/opinion/feed/",
-      "https://www.manilatimes.net/opinion/letters-to-the-editor/feed/",
-      "https://www.manilatimes.net/photos/feed/",
-      "https://www.manilatimes.net/public-square/feed/",
-      "https://www.manilatimes.net/regions/feed/",
-      "https://www.manilatimes.net/sports/feed/",
-      "https://www.manilatimes.net/supplements/feed/",
-      "https://www.manilatimes.net/the-lookbook/feed/",
-      "https://www.manilatimes.net/the-sunday-times/arts-awake/feed/",
-      "https://www.manilatimes.net/the-sunday-times/cover-story/feed/",
-      "https://www.manilatimes.net/the-sunday-times/feed/",
-      "https://www.manilatimes.net/the-sunday-times/filipino-champions/feed/",
-      "https://www.manilatimes.net/the-sunday-times/literary-life/feed/",
-      "https://www.manilatimes.net/tmt-newswire/feed/",
-      "https://www.manilatimes.net/videos/feed/",
-      "https://www.manilatimes.net/world/feed/"
+      "https://www.manilatimes.net/world/feed/",
+      "https://www.manilatimes.net/business/agribusiness/feed/",
+      "https://www.manilatimes.net/business/boardroom-watch/feed/"
     ],
     "www.maynoothuniversity.ie": [
       "https://maynoothuniversity.ie/rss.xml",
       "https://www.maynoothuniversity.ie/rss.xml"
     ],
     "www.mayonews.ie": [
-      "http://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=rss",
       "https://www.mayonews.ie/rss.jsp",
-      "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=atom",
-      "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=rss"
-    ],
-    "www.medicalindependent.ie": [
-      "https://feeds.transistor.fm/world-medical-football-championship-podcast"
+      "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=rss",
+      "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=atom"
     ],
     "www.midwestradio.ie": [
       "https://www.midwestradio.ie/feed/"
@@ -930,31 +687,18 @@
       "https://www.munsterrugby.ie/rss"
     ],
     "www.nova.ie": [
-      "https://blog.nova.ie/author/newadmin/feed/",
-      "https://blog.nova.ie/category/appointments/feed/",
       "https://blog.nova.ie/category/general/feed/",
+      "https://blog.nova.ie/feed/",
+      "https://www.nova.ie/feed/",
+      "https://blog.nova.ie/author/newadmin/feed/",
       "https://blog.nova.ie/category/nova-ie/feed/",
       "https://blog.nova.ie/category/outdoor/feed/",
-      "https://blog.nova.ie/category/programmes/feed/",
-      "https://blog.nova.ie/category/recruitment/feed/",
       "https://blog.nova.ie/category/tgi/feed/",
-      "https://blog.nova.ie/feed/",
-      "https://blog.nova.ie/tag/bray/feed/",
-      "https://blog.nova.ie/tag/brent-pope/feed/",
-      "https://blog.nova.ie/tag/imro-radio-awards/feed/",
-      "https://blog.nova.ie/tag/imro/feed/",
-      "https://blog.nova.ie/tag/kits-for-christmas/feed/",
-      "https://blog.nova.ie/tag/morning-glory-with-pj-jim/feed/",
-      "https://blog.nova.ie/tag/morning-glory/feed/",
-      "https://blog.nova.ie/tag/north-wicklow/feed/",
-      "https://blog.nova.ie/tag/secret-santa/feed/",
-      "https://blog.nova.ie/tag/the-rolling-stones/feed/",
-      "https://blog.nova.ie/tag/transport-infrastructure-ireland/feed/",
-      "https://www.nova.ie/feed/"
+      "https://blog.nova.ie/tag/bray/feed/"
     ],
     "www.oceanfm.ie": [
-      "https://www.oceanfm.ie/category/donegal-gaa-podcast/feed/",
-      "https://www.oceanfm.ie/feed/"
+      "https://www.oceanfm.ie/feed/",
+      "https://www.oceanfm.ie/category/donegal-gaa-podcast/feed/"
     ],
     "www.offalyexpress.ie": [
       "https://www.offalyexpress.ie/rss.jsp",
@@ -970,11 +714,11 @@
       "https://www.radiokerry.ie/feed/"
     ],
     "www.realtor.com": [
-      "https://www.realtor.com/advice/feed/",
-      "https://www.realtor.com/feed/",
-      "https://www.realtor.com/news/celebrity-real-estate/feed/",
       "https://www.realtor.com/news/feed/",
+      "https://www.realtor.com/news/celebrity-real-estate/feed/",
       "https://www.realtor.com/news/real-estate-news/feed/",
+      "https://www.realtor.com/feed/",
+      "https://www.realtor.com/advice/feed/",
       "https://www.realtor.com/research/feed/"
     ],
     "www.roscommonherald.ie": [
@@ -984,12 +728,11 @@
       "https://www.rsvplive.ie/?service=rss"
     ],
     "www.rte.ie": [
-      "https://feeds.acast.com/public/shows/thenobodyzone",
-      "https://www.rte.ie/feeds/rss/?index=/kids/",
-      "https://www.rte.ie/feeds/rss/?index=/news/",
-      "https://www.rte.ie/feeds/rss/?index=/news/&limit=20",
-      "https://www.rte.ie/feeds/rss/?index=/news/business/&limit=20",
-      "https://www.rte.ie/feeds/rss/?index=/sport/&limit=20"
+      "https://www.rte.ie/feeds/rss/?index=%2Fkids%2F",
+      "https://www.rte.ie/feeds/rss/?index=%2Fnews%2F",
+      "https://www.rte.ie/feeds/rss/?index=%2Fnews%2F&limit=20",
+      "https://www.rte.ie/feeds/rss/?index=%2Fnews%2Fbusiness%2F&limit=20",
+      "https://www.rte.ie/feeds/rss/?index=%2Fsport%2F&limit=20"
     ],
     "www.sciencebusiness.net": [
       "https://sciencebusiness.net/node/53916/feed",
@@ -999,15 +742,9 @@
       "https://sciencebusiness.net/node/55529/feed",
       "https://sciencebusiness.net/node/58357/feed",
       "https://sciencebusiness.net/node/59394/feed",
-      "https://sciencebusiness.net/node/60000/feed",
-      "https://sciencebusiness.net/node/60401/feed",
-      "https://sciencebusiness.net/sciencebusiness.rss",
-      "https://sciencebusiness.net/sciencebusiness.rss?TypeId=2",
-      "https://sciencebusiness.net/taxonomy/term/15541/feed"
+      "https://sciencebusiness.net/node/60000/feed"
     ],
     "www.sciencefriday.com": [
-      "http://feeds.wnyc.org/science-friday",
-      "https://feeds.simplecast.com/h18ZIZD_",
       "https://www.sciencefriday.com/feed/"
     ],
     "www.setantacollege.com": [
@@ -1017,43 +754,18 @@
       "https://www.shamrockrovers.ie/feed/"
     ],
     "www.siliconrepublic.com": [
+      "https://www.siliconrepublic.com/topics/e-commerce/feed",
       "https://www.siliconrepublic.com/category/business/feed",
-      "https://www.siliconrepublic.com/category/business/feed/",
+      "https://www.siliconrepublic.com/category/technology/feed/",
+      "https://www.siliconrepublic.com/feed",
       "https://www.siliconrepublic.com/category/careers/feed",
-      "https://www.siliconrepublic.com/category/careers/feed/",
       "https://www.siliconrepublic.com/category/climate/feed/",
       "https://www.siliconrepublic.com/category/comms/feed",
-      "https://www.siliconrepublic.com/category/comms/feed/",
-      "https://www.siliconrepublic.com/category/companies/feed",
-      "https://www.siliconrepublic.com/category/discovery/feed",
-      "https://www.siliconrepublic.com/category/earth-science/feed",
-      "https://www.siliconrepublic.com/category/enterprise/feed",
-      "https://www.siliconrepublic.com/category/enterprise/feed/",
-      "https://www.siliconrepublic.com/category/gear/feed",
-      "https://www.siliconrepublic.com/category/gear/feed/",
-      "https://www.siliconrepublic.com/category/innovation/feed",
-      "https://www.siliconrepublic.com/category/innovation/feed/",
-      "https://www.siliconrepublic.com/category/life/feed",
-      "https://www.siliconrepublic.com/category/life/feed/",
-      "https://www.siliconrepublic.com/category/machines/feed",
-      "https://www.siliconrepublic.com/category/machines/feed/",
-      "https://www.siliconrepublic.com/category/play/feed",
-      "https://www.siliconrepublic.com/category/play/feed/",
-      "https://www.siliconrepublic.com/category/portfolio/feed/",
-      "https://www.siliconrepublic.com/category/science/feed/",
-      "https://www.siliconrepublic.com/category/start-ups/feed",
-      "https://www.siliconrepublic.com/category/start-ups/feed/",
-      "https://www.siliconrepublic.com/category/technology/feed/",
-      "https://www.siliconrepublic.com/category/trending/feed",
-      "https://www.siliconrepublic.com/category/trending/feed/",
-      "https://www.siliconrepublic.com/feed",
-      "https://www.siliconrepublic.com/feed/",
-      "https://www.siliconrepublic.com/topics/e-commerce/feed",
-      "https://www.siliconrepublic.com/topics/e-commerce/feed/"
+      "https://www.siliconrepublic.com/category/companies/feed"
     ],
     "www.sinnfein.ie": [
-      "https://vote.sinnfein.ie/feed/",
-      "https://www.sinnfein.ie/feed"
+      "https://www.sinnfein.ie/feed",
+      "https://vote.sinnfein.ie/feed/"
     ],
     "www.siptu.ie": [
       "https://www.siptu.ie/feed/",
@@ -1065,45 +777,32 @@
     "www.southeastradio.ie": [
       "https://www.southeastradio.ie/feed/"
     ],
-    "www.southernstar.ie": [
-      "https://feeds.acast.com/public/shows/639c3b8ebcab760012fb6a72",
-      "https://rss.podomatic.net/rss/southern-star.podomatic.com/rss2.xml",
-      "https://southern-star.podomatic.com/rss2.xml"
-    ],
     "www.sundayworld.com": [
-      "https://www.crimeworld.com/rss",
       "https://www.sundayworld.com/rss/",
       "https://www.sundayworld.com/rss/section/194FC868-FA12-4A13-9C5C-AE8900A2EFE9",
       "https://www.sundayworld.com/rss/section/40FD1410-BF8C-4F12-B4D7-C1C27CF65B8A",
       "https://www.sundayworld.com/rss/section/AB8414F1-6128-4ECA-9ACE-6B85AE1288A8",
       "https://www.sundayworld.com/rss/section/D883955A-E697-44D2-AB0C-AFAE897C4A22"
     ],
-    "www.teagasc.ie": [
-      "https://feeds.transistor.fm/the-pig-edge"
-    ],
     "www.the42.ie": [
-      "https://www.the42.ie/feed/",
-      "https://www.the42.ie:443/feed/"
+      "https://www.the42.ie/feed/"
     ],
     "www.thecork.ie": [
       "https://www.thecork.ie/feed/"
     ],
     "www.thejournal.ie": [
+      "https://www.thejournal.ie/topic/north-korea/feed/",
+      "https://www.thejournal.ie/topic/tgip-podcast/feed/",
       "https://www.thejournal.ie/feed/",
       "https://www.thejournal.ie/good-information-podcast-china-5772498-May2022//feed/",
       "https://www.thejournal.ie/good-information-podcast-gender-equality-5784461-Jun2022//feed/",
-      "https://www.thejournal.ie/good-information-podcast-public-transport-5777327-May2022//feed/",
       "https://www.thejournal.ie/the-good-information-podcast-3-5772806-May2022//feed/",
-      "https://www.thejournal.ie/the-good-information-podcast-ireland-space-race-5777579-Jun2022//feed/",
-      "https://www.thejournal.ie/the-good-information-podcast-irish-language-5786516-Jun2022//feed/",
-      "https://www.thejournal.ie/the-good-information-podcast-new-digital-age-5784470-Jun2022//feed/",
-      "https://www.thejournal.ie/topic/north-korea/feed/",
-      "https://www.thejournal.ie/topic/tgip-podcast/feed/",
-      "https://www.thejournal.ie:443/feed/"
+      "https://www.thejournal.ie/good-information-podcast-public-transport-5777327-May2022//feed/",
+      "https://www.thejournal.ie/the-good-information-podcast-ireland-space-race-5777579-Jun2022//feed/"
     ],
     "www.thesun.ie": [
-      "https://www.thesun.ie/feed/",
-      "https://www.thesun.ie/topic/live-blogs/feed/"
+      "https://www.thesun.ie/topic/live-blogs/feed/",
+      "https://www.thesun.ie/feed/"
     ],
     "www.tipperarylive.ie": [
       "https://www.tipperarylive.ie/rss.jsp?sezione=826",
@@ -1119,44 +818,14 @@
       "https://www.williamfry.com/feed/"
     ],
     "www.wnycstudios.org": [
-      "http://feeds.wnyc.org/bl-daily-politics-podcast",
-      "http://feeds.wnyc.org/newyorkerradiohour",
-      "http://feeds.wnyc.org/notetoself-podcast",
-      "http://feeds.wnyc.org/science-friday",
-      "https://feeds.megaphone.fm/HSW7089903000",
-      "https://feeds.simplecast.com/0gOGlZsI",
-      "https://feeds.simplecast.com/10jzt1tO",
-      "https://feeds.simplecast.com/27ggnLIf",
-      "https://feeds.simplecast.com/2S4HQ_uo",
-      "https://feeds.simplecast.com/6VBaBewk",
-      "https://feeds.simplecast.com/RtfPOutb",
-      "https://feeds.simplecast.com/SMV_Gckn",
-      "https://feeds.simplecast.com/Y8lFbOT4",
-      "https://feeds.simplecast.com/aq7oXNl2",
-      "https://feeds.simplecast.com/cm6JkB2i",
-      "https://feeds.simplecast.com/doe7Hi9m",
-      "https://feeds.simplecast.com/h18ZIZD_",
-      "https://feeds.simplecast.com/jMge1H9A",
-      "https://feeds.simplecast.com/kZ0W9vjc",
-      "https://feeds.simplecast.com/mmWqpq3r",
-      "https://feeds.simplecast.com/msH5aH4R",
-      "https://feeds.simplecast.com/p7S4nr_h",
-      "https://feeds.simplecast.com/qdqHx8lv",
-      "https://feeds.simplecast.com/xWZglpA_",
-      "https://feeds.simplecast.com/zXrWS5lU",
+      "https://www.wnycstudios.org/feeds/shows/politics-amy-walter",
+      "https://www.wnycstudios.org/feeds/shows/otm",
       "https://www.wnycstudios.org/feeds/shows/anxiety",
       "https://www.wnycstudios.org/feeds/shows/aria-code",
-      "https://www.wnycstudios.org/feeds/shows/bl-daily-politics-podcast",
       "https://www.wnycstudios.org/feeds/shows/blindspot",
       "https://www.wnycstudios.org/feeds/shows/deathsexmoney",
-      "https://www.wnycstudios.org/feeds/shows/dolly-partons-america",
       "https://www.wnycstudios.org/feeds/shows/experiment",
-      "https://www.wnycstudios.org/feeds/shows/helga",
-      "https://www.wnycstudios.org/feeds/shows/open-ears-project",
-      "https://www.wnycstudios.org/feeds/shows/otm",
-      "https://www.wnycstudios.org/feeds/shows/politics-amy-walter",
-      "https://www.wnycstudios.org/feeds/shows/radiolab",
-      "https://www.wnycstudios.org/feeds/shows/science-diction"
+      "https://www.wnycstudios.org/feeds/shows/helga"
     ],
     "www2.deloitte.com": [
       "http://feeds.feedburner.com/PodatkiNaPrawo"

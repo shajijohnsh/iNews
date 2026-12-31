@@ -1,15 +1,13 @@
 {
   "country_code": "IN",
   "language_code": "EN",
-  "total_domains": 20,
-  "total_feeds": 41,
+  "state_code": "KA",
+  "total_domains": 18,
+  "total_feeds": 29,
   "feeds": {
-    "deccanherald.com": [
-      "https://prod-qt-images.s3.amazonaws.com/production/deccanherald/feed.xml"
-    ],
     "eesanje.com": [
-      "https://eesanje.com/feed/",
-      "https://eesanje.com/home/feed/"
+      "https://eesanje.com/home/feed/",
+      "https://eesanje.com/feed/"
     ],
     "epaper.dakshinbharat.com": [
       "https://epaper.dakshinbharat.com/rss"
@@ -22,30 +20,17 @@
     ],
     "kannada.oneindia.com": [
       "https://kannada.oneindia.com/rss/kannada-news-fb.xml",
-      "https://kannada.oneindia.com/rss/kannada-astrology-fb.xml",
       "https://kannada.oneindia.com/rss/kannada-fb.xml",
       "https://kannada.oneindia.com/rss/kannada-cartoons-fb.xml",
       "https://kannada.oneindia.com/rss/kannada-column-fb.xml",
       "https://kannada.oneindia.com/rss/kannada-debates-fb.xml",
       "https://kannada.oneindia.com/rss/kannada-jobs-fb.xml",
       "https://kannada.oneindia.com/rss/kannada-jokes-fb.xml",
-      "https://kannada.oneindia.com/rss/kannada-literature-fb.xml",
-      "https://kannada.oneindia.com/rss/kannada-motivational-stories-fb.xml",
-      "https://kannada.oneindia.com/rss/kannada-nri-fb.xml",
-      "https://kannada.oneindia.com/rss/kannada-partner-content-fb.xml",
-      "https://kannada.oneindia.com/rss/kannada-travel-fb.xml",
-      "https://kannada.oneindia.com/rss/tag-assam-assembly-elections-2021.xml",
-      "https://kannada.oneindia.com/rss/tag-kerala-assembly-elections-2021.xml",
-      "https://kannada.oneindia.com/rss/tag-puducherry-assembly-elections-2021.xml",
-      "https://kannada.oneindia.com/rss/tag-tamil-nadu-assembly-elections-2021.xml",
-      "https://kannada.oneindia.com/rss/tag-west-bengal-assembly-elections-2021.xml"
+      "https://kannada.oneindia.com/rss/kannada-literature-fb.xml"
     ],
     "kannadadunia.com": [
-      "https://kannadadunia.com/feed/",
-      "https://kannadadunia.com/home-2/feed/"
-    ],
-    "kannadaprabha.com": [
-      "https://prod-qt-images.s3.amazonaws.com/production/kannadaprabha/feed.xml"
+      "https://kannadadunia.com/home-2/feed/",
+      "https://kannadadunia.com/feed/"
     ],
     "karnatakamalla.com": [
       "https://www.karnatakamalla.com/rss"
@@ -82,8 +67,8 @@
       "https://vishwavani.news/feed/"
     ],
     "yakshagana.com": [
-      "https://yakshagana.com/feed/",
-      "https://yakshagana.com/home/feed/"
+      "https://yakshagana.com/home/feed/",
+      "https://yakshagana.com/feed/"
     ]
   }
 }

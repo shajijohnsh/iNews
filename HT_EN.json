@@ -2,7 +2,7 @@
   "country_code": "HT",
   "language_code": "EN",
   "total_domains": 17,
-  "total_feeds": 34,
+  "total_feeds": 30,
   "feeds": {
     "alterpresse.org": [
       "https://www.alterpresse.org/spip.php?page=backend"
@@ -15,7 +15,6 @@
       "https://haiti-observateur.ca/?feed=rss2"
     ],
     "haiti24.net": [
-      "http://haiti24.net/feed/",
       "https://haiti24.net/feed/"
     ],
     "haitiantimes.com": [
@@ -57,20 +56,17 @@
       "https://www.radiotelecaraibes.com/feed/"
     ],
     "rezonodwes.com": [
+      "https://rezonodwes.com/feed/",
       "https://rezonodwes.com/?feed=comments-rss2",
-      "https://rezonodwes.com/?feed=rss2",
-      "https://rezonodwes.com/feed/"
+      "https://rezonodwes.com/?feed=rss2"
     ],
     "scoopfmhaiti.com": [
       "https://www.scoopfmhaiti.com/feed/"
     ],
     "signalfmhaiti.com": [
       "https://www.signalfmhaiti.com/feed/atom",
-      "https://www.signalfmhaiti.com/feed/atom/",
       "https://www.signalfmhaiti.com/feed",
-      "https://signalfmhaiti.com/feed/",
-      "https://www.signalfmhaiti.com/feed/",
-      "http://signalfmhaiti.com/feed/"
+      "https://signalfmhaiti.com/feed/"
     ]
   }
 }

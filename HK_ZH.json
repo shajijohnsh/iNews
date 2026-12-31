@@ -1,8 +1,8 @@
 {
   "country_code": "HK",
   "language_code": "ZH",
-  "total_domains": 136,
-  "total_feeds": 430,
+  "total_domains": 130,
+  "total_feeds": 283,
   "feeds": {
     "abmedia.io": [
       "https://abmedia.io/feed"
@@ -14,19 +14,13 @@
       "https://www.adaymag.com/feed"
     ],
     "asiasociety.org": [
+      "https://asiasociety.org/rss.xml",
       "http://feeds.asiasociety.org/anotherpakistan",
-      "http://feeds.asiasociety.org/asiasociety/eqec",
       "http://feeds.asiasociety.org/blog/asia",
       "http://feeds.feedburner.com/AsiaAbridged",
       "http://feeds.feedburner.com/AsiaInsideOut",
       "http://feeds.feedburner.com/anotherpakistan",
-      "https://asiasociety.org/rss.xml",
-      "https://feeds.buzzsprout.com/1724180.rss",
-      "https://feeds.buzzsprout.com/1920223.rss",
-      "https://feeds.buzzsprout.com/1922295.rss",
-      "https://rss.buzzsprout.com/1724180.rss",
-      "https://rss.buzzsprout.com/1920223.rss",
-      "https://rss.buzzsprout.com/1922295.rss"
+      "http://feeds.asiasociety.org/asiasociety/eqec"
     ],
     "assets.funliday.com": [
       "https://assets.funliday.com/rss/rss.xml"
@@ -35,8 +29,8 @@
       "https://autos.udn.com/rss/news/1018/7824/7825?ch=autos"
     ],
     "blockcast.it": [
-      "https://blockcast.it/author/madman/feed/",
-      "https://blockcast.it/feed/"
+      "https://blockcast.it/feed/",
+      "https://blockcast.it/author/madman/feed/"
     ],
     "blocktempo.com": [
       "https://www.blocktempo.com/feed/"
@@ -45,8 +39,8 @@
       "https://blog.top1health.com/Rss"
     ],
     "blog.udn.com": [
-      "http://blog.udn.com/blogs/rss.jsp?id=unitas",
-      "https://blog.udn.com/blog/rank/rss.jsp?id=newpush"
+      "https://blog.udn.com/blog/rank/rss.jsp?id=newpush",
+      "http://blog.udn.com/blogs/rss.jsp?id=unitas"
     ],
     "bnext.com.tw": [
       "https://www.bnext.com.tw/rss"
@@ -55,39 +49,28 @@
       "https://www.businessyee.com/rss"
     ],
     "buzzorange.com": [
-      "http://buzzorange.com/feed/",
-      "https://buzzorange.com/citiorange/feed/",
-      "https://buzzorange.com/feed/",
       "https://buzzorange.com/techorange/feed/",
-      "https://buzzorange.com/vidaorange/feed/atom/",
-      "https://buzzorange.com:443/citiorange/feed/",
-      "https://techorange.com/feed/"
-    ],
-    "buzzorange.com:443": [
-      "https://buzzorange.com:443/citiorange/feed/"
+      "https://buzzorange.com/feed/",
+      "https://buzzorange.com/citiorange/feed/",
+      "https://buzzorange.com/vidaorange/feed/atom/"
     ],
     "car1.hk": [
       "https://www.car1.hk/feed/"
     ],
     "cb.yna.co.kr": [
-      "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/RSS/culture-sports.xml",
-      "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/RSS/nk.xml"
+      "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/RSS/nk.xml",
+      "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/RSS/culture-sports.xml"
     ],
     "chinapower.csis.org": [
-      "http://chinapower.csis.org/feed/",
       "https://chinapower.csis.org/feed/"
     ],
     "cityu.edu.hk": [
       "http://www.cityu.edu.hk/lib/rss/news/libnews.xml"
     ],
     "classic-blog.udn.com": [
+      "https://classic-blog.udn.com/rss.jsp?uid=popoadmin",
       "http://classic-blog.udn.com/rss.jsp?uid=88899988",
-      "http://classic-blog.udn.com/rss.jsp?uid=webadmin",
-      "https://classic-blog.udn.com/rss.jsp?uid=popoadmin"
-    ],
-    "classic-blog.udn.com:443": [
-      "https://classic-blog.udn.com:443/rss.jsp?uid=88899988",
-      "https://classic-blog.udn.com:443/rss.jsp?uid=webadmin"
+      "http://classic-blog.udn.com/rss.jsp?uid=webadmin"
     ],
     "edigest.hk": [
       "https://www.edigest.hk/feed/"
@@ -99,15 +82,13 @@
       "https://www.epd.gov.hk/epd/tc_chi/rss_feeds/highlights.xml"
     ],
     "etnet.com.hk": [
-      "http://www.etnet.com.hk/www/tc/news/rss.php?section=rumour&fid=538469",
-      "http://www.etnet.com.hk/www/tc/news/rss.php?section=special",
       "https://www.etnet.com.hk/www/tc/news/rss.php?section=editor",
-      "https://www.etnet.com.hk/www/tc/news/rss.php?section=editor&fid=538467",
       "https://www.etnet.com.hk/www/tc/news/rss.php?section=rumour",
-      "https://www.etnet.com.hk/www/tc/news/rss.php?section=rumour&fid=538469"
+      "https://www.etnet.com.hk/www/tc/news/rss.php?section=rumour&fid=538469",
+      "https://www.etnet.com.hk/www/tc/news/rss.php?section=editor&fid=538467",
+      "http://www.etnet.com.hk/www/tc/news/rss.php?section=special"
     ],
     "everylittled.com": [
-      "http://feeds.feedburner.com/EveryLittleD",
       "https://feeds.feedburner.com/EveryLittleD"
     ],
     "fashion.ettoday.net": [
@@ -115,19 +96,18 @@
     ],
     "feeds.asiasociety.org": [
       "http://feeds.asiasociety.org/anotherpakistan",
-      "http://feeds.asiasociety.org/asiasociety/eqec",
-      "http://feeds.asiasociety.org/blog/asia"
+      "http://feeds.asiasociety.org/blog/asia",
+      "http://feeds.asiasociety.org/asiasociety/eqec"
     ],
     "feeds.trendmicro.com": [
-      "http://feeds.trendmicro.com/MalwareAdvisories",
       "http://feeds.trendmicro.com/MalwareTop10",
+      "http://feeds.trendmicro.com/jp/NewestMalware",
+      "http://feeds.trendmicro.com/jp/SupportNews",
+      "http://feeds.trendmicro.com/MalwareAdvisories",
       "http://feeds.trendmicro.com/TrendMicroResearch",
       "http://feeds.trendmicro.com/TrendMicroSecurityAdvisories",
       "http://feeds.trendmicro.com/TrendMicroSimplySecurity",
-      "http://feeds.trendmicro.com/jp/NewestMalware",
-      "http://feeds.trendmicro.com/jp/SecurityAdvisories",
-      "http://feeds.trendmicro.com/jp/SupportNews",
-      "http://feeds.trendmicro.com/jp/TrendMicroPatternFeed"
+      "http://feeds.trendmicro.com/jp/SecurityAdvisories"
     ],
     "fitz.hk": [
       "https://fitz.hk/feed/"
@@ -138,20 +118,17 @@
     "gamereactor.cn": [
       "https://www.gamereactor.cn/rss/allnewcontent.php",
       "https://www.gamereactor.cn/rss/allusercontent.php",
-      "https://www.gamereactor.cn/rss/blog.php?user=GOROO",
       "https://www.gamereactor.cn/rss/grtv.php",
+      "https://www.gamereactor.cn/rss/blog.php?user=GOROO",
       "https://www.gamereactor.cn/rss/rss.php?texttype=4"
     ],
     "geneonline.news": [
-      "https://geneonline.news/feed/",
-      "https://geneonline.news/home/feed/"
+      "https://geneonline.news/home/feed/",
+      "https://geneonline.news/feed/"
     ],
     "global.udn.com": [
       "http://global.udn.com/rss/news/1020/8664k",
       "https://global.udn.com/global_vision/rssfeed/"
-    ],
-    "gospelherald.com.hk:443": [
-      "https://www.gospelherald.com.hk:443/rss.php"
     ],
     "grinews.com": [
       "http://grinews.com/news/feed/"
@@ -170,83 +147,43 @@
       "https://hk.news.yahoo.com/rss/hong-kong"
     ],
     "hk.prnasia.com": [
-      "https://hk.prnasia.com/blog/archives/category/%E5%85%A7%E5%AE%B9%E7%87%9F%E9%8A%B7/feed",
-      "https://hk.prnasia.com/blog/archives/category/%E5%85%AC%E9%97%9C%E5%82%B3%E6%92%AD/feed",
-      "https://hk.prnasia.com/blog/archives/category/%E5%8E%9F%E5%89%B5%E6%96%87%E7%AB%A0/feed",
-      "https://hk.prnasia.com/blog/archives/category/%E5%A4%9A%E5%AA%92%E9%AB%94%E5%82%B3%E6%92%AD/feed",
-      "https://hk.prnasia.com/blog/archives/category/%E5%AA%92%E9%AB%94%E6%83%85%E5%A0%B1/feed",
-      "https://hk.prnasia.com/blog/archives/category/%E5%AA%92%E9%AB%94%E6%8E%A1%E8%A8%AA%E9%81%B8%E9%A1%8C/feed",
-      "https://hk.prnasia.com/blog/archives/category/%E5%B8%82%E5%A0%B4%E7%87%9F%E9%8A%B7/feed",
-      "https://hk.prnasia.com/blog/archives/category/%E6%96%B0%E8%81%9E%E7%A8%BF%E5%AF%AB%E4%BD%9C/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E4%BC%81%E6%A5%AD%E5%85%AC%E9%97%9C/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E5%84%AA%E8%B3%AA%E5%85%A7%E5%AE%B9/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E5%85%AC%E9%97%9C/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E5%89%B5%E6%96%B0/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E5%8D%B1%E6%A9%9F%E5%85%AC%E9%97%9C/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E6%95%B8%E6%93%9A%E6%8A%80%E8%A1%93/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E6%96%B0%E8%81%9E%E6%A8%99%E9%A1%8C/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E6%96%B0%E8%81%9E%E7%A8%BF/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E6%BE%B3%E9%96%80/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E7%A7%91%E5%AD%B8%E6%96%B0%E8%81%9E/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E7%B6%B2%E5%AA%92/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E8%8F%AF%E7%88%BE%E8%A1%97%E8%A6%8B%E8%81%9E/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E8%98%8B%E6%9E%9C/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E8%A8%98%E8%80%85/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E9%A6%99%E6%B8%AF/feed",
-      "https://hk.prnasia.com/blog/archives/tag/%E9%AB%94%E8%82%B2%E6%96%B0%E8%81%9E/feed",
+      "https://hk.prnasia.com/blog/feed",
       "https://hk.prnasia.com/blog/archives/tag/donald-trump/feed",
       "https://hk.prnasia.com/blog/archives/tag/kevin/feed",
       "https://hk.prnasia.com/blog/archives/tag/mashable-asia/feed",
-      "https://hk.prnasia.com/blog/feed",
-      "https://hk.prnasia.com/p/tag-n-1-2.atom",
-      "https://hk.prnasia.com/story/industry/MAR-2.atom",
-      "https://hk.prnasia.com/story/industry/PAP-2.atom",
-      "https://hk.prnasia.com/story/industry/STW-2.rss"
+      "https://hk.prnasia.com/blog/archives/tag/%E5%85%AC%E9%97%9C/feed",
+      "https://hk.prnasia.com/blog/archives/tag/%E5%89%B5%E6%96%B0/feed",
+      "https://hk.prnasia.com/blog/archives/tag/%E6%96%B0%E8%81%9E%E7%A8%BF/feed",
+      "https://hk.prnasia.com/blog/archives/tag/%E6%BE%B3%E9%96%80/feed"
     ],
     "hk.sports.yahoo.com": [
       "https://hk.sports.yahoo.com/rss/"
     ],
     "hkex.com.hk": [
-      "https://www.hkex.com.hk/Services/RSS-Feeds/HKFE-Clearing-Corporation-Limited",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Futures-Exchange-Limited",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Securities-Clearing-Company-Limited",
       "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases",
       "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=zh-HK",
       "https://www.hkex.com.hk/Services/RSS-Feeds/OTC-Clearing-Hong-Kong-Limited",
       "https://www.hkex.com.hk/Services/RSS-Feeds/Research-Materials",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/The-SEHK-Options-Clearing-House-Limited",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/The-Stock-Exchange-of-Hong-Kong-Limited",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Rules-and-Guidance-on-Listing-Matters",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-HKFE",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-SEHK",
       "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-HKSCC",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-OTC-Clear",
       "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-SEOCH",
       "https://www.hkex.com.hk/Services/RSS-Feeds/market-communications",
       "https://www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements"
     ],
     "humanresourcesonline.net": [
-      "https://www.humanresourcesonline.net/?option=com_content&view=featured&format=feed&type=rss",
-      "https://www.humanresourcesonline.net/rss-feed"
+      "https://www.humanresourcesonline.net/rss-feed",
+      "https://www.humanresourcesonline.net/?option=com_content&view=featured&format=feed&type=rss"
     ],
     "i-cable.com": [
-      "https://www.i-cable.com/feed",
-      "https://www.i-cable.com/feed/"
+      "https://www.i-cable.com/feed"
     ],
     "info.gov.hk": [
       "https://www.info.gov.hk/gia/rss/general_en.xml",
       "https://www.info.gov.hk/gia/rss/general_zh.xml"
     ],
     "inmediahk.net": [
-      "http://www.inmediahk.net/full/feed",
-      "http://www.inmediahk.net/rss.xml",
       "https://www.inmediahk.net/full/feed",
-      "https://www.inmediahk.net/full/feed/feed",
-      "https://www.inmediahk.net/rss.xml"
-    ],
-    "ithome.com.tw:443": [
-      "https://www.ithome.com.tw:443/rss",
-      "https://www.ithome.com.tw:443/rss.xml"
+      "https://www.inmediahk.net/rss.xml",
+      "https://www.inmediahk.net/full/feed/feed"
     ],
     "korea.net": [
       "https://www.korea.net/koreanet/rss/newsfocus/culture",
@@ -273,89 +210,39 @@
       "https://mms.digitimes.com/rss/xml/xmlrss_10_40.xml",
       "https://mms.digitimes.com/rss/xml/xmlrss_10_50.xml",
       "https://mms.digitimes.com/rss/xml/xmlrss_10_60.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_70.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_10_90.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_01.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_02.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_1.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_2.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_3.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_4.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_5.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_130_6.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_158_0.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_158_210.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_158_220.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_0.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_1.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_16.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_17.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_22.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_23.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_24.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_25.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_26.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_27.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_28.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_29.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_3.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_5.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_6.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_7.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_30_9.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_0.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_300.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_305.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_310.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_315.xml",
-      "https://mms.digitimes.com/rss/xml/xmlrss_90_320.xml"
+      "https://mms.digitimes.com/rss/xml/xmlrss_10_70.xml"
     ],
     "mobile01.com": [
-      "https://www.mobile01.com/rss/categorynews4.xml",
-      "https://www.mobile01.com/rss/hottopics.xml",
-      "https://www.mobile01.com/rss/news.xml",
       "https://www.mobile01.com/rss/topiclist257.xml",
-      "https://www.mobile01.com/rss/topiclist423.xml"
+      "https://www.mobile01.com/rss/topiclist423.xml",
+      "https://www.mobile01.com/rss/news.xml",
+      "https://www.mobile01.com/rss/hottopics.xml",
+      "https://www.mobile01.com/rss/categorynews4.xml"
     ],
     "money.udn.com": [
       "http://money.udn.com/rssfeed/news/1001/5591/5612?ch=money"
     ],
     "mygopen.com": [
-      "https://www.mygopen.com/feeds/posts/default",
-      "https://www.mygopen.com/feeds/posts/default/"
+      "https://www.mygopen.com/feeds/posts/default"
     ],
     "news.cnyes.com": [
       "https://news.cnyes.com/rss/v1/news/category/headline"
     ],
     "news.mingpao.com": [
-      "http://news.mingpao.com/rss/ins/s00001.xml",
-      "https://news.mingpao.com/rss/ins/s00001.xml",
-      "https://news.mingpao.com:443/rss/ins/s00001.xml"
+      "https://news.mingpao.com/rss/ins/s00001.xml"
     ],
     "news.post76.hk": [
       "https://news.post76.hk/feed/"
     ],
     "news.rthk.hk": [
-      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cfinance.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cinternational.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_csport.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_greaterchina.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/e_expressnews_efinance.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/e_expressnews_egreaterchina.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/e_expressnews_elocal.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/e_expressnews_esport.xml",
       "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cfinance.xml",
       "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cinternational.xml",
       "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
-      "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_csport.xml",
       "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_greaterchina.xml",
       "https://rthk9.rthk.hk/rthk/news/rss/e_expressnews_efinance.xml",
       "https://rthk9.rthk.hk/rthk/news/rss/e_expressnews_egreaterchina.xml",
       "https://rthk9.rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
-      "https://rthk9.rthk.hk/rthk/news/rss/e_expressnews_elocal.xml",
-      "https://rthk9.rthk.hk/rthk/news/rss/e_expressnews_esport.xml"
+      "https://rthk9.rthk.hk/rthk/news/rss/e_expressnews_elocal.xml"
     ],
     "newsroom.lamresearch.com": [
       "https://newsroom.lamresearch.com/press-releases?pagetemplate=rss"
@@ -365,11 +252,11 @@
       "https://onegeek1979.com/rsslatest.xml"
     ],
     "pcmarket.com.hk": [
+      "https://www.pcmarket.com.hk/feed/",
       "https://www.pcmarket.com.hk/category/computer/feed/",
       "https://www.pcmarket.com.hk/category/learning/feed/",
-      "https://www.pcmarket.com.hk/category/lifestyle/consumer/feed/",
       "https://www.pcmarket.com.hk/category/mobile/feed/",
-      "https://www.pcmarket.com.hk/feed/"
+      "https://www.pcmarket.com.hk/category/lifestyle/consumer/feed/"
     ],
     "photonmedia.net": [
       "https://photonmedia.net/feed/"
@@ -378,8 +265,7 @@
       "https://plataformamedia.com/feed/"
     ],
     "popbee.com": [
-      "https://popbee.com/feed",
-      "https://popbee.com/feed/"
+      "https://popbee.com/feed"
     ],
     "porsche.com": [
       "https://www.porsche.com/japan/jp/rss/"
@@ -387,35 +273,30 @@
     "public.twreporter.org": [
       "https://public.twreporter.org/rss/twreporter-rss.xml"
     ],
-    "rss.bnextmedia.com.tw:443": [
-      "https://rss.bnextmedia.com.tw:443/feed/bnext",
-      "https://rss.bnextmedia.com.tw:443/feed/managertoday/"
-    ],
     "rthk9.rthk.hk": [
+      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
       "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cfinance.xml",
       "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cinternational.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_csport.xml",
-      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_greaterchina.xml"
+      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_greaterchina.xml",
+      "http://rthk9.rthk.hk/rthk/news/rss/c_expressnews_csport.xml"
     ],
     "saiganak.com": [
       "https://saiganak.com/feed/"
     ],
     "sc.hkex.com.hk": [
+      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements",
       "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/OTC-Clearing-Hong-Kong-Limited",
       "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/The-SEHK-Options-Clearing-House-Limited",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Rules-and-Guidance-on-Listing-Matters",
       "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-HKFE",
       "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-SEHK",
       "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-OTC-Clear",
       "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-SEOCH",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements"
+      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Rules-and-Guidance-on-Listing-Matters"
     ],
     "school.mingpao.com": [
       "https://school.mingpao.com/feed/"
     ],
     "taipeitimes.com": [
-      "http://www.taipeitimes.com/xml/index.rss",
       "https://www.taipeitimes.com/xml/index.rss"
     ],
     "techapple.com": [
@@ -428,7 +309,6 @@
       "https://tomorrowsci.com/feed/"
     ],
     "top1health.com": [
-      "http://www.top1health.com/Rss",
       "https://top1health.com/Rss",
       "https://www.top1health.com/Rss"
     ],
@@ -442,8 +322,7 @@
       "https://travel.yam.com/rss/"
     ],
     "tw.news.yahoo.com": [
-      "https://tw.news.yahoo.com/rss",
-      "https://tw.news.yahoo.com/rss/"
+      "https://tw.news.yahoo.com/rss"
     ],
     "tw.nextapple.com": [
       "https://news.nextapple.com/api/rss/category/latest?lang=TW",
@@ -456,33 +335,28 @@
       "https://tw.stock.yahoo.com/rss?category=tw-market"
     ],
     "udn.com": [
-      "http://blog.udn.com/blogs/rss.jsp?id=unitas",
-      "http://classic-blog.udn.com/rss.jsp?uid=88899988",
-      "http://classic-blog.udn.com/rss.jsp?uid=webadmin",
-      "https://blog.udn.com/blog/rank/rss.jsp?id=newpush",
-      "https://classic-blog.udn.com/rss.jsp?uid=popoadmin",
-      "https://classic-blog.udn.com:443/rss.jsp?uid=88899988",
-      "https://classic-blog.udn.com:443/rss.jsp?uid=webadmin",
       "https://udn.com/news/rssfeed/",
       "https://udn.com/news/rssfeed/6639",
-      "https://udn.com/rssfeed/hottest?ch=news"
+      "https://udn.com/rssfeed/hottest?ch=news",
+      "https://classic-blog.udn.com/rss.jsp?uid=88899988",
+      "https://classic-blog.udn.com/rss.jsp?uid=webadmin",
+      "https://blog.udn.com/blog/rank/rss.jsp?id=newpush",
+      "https://classic-blog.udn.com/rss.jsp?uid=popoadmin",
+      "http://blog.udn.com/blogs/rss.jsp?id=unitas"
     ],
     "unwire.pro": [
       "https://unwire.pro/feed/"
     ],
     "visionthai.net": [
+      "https://visionthai.net/zh-hans/topic/thailand-life-work-cn/feed/",
       "https://visionthai.net/feed/",
-      "https://visionthai.net/zh-hans/feed/",
-      "https://visionthai.net/zh-hans/topic/thailand-life-work-cn/feed/"
+      "https://visionthai.net/zh-hans/feed/"
     ],
     "voacantonese.com": [
+      "https://www.voacantonese.com/rss/?count=50",
       "https://www.voacantonese.com/api/",
       "https://www.voacantonese.com/api/zprtie-ttp",
-      "https://www.voacantonese.com/api/zyrtyequty",
-      "https://www.voacantonese.com/rss/?count=50"
-    ],
-    "web3plus.bnext.com.tw": [
-      "https://rss.bnextmedia.com.tw/feed/web3/rss"
+      "https://www.voacantonese.com/api/zyrtyequty"
     ],
     "wepro180.com": [
       "https://www.wepro180.com/feed/"
@@ -497,13 +371,10 @@
       "https://www.blocktempo.com/feed/"
     ],
     "www.bnext.com.tw": [
-      "https://rss.bnextmedia.com.tw:443/feed/bnext",
       "https://www.bnext.com.tw/rss"
     ],
     "www.businessyee.com": [
-      "https://www.businessinsider.tw/rss",
-      "https://www.businessyee.com/rss",
-      "https://www.businessyee.com:443/rss"
+      "https://www.businessyee.com/rss"
     ],
     "www.car1.hk": [
       "https://www.car1.hk/feed/"
@@ -515,8 +386,8 @@
       "http://www.cityu.edu.hk/lib/rss/news/libnews.xml"
     ],
     "www.cool3c.com": [
-      "https://feeds.feedburner.com/cool3c-show",
-      "https://www.cool3c.com/rss"
+      "https://www.cool3c.com/rss",
+      "https://feeds.feedburner.com/cool3c-show"
     ],
     "www.edigest.hk": [
       "https://www.edigest.hk/feed/"
@@ -528,13 +399,11 @@
       "https://www.epd.gov.hk/epd/tc_chi/rss_feeds/highlights.xml"
     ],
     "www.etnet.com.hk": [
-      "http://www.etnet.com.hk/www/tc/news/rss.php?section=rumour&fid=538469",
-      "http://www.etnet.com.hk/www/tc/news/rss.php?section=special",
       "https://www.etnet.com.hk/www/tc/news/rss.php?section=editor",
-      "https://www.etnet.com.hk/www/tc/news/rss.php?section=editor&fid=538467",
       "https://www.etnet.com.hk/www/tc/news/rss.php?section=rumour",
       "https://www.etnet.com.hk/www/tc/news/rss.php?section=rumour&fid=538469",
-      "https://www.etnet.com.hk/www/tc/news/rss.php?section=special"
+      "https://www.etnet.com.hk/www/tc/news/rss.php?section=special",
+      "https://www.etnet.com.hk/www/tc/news/rss.php?section=editor&fid=538467"
     ],
     "www.foodnext.net": [
       "https://www.foodnext.net/rss"
@@ -545,58 +414,38 @@
     "www.gamereactor.cn": [
       "https://www.gamereactor.cn/rss/allnewcontent.php",
       "https://www.gamereactor.cn/rss/allusercontent.php",
-      "https://www.gamereactor.cn/rss/blog.php?user=GOROO",
       "https://www.gamereactor.cn/rss/grtv.php",
+      "https://www.gamereactor.cn/rss/blog.php?user=GOROO",
       "https://www.gamereactor.cn/rss/rss.php?texttype=4"
     ],
     "www.gospelherald.com.hk": [
-      "https://www.gospelherald.com.hk:443/rss.php"
+      "https://www.gospelherald.com.hk/rss.php"
     ],
     "www.hkex.com.hk": [
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/OTC-Clearing-Hong-Kong-Limited",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/The-SEHK-Options-Clearing-House-Limited",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Rules-and-Guidance-on-Listing-Matters",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-HKFE",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-SEHK",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-OTC-Clear",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-SEOCH",
-      "https://sc.hkex.com.hk/TuniS/www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/HKFE-Clearing-Corporation-Limited",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Futures-Exchange-Limited",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Securities-Clearing-Company-Limited",
       "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases",
       "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=zh-HK",
       "https://www.hkex.com.hk/Services/RSS-Feeds/OTC-Clearing-Hong-Kong-Limited",
       "https://www.hkex.com.hk/Services/RSS-Feeds/Research-Materials",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/The-SEHK-Options-Clearing-House-Limited",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/The-Stock-Exchange-of-Hong-Kong-Limited",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Rules-and-Guidance-on-Listing-Matters",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-HKFE",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-SEHK",
       "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-HKSCC",
-      "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-OTC-Clear",
       "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-SEOCH",
       "https://www.hkex.com.hk/Services/RSS-Feeds/market-communications",
       "https://www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements"
     ],
     "www.humanresourcesonline.net": [
-      "https://www.humanresourcesonline.net/?option=com_content&view=featured&format=feed&type=rss",
-      "https://www.humanresourcesonline.net/rss-feed"
+      "https://www.humanresourcesonline.net/rss-feed",
+      "https://www.humanresourcesonline.net/?option=com_content&view=featured&format=feed&type=rss"
     ],
     "www.i-cable.com": [
-      "https://www.i-cable.com/feed",
-      "https://www.i-cable.com/feed/"
+      "https://www.i-cable.com/feed"
     ],
     "www.info.gov.hk": [
       "https://www.info.gov.hk/gia/rss/general_en.xml",
       "https://www.info.gov.hk/gia/rss/general_zh.xml"
     ],
     "www.inmediahk.net": [
-      "http://www.inmediahk.net/full/feed",
-      "http://www.inmediahk.net/rss.xml",
       "https://www.inmediahk.net/full/feed",
-      "https://www.inmediahk.net/full/feed/feed",
-      "https://www.inmediahk.net/rss.xml"
+      "https://www.inmediahk.net/rss.xml",
+      "https://www.inmediahk.net/full/feed/feed"
     ],
     "www.korea.net": [
       "https://www.korea.net/koreanet/rss/newsfocus/culture",
@@ -609,36 +458,34 @@
       "https://newsroom.lamresearch.com/press-releases?pagetemplate=rss"
     ],
     "www.macaubusiness.com": [
-      "https://www.macaubusiness.com/category/mna/international/feed/",
-      "https://www.macaubusiness.com/category/mna/international/feed/json/",
       "https://www.macaubusiness.com/feed/",
-      "https://www.macaubusiness.com/feed/json/"
+      "https://www.macaubusiness.com/category/mna/international/feed/",
+      "https://www.macaubusiness.com/feed/json/",
+      "https://www.macaubusiness.com/category/mna/international/feed/json/"
     ],
     "www.mings.hk": [
       "https://www.mings.hk/feed/"
     ],
     "www.mobile01.com": [
-      "https://www.mobile01.com/rss/categorynews4.xml",
-      "https://www.mobile01.com/rss/hottopics.xml",
-      "https://www.mobile01.com/rss/news.xml",
-      "https://www.mobile01.com/rss/newtopics.xml",
       "https://www.mobile01.com/rss/topiclist257.xml",
-      "https://www.mobile01.com/rss/topiclist423.xml"
+      "https://www.mobile01.com/rss/topiclist423.xml",
+      "https://www.mobile01.com/rss/news.xml",
+      "https://www.mobile01.com/rss/hottopics.xml",
+      "https://www.mobile01.com/rss/newtopics.xml",
+      "https://www.mobile01.com/rss/categorynews4.xml"
     ],
     "www.mygopen.com": [
-      "https://www.blogger.com/feeds/4272037284105697328/posts/default",
-      "https://www.mygopen.com/feeds/posts/default",
-      "https://www.mygopen.com/feeds/posts/default/"
+      "https://www.mygopen.com/feeds/posts/default"
     ],
     "www.netadmin.com.tw": [
       "https://www.netadmin.com.tw/netadmin/Rss.aspx"
     ],
     "www.pcmarket.com.hk": [
+      "https://www.pcmarket.com.hk/feed/",
       "https://www.pcmarket.com.hk/category/computer/feed/",
       "https://www.pcmarket.com.hk/category/learning/feed/",
-      "https://www.pcmarket.com.hk/category/lifestyle/consumer/feed/",
       "https://www.pcmarket.com.hk/category/mobile/feed/",
-      "https://www.pcmarket.com.hk/feed/"
+      "https://www.pcmarket.com.hk/category/lifestyle/consumer/feed/"
     ],
     "www.plataformamedia.com": [
       "https://plataformamedia.com/feed/",
@@ -648,53 +495,47 @@
       "https://www.porsche.com/japan/jp/rss/"
     ],
     "www.taipeitimes.com": [
-      "http://www.taipeitimes.com/xml/index.rss",
       "https://www.taipeitimes.com/xml/index.rss"
     ],
     "www.techbang.com": [
-      "https://feeds.feedburner.com/pcadv",
-      "https://feeds.feedburner.com/techbang/daily"
+      "https://feeds.feedburner.com/techbang/daily",
+      "https://feeds.feedburner.com/pcadv"
     ],
     "www.thenewslens.com": [
       "https://feeds.feedburner.com/TheNewsLens"
     ],
     "www.top1health.com": [
-      "http://www.top1health.com/Rss",
-      "https://blog.top1health.com/Rss",
       "https://top1health.com/Rss",
-      "https://www.top1health.com/Rss"
+      "https://www.top1health.com/Rss",
+      "https://blog.top1health.com/Rss"
     ],
     "www.topgearhk.com": [
       "https://www.topgearhk.com/feed/"
     ],
     "www.toy-people.com": [
+      "https://www.toy-people.com/rss.php",
       "http://rss.toy-people.com/rss_denden",
       "http://rss.toy-people.com/rss_screen_fandom",
-      "http://rss.toy-people.com/rss_toy",
-      "https://www.toy-people.com/rss.php"
+      "http://rss.toy-people.com/rss_toy"
     ],
     "www.trendmicro.com": [
-      "http://feeds.feedburner.com/tm-security-blog",
-      "http://feeds.trendmicro.com/MalwareAdvisories",
-      "http://feeds.trendmicro.com/MalwareTop10",
-      "http://feeds.trendmicro.com/TrendMicroResearch",
-      "http://feeds.trendmicro.com/TrendMicroSecurityAdvisories",
-      "http://feeds.trendmicro.com/TrendMicroSimplySecurity",
-      "http://feeds.trendmicro.com/jp/NewestMalware",
-      "http://feeds.trendmicro.com/jp/SecurityAdvisories",
-      "http://feeds.trendmicro.com/jp/SupportNews",
-      "http://feeds.trendmicro.com/jp/TrendMicroPatternFeed",
       "https://feeds.feedburner.com/TrendMicroSimplySecurity",
-      "https://www.trendmicro.com/ja_jp/jp-security.tagSearch.xml"
+      "https://www.trendmicro.com/ja_jp/jp-security.tagSearch.xml",
+      "http://feeds.feedburner.com/tm-security-blog",
+      "http://feeds.trendmicro.com/MalwareTop10",
+      "http://feeds.trendmicro.com/jp/NewestMalware",
+      "http://feeds.trendmicro.com/jp/SupportNews",
+      "http://feeds.trendmicro.com/MalwareAdvisories",
+      "http://feeds.trendmicro.com/TrendMicroResearch"
     ],
     "www.twreporter.org": [
       "https://public.twreporter.org/rss/twreporter-rss.xml"
     ],
     "www.voacantonese.com": [
+      "https://www.voacantonese.com/rss/?count=50",
       "https://www.voacantonese.com/api/",
       "https://www.voacantonese.com/api/zprtie-ttp",
-      "https://www.voacantonese.com/api/zyrtyequty",
-      "https://www.voacantonese.com/rss/?count=50"
+      "https://www.voacantonese.com/api/zyrtyequty"
     ],
     "www.wepro180.com": [
       "https://www.wepro180.com/feed/"

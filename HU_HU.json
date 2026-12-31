@@ -1,55 +1,41 @@
 {
   "country_code": "HU",
   "language_code": "HU",
-  "total_domains": 391,
-  "total_feeds": 2216,
+  "total_domains": 389,
+  "total_feeds": 842,
   "feeds": {
     "10perc.hu": [
       "https://10perc.hu/rss",
+      "https://10perc.hu/rss/tech",
       "https://10perc.hu/rss/auto",
       "https://10perc.hu/rss/belfold",
       "https://10perc.hu/rss/eletmod",
-      "https://10perc.hu/rss/gazdasag",
       "https://10perc.hu/rss/kulfold",
       "https://10perc.hu/rss/kultura",
-      "https://10perc.hu/rss/sport",
-      "https://10perc.hu/rss/szorakozas",
-      "https://10perc.hu/rss/tech"
+      "https://10perc.hu/rss/gazdasag"
     ],
     "24.hu": [
       "https://24.hu/feed/",
+      "https://24.hu/tag/della-podcast/feed/",
       "https://24.hu/feed/bukso_24hu/",
       "https://24.hu/feed/elso_kezbol_24hu/",
       "https://24.hu/feed/europoli_24hu/",
       "https://24.hu/feed/tango_es_kes_24hu/",
-      "https://24.hu/feed/zoldovezet_24hu/",
-      "https://24.hu/tag/della-podcast/feed/",
-      "https://feeds.simplecast.com/0gnc2arP",
-      "https://feeds.simplecast.com/1bmJGHnD",
-      "https://feeds.simplecast.com/6UMST_d1",
-      "https://feeds.simplecast.com/96PcZMx6",
-      "https://feeds.simplecast.com/FpGKSwHh",
-      "https://feeds.simplecast.com/NBIWhsMJ",
-      "https://feeds.simplecast.com/UqtvDmAX",
-      "https://feeds.simplecast.com/XXhSIfX1",
-      "https://feeds.simplecast.com/aLG4kxB1",
-      "https://feeds.simplecast.com/aZL99RbB",
-      "https://feeds.simplecast.com/cljsxEqB"
+      "https://24.hu/feed/zoldovezet_24hu/"
     ],
     "444.hu": [
       "https://444.hu/feed"
     ],
     "777blog.hu": [
-      "https://777blog.hu/777-podcast/feed/",
-      "https://777blog.hu/cimke/blog/feed/",
       "https://777blog.hu/feed/",
-      "https://777blog.hu/feed/atom/"
+      "https://777blog.hu/feed/atom/",
+      "https://777blog.hu/cimke/blog/feed/",
+      "https://777blog.hu/777-podcast/feed/"
     ],
     "ado.hu": [
       "https://ado.hu/feed/"
     ],
     "adozona.hu": [
-      "http://adozona.hu/rss",
       "https://adozona.hu/rss"
     ],
     "agraragazat.hu": [
@@ -62,8 +48,8 @@
       "https://airportal.hu/feed/"
     ],
     "alfahir.hu": [
-      "https://blobs.alfahir.hu/syndication/atom.xml",
-      "https://blobs.alfahir.hu/syndication/rss.xml"
+      "https://blobs.alfahir.hu/syndication/rss.xml",
+      "https://blobs.alfahir.hu/syndication/atom.xml"
     ],
     "androgeek.hu": [
       "https://androgeek.hu/rss/rss.php"
@@ -73,12 +59,9 @@
       "https://androidportal.hu/feed/atom/"
     ],
     "antropos.hu": [
-      "http://antropos.hu/esemeny/kategoria/programajanlo/feed/",
-      "http://antropos.hu/feed/",
-      "http://antropos.hu/rovat/antropos-tv/feed/",
-      "https://antropos.hu/esemeny/kategoria/programajanlo/feed/",
       "https://antropos.hu/feed/",
-      "https://antropos.hu/rovat/antropos-tv/feed/"
+      "https://antropos.hu/rovat/antropos-tv/feed/",
+      "https://antropos.hu/esemeny/kategoria/programajanlo/feed/"
     ],
     "arsboni.hu": [
       "https://arsboni.hu/feed/"
@@ -103,10 +86,10 @@
       "https://autosvilag.com/index.php/blog?format=feed&type=rss",
       "https://autosvilag.com/index.php?format=feed&type=atom",
       "https://autosvilag.com/index.php?format=feed&type=rss",
-      "https://www.autosvilag.com/index.php/blog?format=feed&type=atom",
-      "https://www.autosvilag.com/index.php/blog?format=feed&type=rss",
       "https://www.autosvilag.com/index.php?format=feed&type=atom",
-      "https://www.autosvilag.com/index.php?format=feed&type=rss"
+      "https://www.autosvilag.com/index.php?format=feed&type=rss",
+      "https://www.autosvilag.com/index.php/blog?format=feed&type=atom",
+      "https://www.autosvilag.com/index.php/blog?format=feed&type=rss"
     ],
     "azenpenzem.hu": [
       "https://azenpenzem.hu/rss/",
@@ -128,10 +111,10 @@
       "https://www.baon.hu/feed/"
     ],
     "bbj.hu": [
-      "https://bbj.hu/assets/rss/rss.php",
       "https://bbj.hu/feed/",
       "https://bbj.hu/rss",
-      "https://www.bbj.hu/rss"
+      "https://www.bbj.hu/rss",
+      "https://bbj.hu/assets/rss/rss.php"
     ],
     "bdpst24.hu": [
       "https://bdpst24.hu/feed/"
@@ -143,313 +126,49 @@
       "https://www.beol.hu/feed/"
     ],
     "bitcoinbazis.hu": [
-      "http://www.bitcoinbazis.hu/feed/",
-      "https://www.bitcoinbazis.hu/cimke/bitcoinbazis-podcast/feed/",
-      "https://www.bitcoinbazis.hu/feed/"
+      "https://www.bitcoinbazis.hu/feed/",
+      "https://www.bitcoinbazis.hu/cimke/bitcoinbazis-podcast/feed/"
     ],
     "bitport.hu": [
       "https://bitport.hu/rss.php"
     ],
     "biztositomagazin.hu": [
-      "http://bankarmagazin.hu/category/featured/feed/",
       "https://biztositomagazin.hu/feed/"
     ],
     "blikk.hu": [
-      "https://www.blikk.hu/aktualis?feed=true&category=/aktualis",
       "https://www.blikk.hu/rss",
       "https://www.blikk.hu/rss/blikk",
+      "https://www.blikk.hu/static/rss_hirek.xml",
       "https://www.blikk.hu/static/rss_cikkek_aktualis.xml",
       "https://www.blikk.hu/static/rss_cikkek_sztarblikk.xml",
-      "https://www.blikk.hu/static/rss_hirek.xml",
-      "https://www.blikk.hu/sztarvilag?feed=true&category=/sztarvilag"
+      "https://www.blikk.hu/aktualis?feed=true&category=%2Faktualis",
+      "https://www.blikk.hu/sztarvilag?feed=true&category=%2Fsztarvilag"
     ],
     "blobs.alfahir.hu": [
-      "https://blobs.alfahir.hu/syndication/atom.xml",
-      "https://blobs.alfahir.hu/syndication/rss.xml"
+      "https://blobs.alfahir.hu/syndication/rss.xml",
+      "https://blobs.alfahir.hu/syndication/atom.xml"
     ],
     "blog.pnas.org": [
-      "http://blog.pnas.org/2017/04/journal-club-new-chip-allows-for-rapid-low-cost-disease-diagnosis-from-small-dna-rna-samples/feed/",
-      "http://blog.pnas.org/2019/07/journal-club-honeybee-queens-influence-offspring-caste-through-egg-size/feed/",
-      "http://blog.pnas.org/2019/11/intensive-agriculture-changes-the-soil-microbiome/feed/",
-      "http://blog.pnas.org/2021/02/noncoding-dna-shown-to-underlie-function-cause-limb-malformations/feed/",
-      "http://blog.pnas.org/2021/03/mutations-in-metabolic-genes-can-cause-antibiotic-resistance/feed/",
-      "http://blog.pnas.org/2021/07/study-suggests-mask-wearing-reduces-the-odds-of-self-infection-with-sars-cov-2/feed/",
-      "http://blog.pnas.org/2021/09/an-algorithm-suggests-a-sidewalk-space-redesign-to-make-cities-safer-for-pedestrians/feed/",
-      "http://blog.pnas.org/2021/12/a-guidebook-to-incorporate-changing-human-behaviors-into-planetary-models/feed/",
-      "http://blog.pnas.org/category/agriculture/feed/",
-      "http://blog.pnas.org/category/animal-behavior/feed/",
-      "http://blog.pnas.org/category/anthropology/feed/",
-      "http://blog.pnas.org/category/applied-biological-sciences/feed/",
-      "http://blog.pnas.org/category/applied-mathematics/feed/",
-      "http://blog.pnas.org/category/applied-physical-sciences/feed/",
-      "http://blog.pnas.org/category/astronomy/feed/",
-      "http://blog.pnas.org/category/biochemistry/feed/",
-      "http://blog.pnas.org/category/biophysics-and-computational-biology/feed/",
-      "http://blog.pnas.org/category/chemistry/feed/",
-      "http://blog.pnas.org/category/condensed-matter-physics/feed/",
-      "http://blog.pnas.org/category/developmental-biology/feed/",
-      "http://blog.pnas.org/category/earth-atmospheric-and-planetary-sciences/feed/",
-      "http://blog.pnas.org/category/ecology/feed/",
-      "http://blog.pnas.org/category/engineering/feed/",
-      "http://blog.pnas.org/category/evolution/feed/",
-      "http://blog.pnas.org/category/genetics/feed/",
-      "http://blog.pnas.org/category/immunology/feed/",
-      "http://blog.pnas.org/category/infectious-disease/feed/",
-      "http://blog.pnas.org/category/inner-workings/feed/",
-      "http://blog.pnas.org/category/journal-club/feed/",
-      "http://blog.pnas.org/category/mathematics/feed/",
-      "http://blog.pnas.org/category/medical-sciences/feed/",
-      "http://blog.pnas.org/category/microbiology/feed/",
-      "http://blog.pnas.org/category/neuroscience/feed/",
-      "http://blog.pnas.org/category/physics/feed/",
-      "http://blog.pnas.org/category/physiology/feed/",
-      "http://blog.pnas.org/category/plant-biology/feed/",
-      "http://blog.pnas.org/category/political-science/feed/",
-      "http://blog.pnas.org/category/population-biology/feed/",
-      "http://blog.pnas.org/category/quantum-mechanics/feed/",
-      "http://blog.pnas.org/category/science-and-culture/feed/",
-      "http://blog.pnas.org/category/social-sciences/feed/",
-      "http://blog.pnas.org/category/statistics/feed/",
-      "http://blog.pnas.org/category/sustainability-science/feed/",
-      "http://blog.pnas.org/category/systems-biology/feed/",
-      "http://blog.pnas.org/category/uncategorized/feed/",
-      "http://blog.pnas.org/category/visual-science/feed/",
-      "http://blog.pnas.org/feed/",
-      "http://blog.pnas.org/tag/3-d-printing/feed/",
-      "http://blog.pnas.org/tag/a1bg/feed/",
-      "http://blog.pnas.org/tag/acidic-environment/feed/",
-      "http://blog.pnas.org/tag/allosteric-inhibition/feed/",
-      "http://blog.pnas.org/tag/animal-cell/feed/",
-      "http://blog.pnas.org/tag/arabidopsis/feed/",
-      "http://blog.pnas.org/tag/autism/feed/",
-      "http://blog.pnas.org/tag/biochip/feed/",
-      "http://blog.pnas.org/tag/buchnera/feed/",
-      "http://blog.pnas.org/tag/ca1-neuron/feed/",
-      "http://blog.pnas.org/tag/caenorhabditis-elegans/feed/",
-      "http://blog.pnas.org/tag/cell-communication/feed/",
-      "http://blog.pnas.org/tag/cell-membrane/feed/",
-      "http://blog.pnas.org/tag/climate-change/feed/",
-      "http://blog.pnas.org/tag/conductance/feed/",
-      "http://blog.pnas.org/tag/connections/feed/",
-      "http://blog.pnas.org/tag/consciousness/feed/",
-      "http://blog.pnas.org/tag/corrector/feed/",
-      "http://blog.pnas.org/tag/covid-19/feed/",
-      "http://blog.pnas.org/tag/crater-rays/feed/",
-      "http://blog.pnas.org/tag/cystic-fibrosis-transmembrane-conductance-regulator/feed/",
-      "http://blog.pnas.org/tag/cystic-fibrosis/feed/",
-      "http://blog.pnas.org/tag/deep-sea-mining/feed/",
-      "http://blog.pnas.org/tag/education/feed/",
-      "http://blog.pnas.org/tag/eeg/feed/",
-      "http://blog.pnas.org/tag/ejecta-rays/feed/",
-      "http://blog.pnas.org/tag/electron-microscopy/feed/",
-      "http://blog.pnas.org/tag/en1/feed/",
-      "http://blog.pnas.org/tag/eua/feed/",
-      "http://blog.pnas.org/tag/evolution/feed/",
-      "http://blog.pnas.org/tag/facemask/feed/",
-      "http://blog.pnas.org/tag/foreign-policy/feed/",
-      "http://blog.pnas.org/tag/graphene/feed/",
-      "http://blog.pnas.org/tag/heart-rate/feed/",
-      "http://blog.pnas.org/tag/heat-shock-protein/feed/",
-      "http://blog.pnas.org/tag/hologenome/feed/",
-      "http://blog.pnas.org/tag/human-evolution/feed/",
-      "http://blog.pnas.org/tag/insects/feed/",
-      "http://blog.pnas.org/tag/ivacaftor/feed/",
-      "http://blog.pnas.org/tag/leucine-rich-repeat-protein/feed/",
-      "http://blog.pnas.org/tag/messenger-rna/feed/",
-      "http://blog.pnas.org/tag/microbe/feed/",
-      "http://blog.pnas.org/tag/microbiome/feed/",
-      "http://blog.pnas.org/tag/model/feed/",
-      "http://blog.pnas.org/tag/narrative/feed/",
-      "http://blog.pnas.org/tag/neurodegenerative-disease/feed/",
-      "http://blog.pnas.org/tag/neurons/feed/",
-      "http://blog.pnas.org/tag/nitrogen/feed/",
-      "http://blog.pnas.org/tag/nucleic-acid/feed/",
-      "http://blog.pnas.org/tag/paleontology/feed/",
-      "http://blog.pnas.org/tag/pcr/feed/",
-      "http://blog.pnas.org/tag/photoabsorber/feed/",
-      "http://blog.pnas.org/tag/phylogenetic-tree/feed/",
-      "http://blog.pnas.org/tag/politics/feed/",
-      "http://blog.pnas.org/tag/potentiator/feed/",
-      "http://blog.pnas.org/tag/precipitationshed/feed/",
-      "http://blog.pnas.org/tag/proprioception/feed/",
-      "http://blog.pnas.org/tag/racial-profiling/feed/",
-      "http://blog.pnas.org/tag/rainforest/feed/",
-      "http://blog.pnas.org/tag/rdx/feed/",
-      "http://blog.pnas.org/tag/reforestation/feed/",
-      "http://blog.pnas.org/tag/salmonella-enterica-serovar-typhimurium/feed/",
-      "http://blog.pnas.org/tag/schizophrenia/feed/",
-      "http://blog.pnas.org/tag/science-communication/feed/",
-      "http://blog.pnas.org/tag/self-infection/feed/",
-      "http://blog.pnas.org/tag/sirna/feed/",
-      "http://blog.pnas.org/tag/social-behavior/feed/",
-      "http://blog.pnas.org/tag/stories/feed/",
-      "http://blog.pnas.org/tag/subspecies/feed/",
-      "http://blog.pnas.org/tag/superballistic/feed/",
-      "http://blog.pnas.org/tag/synaptic-adhesion-proteins/feed/",
-      "http://blog.pnas.org/tag/trp1/feed/",
-      "http://blog.pnas.org/tag/trp2/feed/",
-      "http://blog.pnas.org/tag/vesicle/feed/",
-      "http://blog.pnas.org/tag/vps35/feed/",
-      "http://blog.pnas.org/tag/wheat/feed/",
-      "http://blog.pnas.org/tag/wildlife/feed/",
-      "https://blog.pnas.org/2019/11/intensive-agriculture-changes-the-soil-microbiome/feed/",
-      "https://blog.pnas.org/2021/02/noncoding-dna-shown-to-underlie-function-cause-limb-malformations/feed/",
-      "https://blog.pnas.org/2021/03/massive-study-suggests-chimp-populations-mixed-more-recently-than-previously-reported/feed/",
-      "https://blog.pnas.org/2021/03/mutations-in-metabolic-genes-can-cause-antibiotic-resistance/feed/",
-      "https://blog.pnas.org/2021/09/an-algorithm-suggests-a-sidewalk-space-redesign-to-make-cities-safer-for-pedestrians/feed/",
-      "https://blog.pnas.org/author/cbeans/feed/",
-      "https://blog.pnas.org/author/dadam/feed/",
-      "https://blog.pnas.org/author/lpeeples/feed/",
-      "https://blog.pnas.org/category/animal-behavior/feed/",
-      "https://blog.pnas.org/category/astrobiology/feed/",
-      "https://blog.pnas.org/category/astronomy/feed/",
-      "https://blog.pnas.org/category/biochemistry/feed/",
-      "https://blog.pnas.org/category/biophysics-and-computational-biology/feed/",
-      "https://blog.pnas.org/category/condensed-matter-physics/feed/",
-      "https://blog.pnas.org/category/developmental-biology/feed/",
-      "https://blog.pnas.org/category/earth-atmospheric-and-planetary-sciences/feed/",
-      "https://blog.pnas.org/category/economic-sciences/feed/",
-      "https://blog.pnas.org/category/editorial/feed/",
-      "https://blog.pnas.org/category/energy/feed/",
-      "https://blog.pnas.org/category/engineering/feed/",
-      "https://blog.pnas.org/category/environmental-sciences/feed/",
-      "https://blog.pnas.org/category/evolution/feed/",
-      "https://blog.pnas.org/category/genetics/feed/",
-      "https://blog.pnas.org/category/immunology/feed/",
-      "https://blog.pnas.org/category/infectious-disease/feed/",
-      "https://blog.pnas.org/category/inner-workings/feed/",
-      "https://blog.pnas.org/category/journal-club/feed/",
-      "https://blog.pnas.org/category/mathematics/feed/",
       "https://blog.pnas.org/category/news-feature/feed/",
-      "https://blog.pnas.org/category/opinion/feed/",
-      "https://blog.pnas.org/category/pharmacology/feed/",
-      "https://blog.pnas.org/category/physics/feed/",
-      "https://blog.pnas.org/category/political-science/feed/",
-      "https://blog.pnas.org/category/population-biology/feed/",
-      "https://blog.pnas.org/category/psychological-and-cognitive-sciences/feed/",
-      "https://blog.pnas.org/category/quantum-mechanics/feed/",
-      "https://blog.pnas.org/category/science-and-culture/feed/",
-      "https://blog.pnas.org/category/statistics/feed/",
-      "https://blog.pnas.org/category/sustainability-science/feed/",
-      "https://blog.pnas.org/category/uncategorized/feed/",
-      "https://blog.pnas.org/category/visual-science/feed/",
+      "http://blog.pnas.org/tag/allosteric-inhibition/feed/",
       "https://blog.pnas.org/feed/",
-      "https://blog.pnas.org/tag/acacia/feed/",
-      "https://blog.pnas.org/tag/adaptive-management/feed/",
-      "https://blog.pnas.org/tag/agriculture/feed/",
-      "https://blog.pnas.org/tag/alien-species/feed/",
-      "https://blog.pnas.org/tag/altruism/feed/",
-      "https://blog.pnas.org/tag/amyloid-fibrils/feed/",
-      "https://blog.pnas.org/tag/antibiotics/feed/",
-      "https://blog.pnas.org/tag/antigen/feed/",
-      "https://blog.pnas.org/tag/archaeology/feed/",
-      "https://blog.pnas.org/tag/artificial-intelligence/feed/",
-      "https://blog.pnas.org/tag/bacteriophage/feed/",
-      "https://blog.pnas.org/tag/biodiversity-loss/feed/",
-      "https://blog.pnas.org/tag/bioengineering/feed/",
-      "https://blog.pnas.org/tag/blastoid/feed/",
-      "https://blog.pnas.org/tag/botany/feed/",
-      "https://blog.pnas.org/tag/brain/feed/",
-      "https://blog.pnas.org/tag/carbon-offset/feed/",
-      "https://blog.pnas.org/tag/carbon-payment/feed/",
-      "https://blog.pnas.org/tag/cell-surface-proteins/feed/",
-      "https://blog.pnas.org/tag/chesapeake-bay/feed/",
-      "https://blog.pnas.org/tag/circadian-rhythms/feed/",
-      "https://blog.pnas.org/tag/city-planning/feed/",
-      "https://blog.pnas.org/tag/climate-change/feed/",
-      "https://blog.pnas.org/tag/cocoa/feed/",
-      "https://blog.pnas.org/tag/coevolution/feed/",
-      "https://blog.pnas.org/tag/community-forestry/feed/",
-      "https://blog.pnas.org/tag/cover-crops/feed/",
-      "https://blog.pnas.org/tag/deep-sea/feed/",
-      "https://blog.pnas.org/tag/dispersal/feed/",
-      "https://blog.pnas.org/tag/droplets/feed/",
-      "https://blog.pnas.org/tag/durable-dominance/feed/",
-      "https://blog.pnas.org/tag/ecosystem/feed/",
+      "https://blog.pnas.org/category/physics/feed/",
       "https://blog.pnas.org/tag/education/feed/",
       "https://blog.pnas.org/tag/eeg/feed/",
-      "https://blog.pnas.org/tag/estuary/feed/",
-      "https://blog.pnas.org/tag/extreme-weather/feed/",
       "https://blog.pnas.org/tag/facemask/feed/",
-      "https://blog.pnas.org/tag/fertile-crescent/feed/",
-      "https://blog.pnas.org/tag/fertilizer/feed/",
-      "https://blog.pnas.org/tag/flood/feed/",
-      "https://blog.pnas.org/tag/fluid-dynamics/feed/",
-      "https://blog.pnas.org/tag/foreign-policy/feed/",
-      "https://blog.pnas.org/tag/gene/feed/",
-      "https://blog.pnas.org/tag/genome/feed/",
-      "https://blog.pnas.org/tag/greenhouse-gas/feed/",
-      "https://blog.pnas.org/tag/heart-rate/feed/",
-      "https://blog.pnas.org/tag/heliophysics/feed/",
-      "https://blog.pnas.org/tag/host/feed/",
-      "https://blog.pnas.org/tag/hydroxycholoroquine/feed/",
-      "https://blog.pnas.org/tag/ice/feed/",
-      "https://blog.pnas.org/tag/ion-channel/feed/",
-      "https://blog.pnas.org/tag/irrigation/feed/",
-      "https://blog.pnas.org/tag/kalahari-desert/feed/",
-      "https://blog.pnas.org/tag/machine-learning/feed/",
-      "https://blog.pnas.org/tag/management-practice/feed/",
-      "https://blog.pnas.org/tag/metabolism/feed/",
-      "https://blog.pnas.org/tag/mining/feed/",
-      "https://blog.pnas.org/tag/mitosis/feed/",
-      "https://blog.pnas.org/tag/model/feed/",
-      "https://blog.pnas.org/tag/modern-human/feed/",
-      "https://blog.pnas.org/tag/mouse-embryo/feed/",
-      "https://blog.pnas.org/tag/nanoparticles/feed/",
-      "https://blog.pnas.org/tag/neural-fingerprint/feed/",
-      "https://blog.pnas.org/tag/nist/feed/",
-      "https://blog.pnas.org/tag/ntl8/feed/",
-      "https://blog.pnas.org/tag/nucleic-acid/feed/",
-      "https://blog.pnas.org/tag/optical-tweezers/feed/",
-      "https://blog.pnas.org/tag/organ-transplant/feed/",
-      "https://blog.pnas.org/tag/panspermia/feed/",
-      "https://blog.pnas.org/tag/parasite/feed/",
-      "https://blog.pnas.org/tag/phage/feed/",
-      "https://blog.pnas.org/tag/photons/feed/",
-      "https://blog.pnas.org/tag/plastic/feed/",
-      "https://blog.pnas.org/tag/population-dynamics/feed/",
-      "https://blog.pnas.org/tag/pre-implantation-embryo/feed/",
-      "https://blog.pnas.org/tag/predator/feed/",
-      "https://blog.pnas.org/tag/predictive-indicators/feed/",
-      "https://blog.pnas.org/tag/prion/feed/",
-      "https://blog.pnas.org/tag/protein/feed/",
-      "https://blog.pnas.org/tag/pulsar/feed/",
-      "https://blog.pnas.org/tag/racial-profiling/feed/",
-      "https://blog.pnas.org/tag/redd/feed/",
-      "https://blog.pnas.org/tag/remote-sensing/feed/",
-      "https://blog.pnas.org/tag/riot/feed/",
-      "https://blog.pnas.org/tag/rna-plant-virus/feed/",
-      "https://blog.pnas.org/tag/rubber-band/feed/",
-      "https://blog.pnas.org/tag/salamander/feed/",
-      "https://blog.pnas.org/tag/sex-chromosomes/feed/",
-      "https://blog.pnas.org/tag/social-behavior/feed/",
-      "https://blog.pnas.org/tag/stories/feed/",
-      "https://blog.pnas.org/tag/streptomyces/feed/",
-      "https://blog.pnas.org/tag/strontium/feed/",
-      "https://blog.pnas.org/tag/superballistic/feed/",
-      "https://blog.pnas.org/tag/swine-flu/feed/",
-      "https://blog.pnas.org/tag/synchronization/feed/",
-      "https://blog.pnas.org/tag/tomato/feed/",
-      "https://blog.pnas.org/tag/ultraweak-forces/feed/",
-      "https://blog.pnas.org/tag/vacuum-friction/feed/",
-      "https://blog.pnas.org/tag/wave-power/feed/",
-      "https://blog.pnas.org/tag/wetting/feed/"
+      "https://blog.pnas.org/tag/heart-rate/feed/"
     ],
     "bme.hu": [
-      "http://www.bme.hu/rss.xml",
-      "http://www.bme.hu/rss_en.xml",
       "https://www.bme.hu/rss.xml",
       "https://www.bme.hu/rss_en.xml"
     ],
     "boon.hu": [
       "https://boon.hu/feed/",
-      "https://www.boon.hu/feed",
-      "https://www.boon.hu/feed/"
+      "https://www.boon.hu/feed"
     ],
     "borsonline.hu": [
-      "http://www.borsonline.hu/rss",
-      "https://www.borsonline.hu/publicapi/hu/rss/bors/articles",
-      "https://www.borsonline.hu/rss"
+      "https://www.borsonline.hu/rss",
+      "https://www.borsonline.hu/publicapi/hu/rss/bors/articles"
     ],
     "bringasport.hu": [
       "https://bringasport.hu/feed/"
@@ -470,8 +189,8 @@
       "https://cms.fmc.hu/posts/rss"
     ],
     "cnc.hu": [
-      "https://www.cnc.hu/category/hirek/cnc-blog/feed/",
-      "https://www.cnc.hu/feed/"
+      "https://www.cnc.hu/feed/",
+      "https://www.cnc.hu/category/hirek/cnc-blog/feed/"
     ],
     "computertrends.hu": [
       "https://www.computertrends.hu/site/rss/rss.xml"
@@ -498,14 +217,12 @@
     "divany.hu": [
       "https://divany.hu/24ora/rss/",
       "https://divany.hu/lajfhekk/rss/default",
+      "https://divany.hu/offline/rss/default",
+      "https://divany.hu/szuloseg/rss/default",
       "https://divany.hu/lajfhekk/rss/default/?token=7ee1e69f968dfe57269d19648b0b05dc",
       "https://divany.hu/lajfhekk/rss/default/?token=c46fef098bd64802f55f8d782a1f3cfe",
-      "https://divany.hu/offline/rss/default",
       "https://divany.hu/offline/rss/default/?token=30926116b36398e5260b89b2f51d70d7",
-      "https://divany.hu/offline/rss/default/?token=c29fce070b5880a96f74ad50bb7562fc",
-      "https://divany.hu/szuloseg/rss/default",
-      "https://divany.hu/szuloseg/rss/default/?token=2ce8f292532141f11338e25cfa17f173",
-      "https://divany.hu/szuloseg/rss/default/?token=75d4fd61da8855352892d9c759c4efe9"
+      "https://divany.hu/offline/rss/default/?token=c29fce070b5880a96f74ad50bb7562fc"
     ],
     "dtvnews.hu": [
       "https://dtvnews.hu/rss.xml",
@@ -524,7 +241,6 @@
       "https://www.economx.hu/feed/mindencikk.xml"
     ],
     "eduline.hu": [
-      "http://eduline.hu/rss.aspx",
       "https://eduline.hu/rss",
       "https://eduline.hu/rss.aspx"
     ],
@@ -536,8 +252,8 @@
       "https://www.egeszsegkalauz.hu/rss"
     ],
     "egriugyek.hu": [
-      "https://egriugyek.hu/index.php?option=com_jmap&view=sitemap&format=rss",
-      "https://egriugyek.hu/rss"
+      "https://egriugyek.hu/rss",
+      "https://egriugyek.hu/index.php?option=com_jmap&view=sitemap&format=rss"
     ],
     "elle.hu": [
       "https://elle.hu/rss"
@@ -553,15 +269,13 @@
     ],
     "esemenymenedzser.hu": [
       "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/2.html?format=feed",
+      "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/3.html?format=feed",
+      "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/4.html?format=feed",
       "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/2.html?format=feed&type=atom",
       "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/2.html?format=feed&type=rss",
-      "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/3.html?format=feed",
       "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/3.html?format=feed&type=atom",
       "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/3.html?format=feed&type=rss",
-      "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/4.html?format=feed",
-      "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/4.html?format=feed&type=atom",
-      "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/4.html?format=feed&type=rss",
-      "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/5/5.html?format=feed&type=rss"
+      "https://esemenymenedzser.hu/esemenymenedzser-rss/itemlist/date/2025/12/4.html?format=feed&type=atom"
     ],
     "esport1.hu": [
       "https://esport1.hu/rss"
@@ -580,12 +294,12 @@
     ],
     "femina.hu": [
       "https://femina.hu/24ora/rss",
-      "https://femina.hu/24ora/rss/?token=f2602902a9208ae48a4691e57df6e749",
-      "https://femina.hu/egeszseg/rss/",
       "https://femina.hu/gyerek/rss/",
+      "https://femina.hu/terasz/rss/",
+      "https://femina.hu/egeszseg/rss/",
       "https://femina.hu/kapcsolat/rss/",
       "https://femina.hu/szepseg/rss/",
-      "https://femina.hu/terasz/rss/"
+      "https://femina.hu/24ora/rss/?token=f2602902a9208ae48a4691e57df6e749"
     ],
     "feol.hu": [
       "https://www.feol.hu/feed/"
@@ -597,8 +311,8 @@
       "https://www.filmtekercs.hu/feed"
     ],
     "filmtett.ro": [
-      "https://filmtett.ro/cikkek/feed",
       "https://filmtett.ro/feed",
+      "https://filmtett.ro/cikkek/feed",
       "https://filmtett.ro/rss/cikkek.xml"
     ],
     "fintech.hu": [
@@ -614,8 +328,7 @@
       "https://cms.fmc.hu/posts/rss"
     ],
     "fnc.hu": [
-      "https://fnc.hu/feed/",
-      "https://fovarosinagycirkusz.hu/feed/"
+      "https://fnc.hu/feed/"
     ],
     "forbes.hu": [
       "https://forbes.hu/feed/",
@@ -628,8 +341,7 @@
       "https://funzine.hu/feed/"
     ],
     "g7.hu": [
-      "https://g7.hu/feed/",
-      "https://telex.hu/rss"
+      "https://g7.hu/feed/"
     ],
     "gamechannel.hu": [
       "https://www.gamechannel.hu/rss/rss.php"
@@ -638,8 +350,8 @@
       "https://www.gamekapocs.hu/rss"
     ],
     "gamer365.hu": [
-      "https://www.gamer365.hu/blog.xml",
-      "https://www.gamer365.hu/rss.xml"
+      "https://www.gamer365.hu/rss.xml",
+      "https://www.gamer365.hu/blog.xml"
     ],
     "glamour.hu": [
       "https://www.glamour.hu/rss"
@@ -655,37 +367,17 @@
       "https://gyongyos.hu/rovat/palyazatok/feed/"
     ],
     "gyongyosma.hu": [
-      "https://gyongyos.hu/rovat/kozlemenyek/feed/",
-      "https://gyongyos.hu/rovat/palyazatok/feed/",
       "https://gyongyosma.hu/feed/"
     ],
     "haborumuveszete.hu": [
       "https://www.haborumuveszete.hu/rss/atom",
-      "https://www.haborumuveszete.hu/rss/atom/egyeb-haditechnikai-hirek",
-      "https://www.haborumuveszete.hu/rss/atom/egyeb-haditechnikai-hirek/egyeb-hirek",
-      "https://www.haborumuveszete.hu/rss/atom/egyeb-haditechnikai-hirek/regi-art-of-war",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-gurul",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-lo",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-repul",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-robban-es-mergez",
-      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg",
-      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg/alakulatok-hirei",
-      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg/elo-tortenelem",
-      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg/hosz-hirei",
       "https://www.haborumuveszete.hu/rss/rss2",
-      "https://www.haborumuveszete.hu/rss/rss2/egyeb-haditechnikai-hirek",
-      "https://www.haborumuveszete.hu/rss/rss2/egyeb-haditechnikai-hirek/egyeb-hirek",
-      "https://www.haborumuveszete.hu/rss/rss2/egyeb-haditechnikai-hirek/regi-art-of-war",
+      "https://www.haborumuveszete.hu/rss/atom/fegyverek",
+      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg",
       "https://www.haborumuveszete.hu/rss/rss2/fegyverek",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-lo",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-repul",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-robban-es-mergez",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-uszik",
       "https://www.haborumuveszete.hu/rss/rss2/magyar-honvedseg",
-      "https://www.haborumuveszete.hu/rss/rss2/magyar-honvedseg/alakulatok-hirei",
-      "https://www.haborumuveszete.hu/rss/rss2/magyar-honvedseg/elo-tortenelem",
-      "https://www.haborumuveszete.hu/rss/rss2/magyar-honvedseg/hosz-hirei"
+      "https://www.haborumuveszete.hu/rss/atom/egyeb-haditechnikai-hirek",
+      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-gurul"
     ],
     "hajdupress.hu": [
       "https://hajdupress.hu/feed"
@@ -704,8 +396,7 @@
     ],
     "haon.hu": [
       "https://haon.hu/feed/",
-      "https://www.haon.hu/feed",
-      "https://www.haon.hu/feed/"
+      "https://www.haon.hu/feed"
     ],
     "hardrock.hu": [
       "https://hardrock.hu/feed/"
@@ -740,25 +431,20 @@
     ],
     "hirek.prim.hu": [
       "https://hirek.prim.hu/rss",
-      "https://hirek.prim.hu/rss-legfontosabb",
-      "https://hirek.prim.hu/rss/",
-      "https://letoltes.blog.hu/atom",
-      "https://letoltes.blog.hu/rss",
-      "https://letoltes.blog.hu/rss2",
-      "https://letoltes.prim.hu/rss"
+      "https://letoltes.prim.hu/rss",
+      "https://hirek.prim.hu/rss-legfontosabb"
     ],
     "hiros.hu": [
-      "https://hiros.hu/cimke/hiros-podcast/feed/",
-      "https://hiros.hu/feed/"
+      "https://hiros.hu/feed/",
+      "https://hiros.hu/cimke/hiros-podcast/feed/"
     ],
     "hirtv.hu": [
       "https://hirtv.hu/rss",
-      "https://hirtv.hu/rss2/",
-      "https://hirtv.origo.hu/publicapi/hu/rss/hirtv/articles"
+      "https://hirtv.hu/rss2/"
     ],
     "hitradio.hu": [
-      "https://hitradio.hu/rss/",
-      "https://www.hitradio.hu/latest/rss/"
+      "https://www.hitradio.hu/latest/rss/",
+      "https://hitradio.hu/rss/"
     ],
     "honvedelem.hu": [
       "https://honvedelem.hu/rss",
@@ -780,80 +466,34 @@
       "https://hu.motorsport.com/rss/all/news/?eid=hu",
       "https://hu.motorsport.com/rss/all/photos/",
       "https://hu.motorsport.com/rss/all/videos/",
-      "https://hu.motorsport.com/rss/category/f1/news/?eid=hu",
       "https://hu.motorsport.com/rss/esports/news/",
-      "https://hu.motorsport.com/rss/esports/photos/",
-      "https://hu.motorsport.com/rss/esports/videos/",
       "https://hu.motorsport.com/rss/f1/news/",
-      "https://hu.motorsport.com/rss/f1/photos/",
-      "https://hu.motorsport.com/rss/f1/videos/",
       "https://hu.motorsport.com/rss/f1biz/news/",
-      "https://hu.motorsport.com/rss/formula-e/news/",
-      "https://hu.motorsport.com/rss/formula-e/photos/",
-      "https://hu.motorsport.com/rss/formula-e/videos/",
-      "https://hu.motorsport.com/rss/google/",
-      "https://hu.motorsport.com/rss/hazai/news/",
-      "https://hu.motorsport.com/rss/hazai/photos/",
-      "https://hu.motorsport.com/rss/hazai/videos/",
-      "https://hu.motorsport.com/rss/livefeed/news/",
-      "https://hu.motorsport.com/rss/livefeed/photos/",
-      "https://hu.motorsport.com/rss/livefeed/videos/",
-      "https://hu.motorsport.com/rss/motogp/news/",
-      "https://hu.motorsport.com/rss/motogp/photos/",
-      "https://hu.motorsport.com/rss/motogp/videos/",
-      "https://hu.motorsport.com/rss/other-cars/news/",
-      "https://hu.motorsport.com/rss/other-cars/photos/",
-      "https://hu.motorsport.com/rss/other-cars/videos/",
-      "https://hu.motorsport.com/rss/techzona/news/"
+      "https://hu.motorsport.com/rss/hazai/news/"
     ],
     "hungarianconservative.com": [
       "https://www.hungarianconservative.com/feed/"
     ],
     "hungarytoday.hu": [
-      "http://hungarytoday.hu/feed/",
-      "https://hungarytoday.hu/category/opinion/blog/feed/",
-      "https://hungarytoday.hu/feed/"
+      "https://hungarytoday.hu/feed/",
+      "https://hungarytoday.hu/category/opinion/blog/feed/"
     ],
     "hvg.hu": [
-      "http://adozona.hu/rss",
-      "http://eduline.hu/rss.aspx",
-      "http://hvg.hu/rss/cegauto",
-      "http://hvg.hu/rss/enesacegem",
-      "http://hvg.hu/rss/gazdasag",
-      "http://hvg.hu/rss/itthon",
-      "http://hvg.hu/rss/kkv",
-      "http://hvg.hu/rss/kultura",
-      "http://hvg.hu/rss/nagyitas",
-      "http://hvg.hu/rss/sport",
-      "http://hvg.hu/rss/tudomany",
-      "http://hvg.hu/rss/velemeny",
-      "http://hvg.hu/rss/vilag",
-      "https://adozona.hu/rss",
-      "https://eduline.hu/rss",
-      "https://eduline.hu/rss.aspx",
       "https://hvg.hu/rss",
-      "https://hvg.hu/rss.aspx",
       "https://hvg.hu/rss/cegauto",
-      "https://hvg.hu/rss/elet",
       "https://hvg.hu/rss/enesacegem",
       "https://hvg.hu/rss/gazdasag",
-      "https://hvg.hu/rss/hvgkonyvek",
       "https://hvg.hu/rss/itthon",
       "https://hvg.hu/rss/kkv",
       "https://hvg.hu/rss/kultura",
-      "https://hvg.hu/rss/nagyitas",
-      "https://hvg.hu/rss/sport",
-      "https://hvg.hu/rss/tudomany",
-      "https://hvg.hu/rss/velemeny",
-      "https://hvg.hu/rss/vilag",
-      "https://karrierplusz.jobline.hu/rss"
+      "https://hvg.hu/rss/nagyitas"
     ],
     "hwsw.hu": [
       "https://www.hwsw.hu/feed"
     ],
     "igenyesferfi.hu": [
-      "https://igenyesferfi.hu/cimkek/igenyes-ferfi-podcast/feed",
-      "https://igenyesferfi.hu/feed"
+      "https://igenyesferfi.hu/feed",
+      "https://igenyesferfi.hu/cimkek/igenyes-ferfi-podcast/feed"
     ],
     "iho.hu": [
       "https://iho.hu/rss",
@@ -862,28 +502,21 @@
       "https://iho.hu/rss/vasut"
     ],
     "impressmagazin.hu": [
-      "http://impressmagazin.hu/feed/",
       "https://impressmagazin.hu/feed/"
     ],
     "in.hu": [
-      "https://in.hu/feeds/feed.rss",
-      "https://in.hu/rss/"
+      "https://in.hu/rss/",
+      "https://in.hu/feeds/feed.rss"
     ],
     "index.hu": [
+      "https://index.hu/tech/rss/",
       "https://index.hu/24ora/rss/",
       "https://index.hu/belfold/rss/",
-      "https://index.hu/belfold/rss/default",
-      "https://index.hu/gazdasag/rss/default",
       "https://index.hu/kultur/rss/",
+      "https://index.hu/sport/rss/",
       "https://index.hu/sport/forma1/rss/",
       "https://index.hu/sport/futball/2024/eb/rss/",
-      "https://index.hu/sport/futball/rss/",
-      "https://index.hu/sport/jegkorong/rss/",
-      "https://index.hu/sport/kajak-kenu/rss/",
-      "https://index.hu/sport/rss/",
-      "https://index.hu/sport/uszas/rss/",
-      "https://index.hu/tech/rss/",
-      "https://index.hu/tudomany/rss/main"
+      "https://index.hu/sport/futball/rss/"
     ],
     "infostart.hu": [
       "https://infostart.hu/24ora/rss",
@@ -893,38 +526,7 @@
       "https://infostart.hu/eletmod/rss",
       "https://infostart.hu/gazdasag/rss",
       "https://infostart.hu/inforadio/adoinfo/rss",
-      "https://infostart.hu/inforadio/befuto/rss",
-      "https://infostart.hu/inforadio/brusszeli-het/rss",
-      "https://infostart.hu/inforadio/celegyenes/rss",
-      "https://infostart.hu/inforadio/csaladi-het/rss",
-      "https://infostart.hu/inforadio/delutani-hirpercek/rss",
-      "https://infostart.hu/inforadio/energiavilag/rss",
-      "https://infostart.hu/inforadio/ep-percek/rss",
-      "https://infostart.hu/inforadio/fovarosi-mozaik/rss",
-      "https://infostart.hu/inforadio/golvonal/rss",
-      "https://infostart.hu/inforadio/hetes/rss",
-      "https://infostart.hu/inforadio/katedra/rss",
-      "https://infostart.hu/inforadio/konyvpercek/rss",
-      "https://infostart.hu/inforadio/kultur-percek/rss",
-      "https://infostart.hu/inforadio/okosvilag/rss",
-      "https://infostart.hu/inforadio/orvosmeteorologiai-percek/rss",
-      "https://infostart.hu/inforadio/otkarika/rss",
-      "https://infostart.hu/inforadio/paragrafus/rss",
-      "https://infostart.hu/inforadio/parbeszed-a-gazdasagrol/rss",
-      "https://infostart.hu/inforadio/polopercek/rss",
-      "https://infostart.hu/inforadio/szigma-a-holnap-vilaga/rss",
-      "https://infostart.hu/inforadio/uzleti-reggeli-magazin/rss",
-      "https://infostart.hu/inforadio/vallalatok-es-piacok/rss",
-      "https://infostart.hu/inforadio/vegyesuszas/rss",
-      "https://infostart.hu/inforadio/vilagszam/rss",
-      "https://infostart.hu/inforadio/vilagtukor/rss",
-      "https://infostart.hu/inforadio/vivopercek/rss",
-      "https://infostart.hu/inforadio/viztukor/rss",
-      "https://infostart.hu/kulfold/rss",
-      "https://infostart.hu/kultura/rss",
-      "https://infostart.hu/sport/rss",
-      "https://infostart.hu/tudomany/rss",
-      "https://infostart.hu/tudositoink/rss"
+      "https://infostart.hu/inforadio/befuto/rss"
     ],
     "iotmagazin.hu": [
       "https://iotmagazin.hu/feed/"
@@ -947,48 +549,12 @@
     "jetfly.hu": [
       "https://www.jetfly.hu/rss/atom",
       "https://www.jetfly.hu/rss/atom/egyeb",
-      "https://www.jetfly.hu/rss/atom/egyeb/az-urvilag-hirei",
-      "https://www.jetfly.hu/rss/atom/egyeb/egyeb-repulos-hirek",
-      "https://www.jetfly.hu/rss/atom/egyeb/regi-jetfly",
       "https://www.jetfly.hu/rss/atom/egyeb/reptar",
-      "https://www.jetfly.hu/rss/atom/katonai-repules",
-      "https://www.jetfly.hu/rss/atom/katonai-repules/katonai-tipusok",
-      "https://www.jetfly.hu/rss/atom/katonai-repules/legierok",
       "https://www.jetfly.hu/rss/atom/legter",
-      "https://www.jetfly.hu/rss/atom/legter/mh-59.-kecskemet",
-      "https://www.jetfly.hu/rss/atom/legter/mh-86.-szolnok",
-      "https://www.jetfly.hu/rss/atom/legter/mh-papa-bazisrepuloter",
-      "https://www.jetfly.hu/rss/atom/polgari-repules",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/budapest-airport",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/legitarsasagok",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/polgari-tipusok",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/repuloterek",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/sportrepules",
       "https://www.jetfly.hu/rss/atom/repulonapok",
-      "https://www.jetfly.hu/rss/atom/repulonapok/hazai",
-      "https://www.jetfly.hu/rss/atom/repulonapok/nemzetkozi",
       "https://www.jetfly.hu/rss/rss2",
       "https://www.jetfly.hu/rss/rss2/egyeb",
-      "https://www.jetfly.hu/rss/rss2/egyeb/az-urvilag-hirei",
-      "https://www.jetfly.hu/rss/rss2/egyeb/egyeb-repulos-hirek",
-      "https://www.jetfly.hu/rss/rss2/egyeb/regi-jetfly",
-      "https://www.jetfly.hu/rss/rss2/egyeb/reptar",
-      "https://www.jetfly.hu/rss/rss2/katonai-repules",
-      "https://www.jetfly.hu/rss/rss2/katonai-repules/katonai-tipusok",
-      "https://www.jetfly.hu/rss/rss2/katonai-repules/legierok",
-      "https://www.jetfly.hu/rss/rss2/legter",
-      "https://www.jetfly.hu/rss/rss2/legter/mh-59.-kecskemet",
-      "https://www.jetfly.hu/rss/rss2/legter/mh-86.-szolnok",
-      "https://www.jetfly.hu/rss/rss2/legter/mh-papa-bazisrepuloter",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/budapest-airport",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/legitarsasagok",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/polgari-tipusok",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/repuloterek",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/sportrepules",
-      "https://www.jetfly.hu/rss/rss2/repulonapok",
-      "https://www.jetfly.hu/rss/rss2/repulonapok/hazai",
-      "https://www.jetfly.hu/rss/rss2/repulonapok/nemzetkozi"
+      "https://www.jetfly.hu/rss/rss2/egyeb/reptar"
     ],
     "jewlicious.com": [
       "http://jewlicious.com/feed/"
@@ -1003,18 +569,14 @@
       "https://kanizsamediahaz.hu/rss"
     ],
     "kapos.hu": [
-      "https://kapos.hu/rss/hirek/egeszsegugyi_anyagok.xml",
       "https://kapos.hu/rss/hirek/gazdasag.xml",
       "https://kapos.hu/rss/hirek/idojaras.xml",
       "https://kapos.hu/rss/hirek/kek_hirek.xml",
       "https://kapos.hu/rss/hirek/kis_szines.xml",
       "https://kapos.hu/rss/hirek/kultura.xml",
-      "https://kapos.hu/rss/hirek/legfrissebb_hirek.xml",
-      "https://kapos.hu/rss/hirek/olvasoink_kerdeztek.xml",
       "https://kapos.hu/rss/hirek/politika.xml",
       "https://kapos.hu/rss/hirek/pont_nektek.xml",
-      "https://kapos.hu/rss/hirek/reklam.xml",
-      "https://kapos.hu/rss/hirek/sport.xml"
+      "https://kapos.hu/rss/hirek/reklam.xml"
     ],
     "kaposvarmost.hu": [
       "https://kaposvarmost.hu/rss"
@@ -1029,8 +591,8 @@
       "https://karrierplusz.jobline.hu/rss"
     ],
     "kecsup.hu": [
-      "https://kecsup.hu/cimke/kecsup-hirek-kozgyules-podcast/feed/",
-      "https://kecsup.hu/feed/"
+      "https://kecsup.hu/feed/",
+      "https://kecsup.hu/cimke/kecsup-hirek-kozgyules-podcast/feed/"
     ],
     "kemma.hu": [
       "https://www.kemma.hu/feed/"
@@ -1045,10 +607,10 @@
       "https://www.kisalfold.hu/feed/"
     ],
     "kiskegyed.hu": [
-      "https://www.kiskegyed.hu/csalad?feed=true&category=/csalad",
-      "https://www.kiskegyed.hu/eletmod?feed=true&category=/eletmod",
       "https://www.kiskegyed.hu/rss",
-      "https://www.kiskegyed.hu/static/rss/ossz.xml"
+      "https://www.kiskegyed.hu/static/rss/ossz.xml",
+      "https://www.kiskegyed.hu/csalad?feed=true&category=%2Fcsalad",
+      "https://www.kiskegyed.hu/eletmod?feed=true&category=%2Feletmod"
     ],
     "koponyeg.hu": [
       "https://koponyeg.hu/publicapi/hu/rss/koponyeg/articles"
@@ -1060,23 +622,18 @@
       "https://kriptoakademia.com/feed"
     ],
     "kronikaonline.ro": [
-      "https://kronika.ro/rss/kronika_hirek.xml",
-      "https://kronikaonline.ro/rss/kronika_hirek.xml",
-      "https://media.szekelyhon.ro/rss/kronika_hirek.xml",
-      "https://media.szekelyhon.ro/rss/szekelyhon_hirek.xml"
+      "https://kronikaonline.ro/rss/kronika_hirek.xml"
     ],
     "kultura.hu": [
-      "http://kultura.hu/feed/",
-      "https://kultura.hu/feed",
-      "https://kultura.hu/feed/"
+      "https://kultura.hu/feed"
     ],
     "kulturaonline.hu": [
       "https://kulturaonline.hu/?rss=all"
     ],
     "kulturpart.hu": [
       "https://kulturpart.hu/atom",
-      "https://kulturpart.hu/rss/kulturpart_osszes.xml",
-      "https://kulturpart.hu/rss2"
+      "https://kulturpart.hu/rss2",
+      "https://kulturpart.hu/rss/kulturpart_osszes.xml"
     ],
     "lakaskultura.hu": [
       "https://www.lakaskultura.hu/feed/"
@@ -1085,11 +642,11 @@
       "https://www.lakmusz.hu/feed/"
     ],
     "langolo.hu": [
+      "https://langolo.hu/feed/",
       "https://langolo.hu/category/betuk/feed/",
       "https://langolo.hu/category/gitarok/feed/",
       "https://langolo.hu/category/popcorn/feed/",
       "https://langolo.hu/category/robotok/feed/",
-      "https://langolo.hu/feed/",
       "https://langolo.hu/tag/mcdonalds-budapest-open-mic-podcast/feed/"
     ],
     "letoltes.blog.hu": [
@@ -1099,48 +656,21 @@
       "https://letoltes.prim.hu/rss"
     ],
     "life.hu": [
+      "https://www.life.hu/contentpartner/rss/lifehu/life.xml",
+      "https://www.life.hu/publicapi/hu/rss/life/articles",
       "https://www.life.hu/contentpartner/rss/lifehu/life-egeszseg.xml",
       "https://www.life.hu/contentpartner/rss/lifehu/life-eletmod.xml",
       "https://www.life.hu/contentpartner/rss/lifehu/life-hirek.xml",
       "https://www.life.hu/contentpartner/rss/lifehu/life-intim.xml",
-      "https://www.life.hu/contentpartner/rss/lifehu/life-szorakozz.xml",
-      "https://www.life.hu/contentpartner/rss/lifehu/life.xml",
-      "https://www.life.hu/publicapi/hu/rss/life/articles"
+      "https://www.life.hu/contentpartner/rss/lifehu/life-szorakozz.xml"
     ],
     "m.hvg.hu": [
       "https://hvg.hu/rss"
     ],
     "m.prim.hu": [
       "https://hirek.prim.hu/rss",
-      "https://hirek.prim.hu/rss-legfontosabb",
-      "https://hirek.prim.hu/rss/",
-      "https://letoltes.blog.hu/2009/08/03/macesedjunk_rocketdock/atom",
-      "https://letoltes.blog.hu/2009/08/03/macesedjunk_rocketdock/rss2",
-      "https://letoltes.blog.hu/2009/08/10/limewire/atom",
-      "https://letoltes.blog.hu/2009/08/10/limewire/rss2",
-      "https://letoltes.blog.hu/2009/08/11/csokolom_mail_cimet_szeretnek_kerni_egy_orara/rss2",
-      "https://letoltes.blog.hu/2009/08/28/foobar_2000/atom",
-      "https://letoltes.blog.hu/2009/08/28/foobar_2000/rss2",
-      "https://letoltes.blog.hu/2009/09/01/opera_963/atom",
-      "https://letoltes.blog.hu/2009/09/01/opera_963/rss2",
-      "https://letoltes.blog.hu/2009/10/07/fences/atom",
-      "https://letoltes.blog.hu/2009/10/07/fences/rss2",
-      "https://letoltes.blog.hu/2009/10/20/yod_m_3d_virtual_desktop/atom",
-      "https://letoltes.blog.hu/2009/10/20/yod_m_3d_virtual_desktop/rss2",
-      "https://letoltes.blog.hu/2010/01/11/cdburnerxp_2/atom",
-      "https://letoltes.blog.hu/2010/01/11/cdburnerxp_2/rss2",
-      "https://letoltes.blog.hu/2010/01/17/firefox_rancfelvcarras/atom",
-      "https://letoltes.blog.hu/2010/01/17/firefox_rancfelvcarras/rss2",
-      "https://letoltes.blog.hu/2010/01/25/avast_5/atom",
-      "https://letoltes.blog.hu/2010/01/25/avast_5/rss2",
-      "https://letoltes.blog.hu/2010/02/08/rainmeter/atom",
-      "https://letoltes.blog.hu/2010/02/08/rainmeter/rss2",
-      "https://letoltes.blog.hu/2010/02/23/fresh_diagnose/atom",
-      "https://letoltes.blog.hu/2010/02/23/fresh_diagnose/rss2",
-      "https://letoltes.blog.hu/atom",
-      "https://letoltes.blog.hu/rss",
-      "https://letoltes.blog.hu/rss2",
-      "https://letoltes.prim.hu/rss"
+      "https://letoltes.prim.hu/rss",
+      "https://hirek.prim.hu/rss-legfontosabb"
     ],
     "ma7.sk": [
       "https://ma7.sk/rss/ma7_hirek.xml"
@@ -1152,9 +682,9 @@
       "https://magyarepitok.hu/rss"
     ],
     "magyarjelen.hu": [
-      "https://feeds.feedburner.com/magyarjelen/rss",
       "https://magyarjelen.hu/feed/",
-      "https://magyarjelen.hu/rss"
+      "https://magyarjelen.hu/rss",
+      "https://feeds.feedburner.com/magyarjelen/rss"
     ],
     "magyarkurir.hu": [
       "https://www.magyarkurir.hu/rss/",
@@ -1166,7 +696,6 @@
     ],
     "magyarnarancs.hu": [
       "https://magyarnarancs.hu/rss",
-      "https://magyarnarancs.hu/rss/",
       "https://magyarnarancs.hu/rss/narancs_c_mlap"
     ],
     "magyarnemzet.hu": [
@@ -1174,12 +703,10 @@
       "https://magyarnemzet.hu/publicapi/hu/rss/magyar_nemzet/articles"
     ],
     "mandiner.hu": [
-      "https://mandiner.hu/publicapi/hu/rss/mandiner/articles",
-      "https://mandiner.hu/rss"
+      "https://mandiner.hu/rss",
+      "https://mandiner.hu/publicapi/hu/rss/mandiner/articles"
     ],
     "marieclaire.hu": [
-      "https://feeds.simplecast.com/a6_ePCqW",
-      "https://feeds.simplecast.com/x74G0_UH",
       "https://marieclaire.hu/feed/",
       "https://marieclaire.hu/mc-podcast/feed/",
       "https://marieclaire.hu/tag/mit-gondol-podcast/feed/"
@@ -1227,25 +754,15 @@
     "mnb.hu": [
       "https://www.mnb.hu/enrss/8"
     ],
-    "mno.hu": [
-      "https://magyarnemzet.hu/feed/",
-      "https://magyarnemzet.hu/publicapi/hu/rss/magyar_nemzet/articles"
-    ],
     "mobilarena.hu": [
-      "https://mobilarena.hu/hirfolyam/anyagok/rovat/alkalmazasok/rss.xml",
-      "https://mobilarena.hu/hirfolyam/anyagok/rovat/auto-mobil/rss.xml",
       "https://mobilarena.hu/hirfolyam/anyagok/rovat/egyeb/rss.xml",
       "https://mobilarena.hu/hirfolyam/anyagok/rovat/mobil/rss.xml",
-      "https://mobilarena.hu/hirfolyam/anyagok/rovat/okosora/rss.xml",
-      "https://mobilarena.hu/hirfolyam/anyagok/rovat/okostelefon/rss.xml",
-      "https://mobilarena.hu/hirfolyam/anyagok/rovat/szolgaltatasok/rss.xml",
-      "https://mobilarena.hu/hirfolyam/anyagok/rovat/tablet_mobil/rss.xml",
-      "https://mobilarena.hu/hirfolyam/anyagok/rovat/tartozekok/rss.xml",
-      "https://mobilarena.hu/hirfolyam/anyagok/rovat/tudastar/rss.xml",
       "https://mobilarena.hu/hirfolyam/anyagok/rovat/uzlet/rss.xml",
       "https://mobilarena.hu/hirfolyam/anyagok/rss.xml",
       "https://mobilarena.hu/hirfolyam/hirek/rss.xml",
-      "https://mobilarena.hu/hirfolyam/tesztek/rss.xml"
+      "https://mobilarena.hu/hirfolyam/tesztek/rss.xml",
+      "https://mobilarena.hu/hirfolyam/anyagok/rovat/alkalmazasok/rss.xml",
+      "https://mobilarena.hu/hirfolyam/anyagok/rovat/auto-mobil/rss.xml"
     ],
     "moranettv.hu": [
       "https://moranettv.hu/feed/"
@@ -1254,168 +771,60 @@
       "https://motorsport.hu/api/feed/rss.xml"
     ],
     "mta.hu": [
-      "https://mta.hu/rss/aktualis-palyazati-kiirasok",
       "https://mta.hu/rss/mta_hirei",
-      "https://mta.hu/rss/tudomany_hirei"
+      "https://mta.hu/rss/tudomany_hirei",
+      "https://mta.hu/rss/aktualis-palyazati-kiirasok"
     ],
     "napidroid.hu": [
       "https://napidroid.hu/feed/"
     ],
     "napunk.dennikn.sk": [
+      "https://dennikn.sk/blog/feed/",
+      "https://dennikn.sk/feed",
+      "https://dennikn.sk/hu/feed",
+      "https://dennikn.sk/svet/feed",
+      "https://dennikn.sk/veda/feed",
       "https://dennikn.sk/autor/annasuhajdova/feed/",
       "https://dennikn.sk/autor/blogerfilip/feed/",
-      "https://dennikn.sk/autor/demdis/feed/",
-      "https://dennikn.sk/autor/dragon/feed/",
-      "https://dennikn.sk/autor/gabika-zubrikovagmail-com/feed/",
-      "https://dennikn.sk/autor/investago/feed/",
-      "https://dennikn.sk/autor/krchnavy/feed/",
-      "https://dennikn.sk/autor/ladislav-petras/feed/",
-      "https://dennikn.sk/autor/lenochka/feed/",
-      "https://dennikn.sk/autor/marian-mudrak/feed/",
-      "https://dennikn.sk/autor/navrat/feed/",
-      "https://dennikn.sk/autor/pavlina-valovicova/feed/",
-      "https://dennikn.sk/autor/petermatula/feed/",
-      "https://dennikn.sk/autor/plednicky/feed/",
-      "https://dennikn.sk/autor/robertlesny/feed/",
-      "https://dennikn.sk/autor/rvasilisin/feed/",
-      "https://dennikn.sk/autor/tommaso/feed/",
-      "https://dennikn.sk/autor/vaclavkovalcik/feed/",
-      "https://dennikn.sk/autor/vybo/feed/",
-      "https://dennikn.sk/blog/feed/",
-      "https://dennikn.sk/ekonomika/feed",
-      "https://dennikn.sk/feed",
-      "https://dennikn.sk/feed/",
-      "https://dennikn.sk/hu/feed",
-      "https://dennikn.sk/hu/percrol-percre/feed",
-      "https://dennikn.sk/komentare/feed",
-      "https://dennikn.sk/kultura/feed",
-      "https://dennikn.sk/minuta/feed/",
-      "https://dennikn.sk/slovensko/feed/",
-      "https://dennikn.sk/sport/feed",
-      "https://dennikn.sk/svet/feed",
-      "https://dennikn.sk/tema/koser-podcast/feed/",
-      "https://dennikn.sk/tema/v-redakcii-podcast/feed/",
-      "https://dennikn.sk/tema/vedecky-podcast-n2/feed/",
-      "https://dennikn.sk/veda/feed"
+      "https://dennikn.sk/autor/demdis/feed/"
     ],
     "nemzetisport.hu": [
-      "https://www.nemzetisport.hu/publicapi/hu/rss/nso/articles",
-      "https://www.nemzetisport.hu/rss/angol_labdarugas",
       "https://www.nemzetisport.hu/rss/f1",
       "https://www.nemzetisport.hu/rss/kezilabda",
-      "https://www.nemzetisport.hu/rss/mindencsatorna",
       "https://www.nemzetisport.hu/rss/tokio-2020",
+      "https://www.nemzetisport.hu/publicapi/hu/rss/nso/articles",
+      "https://www.nemzetisport.hu/rss/angol_labdarugas",
+      "https://www.nemzetisport.hu/rss/mindencsatorna",
       "https://www.nemzetisport.hu/static/rss_hirek.xml"
     ],
     "neokohn.hu": [
       "https://neokohn.hu/feed/"
     ],
     "nepszava.hu": [
-      "http://nepszava.hu/feed/",
-      "https://nepszava.hu/feed",
-      "https://nepszava.hu/feed/"
+      "https://nepszava.hu/feed"
     ],
     "newtechnology.hu": [
       "https://newtechnology.hu/feed/"
     ],
     "nki.gov.hu": [
-      "https://nki.gov.hu/feed/serulekenysegek",
-      "https://nki.gov.hu/feed/serulekenysegek/",
+      "https://nki.gov.hu/intezet/kozlemenyek/feed/",
+      "https://nki.gov.hu/it-biztonsag/hirek/feed/",
       "https://nki.gov.hu/figyelmeztetesek/karos-kod/feed/",
       "https://nki.gov.hu/figyelmeztetesek/riasztas/feed/",
       "https://nki.gov.hu/figyelmeztetesek/tajekoztatas/feed/",
-      "https://nki.gov.hu/intezet/kozlemenyek/feed/",
       "https://nki.gov.hu/it-biztonsag/elemzesek/feed/",
-      "https://nki.gov.hu/it-biztonsag/hirek/feed/",
-      "https://nki.gov.hu/it-biztonsag/kiadvanyok/sajtoszemle/feed/",
       "https://nki.gov.hu/it-biztonsag/kiadvanyok/sans-ouch/feed/",
-      "https://nki.gov.hu/it-biztonsag/kiadvanyok/segedletek/feed/",
-      "https://nki.gov.hu/it-biztonsag/tanacsok/feed/",
-      "https://nki.gov.hu/it-biztonsag/tudastar/feed/"
+      "https://nki.gov.hu/it-biztonsag/kiadvanyok/segedletek/feed/"
     ],
     "nlc.hu": [
-      "https://nlc.hu/a-hetkoznapok-kapaszkodoi-podcast/20210714/kokeny-attila-alkohol-kamaszkor-interju/feed/",
-      "https://nlc.hu/anyakivan-podcast/20210531/anyakivan-podcast-nlc/feed/",
-      "https://nlc.hu/anyakivan-podcast/20210608/anyakivan-podcast-tilla-semjen-nora/feed/",
-      "https://nlc.hu/anyakivan-podcast/20210622/peller-anna-peller-mariann-anyakivan-podcast/feed/",
-      "https://nlc.hu/anyakivan-podcast/20210706/szuloi-szerepek-mi-van-ha-cserelunk/feed/",
-      "https://nlc.hu/anyakivan-podcast/20210721/kotodo-neveles-aldas-vagy-atok/feed/",
-      "https://nlc.hu/anyakivan-podcast/20210803/valas-gyerekkel-lehet-ezt-jol-csinalni-anyakivan-podcast/feed/",
-      "https://nlc.hu/anyakivan-podcast/20210817/sokszor-masfel-oran-at-probaltam-alvasra-birni-a-gyereket-letezik-e-helyes-altatasi-modszer/feed/",
-      "https://nlc.hu/anyakivan-podcast/20210831/rubint-reka-anyakivan-podcast-gyerekneveles/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20210820/barcsak-tudtam-volna-szexrol-beszelgetni-az-anyukammal/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20210926/barcsak-tudtam-volna-tobbet-arrol-mit-tegyek-ha-megcsaltak-es-folytatnam-a-kapcsolatot/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20211008/barcsak-tudtam-volna-tobbet-arrol-milyen-egy-narcisztikus-szemelyisegzavarossal-a-parkapcsolat/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20211022/barcsak-tudtam-volna-amit-a-szexologusok-gondolnak-a-sex-education-sorozatrol/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20211105/barcsak-tudtam-volna-tobbet-a-parkapcsolati-elhidegulesrol/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20211203/barcsak-tudtam-volna-arrol-hogy-er-e-onkielegiteni-a-parkapcsolatban/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20211231/barcsak-tudtam-volna-arrol-amikor-a-partner-feltekeny-az-exemre/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220204/barcsak-tudtam-volna-tobbet-arrol-miert-jatszmazunk-a-parkapcsolatokban/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220401/barcsak-tudtam-volna-tobbet-arrol-milyen-a-jo-szex/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220422/barcsak-tudtam-volna-tobbet-a-bridgerton-sorozatrol/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220513/barcsak-tudtam-volna-tobbet-arrol-milyen-keresbe-menjek-bele-az-agyban/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220603/barcsak-tudtam-volna-tobbet-a-kamaszok-szexualis-eleterol-podcast/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220624/barcsak-tudtam-volna-podcast-tobbet-arrol-mukodhet-e-a-parkapcsolat-szex-nelkul/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220708/barcsak-tudtam-volna-podcast-hogyan-valjunk-el-felnottkent/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220805/barcsak-tudtam-volna-podcast-tenyleg-tobb-a-szex-a-nyaralason/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220902/barcsak-tudtam-volna-podcast-tenyleg-ki-lehet-herelni-a-ferfit-a-parkapcsolatban/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20220930/barcsak-tudtam-volna-tobbet-az-elemi-oszton-cimu-filmrol/feed/",
-      "https://nlc.hu/barcsak-tudtam-volna-podcast/20221015/barcsak-tudtam-volna-podcast-tobbet-arrol-hogyan-hat-a-parkapcsolatra-a-kotodesi-minta/feed/",
       "https://nlc.hu/cimke/egyenlito-podcast/feed/",
-      "https://nlc.hu/cimke/it-angyalai-podcast/feed/",
       "https://nlc.hu/cimke/kekver-podcast/feed/",
       "https://nlc.hu/cimke/nemes-ugy-podcast/feed/",
-      "https://nlc.hu/csalad/20250417/egyenlito-podcast-varga-judit/feed/",
-      "https://nlc.hu/csalad/20250502/szuloszerviz-podcast-gyerekfejlesztes-mese-hatasa/feed/",
-      "https://nlc.hu/csalad/20250516/pasztor-anna-szuloszerviz-podcast/feed/",
-      "https://nlc.hu/csalad/20250613/szuloszerviz-podcast-igy-nevelj-rugalmas-gondolkodasu-gyereket-a-fejlodesfokuszu-szemlelet-legfontosabb-pontjai-egy-adasban/feed/",
-      "https://nlc.hu/csalad/20250724/akovacs-eva-egyenlito-podcast/feed/",
-      "https://nlc.hu/digitalis-szorongato/20201130/digitalis-szorongato-mentalis-egeszseg-podcast/feed/",
-      "https://nlc.hu/digitalis-szorongato/20210111/digitalis-szorongato-podcast-pszichologia-social-media-troll/feed/",
-      "https://nlc.hu/digitalis-szorongato/20210125/digitalis-szorongato-bullying-podcast/feed/",
-      "https://nlc.hu/gasztro/20251113/mautner-zsofi-karriervaltas-egyenlito-podcast/feed/",
-      "https://nlc.hu/itangyalai-podcast/20221116/it-angyalai-podcast-podcastsorozat-nlc/feed/",
-      "https://nlc.hu/itangyalai-podcast/20221205/lejart-volna-az-emberi-terapeutak-ideje/feed/",
-      "https://nlc.hu/itangyalai-podcast/20231002/mozogsz-vagy-eszel-a-teve-elott/feed/",
-      "https://nlc.hu/itangyalai-podcast/20231127/lany-sikerek-a-nemzetkozi-informatikai-diakolimpian/feed/",
-      "https://nlc.hu/itangyalai-podcast/20231211/visszateres-anyakent-a-munka-vilagaba/feed/",
-      "https://nlc.hu/itangyalai-podcast/cikk/a-gyerekek-online-elete/feed/",
-      "https://nlc.hu/itangyalai-podcast/cikk/a-munka-jovoje-a-jovo-munkaja/feed/",
-      "https://nlc.hu/itangyalai-podcast/cikk/kibol-lesz-jatekfejleszto/feed/",
-      "https://nlc.hu/itangyalai-podcast/cikk/magyar-tinik-a-neten/feed/",
-      "https://nlc.hu/itangyalai-podcast/cikk/mi-lesz-az-iskolai-dolgozattal/feed/",
-      "https://nlc.hu/itangyalai-podcast/cikk/mit-mond-a-robot/feed/",
+      "https://nlc.hu/cimke/it-angyalai-podcast/feed/",
       "https://nlc.hu/itangyalai-podcast/cikk/muveszet-es-mi/feed/",
-      "https://nlc.hu/itangyalai-podcast/cikk/noi-ertekesitok-az-it-teruleten/feed/",
-      "https://nlc.hu/kekver-podcast/20240711/kekver-filmbe-illo-kiralyi-szerelmek/feed/",
-      "https://nlc.hu/kekver-podcast/20240718/kekver-podcast-a-legnagyobb-kamuk-a-koronaban/feed/",
-      "https://nlc.hu/kekver-podcast/20240801/kekver-podcast-diana-hercegno-elete/feed/",
-      "https://nlc.hu/kekver-podcast/20240808/kekver-podcast-media-kiralyi-csalad/feed/",
-      "https://nlc.hu/kekver-podcast/20240815/kiralyi-csaladok-oktatas-kekver/feed/",
-      "https://nlc.hu/kekver-podcast/20240822/ez-pecsetelhette-meg-sisi-es-ferenc-jozsef-kapcsolatat/feed/",
-      "https://nlc.hu/kekver-podcast/20240829/a-titokzatos-rokon-akivel-meghan-markle-meg-tartja-a-kapcsolatot/feed/",
-      "https://nlc.hu/kekver-podcast/20240905/szules-es-varandossag-a-kiralyi-csaladokban/feed/",
-      "https://nlc.hu/lelek/20201130/nyugi-a-mi-mentalis-egeszsegunkre-is-hat-a-facebook-es-az-insta-indul-a-digitalis-szorongato-podcast/feed/",
-      "https://nlc.hu/nem-es-ugy/20220623/nem-es-ugy-podcast-miert-kapnak-az-idos-ferfi-szineszek-fiatal-noi-szinesznoket-a-filmekben/feed/",
-      "https://nlc.hu/nem-es-ugy/20220706/nem-es-ugy-podcast-az-eveszavar-a-mentalis-allapot-gondjait-is-jelzi/feed/",
-      "https://nlc.hu/nem-es-ugy/20220728/nem-es-ugy-podcast-amit-az-abortuszrol-jo-tudni/feed/",
-      "https://nlc.hu/nem-es-ugy/20220915/nem-es-ugy-podcast-a-menopauza-meg-mindig-tabu/feed/",
-      "https://nlc.hu/nem-es-ugy/20221027/nem-es-ugy-podcast-beszelni-kell-a-bantalmazo-anyakrol-es-nokrol/feed/",
-      "https://nlc.hu/nem-es-ugy/20230113/nem-es-ugy-podcast-tenyleg-csak-a-baj-van-a-pornoval/feed/",
-      "https://nlc.hu/nlc-podcast/20250515/egyenlito-podcast-ivanyi-orsolya-menopauza/feed/",
-      "https://nlc.hu/nlc-podcast/20250626/mi-teremtunk-olyan-korlatokat-sajat-magunknak-ami-lehet-hogy-nincs-is-ott-egyenlito-podcast/feed/",
-      "https://nlc.hu/nlc-podcast/koztunk-szolva/20200312/naray-bemesz-a-probafulkebe-es-ugy-nezel-ki-mint-aki-ot-perce-hanyt/feed/",
-      "https://nlc.hu/petcast/20240412/petcast-az-allati-podcast-a-legnehezebb-dontes-a-vegso-eutanazia-a-kisallatoknal/feed/",
-      "https://nlc.hu/petcast/20240419/petcast-az-allati-podcast-cuki-kis-aprosagok-a-ragcsalok-de-nem-konnyu-oket-jol-tartani/feed/",
-      "https://nlc.hu/petcast/20240524/petcast-az-allati-podcast-elveszett-elloptak-talaltad-ezt-csinald-gazdikent-vagy-allatszeretokent/feed/",
-      "https://nlc.hu/petcast/20241004/petcast-az-allati-podcast-cicaval-az-allatorvosnal-stressz-nelkul-is-lehet/feed/",
-      "https://nlc.hu/petcast/20241018/kutya-szeparacios-szorongas-petcast-podcast/feed/",
-      "https://nlc.hu/szabadido/20250306/varga-eszter-magyar-urmernok-no-egyenlito-podcast/feed/",
-      "https://nlc.hu/szabadido/20250529/racz-zsuzsa-egyenlito-podcast/feed/",
-      "https://nlc.hu/szabadido/20250828/kovacs-agnes-coca-cola-hbc-ugyvezeto-igazgatojanak-inspiralo-karrierut-egyenlito-podcast/feed/",
-      "https://nlc.hu/sztarok/20251016/toman-szabina-interju-egyenlito-podcast/feed/",
-      "https://nlc.hu/szuloi-ertekezlet/20200824/szuloi-ertekezlet-podcast-tippek-iskolakezdes-gyerek-szulo/feed/",
-      "https://nlc.hu/szuloi-ertekezlet/20201217/rendhagyo-karacsony-pszichologia-podcast/feed/"
+      "https://nlc.hu/anyakivan-podcast/20210531/anyakivan-podcast-nlc/feed/",
+      "https://nlc.hu/csalad/20250417/egyenlito-podcast-varga-judit/feed/",
+      "https://nlc.hu/csalad/20250516/pasztor-anna-szuloszerviz-podcast/feed/"
     ],
     "nmhh.hu": [
       "https://nmhh.hu/feed/kutatasok-hu.xml",
@@ -1426,15 +835,15 @@
       "https://noivalto.hu/feed/"
     ],
     "noizz.hu": [
-      "https://noizz.hu/?rss",
-      "https://noizz.hu/rss"
+      "https://noizz.hu/rss",
+      "https://noizz.hu/?rss="
     ],
     "nool.hu": [
       "https://www.nool.hu/feed/"
     ],
     "notesfrompoland.com": [
-      "https://notesfrompoland.com/category/the-voicee-podcast/feed/",
-      "https://notesfrompoland.com/feed/"
+      "https://notesfrompoland.com/feed/",
+      "https://notesfrompoland.com/category/the-voicee-podcast/feed/"
     ],
     "novekedes.hu": [
       "https://novekedes.hu/feed/"
@@ -1449,8 +858,6 @@
       "https://www.nyugat.hu/rss/"
     ],
     "octogon.hu": [
-      "http://www.octogon.hu/rss",
-      "http://www.octogon.hu/rss/",
       "https://www.octogon.hu/rss/"
     ],
     "offmedia.hu": [
@@ -1460,45 +867,19 @@
       "https://onbrands.hu/feed"
     ],
     "origo.hu": [
+      "https://www.origo.hu/contentpartner/rss/techbazis/origo.xml",
+      "https://www.origo.hu/publicapi/hu/rss/origo/techbazis/articles",
       "https://www.origo.hu/contentpartner/rss/888/origo.xml",
       "https://www.origo.hu/contentpartner/rss/auto/origo.xml",
       "https://www.origo.hu/contentpartner/rss/filmklub/origo.xml",
       "https://www.origo.hu/contentpartner/rss/itthon/origo.xml",
       "https://www.origo.hu/contentpartner/rss/kultura/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/nagyvilag/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/origoall/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/sport/futball.xml",
-      "https://www.origo.hu/contentpartner/rss/sport/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/tafelspicc/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/techbazis/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/teve/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/tudomany/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/utazas/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/uzletinegyed/jog.xml",
-      "https://www.origo.hu/contentpartner/rss/uzletinegyed/origo.xml",
-      "https://www.origo.hu/publicapi/hu/rss/origo/888/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/auto/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/filmklub/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/gazdasag/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/itthon/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/kultura/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/nagyvilag/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport-esport/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport-futball/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport-loero/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport-trashtalk/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/tafelspicc/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/techbazis/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/teve/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/tudomany/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/utazas/articles"
+      "https://www.origo.hu/contentpartner/rss/nagyvilag/origo.xml"
     ],
     "palyazatihirek.eu": [
+      "https://www.palyazatihirek.eu/index.php?format=feed&type=rss",
       "https://www.palyazatihirek.eu/?format=feed&type=atom",
-      "https://www.palyazatihirek.eu/?format=feed&type=rss",
-      "https://www.palyazatihirek.eu/index.php?format=feed&type=rss"
+      "https://www.palyazatihirek.eu/?format=feed&type=rss"
     ],
     "papageno.hu": [
       "https://papageno.hu/tema/blogok/arte-blog/feed/",
@@ -1523,25 +904,13 @@
     ],
     "penzcentrum.hu": [
       "https://www.penzcentrum.hu/rss/all.xml",
+      "https://www.penzcentrum.hu/rss/tech.xml",
       "https://www.penzcentrum.hu/rss/auto.xml",
-      "https://www.penzcentrum.hu/rss/biztositas.xml",
       "https://www.penzcentrum.hu/rss/egeszseg.xml",
       "https://www.penzcentrum.hu/rss/gazdasag.xml",
-      "https://www.penzcentrum.hu/rss/hellovidek.xml",
       "https://www.penzcentrum.hu/rss/hitel.xml",
       "https://www.penzcentrum.hu/rss/karrier.xml",
-      "https://www.penzcentrum.hu/rss/kviz.xml",
-      "https://www.penzcentrum.hu/rss/megtakaritas.xml",
-      "https://www.penzcentrum.hu/rss/nyugdij.xml",
-      "https://www.penzcentrum.hu/rss/oktatas.xml",
-      "https://www.penzcentrum.hu/rss/otthon.xml",
-      "https://www.penzcentrum.hu/rss/sport.xml",
-      "https://www.penzcentrum.hu/rss/szorakozas.xml",
-      "https://www.penzcentrum.hu/rss/tech.xml",
-      "https://www.penzcentrum.hu/rss/utazas.xml",
-      "https://www.penzcentrum.hu/rss/vallalkozas.xml",
-      "https://www.penzcentrum.hu/rss/vasarlas.xml",
-      "https://www.penzcentrum.hu/rss/vilag.xml"
+      "https://www.penzcentrum.hu/rss/kviz.xml"
     ],
     "piacesprofit.hu": [
       "https://piacesprofit.hu/rss/rss.xml"
@@ -1553,54 +922,14 @@
       "https://player.hu/feed/"
     ],
     "pnas.org": [
-      "https://www.pnas.org/action/showFeed?tagCode=ag-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=anthro&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=app-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=app-math&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=app-phys&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=astro&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=bio-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=biochem&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=biophys&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=chem&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=dev-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=earth-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=eco&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=econ-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=edit&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=eng&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=env-sci-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=evolution&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=genetics&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=immun&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=inner-work&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=math&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=microbio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=neuro&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=news-feat&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=opinion&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=pharm&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=phys&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=plant-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=pol-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=pop-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=psych&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=sci-culture&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=soc-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=stat&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=sustainability&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=sys-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=PNAS",
-      "https://www.pnas.org/action/showFeed?type=searchTopic&feed=rss&taxonomyCode=topic&tagCode=biophys-bio",
-      "https://www.pnas.org/action/showFeed?type=searchTopic&feed=rss&taxonomyCode=topic&tagCode=chem",
-      "https://www.pnas.org/action/showFeed?type=searchTopic&feed=rss&taxonomyCode=topic&tagCode=eco",
-      "https://www.pnas.org/action/showFeed?type=searchTopic&feed=rss&taxonomyCode=topic&tagCode=neuro",
-      "https://www.pnas.org/action/showFeed?ui=3d9&mi=3bryy4&type=search&feed=rss&query=%2526DOResourceTypeId%253Djournal-club%2526content%253DdigitalObject%2526sortBy%253DEarliest%2526target%253Ddigital-object-search",
       "https://www.pnas.org/rss/Chemistry.xml",
       "https://www.pnas.org/rss/Neuroscience.xml",
       "https://www.pnas.org/rss/ahead.xml",
       "https://www.pnas.org/rss/current.xml",
-      "https://www.pnas.org/rss/recent.xml"
+      "https://www.pnas.org/rss/recent.xml",
+      "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=PNAS",
+      "https://www.pnas.org/action/showFeed?tagCode=ag-sci&type=searchTopic&taxonomyCode=topic",
+      "https://www.pnas.org/action/showFeed?tagCode=anthro&type=searchTopic&taxonomyCode=topic"
     ],
     "portfolio.hu": [
       "https://www.portfolio.hu/rss/all.xml",
@@ -1610,38 +939,12 @@
       "https://www.portfolio.hu/rss/gazdasag.xml",
       "https://www.portfolio.hu/rss/global.xml",
       "https://www.portfolio.hu/rss/ingatlan.xml",
-      "https://www.portfolio.hu/rss/unios-forrasok.xml",
       "https://www.portfolio.hu/rss/uzlet.xml"
     ],
     "prim.hu": [
       "https://hirek.prim.hu/rss",
-      "https://hirek.prim.hu/rss-legfontosabb",
-      "https://hirek.prim.hu/rss/",
-      "https://letoltes.blog.hu/2009/08/03/macesedjunk_rocketdock/atom",
-      "https://letoltes.blog.hu/2009/08/03/macesedjunk_rocketdock/rss2",
-      "https://letoltes.blog.hu/2009/09/21/mediacoder/atom",
-      "https://letoltes.blog.hu/2009/09/21/mediacoder/rss2",
-      "https://letoltes.blog.hu/2009/10/07/fences/atom",
-      "https://letoltes.blog.hu/2009/10/07/fences/rss2",
-      "https://letoltes.blog.hu/2009/10/15/ne_egessuk_oda_a_lemezeket/rss2",
-      "https://letoltes.blog.hu/2009/10/20/yod_m_3d_virtual_desktop/atom",
-      "https://letoltes.blog.hu/2009/10/20/yod_m_3d_virtual_desktop/rss2",
-      "https://letoltes.blog.hu/2009/10/21/mi_lesz_beloled_firefox/rss2",
-      "https://letoltes.blog.hu/2009/11/09/a_regi_msn_t_akarom/rss2",
-      "https://letoltes.blog.hu/2010/01/11/cdburnerxp_2/atom",
-      "https://letoltes.blog.hu/2010/01/11/cdburnerxp_2/rss2",
-      "https://letoltes.blog.hu/2010/01/17/firefox_rancfelvcarras/atom",
-      "https://letoltes.blog.hu/2010/01/17/firefox_rancfelvcarras/rss2",
-      "https://letoltes.blog.hu/2010/02/04/utorrent_2_0/atom",
-      "https://letoltes.blog.hu/2010/02/04/utorrent_2_0/rss2",
-      "https://letoltes.blog.hu/2010/02/23/fresh_diagnose/atom",
-      "https://letoltes.blog.hu/2010/02/23/fresh_diagnose/rss2",
-      "https://letoltes.blog.hu/2010/06/09/doubletwist_1/atom",
-      "https://letoltes.blog.hu/2010/06/09/doubletwist_1/rss2",
-      "https://letoltes.blog.hu/atom",
-      "https://letoltes.blog.hu/rss",
-      "https://letoltes.blog.hu/rss2",
-      "https://letoltes.prim.hu/rss"
+      "https://letoltes.prim.hu/rss",
+      "https://hirek.prim.hu/rss-legfontosabb"
     ],
     "primate.hu": [
       "https://primate.hu/feed/"
@@ -1653,36 +956,14 @@
       "https://profitline.hu/pages/profitline/profitline_rss.php"
     ],
     "prohardver.hu": [
-      "https://prohardver.hu/hirfolyam/anyagok/kategoria/hardver/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/kategoria/it_cafe/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/adattarolo/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/alaplap/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/beviteli_eszkoz/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/digicam/rss.xml",
       "https://prohardver.hu/hirfolyam/anyagok/rovat/egyeb/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/eletmod/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/halozat/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/haz_tap/rss.xml",
       "https://prohardver.hu/hirfolyam/anyagok/rovat/hutes/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/kep_video_ai/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/kozossegi_media/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/memoria/rss.xml",
       "https://prohardver.hu/hirfolyam/anyagok/rovat/mobil/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/modding_ph/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/monitor/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/notebook/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/pc_barebone/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/pc_gaming/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/processzor/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/szerver/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/tablet/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/tv_audio/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/tv_audio_gaming/rss.xml",
-      "https://prohardver.hu/hirfolyam/anyagok/rovat/videokartya/rss.xml",
       "https://prohardver.hu/hirfolyam/anyagok/rovat/xbox/rss.xml",
       "https://prohardver.hu/hirfolyam/anyagok/rss.xml",
       "https://prohardver.hu/hirfolyam/hirek/rss.xml",
-      "https://prohardver.hu/hirfolyam/tesztek/rss.xml"
+      "https://prohardver.hu/hirfolyam/tesztek/rss.xml",
+      "https://prohardver.hu/hirfolyam/anyagok/kategoria/hardver/rss.xml"
     ],
     "promotions.hu": [
       "https://promotions.hu/rss/rss.xml"
@@ -1719,65 +1000,10 @@
       "https://rendezvenyvilag.hu/esemenymenedzser-rss.html?format=feed&type=atom",
       "https://rendezvenyvilag.hu/esemenymenedzser-rss.html?format=feed&type=rss",
       "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/2.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/2.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/2.html?format=feed&type=rss",
       "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/3.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/3.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/3.html?format=feed&type=rss",
       "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/4.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/4.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/4.html?format=feed&type=rss",
       "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/5.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/5.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/12/5.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/12.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/12.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/12.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/16.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/16.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/16.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/19.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/19.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/19.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/22.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/22.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/22.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/26.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/26.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/26.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/27.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/27.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/27.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/28.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/28.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/28.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/29.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/29.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/29.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/30.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/30.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/30.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/5.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/5.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/5.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/6.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/6.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/6.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/8.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/8.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/8.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/2.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/2.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/2.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/3.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/3.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/3.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/4.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/4.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/4.html?format=feed&type=rss",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/5.html?format=feed",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/5.html?format=feed&type=atom",
-      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/6/5.html?format=feed&type=rss"
+      "https://rendezvenyvilag.hu/esemenymenedzser-rss/itemlist/date/2025/5/12.html?format=feed"
     ],
     "ripost.hu": [
       "https://ripost.hu/publicapi/hu/rss/ripost/articles"
@@ -1786,10 +1012,10 @@
       "https://roadster.hu/feed/"
     ],
     "rss.rtl.hu": [
-      "https://rss.rtl.hu"
+      "https://rss.rtl.hu/"
     ],
     "rtl.hu": [
-      "https://rss.rtl.hu"
+      "https://rss.rtl.hu/"
     ],
     "sokszinuvidek.24.hu": [
       "https://sokszinuvidek.24.hu/feed/"
@@ -1799,27 +1025,13 @@
     ],
     "sorozatjunkie.hu": [
       "https://www.sorozatjunkie.hu/2014/12/10/limitalt-szeria-podcast/feed/",
-      "https://www.sorozatjunkie.hu/2014/12/12/limitalt-szeria-podcast-1x02-az-ev-5-legjobb-sorozata/feed/",
-      "https://www.sorozatjunkie.hu/2014/12/17/limitalt-szeria-podcast-1x03-adaptalt-szarvasok/feed/",
-      "https://www.sorozatjunkie.hu/2014/12/19/limitalt-szeria-podcast-1x04-a-bunos-maradek/feed/",
       "https://www.sorozatjunkie.hu/2015/01/17/limitalt-szeria-podcast-2x01-januar/feed/",
       "https://www.sorozatjunkie.hu/2015/01/24/limitalt-szeria-podcast-2x02-dijatadok/feed/",
-      "https://www.sorozatjunkie.hu/2015/01/31/limitalt-szeria-podcast-2x03-thats-all-folks/feed/",
       "https://www.sorozatjunkie.hu/2015/02/14/limitalt-szeria-podcast-2x04-i-ship-it/feed/",
-      "https://www.sorozatjunkie.hu/2015/02/21/limitalt-szeria-podcast-2x05-filmek-vs-sorozatok/feed/",
-      "https://www.sorozatjunkie.hu/2015/02/28/limitalt-szeria-podcast-2x06-better-call-spinoffs/feed/",
       "https://www.sorozatjunkie.hu/2015/03/07/limitalt-szeria-podcast-2x07-girl-power/feed/",
-      "https://www.sorozatjunkie.hu/2015/03/14/limitalt-szeria-podcast-2x08-sorozatforditok/feed/",
-      "https://www.sorozatjunkie.hu/2015/03/21/limitalt-szeria-podcast-2x09-just-one-more-thing/feed/",
-      "https://www.sorozatjunkie.hu/2015/04/04/limitalt-szeria-podcast-2x10-anonim-sorozatfuggok-klubja/feed/",
       "https://www.sorozatjunkie.hu/2015/04/11/limitalt-szeria-podcast-2x11-varys-a-sello/feed/",
-      "https://www.sorozatjunkie.hu/2015/04/18/limitalt-szeria-podcast-2x12-my-little-tv-show/feed/",
-      "https://www.sorozatjunkie.hu/2015/07/18/limitalt-szeria-podcast-2x13-nyari-csapongas/feed/",
       "https://www.sorozatjunkie.hu/2015/09/12/limitalt-szeria-podcast-2x14-network-error/feed/",
-      "https://www.sorozatjunkie.hu/2015/09/19/limitalt-szeria-podcast-2x15-orszagos-ujoncok-201516/feed/",
-      "https://www.sorozatjunkie.hu/2015/09/29/limitalt-szeria-podcast-2x16-animacios-klub/feed/",
-      "https://www.sorozatjunkie.hu/2015/10/19/limitalt-szeria-podcast-2x17-the-talking-the-talk-show/feed/",
-      "https://www.sorozatjunkie.hu/2016/02/23/limitalt-szeria-podcast-3x01-top10/feed/"
+      "https://www.sorozatjunkie.hu/2015/09/29/limitalt-szeria-podcast-2x16-animacios-klub/feed/"
     ],
     "sorozatwiki.hu": [
       "https://sorozatwiki.hu/feed/"
@@ -1832,7 +1044,6 @@
       "https://www.startlap.hu/cimke/kettospont-podcast/feed/"
     ],
     "story.hu": [
-      "https://feeds.simplecast.com/FlEQTZ9C",
       "https://story.hu/feed/",
       "https://story.hu/tag/best-podcast/feed/"
     ],
@@ -1844,13 +1055,12 @@
       "https://www.szabadeuropa.hu/api/zvpymmeo-ymm"
     ],
     "szeged.hu": [
-      "http://szeged.hu/rss/feed.xml",
       "https://szeged.hu/rss/feed.xml"
     ],
     "szeged365.hu": [
+      "https://szeged365.hu/feed/",
       "https://szeged365.hu/cimke/blog/feed/",
       "https://szeged365.hu/cimke/kaas-blog/feed/",
-      "https://szeged365.hu/feed/",
       "https://szeged365.hu/kategoria/blog/feed/"
     ],
     "szegedma.hu": [
@@ -1863,8 +1073,8 @@
       "https://szekelyhon.ro/rss/szekelyhon_haromszek.xml",
       "https://szekelyhon.ro/rss/szekelyhon_hirek.xml",
       "https://szekelyhon.ro/rss/szekelyhon_marosszek.xml",
-      "https://szekelyhon.ro/rss/szekelyhon_sport.xml",
-      "https://szekelyhon.ro/rss/szekelyhon_uhszek.xml"
+      "https://szekelyhon.ro/rss/szekelyhon_uhszek.xml",
+      "https://szekelyhon.ro/rss/szekelyhon_sport.xml"
     ],
     "szekesfehervar.hu": [
       "https://www.szekesfehervar.hu/rss/news.xml"
@@ -1879,49 +1089,37 @@
       "https://www.szoljon.hu/feed/"
     ],
     "szombat.org": [
-      "http://www.szombat.org/feed",
       "https://www.szombat.org/feed"
     ],
     "szon.hu": [
       "https://szon.hu/feed/",
-      "https://www.szon.hu/feed",
-      "https://www.szon.hu/feed/"
+      "https://www.szon.hu/feed"
     ],
     "tech2.hu": [
       "https://tech2.hu/feed/"
     ],
     "tehrantimes.com": [
       "https://tehrantimes.com/rss",
+      "https://www.tehrantimes.com/rss",
       "https://tehrantimes.com/rss/tp/696",
       "https://tehrantimes.com/rss/tp/697",
       "https://tehrantimes.com/rss/tp/698",
       "https://tehrantimes.com/rss/tp/699",
       "https://tehrantimes.com/rss/tp/700",
-      "https://tehrantimes.com/rss/tp/702",
-      "https://tehrantimes.com/rss/tp/717",
-      "https://tehrantimes.com/rss/tp/807",
-      "https://www.tehrantimes.com/rss",
-      "https://www.tehrantimes.com/rss/tp/696",
-      "https://www.tehrantimes.com/rss/tp/697",
-      "https://www.tehrantimes.com/rss/tp/698",
-      "https://www.tehrantimes.com/rss/tp/699",
-      "https://www.tehrantimes.com/rss/tp/700",
-      "https://www.tehrantimes.com/rss/tp/702",
-      "https://www.tehrantimes.com/rss/tp/717",
-      "https://www.tehrantimes.com/rss/tp/807"
+      "https://tehrantimes.com/rss/tp/702"
     ],
     "telefonguru.hu": [
       "https://www.telefonguru.hu/hirek/feed"
     ],
     "telex.hu": [
       "https://telex.hu/rss",
+      "https://telex.hu/rss/mstag/tech",
       "https://telex.hu/rss/archivum",
       "https://telex.hu/rss/mstag/belfold",
       "https://telex.hu/rss/mstag/eszkombajn",
       "https://telex.hu/rss/mstag/gazdasag",
       "https://telex.hu/rss/mstag/kulfold",
-      "https://telex.hu/rss/mstag/napirajz",
-      "https://telex.hu/rss/mstag/tech"
+      "https://telex.hu/rss/mstag/napirajz"
     ],
     "tenyek.hu": [
       "https://tenyek.hu/publicapi/hu/rss"
@@ -1930,12 +1128,11 @@
       "https://www.teol.hu/feed/"
     ],
     "totalcar.hu": [
-      "https://feeds.megaphone.fm/totalcaregester",
       "https://totalcar.hu/24ora/rss/",
-      "https://totalcar.hu/feed/lastweek/",
-      "https://totalcar.hu/magazin/hirek/rss/default",
       "https://totalcar.hu/magazin/rss/",
-      "https://totalcar.hu/tesztek/rss/"
+      "https://totalcar.hu/tesztek/rss/",
+      "https://totalcar.hu/feed/lastweek/",
+      "https://totalcar.hu/magazin/hirek/rss/default"
     ],
     "trademagazin.hu": [
       "https://trademagazin.hu/hu/feed/"
@@ -1947,8 +1144,8 @@
       "https://turizmus.com/rss"
     ],
     "turizmusonline.hu": [
-      "https://turizmusonline.hu/rss.php",
-      "https://turizmusonline.hu/rss/rss.xml"
+      "https://turizmusonline.hu/rss/rss.xml",
+      "https://turizmusonline.hu/rss.php"
     ],
     "ugytudjuk.hu": [
       "https://ugytudjuk.hu/rss"
@@ -1964,7 +1161,6 @@
       "https://www.uni.sze.hu/blog-feed.xml"
     ],
     "urvilag.hu": [
-      "http://www.urvilag.hu/rss",
       "https://www.urvilag.hu/rss"
     ],
     "usaracing.hu": [
@@ -1972,25 +1168,13 @@
     ],
     "uzletem.hu": [
       "https://uzletem.hu/rss/atom",
-      "https://uzletem.hu/rss/atom/esghirek/eletmod",
-      "https://uzletem.hu/rss/atom/gusto/bloggerek",
-      "https://uzletem.hu/rss/atom/gusto/sorpremier",
-      "https://uzletem.hu/rss/atom/szakerto/tanacsadas",
-      "https://uzletem.hu/rss/atom/szakerto/velemeny",
       "https://uzletem.hu/rss/atom/technologia",
-      "https://uzletem.hu/rss/atom/vallalkozas",
-      "https://uzletem.hu/rss/atom/vallalkozas/vallalkozo",
-      "https://uzletem.hu/rss/rss2",
-      "https://uzletem.hu/rss/rss2/gusto",
-      "https://uzletem.hu/rss/rss2/gusto/gasztrotura",
-      "https://uzletem.hu/rss/rss2/penzugyek/befektetes",
-      "https://uzletem.hu/rss/rss2/szakerto",
-      "https://uzletem.hu/rss/rss2/szakerto/tanacsadas",
-      "https://uzletem.hu/rss/rss2/szakerto/velemeny",
       "https://uzletem.hu/rss/rss2/technologia",
       "https://uzletem.hu/rss/rss2/technologia/jovo",
-      "https://uzletem.hu/rss/rss2/uti-cel/turizmus",
-      "https://uzletem.hu/rss/rss2/vallalkozas/vallalkozo"
+      "https://uzletem.hu/rss/rss2",
+      "https://uzletem.hu/rss/atom/esghirek/eletmod",
+      "https://uzletem.hu/rss/atom/gusto/bloggerek",
+      "https://uzletem.hu/rss/atom/gusto/sorpremier"
     ],
     "valaszonline.hu": [
       "https://www.valaszonline.hu/feed/"
@@ -2015,8 +1199,7 @@
       "https://welovebalaton.hu/24ora/rss/"
     ],
     "welovebudapest.com": [
-      "https://welovebudapest.com/24ora/rss",
-      "https://welovebudapest.com/24ora/rss/"
+      "https://welovebudapest.com/24ora/rss"
     ],
     "wmn.hu": [
       "https://wmn.hu/feed/"
@@ -2041,10 +1224,10 @@
       "https://autosvilag.com/index.php/blog?format=feed&type=rss",
       "https://autosvilag.com/index.php?format=feed&type=atom",
       "https://autosvilag.com/index.php?format=feed&type=rss",
-      "https://www.autosvilag.com/index.php/blog?format=feed&type=atom",
-      "https://www.autosvilag.com/index.php/blog?format=feed&type=rss",
       "https://www.autosvilag.com/index.php?format=feed&type=atom",
-      "https://www.autosvilag.com/index.php?format=feed&type=rss"
+      "https://www.autosvilag.com/index.php?format=feed&type=rss",
+      "https://www.autosvilag.com/index.php/blog?format=feed&type=atom",
+      "https://www.autosvilag.com/index.php/blog?format=feed&type=rss"
     ],
     "www.azenpenzem.hu": [
       "https://azenpenzem.hu/rss/",
@@ -2057,36 +1240,31 @@
       "https://www.beol.hu/feed/"
     ],
     "www.bitcoinbazis.hu": [
-      "http://www.bitcoinbazis.hu/feed/",
-      "https://www.bitcoinbazis.hu/cimke/bitcoinbazis-podcast/feed/",
-      "https://www.bitcoinbazis.hu/feed/"
+      "https://www.bitcoinbazis.hu/feed/",
+      "https://www.bitcoinbazis.hu/cimke/bitcoinbazis-podcast/feed/"
     ],
     "www.blikk.hu": [
-      "https://www.blikk.hu/aktualis?feed=true&category=/aktualis",
       "https://www.blikk.hu/rss",
       "https://www.blikk.hu/rss-articles.xml",
       "https://www.blikk.hu/rss/blikk",
+      "https://www.blikk.hu/static/rss_hirek.xml",
       "https://www.blikk.hu/static/rss_cikkek_aktualis.xml",
       "https://www.blikk.hu/static/rss_cikkek_sztarblikk.xml",
-      "https://www.blikk.hu/static/rss_hirek.xml",
-      "https://www.blikk.hu/sztarvilag?feed=true&category=/sztarvilag"
+      "https://www.blikk.hu/aktualis?feed=true&category=%2Faktualis",
+      "https://www.blikk.hu/sztarvilag?feed=true&category=%2Fsztarvilag"
     ],
     "www.bme.hu": [
-      "http://www.bme.hu/rss.xml",
-      "http://www.bme.hu/rss_en.xml",
       "https://www.bme.hu/rss.xml",
       "https://www.bme.hu/rss_en.xml"
     ],
     "www.boon.hu": [
       "https://boon.hu/feed/",
-      "https://www.boon.hu/feed",
-      "https://www.boon.hu/feed/"
+      "https://www.boon.hu/feed"
     ],
     "www.borsonline.hu": [
-      "http://www.borsonline.hu/rss",
+      "https://www.borsonline.hu/rss",
       "https://www.borsonline.hu/publicapi/hu/rss/bors/articles",
-      "https://www.borsonline.hu/publicapi/hu/rss/bors/lexikon/stars",
-      "https://www.borsonline.hu/rss"
+      "https://www.borsonline.hu/publicapi/hu/rss/bors/lexikon/stars"
     ],
     "www.budapesttimes.hu": [
       "https://www.budapesttimes.hu/feed/"
@@ -2101,8 +1279,8 @@
       "http://www.cinegore.net/hu/feed/"
     ],
     "www.cnc.hu": [
-      "https://www.cnc.hu/category/hirek/cnc-blog/feed/",
-      "https://www.cnc.hu/feed/"
+      "https://www.cnc.hu/feed/",
+      "https://www.cnc.hu/category/hirek/cnc-blog/feed/"
     ],
     "www.computertrends.hu": [
       "https://www.computertrends.hu/site/rss/rss.xml"
@@ -2132,12 +1310,7 @@
     "www.egeszsegkalauz.hu": [
       "https://www.egeszsegkalauz.hu/rss"
     ],
-    "www.erdon.ro": [
-      "https://biharinaplo.ro/rss.xml"
-    ],
     "www.eszakhirnok.com": [
-      "https://hvg.hu/rss/itthon",
-      "https://mandiner.hu/rss",
       "https://www.eszakhirnok.com/feed/"
     ],
     "www.femcafe.hu": [
@@ -2163,53 +1336,32 @@
       "https://www.gamekapocs.hu/rss"
     ],
     "www.gamer365.hu": [
-      "https://www.gamer365.hu/blog.xml",
-      "https://www.gamer365.hu/rss.xml"
+      "https://www.gamer365.hu/rss.xml",
+      "https://www.gamer365.hu/blog.xml"
     ],
     "www.glamour.hu": [
-      "https://www.glamour.hu/g-eletstilus?feed=true&category=/g-eletstilus",
-      "https://www.glamour.hu/glamour-horoszkop?feed=true&category=/glamour-horoszkop",
-      "https://www.glamour.hu/monitor?feed=true&category=/monitor",
       "https://www.glamour.hu/rss",
-      "https://www.glamour.hu/sztarhirek?feed=true&category=/sztarhirek"
+      "https://www.glamour.hu/g-eletstilus?feed=true&category=%2Fg-eletstilus",
+      "https://www.glamour.hu/monitor?feed=true&category=%2Fmonitor",
+      "https://www.glamour.hu/sztarhirek?feed=true&category=%2Fsztarhirek",
+      "https://www.glamour.hu/glamour-horoszkop?feed=true&category=%2Fglamour-horoszkop"
     ],
     "www.gsplus.hu": [
       "https://www.gsplus.hu/site/rss/rss.xml"
     ],
     "www.haborumuveszete.hu": [
       "https://www.haborumuveszete.hu/rss/atom",
-      "https://www.haborumuveszete.hu/rss/atom/egyeb-haditechnikai-hirek",
-      "https://www.haborumuveszete.hu/rss/atom/egyeb-haditechnikai-hirek/egyeb-hirek",
-      "https://www.haborumuveszete.hu/rss/atom/egyeb-haditechnikai-hirek/regi-art-of-war",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-gurul",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-lo",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-repul",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-robban-es-mergez",
-      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-uszik",
-      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg",
-      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg/alakulatok-hirei",
-      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg/elo-tortenelem",
-      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg/hosz-hirei",
       "https://www.haborumuveszete.hu/rss/rss2",
-      "https://www.haborumuveszete.hu/rss/rss2/egyeb-haditechnikai-hirek",
-      "https://www.haborumuveszete.hu/rss/rss2/egyeb-haditechnikai-hirek/egyeb-hirek",
-      "https://www.haborumuveszete.hu/rss/rss2/egyeb-haditechnikai-hirek/regi-art-of-war",
+      "https://www.haborumuveszete.hu/rss/atom/fegyverek",
+      "https://www.haborumuveszete.hu/rss/atom/magyar-honvedseg",
       "https://www.haborumuveszete.hu/rss/rss2/fegyverek",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-gurul",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-lo",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-repul",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-robban-es-mergez",
-      "https://www.haborumuveszete.hu/rss/rss2/fegyverek/minden-ami-uszik",
       "https://www.haborumuveszete.hu/rss/rss2/magyar-honvedseg",
-      "https://www.haborumuveszete.hu/rss/rss2/magyar-honvedseg/alakulatok-hirei",
-      "https://www.haborumuveszete.hu/rss/rss2/magyar-honvedseg/elo-tortenelem",
-      "https://www.haborumuveszete.hu/rss/rss2/magyar-honvedseg/hosz-hirei"
+      "https://www.haborumuveszete.hu/rss/atom/egyeb-haditechnikai-hirek",
+      "https://www.haborumuveszete.hu/rss/atom/fegyverek/minden-ami-gurul"
     ],
     "www.haon.hu": [
       "https://haon.hu/feed/",
-      "https://www.haon.hu/feed",
-      "https://www.haon.hu/feed/"
+      "https://www.haon.hu/feed"
     ],
     "www.hazi-mozi.hu": [
       "https://www.hazi-mozi.hu/feed/"
@@ -2221,9 +1373,9 @@
       "https://www.hetek.hu/feed.xml"
     ],
     "www.hrportal.hu": [
-      "https://www.hrportal.hu/hrblog/rss/hrblog.xml",
       "https://www.hrportal.hu/rss/",
-      "https://www.hrportal.hu/rss/mind.xml"
+      "https://www.hrportal.hu/rss/mind.xml",
+      "https://www.hrportal.hu/hrblog/rss/hrblog.xml"
     ],
     "www.hungarianconservative.com": [
       "https://www.hungarianconservative.com/feed/"
@@ -2237,48 +1389,12 @@
     "www.jetfly.hu": [
       "https://www.jetfly.hu/rss/atom",
       "https://www.jetfly.hu/rss/atom/egyeb",
-      "https://www.jetfly.hu/rss/atom/egyeb/az-urvilag-hirei",
-      "https://www.jetfly.hu/rss/atom/egyeb/egyeb-repulos-hirek",
-      "https://www.jetfly.hu/rss/atom/egyeb/regi-jetfly",
       "https://www.jetfly.hu/rss/atom/egyeb/reptar",
-      "https://www.jetfly.hu/rss/atom/katonai-repules",
-      "https://www.jetfly.hu/rss/atom/katonai-repules/katonai-tipusok",
-      "https://www.jetfly.hu/rss/atom/katonai-repules/legierok",
       "https://www.jetfly.hu/rss/atom/legter",
-      "https://www.jetfly.hu/rss/atom/legter/mh-59.-kecskemet",
-      "https://www.jetfly.hu/rss/atom/legter/mh-86.-szolnok",
-      "https://www.jetfly.hu/rss/atom/legter/mh-papa-bazisrepuloter",
-      "https://www.jetfly.hu/rss/atom/polgari-repules",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/budapest-airport",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/legitarsasagok",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/polgari-tipusok",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/repuloterek",
-      "https://www.jetfly.hu/rss/atom/polgari-repules/sportrepules",
       "https://www.jetfly.hu/rss/atom/repulonapok",
-      "https://www.jetfly.hu/rss/atom/repulonapok/hazai",
-      "https://www.jetfly.hu/rss/atom/repulonapok/nemzetkozi",
       "https://www.jetfly.hu/rss/rss2",
       "https://www.jetfly.hu/rss/rss2/egyeb",
-      "https://www.jetfly.hu/rss/rss2/egyeb/az-urvilag-hirei",
-      "https://www.jetfly.hu/rss/rss2/egyeb/egyeb-repulos-hirek",
-      "https://www.jetfly.hu/rss/rss2/egyeb/regi-jetfly",
-      "https://www.jetfly.hu/rss/rss2/egyeb/reptar",
-      "https://www.jetfly.hu/rss/rss2/katonai-repules",
-      "https://www.jetfly.hu/rss/rss2/katonai-repules/katonai-tipusok",
-      "https://www.jetfly.hu/rss/rss2/katonai-repules/legierok",
-      "https://www.jetfly.hu/rss/rss2/legter",
-      "https://www.jetfly.hu/rss/rss2/legter/mh-59.-kecskemet",
-      "https://www.jetfly.hu/rss/rss2/legter/mh-86.-szolnok",
-      "https://www.jetfly.hu/rss/rss2/legter/mh-papa-bazisrepuloter",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/budapest-airport",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/legitarsasagok",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/polgari-tipusok",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/repuloterek",
-      "https://www.jetfly.hu/rss/rss2/polgari-repules/sportrepules",
-      "https://www.jetfly.hu/rss/rss2/repulonapok",
-      "https://www.jetfly.hu/rss/rss2/repulonapok/hazai",
-      "https://www.jetfly.hu/rss/rss2/repulonapok/nemzetkozi"
+      "https://www.jetfly.hu/rss/rss2/egyeb/reptar"
     ],
     "www.kemma.hu": [
       "https://www.kemma.hu/feed/"
@@ -2287,10 +1403,10 @@
       "https://www.kisalfold.hu/feed/"
     ],
     "www.kiskegyed.hu": [
-      "https://www.kiskegyed.hu/csalad?feed=true&category=/csalad",
-      "https://www.kiskegyed.hu/eletmod?feed=true&category=/eletmod",
       "https://www.kiskegyed.hu/rss",
-      "https://www.kiskegyed.hu/static/rss/ossz.xml"
+      "https://www.kiskegyed.hu/static/rss/ossz.xml",
+      "https://www.kiskegyed.hu/csalad?feed=true&category=%2Fcsalad",
+      "https://www.kiskegyed.hu/eletmod?feed=true&category=%2Feletmod"
     ],
     "www.kosovapress.com": [
       "https://kosovapress.com/feed/"
@@ -2306,20 +1422,14 @@
       "https://www.lakmusz.hu/feed/"
     ],
     "www.life.hu": [
+      "https://www.life.hu/contentpartner/rss/lifehu/life.xml",
+      "https://www.life.hu/publicapi/hu/rss/life/articles",
       "https://api.life.hu/publicapi/hu/rss/life/family-life/articles",
       "https://api.life.hu/publicapi/hu/rss/life/fitt-life/articles",
       "https://api.life.hu/publicapi/hu/rss/life/just-life/articles",
       "https://api.life.hu/publicapi/hu/rss/life/salon-life/articles",
       "https://api.life.hu/publicapi/hu/rss/life/show-life/articles",
-      "https://api.life.hu/publicapi/hu/rss/life/teszt-life/articles",
-      "https://api.life.hu/publicapi/hu/rss/life/trend-life/articles",
-      "https://www.life.hu/contentpartner/rss/lifehu/life-egeszseg.xml",
-      "https://www.life.hu/contentpartner/rss/lifehu/life-eletmod.xml",
-      "https://www.life.hu/contentpartner/rss/lifehu/life-hirek.xml",
-      "https://www.life.hu/contentpartner/rss/lifehu/life-intim.xml",
-      "https://www.life.hu/contentpartner/rss/lifehu/life-szorakozz.xml",
-      "https://www.life.hu/contentpartner/rss/lifehu/life.xml",
-      "https://www.life.hu/publicapi/hu/rss/life/articles"
+      "https://api.life.hu/publicapi/hu/rss/life/teszt-life/articles"
     ],
     "www.mafab.hu": [
       "https://www.mafab.hu/rss.php"
@@ -2333,19 +1443,19 @@
       "https://www.magyarkurir.hu/rss/ifjusag"
     ],
     "www.met.hu": [
-      "https://met.hu/methu/rss/rss.php?categoryid=2.com",
-      "https://www.met.hu/methu/rss/rss.php"
+      "https://www.met.hu/methu/rss/rss.php",
+      "https://met.hu/methu/rss/rss.php?categoryid=2.com"
     ],
     "www.mnb.hu": [
       "https://www.mnb.hu/enrss/8"
     ],
     "www.nemzetisport.hu": [
-      "https://www.nemzetisport.hu/publicapi/hu/rss/nso/articles",
-      "https://www.nemzetisport.hu/rss/angol_labdarugas",
       "https://www.nemzetisport.hu/rss/f1",
       "https://www.nemzetisport.hu/rss/kezilabda",
-      "https://www.nemzetisport.hu/rss/mindencsatorna",
       "https://www.nemzetisport.hu/rss/tokio-2020",
+      "https://www.nemzetisport.hu/publicapi/hu/rss/nso/articles",
+      "https://www.nemzetisport.hu/rss/angol_labdarugas",
+      "https://www.nemzetisport.hu/rss/mindencsatorna",
       "https://www.nemzetisport.hu/static/rss_hirek.xml"
     ],
     "www.noklapja.hu": [
@@ -2361,56 +1471,27 @@
       "https://www.nyugat.hu/rss/"
     ],
     "www.octogon.hu": [
-      "http://www.octogon.hu/rss",
-      "http://www.octogon.hu/rss/",
       "https://www.octogon.hu/rss/"
     ],
     "www.origo.hu": [
+      "https://www.origo.hu/contentpartner/rss/techbazis/origo.xml",
+      "https://www.origo.hu/publicapi/hu/rss/origo/techbazis/articles",
       "https://www.origo.hu/contentpartner/rss/888/origo.xml",
       "https://www.origo.hu/contentpartner/rss/auto/origo.xml",
       "https://www.origo.hu/contentpartner/rss/filmklub/origo.xml",
       "https://www.origo.hu/contentpartner/rss/itthon/origo.xml",
       "https://www.origo.hu/contentpartner/rss/kultura/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/nagyvilag/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/origoall/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/sport/futball.xml",
-      "https://www.origo.hu/contentpartner/rss/sport/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/tafelspicc/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/techbazis/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/teve/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/tudomany/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/utazas/origo.xml",
-      "https://www.origo.hu/contentpartner/rss/uzletinegyed/jog.xml",
-      "https://www.origo.hu/contentpartner/rss/uzletinegyed/origo.xml",
-      "https://www.origo.hu/publicapi/hu/rss/origo/888/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/auto/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/filmklub/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/gazdasag/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/itthon/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/kultura/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/nagyvilag/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport-esport/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport-futball/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport-loero/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport-trashtalk/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/sport/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/tafelspicc/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/techbazis/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/teve/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/tudomany/articles",
-      "https://www.origo.hu/publicapi/hu/rss/origo/utazas/articles"
+      "https://www.origo.hu/contentpartner/rss/nagyvilag/origo.xml"
     ],
     "www.palyazatihirek.eu": [
+      "https://www.palyazatihirek.eu/index.php?format=feed&type=rss",
       "https://www.palyazatihirek.eu/?format=feed&type=atom",
-      "https://www.palyazatihirek.eu/?format=feed&type=rss",
-      "https://www.palyazatihirek.eu/index.php?format=feed&type=rss"
+      "https://www.palyazatihirek.eu/?format=feed&type=rss"
     ],
     "www.pcguru.hu": [
       "https://www.pcguru.hu/rss"
     ],
     "www.pcwplus.hu": [
-      "https://www.helloworldonline.hu/site/rss/rss.xml",
       "https://www.pcwplus.hu/site/rss/rss.xml"
     ],
     "www.pecsma.hu": [
@@ -2418,392 +1499,36 @@
     ],
     "www.penzcentrum.hu": [
       "https://www.penzcentrum.hu/rss/all.xml",
+      "https://www.penzcentrum.hu/rss/tech.xml",
       "https://www.penzcentrum.hu/rss/auto.xml",
-      "https://www.penzcentrum.hu/rss/biztositas.xml",
       "https://www.penzcentrum.hu/rss/egeszseg.xml",
       "https://www.penzcentrum.hu/rss/gazdasag.xml",
-      "https://www.penzcentrum.hu/rss/hellovidek.xml",
       "https://www.penzcentrum.hu/rss/hitel.xml",
       "https://www.penzcentrum.hu/rss/karrier.xml",
-      "https://www.penzcentrum.hu/rss/kviz.xml",
-      "https://www.penzcentrum.hu/rss/megtakaritas.xml",
-      "https://www.penzcentrum.hu/rss/nyugdij.xml",
-      "https://www.penzcentrum.hu/rss/oktatas.xml",
-      "https://www.penzcentrum.hu/rss/otthon.xml",
-      "https://www.penzcentrum.hu/rss/sport.xml",
-      "https://www.penzcentrum.hu/rss/szorakozas.xml",
-      "https://www.penzcentrum.hu/rss/tech.xml",
-      "https://www.penzcentrum.hu/rss/utazas.xml",
-      "https://www.penzcentrum.hu/rss/vallalkozas.xml",
-      "https://www.penzcentrum.hu/rss/vasarlas.xml",
-      "https://www.penzcentrum.hu/rss/vilag.xml"
+      "https://www.penzcentrum.hu/rss/kviz.xml"
     ],
     "www.playdome.hu": [
       "https://www.playdome.hu/rss/playdome.xml"
     ],
     "www.pnas.org": [
-      "http://blog.pnas.org/2017/04/journal-club-new-chip-allows-for-rapid-low-cost-disease-diagnosis-from-small-dna-rna-samples/feed/",
-      "http://blog.pnas.org/2019/07/journal-club-honeybee-queens-influence-offspring-caste-through-egg-size/feed/",
-      "http://blog.pnas.org/2019/11/intensive-agriculture-changes-the-soil-microbiome/feed/",
-      "http://blog.pnas.org/2021/02/noncoding-dna-shown-to-underlie-function-cause-limb-malformations/feed/",
-      "http://blog.pnas.org/2021/03/mutations-in-metabolic-genes-can-cause-antibiotic-resistance/feed/",
-      "http://blog.pnas.org/2021/07/study-suggests-mask-wearing-reduces-the-odds-of-self-infection-with-sars-cov-2/feed/",
-      "http://blog.pnas.org/2021/09/an-algorithm-suggests-a-sidewalk-space-redesign-to-make-cities-safer-for-pedestrians/feed/",
-      "http://blog.pnas.org/2021/12/a-guidebook-to-incorporate-changing-human-behaviors-into-planetary-models/feed/",
-      "http://blog.pnas.org/category/agriculture/feed/",
-      "http://blog.pnas.org/category/animal-behavior/feed/",
-      "http://blog.pnas.org/category/anthropology/feed/",
-      "http://blog.pnas.org/category/applied-biological-sciences/feed/",
-      "http://blog.pnas.org/category/applied-mathematics/feed/",
-      "http://blog.pnas.org/category/applied-physical-sciences/feed/",
-      "http://blog.pnas.org/category/astronomy/feed/",
-      "http://blog.pnas.org/category/biochemistry/feed/",
-      "http://blog.pnas.org/category/biophysics-and-computational-biology/feed/",
-      "http://blog.pnas.org/category/chemistry/feed/",
-      "http://blog.pnas.org/category/condensed-matter-physics/feed/",
-      "http://blog.pnas.org/category/developmental-biology/feed/",
-      "http://blog.pnas.org/category/earth-atmospheric-and-planetary-sciences/feed/",
-      "http://blog.pnas.org/category/ecology/feed/",
-      "http://blog.pnas.org/category/engineering/feed/",
-      "http://blog.pnas.org/category/evolution/feed/",
-      "http://blog.pnas.org/category/genetics/feed/",
-      "http://blog.pnas.org/category/immunology/feed/",
-      "http://blog.pnas.org/category/infectious-disease/feed/",
-      "http://blog.pnas.org/category/inner-workings/feed/",
-      "http://blog.pnas.org/category/journal-club/feed/",
-      "http://blog.pnas.org/category/mathematics/feed/",
-      "http://blog.pnas.org/category/medical-sciences/feed/",
-      "http://blog.pnas.org/category/microbiology/feed/",
-      "http://blog.pnas.org/category/neuroscience/feed/",
-      "http://blog.pnas.org/category/physics/feed/",
-      "http://blog.pnas.org/category/physiology/feed/",
-      "http://blog.pnas.org/category/plant-biology/feed/",
-      "http://blog.pnas.org/category/political-science/feed/",
-      "http://blog.pnas.org/category/population-biology/feed/",
-      "http://blog.pnas.org/category/quantum-mechanics/feed/",
-      "http://blog.pnas.org/category/science-and-culture/feed/",
-      "http://blog.pnas.org/category/social-sciences/feed/",
-      "http://blog.pnas.org/category/statistics/feed/",
-      "http://blog.pnas.org/category/sustainability-science/feed/",
-      "http://blog.pnas.org/category/systems-biology/feed/",
-      "http://blog.pnas.org/category/uncategorized/feed/",
-      "http://blog.pnas.org/category/visual-science/feed/",
-      "http://blog.pnas.org/feed/",
-      "http://blog.pnas.org/tag/3-d-printing/feed/",
-      "http://blog.pnas.org/tag/a1bg/feed/",
-      "http://blog.pnas.org/tag/acidic-environment/feed/",
-      "http://blog.pnas.org/tag/allosteric-inhibition/feed/",
-      "http://blog.pnas.org/tag/animal-cell/feed/",
-      "http://blog.pnas.org/tag/arabidopsis/feed/",
-      "http://blog.pnas.org/tag/autism/feed/",
-      "http://blog.pnas.org/tag/biochip/feed/",
-      "http://blog.pnas.org/tag/buchnera/feed/",
-      "http://blog.pnas.org/tag/ca1-neuron/feed/",
-      "http://blog.pnas.org/tag/caenorhabditis-elegans/feed/",
-      "http://blog.pnas.org/tag/cell-communication/feed/",
-      "http://blog.pnas.org/tag/cell-membrane/feed/",
-      "http://blog.pnas.org/tag/climate-change/feed/",
-      "http://blog.pnas.org/tag/conductance/feed/",
-      "http://blog.pnas.org/tag/connections/feed/",
-      "http://blog.pnas.org/tag/consciousness/feed/",
-      "http://blog.pnas.org/tag/corrector/feed/",
-      "http://blog.pnas.org/tag/covid-19/feed/",
-      "http://blog.pnas.org/tag/crater-rays/feed/",
-      "http://blog.pnas.org/tag/cystic-fibrosis-transmembrane-conductance-regulator/feed/",
-      "http://blog.pnas.org/tag/cystic-fibrosis/feed/",
-      "http://blog.pnas.org/tag/deep-sea-mining/feed/",
-      "http://blog.pnas.org/tag/education/feed/",
-      "http://blog.pnas.org/tag/eeg/feed/",
-      "http://blog.pnas.org/tag/ejecta-rays/feed/",
-      "http://blog.pnas.org/tag/electron-microscopy/feed/",
-      "http://blog.pnas.org/tag/en1/feed/",
-      "http://blog.pnas.org/tag/eua/feed/",
-      "http://blog.pnas.org/tag/evolution/feed/",
-      "http://blog.pnas.org/tag/facemask/feed/",
-      "http://blog.pnas.org/tag/foreign-policy/feed/",
-      "http://blog.pnas.org/tag/graphene/feed/",
-      "http://blog.pnas.org/tag/heart-rate/feed/",
-      "http://blog.pnas.org/tag/heat-shock-protein/feed/",
-      "http://blog.pnas.org/tag/hologenome/feed/",
-      "http://blog.pnas.org/tag/human-evolution/feed/",
-      "http://blog.pnas.org/tag/insects/feed/",
-      "http://blog.pnas.org/tag/ivacaftor/feed/",
-      "http://blog.pnas.org/tag/leucine-rich-repeat-protein/feed/",
-      "http://blog.pnas.org/tag/messenger-rna/feed/",
-      "http://blog.pnas.org/tag/microbe/feed/",
-      "http://blog.pnas.org/tag/microbiome/feed/",
-      "http://blog.pnas.org/tag/model/feed/",
-      "http://blog.pnas.org/tag/narrative/feed/",
-      "http://blog.pnas.org/tag/neurodegenerative-disease/feed/",
-      "http://blog.pnas.org/tag/neurons/feed/",
-      "http://blog.pnas.org/tag/nitrogen/feed/",
-      "http://blog.pnas.org/tag/nucleic-acid/feed/",
-      "http://blog.pnas.org/tag/paleontology/feed/",
-      "http://blog.pnas.org/tag/pcr/feed/",
-      "http://blog.pnas.org/tag/photoabsorber/feed/",
-      "http://blog.pnas.org/tag/phylogenetic-tree/feed/",
-      "http://blog.pnas.org/tag/politics/feed/",
-      "http://blog.pnas.org/tag/potentiator/feed/",
-      "http://blog.pnas.org/tag/precipitationshed/feed/",
-      "http://blog.pnas.org/tag/proprioception/feed/",
-      "http://blog.pnas.org/tag/racial-profiling/feed/",
-      "http://blog.pnas.org/tag/rainforest/feed/",
-      "http://blog.pnas.org/tag/rdx/feed/",
-      "http://blog.pnas.org/tag/reforestation/feed/",
-      "http://blog.pnas.org/tag/salmonella-enterica-serovar-typhimurium/feed/",
-      "http://blog.pnas.org/tag/schizophrenia/feed/",
-      "http://blog.pnas.org/tag/science-communication/feed/",
-      "http://blog.pnas.org/tag/self-infection/feed/",
-      "http://blog.pnas.org/tag/sirna/feed/",
-      "http://blog.pnas.org/tag/social-behavior/feed/",
-      "http://blog.pnas.org/tag/stories/feed/",
-      "http://blog.pnas.org/tag/subspecies/feed/",
-      "http://blog.pnas.org/tag/superballistic/feed/",
-      "http://blog.pnas.org/tag/synaptic-adhesion-proteins/feed/",
-      "http://blog.pnas.org/tag/trp1/feed/",
-      "http://blog.pnas.org/tag/trp2/feed/",
-      "http://blog.pnas.org/tag/vesicle/feed/",
-      "http://blog.pnas.org/tag/vps35/feed/",
-      "http://blog.pnas.org/tag/wheat/feed/",
-      "http://blog.pnas.org/tag/wildlife/feed/",
-      "http://feeds.feedburner.com/pnas/uSDM",
-      "http://feeds.feedburner.com/special-feature-articles-most-recent",
-      "https://blog.pnas.org/2019/11/intensive-agriculture-changes-the-soil-microbiome/feed/",
-      "https://blog.pnas.org/2021/02/noncoding-dna-shown-to-underlie-function-cause-limb-malformations/feed/",
-      "https://blog.pnas.org/2021/03/massive-study-suggests-chimp-populations-mixed-more-recently-than-previously-reported/feed/",
-      "https://blog.pnas.org/2021/03/mutations-in-metabolic-genes-can-cause-antibiotic-resistance/feed/",
-      "https://blog.pnas.org/2021/09/an-algorithm-suggests-a-sidewalk-space-redesign-to-make-cities-safer-for-pedestrians/feed/",
-      "https://blog.pnas.org/author/cbeans/feed/",
-      "https://blog.pnas.org/author/dadam/feed/",
-      "https://blog.pnas.org/author/lpeeples/feed/",
-      "https://blog.pnas.org/category/animal-behavior/feed/",
-      "https://blog.pnas.org/category/astrobiology/feed/",
-      "https://blog.pnas.org/category/astronomy/feed/",
-      "https://blog.pnas.org/category/biochemistry/feed/",
-      "https://blog.pnas.org/category/biophysics-and-computational-biology/feed/",
-      "https://blog.pnas.org/category/condensed-matter-physics/feed/",
-      "https://blog.pnas.org/category/developmental-biology/feed/",
-      "https://blog.pnas.org/category/earth-atmospheric-and-planetary-sciences/feed/",
-      "https://blog.pnas.org/category/economic-sciences/feed/",
-      "https://blog.pnas.org/category/editorial/feed/",
-      "https://blog.pnas.org/category/energy/feed/",
-      "https://blog.pnas.org/category/engineering/feed/",
-      "https://blog.pnas.org/category/environmental-sciences/feed/",
-      "https://blog.pnas.org/category/evolution/feed/",
-      "https://blog.pnas.org/category/genetics/feed/",
-      "https://blog.pnas.org/category/immunology/feed/",
-      "https://blog.pnas.org/category/infectious-disease/feed/",
-      "https://blog.pnas.org/category/inner-workings/feed/",
-      "https://blog.pnas.org/category/journal-club/feed/",
-      "https://blog.pnas.org/category/mathematics/feed/",
       "https://blog.pnas.org/category/news-feature/feed/",
-      "https://blog.pnas.org/category/opinion/feed/",
-      "https://blog.pnas.org/category/pharmacology/feed/",
-      "https://blog.pnas.org/category/physics/feed/",
-      "https://blog.pnas.org/category/political-science/feed/",
-      "https://blog.pnas.org/category/population-biology/feed/",
-      "https://blog.pnas.org/category/psychological-and-cognitive-sciences/feed/",
-      "https://blog.pnas.org/category/quantum-mechanics/feed/",
-      "https://blog.pnas.org/category/science-and-culture/feed/",
-      "https://blog.pnas.org/category/statistics/feed/",
-      "https://blog.pnas.org/category/sustainability-science/feed/",
-      "https://blog.pnas.org/category/uncategorized/feed/",
-      "https://blog.pnas.org/category/visual-science/feed/",
+      "http://blog.pnas.org/tag/allosteric-inhibition/feed/",
       "https://blog.pnas.org/feed/",
-      "https://blog.pnas.org/tag/acacia/feed/",
-      "https://blog.pnas.org/tag/adaptive-management/feed/",
-      "https://blog.pnas.org/tag/agriculture/feed/",
-      "https://blog.pnas.org/tag/alien-species/feed/",
-      "https://blog.pnas.org/tag/altruism/feed/",
-      "https://blog.pnas.org/tag/amyloid-fibrils/feed/",
-      "https://blog.pnas.org/tag/antibiotics/feed/",
-      "https://blog.pnas.org/tag/antigen/feed/",
-      "https://blog.pnas.org/tag/archaeology/feed/",
-      "https://blog.pnas.org/tag/artificial-intelligence/feed/",
-      "https://blog.pnas.org/tag/bacteriophage/feed/",
-      "https://blog.pnas.org/tag/biodiversity-loss/feed/",
-      "https://blog.pnas.org/tag/bioengineering/feed/",
-      "https://blog.pnas.org/tag/blastoid/feed/",
-      "https://blog.pnas.org/tag/botany/feed/",
-      "https://blog.pnas.org/tag/brain/feed/",
-      "https://blog.pnas.org/tag/carbon-offset/feed/",
-      "https://blog.pnas.org/tag/carbon-payment/feed/",
-      "https://blog.pnas.org/tag/cell-surface-proteins/feed/",
-      "https://blog.pnas.org/tag/chesapeake-bay/feed/",
-      "https://blog.pnas.org/tag/circadian-rhythms/feed/",
-      "https://blog.pnas.org/tag/city-planning/feed/",
-      "https://blog.pnas.org/tag/climate-change/feed/",
-      "https://blog.pnas.org/tag/cocoa/feed/",
-      "https://blog.pnas.org/tag/coevolution/feed/",
-      "https://blog.pnas.org/tag/community-forestry/feed/",
-      "https://blog.pnas.org/tag/cover-crops/feed/",
-      "https://blog.pnas.org/tag/deep-sea/feed/",
-      "https://blog.pnas.org/tag/dispersal/feed/",
-      "https://blog.pnas.org/tag/droplets/feed/",
-      "https://blog.pnas.org/tag/durable-dominance/feed/",
-      "https://blog.pnas.org/tag/ecosystem/feed/",
+      "https://blog.pnas.org/category/physics/feed/",
       "https://blog.pnas.org/tag/education/feed/",
       "https://blog.pnas.org/tag/eeg/feed/",
-      "https://blog.pnas.org/tag/estuary/feed/",
-      "https://blog.pnas.org/tag/extreme-weather/feed/",
       "https://blog.pnas.org/tag/facemask/feed/",
-      "https://blog.pnas.org/tag/fertile-crescent/feed/",
-      "https://blog.pnas.org/tag/fertilizer/feed/",
-      "https://blog.pnas.org/tag/flood/feed/",
-      "https://blog.pnas.org/tag/fluid-dynamics/feed/",
-      "https://blog.pnas.org/tag/foreign-policy/feed/",
-      "https://blog.pnas.org/tag/gene/feed/",
-      "https://blog.pnas.org/tag/genome/feed/",
-      "https://blog.pnas.org/tag/greenhouse-gas/feed/",
-      "https://blog.pnas.org/tag/heart-rate/feed/",
-      "https://blog.pnas.org/tag/heliophysics/feed/",
-      "https://blog.pnas.org/tag/host/feed/",
-      "https://blog.pnas.org/tag/hydroxycholoroquine/feed/",
-      "https://blog.pnas.org/tag/ice/feed/",
-      "https://blog.pnas.org/tag/ion-channel/feed/",
-      "https://blog.pnas.org/tag/irrigation/feed/",
-      "https://blog.pnas.org/tag/kalahari-desert/feed/",
-      "https://blog.pnas.org/tag/machine-learning/feed/",
-      "https://blog.pnas.org/tag/management-practice/feed/",
-      "https://blog.pnas.org/tag/metabolism/feed/",
-      "https://blog.pnas.org/tag/mining/feed/",
-      "https://blog.pnas.org/tag/mitosis/feed/",
-      "https://blog.pnas.org/tag/model/feed/",
-      "https://blog.pnas.org/tag/modern-human/feed/",
-      "https://blog.pnas.org/tag/mouse-embryo/feed/",
-      "https://blog.pnas.org/tag/nanoparticles/feed/",
-      "https://blog.pnas.org/tag/neural-fingerprint/feed/",
-      "https://blog.pnas.org/tag/nist/feed/",
-      "https://blog.pnas.org/tag/ntl8/feed/",
-      "https://blog.pnas.org/tag/nucleic-acid/feed/",
-      "https://blog.pnas.org/tag/optical-tweezers/feed/",
-      "https://blog.pnas.org/tag/organ-transplant/feed/",
-      "https://blog.pnas.org/tag/panspermia/feed/",
-      "https://blog.pnas.org/tag/parasite/feed/",
-      "https://blog.pnas.org/tag/phage/feed/",
-      "https://blog.pnas.org/tag/photons/feed/",
-      "https://blog.pnas.org/tag/plastic/feed/",
-      "https://blog.pnas.org/tag/population-dynamics/feed/",
-      "https://blog.pnas.org/tag/pre-implantation-embryo/feed/",
-      "https://blog.pnas.org/tag/predator/feed/",
-      "https://blog.pnas.org/tag/predictive-indicators/feed/",
-      "https://blog.pnas.org/tag/prion/feed/",
-      "https://blog.pnas.org/tag/protein/feed/",
-      "https://blog.pnas.org/tag/pulsar/feed/",
-      "https://blog.pnas.org/tag/racial-profiling/feed/",
-      "https://blog.pnas.org/tag/redd/feed/",
-      "https://blog.pnas.org/tag/remote-sensing/feed/",
-      "https://blog.pnas.org/tag/riot/feed/",
-      "https://blog.pnas.org/tag/rna-plant-virus/feed/",
-      "https://blog.pnas.org/tag/rubber-band/feed/",
-      "https://blog.pnas.org/tag/salamander/feed/",
-      "https://blog.pnas.org/tag/sex-chromosomes/feed/",
-      "https://blog.pnas.org/tag/social-behavior/feed/",
-      "https://blog.pnas.org/tag/stories/feed/",
-      "https://blog.pnas.org/tag/streptomyces/feed/",
-      "https://blog.pnas.org/tag/strontium/feed/",
-      "https://blog.pnas.org/tag/superballistic/feed/",
-      "https://blog.pnas.org/tag/swine-flu/feed/",
-      "https://blog.pnas.org/tag/synchronization/feed/",
-      "https://blog.pnas.org/tag/tomato/feed/",
-      "https://blog.pnas.org/tag/ultraweak-forces/feed/",
-      "https://blog.pnas.org/tag/vacuum-friction/feed/",
-      "https://blog.pnas.org/tag/wave-power/feed/",
-      "https://blog.pnas.org/tag/wetting/feed/",
-      "https://feeds.feedburner.com/Pnas-RssFeedOfEarlyEditionArticles",
-      "https://feeds.feedburner.com/ProcNatlAcadSciUsaMost-citedFull-textArticles",
-      "https://feeds.feedburner.com/ProcNatlAcadSciUsaMost-readFull-textArticles",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesAgriculturalSciences",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesAnthropology",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesCellBiology",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesCommentaries",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesComputerSciences",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesCoreConcepts",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesDevelopmentalBiology",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesEarthAtmosphericAndPlanetarySciences",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesEcology",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesEnvironmentalSciences",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesFeatureArticle",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesImmunologyAndInflammation",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesInauguralArticle",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesInnerWorkings",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesLetters",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesNewsFeature",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesPoliticalSciences",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesPopulationBiology",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesProfiles",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesScienceAndCulture",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesSocialSciences",
-      "https://feeds.feedburner.com/ProceedingsOfTheNationalAcademyOfSciencesStatistics",
-      "https://feeds.feedburner.com/pnas/SMZM",
-      "https://feeds.feedburner.com/pnas/UJrK",
-      "https://feeds.feedburner.com/pnas/bTvE",
-      "https://www.pnas.org/action/showFeed?tagCode=ag-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=anthro&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=app-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=app-math&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=app-phys&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=astro&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=bio-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=biochem&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=biophys&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=chem&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=dev-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=earth-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=eco&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=econ-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=edit&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=eng&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=env-sci-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=evolution&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=genetics&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=immun&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=inner-work&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=math&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=microbio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=neuro&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=news-feat&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=opinion&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=pharm&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=phys&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=plant-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=pol-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=pop-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=psych&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=sci-culture&type=searchTopic&taxonomyCode=type",
-      "https://www.pnas.org/action/showFeed?tagCode=soc-sci&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=stat&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=sustainability&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?tagCode=sys-bio&type=searchTopic&taxonomyCode=topic",
-      "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=PNAS",
-      "https://www.pnas.org/action/showFeed?type=searchTopic&feed=rss&taxonomyCode=topic&tagCode=biophys-bio",
-      "https://www.pnas.org/action/showFeed?type=searchTopic&feed=rss&taxonomyCode=topic&tagCode=chem",
-      "https://www.pnas.org/action/showFeed?type=searchTopic&feed=rss&taxonomyCode=topic&tagCode=eco",
-      "https://www.pnas.org/action/showFeed?type=searchTopic&feed=rss&taxonomyCode=topic&tagCode=neuro",
-      "https://www.pnas.org/action/showFeed?ui=3d9&mi=3bryy4&type=search&feed=rss&query=%2526DOResourceTypeId%253Djournal-club%2526content%253DdigitalObject%2526sortBy%253DEarliest%2526target%253Ddigital-object-search",
-      "https://www.pnas.org/rss/Chemistry.xml",
-      "https://www.pnas.org/rss/Neuroscience.xml",
-      "https://www.pnas.org/rss/ahead.xml",
-      "https://www.pnas.org/rss/current.xml",
-      "https://www.pnas.org/rss/recent.xml"
+      "https://blog.pnas.org/tag/heart-rate/feed/"
     ],
     "www.portfolio.hu": [
       "https://www.portfolio.hu/en/rss/all.xml",
+      "https://www.portfolio.hu/rss/all.xml",
       "https://www.portfolio.hu/en/rss/business.xml",
       "https://www.portfolio.hu/en/rss/economy.xml",
       "https://www.portfolio.hu/en/rss/energy.xml",
       "https://www.portfolio.hu/en/rss/equity.xml",
       "https://www.portfolio.hu/en/rss/eu-funds.xml",
-      "https://www.portfolio.hu/en/rss/property.xml",
-      "https://www.portfolio.hu/rss/all.xml",
-      "https://www.portfolio.hu/rss/bank.xml",
-      "https://www.portfolio.hu/rss/befektetes.xml",
-      "https://www.portfolio.hu/rss/deviza.xml",
-      "https://www.portfolio.hu/rss/gazdasag.xml",
-      "https://www.portfolio.hu/rss/global.xml",
-      "https://www.portfolio.hu/rss/ingatlan.xml",
-      "https://www.portfolio.hu/rss/unios-forrasok.xml",
-      "https://www.portfolio.hu/rss/uzlet.xml"
+      "https://www.portfolio.hu/en/rss/property.xml"
     ],
     "www.puliwood.hu": [
       "https://www.puliwood.hu/site/rss/rss.xml"
@@ -2812,30 +1537,14 @@
       "https://www.sonline.hu/feed/"
     ],
     "www.sorozatjunkie.hu": [
-      "http://feeds.feedburner.com/sorozataddikt",
-      "https://feeds.feedburner.com/sorozataddikt",
       "https://www.sorozatjunkie.hu/2014/12/10/limitalt-szeria-podcast/feed/",
-      "https://www.sorozatjunkie.hu/2014/12/12/limitalt-szeria-podcast-1x02-az-ev-5-legjobb-sorozata/feed/",
-      "https://www.sorozatjunkie.hu/2014/12/17/limitalt-szeria-podcast-1x03-adaptalt-szarvasok/feed/",
-      "https://www.sorozatjunkie.hu/2014/12/19/limitalt-szeria-podcast-1x04-a-bunos-maradek/feed/",
       "https://www.sorozatjunkie.hu/2015/01/17/limitalt-szeria-podcast-2x01-januar/feed/",
       "https://www.sorozatjunkie.hu/2015/01/24/limitalt-szeria-podcast-2x02-dijatadok/feed/",
-      "https://www.sorozatjunkie.hu/2015/01/31/limitalt-szeria-podcast-2x03-thats-all-folks/feed/",
       "https://www.sorozatjunkie.hu/2015/02/14/limitalt-szeria-podcast-2x04-i-ship-it/feed/",
-      "https://www.sorozatjunkie.hu/2015/02/21/limitalt-szeria-podcast-2x05-filmek-vs-sorozatok/feed/",
-      "https://www.sorozatjunkie.hu/2015/02/28/limitalt-szeria-podcast-2x06-better-call-spinoffs/feed/",
       "https://www.sorozatjunkie.hu/2015/03/07/limitalt-szeria-podcast-2x07-girl-power/feed/",
-      "https://www.sorozatjunkie.hu/2015/03/14/limitalt-szeria-podcast-2x08-sorozatforditok/feed/",
-      "https://www.sorozatjunkie.hu/2015/03/21/limitalt-szeria-podcast-2x09-just-one-more-thing/feed/",
-      "https://www.sorozatjunkie.hu/2015/04/04/limitalt-szeria-podcast-2x10-anonim-sorozatfuggok-klubja/feed/",
       "https://www.sorozatjunkie.hu/2015/04/11/limitalt-szeria-podcast-2x11-varys-a-sello/feed/",
-      "https://www.sorozatjunkie.hu/2015/04/18/limitalt-szeria-podcast-2x12-my-little-tv-show/feed/",
-      "https://www.sorozatjunkie.hu/2015/07/18/limitalt-szeria-podcast-2x13-nyari-csapongas/feed/",
       "https://www.sorozatjunkie.hu/2015/09/12/limitalt-szeria-podcast-2x14-network-error/feed/",
-      "https://www.sorozatjunkie.hu/2015/09/19/limitalt-szeria-podcast-2x15-orszagos-ujoncok-201516/feed/",
-      "https://www.sorozatjunkie.hu/2015/09/29/limitalt-szeria-podcast-2x16-animacios-klub/feed/",
-      "https://www.sorozatjunkie.hu/2015/10/19/limitalt-szeria-podcast-2x17-the-talking-the-talk-show/feed/",
-      "https://www.sorozatjunkie.hu/2016/02/23/limitalt-szeria-podcast-3x01-top10/feed/"
+      "https://www.sorozatjunkie.hu/2015/09/29/limitalt-szeria-podcast-2x16-animacios-klub/feed/"
     ],
     "www.startlap.hu": [
       "https://www.startlap.hu/cimke/kettospont-podcast/feed/",
@@ -2859,46 +1568,17 @@
     ],
     "www.szon.hu": [
       "https://szon.hu/feed/",
-      "https://www.szon.hu/feed",
-      "https://www.szon.hu/feed/"
+      "https://www.szon.hu/feed"
     ],
     "www.tehrantimes.com": [
-      "http://tehrantimes.com/rss",
-      "http://tehrantimes.com/rss/tp/696",
-      "http://tehrantimes.com/rss/tp/697",
-      "http://tehrantimes.com/rss/tp/698",
-      "http://tehrantimes.com/rss/tp/699",
-      "http://tehrantimes.com/rss/tp/700",
-      "http://tehrantimes.com/rss/tp/702",
-      "http://tehrantimes.com/rss/tp/717",
-      "http://tehrantimes.com/rss/tp/807",
-      "http://www.tehrantimes.com/rss",
-      "http://www.tehrantimes.com/rss/tp/696",
-      "http://www.tehrantimes.com/rss/tp/697",
-      "http://www.tehrantimes.com/rss/tp/698",
-      "http://www.tehrantimes.com/rss/tp/699",
-      "http://www.tehrantimes.com/rss/tp/700",
-      "http://www.tehrantimes.com/rss/tp/702",
-      "http://www.tehrantimes.com/rss/tp/717",
-      "http://www.tehrantimes.com/rss/tp/807",
       "https://tehrantimes.com/rss",
+      "https://www.tehrantimes.com/rss",
       "https://tehrantimes.com/rss/tp/696",
       "https://tehrantimes.com/rss/tp/697",
       "https://tehrantimes.com/rss/tp/698",
       "https://tehrantimes.com/rss/tp/699",
       "https://tehrantimes.com/rss/tp/700",
-      "https://tehrantimes.com/rss/tp/702",
-      "https://tehrantimes.com/rss/tp/717",
-      "https://tehrantimes.com/rss/tp/807",
-      "https://www.tehrantimes.com/rss",
-      "https://www.tehrantimes.com/rss/tp/696",
-      "https://www.tehrantimes.com/rss/tp/697",
-      "https://www.tehrantimes.com/rss/tp/698",
-      "https://www.tehrantimes.com/rss/tp/699",
-      "https://www.tehrantimes.com/rss/tp/700",
-      "https://www.tehrantimes.com/rss/tp/702",
-      "https://www.tehrantimes.com/rss/tp/717",
-      "https://www.tehrantimes.com/rss/tp/807"
+      "https://tehrantimes.com/rss/tp/702"
     ],
     "www.telefonguru.hu": [
       "https://www.telefonguru.hu/hirek/feed"
@@ -2910,77 +1590,19 @@
       "https://turizmus.com/rss"
     ],
     "www.urvilag.hu": [
-      "http://www.urvilag.hu/rss",
-      "https://blog.urvilag.hu/category/az-egyesult-allamok-a-vilagurben/amerika-es-az-urcsillagaszat/feed/",
       "https://blog.urvilag.hu/category/azisai-orszagok-a-vilagurben/india-a-vilagurben/feed/",
-      "https://blog.urvilag.hu/category/azisai-orszagok-a-vilagurben/kinai-hordozoraketak/feed/",
-      "https://blog.urvilag.hu/category/azisai-orszagok-a-vilagurben/kinai-muholdak/feed/",
-      "https://blog.urvilag.hu/category/europa-a-vilagurben/copernicus/feed/",
-      "https://blog.urvilag.hu/category/europa-a-vilagurben/europai-urpolitika/feed/",
-      "https://blog.urvilag.hu/category/europa-a-vilagurben/nyereseg-a-kontinensnek/feed/",
-      "https://blog.urvilag.hu/category/magyar-urtevekenyseg/hazai-kutatohelyek-es-uripar/feed/",
-      "https://blog.urvilag.hu/category/magyar-urtevekenyseg/korszeru-oktatas-magyar-urtevekenyseg/feed/",
-      "https://blog.urvilag.hu/category/magyar-urtevekenyseg/nyereseg-az-orszagnak/feed/",
-      "https://blog.urvilag.hu/category/mindennapi-ureszkozok/a-honap-szama/feed/",
-      "https://blog.urvilag.hu/category/mindennapi-ureszkozok/a-nemzetbiztonsagert/feed/",
-      "https://blog.urvilag.hu/category/mindennapi-ureszkozok/idojaras-es-elorejelzese/feed/",
-      "https://blog.urvilag.hu/category/mindennapi-ureszkozok/kornyezetunk-vedelme/feed/",
-      "https://blog.urvilag.hu/category/mindennapi-ureszkozok/szarnyalo-kepzelet/feed/",
-      "https://blog.urvilag.hu/category/mindennapi-ureszkozok/tavoli-vilagok-kutatoi/feed/",
-      "https://blog.urvilag.hu/category/mindennapi-ureszkozok/uridojaras/feed/",
-      "https://blog.urvilag.hu/category/oroszorszag-a-vilagurben/az-urallomas-es-oroszorszag/feed/",
-      "https://blog.urvilag.hu/category/oroszorszag-a-vilagurben/feed/",
-      "https://blog.urvilag.hu/category/oroszorszag-a-vilagurben/orosz-hordozoraketak/feed/",
+      "https://www.urvilag.hu/rss",
       "https://blog.urvilag.hu/feed/",
       "https://blog.urvilag.hu/tag/3i-atlas/feed/",
-      "https://blog.urvilag.hu/tag/adatkozpont/feed/",
       "https://blog.urvilag.hu/tag/bajkonur/feed/",
       "https://blog.urvilag.hu/tag/bme/feed/",
       "https://blog.urvilag.hu/tag/cas/feed/",
-      "https://blog.urvilag.hu/tag/cmsa/feed/",
-      "https://blog.urvilag.hu/tag/cnes/feed/",
-      "https://blog.urvilag.hu/tag/csandrajan/feed/",
-      "https://blog.urvilag.hu/tag/esa/feed/",
-      "https://blog.urvilag.hu/tag/eu/feed/",
-      "https://blog.urvilag.hu/tag/falcon-9/feed/",
-      "https://blog.urvilag.hu/tag/gaganjan/feed/",
-      "https://blog.urvilag.hu/tag/hosszu-meneteles/feed/",
-      "https://blog.urvilag.hu/tag/hst/feed/",
-      "https://blog.urvilag.hu/tag/hszicsang/feed/",
-      "https://blog.urvilag.hu/tag/isro/feed/",
-      "https://blog.urvilag.hu/tag/iss/feed/",
-      "https://blog.urvilag.hu/tag/mangaljan/feed/",
-      "https://blog.urvilag.hu/tag/mro/feed/",
-      "https://blog.urvilag.hu/tag/neutron/feed/",
-      "https://blog.urvilag.hu/tag/nisar/feed/",
-      "https://blog.urvilag.hu/tag/noaa/feed/",
-      "https://blog.urvilag.hu/tag/punch/feed/",
-      "https://blog.urvilag.hu/tag/roszkoszmosz/feed/",
-      "https://blog.urvilag.hu/tag/sarga-tenger/feed/",
-      "https://blog.urvilag.hu/tag/sencsou/feed/",
-      "https://blog.urvilag.hu/tag/sicsien/feed/",
-      "https://blog.urvilag.hu/tag/sriharikota/feed/",
-      "https://blog.urvilag.hu/tag/starcloud/feed/",
-      "https://blog.urvilag.hu/tag/stereo/feed/",
-      "https://blog.urvilag.hu/tag/sukrajan/feed/",
-      "https://blog.urvilag.hu/tag/szojuz/feed/",
-      "https://blog.urvilag.hu/tag/tiencsou/feed/",
-      "https://blog.urvilag.hu/tag/tienkung/feed/",
-      "https://blog.urvilag.hu/tag/tjsw/feed/",
-      "https://blog.urvilag.hu/tag/urtevekenyseg/feed/",
-      "https://blog.urvilag.hu/tag/urvilag/feed/",
-      "https://blog.urvilag.hu/tag/vandenberg/feed/",
-      "https://blog.urvilag.hu/tag/vega-c/feed/",
-      "https://blog.urvilag.hu/tag/vencsang/feed/",
-      "https://www.urvilag.hu/rss"
+      "https://blog.urvilag.hu/tag/cmsa/feed/"
     ],
     "www.usaracing.hu": [
       "https://www.usaracing.hu/feed/"
     ],
     "www.valaszonline.hu": [
-      "https://feeds.libsyn.com/234224/rss",
-      "https://hetivalasz.libsyn.com/rss",
-      "https://rss.libsyn.com/shows/234224/destinations/1734209.xml",
       "https://www.valaszonline.hu/feed/"
     ],
     "www.vaol.hu": [
@@ -2999,8 +1621,8 @@
       "https://www.zaol.hu/feed/"
     ],
     "zsido.com": [
-      "https://zsido.com/?feed=slomocast",
-      "https://zsido.com/feed/"
+      "https://zsido.com/feed/",
+      "https://zsido.com/?feed=slomocast"
     ]
   }
 }

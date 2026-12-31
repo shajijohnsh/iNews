@@ -1,8 +1,9 @@
 {
   "country_code": "IN",
   "language_code": "EN",
-  "total_domains": 36,
-  "total_feeds": 84,
+  "state_code": "TS",
+  "total_domains": 35,
+  "total_feeds": 61,
   "feeds": {
     "aalmiakhbar.com": [
       "https://aalmiakhbar.com/feed",
@@ -31,9 +32,6 @@
     "dearurban.com": [
       "https://dearurban.com/feed/"
     ],
-    "etemaaddaily.com": [
-      "https://www.etemaadweekly.com/rssfeeds.php"
-    ],
     "kashmiruzma.news": [
       "https://kashmiruzma.news/feed/"
     ],
@@ -44,8 +42,8 @@
       "https://millattimes.com/feed/"
     ],
     "navatelangana.com": [
-      "https://navatelangana.com/feed/",
-      "https://navatelangana.com/home/feed/"
+      "https://navatelangana.com/home/feed/",
+      "https://navatelangana.com/feed/"
     ],
     "ntnews.com": [
       "https://www.ntnews.com/feed"
@@ -55,15 +53,15 @@
       "https://oktelugu.com/web-stories/feed/"
     ],
     "prabhanews.com": [
-      "https://prabhanews.com/feed/",
-      "https://prabhanews.com/home-three/feed/"
+      "https://prabhanews.com/home-three/feed/",
+      "https://prabhanews.com/feed/"
     ],
     "prajasakti.com": [
       "https://prajasakti.com/feeds.news.xml",
       "https://prajasakti.com/feeds.articles.xml",
       "https://prajasakti.com/feeds.interviews.xml",
-      "https://prajasakti.com/feeds.photo.xml",
-      "https://prajasakti.com/feeds.visual.xml"
+      "https://prajasakti.com/feeds.visual.xml",
+      "https://prajasakti.com/feeds.photo.xml"
     ],
     "sahilonline.net": [
       "https://sahilonline.net/feed/posts"
@@ -84,11 +82,6 @@
       "https://telugu.news18.com/commonfeeds/v1/tel/rss/latest.xml"
     ],
     "telugu.oneindia.com": [
-      "https://telugu.oneindia.com/rss/tag-assam-assembly-elections-2021.xml",
-      "https://telugu.oneindia.com/rss/tag-kerala-assembly-elections-2021.xml",
-      "https://telugu.oneindia.com/rss/tag-puducherry-assembly-elections-2021.xml",
-      "https://telugu.oneindia.com/rss/tag-tamil-nadu-assembly-elections-2021.xml",
-      "https://telugu.oneindia.com/rss/tag-west-bengal-assembly-elections-2021.xml",
       "https://telugu.oneindia.com/rss/telugu-debates-fb.xml",
       "https://telugu.oneindia.com/rss/telugu-fb.xml",
       "https://telugu.oneindia.com/rss/telugu-feature-fb.xml",
@@ -96,7 +89,7 @@
       "https://telugu.oneindia.com/rss/telugu-jyotishyam-fb.xml",
       "https://telugu.oneindia.com/rss/telugu-news-fb.xml",
       "https://telugu.oneindia.com/rss/telugu-nri-fb.xml",
-      "https://telugu.oneindia.com/rss/telugu-talk-of-the-day-fb.xml"
+      "https://telugu.oneindia.com/rss/tag-assam-assembly-elections-2021.xml"
     ],
     "telugu.samayam.com": [
       "https://telugu.samayam.com/langapi/sitemap/gstandrssfeed.xml"
@@ -108,35 +101,18 @@
       "https://www.telugu360.com/feed/"
     ],
     "telugumirchi.com": [
-      "https://www.telugumirchi.com/feed",
-      "https://www.telugumirchi.com/homepage/feed"
+      "https://www.telugumirchi.com/homepage/feed",
+      "https://www.telugumirchi.com/feed"
     ],
     "teluguone.com": [
       "https://www.teluguone.com/news/rss/politics/politics-39.rss",
-      "https://www.teluguone.com/news/rss/lifestyle/lifestyle-35.rss",
       "https://www.teluguone.com/news/rss/health/health-34.rss",
+      "https://www.teluguone.com/news/rss/lifestyle/lifestyle-35.rss",
       "https://www.teluguone.com/tmdb/rss_reviews.xml",
       "https://www.teluguone.com/tmdb/rss_tlnews.xml",
       "https://www.teluguone.com/tmdb/rss_tlgossip.xml",
       "https://www.teluguone.com/sahityam/rss.php?id=9",
-      "https://www.teluguone.com/sahityam/rss.php?id=5",
-      "https://www.teluguone.com/sahityam/rss.php?id=11",
-      "https://www.teluguone.com/sahityam/rss.php?id=13",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/non-vegetarian-6.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/sweetsndeserts-8.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/rice-4.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/millet-food-13.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/beverages-2.rss",
-      "https://www.teluguone.com/vanitha/rss/healthscience/healthscience-75.rss",
-      "https://www.teluguone.com/vanitha/rss/beautycare/beautycare-70.rss",
-      "https://www.teluguone.com/vanitha/rss/fashion/fashion-71.rss",
-      "https://www.teluguone.com/vanitha/rss/ladiesspecial/ladiesspecial-944.rss",
-      "https://www.teluguone.com/vanitha/rss/babycare/babycare-76.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/endukuemiti-107.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/aacharaalu-59.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/puranapatralumythologicalstories-278.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/punyakshetralutemples-65.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/kalagnanam-55.rss"
+      "https://www.teluguone.com/sahityam/rss.php?id=5"
     ],
     "telugupost.com": [
       "https://www.telugupost.com/google_feeds.xml"

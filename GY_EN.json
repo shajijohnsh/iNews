@@ -2,10 +2,9 @@
   "country_code": "GY",
   "language_code": "EN",
   "total_domains": 15,
-  "total_feeds": 22,
+  "total_feeds": 18,
   "feeds": {
     "demerarawaves.com": [
-      "http://demerarawaves.com/feed/",
       "https://demerarawaves.com/feed/"
     ],
     "exploreguyana.org": [
@@ -15,23 +14,22 @@
       "https://guyanachronicle.com/feed/"
     ],
     "guyanagraphic.com": [
-      "https://guyanagraphic.com/feed/",
-      "https://guyanagraphic.com/home/feed/"
+      "https://guyanagraphic.com/home/feed/",
+      "https://guyanagraphic.com/feed/"
     ],
     "guyanainquirer.com": [
-      "http://guyanainquirer.com/feed/",
       "https://guyanainquirer.com/feed/"
     ],
     "guyanapress.com": [
       "https://guyanapress.com/feed/"
     ],
     "guyanatimesgy.com": [
-      "https://guyanatimesgy.com/feed/",
-      "https://guyanatimesgy.com/home/feed/"
+      "https://guyanatimesgy.com/home/feed/",
+      "https://guyanatimesgy.com/feed/"
     ],
     "hgptv.com": [
-      "https://www.hgptv.com/feed/",
-      "https://www.hgptv.com/home-2/feed/"
+      "https://www.hgptv.com/home-2/feed/",
+      "https://www.hgptv.com/feed/"
     ],
     "inewsguyana.com": [
       "https://inewsguyana.com/feed/"
@@ -46,15 +44,13 @@
       "https://ncnguyana.com/2023/feed/"
     ],
     "newsroom.gy": [
-      "https://newsroom.gy/feed/",
-      "http://newsroom.gy/feed/"
+      "https://newsroom.gy/feed/"
     ],
     "newssourcegy.com": [
       "https://newssourcegy.com/feed/"
     ],
     "stabroeknews.com": [
-      "https://www.stabroeknews.com/feed/",
-      "http://www.stabroeknews.com/feed/"
+      "https://www.stabroeknews.com/feed/"
     ]
   }
 }

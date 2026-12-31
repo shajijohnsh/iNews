@@ -1,8 +1,9 @@
 {
   "country_code": "IN",
   "language_code": "EN",
-  "total_domains": 9,
-  "total_feeds": 14,
+  "state_code": "GA",
+  "total_domains": 8,
+  "total_feeds": 10,
   "feeds": {
     "digitalgoa.com": [
       "https://digitalgoa.com/feed/"
@@ -19,18 +20,12 @@
     "goaplusnews.com": [
       "https://goaplusnews.com/feed/"
     ],
-    "gomantaktimes.com": [
-      "https://prod-qt-images.s3.amazonaws.com/production/gomantaktimes/feed.xml"
-    ],
     "heraldgoa.in": [
-      "https://prod-qt-images.s3.amazonaws.com/production/heraldgoa-main/feed.xml",
       "https://www.heraldgoa.in/feed/"
     ],
     "navhindtimes.in": [
       "https://navhindtimes.in/feed/",
-      "http://navhindtimes.in/feed/",
-      "https://www.navhindtimes.in/feed/",
-      "http://www.navhindtimes.in/feed/"
+      "https://www.navhindtimes.in/feed/"
     ],
     "tarunbharat.com": [
       "https://www.tarunbharat.com/feed/",
