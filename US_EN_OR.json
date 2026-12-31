@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "OR",
   "total_domains": 28,
   "total_feeds": 35,
   "feeds": {
@@ -11,8 +12,8 @@
       "https://www.bendsource.com/feed/"
     ],
     "cascadebusnews.com": [
-      "https://cascadebusnews.com/feed/",
-      "https://cascadebusnews.com/home-test/feed/"
+      "https://cascadebusnews.com/home-test/feed/",
+      "https://cascadebusnews.com/feed/"
     ],
     "cgsentinel.com": [
       "http://www.cgsentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -61,9 +62,9 @@
     ],
     "orenews.com": [
       "https://orenews.com/index.php?rss=Article",
-      "https://orenews.com/index.php?rss=Article,cat-advertising",
-      "https://orenews.com/index.php?rss=Article,cat-foundtion",
-      "https://orenews.com/index.php?rss=Article,cat-about"
+      "https://orenews.com/index.php?rss=Article%2Ccat-advertising",
+      "https://orenews.com/index.php?rss=Article%2Ccat-foundtion",
+      "https://orenews.com/index.php?rss=Article%2Ccat-about"
     ],
     "pacindex.com": [
       "https://pacindex.com/feed/"

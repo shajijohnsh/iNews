@@ -1,12 +1,13 @@
 {
   "country_code": "US",
   "language_code": "ES",
+  "state_code": "SPA",
   "total_domains": 22,
-  "total_feeds": 84,
+  "total_feeds": 36,
   "feeds": {
     "aldianews.com": [
-      "https://aldianews.com/en/rss.xml",
       "https://aldianews.com/rss.xml",
+      "https://aldianews.com/en/rss.xml",
       "https://www.aldianews.com/en/rss.xml",
       "https://www.aldianews.com/es/rss.xml",
       "https://www.aldianews.com/rss.xml"
@@ -27,8 +28,8 @@
       "https://eltiempolatino.com/rss/"
     ],
     "hoyendelaware.com": [
-      "https://hoyendelaware.com/feed/",
-      "https://hoyendelaware.com/home-new/feed/"
+      "https://hoyendelaware.com/home-new/feed/",
+      "https://hoyendelaware.com/feed/"
     ],
     "identidadlatina.com": [
       "https://identidadlatina.com/feed/"
@@ -47,62 +48,14 @@
       "https://lasamericasnews.com/index.php/es/?format=feed&type=atom"
     ],
     "latimes.com": [
-      "https://www.latimes.com/business.rss",
-      "https://www.latimes.com/business/autos.rss",
-      "https://www.latimes.com/business/autos/rss2.0.xml",
-      "https://www.latimes.com/business/real-estate.rss",
-      "https://www.latimes.com/business/rss2.0.xml",
-      "https://www.latimes.com/business/technology.rss",
-      "https://www.latimes.com/california.rss",
-      "https://www.latimes.com/entertainment-arts.rss",
-      "https://www.latimes.com/entertainment-arts/awards.rss",
-      "https://www.latimes.com/entertainment-arts/awards/rss2.0.xml",
-      "https://www.latimes.com/entertainment-arts/books.rss",
-      "https://www.latimes.com/entertainment-arts/business.rss",
-      "https://www.latimes.com/entertainment-arts/movies.rss",
-      "https://www.latimes.com/entertainment-arts/movies/rss2.0.xml",
-      "https://www.latimes.com/entertainment-arts/music.rss",
-      "https://www.latimes.com/entertainment-arts/tv.rss",
-      "https://www.latimes.com/entertainment-arts/tv/rss2.0.xml",
-      "https://www.latimes.com/entertainment/rss2.0.xml",
-      "https://www.latimes.com/environment.rss",
-      "https://www.latimes.com/environment/rss2.0.xml",
-      "https://www.latimes.com/espanol/entretenimiento.rss",
       "https://www.latimes.com/espanol/index.rss",
-      "https://www.latimes.com/fashion/rss2.0.xml",
-      "https://www.latimes.com/food.rss",
-      "https://www.latimes.com/food/rss2.0.xml",
-      "https://www.latimes.com/health/rss2.0.xml",
       "https://www.latimes.com/home/rss2.0.xml",
       "https://www.latimes.com/homeless-housing.rss",
       "https://www.latimes.com/index.rss",
       "https://www.latimes.com/latest.rss",
-      "https://www.latimes.com/lifestyle.rss",
-      "https://www.latimes.com/news/rss2.0.xml",
-      "https://www.latimes.com/obituaries.rss",
-      "https://www.latimes.com/obituaries/rss2.0.xml",
-      "https://www.latimes.com/opinion.rss",
-      "https://www.latimes.com/opinion/rss2.0.xml",
-      "https://www.latimes.com/politics.rss",
-      "https://www.latimes.com/politics/rss2.0.xml",
-      "https://www.latimes.com/rss2.0.xml",
-      "https://www.latimes.com/science.rss",
-      "https://www.latimes.com/science/rss2.0.xml",
-      "https://www.latimes.com/sports.rss",
-      "https://www.latimes.com/sports/rss2.0.xml",
-      "https://www.latimes.com/style/rss2.0.xml",
       "https://www.latimes.com/topic/arts.rss",
-      "https://www.latimes.com/topic/covid-19-pandemic.rss",
-      "https://www.latimes.com/topic/earthquakes.rss",
       "https://www.latimes.com/topic/education.rss",
-      "https://www.latimes.com/topic/fashion.rss",
-      "https://www.latimes.com/topic/fires.rss",
-      "https://www.latimes.com/topic/home.rss",
-      "https://www.latimes.com/topic/the-times-daily-podcast.rss",
-      "https://www.latimes.com/topic/the-times-podcast.rss",
-      "https://www.latimes.com/travel.rss",
-      "https://www.latimes.com/travel/rss2.0.xml",
-      "https://www.latimes.com/world-nation/rss2.0.xml"
+      "https://www.latimes.com/topic/fires.rss"
     ],
     "latinopinionbaltimore.com": [
       "https://latinopinionbaltimore.com/feed/"

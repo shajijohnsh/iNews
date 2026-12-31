@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 44,
-  "total_feeds": 51,
+  "state_code": "TX",
+  "total_domains": 41,
+  "total_feeds": 48,
   "feeds": {
     "alvinsun.net": [
       "http://www.alvinsun.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -49,28 +50,19 @@
     "heraldbanner.com": [
       "http://www.heraldbanner.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
-    "highlandernews.com": [
-      "http://marblefallsmessenger.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
     "itemonline.com": [
       "http://www.itemonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "jacksboronewspapers.com": [
-      "http://www.grahamleader.com/search/?f=rss&t=article&c=jacksboro-herald-gazette&l=50&s=start_time&sd=desc"
     ],
     "jacksonvilleprogress.com": [
       "http://www.jacksonvilleprogress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
-    "journal-Spectator.com": [
-      "http://www.wcleaderjournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
     "kdhnews.com": [
-      "https://kdhnews.com/search/?f=rss&t=article&c=copperas_cove_herald&l=50&s=start_time&sd=desc",
       "https://kdhnews.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
-      "https://kdhnews.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "https://kdhnews.com/search/?f=rss&t=article&c=news%2Flocal&l=50&s=start_time&sd=desc",
       "https://kdhnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
-      "https://kdhnews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=business,business/*&f=rss",
-      "https://kdhnews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=military,military/*&f=rss"
+      "https://kdhnews.com/search/?f=rss&t=article&c=copperas_cove_herald&l=50&s=start_time&sd=desc",
+      "https://kdhnews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=business%2Cbusiness%2F*&f=rss",
+      "https://kdhnews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=military%2Cmilitary%2F*&f=rss"
     ],
     "lightandchampion.com": [
       "http://www.lightandchampion.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

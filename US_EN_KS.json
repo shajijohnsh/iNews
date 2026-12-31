@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "KS",
   "total_domains": 14,
   "total_feeds": 18,
   "feeds": {
@@ -44,8 +45,8 @@
       "https://thebakerorange.com/feed/atom/"
     ],
     "theleaven.org": [
-      "https://theleaven.org/feed/",
-      "https://theleaven.org/home-2/feed/"
+      "https://theleaven.org/home-2/feed/",
+      "https://theleaven.org/feed/"
     ],
     "themercury.com": [
       "http://themercury.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

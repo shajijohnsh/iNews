@@ -1,14 +1,12 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 25,
-  "total_feeds": 29,
+  "state_code": "OH",
+  "total_domains": 23,
+  "total_feeds": 27,
   "feeds": {
     "athensmessenger.com": [
       "http://www.athensmessenger.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "athensnews.com": [
-      "http://www.athensmessenger.com/search/?f=rss&t=article&c=anewsarchive&l=50&s=start_time&sd=desc"
     ],
     "bgfalconmedia.com": [
       "https://bgfalconmedia.com/feed/",
@@ -26,9 +24,6 @@
     "clevelandjewishnews.com": [
       "http://www.clevelandjewishnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
-    "dayton.com": [
-      "http://www.daytondailynews.com/search/?f=rss&t=article&c=lifestyles&l=50&s=start_time&sd=desc"
-    ],
     "daytondailynews.com": [
       "http://www.daytondailynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
@@ -36,7 +31,7 @@
       "http://www.journal-news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "logandaily.com": [
-      "https://www.logandaily.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news,news/*&f=rss"
+      "https://www.logandaily.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
     "morningjournal.com": [
       "https://www.morningjournal.com/feed/"
@@ -78,7 +73,7 @@
     "wvnews.com": [
       "https://www.wvnews.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
       "https://www.wvnews.com/search/?f=rss&t=article&c=jacksonnews&l=50&s=start_time&sd=desc",
-      "https://www.wvnews.com/search/?f=rss&t=article&c=theet/news&l=50&s=start_time&sd=desc"
+      "https://www.wvnews.com/search/?f=rss&t=article&c=theet%2Fnews&l=50&s=start_time&sd=desc"
     ],
     "ysnews.com": [
       "https://ysnews.com/feed"

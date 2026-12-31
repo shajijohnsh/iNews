@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "WA",
   "total_domains": 11,
   "total_feeds": 14,
   "feeds": {
@@ -16,8 +17,8 @@
     ],
     "goskagit.com": [
       "https://www.goskagit.com/search/?f=rss&t=article&c=&l=50&s=start_time&sd=desc",
-      "https://www.goskagit.com/search/?f=rss&t=article&c=news/local_news&l=50&s=start_time&sd=desc",
-      "https://www.goskagit.com/search/?q=&t=article&l=25&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news/local_news*&f=rss"
+      "https://www.goskagit.com/search/?f=rss&t=article&c=news%2Flocal_news&l=50&s=start_time&sd=desc",
+      "https://www.goskagit.com/search/?q=&t=article&l=25&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news%2Flocal_news*&f=rss"
     ],
     "lyndentribune.com": [
       "http://www.lyndentribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

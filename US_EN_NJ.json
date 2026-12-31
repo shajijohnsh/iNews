@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "NJ",
   "total_domains": 22,
-  "total_feeds": 28,
+  "total_feeds": 27,
   "feeds": {
     "atlanticcityweekly.com": [
       "http://atlanticcityweekly.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -37,8 +38,8 @@
       "https://ocnjsentinel.com/feed/"
     ],
     "parsippanyfocus.com": [
-      "https://parsippanyfocus.com/feed/",
-      "https://parsippanyfocus.com/home/feed/"
+      "https://parsippanyfocus.com/home/feed/",
+      "https://parsippanyfocus.com/feed/"
     ],
     "pressofatlanticcity.com": [
       "http://pressofatlanticcity.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -51,8 +52,7 @@
     ],
     "themontclarion.org": [
       "https://themontclarion.org/feed/",
-      "https://themontclarion.org/feed/atom/",
-      "https://themontclarion.org/feed/"
+      "https://themontclarion.org/feed/atom/"
     ],
     "themontynews.org": [
       "https://www.themontynews.org/blog-feed.xml"

@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 22,
-  "total_feeds": 24,
+  "state_code": "MI",
+  "total_domains": 20,
+  "total_feeds": 22,
   "feeds": {
     "antrimreview.net": [
       "https://antrimreview.net/rss.xml"
@@ -35,17 +36,11 @@
       "https://lanthorn.com/feed/",
       "https://lanthorn.com/feed/atom/"
     ],
-    "leaderpub.com": [
-      "http://www.heraldpalladium.com/search/?f=rss&t=article&c=leaderpub&l=50&s=start_time&sd=desc"
-    ],
     "macombdaily.com": [
       "https://www.macombdaily.com/feed/"
     ],
     "michiganpress.org": [
       "https://michiganpress.org/feed/"
-    ],
-    "michiganreview.com": [
-      "https://michiganreview.substack.com/feed"
     ],
     "record-eagle.com": [
       "http://www.record-eagle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -54,8 +49,8 @@
       "http://www.shorelinemedia.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "theexponent.com": [
-      "https://theexponent.com/feed",
-      "https://theexponent.com/home-2/feed"
+      "https://theexponent.com/home-2/feed",
+      "https://theexponent.com/feed"
     ],
     "thenewsherald.com": [
       "https://www.thenewsherald.com/feed/"

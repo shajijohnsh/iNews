@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "WI",
   "total_domains": 17,
   "total_feeds": 21,
   "feeds": {
@@ -16,7 +17,7 @@
       "https://badgerherald.com/feed/atom/"
     ],
     "beloitdailynews.com": [
-      "https://www.beloitdailynews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news,news/*&f=rss"
+      "https://www.beloitdailynews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
     "bloomeradvance.com": [
       "http://www.bloomeradvance.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

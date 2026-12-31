@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 36,
-  "total_feeds": 37,
+  "state_code": "NE",
+  "total_domains": 35,
+  "total_feeds": 36,
   "feeds": {
     "agupdate.com": [
       "http://agupdate.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -103,9 +104,6 @@
     ],
     "wahoo-ashland-waverly.com": [
       "http://wahoo-ashland-waverly.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "westernnebraskaobserver.net": [
-      "https://www.westernnebraskaobserver.com/rss/articles"
     ],
     "wpnews.com": [
       "http://www.wpnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

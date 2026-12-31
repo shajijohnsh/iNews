@@ -2,7 +2,7 @@
   "country_code": "ZW",
   "language_code": "EN",
   "total_domains": 28,
-  "total_feeds": 129,
+  "total_feeds": 64,
   "feeds": {
     "cbtnews.com": [
       "https://www.cbtnews.com/feed/"
@@ -15,36 +15,19 @@
     ],
     "jeuneafrique.com": [
       "https://www.jeuneafrique.com/feed/",
+      "https://www.jeuneafrique.com/pays/mali/feed/",
       "https://www.jeuneafrique.com/pays/afrique-du-sud/feed/",
       "https://www.jeuneafrique.com/pays/afrique/feed/",
       "https://www.jeuneafrique.com/pays/algerie/feed/",
       "https://www.jeuneafrique.com/pays/botswana/feed/",
       "https://www.jeuneafrique.com/pays/burundi/feed/",
-      "https://www.jeuneafrique.com/pays/cap-vert/feed/",
-      "https://www.jeuneafrique.com/pays/comores/feed/",
-      "https://www.jeuneafrique.com/pays/cote-divoire/feed/",
-      "https://www.jeuneafrique.com/pays/espagne/feed/",
-      "https://www.jeuneafrique.com/pays/eswatini/feed/",
-      "https://www.jeuneafrique.com/pays/guinee-bissau/feed/",
-      "https://www.jeuneafrique.com/pays/guinee/feed/",
-      "https://www.jeuneafrique.com/pays/lesotho/feed/",
-      "https://www.jeuneafrique.com/pays/malawi/feed/",
-      "https://www.jeuneafrique.com/pays/mali/feed/",
-      "https://www.jeuneafrique.com/pays/nigeria/feed/",
-      "https://www.jeuneafrique.com/pays/somalie/feed/",
-      "https://www.jeuneafrique.com/pays/zambie/feed/",
-      "https://www.jeuneafrique.com/personnalites/alpha-conde/feed/",
-      "https://www.jeuneafrique.com/personnalites/bachar-al-assad/feed/",
-      "https://www.jeuneafrique.com/personnalites/felix-tshisekedi/feed/",
-      "https://www.jeuneafrique.com/rubriques/politique/feed/",
-      "https://www.jeuneafrique.com/rubriques/societe/feed/",
-      "https://www.jeuneafrique.com/tags/islam/feed/"
+      "https://www.jeuneafrique.com/pays/cap-vert/feed/"
     ],
     "news.pindula.co.zw": [
-      "http://feeds.feedburner.com/co/ugtw",
+      "https://news.pindula.co.zw/feed/",
       "https://news.pindula.co.zw/caches/rss/techzim-smartphones_co_zw-feed.xml",
       "https://news.pindula.co.zw/caches/rss/techzim_co_zw-feed.xml",
-      "https://news.pindula.co.zw/feed/"
+      "http://feeds.feedburner.com/co/ugtw"
     ],
     "newzimbabwe.com": [
       "https://www.newzimbabwe.com/feed/"
@@ -53,17 +36,15 @@
       "https://quantisnow.com/rss/analyst-ratings",
       "https://quantisnow.com/rss/fda",
       "https://quantisnow.com/rss/financials",
-      "https://quantisnow.com/rss/insider-purchases-explained",
       "https://quantisnow.com/rss/insider-trading",
-      "https://quantisnow.com/rss/insider-trading-purchases",
       "https://quantisnow.com/rss/large-ownership",
-      "https://quantisnow.com/rss/leadership-updates",
       "https://quantisnow.com/rss/prs",
-      "https://quantisnow.com/rss/sec"
+      "https://quantisnow.com/rss/sec",
+      "https://quantisnow.com/rss/insider-purchases-explained"
     ],
     "realcleardefense.com": [
-      "https://www.realcleardefense.com/articles/index.xml",
-      "https://www.realcleardefense.com/index.xml"
+      "https://www.realcleardefense.com/index.xml",
+      "https://www.realcleardefense.com/articles/index.xml"
     ],
     "soccer24.co.zw": [
       "https://www.soccer24.co.zw/feed/"
@@ -75,20 +56,18 @@
       "https://www.sundaymail.co.zw/feed"
     ],
     "www.263chat.com": [
-      "http://www.263chat.com/feed/",
       "https://www.263chat.com/feed/"
     ],
     "www.cbtnews.com": [
       "https://www.cbtnews.com/feed/"
     ],
     "www.cfr.org": [
-      "https://feed.podbean.com/cfrontherecord/feed.xml",
       "https://www.cfr.org/CFREventsAudioFeed.xml"
     ],
     "www.mystateline.com": [
+      "https://www.mystateline.com/news/local-news/feed/",
       "https://www.mystateline.com/feed/",
-      "https://www.mystateline.com/news/local-news/app-feed/",
-      "https://www.mystateline.com/news/local-news/feed/"
+      "https://www.mystateline.com/news/local-news/app-feed/"
     ],
     "www.newsday.co.zw": [
       "https://www.newsday.co.zw/feed/"
@@ -97,76 +76,33 @@
       "https://www.newzimbabwe.com/feed/"
     ],
     "www.realcleardefense.com": [
-      "https://www.realcleardefense.com/articles/index.xml",
-      "https://www.realcleardefense.com/index.xml"
+      "https://www.realcleardefense.com/index.xml",
+      "https://www.realcleardefense.com/articles/index.xml"
     ],
     "www.soccer24.co.zw": [
       "https://www.soccer24.co.zw/feed/"
     ],
     "www.suidkaapforum.com": [
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Agriculture",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Athletics",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Business",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Covid-19-Updates",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Cricket",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Elections",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Entertainment%20News",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Football",
       "https://www.suidkaapforum.com/RSS/ArticleFeed/General",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/General%20News",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Golf",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/International",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Latest%20Sport",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/LifeStyle",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Lifestyle",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Loadshedding",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Local%20Elections",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Local%20News",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Motoring",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/National",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/National%20News",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/News",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Other",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Politics",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Property",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Rugby",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Schools",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Sport",
-      "https://www.suidkaapforum.com/RSS/ArticleFeed/Tennis",
       "https://www.suidkaapforum.com/RSS/ArticleFeed/TopStories",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/A%20tot%20Z",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Deur%20my%20wasige%20bril",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Hart%20van%20die%20Karoo",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/In%20die%20stoel",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Kantlyn",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Lady%20Whistletown",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Life%20in%20the%20Slow%20Lane",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Money%20Matters%20with%20Matt",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/No%20sugarcoating",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Oppiestoep",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Regstreeks",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Roots%20'n%20Reflections",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Stroomop",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Tweede%20Stem",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Tweede%20Stem%20%E2%80%A2%20Second%20Voice",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Uit%20die%20hart%20van%20die%20ark",
-      "https://www.suidkaapforum.com/RSS/BlogFeed/Van%20die%20kant%20af"
+      "https://www.suidkaapforum.com/RSS/ArticleFeed/General%20News",
+      "https://www.suidkaapforum.com/RSS/ArticleFeed/Business",
+      "https://www.suidkaapforum.com/RSS/ArticleFeed/Local%20News",
+      "https://www.suidkaapforum.com/RSS/ArticleFeed/National",
+      "https://www.suidkaapforum.com/RSS/ArticleFeed/News",
+      "https://www.suidkaapforum.com/RSS/ArticleFeed/Politics"
     ],
     "www.sundaymail.co.zw": [
       "https://www.sundaymail.co.zw/feed"
     ],
     "www.worldwildlife.org": [
-      "http://feeds.feedburner.com/WWF-InTheNews",
-      "http://feeds.feedburner.com/WWFPressReleases",
-      "http://feeds.feedburner.com/WWFStories",
-      "http://feeds.feedburner.com/WWFSustainabilityWorks",
       "https://feeds.feedburner.com/WWF-InTheNews",
-      "https://feeds.feedburner.com/WWFPressReleases",
       "https://feeds.feedburner.com/WWFStories",
+      "https://www.worldwildlife.org/stories.atom",
+      "https://feeds.feedburner.com/WWFPressReleases",
       "https://feeds.feedburner.com/WWFSustainabilityWorks",
       "https://www.worldwildlife.org/blogs/sustainability-works",
-      "https://www.worldwildlife.org/press-releases.atom",
-      "https://www.worldwildlife.org/stories.atom"
+      "https://www.worldwildlife.org/press-releases.atom"
     ],
     "www.zimeye.net": [
       "https://www.zimeye.net/feed/"
@@ -180,8 +116,7 @@
     ],
     "zimetro.co.zw": [
       "https://zimetro.co.zw/feed/",
-      "https://zimetro.co.zw/feed/atom/",
-      "https://zimetro.co.zw/feed/"
+      "https://zimetro.co.zw/feed/atom/"
     ],
     "zimeye.net": [
       "https://www.zimeye.net/feed/"

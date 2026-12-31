@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 16,
-  "total_feeds": 21,
+  "state_code": "MD",
+  "total_domains": 15,
+  "total_feeds": 20,
   "feeds": {
     "baltimoresun.com": [
       "https://www.baltimoresun.com/feed/"
@@ -23,12 +24,9 @@
     "fredericknewspost.com": [
       "http://www.fredericknewspost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
-    "mdcoastdispatch.com": [
-      "https://d3corp.com/feed/"
-    ],
     "mddcpress.com": [
-      "https://www.mddcpress.com/feed/rss2",
-      "https://www.mddcpress.com/feed/atom"
+      "https://www.mddcpress.com/feed/atom",
+      "https://www.mddcpress.com/feed/rss2"
     ],
     "myeasternshoremd.com": [
       "http://www.myeasternshoremd.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -55,7 +53,7 @@
     "wvnews.com": [
       "https://www.wvnews.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
       "https://www.wvnews.com/search/?f=rss&t=article&c=jacksonnews&l=50&s=start_time&sd=desc",
-      "https://www.wvnews.com/search/?f=rss&t=article&c=theet/news&l=50&s=start_time&sd=desc"
+      "https://www.wvnews.com/search/?f=rss&t=article&c=theet%2Fnews&l=50&s=start_time&sd=desc"
     ]
   }
 }

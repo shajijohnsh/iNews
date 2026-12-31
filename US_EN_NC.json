@@ -1,15 +1,16 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 44,
-  "total_feeds": 47,
+  "state_code": "NC",
+  "total_domains": 43,
+  "total_feeds": 46,
   "feeds": {
     "ashepostandtimes.com": [
       "http://www.ashepostandtimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "brnow.org": [
-      "https://www.brnow.org/feed/",
-      "https://www.brnow.org/news/feed/"
+      "https://www.brnow.org/news/feed/",
+      "https://www.brnow.org/feed/"
     ],
     "carolinacoastonline.com": [
       "http://www.carolinacoastonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -117,9 +118,6 @@
     ],
     "thepilot.com": [
       "http://www.thepilot.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "thesnaponline.com": [
-      "https://stanlynewsjournal.com/feed/"
     ],
     "thesylvaherald.com": [
       "http://www.thesylvaherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

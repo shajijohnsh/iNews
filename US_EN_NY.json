@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 25,
-  "total_feeds": 32,
+  "state_code": "NY",
+  "total_domains": 24,
+  "total_feeds": 30,
   "feeds": {
     "auburnpub.com": [
       "http://auburnpub.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -42,12 +43,11 @@
       "http://www.lockportjournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "newsday.com": [
-      "http://www.newsday.com/xml/newsday-latest-stories-1.21987683",
-      "https://www.newsday.com/api/rss/recent",
+      "https://www.newsday.com/xml/newsday-latest-stories-1.21987683",
       "https://www.newsday.com/xml/business-stories-from-newsday-1.1251986",
       "https://www.newsday.com/xml/local-news-from-newsday-1.1250338",
-      "https://www.newsday.com/xml/new-york-city-stories-from-newsday-1.1252181",
-      "https://www.newsday.com/xml/newsday-latest-stories-1.21987683"
+      "https://www.newsday.com/api/rss/recent",
+      "https://www.newsday.com/xml/new-york-city-stories-from-newsday-1.1252181"
     ],
     "niagara-gazette.com": [
       "http://www.niagara-gazette.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -69,9 +69,6 @@
     ],
     "saratogian.com": [
       "https://www.saratogian.com/feed/"
-    ],
-    "spotlightnews.com": [
-      "http://www.dailygazette.com/search/?f=rss&t=article&c=spotlightnews&l=50&s=start_time&sd=desc"
     ],
     "tbrnewsmedia.com": [
       "https://tbrnewsmedia.com/feed/",

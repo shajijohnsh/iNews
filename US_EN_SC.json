@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "SC",
   "total_domains": 21,
   "total_feeds": 25,
   "feeds": {
@@ -44,8 +45,8 @@
     ],
     "postandcourier.com": [
       "https://www.postandcourier.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
-      "https://www.postandcourier.com/search/?f=rss&t=article&c=our-gazette/community-news&l=50&s=start_time&sd=desc",
-      "https://www.postandcourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://www.postandcourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+      "https://www.postandcourier.com/search/?f=rss&t=article&c=our-gazette%2Fcommunity-news&l=50&s=start_time&sd=desc"
     ],
     "saludastandard-sentinel.com": [
       "https://saludastandard-sentinel.com/feed/"

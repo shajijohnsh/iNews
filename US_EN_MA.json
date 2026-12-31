@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 28,
-  "total_feeds": 33,
+  "state_code": "MA",
+  "total_domains": 27,
+  "total_feeds": 32,
   "feeds": {
     "ack.net": [
       "http://www.ack.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -22,7 +23,7 @@
     ],
     "berkshireeagle.com": [
       "https://www.berkshireeagle.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
-      "https://www.berkshireeagle.com/search/?f=rss&t=article&c=news/southern_berkshires&l=50&s=start_time&sd=desc"
+      "https://www.berkshireeagle.com/search/?f=rss&t=article&c=news%2Fsouthern_berkshires&l=50&s=start_time&sd=desc"
     ],
     "capecodchronicle.com": [
       "https://capecodchronicle.com/feed.atom"
@@ -47,8 +48,8 @@
       "http://www.hgazette.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "indusbusinessjournal.com": [
-      "https://indusbusinessjournal.com/feed/",
-      "https://indusbusinessjournal.com/home/feed/"
+      "https://indusbusinessjournal.com/home/feed/",
+      "https://indusbusinessjournal.com/feed/"
     ],
     "itemlive.com": [
       "https://itemlive.com/feed/"
@@ -87,11 +88,8 @@
       "https://valleyadvocate.com/feed/"
     ],
     "wanderer.com": [
-      "https://www.wanderer.com/feed/",
-      "https://www.wanderer.com/home/feed/"
-    ],
-    "weeklynews.net": [
-      "https://itemlive.com/feed/"
+      "https://www.wanderer.com/home/feed/",
+      "https://www.wanderer.com/feed/"
     ]
   }
 }

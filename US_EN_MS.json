@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "MS",
   "total_domains": 25,
   "total_feeds": 29,
   "feeds": {
@@ -15,7 +16,7 @@
     ],
     "djournal.com": [
       "https://www.djournal.com/search/?f=rss&t=article&c=&l=50&s=start_time&sd=desc",
-      "https://www.djournal.com/search/?f=rss&t=article&c=news/state-news&l=50&s=start_time&sd=desc",
+      "https://www.djournal.com/search/?f=rss&t=article&c=news%2Fstate-news&l=50&s=start_time&sd=desc",
       "https://www.djournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "franklinadvocate.com": [

@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 30,
-  "total_feeds": 32,
+  "state_code": "MT",
+  "total_domains": 29,
+  "total_feeds": 30,
   "feeds": {
     "agupdate.com": [
       "http://agupdate.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -24,10 +25,6 @@
     ],
     "bitterrootstar.com": [
       "https://bitterrootstar.com/feed/"
-    ],
-    "boulder-monitor.com": [
-      "https://jcmonitor.com/feed/",
-      "https://jcmonitor.com/homepage/feed/"
     ],
     "bozemandailychronicle.com": [
       "https://www.bozemandailychronicle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -51,8 +48,8 @@
       "http://www.fairfieldsuntimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "flatheadbeacon.com": [
-      "http://flatheadbeacon.com/section/police-blotter/feed/",
-      "https://flatheadbeacon.com/feed/"
+      "https://flatheadbeacon.com/feed/",
+      "http://flatheadbeacon.com/section/police-blotter/feed/"
     ],
     "helenair.com": [
       "http://helenair.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

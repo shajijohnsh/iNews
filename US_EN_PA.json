@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "PA",
   "total_domains": 35,
-  "total_feeds": 52,
+  "total_feeds": 51,
   "feeds": {
     "bedfordgazette.com": [
       "http://www.bedfordgazette.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -45,8 +46,8 @@
       "https://www.mcall.com/feed/"
     ],
     "ncnewsonline.com": [
-      "https://www.ncnewsonline.com/search/?f=rss&t=article&c=news/local_news&l=50&s=start_time&sd=desc",
-      "https://www.ncnewsonline.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news,news/*&f=rss"
+      "https://www.ncnewsonline.com/search/?f=rss&t=article&c=news%2Flocal_news&l=50&s=start_time&sd=desc",
+      "https://www.ncnewsonline.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
     "newsitem.com": [
       "http://www.newsitem.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -61,8 +62,8 @@
     "post-gazette.com": [
       "https://www.post-gazette.com/rss",
       "https://www.post-gazette.com/rss/local",
-      "https://www.post-gazette.com/rss/sports/steelers",
-      "https://www.post-gazette.com/rssfeeds"
+      "https://www.post-gazette.com/rssfeeds",
+      "https://www.post-gazette.com/rss/sports/steelers"
     ],
     "pottsmerc.com": [
       "https://www.pottsmerc.com/feed/"
@@ -95,14 +96,14 @@
       "http://www.thederrick.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "theonlinerocket.com": [
-      "https://www.theonlinerocket.com/feed/",
-      "https://www.theonlinerocket.com/news-2/feed/"
+      "https://www.theonlinerocket.com/news-2/feed/",
+      "https://www.theonlinerocket.com/feed/"
     ],
     "thetimes-tribune.com": [
       "https://www.thetimes-tribune.com/feed/",
-      "https://www.thetimes-tribune.com/tag/high-school-sports-blog/feed/",
       "https://www.thetimes-tribune.com/tag/penn-state-blog/feed/",
-      "https://www.thetimes-tribune.com/tag/take-2-movie-blog/feed/"
+      "https://www.thetimes-tribune.com/tag/take-2-movie-blog/feed/",
+      "https://www.thetimes-tribune.com/tag/high-school-sports-blog/feed/"
     ],
     "timesherald.com": [
       "https://www.timesherald.com/feed/"
@@ -111,20 +112,19 @@
       "http://www.tribdem.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "triblive.com": [
+      "https://triblive.com/category/top-stories/feed/",
+      "https://triblive.com/feed/",
       "https://triblive.com/category/penguins/feed/",
       "https://triblive.com/category/pirates/feed/",
-      "https://triblive.com/category/steelers/feed/",
-      "https://triblive.com/category/top-stories/feed/",
-      "https://triblive.com/feed/"
+      "https://triblive.com/category/steelers/feed/"
     ],
     "villanovan.com": [
       "https://villanovan.com/feed/",
       "https://villanovan.com/feed/atom/"
     ],
     "webbweekly.com": [
-      "https://webbweekly.com/feed/",
-      "https://webbweekly.com/feed/",
-      "https://webbweekly.com/home/feed/"
+      "https://webbweekly.com/home/feed/",
+      "https://webbweekly.com/feed/"
     ]
   }
 }

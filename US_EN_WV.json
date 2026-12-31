@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "WV",
   "total_domains": 15,
   "total_feeds": 18,
   "feeds": {
@@ -30,7 +31,7 @@
       "https://www.morganmessenger.com/feed/"
     ],
     "register-herald.com": [
-      "https://www.register-herald.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news,news/*&f=rss"
+      "https://www.register-herald.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
     "timeswv.com": [
       "http://www.timeswv.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -47,7 +48,7 @@
     "wvnews.com": [
       "https://www.wvnews.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
       "https://www.wvnews.com/search/?f=rss&t=article&c=jacksonnews&l=50&s=start_time&sd=desc",
-      "https://www.wvnews.com/search/?f=rss&t=article&c=theet/news&l=50&s=start_time&sd=desc"
+      "https://www.wvnews.com/search/?f=rss&t=article&c=theet%2Fnews&l=50&s=start_time&sd=desc"
     ],
     "wvpress.org": [
       "https://wvpress.org/feed/"

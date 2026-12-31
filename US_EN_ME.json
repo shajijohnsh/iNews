@@ -1,13 +1,14 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 20,
-  "total_feeds": 35,
+  "state_code": "ME",
+  "total_domains": 19,
+  "total_feeds": 33,
   "feeds": {
     "bangordailynews.com": [
       "https://bangordailynews.com/feed/",
-      "https://bangordailynews.com/web-stories/feed/",
       "https://www.bangordailynews.com/feed/",
+      "https://bangordailynews.com/web-stories/feed/",
       "https://www.bangordailynews.com/web-stories/feed/"
     ],
     "capecourier.com": [
@@ -22,13 +23,9 @@
     "ellsworthamerican.com": [
       "http://www.ellsworthamerican.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
-    "fiddleheadfocus.com": [
-      "https://thecounty.me/feed/"
-    ],
     "frontpage.thewindhameagle.com": [
       "https://frontpage.thewindhameagle.com/feeds/posts/default",
-      "https://frontpage.thewindhameagle.com/feeds/posts/default?alt=rss",
-      "https://www.blogger.com/feeds/1191467285490879367/posts/default"
+      "https://frontpage.thewindhameagle.com/feeds/posts/default?alt=rss"
     ],
     "gorhamtimes.com": [
       "https://www.gorhamtimes.com/feed/",
@@ -51,11 +48,11 @@
       "http://www.mdislander.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "pressherald.com": [
-      "https://www.pressherald.com/category/life/feed/",
-      "https://www.pressherald.com/category/news/feed/",
-      "https://www.pressherald.com/journal-tribune/feed/",
-      "https://www.pressherald.com/news/localstate/feed/",
       "https://www.pressherald.com/politics/feed/",
+      "https://www.pressherald.com/category/news/feed/",
+      "https://www.pressherald.com/news/localstate/feed/",
+      "https://www.pressherald.com/category/life/feed/",
+      "https://www.pressherald.com/journal-tribune/feed/",
       "https://www.pressherald.com/times-record/feed/"
     ],
     "quoddytides.com": [

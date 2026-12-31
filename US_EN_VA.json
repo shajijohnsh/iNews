@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "VA",
   "total_domains": 34,
-  "total_feeds": 43,
+  "total_feeds": 38,
   "feeds": {
     "blueridgeleader.com": [
       "https://blueridgeleader.com/feed/"
@@ -21,13 +22,8 @@
     ],
     "dailyprogress.com": [
       "https://dailyprogress.com/search/?f=rss&k%5B%5D=%23topstory&l=50&s=start_time&sd=desc&t=article",
-      "https://dailyprogress.com/search/?f=rss&t=article&c=business/investment/personal-finance&l=50&s=start_time&sd=desc",
       "https://dailyprogress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
-      "https://feed.cdnstream1.com/zjb/feed/download/13/a4/a6/13a4a67a-1da0-4149-a08f-0349d2063c56.xml",
-      "https://feed.cdnstream1.com/zjb/feed/download/16/e7/fb/16e7fb52-7362-4ea0-9a2c-a567d099759b.xml",
-      "https://feed.cdnstream1.com/zjb/feed/download/eb/c8/fc/ebc8fca1-7536-4cd0-a02f-c51b2ea3f9b8.xml",
-      "https://feed.cdnstream1.com/zjb/feed/download/ec/5b/74/ec5b7445-8d97-4a8c-b638-13650c93cdc3.xml?pageSize=0&type=Origin&privacy=false",
-      "https://feed.cdnstream1.com/zjb/feed/download/ff/c2/4f/ffc24fc5-fb08-4000-afe8-a53cd9fcd6cb.xml"
+      "https://dailyprogress.com/search/?f=rss&t=article&c=business%2Finvestment%2Fpersonal-finance&l=50&s=start_time&sd=desc"
     ],
     "dnronline.com": [
       "http://www.dnronline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -90,8 +86,8 @@
       "http://roanoke.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "rrecord.com": [
-      "https://rrecord.com/feed/",
-      "https://rrecord.com/news/feed/"
+      "https://rrecord.com/news/feed/",
+      "https://rrecord.com/feed/"
     ],
     "smithmountaineagle.com": [
       "http://www.smithmountaineagle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

@@ -1,30 +1,25 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 16,
-  "total_feeds": 21,
+  "state_code": "MO",
+  "total_domains": 14,
+  "total_feeds": 19,
   "feeds": {
     "bethanyclipper.com": [
       "https://www.bethanyclipper.com/feed/"
-    ],
-    "bocojo.com": [
-      "http://www.columbiamissourian.com/search/?f=rss&t=article&c=boonecountyjournal&l=50&s=start_time&sd=desc"
     ],
     "bransontrilakesnews.com": [
       "http://www.bransontrilakesnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "columbiamissourian.com": [
       "https://www.columbiamissourian.com/search/?f=rss&t=article&c=comostreetgazette&l=50&s=start_time&sd=desc",
-      "https://www.columbiamissourian.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "https://www.columbiamissourian.com/search/?f=rss&t=article&c=news%2Flocal&l=50&s=start_time&sd=desc",
       "https://www.columbiamissourian.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
       "https://www.columbiamissourian.com/search/?q=&t=article&nfl=ap&l=100&d=&date-selector=on&d1=24+hours+ago&d2=&s=start_time&f=atom&altf=iatom"
     ],
-    "emissourian.com": [
-      "http://www.missourian.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
     "joplinglobe.com": [
-      "https://www.joplinglobe.com/search/?f=rss&t=article&c=region/national_business&l=50&s=start_time&sd=desc",
-      "https://www.joplinglobe.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news,news/*&f=rss"
+      "https://www.joplinglobe.com/search/?f=rss&t=article&c=region%2Fnational_business&l=50&s=start_time&sd=desc",
+      "https://www.joplinglobe.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
     "maconhomepress.com": [
       "https://maconhomepress.com/feed.atom"

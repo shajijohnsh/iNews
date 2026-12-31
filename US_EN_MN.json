@@ -1,6 +1,7 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "MN",
   "total_domains": 35,
   "total_feeds": 41,
   "feeds": {
@@ -11,8 +12,8 @@
       "https://www.bemidjipioneer.com/index.rss"
     ],
     "brainerddispatch.com": [
-      "https://www.brainerddispatch.com/index.rss",
-      "https://www.brainerddispatch.com/latest/rss/"
+      "https://www.brainerddispatch.com/latest/rss/",
+      "https://www.brainerddispatch.com/index.rss"
     ],
     "cannonfallsbeacon.com": [
       "http://www.cannonfallsbeacon.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -70,8 +71,8 @@
       "https://www.pinejournal.com/index.rss"
     ],
     "postbulletin.com": [
-      "https://www.postbulletin.com/index.rss",
       "https://www.postbulletin.com/latest/rss/",
+      "https://www.postbulletin.com/index.rss",
       "https://www.postbulletin.com/topics/pb-minute-podcast.rss"
     ],
     "southernminn.com": [
@@ -106,8 +107,8 @@
       "https://www.wctrib.com/index.rss"
     ],
     "windomnews.com": [
-      "https://windomnews.com/feed/",
-      "https://windomnews.com/home/feed/"
+      "https://windomnews.com/home/feed/",
+      "https://windomnews.com/feed/"
     ],
     "winonadailynews.com": [
       "http://winonadailynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

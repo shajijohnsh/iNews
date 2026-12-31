@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 43,
-  "total_feeds": 49,
+  "state_code": "TN",
+  "total_domains": 41,
+  "total_feeds": 46,
   "feeds": {
     "advocateanddemocrat.com": [
       "http://www.advocateanddemocrat.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -41,8 +42,8 @@
       "https://dalehollowhorizon.com/feed/"
     ],
     "easttennessean.com": [
-      "https://easttennessean.com/feed/",
-      "https://easttennessean.com/home/feed/"
+      "https://easttennessean.com/home/feed/",
+      "https://easttennessean.com/feed/"
     ],
     "elkvalleytimes.com": [
       "https://www.elkvalleytimes.com/feed/"
@@ -61,10 +62,6 @@
     ],
     "heraldcourier.com": [
       "http://heraldcourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "indherald.com": [
-      "https://independentherald.net/feed/",
-      "https://independentherald.net/home/feed/"
     ],
     "lebanondemocrat.com": [
       "http://www.lebanondemocrat.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -104,9 +101,6 @@
     "rheaheraldnews.com": [
       "http://www.rheaheraldnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
-    "smithvillereview.com": [
-      "http://www.herald-citizen.com/search/?f=rss&t=article&c=smithville&l=50&s=start_time&sd=desc"
-    ],
     "stategazette.com": [
       "http://www.stategazette.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
@@ -118,7 +112,7 @@
       "https://www.thebledsonian-banner.com/feed/"
     ],
     "thedailytimes.com": [
-      "https://www.thedailytimes.com/search/?f=rss&t=article&c=public_records/realty_transfers&l=50&s=start_time&sd=desc"
+      "https://www.thedailytimes.com/search/?f=rss&t=article&c=public_records%2Frealty_transfers&l=50&s=start_time&sd=desc"
     ],
     "themoorecountynews.com": [
       "https://www.themoorecountynews.com/feed/"

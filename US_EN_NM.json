@@ -1,24 +1,25 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "NM",
   "total_domains": 17,
   "total_feeds": 24,
   "feeds": {
     "alamogordonews.com": [
-      "https://alamogordonews.com/feed/",
-      "https://alamogordonews.com/home/feed/"
+      "https://alamogordonews.com/home/feed/",
+      "https://alamogordonews.com/feed/"
     ],
     "alibi.com": [
       "https://alibi.com/feed/",
       "https://alibi.com/sample-page/feed/"
     ],
     "artesianews.com": [
-      "https://artesianews.com/feed/",
-      "https://artesianews.com/home/feed/"
+      "https://artesianews.com/home/feed/",
+      "https://artesianews.com/feed/"
     ],
     "currentargus.com": [
-      "https://currentargus.com/feed/",
-      "https://currentargus.com/home/feed/"
+      "https://currentargus.com/home/feed/",
+      "https://currentargus.com/feed/"
     ],
     "gallupindependent.com": [
       "https://gallupindependent.com/?feed=rss2"
@@ -42,16 +43,16 @@
       "https://www.rdrnews.com/feed/"
     ],
     "riograndesun.com": [
-      "https://riograndesun.com/feed/",
-      "https://riograndesun.com/home/feed/"
+      "https://riograndesun.com/home/feed/",
+      "https://riograndesun.com/feed/"
     ],
     "ruidosonews.com": [
       "https://ruidosonews.com/feed/"
     ],
     "santafenewmexican.com": [
-      "https://www.santafenewmexican.com/search/?f=rss&t=article&c=news/local_news&l=50&s=start_time&sd=desc",
-      "https://www.santafenewmexican.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news,news/*&f=rss",
-      "https://www.santafenewmexican.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=life,life/*&f=rss"
+      "https://www.santafenewmexican.com/search/?f=rss&t=article&c=news%2Flocal_news&l=50&s=start_time&sd=desc",
+      "https://www.santafenewmexican.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news%2Cnews%2F*&f=rss",
+      "https://www.santafenewmexican.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=life%2Clife%2F*&f=rss"
     ],
     "scdailypress.com": [
       "https://www.scdailypress.com/silvercitydailypress/news/feed/"

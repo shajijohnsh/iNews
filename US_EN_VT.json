@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
-  "total_domains": 24,
-  "total_feeds": 30,
+  "state_code": "VT",
+  "total_domains": 22,
+  "total_feeds": 26,
   "feeds": {
     "bartonchronicle.com": [
       "https://bartonchronicle.com/feed/"
@@ -25,21 +26,14 @@
     "countycourier.net": [
       "https://countycourier.net/feed/"
     ],
-    "dvalnews.com": [
-      "https://www.deerfieldvalleynews.org/rss.xml"
-    ],
     "essexreporter.com": [
       "http://www.essexreporter.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "jonews.com": [
-      "https://jonews.com/feed/",
       "https://jonews.com/feed/"
     ],
     "manchesterjournal.com": [
       "http://www.manchesterjournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
-    ],
-    "montpelierbridge.org": [
-      "https://thebridgevt.org/feed/"
     ],
     "mountaintimes.info": [
       "https://mountaintimes.info/feed/"
@@ -74,9 +68,8 @@
       "https://vtcynic.com/feed/atom/"
     ],
     "vtdigger.org": [
-      "http://vtdigger.org/feed/",
-      "https://vtdigger.org/category/releases/feed/",
       "https://vtdigger.org/feed/",
+      "https://vtdigger.org/category/releases/feed/",
       "https://vtdigger.org/feed/?cat=-23"
     ],
     "willistonobserver.com": [

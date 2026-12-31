@@ -1,8 +1,9 @@
 {
   "country_code": "US",
   "language_code": "EN",
+  "state_code": "UT",
   "total_domains": 18,
-  "total_feeds": 42,
+  "total_feeds": 32,
   "feeds": {
     "dailyutahchronicle.com": [
       "https://dailyutahchronicle.com/feed/",
@@ -10,9 +11,9 @@
       "https://dailyutahchronicle.com/feed/podcast"
     ],
     "deseret.com": [
-      "https://www.deseret.com/rss/front-page/index.xml",
       "https://www.deseret.com/rss/index.xml",
-      "https://www.deseret.com/rss/latest.rss"
+      "https://www.deseret.com/rss/latest.rss",
+      "https://www.deseret.com/rss/front-page/index.xml"
     ],
     "hjnews.com": [
       "http://www.hjnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -36,24 +37,14 @@
       "https://slcrecord.com/feed/"
     ],
     "sltrib.com": [
-      "https://www.sltrib.com/arc/outboundfeeds/news/?outputType=xml",
-      "https://www.sltrib.com/arc/outboundfeeds/religion/?outputType=xml",
-      "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml",
       "https://www.sltrib.com/arcio/rss/",
-      "https://www.sltrib.com/arcio/rss/category/artsliving/food/",
-      "https://www.sltrib.com/arcio/rss/category/artsliving/outdoors/",
+      "https://www.sltrib.com/rss/feed/?sec=%2FNews%2F&level=0",
+      "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml",
       "https://www.sltrib.com/arcio/rss/category/news/",
       "https://www.sltrib.com/arcio/rss/category/news/environment/",
       "https://www.sltrib.com/arcio/rss/category/news/health/",
-      "https://www.sltrib.com/arcio/rss/category/opinion/commentary/",
-      "https://www.sltrib.com/arcio/rss/category/religion/",
       "https://www.sltrib.com/arcio/rss/category/religion/local/",
-      "https://www.sltrib.com/arcio/rss/category/sports/",
-      "https://www.sltrib.com/arcio/rss/category/sports/byu-cougars/",
-      "https://www.sltrib.com/arcio/rss/category/sports/high-school-sports/",
-      "https://www.sltrib.com/arcio/rss/category/sports/jazz/",
-      "https://www.sltrib.com/arcio/rss/category/sports/utah-utes/",
-      "https://www.sltrib.com/rss/feed/?sec=/News/&level=0"
+      "https://www.sltrib.com/arc/outboundfeeds/news/?outputType=xml"
     ],
     "stgeorgeutah.com": [
       "http://www.stgeorgeutah.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -73,8 +64,8 @@
       "https://universe.byu.edu/index.rss"
     ],
     "usustatesman.com": [
-      "https://usustatesman.com/feed/",
-      "https://usustatesman.com/home/feed/"
+      "https://usustatesman.com/home/feed/",
+      "https://usustatesman.com/feed/"
     ],
     "utahpress.com": [
       "https://utahpress.com/feed/"

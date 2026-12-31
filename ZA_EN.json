@@ -1,22 +1,19 @@
 {
   "country_code": "ZA",
   "language_code": "EN",
-  "total_domains": 127,
-  "total_feeds": 631,
+  "total_domains": 122,
+  "total_feeds": 271,
   "feeds": {
     "actionsa.org.za": [
       "https://www.actionsa.org.za/feed/"
     ],
     "africacheck.org": [
       "https://africacheck.org/feed",
-      "https://africacheck.org/feed/",
-      "https://africacheck.org/feed/?post_type=reports",
-      "https://africacheck.org/feed?post_type=reports",
       "https://africacheck.org/fr/feed",
-      "https://feeds.captivate.fm/le-faux-dans-l-info/"
+      "https://africacheck.org/feed/?post_type=reports",
+      "https://africacheck.org/feed?post_type=reports"
     ],
     "africanpilot.co.za": [
-      "https://africanpilot.africa/feed/",
       "https://www.africanpilot.co.za/feed/",
       "http://feeds.feedburner.com/AfricanPilotMagazine%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20"
     ],
@@ -35,24 +32,6 @@
     "bona.co.za": [
       "https://www.bona.co.za/feed/"
     ],
-    "businesslive.co.za": [
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/markets/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/politics/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/business-times/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/companies/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/economy/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/lifestyle/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/news/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/opinion/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/sport/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/world/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/category/features/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/category/life/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/category/news-and-fox/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/category/opinion/"
-    ],
     "businesstech.co.za": [
       "https://businesstech.co.za/news/feed/"
     ],
@@ -69,8 +48,8 @@
       "https://www.capetownmagazine.com/rss"
     ],
     "carmag.co.za": [
-      "https://www.carmag.co.za/feed/",
-      "https://www.carmag.co.za/news-blog/feed/"
+      "https://www.carmag.co.za/news-blog/feed/",
+      "https://www.carmag.co.za/feed/"
     ],
     "cbn.co.za": [
       "https://cbn.co.za/feed/",
@@ -105,13 +84,13 @@
       "https://www.destinyconnect.com/feed/"
     ],
     "engineeringnews.co.za": [
-      "https://www.engineeringnews.co.za/page/energy/feed",
-      "https://www.engineeringnews.co.za/page/home/feed"
+      "https://www.engineeringnews.co.za/page/home/feed",
+      "https://www.engineeringnews.co.za/page/energy/feed"
     ],
     "ewn.co.za": [
-      "https://ewn.co.za/RSS%20Feeds/Latest%20News?category=Breaking",
       "https://ewn.co.za/RSS%20Feeds/Latest%20News?category=World",
       "https://ewn.co.za/rss%20feeds/latest%20news.aspx",
+      "https://ewn.co.za/RSS%20Feeds/Latest%20News?category=Breaking",
       "https://ewn.co.za/rss%20feeds/latest%20news.aspx?category=local"
     ],
     "farpost.co.za": [
@@ -130,33 +109,24 @@
       "https://www.george.gov.za/feed/"
     ],
     "gov.za": [
-      "https://www.gov.za/blog-feeds",
-      "https://www.gov.za/documents-feed",
-      "https://www.gov.za/faq-feed",
-      "https://www.gov.za/feeds-view.xml",
-      "https://www.gov.za/issues-feed",
-      "https://www.gov.za/leaders-feed",
-      "https://www.gov.za/links-feed",
       "https://www.gov.za/news-feed",
+      "https://www.gov.za/blog-feeds",
+      "https://www.gov.za/faq-feed",
+      "https://www.gov.za/links-feed",
       "https://www.gov.za/sa-feeds",
-      "https://www.gov.za/services-feeds",
-      "https://www.gov.za/speeches-feed"
+      "https://www.gov.za/documents-feed",
+      "https://www.gov.za/feeds-view.xml",
+      "https://www.gov.za/issues-feed"
     ],
     "groundup.org.za": [
       "https://groundup.org.za/imagegallery/siteimages/all/atom/",
       "https://groundup.org.za/imagegallery/siteimages/all/rss/",
-      "https://groundup.org.za/imagegallery/siteimages/featured/atom/",
-      "https://groundup.org.za/imagegallery/siteimages/featured/rss/",
+      "https://www.groundup.org.za/imagegallery/siteimages/all/atom/",
+      "https://www.groundup.org.za/imagegallery/siteimages/all/rss/",
       "https://groundup.org.za/qanda/atom/",
       "https://groundup.org.za/qanda/rss/",
       "https://groundup.org.za/sitenews/atom/",
-      "https://groundup.org.za/sitenews/rss/",
-      "https://www.groundup.org.za/imagegallery/siteimages/all/atom/",
-      "https://www.groundup.org.za/imagegallery/siteimages/all/rss/",
-      "https://www.groundup.org.za/imagegallery/siteimages/featured/atom/",
-      "https://www.groundup.org.za/imagegallery/siteimages/featured/rss/",
-      "https://www.groundup.org.za/sitenews/atom/",
-      "https://www.groundup.org.za/sitenews/rss/"
+      "https://groundup.org.za/sitenews/rss/"
     ],
     "hypemagazine.co.za": [
       "https://hypemagazine.co.za/feed/"
@@ -165,57 +135,9 @@
       "https://insideeducation.co.za/feed/"
     ],
     "iol.co.za": [
-      "http://rss.iol.io/extended/iol/business-report",
-      "http://rss.iol.io/extended/iol/news",
-      "http://rss.iol.io/extended/iol/travel",
-      "http://rss.iol.io/iol/business-report",
-      "http://rss.iol.io/iol/dailynews",
-      "http://rss.iol.io/iol/news",
-      "http://rss.iol.io/iol/news/south-africa/gauteng",
-      "https://iol.co.za/rss/",
-      "https://rss.iol.io/extended/iol/business-report",
-      "https://rss.iol.io/extended/iol/business-report/opinion",
-      "https://rss.iol.io/extended/iol/lifestyle",
-      "https://rss.iol.io/extended/iol/motoring",
-      "https://rss.iol.io/extended/iol/news",
-      "https://rss.iol.io/extended/iol/personal-finance",
-      "https://rss.iol.io/extended/iol/sport",
-      "https://rss.iol.io/extended/iol/travel",
-      "https://rss.iol.io/iol/business-report",
-      "https://rss.iol.io/iol/business-report/opinion",
-      "https://rss.iol.io/iol/capetimes",
-      "https://rss.iol.io/iol/dailynews",
-      "https://rss.iol.io/iol/lifestyle",
-      "https://rss.iol.io/iol/motoring",
-      "https://rss.iol.io/iol/motoring/motorsport",
-      "https://rss.iol.io/iol/news",
-      "https://rss.iol.io/iol/news/africa",
-      "https://rss.iol.io/iol/news/politics",
-      "https://rss.iol.io/iol/news/south-africa",
-      "https://rss.iol.io/iol/news/south-africa/eastern-cape",
-      "https://rss.iol.io/iol/news/south-africa/gauteng",
-      "https://rss.iol.io/iol/news/south-africa/kwazulu-natal",
-      "https://rss.iol.io/iol/news/south-africa/limpopo",
-      "https://rss.iol.io/iol/news/south-africa/mpumalanga",
-      "https://rss.iol.io/iol/news/south-africa/north-west",
-      "https://rss.iol.io/iol/news/south-africa/northern-cape",
-      "https://rss.iol.io/iol/news/south-africa/western-cape",
-      "https://rss.iol.io/iol/news/world",
-      "https://rss.iol.io/iol/personal-finance",
-      "https://rss.iol.io/iol/pretoria-news",
-      "https://rss.iol.io/iol/sport",
-      "https://rss.iol.io/iol/sport/athletics",
-      "https://rss.iol.io/iol/sport/boxing",
-      "https://rss.iol.io/iol/sport/cricket",
-      "https://rss.iol.io/iol/sport/cycling",
-      "https://rss.iol.io/iol/sport/golf",
-      "https://rss.iol.io/iol/sport/rugby",
-      "https://rss.iol.io/iol/sport/soccer",
-      "https://rss.iol.io/iol/sport/tennis",
-      "https://rss.iol.io/iol/travel"
+      "https://iol.co.za/rss/"
     ],
     "itnewsafrica.com": [
-      "http://www.itnewsafrica.com/feed/",
       "https://www.itnewsafrica.com/feed/",
       "https://www.itnewsafrica.com/tag/deezer-podcasts/feed/",
       "https://www.itnewsafrica.com/tag/most-streamed-podcasts-south-africa/feed/",
@@ -228,49 +150,14 @@
       "https://joymag.co.za/feed/"
     ],
     "knysnaplettherald.com": [
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Agriculture",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Athletics",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Business",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Covid-19-Updates",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Cricket",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Elections",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Entertainment%20News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Football",
       "https://www.knysnaplettherald.com/RSS/ArticleFeed/General",
       "https://www.knysnaplettherald.com/RSS/ArticleFeed/General%20News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Golf",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/International",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Latest%20Sport",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/LifeStyle",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Lifestyle",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Loadshedding",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Local%20Elections",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Local%20News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Motoring",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/National",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/National%20News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Other",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Politics",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Property",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Rugby",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Schools",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Tennis",
       "https://www.knysnaplettherald.com/RSS/ArticleFeed/TopStories",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/WhatsNext",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/A%20tot%20Z",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Deur%20my%20wasige%20bril",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Hart%20van%20die%20Karoo",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/In%20die%20stoel",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Kantlyn",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Life%20in%20the%20Slow%20Lane",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/No%20sugarcoating",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Oppiestoep",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Regstreeks",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Roots%20'n%20Reflections",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Stroomop",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Tweede%20Stem",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Uit%20die%20hart%20van%20die%20ark"
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Business",
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/National",
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/News",
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Politics",
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Local%20Elections"
     ],
     "liverpool.com": [
       "https://www.liverpool.com/?service=rss"
@@ -279,13 +166,12 @@
       "https://www.medicalbrief.co.za/feed/"
     ],
     "mg.co.za": [
-      "https://feeds.acast.com/public/shows/669a67e0e610c36c48ea738c",
-      "https://mg.co.za/feed/",
-      "https://mg.co.za/friday/2024-12-24-diary-journey-to-jazz-returns-for-2025-and-a-behind-the-scenes-listen-at-south-african-music-history-on-the-from-the-hip-with-benjy-mudie-podcast/feed/",
       "https://mg.co.za/section/business/feed/",
       "https://mg.co.za/section/news/feed/",
+      "https://mg.co.za/section/world/feed/",
+      "https://mg.co.za/feed/",
       "https://mg.co.za/section/sport/feed/",
-      "https://mg.co.za/section/world/feed/"
+      "https://mg.co.za/friday/2024-12-24-diary-journey-to-jazz-returns-for-2025-and-a-behind-the-scenes-listen-at-south-african-music-history-on-the-from-the-hip-with-benjy-mudie-podcast/feed/"
     ],
     "moonstone.co.za": [
       "https://www.moonstone.co.za/feed/"
@@ -295,32 +181,13 @@
     ],
     "mybroadband.co.za": [
       "https://mybroadband.co.za/news/adsl/feed",
-      "https://mybroadband.co.za/news/broadband/feed",
-      "https://mybroadband.co.za/news/broadcasting/feed",
       "https://mybroadband.co.za/news/business/feed",
       "https://mybroadband.co.za/news/cellular/feed",
       "https://mybroadband.co.za/news/columns/feed",
       "https://mybroadband.co.za/news/feed",
       "https://mybroadband.co.za/news/gadgets/feed",
       "https://mybroadband.co.za/news/gaming/feed",
-      "https://mybroadband.co.za/news/hardware/feed",
-      "https://mybroadband.co.za/news/internet/feed",
-      "https://mybroadband.co.za/news/reviews/feed",
-      "https://mybroadband.co.za/news/security/feed",
-      "https://mybroadband.co.za/news/software/feed",
-      "https://mybroadband.co.za/news/tag/android/feed",
-      "https://mybroadband.co.za/news/tag/apple/feed",
-      "https://mybroadband.co.za/news/tag/blackberry/feed",
-      "https://mybroadband.co.za/news/tag/cell-c/feed",
-      "https://mybroadband.co.za/news/tag/dstv/feed",
-      "https://mybroadband.co.za/news/tag/google/feed",
-      "https://mybroadband.co.za/news/tag/headline/feed",
-      "https://mybroadband.co.za/news/tag/mtn/feed",
-      "https://mybroadband.co.za/news/tag/samsung/feed",
-      "https://mybroadband.co.za/news/tag/telkom/feed",
-      "https://mybroadband.co.za/news/tag/vodacom/feed",
-      "https://mybroadband.co.za/news/telecoms/feed",
-      "https://mybroadband.co.za/news/wireless/feed"
+      "https://mybroadband.co.za/news/hardware/feed"
     ],
     "naamsa.net": [
       "https://naamsa.net/feed/"
@@ -351,8 +218,8 @@
       "https://www.proagri.co.za/feed/"
     ],
     "propertywheel.co.za": [
-      "http://feeds.feedburner.com/PropertyWheel",
-      "https://propertywheel.co.za/feed/"
+      "https://propertywheel.co.za/feed/",
+      "http://feeds.feedburner.com/PropertyWheel"
     ],
     "qcnews.com": [
       "https://www.qcnews.com/feed/"
@@ -365,39 +232,20 @@
       "https://rss.iono.fm/rss/chan/1956",
       "https://rss.iono.fm/rss/chan/1971",
       "https://rss.iono.fm/rss/chan/2906",
-      "https://rss.iono.fm/rss/chan/2952",
-      "https://rss.iono.fm/rss/chan/3025",
-      "https://rss.iono.fm/rss/chan/3071",
-      "https://rss.iono.fm/rss/chan/3101",
-      "https://rss.iono.fm/rss/chan/3280",
-      "https://rss.iono.fm/rss/chan/3327",
-      "https://rss.iono.fm/rss/chan/3732",
-      "https://rss.iono.fm/rss/chan/3767",
-      "https://rss.iono.fm/rss/chan/3921",
-      "https://rss.iono.fm/rss/chan/4631",
-      "https://rss.iono.fm/rss/chan/4769",
-      "https://rss.iono.fm/rss/chan/5357",
-      "https://rss.iono.fm/rss/chan/5916",
-      "https://rss.iono.fm/rss/chan/6291",
-      "https://rss.iono.fm/rss/chan/7107",
-      "https://rss.iono.fm/rss/chan/7111"
+      "https://rss.iono.fm/rss/chan/2952"
     ],
     "rugby365.com": [
       "https://rugby365.com/feeds/rss"
     ],
     "sabcnews.com": [
-      "https://www.sabcnews.com/sabcnews/category/africa/feed/",
       "https://www.sabcnews.com/sabcnews/category/business/feed/",
-      "https://www.sabcnews.com/sabcnews/category/features/feed/",
-      "https://www.sabcnews.com/sabcnews/category/lifestyle/feed/",
-      "https://www.sabcnews.com/sabcnews/category/opinions/feed/",
       "https://www.sabcnews.com/sabcnews/category/politics/feed/",
-      "https://www.sabcnews.com/sabcnews/category/sci-tech/feed/",
-      "https://www.sabcnews.com/sabcnews/category/south-africa/feed/",
-      "https://www.sabcnews.com/sabcnews/category/sport/feed/",
       "https://www.sabcnews.com/sabcnews/category/world/feed/",
       "https://www.sabcnews.com/sabcnews/feed/",
-      "https://www.sabcnews.com/sabcnews/south-africa/feed/"
+      "https://www.sabcnews.com/sabcnews/category/africa/feed/",
+      "https://www.sabcnews.com/sabcnews/category/features/feed/",
+      "https://www.sabcnews.com/sabcnews/category/lifestyle/feed/",
+      "https://www.sabcnews.com/sabcnews/category/opinions/feed/"
     ],
     "sajlis.journals.ac.za": [
       "https://sajlis.journals.ac.za/pub/gateway/plugin/WebFeedGatewayPlugin/atom",
@@ -429,29 +277,26 @@
     ],
     "sundayworld.co.za": [
       "https://sundayworld.co.za/business/feed/",
+      "https://sundayworld.co.za/news/feed/",
       "https://sundayworld.co.za/category/business/feed/",
-      "https://sundayworld.co.za/category/lifestyle/feed/",
       "https://sundayworld.co.za/category/news/feed/",
-      "https://sundayworld.co.za/category/shwashwi/feed/",
-      "https://sundayworld.co.za/category/sport/feed/",
       "https://sundayworld.co.za/feed/",
       "https://sundayworld.co.za/lifestyle/feed/",
-      "https://sundayworld.co.za/news/feed/",
-      "https://sundayworld.co.za/sports/feed/"
+      "https://sundayworld.co.za/category/lifestyle/feed/",
+      "https://sundayworld.co.za/category/shwashwi/feed/"
     ],
     "techcentral.co.za": [
-      "https://techcentral.co.za/category/techcentral-podcasts-tcs-tech-shows/feed/",
-      "https://techcentral.co.za/feed/"
+      "https://techcentral.co.za/feed/",
+      "https://techcentral.co.za/category/techcentral-podcasts-tcs-tech-shows/feed/"
     ],
     "techfinancials.co.za": [
-      "https://techfinancials.co.za/2022/06/06/anonymous-donor-gives-1-btc-to-humanitarian-organisation-to-build-schools-in-south-africa/feed/",
-      "https://techfinancials.co.za/feed/"
+      "https://techfinancials.co.za/feed/",
+      "https://techfinancials.co.za/2022/06/06/anonymous-donor-gives-1-btc-to-humanitarian-organisation-to-build-schools-in-south-africa/feed/"
     ],
     "theballitomagazine.co.za": [
       "https://theballitomagazine.co.za/feed.xml"
     ],
     "thepeoplesperson.com": [
-      "http://thepeoplesperson.com/feed/",
       "https://thepeoplesperson.com/feed/",
       "https://thepeoplesperson.com/feed/atom/"
     ],
@@ -486,45 +331,26 @@
     "www.bizcommunity.com": [
       "https://www.bizcommunity.com/rss/196/1.html",
       "https://www.bizcommunity.com/rss/196/11.html",
+      "https://www.bizcommunity.com/rss/196/59.html",
       "https://www.bizcommunity.com/rss/196/11/ct-1.html",
       "https://www.bizcommunity.com/rss/196/430.html",
-      "https://www.bizcommunity.com/rss/196/59.html",
       "https://www.bizcommunity.com/rss/196/638.html",
       "https://www.bizcommunity.com/rss/196/841.html",
       "https://www.bizcommunity.com/rss/196/859.html"
     ],
     "www.biznews.com": [
-      "https://prod-qt-images.s3.amazonaws.com/production/biznews/feed.xml",
       "https://www.biznews.com/feed"
     ],
     "www.bona.co.za": [
-      "https://feeds.feedburner.com/co/ScsF",
-      "https://www.bona.co.za/feed/"
-    ],
-    "www.businesslive.co.za": [
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/business-times/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/companies/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/economy/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/lifestyle/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/markets/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/news/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/opinion/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/politics/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/sport/",
-      "https://www.businessday.co.za/arc/outboundfeeds/rss/category/world/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/category/features/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/category/life/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/category/news-and-fox/",
-      "https://www.financialmail.businessday.co.za/arc/outboundfeeds/rss/category/opinion/"
+      "https://www.bona.co.za/feed/",
+      "https://feeds.feedburner.com/co/ScsF"
     ],
     "www.capetownetc.com": [
       "https://www.capetownetc.com/feed/"
     ],
     "www.carmag.co.za": [
-      "https://www.carmag.co.za/feed/",
-      "https://www.carmag.co.za/news-blog/feed/"
+      "https://www.carmag.co.za/news-blog/feed/",
+      "https://www.carmag.co.za/feed/"
     ],
     "www.citizen.co.za": [
       "https://citizen.co.za/feed/",
@@ -532,9 +358,6 @@
     ],
     "www.corruptionwatch.org.za": [
       "https://www.corruptionwatch.org.za/feed/"
-    ],
-    "www.da.org.za": [
-      "https://media.rss.com/democratic-alliance-podcast/feed.xml"
     ],
     "www.dailymaverick.co.za": [
       "https://www.dailymaverick.co.za/article/2021-11-08-the-real-deal-with-renewable-energy-in-south-africa-unpacking-the-suite-of-options/feed/",
@@ -547,74 +370,14 @@
     "www.dut.ac.za": [
       "https://www.dut.ac.za/feed/"
     ],
-    "www.ecr.co.za": [
-      "https://blog.iono.fm/rss/",
-      "https://iono.fm/rss/chan/1613",
-      "https://iono.fm/rss/chan/1614",
-      "https://iono.fm/rss/chan/1872",
-      "https://iono.fm/rss/chan/1928",
-      "https://iono.fm/rss/chan/1956",
-      "https://iono.fm/rss/chan/1971",
-      "https://iono.fm/rss/chan/1972",
-      "https://iono.fm/rss/chan/2891",
-      "https://iono.fm/rss/chan/2906",
-      "https://iono.fm/rss/chan/2922",
-      "https://iono.fm/rss/chan/2952",
-      "https://iono.fm/rss/chan/3025",
-      "https://iono.fm/rss/chan/3071",
-      "https://iono.fm/rss/chan/3101",
-      "https://iono.fm/rss/chan/3230",
-      "https://iono.fm/rss/chan/3280",
-      "https://iono.fm/rss/chan/3327",
-      "https://iono.fm/rss/chan/3732",
-      "https://iono.fm/rss/chan/3767",
-      "https://iono.fm/rss/chan/3921",
-      "https://iono.fm/rss/chan/4631",
-      "https://iono.fm/rss/chan/4632",
-      "https://iono.fm/rss/chan/4769",
-      "https://iono.fm/rss/chan/4777",
-      "https://iono.fm/rss/chan/4874",
-      "https://iono.fm/rss/chan/5357",
-      "https://iono.fm/rss/chan/5916",
-      "https://iono.fm/rss/chan/6291",
-      "https://iono.fm/rss/chan/7107",
-      "https://iono.fm/rss/chan/7111",
-      "https://iono.fm/rss/chan/7310",
-      "https://rss.iono.fm/rss/chan/1613",
-      "https://rss.iono.fm/rss/chan/1614",
-      "https://rss.iono.fm/rss/chan/1872",
-      "https://rss.iono.fm/rss/chan/1928",
-      "https://rss.iono.fm/rss/chan/1956",
-      "https://rss.iono.fm/rss/chan/1971",
-      "https://rss.iono.fm/rss/chan/2906",
-      "https://rss.iono.fm/rss/chan/2952",
-      "https://rss.iono.fm/rss/chan/3025",
-      "https://rss.iono.fm/rss/chan/3071",
-      "https://rss.iono.fm/rss/chan/3101",
-      "https://rss.iono.fm/rss/chan/3280",
-      "https://rss.iono.fm/rss/chan/3327",
-      "https://rss.iono.fm/rss/chan/3732",
-      "https://rss.iono.fm/rss/chan/3767",
-      "https://rss.iono.fm/rss/chan/3921",
-      "https://rss.iono.fm/rss/chan/4631",
-      "https://rss.iono.fm/rss/chan/4769",
-      "https://rss.iono.fm/rss/chan/5357",
-      "https://rss.iono.fm/rss/chan/5916",
-      "https://rss.iono.fm/rss/chan/6291",
-      "https://rss.iono.fm/rss/chan/7107",
-      "https://rss.iono.fm/rss/chan/7111",
-      "https://rss.iono.fm/rss/chan/9307",
-      "https://rss.iono.fm/rss/chan/9364",
-      "https://rss.iono.fm/rss/chan/9396"
-    ],
     "www.engineeringnews.co.za": [
-      "https://www.engineeringnews.co.za/page/energy/feed",
-      "https://www.engineeringnews.co.za/page/home/feed"
+      "https://www.engineeringnews.co.za/page/home/feed",
+      "https://www.engineeringnews.co.za/page/energy/feed"
     ],
     "www.ewn.co.za": [
-      "https://ewn.co.za/RSS%20Feeds/Latest%20News?category=Breaking",
       "https://ewn.co.za/RSS%20Feeds/Latest%20News?category=World",
       "https://ewn.co.za/rss%20feeds/latest%20news.aspx",
+      "https://ewn.co.za/RSS%20Feeds/Latest%20News?category=Breaking",
       "https://ewn.co.za/rss%20feeds/latest%20news.aspx?category=local"
     ],
     "www.foodformzansi.co.za": [
@@ -625,78 +388,25 @@
     ],
     "www.freightnews.co.za": [
       "https://www.freightnews.co.za/rss",
-      "https://www.freightnews.co.za/rss.xml?q=/rss.xml"
+      "https://www.freightnews.co.za/rss.xml?q=%2Frss.xml"
     ],
     "www.george.gov.za": [
       "https://www.george.gov.za/feed/"
     ],
     "www.gov.za": [
-      "http://www.statssa.gov.za/?feed=rss2",
-      "https://www.gov.za/blog-feeds",
-      "https://www.gov.za/documents-feed",
-      "https://www.gov.za/faq-feed",
-      "https://www.gov.za/feeds-view.xml",
-      "https://www.gov.za/issues-feed",
-      "https://www.gov.za/leaders-feed",
-      "https://www.gov.za/links-feed",
+      "https://www.sars.gov.za/feed/?post_type=latest_news",
       "https://www.gov.za/news-feed",
+      "https://www.gov.za/blog-feeds",
+      "https://www.gov.za/faq-feed",
+      "https://www.gov.za/links-feed",
       "https://www.gov.za/sa-feeds",
-      "https://www.gov.za/services-feeds",
-      "https://www.gov.za/speeches-feed",
-      "https://www.sars.gov.za/feed/?post_type=latest_news"
+      "https://www.gov.za/documents-feed",
+      "https://www.gov.za/feeds-view.xml"
     ],
     "www.iol.co.za": [
-      "http://rss.iol.io/extended/iol/business-report",
-      "http://rss.iol.io/extended/iol/news",
-      "http://rss.iol.io/extended/iol/travel",
-      "http://rss.iol.io/iol/business-report",
-      "http://rss.iol.io/iol/dailynews",
-      "http://rss.iol.io/iol/news",
-      "http://rss.iol.io/iol/news/south-africa/gauteng",
-      "https://iol.co.za/rss/",
-      "https://rss.iol.io/extended/iol/business-report",
-      "https://rss.iol.io/extended/iol/business-report/opinion",
-      "https://rss.iol.io/extended/iol/lifestyle",
-      "https://rss.iol.io/extended/iol/motoring",
-      "https://rss.iol.io/extended/iol/news",
-      "https://rss.iol.io/extended/iol/personal-finance",
-      "https://rss.iol.io/extended/iol/sport",
-      "https://rss.iol.io/extended/iol/travel",
-      "https://rss.iol.io/iol/business-report",
-      "https://rss.iol.io/iol/business-report/opinion",
-      "https://rss.iol.io/iol/capetimes",
-      "https://rss.iol.io/iol/dailynews",
-      "https://rss.iol.io/iol/lifestyle",
-      "https://rss.iol.io/iol/motoring",
-      "https://rss.iol.io/iol/motoring/motorsport",
-      "https://rss.iol.io/iol/news",
-      "https://rss.iol.io/iol/news/africa",
-      "https://rss.iol.io/iol/news/politics",
-      "https://rss.iol.io/iol/news/south-africa",
-      "https://rss.iol.io/iol/news/south-africa/eastern-cape",
-      "https://rss.iol.io/iol/news/south-africa/gauteng",
-      "https://rss.iol.io/iol/news/south-africa/kwazulu-natal",
-      "https://rss.iol.io/iol/news/south-africa/limpopo",
-      "https://rss.iol.io/iol/news/south-africa/mpumalanga",
-      "https://rss.iol.io/iol/news/south-africa/north-west",
-      "https://rss.iol.io/iol/news/south-africa/northern-cape",
-      "https://rss.iol.io/iol/news/south-africa/western-cape",
-      "https://rss.iol.io/iol/news/world",
-      "https://rss.iol.io/iol/personal-finance",
-      "https://rss.iol.io/iol/pretoria-news",
-      "https://rss.iol.io/iol/sport",
-      "https://rss.iol.io/iol/sport/athletics",
-      "https://rss.iol.io/iol/sport/boxing",
-      "https://rss.iol.io/iol/sport/cricket",
-      "https://rss.iol.io/iol/sport/cycling",
-      "https://rss.iol.io/iol/sport/golf",
-      "https://rss.iol.io/iol/sport/rugby",
-      "https://rss.iol.io/iol/sport/soccer",
-      "https://rss.iol.io/iol/sport/tennis",
-      "https://rss.iol.io/iol/travel"
+      "https://iol.co.za/rss/"
     ],
     "www.itnewsafrica.com": [
-      "http://www.itnewsafrica.com/feed/",
       "https://www.itnewsafrica.com/feed/",
       "https://www.itnewsafrica.com/tag/deezer-podcasts/feed/",
       "https://www.itnewsafrica.com/tag/most-streamed-podcasts-south-africa/feed/",
@@ -705,60 +415,15 @@
     "www.itweb.co.za": [
       "https://www.itweb.co.za/rss"
     ],
-    "www.kickoff.com": [
-      "https://feeds.24.com/articles/kickoff/topstories/rss",
-      "https://feeds.capi24.com/v1/Search/articles/kickoff/topstories/rss"
-    ],
     "www.knysnaplettherald.com": [
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Agriculture",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Athletics",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Business",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Covid-19-Updates",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Cricket",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Elections",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Entertainment%20News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Football",
       "https://www.knysnaplettherald.com/RSS/ArticleFeed/General",
       "https://www.knysnaplettherald.com/RSS/ArticleFeed/General%20News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Golf",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/International",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Latest%20Sport",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/LifeStyle",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Lifestyle",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Loadshedding",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Local%20Elections",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Local%20News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Motoring",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/National",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/National%20News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/News",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Other",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Politics",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Property",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Rugby",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Schools",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Sport",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Tennis",
       "https://www.knysnaplettherald.com/RSS/ArticleFeed/TopStories",
-      "https://www.knysnaplettherald.com/RSS/ArticleFeed/WhatsNext",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/A%20tot%20Z",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Deur%20my%20wasige%20bril",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Editor%E2%80%99s%20Ink%20%E2%80%A2%20Redakteursink",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Hart%20van%20die%20Karoo",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/In%20die%20stoel",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Kantlyn",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Lady%20Whistletown",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Life%20in%20the%20Slow%20Lane",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Money%20Matters%20with%20Matt",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/No%20sugarcoating",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Oppiestoep",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Regstreeks",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Roots%20'n%20Reflections",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Stroomop",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Tweede%20Stem",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Tweede%20Stem%20%E2%80%A2%20Second%20Voice",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Uit%20die%20hart%20van%20die%20ark",
-      "https://www.knysnaplettherald.com/RSS/BlogFeed/Van%20die%20kant%20af"
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Business",
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/National",
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/News",
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Politics",
+      "https://www.knysnaplettherald.com/RSS/ArticleFeed/Local%20Elections"
     ],
     "www.liverpool.com": [
       "https://www.liverpool.com/?service=rss"
@@ -792,28 +457,14 @@
       "https://www.rousingthekop.com/feed/"
     ],
     "www.sabcnews.com": [
-      "https://www.sabcnews.com/sabcnews/africa/feed/",
       "https://www.sabcnews.com/sabcnews/business/feed/",
-      "https://www.sabcnews.com/sabcnews/category/africa/feed/",
       "https://www.sabcnews.com/sabcnews/category/business/feed/",
-      "https://www.sabcnews.com/sabcnews/category/features/feed/",
-      "https://www.sabcnews.com/sabcnews/category/lifestyle/feed/",
-      "https://www.sabcnews.com/sabcnews/category/opinions/feed/",
       "https://www.sabcnews.com/sabcnews/category/politics/feed/",
-      "https://www.sabcnews.com/sabcnews/category/sci-tech/feed/",
-      "https://www.sabcnews.com/sabcnews/category/south-africa/feed/",
-      "https://www.sabcnews.com/sabcnews/category/sport/feed/",
       "https://www.sabcnews.com/sabcnews/category/world/feed/",
-      "https://www.sabcnews.com/sabcnews/features/feed/",
-      "https://www.sabcnews.com/sabcnews/feed/",
-      "https://www.sabcnews.com/sabcnews/lifestyle/feed/",
-      "https://www.sabcnews.com/sabcnews/opinions/feed/",
       "https://www.sabcnews.com/sabcnews/politics/feed/",
-      "https://www.sabcnews.com/sabcnews/sci-tech/feed/",
-      "https://www.sabcnews.com/sabcnews/south-africa/feed/",
-      "https://www.sabcnews.com/sabcnews/sport/feed/",
       "https://www.sabcnews.com/sabcnews/world/feed/",
-      "https://www.sabcnews.com:443/sabcnews/feed/"
+      "https://www.sabcnews.com/sabcnews/feed/",
+      "https://www.sabcnews.com/sabcnews/africa/feed/"
     ],
     "www.sajr.co.za": [
       "https://www.sajr.co.za/feed/"
@@ -826,59 +477,38 @@
       "https://www.sarugbymag.co.za/feed/"
     ],
     "www.soccerladuma.co.za": [
-      "https://feeds.24.com/articles/soccerladuma/topstories/rss",
-      "https://feeds.capi24.com/v1/Search/articles/soccerladuma/fan-park/rss",
-      "https://feeds.capi24.com/v1/Search/articles/soccerladuma/topstories/rss",
       "https://www.soccerladuma.co.za/rss"
     ],
     "www.sowetanlive.co.za": [
-      "https://www.sowetan.co.za/arc/outboundfeeds/rss/",
-      "https://www.sowetan.co.za:443/arc/outboundfeeds/rss/",
-      "https://www.sowetan.co.za:443/arc/outboundfeeds/rss/category/consumer/",
-      "https://www.sowetan.co.za:443/arc/outboundfeeds/rss/category/entertainment/",
-      "https://www.sowetan.co.za:443/arc/outboundfeeds/rss/category/news/",
-      "https://www.sowetan.co.za:443/arc/outboundfeeds/rss/category/opinion/",
-      "https://www.sowetan.co.za:443/arc/outboundfeeds/rss/category/s-mag/",
-      "https://www.sowetan.co.za:443/arc/outboundfeeds/rss/category/sport/",
       "https://www.sowetanlive.co.za/rss/?publication=sowetan-live",
       "https://www.sowetanlive.co.za/rss/?publication=sowetan-live&section=sport"
     ],
     "www.theherald.co.za": [
+      "https://www.theherald.co.za/rss/",
       "https://www.theherald.co.za/arc/outboundfeeds/rss/",
-      "https://www.theherald.co.za/arc/outboundfeeds/rss/category/lifestyle/",
       "https://www.theherald.co.za/arc/outboundfeeds/rss/category/news/",
+      "https://www.theherald.co.za/arc/outboundfeeds/rss/category/lifestyle/",
       "https://www.theherald.co.za/arc/outboundfeeds/rss/category/opinion/",
-      "https://www.theherald.co.za/arc/outboundfeeds/rss/category/sport/",
-      "https://www.theherald.co.za/rss/"
+      "https://www.theherald.co.za/arc/outboundfeeds/rss/category/sport/"
     ],
     "www.thesouthafrican.com": [
       "https://www.thesouthafrican.com/feed/",
-      "https://www.thesouthafrican.com/tag/open-chats-podcast/feed/",
-      "https://www.thesouthafrican.com/tag/the-south-african/feed/"
+      "https://www.thesouthafrican.com/tag/the-south-african/feed/",
+      "https://www.thesouthafrican.com/tag/open-chats-podcast/feed/"
     ],
     "www.timeslive.co.za": [
-      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/",
-      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/books/",
-      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/business/",
-      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/lifestyle/",
-      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/news/",
-      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/opinion-and-analysis/",
-      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/politics/",
-      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/sport/",
+      "https://www.timeslive.co.za/rss/",
       "https://www.timeslive.co.za/arc/outboundfeeds/rss/",
-      "https://www.timeslive.co.za/arc/outboundfeeds/rss/category/ideas/",
-      "https://www.timeslive.co.za/arc/outboundfeeds/rss/category/lifestyle/",
-      "https://www.timeslive.co.za/arc/outboundfeeds/rss/category/motoring/",
+      "https://www.timeslive.co.za/rss/?section=news",
+      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/",
       "https://www.timeslive.co.za/arc/outboundfeeds/rss/category/news/",
       "https://www.timeslive.co.za/arc/outboundfeeds/rss/category/politics/",
-      "https://www.timeslive.co.za/arc/outboundfeeds/rss/category/sport/",
-      "https://www.timeslive.co.za/arc/outboundfeeds/rss/category/tshisa-live/",
-      "https://www.timeslive.co.za/rss/",
-      "https://www.timeslive.co.za/rss/?section=news"
+      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/business/",
+      "https://www.sundaytimes.timeslive.co.za/arc/outboundfeeds/rss/category/news/"
     ],
     "www.travelnews.co.za": [
       "https://www.travelnews.co.za/rss",
-      "https://www.travelnews.co.za/rss.xml?q=/rss.xml"
+      "https://www.travelnews.co.za/rss.xml?q=%2Frss.xml"
     ],
     "www.unpri.org": [
       "https://www.unpri.org/8659.rss",
