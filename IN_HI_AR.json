@@ -1,24 +1,22 @@
 {
   "country_code": "IN",
   "language_code": "HI",
-  "total_domains": 102,
-  "total_feeds": 189,
+  "state_code": "AR",
+  "total_domains": 94,
+  "total_feeds": 138,
   "feeds": {
     "afternoonvoice.com": [
       "https://www.afternoonvoice.com/feed",
       "https://www.afternoonvoice.com/web-stories/feed/"
     ],
     "andamanchronicle.net": [
-      "https://andamanchronicle.net/feed/",
-      "https://andamanchronicle.net/comments/feed/"
+      "https://andamanchronicle.net/feed/"
     ],
     "andamansheekha.com": [
-      "https://andamansheekha.com/feed/",
-      "https://andamansheekha.com/comments/feed/"
+      "https://andamansheekha.com/feed/"
     ],
     "andhrapatrika.in": [
-      "https://andhrapatrika.in/feed",
-      "https://andhrapatrika.in/comments/feed"
+      "https://andhrapatrika.in/feed"
     ],
     "asianage.com": [
       "https://www.asianage.com/google_feeds.xml"
@@ -34,20 +32,14 @@
       "https://avadhnama.com/best-hindi-urdu-e-news-portal/feed/"
     ],
     "b4blaze.com": [
-      "https://ml.b4blaze.com/feed",
-      "https://ml.b4blaze.com/comments/feed",
-      "https://ml.b4blaze.com/home-2/feed"
+      "https://ml.b4blaze.com/home-2/feed",
+      "https://ml.b4blaze.com/feed"
     ],
     "chandrikadaily.com": [
       "https://www.chandrikadaily.com/feed"
     ],
-    "dailydesherkatha.com": [
-      "https://lenstolerford.net/feed/",
-      "https://lenstolerford.net/comments/feed/"
-    ],
     "dailypost.in": [
-      "https://dailypost.in/feed/",
-      "https://dailypost.in/comments/feed/"
+      "https://dailypost.in/feed/"
     ],
     "dailypunjabtimes.com": [
       "https://dailypunjabtimes.com/feed/"
@@ -63,8 +55,7 @@
       "https://www.dharitri.com/feed/"
     ],
     "dhwanipratidhwani.net": [
-      "https://dhwanipratidhwani.net/feed/",
-      "https://dhwanipratidhwani.net/comments/feed/"
+      "https://dhwanipratidhwani.net/feed/"
     ],
     "dinamani.com": [
       "https://www.dinamani.com/stories.rss"
@@ -79,8 +70,7 @@
       "https://epaper.hamaramahanagar.net/rss"
     ],
     "esamaad.com": [
-      "https://esamaad.com/feed/",
-      "https://esamaad.com/comments/feed/"
+      "https://esamaad.com/feed/"
     ],
     "gamingnation.in": [
       "https://gamingnation.in/feed/"
@@ -97,60 +87,34 @@
     ],
     "gujaratmitra.in": [
       "https://gujaratmitra.in/feed/",
-      "https://gujaratmitra.in/feed/atom/",
-      "https://gujaratmitra.in/feed/"
-    ],
-    "hbtimes.in": [
-      "https://ml88.social/feed/",
-      "https://ml88.social/comments/feed/"
-    ],
-    "hindimilap.in": [
-      "https://www.hindimilap.com/feed/",
-      "https://www.hindimilap.com/comments/feed/"
-    ],
-    "hindmatamirror.in": [
-      "https://www.pipefittings-flanges.in/feed/",
-      "https://www.pipefittings-flanges.in/comments/feed/"
-    ],
-    "hosadigantha.in": [
-      "https://hosadigantha.com/feed/",
-      "https://hosadigantha.com/comments/feed/"
+      "https://gujaratmitra.in/feed/atom/"
     ],
     "indoasiadefense.com": [
-      "https://indoasiadefense.com/feed/",
-      "https://indoasiadefense.com/comments/feed/"
+      "https://indoasiadefense.com/feed/"
     ],
     "jaihindnewspaper.com": [
-      "https://jaihindnewspaper.com/feed/",
-      "https://jaihindnewspaper.com/comments/feed/"
+      "https://jaihindnewspaper.com/feed/"
     ],
     "janayugomonline.com": [
       "https://janayugomonline.com/feed/"
     ],
-    "janmabhumidaily.com": [
-      "https://janmabhumi.in/feed/"
-    ],
     "janmorcha.in": [
-      "https://janmorcha.in/feed/",
-      "https://janmorcha.in/comments/feed/"
+      "https://janmorcha.in/feed/"
     ],
     "jansandeshtimes.net": [
       "https://www.jansandeshtimes.net/rss"
     ],
     "jatgazette.in": [
-      "https://jatgazette.in/feed/",
-      "https://jatgazette.in/comments/feed/"
+      "https://jatgazette.in/feed/"
     ],
     "kaakai.in": [
-      "https://kaakai.in/feed/",
-      "https://kaakai.in/comments/feed/"
+      "https://kaakai.in/feed/"
     ],
     "kannadatimes.com": [
       "https://kannadatimes.com/feed/"
     ],
     "karavaliale.net": [
-      "https://karavaliale.net/feed/",
-      "https://karavaliale.net/comments/feed/"
+      "https://karavaliale.net/feed/"
     ],
     "karnatakamalla.com": [
       "https://www.karnatakamalla.com/rss"
@@ -163,7 +127,6 @@
     ],
     "khabarsatta.com": [
       "https://khabarsatta.com/feed/",
-      "https://khabarsatta.com/comments/feed/",
       "https://khabarsatta.com/khabar-satta/feed/",
       "https://khabarsatta.com/web-stories/feed/"
     ],
@@ -186,37 +149,31 @@
     "madhyamam.com": [
       "https://www.madhyamam.com/feeds.xml"
     ],
-    "manatelangana.org": [
-      "https://www.manatelangana.news/google_feeds.xml"
-    ],
     "mathrubhumi.com": [
       "https://www.mathrubhumi.com/sitemaps/mathrubhumi/rss"
     ],
     "munsifdaily.in": [
-      "https://munsifdaily.in/feed/",
-      "https://munsifdaily.in/comments/feed/"
+      "https://munsifdaily.in/feed/"
     ],
     "nagalandpost.com": [
-      "https://nagalandpost.com/feed/",
-      "https://nagalandpost.com/comments/feed/"
+      "https://nagalandpost.com/feed/"
     ],
     "navabharat.com": [
       "https://navabharat.com/?feed=rss2"
     ],
     "navakal.in": [
-      "https://www.navakal.in/feed/",
-      "https://www.navakal.in/comments/feed/"
+      "https://www.navakal.in/feed/"
     ],
     "navatelangana.com": [
-      "https://navatelangana.com/feed/",
-      "https://navatelangana.com/home/feed/"
+      "https://navatelangana.com/home/feed/",
+      "https://navatelangana.com/feed/"
     ],
     "navbharattimes.indiatimes.com": [
+      "https://navbharattimes.indiatimes.com/rssfeedsdefault.cms",
       "https://navbharattimes.indiatimes.com/et-hindi/rssfeedsection/2279786.cms",
       "https://navbharattimes.indiatimes.com/jokes/rssfeedsection/19615041.cms",
-      "https://navbharattimes.indiatimes.com/opinion/editorial/rssfeeds/2007740431.cms",
       "https://navbharattimes.indiatimes.com/rssfeeds/2007740431.cms",
-      "https://navbharattimes.indiatimes.com/rssfeedsdefault.cms"
+      "https://navbharattimes.indiatimes.com/opinion/editorial/rssfeeds/2007740431.cms"
     ],
     "navpradesh.com": [
       "https://navpradesh.com/feed/",
@@ -227,8 +184,7 @@
       "https://news-bangla.com/new/?feed=comments-rss2"
     ],
     "nirvaynews.com": [
-      "https://nirvaynews.com/feed/",
-      "https://nirvaynews.com/comments/feed/"
+      "https://nirvaynews.com/feed/"
     ],
     "odishabytes.com": [
       "https://odishabytes.com/feed/"
@@ -237,20 +193,15 @@
       "https://www.orissapost.com/feed/"
     ],
     "orissasambad.com": [
-      "https://orissasambad.com/feed/",
-      "https://orissasambad.com/comments/feed/"
-    ],
-    "parichaytimes.com": [
-      "https://parichaytimes.info/feed/",
-      "https://parichaytimes.info/comments/feed/"
+      "https://orissasambad.com/feed/"
     ],
     "prabhanews.com": [
-      "https://prabhanews.com/feed/",
-      "https://prabhanews.com/home-three/feed/"
+      "https://prabhanews.com/home-three/feed/",
+      "https://prabhanews.com/feed/"
     ],
     "pragativadi.com": [
-      "https://pragativadi.com/category/blog/feed/",
       "https://pragativadi.com/feed/",
+      "https://pragativadi.com/category/blog/feed/",
       "https://pragativadi.com/web-stories/feed/"
     ],
     "prahaar.in": [
@@ -260,8 +211,8 @@
       "https://prajasakti.com/feeds.news.xml",
       "https://prajasakti.com/feeds.articles.xml",
       "https://prajasakti.com/feeds.interviews.xml",
-      "https://prajasakti.com/feeds.photo.xml",
-      "https://prajasakti.com/feeds.visual.xml"
+      "https://prajasakti.com/feeds.visual.xml",
+      "https://prajasakti.com/feeds.photo.xml"
     ],
     "pratahkal.com": [
       "https://www.pratahkal.com/google_feeds.xml"
@@ -273,12 +224,11 @@
       "https://rakhewaldaily.com/feed.xml"
     ],
     "rashtradeepika.com": [
-      "https://www.rashtradeepika.com/feed/",
-      "https://www.rashtradeepika.com/home/feed/"
+      "https://www.rashtradeepika.com/home/feed/",
+      "https://www.rashtradeepika.com/feed/"
     ],
     "republicpost.in": [
       "https://republicpost.in/feed/",
-      "https://republicpost.in/comments/feed/",
       "https://republicpost.in/web-stories/feed/"
     ],
     "risingkashmir.com": [
@@ -288,8 +238,7 @@
       "https://rozanaspokesman.com/rss_feed/"
     ],
     "saamana.com": [
-      "https://www.saamana.com/feed/",
-      "https://www.saamana.com/comments/feed/"
+      "https://www.saamana.com/feed/"
     ],
     "sakalaepaper.com": [
       "https://www.sakalaepaper.com/rss"
@@ -307,16 +256,14 @@
       "https://feeds.feedburner.com/ScrollinArticles.rss"
     ],
     "starofmysore.com": [
-      "https://starofmysore.com/feed/",
-      "https://starofmysore.com/comments/feed/",
-      "https://starofmysore.com/home/feed/"
+      "https://starofmysore.com/home/feed/",
+      "https://starofmysore.com/feed/"
     ],
     "statetimes.in": [
       "https://statetimes.in/feed/"
     ],
     "storynetwork.in": [
       "https://storynetwork.in/feed/",
-      "https://storynetwork.in/comments/feed/",
       "https://storynetwork.in/web-stories/feed/"
     ],
     "sudharmasanskritdaily.in": [
@@ -324,7 +271,6 @@
     ],
     "sundayguardianlive.com": [
       "https://sundayguardianlive.com/feed",
-      "https://sundayguardianlive.com/feed/",
       "https://sundayguardianlive.com/feed/atom/"
     ],
     "taasir.com": [
@@ -339,60 +285,48 @@
     ],
     "teluguvaaditv.com": [
       "https://www.teluguvaaditv.com/feeds/posts/default",
-      "https://www.teluguvaaditv.com/feeds/posts/default?alt=rss",
-      "https://www.blogger.com/feeds/6334487174333636277/posts/default"
+      "https://www.teluguvaaditv.com/feeds/posts/default?alt=rss"
     ],
     "teznews.com": [
       "https://teznews.com/feed/"
     ],
     "thehindu.com": [
-      "https://www.thehindu.com/?service=rss",
       "https://www.thehindu.com/business/Economy/?service=rss",
-      "https://www.thehindu.com/business/Economy/feeder/default.rss",
       "https://www.thehindu.com/business/feeder/default.rss",
-      "https://www.thehindu.com/feeder/default.rss",
       "https://www.thehindu.com/news/international/?service=rss",
-      "https://www.thehindu.com/news/international/feeder/default.rss",
       "https://www.thehindu.com/news/national/?service=rss",
       "https://www.thehindu.com/news/national/feeder/default.rss",
-      "https://www.thehindu.com/opinion/editorial/?service=rss",
-      "https://www.thehindu.com/opinion/editorial/feeder/default.rss",
-      "https://www.thehindu.com/opinion/feeder/default.rss",
-      "https://www.thehindu.com/sci-tech/energy-and-environment/?service=rss",
-      "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
-      "https://www.thehindu.com/sport/feeder/default.rss"
+      "https://www.thehindu.com/business/Economy/feeder/default.rss",
+      "https://www.thehindu.com/news/international/feeder/default.rss",
+      "https://www.thehindu.com/?service=rss"
     ],
     "thekashmirmonitor.net": [
       "https://www.thekashmirmonitor.net/feed/"
     ],
     "thenewsagenda.com": [
-      "https://thenewsagenda.com/feed/",
-      "https://thenewsagenda.com/comments/feed/"
+      "https://thenewsagenda.com/feed/"
     ],
     "thequint.com": [
       "https://www.thequint.com/stories.rss?section=news",
-      "https://www.thequint.com/stories.rss?section=entertainment",
-      "https://www.thequint.com/stories.rss?section=sports",
       "https://www.thequint.com/stories.rss?section=tech-and-auto",
       "https://www.thequint.com/stories.rss?section=education",
-      "https://www.thequint.com/stories.rss?section=india"
+      "https://www.thequint.com/stories.rss?section=india",
+      "https://www.thequint.com/stories.rss?section=entertainment",
+      "https://www.thequint.com/stories.rss?section=sports"
     ],
     "theweeklynews.in": [
       "https://theweeklynews.in/feed/",
-      "https://theweeklynews.in/comments/feed/",
       "https://theweeklynews.in/web-stories/feed/"
     ],
     "trolleytimes.com": [
-      "https://trolleytimes.com/feed/",
-      "https://trolleytimes.com/comments/feed/"
+      "https://trolleytimes.com/feed/"
     ],
     "vijaykarnataka.com": [
       "https://vijaykarnataka.com/langapi/sitemap/gstandrssfeed.xml"
     ],
     "xperttimes.com": [
-      "https://xperttimes.com/feed/",
-      "https://xperttimes.com/comments/feed/",
-      "https://xperttimes.com/home/feed/"
+      "https://xperttimes.com/home/feed/",
+      "https://xperttimes.com/feed/"
     ],
     "yuvaportal.com": [
       "https://www.yuvaportal.com/rss/news"

@@ -2,25 +2,24 @@
   "country_code": "KG",
   "language_code": "RU",
   "total_domains": 8,
-  "total_feeds": 25,
+  "total_feeds": 23,
   "feeds": {
     "afanasy.biz": [
       "https://www.afanasy.biz/rss/yandex_rss_news.xml"
     ],
     "holod.media": [
-      "https://holod.media/feed/",
-      "https://holod.media/sections/news/feed/"
+      "https://holod.media/sections/news/feed/",
+      "https://holod.media/feed/"
     ],
     "livesport.ru": [
+      "https://www.livesport.ru/in/export/games.rss",
+      "https://www.livesport.ru/in/export/tips.rss",
       "https://www.livesport.ru/in/export/fights.rss",
       "https://www.livesport.ru/in/export/football_full.rss",
-      "https://www.livesport.ru/in/export/games.rss",
       "https://www.livesport.ru/in/export/hockey_full.rss",
       "https://www.livesport.ru/in/export/livesport.rss",
       "https://www.livesport.ru/in/export/others.rss",
-      "https://www.livesport.ru/in/export/tennis_full.rss",
-      "https://www.livesport.ru/in/export/tips.rss",
-      "https://www.livesport.ru/in/export/yanews_up.rss"
+      "https://www.livesport.ru/in/export/tennis_full.rss"
     ],
     "mgorsk.ru": [
       "https://mgorsk.ru/rss-feeds/rss.xml"
@@ -32,15 +31,14 @@
       "https://www.afanasy.biz/rss/yandex_rss_news.xml"
     ],
     "www.livesport.ru": [
+      "https://www.livesport.ru/in/export/games.rss",
+      "https://www.livesport.ru/in/export/tips.rss",
       "https://www.livesport.ru/in/export/fights.rss",
       "https://www.livesport.ru/in/export/football_full.rss",
-      "https://www.livesport.ru/in/export/games.rss",
       "https://www.livesport.ru/in/export/hockey_full.rss",
       "https://www.livesport.ru/in/export/livesport.rss",
       "https://www.livesport.ru/in/export/others.rss",
-      "https://www.livesport.ru/in/export/tennis_full.rss",
-      "https://www.livesport.ru/in/export/tips.rss",
-      "https://www.livesport.ru/in/export/yanews_up.rss"
+      "https://www.livesport.ru/in/export/tennis_full.rss"
     ],
     "www.trend.az": [
       "https://www.trend.az/feeds/index.rss"

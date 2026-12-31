@@ -1,30 +1,29 @@
 {
   "country_code": "IN",
   "language_code": "MR",
-  "total_domains": 63,
-  "total_feeds": 306,
+  "total_domains": 67,
+  "total_feeds": 176,
   "feeds": {
     "adda247.com": [
       "https://www.adda247.com/upsc-exam/feed/",
       "https://www.adda247.com/upsc-exam/web-stories/feed/"
+    ],
+    "agrowon.esakal.com": [
+      "https://news.google.com/rss/search?q=site:agrowon.esakal.com&hl=mr&gl=IN&ceid=IN:mr"
     ],
     "ahmednagarlive24.com": [
       "https://ahmednagarlive24.com/feed/",
       "https://ahmednagarlive24.com/web-stories/feed/"
     ],
     "bbc.com": [
-      "http://www.bbc.com/culture/feed.rss",
-      "http://www.bbc.com/future/feed.rss",
-      "http://www.bbc.com/travel/feed.rss",
       "https://www.bbc.com/culture/feed.rss",
       "https://www.bbc.com/future/feed.rss",
       "https://www.bbc.com/travel/feed.rss",
       "https://www.bbc.com/worklife/feed.rss"
     ],
     "bharatshakti.in": [
-      "http://bharatshakti.in/feed/",
-      "https://bharatshakti.in/feed/",
-      "https://bharatshakti.in/latest/feed/"
+      "https://bharatshakti.in/latest/feed/",
+      "https://bharatshakti.in/feed/"
     ],
     "dainikprabhat.com": [
       "https://www.dainikprabhat.com/feed/",
@@ -42,10 +41,7 @@
       "https://divyamarathi.bhaskar.com/rss-v1--category-5489.xml",
       "https://divyamarathi.bhaskar.com/rss-v1--category-5490.xml",
       "https://divyamarathi.bhaskar.com/rss-v1--category-5491.xml",
-      "https://divyamarathi.bhaskar.com/rss-v1--category-5492.xml",
-      "https://divyamarathi.bhaskar.com/rss-v1--category-5494.xml",
-      "https://divyamarathi.bhaskar.com/rss-v1--category-5495.xml",
-      "https://divyamarathi.bhaskar.com/rss-v1--category-5558.xml"
+      "https://divyamarathi.bhaskar.com/rss-v1--category-5492.xml"
     ],
     "esakal.com": [
       "https://www.esakal.com/stories.rss"
@@ -58,116 +54,64 @@
     ],
     "housing.com": [
       "https://housing.com/news/feed/",
+      "https://housing.com/news/web-stories/feed/",
       "https://housing.com/news/tag/housing-com-podcast/feed/",
-      "https://housing.com/news/tag/housing-podcast-episode-76/feed/",
       "https://housing.com/news/tag/housing-podcast/feed/",
-      "https://housing.com/news/web-stories/feed/"
+      "https://housing.com/news/tag/housing-podcast-episode-76/feed/"
     ],
     "krushimarathi.com": [
       "https://krushimarathi.com/feed/"
+    ],
+    "lokmat.com": [
+      "https://news.google.com/rss/search?q=site:lokmat.com&hl=mr&gl=IN&ceid=IN:mr"
     ],
     "loksatta.com": [
       "https://www.loksatta.com/arthasatta/feed/",
       "https://www.loksatta.com/maharashtra/feed/",
       "https://www.loksatta.com/mumbai/feed/",
-      "https://www.loksatta.com/sampadkiya-category/agralekh/feed/",
       "https://www.loksatta.com/sampadkiya/feed/",
+      "https://www.loksatta.com/sampadkiya-category/agralekh/feed/",
       "https://www.loksatta.com/web-stories/%25ie_webstories_section%25/feed/"
     ],
     "maharashtradesha.com": [
       "https://maharashtradesha.com/feed/"
     ],
+    "maharashtratimes.com": [
+      "https://maharashtratimes.com/langapi/sitemap/gstandrssfeed.xml",
+      "https://maharashtratimes.com/sitemap/rssfeed.xml"
+    ],
     "mahasamvad.in": [
+      "https://mahasamvad.in/feed/",
       "https://mahasamvad.in/?feed=comments-rss2",
-      "https://mahasamvad.in/?feed=rss2",
-      "https://mahasamvad.in/feed/"
+      "https://mahasamvad.in/?feed=rss2"
     ],
     "mahasports.co.in": [
       "https://mahasports.co.in/feed/"
     ],
     "marathi.abplive.com": [
-      "https://marathi.abplive.com/agriculture/feed",
-      "https://marathi.abplive.com/astro/feed",
-      "https://marathi.abplive.com/business/budget/feed",
       "https://marathi.abplive.com/business/feed",
-      "https://marathi.abplive.com/business/ipo/feed",
-      "https://marathi.abplive.com/business/mutual-funds/feed",
-      "https://marathi.abplive.com/business/personal-finance/feed",
-      "https://marathi.abplive.com/crime/feed",
-      "https://marathi.abplive.com/entertainment/bollywood/feed",
-      "https://marathi.abplive.com/entertainment/feed",
-      "https://marathi.abplive.com/entertainment/movie-review/feed",
-      "https://marathi.abplive.com/entertainment/television/feed",
-      "https://marathi.abplive.com/entertainment/theatre/feed",
-      "https://marathi.abplive.com/lifestyle/feed",
-      "https://marathi.abplive.com/news/ahmednagar/feed",
       "https://marathi.abplive.com/news/akola/feed",
-      "https://marathi.abplive.com/news/amravati/feed",
-      "https://marathi.abplive.com/news/aurangabad/feed",
       "https://marathi.abplive.com/news/auto/feed",
       "https://marathi.abplive.com/news/beed/feed",
-      "https://marathi.abplive.com/news/bhandara/feed",
-      "https://marathi.abplive.com/news/buldhana/feed",
-      "https://marathi.abplive.com/news/chandrapur/feed",
       "https://marathi.abplive.com/news/dhule/feed",
-      "https://marathi.abplive.com/news/gadchiroli/feed",
       "https://marathi.abplive.com/news/gondia/feed",
-      "https://marathi.abplive.com/news/hingoli/feed",
-      "https://marathi.abplive.com/news/jalgaon/feed",
       "https://marathi.abplive.com/news/jalna/feed",
-      "https://marathi.abplive.com/news/kolhapur/feed",
-      "https://marathi.abplive.com/news/latur/feed",
-      "https://marathi.abplive.com/news/maharashtra/feed",
-      "https://marathi.abplive.com/news/nagpur/feed",
-      "https://marathi.abplive.com/news/nanded/feed",
-      "https://marathi.abplive.com/news/nandurbar/feed",
-      "https://marathi.abplive.com/news/nashik/feed",
-      "https://marathi.abplive.com/news/nasik/feed",
-      "https://marathi.abplive.com/news/navi-mumbai/feed",
-      "https://marathi.abplive.com/news/osmanabad/feed",
-      "https://marathi.abplive.com/news/palghar/feed",
-      "https://marathi.abplive.com/news/parbhani/feed",
-      "https://marathi.abplive.com/news/politics/feed",
-      "https://marathi.abplive.com/news/pune/feed",
-      "https://marathi.abplive.com/news/raigad/feed",
-      "https://marathi.abplive.com/news/ratnagiri/feed",
-      "https://marathi.abplive.com/news/sangli/feed",
-      "https://marathi.abplive.com/news/satara/feed",
-      "https://marathi.abplive.com/news/sindhudurg/feed",
-      "https://marathi.abplive.com/news/solapur/feed",
-      "https://marathi.abplive.com/news/technology/feed",
-      "https://marathi.abplive.com/news/thane/feed",
-      "https://marathi.abplive.com/news/trending-news/feed",
-      "https://marathi.abplive.com/news/wardha/feed",
-      "https://marathi.abplive.com/news/washim/feed",
-      "https://marathi.abplive.com/news/world/feed",
-      "https://marathi.abplive.com/news/yavatmal/feed",
-      "https://marathi.abplive.com/sports/cricket/feed",
-      "https://marathi.abplive.com/sports/feed"
+      "https://marathi.abplive.com/news/latur/feed"
     ],
     "marathi.asianetnews.com": [
       "https://marathi.asianetnews.com/rss"
     ],
     "marathi.hindustantimes.com": [
-      "https://marathi.hindustantimes.com/rss/astrology",
       "https://marathi.hindustantimes.com/rss/business",
       "https://marathi.hindustantimes.com/rss/cricket",
-      "https://marathi.hindustantimes.com/rss/entertainment",
       "https://marathi.hindustantimes.com/rss/lifestyle",
       "https://marathi.hindustantimes.com/rss/maharashtra",
       "https://marathi.hindustantimes.com/rss/nation-and-world",
-      "https://marathi.hindustantimes.com/rss/photos",
       "https://marathi.hindustantimes.com/rss/religion",
-      "https://marathi.hindustantimes.com/rss/sports",
-      "https://marathi.hindustantimes.com/rss/videos",
-      "https://marathi.hindustantimes.com/rss/web-stories"
+      "https://marathi.hindustantimes.com/rss/web-stories",
+      "https://marathi.hindustantimes.com/rss/astrology"
     ],
     "marathi.indiatimes.com": [
-      "https://maharashtratimes.com/langapi/sitemap/gstandrssfeed/2429064.xml",
-      "https://maharashtratimes.com/langapi/sitemap/gstandrssfeed/2499221.xml",
-      "https://maharashtratimes.com/langapi/sitemap/gstandrssfeed/49799682.xml",
-      "https://maharashtratimes.com/langapi/sitemap/gstandrssfeed/51327950.xml",
-      "https://maharashtratimes.com/langapi/sitemap/gstandrssfeed/80476634.xml",
       "https://marathi.indiatimes.com/langapi/sitemap/gstandrssfeed/2499221.xml",
       "https://marathi.indiatimes.com/langapi/sitemap/gstandrssfeed/49799682.xml",
       "https://marathi.indiatimes.com/langapi/sitemap/gstandrssfeed/51327950.xml",
@@ -179,19 +123,17 @@
     ],
     "marathi.latestly.com": [
       "https://marathi.latestly.com/rss.xml",
-      "https://marathi.latestly.com/rss/auto.xml",
-      "https://marathi.latestly.com/rss/entertainment.xml",
       "https://marathi.latestly.com/rss/india.xml",
-      "https://marathi.latestly.com/rss/lifestyle.xml",
-      "https://marathi.latestly.com/rss/photos.xml",
-      "https://marathi.latestly.com/rss/social-viral.xml",
-      "https://marathi.latestly.com/rss/sports.xml",
+      "https://marathi.latestly.com/rss/world.xml",
       "https://marathi.latestly.com/rss/technology.xml",
-      "https://marathi.latestly.com/rss/world.xml"
+      "https://marathi.latestly.com/rss/auto.xml",
+      "https://marathi.latestly.com/rss/lifestyle.xml",
+      "https://marathi.latestly.com/rss/social-viral.xml",
+      "https://marathi.latestly.com/rss/photos.xml"
     ],
     "marathi.timesnownews.com": [
-      "https://marathi.timesnownews.com/feeds/gns-mr-latest.xml",
-      "https://marathi.timesnownews.com/feeds/newsletter-mr-top-stories.xml"
+      "https://marathi.timesnownews.com/feeds/newsletter-mr-top-stories.xml",
+      "https://marathi.timesnownews.com/feeds/gns-mr-latest.xml"
     ],
     "marathiebatmya.com": [
       "https://www.marathiebatmya.com/feed/"
@@ -210,9 +152,9 @@
       "https://www.mumbaitak.in/web-stories/feed/"
     ],
     "mymahanagar.com": [
-      "https://www.mymahanagar.com/featured/my-mahanagar-blog/feed/",
       "https://www.mymahanagar.com/feed/",
-      "https://www.mymahanagar.com/web-stories/feed/"
+      "https://www.mymahanagar.com/web-stories/feed/",
+      "https://www.mymahanagar.com/featured/my-mahanagar-blog/feed/"
     ],
     "nagpurtoday.in": [
       "https://www.nagpurtoday.in/feed"
@@ -221,41 +163,14 @@
       "https://www.navarashtra.com/feed"
     ],
     "news18marathi.com": [
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/agriculture.xml",
       "https://news18marathi.com/commonfeeds/v1/mar/rss/auto.xml",
       "https://news18marathi.com/commonfeeds/v1/mar/rss/career.xml",
       "https://news18marathi.com/commonfeeds/v1/mar/rss/crime.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/elections.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/entertainment.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/lifestyle/health.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/lifestyle/recipe.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/love-story.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/beed.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/buldhana.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/chandrapur.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/dhule.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/gondia.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/hingoli.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/latur.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/nagpur.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/nanded.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/sangli.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/maharashtra/sindhudurg.xml",
       "https://news18marathi.com/commonfeeds/v1/mar/rss/money.xml",
       "https://news18marathi.com/commonfeeds/v1/mar/rss/mumbai.xml",
       "https://news18marathi.com/commonfeeds/v1/mar/rss/news.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/news/assembly-elections.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/news/state.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/photo-gallery.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/politics.xml",
       "https://news18marathi.com/commonfeeds/v1/mar/rss/pune.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/real-estate.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/sport.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/studio18.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/success-story.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/videsh.xml",
-      "https://news18marathi.com/commonfeeds/v1/mar/rss/viral.xml"
+      "https://news18marathi.com/commonfeeds/v1/mar/rss/videsh.xml"
     ],
     "news24pune.com": [
       "https://news24pune.com/feed/",
@@ -265,40 +180,14 @@
       "https://www.newsdanka.com/feed/"
     ],
     "pudhari.news": [
-      "https://prod-qt-images.s3.amazonaws.com/production/pudharinews/feed.xml",
+      "https://pudhari.news/category/national/feed",
+      "https://pudhari.news/feed",
       "https://pudhari.news/category/blog/feed",
+      "https://pudhari.news/category/soneri/feed",
+      "https://pudhari.news/web-stories/feed",
       "https://pudhari.news/category/features/ankur/feed",
       "https://pudhari.news/category/features/arogya/feed",
-      "https://pudhari.news/category/features/arthabhan/feed",
-      "https://pudhari.news/category/features/bahar/feed",
-      "https://pudhari.news/category/features/bhumiputra/feed",
-      "https://pudhari.news/category/features/crimediary/feed",
-      "https://pudhari.news/category/features/edudisha/feed",
-      "https://pudhari.news/category/features/kasturi/feed",
-      "https://pudhari.news/category/features/myspace/feed",
-      "https://pudhari.news/category/features/youthworld/feed",
-      "https://pudhari.news/category/international/feed",
-      "https://pudhari.news/category/maharashtra/ahmednagar/feed",
-      "https://pudhari.news/category/maharashtra/aurangabad/feed",
-      "https://pudhari.news/category/maharashtra/belgaon/feed",
-      "https://pudhari.news/category/maharashtra/goa/feed",
-      "https://pudhari.news/category/maharashtra/jalna/feed",
-      "https://pudhari.news/category/maharashtra/kokan/feed",
-      "https://pudhari.news/category/maharashtra/kolhapur/feed",
-      "https://pudhari.news/category/maharashtra/marathwada/feed",
-      "https://pudhari.news/category/maharashtra/mumbai/feed",
-      "https://pudhari.news/category/maharashtra/nashik/feed",
-      "https://pudhari.news/category/maharashtra/pune/feed",
-      "https://pudhari.news/category/maharashtra/sangali/feed",
-      "https://pudhari.news/category/maharashtra/satara/feed",
-      "https://pudhari.news/category/maharashtra/solapur/feed",
-      "https://pudhari.news/category/maharashtra/vidarbha/feed",
-      "https://pudhari.news/category/national/feed",
-      "https://pudhari.news/category/soneri/feed",
-      "https://pudhari.news/category/sports/feed",
-      "https://pudhari.news/category/vishwasanchar/feed",
-      "https://pudhari.news/feed",
-      "https://pudhari.news/web-stories/feed"
+      "https://pudhari.news/category/features/arthabhan/feed"
     ],
     "puneprahar.com": [
       "https://puneprahar.com/feed/"
@@ -310,12 +199,10 @@
       "https://www.rangabhoomi.com/tag/natak-podcast/feed/"
     ],
     "ratnagirikhabardar.com": [
-      "https://ratnagirikhabardar.com/feed",
-      "https://ratnagirikhabardar.com/feed/"
+      "https://ratnagirikhabardar.com/feed"
     ],
     "saamana.com": [
-      "https://www.saamana.com/feed/",
-      "https://www.saamana.com/comments/feed/"
+      "https://www.saamana.com/feed/"
     ],
     "shetishivar.com": [
       "https://shetishivar.com/feed/"
@@ -323,6 +210,9 @@
     "tarunbharat.com": [
       "https://www.tarunbharat.com/feed/",
       "https://www.tarunbharat.com/webstories/feed/"
+    ],
+    "tarunbharat.net": [
+      "https://news.google.com/rss/search?q=site:tarunbharat.net&hl=mr&gl=IN&ceid=IN:mr"
     ],
     "thodkyaat.com": [
       "https://www.thodkyaat.com/feed/",
@@ -349,8 +239,8 @@
       "https://www.loksatta.com/arthasatta/feed/",
       "https://www.loksatta.com/maharashtra/feed/",
       "https://www.loksatta.com/mumbai/feed/",
-      "https://www.loksatta.com/sampadkiya-category/agralekh/feed/",
       "https://www.loksatta.com/sampadkiya/feed/",
+      "https://www.loksatta.com/sampadkiya-category/agralekh/feed/",
       "https://www.loksatta.com/web-stories/%25ie_webstories_section%25/feed/"
     ],
     "www.marathiebatmya.com": [
@@ -360,15 +250,14 @@
       "https://www.marathigold.com/feed/"
     ],
     "www.maxmaharashtra.com": [
+      "https://www.maxmaharashtra.com/category/topnews/google_feeds.xml",
+      "https://www.maxmaharashtra.com/category/news-update/google_feeds.xml",
+      "https://www.maxmaharashtra.com/google_feeds.xml",
       "https://www.maxmaharashtra.com/category/bs-business/google_feeds.xml",
       "https://www.maxmaharashtra.com/category/bs-economy/google_feeds.xml",
       "https://www.maxmaharashtra.com/category/max-blog/google_feeds.xml",
       "https://www.maxmaharashtra.com/category/max-education/google_feeds.xml",
-      "https://www.maxmaharashtra.com/category/max-kissan/google_feeds.xml",
-      "https://www.maxmaharashtra.com/category/max-political/google_feeds.xml",
-      "https://www.maxmaharashtra.com/category/news-update/google_feeds.xml",
-      "https://www.maxmaharashtra.com/category/topnews/google_feeds.xml",
-      "https://www.maxmaharashtra.com/google_feeds.xml"
+      "https://www.maxmaharashtra.com/category/max-kissan/google_feeds.xml"
     ],
     "www.mensxp.com": [
       "https://www.mensxp.com/feeds.xml"
@@ -378,9 +267,9 @@
       "https://www.mumbaitak.in/web-stories/feed/"
     ],
     "www.mymahanagar.com": [
-      "https://www.mymahanagar.com/featured/my-mahanagar-blog/feed/",
       "https://www.mymahanagar.com/feed/",
-      "https://www.mymahanagar.com/web-stories/feed/"
+      "https://www.mymahanagar.com/web-stories/feed/",
+      "https://www.mymahanagar.com/featured/my-mahanagar-blog/feed/"
     ],
     "www.nagpurtoday.in": [
       "https://www.nagpurtoday.in/feed"
@@ -398,14 +287,13 @@
       "https://www.rangabhoomi.com/tag/natak-podcast/feed/"
     ],
     "www.saamana.com": [
-      "http://www.saamana.com/feed/",
       "https://www.saamana.com/feed/"
     ],
     "www.tarunbharat.com": [
       "https://tarunbharat.com/feed",
       "https://www.tarunbharat.com/feed/",
-      "https://www.tarunbharat.com/web-stories/feed/",
-      "https://www.tarunbharat.com/webstories/feed/"
+      "https://www.tarunbharat.com/webstories/feed/",
+      "https://www.tarunbharat.com/web-stories/feed/"
     ],
     "www.thodkyaat.com": [
       "https://thodkyaat.com/feed/",
@@ -417,24 +305,14 @@
       "https://www.tv9marathi.com/feed"
     ],
     "zeenews.india.com": [
-      "https://zeenews.india.com/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/hindi/rss.xml",
-      "https://zeenews.india.com/rss/asia-news.xml",
-      "https://zeenews.india.com/rss/blog-news.xml",
+      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/rss/business.xml",
-      "https://zeenews.india.com/rss/entertainment-news.xml",
-      "https://zeenews.india.com/rss/health-news.xml",
-      "https://zeenews.india.com/rss/india-national-news.xml",
       "https://zeenews.india.com/rss/india-news.xml",
-      "https://zeenews.india.com/rss/science-environment-news.xml",
-      "https://zeenews.india.com/rss/sports-news.xml",
-      "https://zeenews.india.com/rss/technology-news.xml",
       "https://zeenews.india.com/rss/world-news.xml",
-      "https://zeenews.india.com:443/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com:443/rss/business.xml",
-      "https://zeenews.india.com:443/rss/science-environment-news.xml",
-      "https://zeenews.india.com:443/rss/world-news.xml"
+      "https://zeenews.india.com/rss/india-national-news.xml",
+      "https://zeenews.india.com/rss/technology-news.xml",
+      "https://zeenews.india.com/rss/asia-news.xml"
     ]
   }
 }

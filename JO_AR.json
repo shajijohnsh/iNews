@@ -1,28 +1,64 @@
 {
   "country_code": "JO",
   "language_code": "AR",
-  "total_domains": 9,
-  "total_feeds": 17,
+  "total_domains": 25,
+  "total_feeds": 32,
   "feeds": {
+    "addustour.com": [
+      "https://news.google.com/rss/search?q=site:addustour.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
     "alanbatnews.net": [
       "https://alanbatnews.net/feed"
     ],
+    "albaladnews.net": [
+      "https://albaladnews.net/feed/"
+    ],
     "alghad.com": [
       "https://alghad.com/feed/"
+    ],
+    "almamlakatv.com": [
+      "https://almamlakatv.com/rss.xml"
+    ],
+    "alrai.com": [
+      "https://news.google.com/rss/search?q=site:alrai.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
+    "alwakeelnews.com": [
+      "https://alwakeelnews.com/rss"
     ],
     "ammonnews.net": [
       "https://www.ammonnews.net/rss.php?type=news&id=50",
       "https://www.ammonnews.net/rss.php?type=news&id=73"
     ],
     "arabi21.com": [
-      "https://arabi21.com/Rss/SectionNewsRSS?id=293",
-      "https://arabi21.com/Rss/SectionNewsRSS?id=299",
-      "https://arabi21.com/Rss/SectionNewsRss",
       "https://arabi21.com/feed",
-      "https://www.arabi21.com/feed"
+      "https://www.arabi21.com/feed",
+      "https://arabi21.com/Rss/SectionNewsRss",
+      "https://arabi21.com/Rss/SectionNewsRSS?id=293",
+      "https://arabi21.com/Rss/SectionNewsRSS?id=299"
+    ],
+    "assabeel.net": [
+      "https://news.google.com/rss/search?q=site:assabeel.net&hl=ar&gl=JO&ceid=JO:ar"
+    ],
+    "factjo.com": [
+      "https://factjo.com/rss.xml"
+    ],
+    "garaanews.com": [
+      "https://news.google.com/rss/search?q=site:garaanews.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
+    "gerasanews.com": [
+      "https://news.google.com/rss/search?q=site:gerasanews.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
+    "jfranews.com.jo": [
+      "https://news.google.com/rss/search?q=site:jfranews.com.jo&hl=ar&gl=JO&ceid=JO:ar"
     ],
     "jo24.net": [
       "https://jo24.net/feed/rss.php"
+    ],
+    "jordanzad.com": [
+      "https://news.google.com/rss/search?q=site:jordanzad.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
+    "khaberni.com": [
+      "https://news.google.com/rss/search?q=site:khaberni.com&hl=ar&gl=JO&ceid=JO:ar"
     ],
     "maqar.com": [
       "https://maqar.com/feed"
@@ -31,9 +67,20 @@
       "https://petra.gov.jo/library/RSS/RSS_Local.xml",
       "https://www.petra.gov.jo/library/RSS/RSS_General_En.xml?ID=634707158347335432"
     ],
+    "royanews.tv": [
+      "https://royanews.tv/rss"
+    ],
+    "rumonline.net": [
+      "https://news.google.com/rss/search?q=site:rumonline.net&hl=ar&gl=JO&ceid=JO:ar"
+    ],
     "sarahanews.net": [
-      "http://www.sarahanews.net/feed",
       "https://www.sarahanews.net/feed/"
+    ],
+    "sarayanews.com": [
+      "https://news.google.com/rss/search?q=site:sarayanews.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
+    "sawaleif.com": [
+      "https://sawaleif.com/feed/"
     ],
     "www.petra.gov.jo": [
       "https://petra.gov.jo/library/RSS/RSS_Local.xml",

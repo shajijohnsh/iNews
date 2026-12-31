@@ -1,8 +1,8 @@
 {
   "country_code": "IN",
   "language_code": "TE",
-  "total_domains": 56,
-  "total_feeds": 255,
+  "total_domains": 60,
+  "total_feeds": 126,
   "feeds": {
     "10tv.in": [
       "https://10tv.in/feed"
@@ -10,17 +10,11 @@
     "123telugu.com": [
       "https://www.123telugu.com/feed"
     ],
-    "123telugu.com:443": [
-      "https://www.123telugu.com:443/feed"
-    ],
     "andhrajyothy.com": [
       "https://www.andhrajyothy.com/rss/feed.xml",
       "https://www.andhrajyothy.com/rss/gn/feed.xml"
     ],
     "bbc.com": [
-      "http://www.bbc.com/culture/feed.rss",
-      "http://www.bbc.com/future/feed.rss",
-      "http://www.bbc.com/travel/feed.rss",
       "https://www.bbc.com/culture/feed.rss",
       "https://www.bbc.com/future/feed.rss",
       "https://www.bbc.com/travel/feed.rss",
@@ -36,13 +30,15 @@
     "education.sakshi.com": [
       "https://education.sakshi.com/rss/edunews.rss"
     ],
+    "eenadu.net": [
+      "https://news.google.com/rss/search?q=site:eenadu.net&hl=te&gl=IN&ceid=IN:te"
+    ],
     "factly.in": [
-      "https://factly.in/feed/",
-      "https://factly.in/home-blog-style/feed/"
+      "https://factly.in/home-blog-style/feed/",
+      "https://factly.in/feed/"
     ],
     "idreampost.com": [
-      "https://idreampost.com/feed",
-      "https://idreampost.com/feed/"
+      "https://idreampost.com/feed"
     ],
     "journalismpower.com": [
       "https://www.journalismpower.com/feed/"
@@ -58,8 +54,7 @@
       "https://www.manatelangana.news/google_feeds.xml"
     ],
     "news.tirumala.org": [
-      "https://news.tirumala.org/feed",
-      "https://news.tirumala.org/feed/"
+      "https://news.tirumala.org/feed"
     ],
     "newslinetelugu.com": [
       "https://newslinetelugu.com/feed/"
@@ -77,22 +72,28 @@
     ],
     "organiser.org": [
       "https://organiser.org/feed/",
-      "https://organiser.org/international/intl-rss-news/feed/",
-      "https://organiser.org/rss-news/feed/"
+      "https://organiser.org/rss-news/feed/",
+      "https://organiser.org/international/intl-rss-news/feed/"
     ],
     "prabhanews.com": [
-      "https://prabhanews.com/feed/",
-      "https://prabhanews.com/home-three/feed/"
+      "https://prabhanews.com/home-three/feed/",
+      "https://prabhanews.com/feed/"
     ],
     "prajasakti.com": [
       "https://prajasakti.com/feeds.news.xml",
       "https://prajasakti.com/feeds.articles.xml",
       "https://prajasakti.com/feeds.interviews.xml",
-      "https://prajasakti.com/feeds.photo.xml",
-      "https://prajasakti.com/feeds.visual.xml"
+      "https://prajasakti.com/feeds.visual.xml",
+      "https://prajasakti.com/feeds.photo.xml"
     ],
     "rtvlive.com": [
       "https://rtvlive.com/rss"
+    ],
+    "sakshi.com": [
+      "https://www.sakshi.com/rss.xml"
+    ],
+    "telugu.abplive.com": [
+      "https://news.google.com/rss/search?q=site:telugu.abplive.com&hl=te&gl=IN&ceid=IN:te"
     ],
     "telugu.asianetnews.com": [
       "https://telugu.asianetnews.com/rss"
@@ -104,92 +105,14 @@
       "https://telugu.gulte.com/feed"
     ],
     "telugu.hindustantimes.com": [
-      "https://www.hindustantimes.com/feeds/rss/astrology/horoscope/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/astrology/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/books/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/brand-stories/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/car-bike/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/bengaluru-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/bhopal-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/chandigarh-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/gurugram-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/jaipur-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/kolkata-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/lucknow-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/mumbai-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/noida-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/pune-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/ranchi-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cities/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/editors-pick/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/education/competitive-exams/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/education/employment-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/education/exam-results/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/education/features/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/education/news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/education/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/bollywood/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/hollywood/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/music/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/others/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/tamil-cinema/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/telugu-cinema/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/tv/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/entertainment/web-series/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/genesis/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/ht-insight/economy/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/ht-insight/future-tech/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/ht-insight/governance/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/ht-insight/international-affairs/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/ht-insight/public-health/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/ht-insight/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/htcity/cinema/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/htcity/decor/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/htcity/htcity-delhi-junction/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/htcity/htcity-foodies/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/htcity/htcity-showstoppers/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/htcity/leisure/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/htcity/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/htcity/wellness/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/infographic/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/infotainment/rssfeed.xml",
       "https://www.hindustantimes.com/feeds/rss/latest/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/art-culture/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/brunch/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/fashion/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/festivals/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/health/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/pet/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/recipe/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/relationships/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/lifestyle/travel/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/opinion/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/photos/cricket/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/photos/entertainment/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/photos/lifestyle/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/photos/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/real-estate/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/sports/football/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/sports/hockey/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/sports/others/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/sports/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/sports/us-sports/rssfeed.xml",
+      "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml",
+      "https://www.hindustantimes.com/feeds/rss/education/news/rssfeed.xml",
+      "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
       "https://www.hindustantimes.com/feeds/rss/technology/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/trending/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/trending/us/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/videos/htls/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/videos/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/videos/world-news/rssfeed.xml",
       "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
-      "https://www.hindustantimes.com/feeds/rss/world-news/us-news/rssfeed.xml"
+      "https://www.hindustantimes.com/feeds/rss/world-news/us-news/rssfeed.xml",
+      "https://www.hindustantimes.com/feeds/rss/videos/world-news/rssfeed.xml"
     ],
     "telugu.news18.com": [
       "https://telugu.news18.com/commonfeeds/v1/tel/rss/latest.xml"
@@ -198,11 +121,6 @@
       "https://telugu.newsmeter.in/google_feeds.xml"
     ],
     "telugu.oneindia.com": [
-      "https://telugu.oneindia.com/rss/tag-assam-assembly-elections-2021.xml",
-      "https://telugu.oneindia.com/rss/tag-kerala-assembly-elections-2021.xml",
-      "https://telugu.oneindia.com/rss/tag-puducherry-assembly-elections-2021.xml",
-      "https://telugu.oneindia.com/rss/tag-tamil-nadu-assembly-elections-2021.xml",
-      "https://telugu.oneindia.com/rss/tag-west-bengal-assembly-elections-2021.xml",
       "https://telugu.oneindia.com/rss/telugu-debates-fb.xml",
       "https://telugu.oneindia.com/rss/telugu-fb.xml",
       "https://telugu.oneindia.com/rss/telugu-feature-fb.xml",
@@ -210,11 +128,15 @@
       "https://telugu.oneindia.com/rss/telugu-jyotishyam-fb.xml",
       "https://telugu.oneindia.com/rss/telugu-news-fb.xml",
       "https://telugu.oneindia.com/rss/telugu-nri-fb.xml",
-      "https://telugu.oneindia.com/rss/telugu-talk-of-the-day-fb.xml"
+      "https://telugu.oneindia.com/rss/tag-assam-assembly-elections-2021.xml"
+    ],
+    "telugu.samayam.com": [
+      "https://telugu.samayam.com/langapi/sitemap/gstandrssfeed.xml",
+      "https://telugu.samayam.com/sitemap/rssfeed.xml"
     ],
     "telugu.timesnownews.com": [
-      "https://telugu.timesnownews.com/feeds/gns-te-latest.xml",
-      "https://telugu.timesnownews.com/feeds/newsletter-te-top-stories.xml"
+      "https://telugu.timesnownews.com/feeds/newsletter-te-top-stories.xml",
+      "https://telugu.timesnownews.com/feeds/gns-te-latest.xml"
     ],
     "telugu360.com": [
       "https://www.telugu360.com/feed/"
@@ -224,30 +146,13 @@
     ],
     "teluguone.com": [
       "https://www.teluguone.com/news/rss/politics/politics-39.rss",
-      "https://www.teluguone.com/news/rss/lifestyle/lifestyle-35.rss",
       "https://www.teluguone.com/news/rss/health/health-34.rss",
+      "https://www.teluguone.com/news/rss/lifestyle/lifestyle-35.rss",
       "https://www.teluguone.com/tmdb/rss_reviews.xml",
       "https://www.teluguone.com/tmdb/rss_tlnews.xml",
       "https://www.teluguone.com/tmdb/rss_tlgossip.xml",
       "https://www.teluguone.com/sahityam/rss.php?id=9",
-      "https://www.teluguone.com/sahityam/rss.php?id=5",
-      "https://www.teluguone.com/sahityam/rss.php?id=11",
-      "https://www.teluguone.com/sahityam/rss.php?id=13",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/non-vegetarian-6.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/sweetsndeserts-8.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/rice-4.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/millet-food-13.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/beverages-2.rss",
-      "https://www.teluguone.com/vanitha/rss/healthscience/healthscience-75.rss",
-      "https://www.teluguone.com/vanitha/rss/beautycare/beautycare-70.rss",
-      "https://www.teluguone.com/vanitha/rss/fashion/fashion-71.rss",
-      "https://www.teluguone.com/vanitha/rss/ladiesspecial/ladiesspecial-944.rss",
-      "https://www.teluguone.com/vanitha/rss/babycare/babycare-76.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/endukuemiti-107.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/aacharaalu-59.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/puranapatralumythologicalstories-278.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/punyakshetralutemples-65.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/kalagnanam-55.rss"
+      "https://www.teluguone.com/sahityam/rss.php?id=5"
     ],
     "telugupost.com": [
       "https://www.telugupost.com/google_feeds.xml"
@@ -272,6 +177,10 @@
     "tv9telugu.com": [
       "https://tv9telugu.com/feed"
     ],
+    "v6velugu.com": [
+      "http://www.v6velugu.com/feed/",
+      "https://www.v6velugu.com/feed/"
+    ],
     "vaartha.com": [
       "https://vaartha.com/feed/",
       "https://vaartha.com/web-stories/feed/"
@@ -284,8 +193,7 @@
     ],
     "www.123telugu.com": [
       "https://www.123telugu.com/feed",
-      "https://www.123telugu.com/feed/atom",
-      "https://www.123telugu.com:443/feed"
+      "https://www.123telugu.com/feed/atom"
     ],
     "www.andhrajyothy.com": [
       "https://www.andhrajyothy.com/rss/feed.xml",
@@ -303,7 +211,6 @@
     ],
     "www.manatelangana.news": [
       "https://www.manatelangana.news/feed",
-      "https://www.manatelangana.news/feed/",
       "https://www.manatelangana.news/google_feeds.xml"
     ],
     "www.ntnews.com": [
@@ -318,31 +225,13 @@
     ],
     "www.teluguone.com": [
       "https://teluguone.com/news/rss/news/news-1.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/aacharaalu-59.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/endukuemiti-107.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/kalagnanam-55.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/punyakshetralutemples-65.rss",
-      "https://www.teluguone.com/devotional/devotionalrss/puranapatralumythologicalstories-278.rss",
       "https://www.teluguone.com/news/rss/health/health-34.rss",
-      "https://www.teluguone.com/news/rss/lifestyle/lifestyle-35.rss",
       "https://www.teluguone.com/news/rss/politics/politics-39.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/beverages-2.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/millet-food-13.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/non-vegetarian-6.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/rice-4.rss",
-      "https://www.teluguone.com/recipes/feeds/recipefeeds/sweetsndeserts-8.rss",
+      "https://www.teluguone.com/news/rss/lifestyle/lifestyle-35.rss",
+      "https://www.teluguone.com/tmdb/rss_news.xml",
       "https://www.teluguone.com/sahityam/rss.php?id=5",
       "https://www.teluguone.com/sahityam/rss.php?id=9",
-      "https://www.teluguone.com/tmdb/rss_movies.xml",
-      "https://www.teluguone.com/tmdb/rss_news.xml",
-      "https://www.teluguone.com/tmdb/rss_reviews.xml",
-      "https://www.teluguone.com/tmdb/rss_tlgossip.xml",
-      "https://www.teluguone.com/tmdb/rss_tlnews.xml",
-      "https://www.teluguone.com/vanitha/rss/babycare/babycare-76.rss",
-      "https://www.teluguone.com/vanitha/rss/beautycare/beautycare-70.rss",
-      "https://www.teluguone.com/vanitha/rss/fashion/fashion-71.rss",
-      "https://www.teluguone.com/vanitha/rss/healthscience/healthscience-75.rss",
-      "https://www.teluguone.com/vanitha/rss/ladiesspecial/ladiesspecial-944.rss"
+      "https://www.teluguone.com/tmdb/rss_movies.xml"
     ],
     "www.telugupost.com": [
       "https://www.telugupost.com/feed",
@@ -352,24 +241,14 @@
       "https://www.tv5news.in/google_feeds.xml"
     ],
     "zeenews.india.com": [
-      "https://zeenews.india.com/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/hindi/rss.xml",
-      "https://zeenews.india.com/rss/asia-news.xml",
-      "https://zeenews.india.com/rss/blog-news.xml",
+      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/rss/business.xml",
-      "https://zeenews.india.com/rss/entertainment-news.xml",
-      "https://zeenews.india.com/rss/health-news.xml",
-      "https://zeenews.india.com/rss/india-national-news.xml",
       "https://zeenews.india.com/rss/india-news.xml",
-      "https://zeenews.india.com/rss/science-environment-news.xml",
-      "https://zeenews.india.com/rss/sports-news.xml",
-      "https://zeenews.india.com/rss/technology-news.xml",
       "https://zeenews.india.com/rss/world-news.xml",
-      "https://zeenews.india.com:443/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com:443/rss/business.xml",
-      "https://zeenews.india.com:443/rss/science-environment-news.xml",
-      "https://zeenews.india.com:443/rss/world-news.xml"
+      "https://zeenews.india.com/rss/india-national-news.xml",
+      "https://zeenews.india.com/rss/technology-news.xml",
+      "https://zeenews.india.com/rss/asia-news.xml"
     ]
   }
 }

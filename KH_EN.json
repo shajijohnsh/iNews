@@ -1,11 +1,29 @@
 {
   "country_code": "KH",
   "language_code": "EN",
-  "total_domains": 1,
-  "total_feeds": 1,
+  "total_domains": 7,
+  "total_feeds": 7,
   "feeds": {
+    "akp.gov.kh": [
+      "https://akp.gov.kh/rss.xml"
+    ],
+    "cambodianess.com": [
+      "https://news.google.com/rss/search?q=site:cambodianess.com&hl=en&gl=KH&ceid=KH:en"
+    ],
+    "freshnewsasia.com": [
+      "https://news.google.com/rss/search?q=site:freshnewsasia.com&hl=en&gl=KH&ceid=KH:en"
+    ],
+    "khmertimeskh.com": [
+      "https://news.google.com/rss/search?q=site:khmertimeskh.com&hl=en&gl=KH&ceid=KH:en"
+    ],
+    "kiripost.com": [
+      "https://news.google.com/rss/search?q=site:kiripost.com&hl=en&gl=KH&ceid=KH:en"
+    ],
     "ladies.com.kh": [
       "https://ladies.com.kh/feed/"
+    ],
+    "phnompenhpost.com": [
+      "https://phnompenhpost.com/feed/"
     ]
   }
 }

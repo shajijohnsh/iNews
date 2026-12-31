@@ -1,13 +1,16 @@
 {
   "country_code": "IN",
   "language_code": "PA",
-  "total_domains": 35,
-  "total_feeds": 104,
+  "total_domains": 41,
+  "total_feeds": 78,
   "feeds": {
+    "ajitjalandhar.com": [
+      "https://news.google.com/rss/search?q=site:ajitjalandhar.com&hl=pa&gl=IN&ceid=IN:pa"
+    ],
+    "babushahi.com": [
+      "https://news.google.com/rss/search?q=site:babushahi.com&hl=pa&gl=IN&ceid=IN:pa"
+    ],
     "bbc.com": [
-      "http://www.bbc.com/culture/feed.rss",
-      "http://www.bbc.com/future/feed.rss",
-      "http://www.bbc.com/travel/feed.rss",
       "https://www.bbc.com/culture/feed.rss",
       "https://www.bbc.com/future/feed.rss",
       "https://www.bbc.com/travel/feed.rss",
@@ -17,8 +20,7 @@
       "https://blog.ruralindiaonline.org/feed/"
     ],
     "dailypost.in": [
-      "https://dailypost.in/feed/",
-      "https://dailypost.in/comments/feed/"
+      "https://dailypost.in/feed/"
     ],
     "deshclick.com": [
       "https://www.deshclick.com/feed/"
@@ -27,6 +29,9 @@
       "https://indianews.in/feed/",
       "https://indianews.in/web-stories/feed/",
       "https://indianews.in/webstories/feed/"
+    ],
+    "jagbani.punjabkesari.in": [
+      "https://news.google.com/rss/search?q=site:jagbani.punjabkesari.in&hl=pa&gl=IN&ceid=IN:pa"
     ],
     "jagratilahar.com": [
       "https://jagratilahar.com/rss.php"
@@ -53,29 +58,27 @@
       "https://www.ptcnews.tv/rssfeed/blogs"
     ],
     "punjabi.abplive.com": [
-      "https://punjabi.abplive.com/ajab-gajab/feed",
-      "https://punjabi.abplive.com/astro/feed",
-      "https://punjabi.abplive.com/budget/feed",
-      "https://punjabi.abplive.com/business/feed",
-      "https://punjabi.abplive.com/crime/feed",
-      "https://punjabi.abplive.com/district/feed",
-      "https://punjabi.abplive.com/education/feed",
-      "https://punjabi.abplive.com/entertainment/feed",
       "https://punjabi.abplive.com/home/feed",
-      "https://punjabi.abplive.com/lifestyle/feed",
-      "https://punjabi.abplive.com/lifestyle/health/feed",
-      "https://punjabi.abplive.com/news/elections/feed",
+      "https://punjabi.abplive.com/business/feed",
       "https://punjabi.abplive.com/news/india/feed",
       "https://punjabi.abplive.com/news/punjab/feed",
       "https://punjabi.abplive.com/news/world/feed",
-      "https://punjabi.abplive.com/religion/feed",
-      "https://punjabi.abplive.com/sports/feed",
       "https://punjabi.abplive.com/technology/feed",
-      "https://punjabi.abplive.com/trending/feed"
+      "https://punjabi.abplive.com/news/elections/feed",
+      "https://punjabi.abplive.com/ajab-gajab/feed"
+    ],
+    "punjabi.oneindia.com": [
+      "https://news.google.com/rss/search?q=site:punjabi.oneindia.com&hl=pa&gl=IN&ceid=IN:pa"
+    ],
+    "punjabijagran.com": [
+      "https://news.google.com/rss/search?q=site:punjabijagran.com&hl=pa&gl=IN&ceid=IN:pa"
     ],
     "punjabitribuneonline.com": [
       "https://www.punjabitribuneonline.com/feed/",
       "https://www.punjabitribuneonline.com/web-stories/feed/"
+    ],
+    "rozanaspokesman.com": [
+      "https://rozanaspokesman.com/rss_feed/"
     ],
     "rozanaspokesman.in": [
       "https://www.rozanaspokesman.in/rss_feed/"
@@ -132,21 +135,14 @@
       "https://www.rozanaspokesman.in/rss_feed/"
     ],
     "www.shiprocket.in": [
+      "https://www.shiprocket.in/blog/category/business/feed/",
+      "https://www.shiprocket.in/feed/",
+      "https://www.shiprocket.in/web-stories/feed/",
       "https://www.shiprocket.in/blog/author/ruchika-gupta/feed/",
       "https://www.shiprocket.in/blog/author/sahil-bajaj/feed/",
       "https://www.shiprocket.in/blog/author/sanjay-negi/feed/",
       "https://www.shiprocket.in/blog/author/sanjay/feed/",
-      "https://www.shiprocket.in/blog/boost-ecommerce-sales/feed/",
-      "https://www.shiprocket.in/blog/category/amazon/feed/",
-      "https://www.shiprocket.in/blog/category/business/feed/",
-      "https://www.shiprocket.in/blog/category/courier-partners/feed/",
-      "https://www.shiprocket.in/blog/category/ecommerce/feed/",
-      "https://www.shiprocket.in/blog/category/sell-online/feed/",
-      "https://www.shiprocket.in/blog/category/shiprocket-quick/feed/",
-      "https://www.shiprocket.in/blog/category/shiprocket-x/feed/",
-      "https://www.shiprocket.in/blog/category/shopify/feed/",
-      "https://www.shiprocket.in/feed/",
-      "https://www.shiprocket.in/web-stories/feed/"
+      "https://www.shiprocket.in/blog/boost-ecommerce-sales/feed/"
     ],
     "www.thestellarnews.com": [
       "https://www.thestellarnews.com/feed"
@@ -159,24 +155,14 @@
       "https://yespunjab.com/feed/"
     ],
     "zeenews.india.com": [
-      "https://zeenews.india.com/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/hindi/rss.xml",
-      "https://zeenews.india.com/rss/asia-news.xml",
-      "https://zeenews.india.com/rss/blog-news.xml",
+      "https://zeenews.india.com/hindi/india.xml",
       "https://zeenews.india.com/rss/business.xml",
-      "https://zeenews.india.com/rss/entertainment-news.xml",
-      "https://zeenews.india.com/rss/health-news.xml",
-      "https://zeenews.india.com/rss/india-national-news.xml",
       "https://zeenews.india.com/rss/india-news.xml",
-      "https://zeenews.india.com/rss/science-environment-news.xml",
-      "https://zeenews.india.com/rss/sports-news.xml",
-      "https://zeenews.india.com/rss/technology-news.xml",
       "https://zeenews.india.com/rss/world-news.xml",
-      "https://zeenews.india.com:443/bengali/rssfeed/kolkata.xml",
-      "https://zeenews.india.com:443/rss/business.xml",
-      "https://zeenews.india.com:443/rss/science-environment-news.xml",
-      "https://zeenews.india.com:443/rss/world-news.xml"
+      "https://zeenews.india.com/rss/india-national-news.xml",
+      "https://zeenews.india.com/rss/technology-news.xml",
+      "https://zeenews.india.com/rss/asia-news.xml"
     ]
   }
 }

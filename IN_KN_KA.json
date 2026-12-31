@@ -1,12 +1,13 @@
 {
   "country_code": "IN",
   "language_code": "KN",
+  "state_code": "KA",
   "total_domains": 15,
   "total_feeds": 19,
   "feeds": {
     "eesanje.com": [
-      "https://eesanje.com/feed/",
-      "https://eesanje.com/home/feed/"
+      "https://eesanje.com/home/feed/",
+      "https://eesanje.com/feed/"
     ],
     "epaper.dakshinbharat.com": [
       "https://epaper.dakshinbharat.com/rss"
@@ -15,8 +16,8 @@
       "https://kannada.asianetnews.com/rss"
     ],
     "kannadadunia.com": [
-      "https://kannadadunia.com/feed/",
-      "https://kannadadunia.com/home-2/feed/"
+      "https://kannadadunia.com/home-2/feed/",
+      "https://kannadadunia.com/feed/"
     ],
     "karnatakamalla.com": [
       "https://www.karnatakamalla.com/rss"
@@ -50,8 +51,8 @@
       "https://vishwavani.news/feed/"
     ],
     "yakshagana.com": [
-      "https://yakshagana.com/feed/",
-      "https://yakshagana.com/home/feed/"
+      "https://yakshagana.com/home/feed/",
+      "https://yakshagana.com/feed/"
     ]
   }
 }
