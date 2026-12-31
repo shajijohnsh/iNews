@@ -1,12 +1,35 @@
 {
   "country_code": "AZ",
   "language_code": "EN",
-  "total_domains": 1,
-  "total_feeds": 2,
+  "total_domains": 9,
+  "total_feeds": 9,
   "feeds": {
+    "apa.az": [
+      "https://apa.az/rss"
+    ],
     "azerbaijantoday.az": [
-      "https://azerbaijantoday.az/feed/",
       "https://azerbaijantoday.az/feed/"
+    ],
+    "azernews.az": [
+      "https://news.google.com/rss/search?q=site:azernews.az&hl=en&gl=AZ&ceid=AZ:en"
+    ],
+    "azertag.az": [
+      "https://news.google.com/rss/search?q=site:azertag.az&hl=en&gl=AZ&ceid=AZ:en"
+    ],
+    "caliber.az": [
+      "https://caliber.az/rss.xml"
+    ],
+    "oc-media.org": [
+      "https://oc-media.org/feed/"
+    ],
+    "report.az": [
+      "https://news.google.com/rss/search?q=site:report.az&hl=en&gl=AZ&ceid=AZ:en"
+    ],
+    "trend.az": [
+      "https://www.trend.az/rss/"
+    ],
+    "turan.az": [
+      "https://news.google.com/rss/search?q=site:turan.az&hl=en&gl=AZ&ceid=AZ:en"
     ]
   }
 }

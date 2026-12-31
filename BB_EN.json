@@ -1,7 +1,7 @@
 {
   "country_code": "BB",
   "language_code": "EN",
-  "total_domains": 9,
+  "total_domains": 10,
   "total_feeds": 17,
   "feeds": {
     "bajanreporter.com": [
@@ -12,10 +12,9 @@
       "http://www.barbadosgazette.com/feed/"
     ],
     "barbadostoday.bb": [
-      "http://barbadostoday.bb/category/regional/feed/",
-      "http://barbadostoday.bb/feed/",
       "https://barbadostoday.bb/feed/",
-      "https://barbadostoday.bb/feed/atom/"
+      "https://barbadostoday.bb/feed/atom/",
+      "http://barbadostoday.bb/category/regional/feed/"
     ],
     "barbadosunderground.net": [
       "https://barbadosunderground.net/feed/"
@@ -29,15 +28,18 @@
     "cbc.bb": [
       "https://www.cbc.bb/feed/"
     ],
+    "gisbarbados.gov.bb": [
+      "https://news.google.com/rss/search?q=site:gisbarbados.gov.bb&hl=en&gl=BB&ceid=BB:en"
+    ],
     "nationnews.com": [
       "https://nationnews.com/feed/"
     ],
     "starcomnetwork.net": [
       "https://starcomnetwork.net/feed/",
-      "https://starcomnetwork.net/feed/podcast/starcom-network/",
       "https://starcomnetwork.net/radio-station-hosted-podcast/hott-fm/feed/",
       "https://starcomnetwork.net/radio-station-hosted-podcast/life-fm/feed/",
-      "https://starcomnetwork.net/radio-station-hosted-podcast/the-beat-fm/feed/"
+      "https://starcomnetwork.net/radio-station-hosted-podcast/the-beat-fm/feed/",
+      "https://starcomnetwork.net/feed/podcast/starcom-network/"
     ]
   }
 }

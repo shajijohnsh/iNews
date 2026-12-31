@@ -1,11 +1,11 @@
 {
   "country_code": "CA",
   "language_code": "EN",
-  "total_domains": 15,
-  "total_feeds": 34,
+  "state_code": "BC",
+  "total_domains": 13,
+  "total_feeds": 21,
   "feeds": {
     "castanetkamloops.net": [
-      "https://www.castanetkamloops.net/rss/kamloops-top-headlines.xml",
       "https://www.castanetkamloops.net/rss/mostrecent.xml",
       "https://www.castanetkamloops.net/rss/page-1.xml",
       "https://www.castanetkamloops.net/rss/page-10.xml",
@@ -13,36 +13,20 @@
       "https://www.castanetkamloops.net/rss/page-11.xml",
       "https://www.castanetkamloops.net/rss/page-2.xml",
       "https://www.castanetkamloops.net/rss/page-21.xml",
-      "https://www.castanetkamloops.net/rss/page-3.xml",
-      "https://www.castanetkamloops.net/rss/page-4.xml",
-      "https://www.castanetkamloops.net/rss/page-48.xml",
-      "https://www.castanetkamloops.net/rss/page-5.xml",
-      "https://www.castanetkamloops.net/rss/page-6.xml",
-      "https://www.castanetkamloops.net/rss/page-61.xml",
-      "https://www.castanetkamloops.net/rss/page-7.xml",
-      "https://www.castanetkamloops.net/rss/page-8.xml",
-      "https://www.castanetkamloops.net/rss/page-86.xml",
-      "https://www.castanetkamloops.net/rss/page-87.xml",
-      "https://www.castanetkamloops.net/rss/page-91.xml"
-    ],
-    "kamloopsthisweek.com": [
-      "https://www.castanet.net/rss/mostrecent.xml"
+      "https://www.castanetkamloops.net/rss/page-3.xml"
     ],
     "kelownadailycourier.ca": [
       "http://www.kelownadailycourier.ca/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "lookoutnewspaper.com": [
-      "https://lookoutnewspaper.com/feed/",
-      "https://lookoutnewspaper.com/home/feed/"
+      "https://lookoutnewspaper.com/home/feed/",
+      "https://lookoutnewspaper.com/feed/"
     ],
     "merrittherald.com": [
       "https://www.merrittherald.com/feed/"
     ],
     "patrika.ca": [
       "https://patrika.ca/feed/"
-    ],
-    "peachlandview.com": [
-      "https://www.castanet.net/rss/mostrecent.xml"
     ],
     "pentictonherald.ca": [
       "http://www.pentictonherald.ca/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

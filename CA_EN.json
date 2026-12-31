@@ -1,15 +1,14 @@
 {
   "country_code": "CA",
   "language_code": "EN",
-  "total_domains": 370,
-  "total_feeds": 2678,
+  "total_domains": 362,
+  "total_feeds": 951,
   "feeds": {
     "604now.com": [
       "http://604now.com/feed/"
     ],
     "african.business": [
       "https://african.business/feed",
-      "https://african.business/feed/",
       "https://african.business/subscriptions/feed"
     ],
     "alberta.ca": [
@@ -32,8 +31,8 @@
       "https://www.aptnnews.ca/tag/ontario/feed/"
     ],
     "athlonsports.com": [
-      "https://athlonsports.com/.rss/feed/9db4117d-e675-45b8-9cc8-fc643d436321.xml",
-      "https://athlonsports.com/.rss/full/"
+      "https://athlonsports.com/.rss/full/",
+      "https://athlonsports.com/.rss/feed/9db4117d-e675-45b8-9cc8-fc643d436321.xml"
     ],
     "atlantic.ctvnews.ca": [
       "https://atlantic.ctvnews.ca/rss/ctv-news-atlantic-public-rss-1.822315"
@@ -42,98 +41,14 @@
       "https://www.autoserviceworld.com/feed/"
     ],
     "bankofcanada.ca": [
-      "https://www.bankofcanada.ca/content_type/EPS/feed/",
-      "https://www.bankofcanada.ca/content_type/announcements/feed/",
-      "https://www.bankofcanada.ca/content_type/annual-report/feed/",
-      "https://www.bankofcanada.ca/content_type/bos/feed/",
-      "https://www.bankofcanada.ca/content_type/canadian-survey-of-consumer-expectations/feed/",
-      "https://www.bankofcanada.ca/content_type/discussion-papers/feed/",
-      "https://www.bankofcanada.ca/content_type/financial-system-hub/feed/",
-      "https://www.bankofcanada.ca/content_type/financial-system-survey/feed/",
-      "https://www.bankofcanada.ca/content_type/fsr-article/feed/",
-      "https://www.bankofcanada.ca/content_type/fsr/feed/",
-      "https://www.bankofcanada.ca/content_type/market-participants-survey/feed/",
-      "https://www.bankofcanada.ca/content_type/media-advisories/feed/",
-      "https://www.bankofcanada.ca/content_type/mpr/feed/",
-      "https://www.bankofcanada.ca/content_type/notices/feed/",
-      "https://www.bankofcanada.ca/content_type/other/feed/",
-      "https://www.bankofcanada.ca/content_type/press-releases/feed/",
-      "https://www.bankofcanada.ca/content_type/press/feed/",
-      "https://www.bankofcanada.ca/content_type/publications/feed/",
-      "https://www.bankofcanada.ca/content_type/quarterly-financial-report/feed/",
-      "https://www.bankofcanada.ca/content_type/research,boc-review-article,fsr-article/feed/",
-      "https://www.bankofcanada.ca/content_type/research/feed/",
-      "https://www.bankofcanada.ca/content_type/slos/feed/",
-      "https://www.bankofcanada.ca/content_type/speeches/feed/",
-      "https://www.bankofcanada.ca/content_type/staff-analytical-notes/feed/",
-      "https://www.bankofcanada.ca/content_type/summary-of-deliberations/feed/",
-      "https://www.bankofcanada.ca/content_type/technical-reports/feed/",
-      "https://www.bankofcanada.ca/content_type/upcoming-events/feed/",
-      "https://www.bankofcanada.ca/content_type/webcasts/feed/",
-      "https://www.bankofcanada.ca/content_type/working-papers/feed/",
-      "https://www.bankofcanada.ca/feed/?content_type=notices&post_type%5B0%5D=post&post_type%5B1%5D=page",
-      "https://www.bankofcanada.ca/feed/?utility=news&post_type%5B0%5D=post&post_type%5B1%5D=page",
-      "https://www.bankofcanada.ca/topic/asset-pricing/feed/",
-      "https://www.bankofcanada.ca/topic/balance-of-payments-and-components/feed/",
-      "https://www.bankofcanada.ca/topic/bank-notes/feed/",
       "https://www.bankofcanada.ca/topic/business-fluctuations-and-cycles/feed/",
-      "https://www.bankofcanada.ca/topic/central-bank-research/feed/",
+      "https://www.bankofcanada.ca/topic/asset-pricing/feed/",
+      "https://www.bankofcanada.ca/topic/bank-notes/feed/",
       "https://www.bankofcanada.ca/topic/climate-change/feed/",
-      "https://www.bankofcanada.ca/topic/coronavirus-disease-covid-19/feed/",
       "https://www.bankofcanada.ca/topic/credibility/feed/",
-      "https://www.bankofcanada.ca/topic/credit-and-credit-aggregates/feed/",
-      "https://www.bankofcanada.ca/topic/credit-risk-management/feed/",
       "https://www.bankofcanada.ca/topic/cryptoassets/feed/",
       "https://www.bankofcanada.ca/topic/cryptocurrencies/feed/",
-      "https://www.bankofcanada.ca/topic/cyber-defenses/feed/",
-      "https://www.bankofcanada.ca/topic/cyber-security/feed/",
-      "https://www.bankofcanada.ca/topic/debt-management/feed/",
-      "https://www.bankofcanada.ca/topic/development-economics/feed/",
-      "https://www.bankofcanada.ca/topic/digital-currencies/feed/",
-      "https://www.bankofcanada.ca/topic/domestic-demand-and-components/feed/",
-      "https://www.bankofcanada.ca/topic/econometric-and-statistical-methods/feed/",
-      "https://www.bankofcanada.ca/topic/economic-models/feed/",
-      "https://www.bankofcanada.ca/topic/exchange-rate-regimes/feed/",
-      "https://www.bankofcanada.ca/topic/exchange-rates/feed/",
-      "https://www.bankofcanada.ca/topic/expectations/feed/",
-      "https://www.bankofcanada.ca/topic/financial-institutions/feed/",
-      "https://www.bankofcanada.ca/topic/financial-markets/feed/",
-      "https://www.bankofcanada.ca/topic/financial-services/feed/",
-      "https://www.bankofcanada.ca/topic/financial-stability/feed/",
-      "https://www.bankofcanada.ca/topic/financial-system-regulation-and-policies/feed/",
-      "https://www.bankofcanada.ca/topic/firm-dynamics/feed/",
-      "https://www.bankofcanada.ca/topic/fiscal-policy/feed/",
-      "https://www.bankofcanada.ca/topic/foreign-reserves-management/feed/",
-      "https://www.bankofcanada.ca/topic/housing/feed/",
-      "https://www.bankofcanada.ca/topic/inflation-and-prices/feed/",
-      "https://www.bankofcanada.ca/topic/inflation-costs-and-benefits/feed/",
-      "https://www.bankofcanada.ca/topic/inflation-targets/feed/",
-      "https://www.bankofcanada.ca/topic/interest-rates/feed/",
-      "https://www.bankofcanada.ca/topic/international-financial-markets/feed/",
-      "https://www.bankofcanada.ca/topic/international-topics/feed/",
-      "https://www.bankofcanada.ca/topic/labour-markets/feed/",
-      "https://www.bankofcanada.ca/topic/lender-of-last-resort/feed/",
-      "https://www.bankofcanada.ca/topic/market-structure-and-pricing/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-aggregates/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-and-financial-indicators/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-conditions-index/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-policy-communications/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-policy-framework/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-policy-implementation/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-policy/feed/",
-      "https://www.bankofcanada.ca/topic/payment-clearing-and-settlement-systems/feed/",
-      "https://www.bankofcanada.ca/topic/potential-output/feed/",
-      "https://www.bankofcanada.ca/topic/price-stability/feed/",
-      "https://www.bankofcanada.ca/topic/productivity/feed/",
-      "https://www.bankofcanada.ca/topic/recent-economic-and-financial-developments/feed/",
-      "https://www.bankofcanada.ca/topic/regional-economic-developments/feed/",
-      "https://www.bankofcanada.ca/topic/sectoral-balance-sheet/feed/",
-      "https://www.bankofcanada.ca/topic/service-sector/feed/",
-      "https://www.bankofcanada.ca/topic/trade-integration/feed/",
-      "https://www.bankofcanada.ca/topic/transmission-of-monetary-policy/feed/",
-      "https://www.bankofcanada.ca/topic/uncertainty-and-monetary-policy/feed/",
-      "https://www.bankofcanada.ca/topic/wholesale-funding/feed/",
-      "https://www.bankofcanada.ca/utility/news/feed/"
+      "https://www.bankofcanada.ca/topic/cyber-defenses/feed/"
     ],
     "barrie.ctvnews.ca": [
       "https://barrie.ctvnews.ca/rss/ctv-news-barrie-1.1293974"
@@ -147,42 +62,35 @@
     "bbs.boingboing.net": [
       "https://bbs.boingboing.net/latest.rss",
       "https://bbs.boingboing.net/posts.rss",
-      "https://bbs.boingboing.net/t/can-we-change-our-politics-with-science-fiction-a-conversation-with-the-how-do-you-like-it-so-far-podcast/154166.rss",
-      "https://bbs.boingboing.net/t/quirky-futurist-podcast-the-life-cycle-starts-off-with-the-apocalypse/153540.rss",
-      "https://bbs.boingboing.net/t/talking-corruption-technology-empiricism-and-fairness-with-the-bitcoin-podcast/153829.rss",
-      "https://bbs.boingboing.net/t/the-life-cycle-episode-2-quirky-futurist-podcast-ponders-alien-civilization-with-expert-thinkers/154067.rss",
       "https://bbs.boingboing.net/t/the-life-cycle-is-a-quirky-new-futurist-podcast/153117.rss",
       "https://bbs.boingboing.net/t/the-revision-path-podcast-makes-black-history-every-day/215508.rss",
       "https://bbs.boingboing.net/t/the-witch-trials-of-j-k-rowling-podcast-is-out-now/244085.rss",
-      "https://bbs.boingboing.net/t/the-wonderful-you-must-remember-this-podcast-returns-to-tell-the-secret-history-of-disneys-most-racist-movie-song-of-the-south/153973.rss"
+      "https://bbs.boingboing.net/t/quirky-futurist-podcast-the-life-cycle-starts-off-with-the-apocalypse/153540.rss",
+      "https://bbs.boingboing.net/t/talking-corruption-technology-empiricism-and-fairness-with-the-bitcoin-podcast/153829.rss",
+      "https://bbs.boingboing.net/t/can-we-change-our-politics-with-science-fiction-a-conversation-with-the-how-do-you-like-it-so-far-podcast/154166.rss"
     ],
     "bc.ctvnews.ca": [
       "https://bc.ctvnews.ca/rss/ctv-news-vancouver-1.822352"
     ],
     "benefitscanada.com": [
-      "https://www.benefitscanada.com/benefits/feed",
-      "https://www.benefitscanada.com/benefits/feed/",
-      "https://www.benefitscanada.com/canadian-investment-review/feed/",
-      "https://www.benefitscanada.com/feed",
-      "https://www.benefitscanada.com/feed/",
-      "https://www.benefitscanada.com/investments/feed",
       "https://www.benefitscanada.com/news/feed",
-      "https://www.benefitscanada.com/news/feed/",
+      "https://www.benefitscanada.com/benefits/feed",
+      "https://www.benefitscanada.com/feed",
       "https://www.benefitscanada.com/pensions/feed",
-      "https://www.benefitscanada.com/pensions/feed/"
+      "https://www.benefitscanada.com/investments/feed",
+      "https://www.benefitscanada.com/canadian-investment-review/feed/"
     ],
     "betakit.com": [
-      "https://betakit.com/feed/",
-      "https://betakit.com/feed/atom/",
       "https://betakit.com/homepage/feed/",
-      "https://betakit.libsyn.com/rss"
+      "https://betakit.com/feed/",
+      "https://betakit.com/feed/atom/"
     ],
     "betakit.libsyn.com": [
       "https://betakit.libsyn.com/rss"
     ],
     "biv.com": [
-      "http://biv.com/rss",
-      "https://www.biv.com/rss"
+      "https://www.biv.com/rss",
+      "http://biv.com/rss"
     ],
     "bleacherreport.com": [
       "https://bleacherreport.com/articles/feed",
@@ -194,63 +102,24 @@
       "https://feeds.bleacherreport.com/articles"
     ],
     "blg.com": [
+      "https://www.blg.com/en/rss/news",
+      "https://www.blg.com/fr/rss/news",
       "https://www.blg.com/en/rss/deals-and-suits",
       "https://www.blg.com/en/rss/events",
       "https://www.blg.com/en/rss/insights",
       "https://www.blg.com/en/rss/media-coverage",
-      "https://www.blg.com/en/rss/news",
       "https://www.blg.com/fr/rss/deals-and-suits",
-      "https://www.blg.com/fr/rss/events",
-      "https://www.blg.com/fr/rss/insights",
-      "https://www.blg.com/fr/rss/media-coverage",
-      "https://www.blg.com/fr/rss/news"
+      "https://www.blg.com/fr/rss/events"
     ],
     "blog.newsfilecorp.com": [
-      "https://blog.newsfilecorp.com/2022-gift-guide-best-gift-ideas-for-coworkers/feed/",
-      "https://blog.newsfilecorp.com/author/itennant/feed/",
       "https://blog.newsfilecorp.com/author/newsfileblog/feed/",
-      "https://blog.newsfilecorp.com/blog-feed.xml",
-      "https://blog.newsfilecorp.com/category/ask-the-experts/feed/",
-      "https://blog.newsfilecorp.com/category/in-our-news/feed/",
-      "https://blog.newsfilecorp.com/category/industry-insights/feed/",
-      "https://blog.newsfilecorp.com/category/other-insights/feed/",
-      "https://blog.newsfilecorp.com/category/success-stories/feed/",
-      "https://blog.newsfilecorp.com/category/whats-new-at-newsfile/feed/",
-      "https://blog.newsfilecorp.com/earnings-press-releases-powerful-examples-from-fortune-500-companies-top-brands/feed/",
-      "https://blog.newsfilecorp.com/feed/",
-      "https://blog.newsfilecorp.com/tag/bucketlist-newyearsresolutions/feed/",
       "https://blog.newsfilecorp.com/tag/businessstrategy/feed/",
-      "https://blog.newsfilecorp.com/tag/calgarystampede/feed/",
-      "https://blog.newsfilecorp.com/tag/capitalmarkets/feed/",
-      "https://blog.newsfilecorp.com/tag/comms/feed/",
-      "https://blog.newsfilecorp.com/tag/corporatecommunications/feed/",
-      "https://blog.newsfilecorp.com/tag/disclosure/feed/",
-      "https://blog.newsfilecorp.com/tag/diversityandinclusion/feed/",
-      "https://blog.newsfilecorp.com/tag/earnings/feed/",
-      "https://blog.newsfilecorp.com/tag/earningscall/feed/",
-      "https://blog.newsfilecorp.com/tag/earningsrelease/feed/",
-      "https://blog.newsfilecorp.com/tag/educationpressrelease/feed/",
-      "https://blog.newsfilecorp.com/tag/effectivepressrelease/feed/",
+      "https://blog.newsfilecorp.com/feed/",
       "https://blog.newsfilecorp.com/tag/esg/feed/",
-      "https://blog.newsfilecorp.com/tag/esgcontent/feed/",
-      "https://blog.newsfilecorp.com/tag/esgpressreleases/feed/",
-      "https://blog.newsfilecorp.com/tag/financialmanagement/feed/",
       "https://blog.newsfilecorp.com/tag/ir/feed/",
-      "https://blog.newsfilecorp.com/tag/marketing-pressreleasesample-mediareleaseexample-newsreleaseexample-samplepressrelease/feed/",
-      "https://blog.newsfilecorp.com/tag/pressrelease/feed/",
-      "https://blog.newsfilecorp.com/tag/pressreleaseeffectiveness/feed/",
-      "https://blog.newsfilecorp.com/tag/pressreleaseexamples/feed/",
-      "https://blog.newsfilecorp.com/tag/pressreleaseideas/feed/",
-      "https://blog.newsfilecorp.com/tag/pressreleases/feed/",
-      "https://blog.newsfilecorp.com/tag/prtools/feed/",
-      "https://blog.newsfilecorp.com/tag/publicrelations/feed/",
-      "https://blog.newsfilecorp.com/tag/sec-edgar-13f-form13f-secedgar-secform13f-securitiesandexchangecommission-secfiling-13ffilings-publicsec/feed/",
-      "https://blog.newsfilecorp.com/tag/social-media/feed/",
-      "https://blog.newsfilecorp.com/tag/successfulpressrelease/feed/",
-      "https://blog.newsfilecorp.com/tag/successofapressrelease-pressreleaseanalytics/feed/",
-      "https://blog.newsfilecorp.com/tag/sustainability/feed/",
-      "https://blog.newsfilecorp.com/tag/virtualearningscall/feed/",
-      "https://blog.newsfilecorp.com/ultimate-collection-of-press-release-ideas-for-2023/feed/"
+      "https://blog.newsfilecorp.com/author/itennant/feed/",
+      "https://blog.newsfilecorp.com/category/in-our-news/feed/",
+      "https://blog.newsfilecorp.com/category/other-insights/feed/"
     ],
     "blog.thomasnet.com": [
       "https://blog.thomasnet.com/rss.xml"
@@ -259,44 +128,29 @@
       "https://www.blogto.com/rss/articles.xml"
     ],
     "boereport.com": [
-      "https://boereport.com/category/oil-and-gas-news-headlines/feed/",
       "https://boereport.com/feed/",
+      "https://boereport.com/category/oil-and-gas-news-headlines/feed/",
       "https://jobs.boereport.com/feed/job_feed/"
     ],
     "boingboing.net": [
-      "http://feeds.feedburner.com/doctorow_podcast",
-      "https://bbs.boingboing.net/latest.rss",
-      "https://bbs.boingboing.net/posts.rss",
-      "https://bbs.boingboing.net/t/can-we-change-our-politics-with-science-fiction-a-conversation-with-the-how-do-you-like-it-so-far-podcast/154166.rss",
-      "https://bbs.boingboing.net/t/quirky-futurist-podcast-the-life-cycle-starts-off-with-the-apocalypse/153540.rss",
-      "https://bbs.boingboing.net/t/talking-corruption-technology-empiricism-and-fairness-with-the-bitcoin-podcast/153829.rss",
-      "https://bbs.boingboing.net/t/the-life-cycle-episode-2-quirky-futurist-podcast-ponders-alien-civilization-with-expert-thinkers/154067.rss",
-      "https://bbs.boingboing.net/t/the-life-cycle-is-a-quirky-new-futurist-podcast/153117.rss",
-      "https://bbs.boingboing.net/t/the-revision-path-podcast-makes-black-history-every-day/215508.rss",
-      "https://bbs.boingboing.net/t/the-witch-trials-of-j-k-rowling-podcast-is-out-now/244085.rss",
-      "https://bbs.boingboing.net/t/the-wonderful-you-must-remember-this-podcast-returns-to-tell-the-secret-history-of-disneys-most-racist-movie-song-of-the-south/153973.rss",
-      "https://boingboing.net/2009/11/16/new-story-podcast-ma.html/feed",
-      "https://boingboing.net/category/feature/feed",
-      "https://boingboing.net/category/video/feed",
+      "https://boingboing.net/tag/tech/feed",
+      "https://boingboing.net/tag/technology/feed",
       "https://boingboing.net/feed",
+      "https://boingboing.net/category/feature/feed",
       "https://boingboing.net/tag/books/feed",
       "https://boingboing.net/tag/music/feed",
       "https://boingboing.net/tag/science/feed",
-      "https://boingboing.net/tag/tech/feed",
-      "https://boingboing.net/tag/technology/feed",
-      "https://craphound.com/feed/",
-      "https://craphound.com/feeds/doctorow_podcast",
       "https://premium.boingboing.net/feed"
     ],
     "bollywoodhungama.com": [
       "https://www.bollywoodhungama.com/feed/",
+      "https://www.bollywoodhungama.com/rss/news.xml",
+      "https://www.bollywoodhungama.com/rss/news-bo-special-analysis.xml",
       "https://www.bollywoodhungama.com/rss/features.xml",
       "https://www.bollywoodhungama.com/rss/movie-preview.xml",
       "https://www.bollywoodhungama.com/rss/movie-release-date.xml",
       "https://www.bollywoodhungama.com/rss/movie-review.xml",
-      "https://www.bollywoodhungama.com/rss/music-review.xml",
-      "https://www.bollywoodhungama.com/rss/news-bo-special-analysis.xml",
-      "https://www.bollywoodhungama.com/rss/news.xml"
+      "https://www.bollywoodhungama.com/rss/music-review.xml"
     ],
     "bollywoodlife.com": [
       "https://www.bollywoodlife.com/feed/"
@@ -322,24 +176,14 @@
       "https://brooksbulletin.com/feed/"
     ],
     "brownfieldagnews.com": [
-      "http://brownfieldagnews.com/feed/",
-      "http://www.brownfieldagnews.com/feed/",
       "https://brownfieldagnews.com/feed/",
+      "https://www.brownfieldagnews.com/feed/",
       "https://brownfieldagnews.com/tag/animal-feed/feed/",
       "https://brownfieldagnews.com/tag/cattle-on-feed/feed/",
       "https://brownfieldagnews.com/tag/feed-costs/feed/",
       "https://brownfieldagnews.com/tag/feed-efficiency/feed/",
       "https://brownfieldagnews.com/tag/feed-mill/feed/",
-      "https://brownfieldagnews.com/tag/institute-for-feed-education-and-research/feed/",
-      "https://brownfieldagnews.com/tag/livestock-feed/feed/",
-      "https://brownfieldagnews.com/tag/on-feed/feed/",
-      "https://www.brownfieldagnews.com/feed/",
-      "https://www.brownfieldagnews.com/tag/cattle-on-feed/feed/",
-      "https://www.brownfieldagnews.com/tag/feed-costs/feed/",
-      "https://www.brownfieldagnews.com/tag/feed-efficiency/feed/",
-      "https://www.brownfieldagnews.com/tag/feed-mill/feed/",
-      "https://www.brownfieldagnews.com/tag/feed-the-children/feed/",
-      "https://www.brownfieldagnews.com/tag/livestock-feed/feed/"
+      "https://brownfieldagnews.com/tag/livestock-feed/feed/"
     ],
     "ca.sports.yahoo.com": [
       "https://ca.sports.yahoo.com/mma/rss/",
@@ -363,10 +207,10 @@
       "https://www.campbellrivermirror.com/feed/"
     ],
     "canada.ca": [
+      "https://www.canada.ca/en/news/web-feeds/defence-security.atom.xml",
       "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/esrvc-srvce/rss/chrts-eng.xml",
       "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/esrvc-srvce/rss/mdrm-eng.xml",
-      "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/cps-spc/pest-eng.xml",
-      "https://www.canada.ca/en/news/web-feeds/defence-security.atom.xml"
+      "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/cps-spc/pest-eng.xml"
     ],
     "canada.constructconnect.com": [
       "https://canada.constructconnect.com/feed"
@@ -381,7 +225,6 @@
       "https://canucksarmy.com/feed"
     ],
     "castanetkamloops.net": [
-      "https://www.castanetkamloops.net/rss/kamloops-top-headlines.xml",
       "https://www.castanetkamloops.net/rss/mostrecent.xml",
       "https://www.castanetkamloops.net/rss/page-1.xml",
       "https://www.castanetkamloops.net/rss/page-10.xml",
@@ -389,17 +232,7 @@
       "https://www.castanetkamloops.net/rss/page-11.xml",
       "https://www.castanetkamloops.net/rss/page-2.xml",
       "https://www.castanetkamloops.net/rss/page-21.xml",
-      "https://www.castanetkamloops.net/rss/page-3.xml",
-      "https://www.castanetkamloops.net/rss/page-4.xml",
-      "https://www.castanetkamloops.net/rss/page-48.xml",
-      "https://www.castanetkamloops.net/rss/page-5.xml",
-      "https://www.castanetkamloops.net/rss/page-6.xml",
-      "https://www.castanetkamloops.net/rss/page-61.xml",
-      "https://www.castanetkamloops.net/rss/page-7.xml",
-      "https://www.castanetkamloops.net/rss/page-8.xml",
-      "https://www.castanetkamloops.net/rss/page-86.xml",
-      "https://www.castanetkamloops.net/rss/page-87.xml",
-      "https://www.castanetkamloops.net/rss/page-91.xml"
+      "https://www.castanetkamloops.net/rss/page-3.xml"
     ],
     "cbe.ab.ca": [
       "http://feeds.feedburner.com/CalgaryBoardOfEducationNews"
@@ -423,8 +256,8 @@
       "https://www.chch.com/feed/"
     ],
     "cheknews.ca": [
-      "http://www.cheknews.ca/feed/",
-      "https://cheknews.ca/feed/"
+      "https://cheknews.ca/feed/",
+      "http://www.cheknews.ca/feed/"
     ],
     "chl.ca": [
       "https://chl.ca/feed/"
@@ -442,13 +275,13 @@
       "https://www.cornwallnewswatch.com/feed/"
     ],
     "courtenay.ca": [
-      "https://www.courtenay.ca/EN/meta/events/data/events.rss",
-      "https://www.courtenay.ca/EN/meta/news/data/news.rss"
+      "https://www.courtenay.ca/EN/meta/news/data/news.rss",
+      "https://www.courtenay.ca/EN/meta/events/data/events.rss"
     ],
     "cp24.com": [
-      "https://www.cp24.com/rss/cp24-latest-videos-for-cfto-1.6557767",
+      "https://www.cp24.com/rss/top-stories-1.1129631",
       "https://www.cp24.com/rss/cp24-tonight-full-show-1.5421380",
-      "https://www.cp24.com/rss/top-stories-1.1129631"
+      "https://www.cp24.com/rss/cp24-latest-videos-for-cfto-1.6557767"
     ],
     "craphound.com": [
       "https://craphound.com/feed/",
@@ -458,44 +291,28 @@
       "https://www.createastir.ca/articles?format=rss"
     ],
     "ctvnews.ca": [
-      "https://www.ctvnews.ca/rss/autos/ctv-news-autos-1.867636",
-      "https://www.ctvnews.ca/rss/bell-mobility-covid-19-widget-1.4864414",
       "https://www.ctvnews.ca/rss/business/ctv-news-business-headlines-1.867648",
-      "https://www.ctvnews.ca/rss/ctv-news-video-boa-1.5539997",
-      "https://www.ctvnews.ca/rss/ctv-news-weather-1.4134741",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-canada-public-rss-1.822284",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-covid-all-news-tag-driven-1.4866013",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-entertainment-public-rss-1.822292",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-health-public-rss-1.822299",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-politics-public-rss-1.822302",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-sci-tech-public-rss-1.822295",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-world-public-rss-1.822289",
-      "https://www.ctvnews.ca/rss/homepage-video-widget-ctv-news-video-network-1.5089339",
-      "https://www.ctvnews.ca/rss/lifestyle/ctv-news-lifestyle-1.3407722",
-      "https://www.ctvnews.ca/rss/most-watched-1.4108797",
+      "https://www.ctvnews.ca/rss/world/ctvnews-ca-world-public-rss-1.822289",
       "https://www.ctvnews.ca/rss/politics/ctvnews-ca-politics-public-rss-1.822302",
-      "https://www.ctvnews.ca/rss/sports/ctv-news-sports-1.3407726",
-      "https://www.ctvnews.ca/rss/test-feed-bell-mobility-1.4596727",
-      "https://www.ctvnews.ca/rss/video/ctv-news-on-the-go-bell-mobility-1.3090626",
-      "https://www.ctvnews.ca/rss/video/ctv-news-video-player-1.867553",
-      "https://www.ctvnews.ca/rss/world/ctvnews-ca-world-public-rss-1.822289"
+      "https://www.ctvnews.ca/rss/homepage-video-widget-ctv-news-video-network-1.5089339",
+      "https://www.ctvnews.ca/rss/autos/ctv-news-autos-1.867636",
+      "https://www.ctvnews.ca/rss/most-watched-1.4108797",
+      "https://www.ctvnews.ca/rss/bell-mobility-covid-19-widget-1.4864414",
+      "https://www.ctvnews.ca/rss/ctvnews-ca-canada-public-rss-1.822284"
     ],
     "cyclingmagazine.ca": [
-      "http://cyclingmagazine.ca/feed/",
-      "https://cyclingmagazine.ca/blogs/ask-oli-burnt-bridge-classic/feed/",
-      "https://cyclingmagazine.ca/category/blogs/feed/",
-      "https://cyclingmagazine.ca/category/cycling-magazine-podcast/feed/",
-      "https://cyclingmagazine.ca/cycling-magazine-podcast/wapusk-trail-subarctic-fat-bike-trek-world-changed/feed/",
       "https://cyclingmagazine.ca/feed/",
-      "https://feeds.simplecast.com/kG7loRk4"
+      "https://cyclingmagazine.ca/category/blogs/feed/",
+      "https://cyclingmagazine.ca/blogs/ask-oli-burnt-bridge-classic/feed/",
+      "https://cyclingmagazine.ca/category/cycling-magazine-podcast/feed/",
+      "https://cyclingmagazine.ca/cycling-magazine-podcast/wapusk-trail-subarctic-fat-bike-trek-world-changed/feed/"
     ],
     "dailyhive.com": [
       "https://dailyhive.com/feed/vancouver"
     ],
     "dailynews.mcmaster.ca": [
-      "https://dailynews.mcmaster.ca/feed/",
-      "https://news.mcmaster.ca/feed/"
+      "https://news.mcmaster.ca/feed/",
+      "https://dailynews.mcmaster.ca/feed/"
     ],
     "dal.ca": [
       "https://www.dal.ca/news.rss.html"
@@ -506,78 +323,48 @@
       "https://www.darkreading.com/rss_simple.asp?f_n=644"
     ],
     "dentons.com": [
-      "https://www.dentons.com/de/rss-feeds/events",
-      "https://www.dentons.com/de/rss-feeds/insights",
       "https://www.dentons.com/de/rss-feeds/news",
-      "https://www.dentons.com/en/rss-feeds/events",
-      "https://www.dentons.com/en/rss-feeds/insights",
-      "https://www.dentons.com/en/rss-feeds/insights.aspx",
       "https://www.dentons.com/en/rss-feeds/news",
-      "https://www.dentons.com/en/rss-feeds/news.aspx",
-      "https://www.dentons.com/es/rss-feeds/insights",
       "https://www.dentons.com/es/rss-feeds/news",
-      "https://www.dentons.com/fr-ca/rss-feeds/events",
-      "https://www.dentons.com/fr-ca/rss-feeds/insights",
       "https://www.dentons.com/fr-ca/rss-feeds/news",
-      "https://www.dentons.com/pl/rss-feeds/events",
-      "https://www.dentons.com/pl/rss-feeds/insights",
       "https://www.dentons.com/pl/rss-feeds/news",
-      "https://www.dentons.com/ru/rss-feeds/insights",
-      "https://www.dentons.com/zh/rss-feeds/insights"
+      "https://www.dentons.com/en/rss-feeds/news.aspx",
+      "https://www.dentons.com/de/rss-feeds/events",
+      "https://www.dentons.com/en/rss-feeds/events"
     ],
     "discovermoosejaw.com": [
-      "https://discovermoosejaw.com/component/obrss/800-chab",
-      "https://discovermoosejaw.com/component/obrss/ag-news",
-      "https://discovermoosejaw.com/component/obrss/country-100-fm",
-      "https://discovermoosejaw.com/component/obrss/discover-moosejaw-funeral-announcements",
-      "https://discovermoosejaw.com/component/obrss/mix-103-fm",
-      "https://discovermoosejaw.com/component/obrss/news",
-      "https://discovermoosejaw.com/component/obrss/sports",
-      "https://discovermoosejaw.com/rss/800-chab",
-      "https://discovermoosejaw.com/rss/ag-news",
-      "https://discovermoosejaw.com/rss/community",
-      "https://discovermoosejaw.com/rss/country-100-fm",
-      "https://discovermoosejaw.com/rss/discover-moosejaw-funeral-announcements",
-      "https://discovermoosejaw.com/rss/funeral-announcements",
       "https://discovermoosejaw.com/rss/local-news",
-      "https://discovermoosejaw.com/rss/local-sports",
-      "https://discovermoosejaw.com/rss/mix-103-fm",
-      "https://discovermoosejaw.com/rss/national-news",
       "https://discovermoosejaw.com/rss/news",
-      "https://discovermoosejaw.com/rss/sponsored",
-      "https://discovermoosejaw.com/rss/sports",
-      "https://www.discovermoosejaw.com/rss/ag-news",
-      "https://www.discovermoosejaw.com/rss/community",
-      "https://www.discovermoosejaw.com/rss/funeral-announcements",
+      "https://discovermoosejaw.com/component/obrss/news",
+      "https://discovermoosejaw.com/rss/national-news",
       "https://www.discovermoosejaw.com/rss/local-news",
-      "https://www.discovermoosejaw.com/rss/local-sports",
       "https://www.discovermoosejaw.com/rss/national-news",
-      "https://www.discovermoosejaw.com/rss/sponsored"
+      "https://discovermoosejaw.com/rss/local-sports",
+      "https://www.discovermoosejaw.com/rss/local-sports"
     ],
     "doppleronline.ca": [
-      "https://doppleronline.ca/huntsville/feed/",
-      "https://doppleronline.ca/huntsville/main-home-2/feed/"
+      "https://doppleronline.ca/huntsville/main-home-2/feed/",
+      "https://doppleronline.ca/huntsville/feed/"
     ],
     "driving.ca": [
-      "https://driving.ca/category/column/plugged-in-podcast/feed.xml",
       "https://driving.ca/feed",
-      "https://driving.ca/feed/atom"
+      "https://driving.ca/feed/atom",
+      "https://driving.ca/category/column/plugged-in-podcast/feed.xml"
     ],
     "durhamregion.com": [
       "https://www.durhamregion.com/rss/latest",
       "https://www.durhamregion.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "ebmag.com": [
-      "https://www.ebmag.com/feed/",
-      "https://www.ebmag.com/topic/blog/feed/"
+      "https://www.ebmag.com/topic/blog/feed/",
+      "https://www.ebmag.com/feed/"
     ],
     "edmonton.ctvnews.ca": [
       "https://edmonton.ctvnews.ca/rss/ctv-news-edmonton-1.822347"
     ],
     "edmontonjournal.com": [
       "https://edmontonjournal.com/feed",
-      "https://edmontonjournal.com/feed/atom",
-      "https://edmontonjournal.com:443/feed"
+      "https://edmontonjournal.com/feed/atom"
     ],
     "educationnewscanada.com": [
       "https://educationnewscanada.com/rssce.rss"
@@ -595,68 +382,29 @@
       "http://feeds.liberal.ca/Blog-LiberalPartyofCanada"
     ],
     "foodmanufacturing.com": [
-      "https://www.foodmanufacturing.com/__rss/all-published-content.xml?input=%7B%22pagination%22:%7B%22limit%22:50%7D,%22contentTypes%22:%5B%22Article%22,%22News%22,%22Blog%22,%22PressRelease%22,%22Video%22%5D%7D",
-      "https://www.foodmanufacturing.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22:%22home%22%7D"
-    ],
-    "foodmanufacturing.com:443": [
-      "https://www.foodmanufacturing.com:443/__rss/all-published-content.xml?input=%7B%22pagination%22:%7B%22limit%22:50%7D,%22contentTypes%22:%5B%22Article%22,%22News%22,%22Blog%22,%22PressRelease%22,%22Video%22%5D%7D",
-      "https://www.foodmanufacturing.com:443/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22:%22home%22%7D"
+      "https://www.foodmanufacturing.com/__rss/all-published-content.xml?input=%7B%22pagination%22%3A%7B%22limit%22%3A50%7D%2C%22contentTypes%22%3A%5B%22Article%22%2C%22News%22%2C%22Blog%22%2C%22PressRelease%22%2C%22Video%22%5D%7D",
+      "https://www.foodmanufacturing.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D"
     ],
     "foodprocessing.com": [
-      "https://www.foodprocessing.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22:%22home%22%7D",
-      "https://www.foodprocessing.com/home/rss"
+      "https://www.foodprocessing.com/home/rss",
+      "https://www.foodprocessing.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D"
     ],
     "fool.ca": [
-      "http://www.fool.ca/feed/",
       "https://www.fool.ca/feed/"
     ],
     "foreignaffairs.com": [
-      "https://www.foreignaffairs.com/google-news-rss.xml",
-      "https://www.foreignaffairs.com/rss.xml"
+      "https://www.foreignaffairs.com/rss.xml",
+      "https://www.foreignaffairs.com/google-news-rss.xml"
     ],
     "globalnews.ca": [
-      "https://globalnews.ca/barrie/feed/",
-      "https://globalnews.ca/bc/feed/",
-      "https://globalnews.ca/calgary/feed/",
-      "https://globalnews.ca/canada/feed/",
-      "https://globalnews.ca/commentary/feed/",
-      "https://globalnews.ca/edmonton/feed/",
-      "https://globalnews.ca/entertainment/feed/",
-      "https://globalnews.ca/environment/feed/",
-      "https://globalnews.ca/feed/",
-      "https://globalnews.ca/guelph/feed/",
-      "https://globalnews.ca/halifax/feed/",
-      "https://globalnews.ca/hamilton/feed/",
-      "https://globalnews.ca/health/feed/",
-      "https://globalnews.ca/kingston/feed/",
-      "https://globalnews.ca/lethbridge/feed/",
-      "https://globalnews.ca/lifestyle/feed/",
-      "https://globalnews.ca/london/feed/",
-      "https://globalnews.ca/money/feed/",
-      "https://globalnews.ca/montreal/feed/",
       "https://globalnews.ca/national/feed/",
-      "https://globalnews.ca/national/program/16x9/feed/",
-      "https://globalnews.ca/national/program/global-national/feed/",
-      "https://globalnews.ca/national/program/the-morning-show/feed/",
-      "https://globalnews.ca/national/program/the-west-block/feed/",
-      "https://globalnews.ca/new-brunswick/feed/",
-      "https://globalnews.ca/okanagan/feed/",
-      "https://globalnews.ca/ottawa/feed/",
-      "https://globalnews.ca/perspectives/feed/",
-      "https://globalnews.ca/peterborough/feed/",
       "https://globalnews.ca/politics/feed/",
-      "https://globalnews.ca/regina/feed/",
-      "https://globalnews.ca/saskatoon/feed/",
-      "https://globalnews.ca/sports/feed/",
-      "https://globalnews.ca/tag/depression/feed/",
-      "https://globalnews.ca/tag/edmonton-oilers/feed/",
-      "https://globalnews.ca/tag/music/feed/",
-      "https://globalnews.ca/tag/transgender/feed/",
       "https://globalnews.ca/tech/feed/",
-      "https://globalnews.ca/toronto/feed/",
-      "https://globalnews.ca/us-news/feed/",
-      "https://globalnews.ca/winnipeg/feed/",
-      "https://globalnews.ca/world/feed/"
+      "https://globalnews.ca/world/feed/",
+      "https://globalnews.ca/national/program/16x9/feed/",
+      "https://globalnews.ca/national/program/the-west-block/feed/",
+      "https://globalnews.ca/national/program/global-national/feed/",
+      "https://globalnews.ca/national/program/the-morning-show/feed/"
     ],
     "goldmansachs.com": [
       "https://www.goldmansachs.com/careers/blog/index.rss",
@@ -666,8 +414,8 @@
       "https://www.gov.nt.ca/en/rss.xml"
     ],
     "grocerybusiness.ca": [
-      "https://www.grocerybusiness.ca/category/rss-featured/feed/",
-      "https://www.grocerybusiness.ca/feed/"
+      "https://www.grocerybusiness.ca/feed/",
+      "https://www.grocerybusiness.ca/category/rss-featured/feed/"
     ],
     "guelph.ca": [
       "https://guelph.ca/feed/"
@@ -676,13 +424,13 @@
       "https://www.guelphhumber.ca/rss.xml"
     ],
     "gzeromedia.com": [
+      "https://www.gzeromedia.com/feeds/feed.rss",
       "https://www.gzeromedia.com/feeds/coronavirus.rss",
       "https://www.gzeromedia.com/feeds/energized.rss",
-      "https://www.gzeromedia.com/feeds/feed.rss",
-      "https://www.gzeromedia.com/feeds/gzero-world-podcast.rss",
-      "https://www.gzeromedia.com/feeds/living-beyond-borders-podcasts.rss",
       "https://www.gzeromedia.com/feeds/subscribe.rss",
-      "https://www.gzeromedia.com/feeds/us-elections.rss"
+      "https://www.gzeromedia.com/feeds/us-elections.rss",
+      "https://www.gzeromedia.com/feeds/gzero-world-podcast.rss",
+      "https://www.gzeromedia.com/feeds/living-beyond-borders-podcasts.rss"
     ],
     "hamilton.ca": [
       "https://www.hamilton.ca/rss.xml"
@@ -692,23 +440,20 @@
       "https://www.hcamag.com/us/rss"
     ],
     "hilltimes.com": [
-      "https://www.hilltimes.com/feed",
-      "https://www.hilltimes.com/feed/"
+      "https://www.hilltimes.com/feed"
     ],
     "iamaw.ca": [
       "https://iamaw.ca/feed/"
     ],
     "ici.radio-canada.ca": [
-      "https://ici.radio-canada.ca/info/rss/environnement/en-continu",
-      "https://ici.radio-canada.ca/info/rss/grandmontreal/en-continu",
-      "https://ici.radio-canada.ca/info/rss/info/a-la-une",
-      "https://ici.radio-canada.ca/info/rss/info/en-continu",
       "https://ici.radio-canada.ca/info/rss/techno/en-continu",
       "https://ici.radio-canada.ca/rss/1000524",
       "https://ici.radio-canada.ca/rss/4159",
       "https://ici.radio-canada.ca/rss/4169",
       "https://ici.radio-canada.ca/rss/4201",
-      "https://ici.radio-canada.ca/rss/92408"
+      "https://ici.radio-canada.ca/rss/92408",
+      "https://ici.radio-canada.ca/info/rss/info/a-la-une",
+      "https://ici.radio-canada.ca/info/rss/info/en-continu"
     ],
     "infopetitenation.ca": [
       "https://infopetitenation.ca/feed/"
@@ -718,38 +463,36 @@
     ],
     "intellinews.com": [
       "https://intellinews.com/feed",
-      "https://intellinews.com/feed/",
-      "https://www.intellinews.com/feed",
-      "https://www.intellinews.com/feed/"
+      "https://www.intellinews.com/feed"
     ],
     "islandsocialtrends.ca": [
       "https://islandsocialtrends.ca/feed/"
     ],
     "iucn.org": [
       "https://iucn.org/rss.xml",
+      "https://www.iucn.org/rss.xml",
       "https://www.iucn.org/crossroads-blog/feed",
-      "https://www.iucn.org/es/crossroads-blog/feed",
-      "https://www.iucn.org/rss.xml"
+      "https://www.iucn.org/es/crossroads-blog/feed"
     ],
     "jobs.boereport.com": [
       "https://jobs.boereport.com/feed/job_feed/"
     ],
     "jurist.org": [
-      "https://www.jurist.org/feed/jurist-forum-feed",
       "https://www.jurist.org/news/feed/",
       "https://www.jurist.org/news/tag/domestic/feed/",
-      "https://www.jurist.org/news/tag/international/feed/"
+      "https://www.jurist.org/news/tag/international/feed/",
+      "https://www.jurist.org/feed/jurist-forum-feed"
     ],
     "kawartha411.ca": [
       "https://www.kawartha411.ca/feed/"
     ],
     "kawarthanow.com": [
-      "https://kawarthanow.com/category/arts-entertainment/feed/",
-      "https://kawarthanow.com/category/choose-local/feed/",
-      "https://kawarthanow.com/category/lifestyle-family/feed/",
       "https://kawarthanow.com/category/local-business/feed/",
       "https://kawarthanow.com/category/news-community/feed/",
-      "https://kawarthanow.com/feed/"
+      "https://kawarthanow.com/feed/",
+      "https://kawarthanow.com/category/choose-local/feed/",
+      "https://kawarthanow.com/category/lifestyle-family/feed/",
+      "https://kawarthanow.com/category/arts-entertainment/feed/"
     ],
     "kings.uwo.ca": [
       "https://www.kings.uwo.ca/index.cfm/tasks/feed/?feedID=76E8B6DA-C77E-B5E7-B8746B9B1AD74041"
@@ -769,40 +512,39 @@
       "https://lfpress.com/feed/atom"
     ],
     "liberal.ca": [
-      "http://feeds.liberal.ca/Blog-LiberalPartyofCanada",
-      "http://liberal.ca/feed/",
+      "https://liberal.ca/feed/",
       "https://liberal.ca/category/blog/feed/",
-      "https://liberal.ca/feed/"
+      "http://feeds.liberal.ca/Blog-LiberalPartyofCanada"
     ],
     "livewirecalgary.com": [
-      "https://livewirecalgary.com/2020/02/07/livewire-calgary-in-house-podcast-peter-schryvers-bad-data-book-launch/feed/",
-      "https://livewirecalgary.com/feed/"
+      "https://livewirecalgary.com/feed/",
+      "https://livewirecalgary.com/2020/02/07/livewire-calgary-in-house-podcast-peter-schryvers-bad-data-book-launch/feed/"
     ],
     "london.ctvnews.ca": [
       "https://london.ctvnews.ca/rss/ctv-news-london-1.1073369"
     ],
     "macdonaldlaurier.ca": [
-      "https://macdonaldlaurier.ca/category/blog-posts/feed/",
       "https://macdonaldlaurier.ca/feed/",
-      "https://www.macdonaldlaurier.ca/category/blog-posts/feed/",
-      "https://www.macdonaldlaurier.ca/feed/"
+      "https://www.macdonaldlaurier.ca/feed/",
+      "https://macdonaldlaurier.ca/category/blog-posts/feed/",
+      "https://www.macdonaldlaurier.ca/category/blog-posts/feed/"
     ],
     "macleans.ca": [
-      "https://macleans.ca/author/inklesswells/feed/",
-      "https://macleans.ca/economy/feed/",
       "https://macleans.ca/news/feed/",
       "https://macleans.ca/politics/feed/",
-      "https://www.macleans.ca/author/inklesswells/feed/",
-      "https://www.macleans.ca/economy/feed/",
       "https://www.macleans.ca/news/feed/",
-      "https://www.macleans.ca/politics/feed/"
+      "https://www.macleans.ca/politics/feed/",
+      "https://macleans.ca/economy/feed/",
+      "https://www.macleans.ca/economy/feed/",
+      "https://macleans.ca/author/inklesswells/feed/",
+      "https://www.macleans.ca/author/inklesswells/feed/"
     ],
     "marketbeat.com": [
       "https://www.marketbeat.com/rss.ashx?type=headlines"
     ],
     "mcgill.ca": [
-      "https://www.mcgill.ca/channels/news_feeds/all/rss?type=announcement",
       "https://www.mcgill.ca/channels/news_feeds/all/rss?type=news",
+      "https://www.mcgill.ca/channels/news_feeds/all/rss?type=announcement",
       "https://www.mcgill.ca/oss/articles/rss"
     ],
     "med.ubc.ca": [
@@ -817,17 +559,14 @@
     "montrealgazette.com": [
       "https://montrealgazette.com/feed"
     ],
-    "montrealgazette.com:443": [
-      "https://montrealgazette.com:443/category/news/local-news/feed.xml"
-    ],
     "motherjones.com": [
-      "https://www.motherjones.com/blogs/mojo-wire/feed/",
-      "https://www.motherjones.com/criminal-justice/feed/",
-      "https://www.motherjones.com/feed/",
       "https://www.motherjones.com/politics/feed/",
       "https://www.motherjones.com/sections/Politics/feed/",
       "https://www.motherjones.com/topics/reveal-podcast/feed/",
-      "https://www.motherjones.com/topics/the-mother-jones-podcast/feed/"
+      "https://www.motherjones.com/topics/the-mother-jones-podcast/feed/",
+      "https://www.motherjones.com/feed/",
+      "https://www.motherjones.com/blogs/mojo-wire/feed/",
+      "https://www.motherjones.com/criminal-justice/feed/"
     ],
     "mylethbridgenow.com": [
       "https://www.mylethbridgenow.com/feed/"
@@ -836,18 +575,15 @@
       "https://www.nanaimo.ca/feeds/job-postings"
     ],
     "narcity.com": [
+      "https://www.narcity.com/feeds/news.rss",
+      "https://www.narcity.com/feeds/national/ca.rss",
       "https://www.narcity.com/feeds/feed.rss",
       "https://www.narcity.com/feeds/fr.rss",
-      "https://www.narcity.com/feeds/national/ca.rss",
-      "https://www.narcity.com/feeds/news.rss",
       "https://www.narcity.com/feeds/toronto.rss"
     ],
     "nationalpost.com": [
       "https://nationalpost.com/feed",
-      "https://nationalpost.com/feed/",
-      "https://nationalpost.com/feed/atom",
-      "https://nationalpost.com:443/feed",
-      "https://nationalpost.com:443/feed/atom"
+      "https://nationalpost.com/feed/atom"
     ],
     "news-feeds.novascotia.ca": [
       "https://news-feeds.novascotia.ca/feeds/homepage.atom"
@@ -862,9 +598,9 @@
       "https://news.uvic.ca/feed/"
     ],
     "newscentermaine.com": [
-      "https://www.newscentermaine.com/feeds/syndication/rss/life",
       "https://www.newscentermaine.com/feeds/syndication/rss/news",
       "https://www.newscentermaine.com/feeds/syndication/rss/news/local/outreach/feed-maine",
+      "https://www.newscentermaine.com/feeds/syndication/rss/life",
       "https://www.newscentermaine.com/feeds/syndication/rss/weather",
       "https://www.newscentermaine.com/feeds/syndication/rss/weather/weather-blog"
     ],
@@ -879,9 +615,9 @@
       "https://northernontario.ctvnews.ca/rss/ctv-northern-ontario-latest-news-1.1245445"
     ],
     "novascotia.ca": [
+      "https://novascotia.ca/news/feed/?dept=180",
       "https://news-feeds.novascotia.ca/feeds/homepage.atom",
       "https://news.novascotia.ca/feeds/homepage.atom",
-      "https://novascotia.ca/news/feed/?dept=180",
       "https://novascotia.ca/news/rss/rss.asp?dept=134",
       "https://www.novascotia.ca/news/rss/rss.asp?dept=134"
     ],
@@ -892,100 +628,14 @@
       "https://nunatsiaq.com/feed/"
     ],
     "nypost.com": [
-      "https://feeds.acast.com/public/shows/34913135-9f36-5f91-82c6-6414e920b684",
-      "https://feeds.acast.com/public/shows/c0827cc9-72b5-5127-bf3d-cf7db4e132e9",
-      "https://feeds.megaphone.fm/NYPH1507157373",
-      "https://feeds.megaphone.fm/NYPH3239590963",
-      "https://feeds.megaphone.fm/NYPH3296340517",
-      "https://feeds.megaphone.fm/NYPH3574337856",
-      "https://feeds.megaphone.fm/NYPH3585429163",
-      "https://feeds.megaphone.fm/NYPH6669958067",
-      "https://feeds.megaphone.fm/NYPH7155360574",
-      "https://feeds.megaphone.fm/amazin-but-true",
-      "https://feeds.megaphone.fm/big-apple-buckets",
-      "https://feeds.megaphone.fm/blue-rush",
-      "https://feeds.megaphone.fm/gangs-all-here",
-      "https://feeds.megaphone.fm/jalen-rose-renaissance-man",
-      "https://feeds.megaphone.fm/pinstripe-pod",
-      "https://feeds.megaphone.fm/up-in-the-blue-seats",
+      "https://nypost.com/news/feed/",
+      "https://nypost.com/tech/feed/",
+      "https://nypost.com/business/feed/",
+      "https://nypost.com/feed/",
       "https://nypost.com/alexa/feed/",
       "https://nypost.com/author/ada-calhoun/feed/",
       "https://nypost.com/author/ariel-zilber/feed/",
-      "https://nypost.com/author/asia-grace/feed/",
-      "https://nypost.com/author/ben-blanchet/feed/",
-      "https://nypost.com/author/ben-feuerherd/feed/",
-      "https://nypost.com/author/brooke-kato/feed/",
-      "https://nypost.com/author/bruce-golding/feed/",
-      "https://nypost.com/author/camryn-la-sala/feed/",
-      "https://nypost.com/author/eileen-aj-connelly/feed/",
-      "https://nypost.com/author/emily-crane/feed/",
-      "https://nypost.com/author/hannah-frishberg/feed/",
-      "https://nypost.com/author/isabel-vincent/feed/",
-      "https://nypost.com/author/jalen-rose/feed/",
-      "https://nypost.com/author/jbrownnyp/feed/",
-      "https://nypost.com/author/jeanette-settembre/feed/",
-      "https://nypost.com/author/jenna-lemoncelli/feed/",
-      "https://nypost.com/author/jennifer-gould-keil/feed/",
-      "https://nypost.com/author/jesse-oneill/feed/",
-      "https://nypost.com/author/jlemoncellinyp/feed/",
-      "https://nypost.com/author/jon-levine/feed/",
-      "https://nypost.com/author/jorge-gonzalez-gallarza/feed/",
-      "https://nypost.com/author/josh-kosman/feed/",
-      "https://nypost.com/author/joshua-rhett-miller/feed/",
-      "https://nypost.com/author/lee-brown/feed/",
-      "https://nypost.com/author/lia-eustachewich/feed/",
-      "https://nypost.com/author/lisa-fickenscher/feed/",
-      "https://nypost.com/author/mary-k-jacob/feed/",
-      "https://nypost.com/author/matthew-sedacca/feed/",
-      "https://nypost.com/author/melissa-klein/feed/",
-      "https://nypost.com/author/michael-starr/feed/",
-      "https://nypost.com/author/miranda-devine/feed/",
-      "https://nypost.com/author/paul-schwartz/feed/",
-      "https://nypost.com/author/phil-mushnick/feed/",
-      "https://nypost.com/author/post-sports-desk/feed/",
-      "https://nypost.com/author/steve-cuozzo/feed/",
-      "https://nypost.com/author/steven-nelson/feed/",
-      "https://nypost.com/author/theo-wayt/feed/",
-      "https://nypost.com/author/thomas-barrabi/feed/",
-      "https://nypost.com/author/victoria-giardina/feed/",
-      "https://nypost.com/author/victoria-mcdonnell/feed/",
-      "https://nypost.com/author/will-feuer/feed/",
-      "https://nypost.com/business/feed/",
-      "https://nypost.com/covers/feed/",
-      "https://nypost.com/entertainment/feed/",
-      "https://nypost.com/fashion-and-beauty/feed/",
-      "https://nypost.com/fashion/feed/",
-      "https://nypost.com/feed/",
-      "https://nypost.com/horoscopes/cancer/feed/",
-      "https://nypost.com/horoscopes/feed/",
-      "https://nypost.com/lifestyle/feed/",
-      "https://nypost.com/living/feed/",
-      "https://nypost.com/media/feed/",
-      "https://nypost.com/metro/feed/",
-      "https://nypost.com/news/feed/",
-      "https://nypost.com/ny-next/feed/",
-      "https://nypost.com/opinion/feed/",
-      "https://nypost.com/personal-finance/feed/",
-      "https://nypost.com/photos/feed/",
-      "https://nypost.com/real-estate/feed/",
-      "https://nypost.com/sports-plus/feed/",
-      "https://nypost.com/sports/feed/",
-      "https://nypost.com/tag/crime/feed/",
-      "https://nypost.com/tag/food-trucks/feed/",
-      "https://nypost.com/tag/new-york-giants/feed/",
-      "https://nypost.com/tag/new-york-jets/feed/",
-      "https://nypost.com/tag/new-york-yankees/feed/",
-      "https://nypost.com/tag/personal-finance/feed/",
-      "https://nypost.com/tech/feed/",
-      "https://nypost.com/us-news/feed/",
-      "https://nypost.com/video/feed/",
-      "https://rss.acast.com/amazin-but-true",
-      "https://rss.acast.com/big-apple-buckets",
-      "https://rss.acast.com/blue-rush",
-      "https://rss.acast.com/gangs-all-here",
-      "https://rss.acast.com/jalen-rose-renaissance-man",
-      "https://rss.acast.com/pinstripe-pod",
-      "https://rss.acast.com/up-in-the-blue-seats"
+      "https://nypost.com/author/asia-grace/feed/"
     ],
     "obj.ca": [
       "https://obj.ca/feed/"
@@ -997,17 +647,11 @@
       "https://occ.ca/feed/"
     ],
     "oilersnation.com": [
-      "https://feeds.acast.com/public/shows/62964f337c35a20012bc23f1",
-      "https://oilersnation.com/2016/11/02/presented-by-finning-canada-new-podcast-wanye-speaks/feed/",
       "https://oilersnation.com/feed",
-      "https://oilersnation.com/feed/",
-      "https://thereallifepodcast.libsyn.com/rss"
+      "https://oilersnation.com/2016/11/02/presented-by-finning-canada-new-podcast-wanye-speaks/feed/"
     ],
     "oilprice.com": [
       "https://oilprice.com/rss/main"
-    ],
-    "oilprice.com:443": [
-      "https://oilprice.com:443/feed/rss.html"
     ],
     "open.alberta.ca": [
       "https://open.alberta.ca/blog/?feed=rss2"
@@ -1019,65 +663,40 @@
       "https://ottawa.ctvnews.ca/rss/ctv-news-ottawa-1.1245493"
     ],
     "outsideonline.com": [
-      "https://www.outsideonline.com/adventure-travel/feed/",
-      "https://www.outsideonline.com/adventure-travel/feed/?scope=anon",
-      "https://www.outsideonline.com/culture/feed/",
-      "https://www.outsideonline.com/culture/feed/?scope=anon",
-      "https://www.outsideonline.com/feed/",
-      "https://www.outsideonline.com/feed/?scope=anon",
-      "https://www.outsideonline.com/health/feed/",
-      "https://www.outsideonline.com/health/feed/?scope=anon",
-      "https://www.outsideonline.com/outdoor-adventure/feed/",
-      "https://www.outsideonline.com/outdoor-adventure/feed/?scope=anon",
-      "https://www.outsideonline.com/outdoor-gear/feed/",
-      "https://www.outsideonline.com/outdoor-gear/feed/?scope=anon",
-      "https://www.outsideonline.com/rss/adventure/rss.xml",
       "https://www.outsideonline.com/rss/all/rss.xml",
-      "https://www.outsideonline.com/rss/culture/rss.xml",
-      "https://www.outsideonline.com/rss/gear/rss.xml",
-      "https://www.outsideonline.com/rss/health/rss.xml",
-      "https://www.outsideonline.com/rss/travel/rss.xml",
-      "https://www.outsideonline.com/rss/video/rss.xml",
-      "https://www.outsideonline.com/video/feed/",
-      "https://www.outsideonline.com/video/feed/?scope=anon"
+      "https://www.outsideonline.com/culture/feed/",
+      "https://www.outsideonline.com/feed/",
+      "https://www.outsideonline.com/health/feed/",
+      "https://www.outsideonline.com/adventure-travel/feed/",
+      "https://www.outsideonline.com/culture/feed/?scope=anon",
+      "https://www.outsideonline.com/feed/?scope=anon",
+      "https://www.outsideonline.com/health/feed/?scope=anon"
     ],
     "paherald.sk.ca": [
       "https://paherald.sk.ca/feed/"
     ],
     "pembinavalleyonline.com": [
-      "https://pembinavalleyonline.com/rss/ag-news",
-      "https://pembinavalleyonline.com/rss/community",
-      "https://pembinavalleyonline.com/rss/funeral-announcements",
       "https://pembinavalleyonline.com/rss/local-news",
-      "https://pembinavalleyonline.com/rss/local-sports",
       "https://pembinavalleyonline.com/rss/national-news",
-      "https://pembinavalleyonline.com/rss/sponsored",
-      "https://www.pembinavalleyonline.com/rss/ag-news",
-      "https://www.pembinavalleyonline.com/rss/community",
-      "https://www.pembinavalleyonline.com/rss/funeral-announcements",
       "https://www.pembinavalleyonline.com/rss/local-news",
-      "https://www.pembinavalleyonline.com/rss/local-sports",
       "https://www.pembinavalleyonline.com/rss/national-news",
-      "https://www.pembinavalleyonline.com/rss/sponsored"
+      "https://pembinavalleyonline.com/rss/local-sports",
+      "https://www.pembinavalleyonline.com/rss/local-sports",
+      "https://pembinavalleyonline.com/rss/ag-news",
+      "https://pembinavalleyonline.com/rss/community"
     ],
     "people.utoronto.ca": [
       "https://people.utoronto.ca/feed/"
     ],
     "portageonline.com": [
-      "https://portageonline.com/rss/ag-news",
-      "https://portageonline.com/rss/community",
-      "https://portageonline.com/rss/funeral-announcements",
       "https://portageonline.com/rss/local-news",
-      "https://portageonline.com/rss/local-sports",
       "https://portageonline.com/rss/national-news",
-      "https://portageonline.com/rss/sponsored",
-      "https://www.portageonline.com/rss/ag-news",
-      "https://www.portageonline.com/rss/community",
-      "https://www.portageonline.com/rss/funeral-announcements",
       "https://www.portageonline.com/rss/local-news",
-      "https://www.portageonline.com/rss/local-sports",
       "https://www.portageonline.com/rss/national-news",
-      "https://www.portageonline.com/rss/sponsored"
+      "https://portageonline.com/rss/local-sports",
+      "https://www.portageonline.com/rss/local-sports",
+      "https://portageonline.com/rss/ag-news",
+      "https://portageonline.com/rss/community"
     ],
     "premium.boingboing.net": [
       "https://premium.boingboing.net/feed"
@@ -1090,9 +709,8 @@
     ],
     "progressiverailroading.com": [
       "http://www.progressiverailroading.com/rss/news.asp",
-      "http://www.progressiverailroading.com/rss/prnews.asp",
-      "https://www.progressiverailroading.com/rss/prarticles.asp",
       "https://www.progressiverailroading.com/rss/prnews.asp",
+      "https://www.progressiverailroading.com/rss/prarticles.asp",
       "https://www.progressiverailroading.com/rss/railprime.asp"
     ],
     "qsrmagazine.com": [
@@ -1120,10 +738,6 @@
       "https://www.recorder.ca/feed",
       "https://www.recorder.ca/feed/atom"
     ],
-    "recorder.ca:443": [
-      "https://www.recorder.ca:443/category/news/local-news/feed.xml",
-      "https://www.recorder.ca:443/feed"
-    ],
     "regina.ctvnews.ca": [
       "https://regina.ctvnews.ca/rss/ctv-news-regina-1.822371"
     ],
@@ -1144,173 +758,28 @@
       "https://www.screendaily.com/45202.rss"
     ],
     "seattletimes.com": [
-      "https://www.seattletimes.com/agriculture/feed/",
-      "https://www.seattletimes.com/amazon/feed/",
-      "https://www.seattletimes.com/author/bob-condotta/feed/",
-      "https://www.seattletimes.com/author/danny-westneat/feed/",
-      "https://www.seattletimes.com/author/jon-talton/feed/",
-      "https://www.seattletimes.com/author/jonathan-martin/feed/",
-      "https://www.seattletimes.com/author/kate-riley/feed/",
-      "https://www.seattletimes.com/author/larry-stone/feed/",
-      "https://www.seattletimes.com/author/mark-higgins/feed/",
-      "https://www.seattletimes.com/author/ron-judd/feed/",
-      "https://www.seattletimes.com/author/ryan-divish/feed/",
-      "https://www.seattletimes.com/author/thanh-tan/feed/",
-      "https://www.seattletimes.com/auto-racing/feed/",
-      "https://www.seattletimes.com/boeing-aerospace/feed/",
-      "https://www.seattletimes.com/books/feed/",
-      "https://www.seattletimes.com/business/agriculture/feed/",
-      "https://www.seattletimes.com/business/amazon/feed/",
-      "https://www.seattletimes.com/business/boeing-aerospace/feed/",
-      "https://www.seattletimes.com/business/feed/",
-      "https://www.seattletimes.com/business/microsoft/feed/",
-      "https://www.seattletimes.com/business/real-estate/feed/",
-      "https://www.seattletimes.com/business/retail/feed/",
-      "https://www.seattletimes.com/business/technology/feed/",
-      "https://www.seattletimes.com/classical-music/feed/",
-      "https://www.seattletimes.com/college/feed/",
-      "https://www.seattletimes.com/crime/feed/",
-      "https://www.seattletimes.com/dance/feed/",
-      "https://www.seattletimes.com/data/feed/",
-      "https://www.seattletimes.com/eastside/feed/",
-      "https://www.seattletimes.com/economy/feed/",
-      "https://www.seattletimes.com/education-lab/feed/",
-      "https://www.seattletimes.com/education/feed/",
-      "https://www.seattletimes.com/entertainment/feed/",
-      "https://www.seattletimes.com/events/feed/",
-      "https://www.seattletimes.com/fashion/feed/",
-      "https://www.seattletimes.com/feed/",
-      "https://www.seattletimes.com/fitness/feed/",
-      "https://www.seattletimes.com/food-drink/feed/",
-      "https://www.seattletimes.com/garden/feed/",
-      "https://www.seattletimes.com/golf/feed/",
-      "https://www.seattletimes.com/gonzaga-bulldogs/feed/",
-      "https://www.seattletimes.com/health/feed/",
-      "https://www.seattletimes.com/high-school/feed/",
-      "https://www.seattletimes.com/hockey/feed/",
       "https://www.seattletimes.com/home-decor/feed/",
-      "https://www.seattletimes.com/horse-racing/feed/",
-      "https://www.seattletimes.com/letters-to-the-editor/feed/",
-      "https://www.seattletimes.com/life/feed/",
-      "https://www.seattletimes.com/lifestyle/feed/",
-      "https://www.seattletimes.com/local-business/feed/",
-      "https://www.seattletimes.com/marijuana/feed/",
-      "https://www.seattletimes.com/mariners/feed/",
-      "https://www.seattletimes.com/markets/feed/",
-      "https://www.seattletimes.com/microsoft/feed/",
-      "https://www.seattletimes.com/movies/feed/",
-      "https://www.seattletimes.com/music/feed/",
-      "https://www.seattletimes.com/nation-world/feed/",
-      "https://www.seattletimes.com/nation-world/nation/feed/",
-      "https://www.seattletimes.com/nation-world/world/feed/",
-      "https://www.seattletimes.com/nation/feed/",
-      "https://www.seattletimes.com/nba/feed/",
-      "https://www.seattletimes.com/ncaa-tournament/feed/",
-      "https://www.seattletimes.com/northwest/feed/",
-      "https://www.seattletimes.com/obituaries/feed/",
-      "https://www.seattletimes.com/oddities/feed/",
-      "https://www.seattletimes.com/opinion/feed/",
-      "https://www.seattletimes.com/outdoors/feed/",
-      "https://www.seattletimes.com/pac-12/feed/",
-      "https://www.seattletimes.com/pacific-nw-magazine/feed/",
-      "https://www.seattletimes.com/photo-video/feed/",
-      "https://www.seattletimes.com/photo-video/video/feed/",
-      "https://www.seattletimes.com/photography/feed/",
+      "https://www.seattletimes.com/business/feed/",
       "https://www.seattletimes.com/politics/feed/",
-      "https://www.seattletimes.com/puget-sound/feed/",
-      "https://www.seattletimes.com/real-estate/feed/",
-      "https://www.seattletimes.com/reign/feed/",
-      "https://www.seattletimes.com/retail/feed/",
-      "https://www.seattletimes.com/science/feed/",
-      "https://www.seattletimes.com/seahawks/feed/",
-      "https://www.seattletimes.com/seattle-news/crime/feed/",
-      "https://www.seattletimes.com/seattle-news/data/feed/",
-      "https://www.seattletimes.com/seattle-news/eastside/feed/",
-      "https://www.seattletimes.com/seattle-news/education/feed/",
-      "https://www.seattletimes.com/seattle-news/feed/",
-      "https://www.seattletimes.com/seattle-news/health/feed/",
-      "https://www.seattletimes.com/seattle-news/law-justice/feed/",
-      "https://www.seattletimes.com/seattle-news/marijuana/feed/",
-      "https://www.seattletimes.com/seattle-news/northwest/feed/",
-      "https://www.seattletimes.com/seattle-news/obituaries/feed/",
-      "https://www.seattletimes.com/seattle-news/politics/feed/",
-      "https://www.seattletimes.com/seattle-news/puget-sound/feed/",
-      "https://www.seattletimes.com/seattle-news/transportation/feed/",
-      "https://www.seattletimes.com/seattle-university/feed/",
-      "https://www.seattletimes.com/snow-sports/feed/",
-      "https://www.seattletimes.com/sounders/feed/",
-      "https://www.seattletimes.com/special-reports/feed/",
-      "https://www.seattletimes.com/sports/feed/",
-      "https://www.seattletimes.com/starbucks/feed/",
-      "https://www.seattletimes.com/storm/feed/",
-      "https://www.seattletimes.com/tag/husky-headlines-podcast/feed/",
-      "https://www.seattletimes.com/tag/read-optional-football-podcast/feed/",
-      "https://www.seattletimes.com/technology/feed/",
-      "https://www.seattletimes.com/transportation/feed/",
-      "https://www.seattletimes.com/tv/feed/",
-      "https://www.seattletimes.com/uw-huskies/feed/",
-      "https://www.seattletimes.com/uw-husky-basketball/feed/",
-      "https://www.seattletimes.com/uw-husky-football/feed/",
-      "https://www.seattletimes.com/video-games/feed/",
-      "https://www.seattletimes.com/visual-arts/feed/",
-      "https://www.seattletimes.com/weather/feed/",
-      "https://www.seattletimes.com/wellness/feed/",
       "https://www.seattletimes.com/world-cup/feed/",
       "https://www.seattletimes.com/world/feed/",
-      "https://www.seattletimes.com/wsu-cougar-basketball/feed/",
-      "https://www.seattletimes.com/wsu-cougar-football/feed/",
-      "https://www.seattletimes.com/wsu-cougars/feed/"
+      "https://www.seattletimes.com/business/agriculture/feed/",
+      "https://www.seattletimes.com/business/amazon/feed/",
+      "https://www.seattletimes.com/business/microsoft/feed/"
     ],
     "securitysales.com": [
       "https://www.securitysales.com/category/news/feed/",
       "https://www.securitysales.com/feed/"
     ],
     "seekingalpha.com": [
-      "https://seekingalpha.com/api/sa/combined/AAPL.xml",
-      "https://seekingalpha.com/api/sa/combined/GE.xml",
-      "https://seekingalpha.com/api/sa/combined/TSLA.xml",
-      "https://seekingalpha.com/author/c-jessen.xml",
-      "https://seekingalpha.com/author/cestrian-capital-research.xml",
-      "https://seekingalpha.com/author/clem-chambers.xml",
-      "https://seekingalpha.com/author/dividend-sensei.xml",
-      "https://seekingalpha.com/author/etf-managers-group-etfmg.xml",
-      "https://seekingalpha.com/author/gen-alpha.xml",
-      "https://seekingalpha.com/author/hummingbird-insights-lp.xml",
-      "https://seekingalpha.com/author/investing-experts-podcast.xml",
-      "https://seekingalpha.com/author/jared-simons.xml",
-      "https://seekingalpha.com/author/jason-appel.xml",
-      "https://seekingalpha.com/author/john-m-mason.xml",
-      "https://seekingalpha.com/author/jussi-askola-cfa.xml",
-      "https://seekingalpha.com/author/jussi-askola.xml",
-      "https://seekingalpha.com/author/kennan-mell.xml",
-      "https://seekingalpha.com/author/leo-nelissen.xml",
-      "https://seekingalpha.com/author/mike-fay.xml",
-      "https://seekingalpha.com/author/ronald-surz.xml",
-      "https://seekingalpha.com/author/sa-investing-groups-roundtable-podcast.xml",
-      "https://seekingalpha.com/author/sa-marketplace-roundtable-podcast.xml",
-      "https://seekingalpha.com/author/sunrise-analysis.xml",
-      "https://seekingalpha.com/author/the-cannabis-investing-podcast.xml",
-      "https://seekingalpha.com/author/tradevestor.xml",
-      "https://seekingalpha.com/author/wolf-report.xml",
-      "https://seekingalpha.com/author/zach-bristow.xml",
-      "https://seekingalpha.com/feed.xml",
-      "https://seekingalpha.com/listing/most-popular-articles.xml",
-      "https://seekingalpha.com/market_currents.xml",
       "https://seekingalpha.com/news/crypto/feed",
-      "https://seekingalpha.com/news/crypto/feed.com",
-      "https://seekingalpha.com/sector/financial.xml",
-      "https://seekingalpha.com/sector/healthcare.xml",
-      "https://seekingalpha.com/sector/transcripts.xml",
-      "https://seekingalpha.com/sector/utilities.xml",
-      "https://seekingalpha.com/tag/editors-picks.xml",
-      "https://seekingalpha.com/tag/etf-portfolio-strategy.xml",
-      "https://seekingalpha.com/tag/forex.xml",
+      "https://seekingalpha.com/feed.xml",
       "https://seekingalpha.com/tag/india.xml",
-      "https://seekingalpha.com/tag/ipo-analysis.xml",
-      "https://seekingalpha.com/tag/israel.xml",
-      "https://seekingalpha.com/tag/japan.xml",
-      "https://seekingalpha.com/tag/long-ideas.xml",
-      "https://seekingalpha.com/tag/wall-st-breakfast.xml"
+      "https://seekingalpha.com/news/crypto/feed.com",
+      "https://seekingalpha.com/author/c-jessen.xml",
+      "https://seekingalpha.com/author/mike-fay.xml",
+      "https://seekingalpha.com/market_currents.xml",
+      "https://seekingalpha.com/tag/forex.xml"
     ],
     "services.rechargenews.com": [
       "https://services.rechargenews.com/api/feed/rss"
@@ -1319,9 +788,6 @@
       "https://www.simcoereformer.ca/category/news/local-news/feed.xml",
       "https://www.simcoereformer.ca/feed",
       "https://www.simcoereformer.ca/feed/atom"
-    ],
-    "simcoereformer.ca:443": [
-      "https://www.simcoereformer.ca:443/category/news/local-news/feed.xml"
     ],
     "southmuskoka.doppleronline.ca": [
       "https://southmuskoka.doppleronline.ca/feed/"
@@ -1339,24 +805,18 @@
       "https://www.statista.com/rss/studies"
     ],
     "stcatharinesstandard.ca": [
-      "http://www.stcatharinesstandard.ca/content/stcatharinesstandard/feed.RSSManagerServlet.articlestopstories.rss",
-      "https://www.stcatharinesstandard.ca/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://www.stcatharinesstandard.ca/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+      "http://www.stcatharinesstandard.ca/content/stcatharinesstandard/feed.RSSManagerServlet.articlestopstories.rss"
     ],
     "steinbachonline.com": [
-      "https://steinbachonline.com/rss/ag-news",
-      "https://steinbachonline.com/rss/community",
-      "https://steinbachonline.com/rss/funeral-announcements",
       "https://steinbachonline.com/rss/local-news",
-      "https://steinbachonline.com/rss/local-sports",
       "https://steinbachonline.com/rss/national-news",
-      "https://steinbachonline.com/rss/sponsored",
-      "https://www.steinbachonline.com/rss/ag-news",
-      "https://www.steinbachonline.com/rss/community",
-      "https://www.steinbachonline.com/rss/funeral-announcements",
       "https://www.steinbachonline.com/rss/local-news",
-      "https://www.steinbachonline.com/rss/local-sports",
       "https://www.steinbachonline.com/rss/national-news",
-      "https://www.steinbachonline.com/rss/sponsored"
+      "https://steinbachonline.com/rss/local-sports",
+      "https://www.steinbachonline.com/rss/local-sports",
+      "https://steinbachonline.com/rss/ag-news",
+      "https://steinbachonline.com/rss/community"
     ],
     "storeys.com": [
       "https://storeys.com/feeds/feed.rss"
@@ -1371,20 +831,14 @@
       "https://sunnybrook.ca/rss/feed.asp?f=3"
     ],
     "swiftcurrentonline.com": [
-      "https://swiftcurrentonline.com/rss/ag-news",
-      "https://swiftcurrentonline.com/rss/community",
-      "https://swiftcurrentonline.com/rss/funeral-announcements",
       "https://swiftcurrentonline.com/rss/local-news",
-      "https://swiftcurrentonline.com/rss/local-sports",
       "https://swiftcurrentonline.com/rss/national-news",
-      "https://swiftcurrentonline.com/rss/sponsored",
-      "https://www.swiftcurrentonline.com/rss/ag-news",
-      "https://www.swiftcurrentonline.com/rss/community",
-      "https://www.swiftcurrentonline.com/rss/funeral-announcements",
       "https://www.swiftcurrentonline.com/rss/local-news",
-      "https://www.swiftcurrentonline.com/rss/local-sports",
       "https://www.swiftcurrentonline.com/rss/national-news",
-      "https://www.swiftcurrentonline.com/rss/sponsored"
+      "https://swiftcurrentonline.com/rss/local-sports",
+      "https://www.swiftcurrentonline.com/rss/local-sports",
+      "https://swiftcurrentonline.com/rss/ag-news",
+      "https://swiftcurrentonline.com/rss/community"
     ],
     "thecjn.ca": [
       "https://thecjn.ca/feed/"
@@ -1396,39 +850,22 @@
       "https://thelogic.co/feed/"
     ],
     "thenarwhal.ca": [
-      "https://thenarwhal.ca/category/explainer/feed/",
-      "https://thenarwhal.ca/category/investigation/feed/",
-      "https://thenarwhal.ca/category/photo-essay/feed/",
       "https://thenarwhal.ca/feed/",
       "https://thenarwhal.ca/tag/alberta/feed/",
       "https://thenarwhal.ca/tag/b-c/feed/",
-      "https://thenarwhal.ca/tag/climate-change/feed/",
       "https://thenarwhal.ca/tag/extreme-heat/feed/",
       "https://thenarwhal.ca/tag/forestry/feed/",
       "https://thenarwhal.ca/tag/greenbelt/feed/",
-      "https://thenarwhal.ca/tag/indigenous-protected-areas/feed/",
-      "https://thenarwhal.ca/tag/indigenous-rights/feed/",
       "https://thenarwhal.ca/tag/lng/feed/",
-      "https://thenarwhal.ca/tag/manitoba/feed/",
-      "https://thenarwhal.ca/tag/mining/feed/",
-      "https://thenarwhal.ca/tag/oilsands/feed/",
-      "https://thenarwhal.ca/tag/ontario/feed/",
-      "https://thenarwhal.ca/tag/solutions/feed/",
-      "https://thenarwhal.ca/tag/water/feed/",
-      "https://thenarwhal.ca/tag/wildfire/feed/",
-      "https://thenarwhal.ca/tag/wildlife/feed/"
+      "https://thenarwhal.ca/tag/manitoba/feed/"
     ],
     "theobserver.ca": [
       "https://www.theobserver.ca/category/news/local-news/feed.xml",
       "https://www.theobserver.ca/feed"
     ],
-    "theobserver.ca:443": [
-      "https://www.theobserver.ca:443/category/news/local-news/feed.xml",
-      "https://www.theobserver.ca:443/feed/atom"
-    ],
     "thepeterboroughexaminer.com": [
-      "http://www.thepeterboroughexaminer.com/content/thepeterboroughexaminer/feed.RSSManagerServlet.articlestopstories.rss",
-      "https://www.thepeterboroughexaminer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://www.thepeterboroughexaminer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+      "http://www.thepeterboroughexaminer.com/content/thepeterboroughexaminer/feed.RSSManagerServlet.articlestopstories.rss"
     ],
     "thepioneerwoman.com": [
       "https://www.thepioneerwoman.com/rss/all.xml",
@@ -1438,44 +875,27 @@
       "https://thereallifepodcast.libsyn.com/rss"
     ],
     "therecord.com": [
+      "https://www.therecord.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
       "http://www.therecord.com/content/therecord/feed.RSSManagerServlet.articlestopstories.rss",
-      "http://www.therecord.com/content/therecord/feed.RSSManagerServlet.topstories.full.rss",
-      "https://www.therecord.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "http://www.therecord.com/content/therecord/feed.RSSManagerServlet.topstories.full.rss"
     ],
     "theseeker.ca": [
       "https://theseeker.ca/feed/"
     ],
     "thespec.com": [
+      "https://www.thespec.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
       "http://www.thespec.com/content/thespec/feed.RSSManagerServlet.articlestopstories.rss",
-      "http://www.thespec.com/content/thespec/feed.RSSManagerServlet.topstories.full.rss",
-      "https://www.thespec.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "http://www.thespec.com/content/thespec/feed.RSSManagerServlet.topstories.full.rss"
     ],
     "thestar.com": [
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.business.opinion.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.business.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.life.together.places.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.news.canada.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.news.gta.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.opinion.contributors.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.opinion.editorials.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.billionaire-murders.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.death-in-a-small-town.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.deepleftfield.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.first-generation.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.hustled.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.millennialmoney.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.next-rounds-on-me.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.responsible-investing.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.thismatters.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.podcasts.tokyodaily.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.sports.hockey.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articlestopstories.rss",
-      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.topstories.rss",
       "https://www.thestar.com/search/?f=rss&t=article&bl=2827101&l=20",
       "https://www.thestar.com/search/?f=rss&t=article&c=news*&l=50&s=start_time&sd=desc",
-      "https://www.thestar.com/search/?f=rss&t=article&c=news/gta*&l=50&s=start_time&sd=desc",
-      "https://www.thestar.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://www.thestar.com/search/?f=rss&t=article&c=news%2Fgta*&l=50&s=start_time&sd=desc",
+      "https://www.thestar.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.business.rss",
+      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.news.canada.rss",
+      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.news.gta.rss",
+      "http://www.thestar.com/content/thestar/feed.RSSManagerServlet.articlestopstories.rss"
     ],
     "thestarphoenix.com": [
       "https://thestarphoenix.com/feed",
@@ -1486,38 +906,17 @@
       "https://www.thesudburystar.com/feed",
       "https://www.thesudburystar.com/feed/atom"
     ],
-    "thesudburystar.com:443": [
-      "https://www.thesudburystar.com:443/category/news/local-news/feed.xml",
-      "https://www.thesudburystar.com:443/feed"
-    ],
     "thetravel.com": [
       "https://www.thetravel.com/feed/"
     ],
     "theturtleislandnews.com": [
-      "http://theturtleislandnews.com/index.php/feed/",
       "https://theturtleislandnews.com/index.php/feed/"
     ],
     "thetyee.ca": [
       "https://thetyee.ca/rss2.xml"
     ],
     "thewalrus.ca": [
-      "https://feeds.acast.com/public/shows/1cd77cef-9035-5b7f-9644-d861e596b93f",
-      "https://feeds.acast.com/public/shows/6414a91458a27300118ce935",
-      "https://feeds.acast.com/public/shows/6414aa13160af7001172147a",
-      "https://feeds.acast.com/public/shows/6414ad5d58a27300118dae2e",
-      "https://feeds.acast.com/public/shows/652edd5e0a6d2b00121ecfac",
-      "https://feeds.acast.com/public/shows/677d5284172a299f3111fb3a",
-      "https://feeds.acast.com/public/shows/67c8622e48f26a4bcaf389e5",
-      "https://feeds.acast.com/public/shows/67ffb7b0edf0112e5cd4d82c",
-      "https://feeds.libsyn.com/222305/rss",
-      "https://feeds.libsyn.com/301829/rss",
-      "https://feeds.libsyn.com/441693/rss",
-      "https://feeds.megaphone.fm/scotiabankedgeofenergy",
-      "https://feeds.redcircle.com/aa752667-e082-4be6-968b-fb260d4379b3",
-      "https://rss.acast.com/the-conversation-piece",
-      "https://rss.libsyn.com/shows/222305/destinations/1623050.xml",
-      "https://thewalrus.ca/feed/",
-      "https://watertalk.libsyn.com/rss"
+      "https://thewalrus.ca/feed/"
     ],
     "thezoereport.com": [
       "https://www.thezoereport.com/rss"
@@ -1529,11 +928,11 @@
       "https://tj.news/rss/telegraphjournal.xml"
     ],
     "tomshardware.com": [
-      "https://www.tomshardware.com/feeds.xml",
-      "https://www.tomshardware.com/feeds/all",
-      "https://www.tomshardware.com/feeds/articletype/news",
       "https://www.tomshardware.com/rss.xml",
-      "https://www.tomshardware.com/uk/feeds/all"
+      "https://www.tomshardware.com/feeds/all",
+      "https://www.tomshardware.com/uk/feeds/all",
+      "https://www.tomshardware.com/feeds/articletype/news",
+      "https://www.tomshardware.com/feeds.xml"
     ],
     "toronto.ca": [
       "https://www.toronto.ca/news/feed/"
@@ -1552,35 +951,34 @@
     ],
     "torontosun.com": [
       "https://torontosun.com/category/news/feed.xml",
-      "https://torontosun.com/category/opinion/feed.xml",
-      "https://torontosun.com/category/travel/feed.xml",
       "https://torontosun.com/feed",
-      "https://torontosun.com/feed/atom"
+      "https://torontosun.com/feed/atom",
+      "https://torontosun.com/category/opinion/feed.xml",
+      "https://torontosun.com/category/travel/feed.xml"
     ],
     "trreb.ca": [
       "https://trreb.ca/feed/",
       "https://trreb.ca/tag/blog/feed/"
     ],
     "truthout.org": [
-      "https://truthout.org/feed/?withoutcomments=1",
-      "https://truthout.org/latest/feed/"
+      "https://truthout.org/latest/feed/",
+      "https://truthout.org/feed/?withoutcomments=1"
     ],
     "ualberta.ca": [
-      "https://www.ualberta.ca/campus-community-recreation/drop-in/group-fitness.rss",
-      "https://www.ualberta.ca/campus-community-recreation/drop-in/swimming.rss"
+      "https://www.ualberta.ca/campus-community-recreation/drop-in/swimming.rss",
+      "https://www.ualberta.ca/campus-community-recreation/drop-in/group-fitness.rss"
     ],
     "universityaffairs.ca": [
       "https://www.universityaffairs.ca/news/media-scan/feed/"
     ],
     "uwaterloo.ca": [
-      "https://feeds.soundcloud.com/users/soundcloud:users:646618287/sounds.rss",
+      "https://uwaterloo.ca/news/news/news.xml",
       "https://uwaterloo.ca/events/events/events.xml",
-      "https://uwaterloo.ca/institute-for-quantum-computing/blog/blog.xml",
-      "https://uwaterloo.ca/news/news/news.xml"
+      "https://uwaterloo.ca/institute-for-quantum-computing/blog/blog.xml"
     ],
     "vancouver.ca": [
-      "https://vancouver.ca/events-html-rss.aspx",
-      "https://vancouver.ca/news-calendar/vancouver-news.rss"
+      "https://vancouver.ca/news-calendar/vancouver-news.rss",
+      "https://vancouver.ca/events-html-rss.aspx"
     ],
     "vancouverisland.ctvnews.ca": [
       "https://vancouverisland.ctvnews.ca/rss/ctv-vancouver-island-latest-news-1.1245414"
@@ -1620,8 +1018,7 @@
     ],
     "windsorstar.com": [
       "https://windsorstar.com/feed",
-      "https://windsorstar.com/feed/atom",
-      "https://windsorstar.com:443/feed"
+      "https://windsorstar.com/feed/atom"
     ],
     "winnipeg.ctvnews.ca": [
       "https://winnipeg.ctvnews.ca/rss/ctv-news-winnipeg-1.822382"
@@ -1635,19 +1032,14 @@
       "https://www.wkow.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc"
     ],
     "www.adirondackdailyenterprise.com": [
+      "https://subscribe.adirondackdailyenterprise.com/shop/feed/",
       "https://subscribe.adirondackdailyenterprise.com/brand/digital/feed/",
       "https://subscribe.adirondackdailyenterprise.com/brand/print/feed/",
-      "https://subscribe.adirondackdailyenterprise.com/product-category/adirondack-daily-enterprise/feed/",
-      "https://subscribe.adirondackdailyenterprise.com/shop/feed/"
+      "https://subscribe.adirondackdailyenterprise.com/product-category/adirondack-daily-enterprise/feed/"
     ],
     "www.alberta.ca": [
-      "https://open.alberta.ca/blog/?feed=rss2",
-      "https://www.alberta.ca/newsroom/newsroom.cfm"
-    ],
-    "www.allrecipes.com": [
-      "https://feeds-api.dotdashmeredith.com/v1/rss/google/afd5e9ea-c220-419e-9135-d8457772e240",
-      "https://feeds-api.dotdashmeredith.com/v1/rss/standard/9de4a71f-9f10-4ff2-adb9-2929724f3c53",
-      "https://feeds.distribution.dotdashmeredith.com/v3/rss/51ac80cf-247d-468b-ac72-58f647950059"
+      "https://www.alberta.ca/newsroom/newsroom.cfm",
+      "https://open.alberta.ca/blog/?feed=rss2"
     ],
     "www.amny.com": [
       "https://www.amny.com/feed/json/"
@@ -1660,102 +1052,14 @@
       "https://www.autoserviceworld.com/feed/"
     ],
     "www.bankofcanada.ca": [
-      "https://www.bankofcanada.ca/content_type/EPS/feed/",
-      "https://www.bankofcanada.ca/content_type/announcements/feed/",
-      "https://www.bankofcanada.ca/content_type/annual-report/feed/",
-      "https://www.bankofcanada.ca/content_type/bos/feed/",
-      "https://www.bankofcanada.ca/content_type/canadian-survey-of-consumer-expectations/feed/",
-      "https://www.bankofcanada.ca/content_type/disclosure-climate-related-risks/feed/",
-      "https://www.bankofcanada.ca/content_type/discussion-papers/feed/",
-      "https://www.bankofcanada.ca/content_type/financial-system-hub/feed/",
-      "https://www.bankofcanada.ca/content_type/financial-system-survey/feed/",
-      "https://www.bankofcanada.ca/content_type/fsr-article/feed/",
-      "https://www.bankofcanada.ca/content_type/fsr/feed/",
-      "https://www.bankofcanada.ca/content_type/market-participants-survey/feed/",
-      "https://www.bankofcanada.ca/content_type/media-advisories/feed/",
-      "https://www.bankofcanada.ca/content_type/mpr/feed/",
-      "https://www.bankofcanada.ca/content_type/notices/feed/",
-      "https://www.bankofcanada.ca/content_type/other/feed/",
-      "https://www.bankofcanada.ca/content_type/press-releases/feed/",
-      "https://www.bankofcanada.ca/content_type/press/feed/",
-      "https://www.bankofcanada.ca/content_type/publications/feed/",
-      "https://www.bankofcanada.ca/content_type/quarterly-financial-report/feed/",
-      "https://www.bankofcanada.ca/content_type/research,boc-review-article,fsr-article/feed/",
-      "https://www.bankofcanada.ca/content_type/research/feed/",
-      "https://www.bankofcanada.ca/content_type/selected-interviews/feed/",
-      "https://www.bankofcanada.ca/content_type/slos/feed/",
-      "https://www.bankofcanada.ca/content_type/speeches/feed/",
-      "https://www.bankofcanada.ca/content_type/staff-analytical-notes/feed/",
-      "https://www.bankofcanada.ca/content_type/summary-of-deliberations/feed/",
-      "https://www.bankofcanada.ca/content_type/technical-reports/feed/",
-      "https://www.bankofcanada.ca/content_type/upcoming-events/feed/",
-      "https://www.bankofcanada.ca/content_type/webcasts/feed/",
-      "https://www.bankofcanada.ca/content_type/working-papers/feed/",
-      "https://www.bankofcanada.ca/feed/?content_type=notices&post_type%5B0%5D=post&post_type%5B1%5D=page",
-      "https://www.bankofcanada.ca/feed/?utility=news",
-      "https://www.bankofcanada.ca/feed/?utility=news&post_type%5B0%5D=post&post_type%5B1%5D=page",
+      "https://www.bankofcanada.ca/topic/business-fluctuations-and-cycles/feed/",
       "https://www.bankofcanada.ca/topic/accessibility/feed/",
       "https://www.bankofcanada.ca/topic/asset-pricing/feed/",
-      "https://www.bankofcanada.ca/topic/balance-of-payments-and-components/feed/",
       "https://www.bankofcanada.ca/topic/bank-notes/feed/",
-      "https://www.bankofcanada.ca/topic/business-fluctuations-and-cycles/feed/",
-      "https://www.bankofcanada.ca/topic/central-bank-research/feed/",
       "https://www.bankofcanada.ca/topic/climate-change/feed/",
-      "https://www.bankofcanada.ca/topic/coronavirus-disease-covid-19/feed/",
       "https://www.bankofcanada.ca/topic/credibility/feed/",
-      "https://www.bankofcanada.ca/topic/credit-and-credit-aggregates/feed/",
-      "https://www.bankofcanada.ca/topic/credit-risk-management/feed/",
       "https://www.bankofcanada.ca/topic/cryptoassets/feed/",
-      "https://www.bankofcanada.ca/topic/cryptocurrencies/feed/",
-      "https://www.bankofcanada.ca/topic/cyber-defenses/feed/",
-      "https://www.bankofcanada.ca/topic/cyber-security/feed/",
-      "https://www.bankofcanada.ca/topic/debt-management/feed/",
-      "https://www.bankofcanada.ca/topic/development-economics/feed/",
-      "https://www.bankofcanada.ca/topic/digital-currencies/feed/",
-      "https://www.bankofcanada.ca/topic/domestic-demand-and-components/feed/",
-      "https://www.bankofcanada.ca/topic/econometric-and-statistical-methods/feed/",
-      "https://www.bankofcanada.ca/topic/economic-models/feed/",
-      "https://www.bankofcanada.ca/topic/exchange-rate-regimes/feed/",
-      "https://www.bankofcanada.ca/topic/exchange-rates/feed/",
-      "https://www.bankofcanada.ca/topic/expectations/feed/",
-      "https://www.bankofcanada.ca/topic/financial-institutions/feed/",
-      "https://www.bankofcanada.ca/topic/financial-markets/feed/",
-      "https://www.bankofcanada.ca/topic/financial-services/feed/",
-      "https://www.bankofcanada.ca/topic/financial-stability/feed/",
-      "https://www.bankofcanada.ca/topic/financial-system-regulation-and-policies/feed/",
-      "https://www.bankofcanada.ca/topic/firm-dynamics/feed/",
-      "https://www.bankofcanada.ca/topic/fiscal-policy/feed/",
-      "https://www.bankofcanada.ca/topic/foreign-reserves-management/feed/",
-      "https://www.bankofcanada.ca/topic/housing/feed/",
-      "https://www.bankofcanada.ca/topic/inflation-and-prices/feed/",
-      "https://www.bankofcanada.ca/topic/inflation-costs-and-benefits/feed/",
-      "https://www.bankofcanada.ca/topic/inflation-targets/feed/",
-      "https://www.bankofcanada.ca/topic/interest-rates/feed/",
-      "https://www.bankofcanada.ca/topic/international-financial-markets/feed/",
-      "https://www.bankofcanada.ca/topic/international-topics/feed/",
-      "https://www.bankofcanada.ca/topic/labour-markets/feed/",
-      "https://www.bankofcanada.ca/topic/lender-of-last-resort/feed/",
-      "https://www.bankofcanada.ca/topic/market-structure-and-pricing/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-aggregates/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-and-financial-indicators/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-conditions-index/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-policy-communications/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-policy-framework/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-policy-implementation/feed/",
-      "https://www.bankofcanada.ca/topic/monetary-policy/feed/",
-      "https://www.bankofcanada.ca/topic/payment-clearing-and-settlement-systems/feed/",
-      "https://www.bankofcanada.ca/topic/potential-output/feed/",
-      "https://www.bankofcanada.ca/topic/price-stability/feed/",
-      "https://www.bankofcanada.ca/topic/productivity/feed/",
-      "https://www.bankofcanada.ca/topic/recent-economic-and-financial-developments/feed/",
-      "https://www.bankofcanada.ca/topic/regional-economic-developments/feed/",
-      "https://www.bankofcanada.ca/topic/sectoral-balance-sheet/feed/",
-      "https://www.bankofcanada.ca/topic/service-sector/feed/",
-      "https://www.bankofcanada.ca/topic/trade-integration/feed/",
-      "https://www.bankofcanada.ca/topic/transmission-of-monetary-policy/feed/",
-      "https://www.bankofcanada.ca/topic/uncertainty-and-monetary-policy/feed/",
-      "https://www.bankofcanada.ca/topic/wholesale-funding/feed/",
-      "https://www.bankofcanada.ca/utility/news/feed/"
+      "https://www.bankofcanada.ca/topic/cryptocurrencies/feed/"
     ],
     "www.bayshorebroadcasting.ca": [
       "https://www.bayshorebroadcasting.ca/feed/"
@@ -1765,47 +1069,40 @@
       "https://www.baytoday.ca/rss/local-news"
     ],
     "www.benefitscanada.com": [
-      "https://www.benefitscanada.com/benefits/feed",
-      "https://www.benefitscanada.com/benefits/feed/",
-      "https://www.benefitscanada.com/canadian-investment-review/feed/",
-      "https://www.benefitscanada.com/feed",
-      "https://www.benefitscanada.com/feed/",
-      "https://www.benefitscanada.com/investments/feed",
       "https://www.benefitscanada.com/news/feed",
-      "https://www.benefitscanada.com/news/feed/",
+      "https://www.benefitscanada.com/benefits/feed",
+      "https://www.benefitscanada.com/feed",
       "https://www.benefitscanada.com/pensions/feed",
-      "https://www.benefitscanada.com/pensions/feed/"
+      "https://www.benefitscanada.com/investments/feed",
+      "https://www.benefitscanada.com/canadian-investment-review/feed/"
     ],
     "www.biv.com": [
-      "http://biv.com/rss",
-      "https://www.biv.com/rss"
+      "https://www.biv.com/rss",
+      "http://biv.com/rss"
     ],
     "www.blg.com": [
+      "https://www.blg.com/en/rss/news",
+      "https://www.blg.com/fr/rss/news",
       "https://www.blg.com/en/rss/deals-and-suits",
       "https://www.blg.com/en/rss/events",
       "https://www.blg.com/en/rss/insights",
       "https://www.blg.com/en/rss/media-coverage",
-      "https://www.blg.com/en/rss/news",
       "https://www.blg.com/fr/rss/deals-and-suits",
-      "https://www.blg.com/fr/rss/events",
-      "https://www.blg.com/fr/rss/insights",
-      "https://www.blg.com/fr/rss/media-coverage",
-      "https://www.blg.com/fr/rss/news"
+      "https://www.blg.com/fr/rss/events"
     ],
     "www.blogto.com": [
-      "http://feeds.feedburner.com/blogto",
-      "http://feeds.feedburner.com/blogto/",
-      "https://www.blogto.com/rss/articles.xml"
+      "https://www.blogto.com/rss/articles.xml",
+      "http://feeds.feedburner.com/blogto"
     ],
     "www.bollywoodhungama.com": [
       "https://www.bollywoodhungama.com/feed/",
+      "https://www.bollywoodhungama.com/rss/news.xml",
+      "https://www.bollywoodhungama.com/rss/news-bo-special-analysis.xml",
       "https://www.bollywoodhungama.com/rss/features.xml",
       "https://www.bollywoodhungama.com/rss/movie-preview.xml",
       "https://www.bollywoodhungama.com/rss/movie-release-date.xml",
       "https://www.bollywoodhungama.com/rss/movie-review.xml",
-      "https://www.bollywoodhungama.com/rss/music-review.xml",
-      "https://www.bollywoodhungama.com/rss/news-bo-special-analysis.xml",
-      "https://www.bollywoodhungama.com/rss/news.xml"
+      "https://www.bollywoodhungama.com/rss/music-review.xml"
     ],
     "www.bollywoodlife.com": [
       "https://www.bollywoodlife.com/feed/"
@@ -1818,32 +1115,18 @@
       "https://www.brantbeacon.ca/feed/"
     ],
     "www.broadwayworld.com": [
-      "http://feeds.feedburner.com/broadwayworldcomFeaturedContent",
-      "https://feeds.feedburner.com/broadwayworldcomFeaturedContent",
-      "https://www.broadwayworld.com/feed_all_bway.cfm"
+      "https://www.broadwayworld.com/feed_all_bway.cfm",
+      "https://feeds.feedburner.com/broadwayworldcomFeaturedContent"
     ],
     "www.brownfieldagnews.com": [
-      "http://brownfieldagnews.com/feed/",
-      "http://www.brownfieldagnews.com/feed/",
       "https://brownfieldagnews.com/feed/",
+      "https://www.brownfieldagnews.com/feed/",
       "https://brownfieldagnews.com/tag/animal-feed/feed/",
       "https://brownfieldagnews.com/tag/cattle-on-feed/feed/",
       "https://brownfieldagnews.com/tag/feed-costs/feed/",
       "https://brownfieldagnews.com/tag/feed-efficiency/feed/",
       "https://brownfieldagnews.com/tag/feed-mill/feed/",
-      "https://brownfieldagnews.com/tag/institute-for-feed-education-and-research/feed/",
-      "https://brownfieldagnews.com/tag/livestock-feed/feed/",
-      "https://brownfieldagnews.com/tag/on-feed/feed/",
-      "https://www.brownfieldagnews.com/feed/",
-      "https://www.brownfieldagnews.com/tag/animal-feed/feed/",
-      "https://www.brownfieldagnews.com/tag/cattle-on-feed/feed/",
-      "https://www.brownfieldagnews.com/tag/feed-costs/feed/",
-      "https://www.brownfieldagnews.com/tag/feed-efficiency/feed/",
-      "https://www.brownfieldagnews.com/tag/feed-mill/feed/",
-      "https://www.brownfieldagnews.com/tag/feed-the-children/feed/",
-      "https://www.brownfieldagnews.com/tag/institute-for-feed-education-and-research/feed/",
-      "https://www.brownfieldagnews.com/tag/livestock-feed/feed/",
-      "https://www.brownfieldagnews.com/tag/on-feed/feed/"
+      "https://brownfieldagnews.com/tag/livestock-feed/feed/"
     ],
     "www.caledonenterprise.com": [
       "https://www.caledonenterprise.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -1853,38 +1136,16 @@
       "https://www.campbellrivermirror.com/feed/"
     ],
     "www.canada.ca": [
+      "https://www.canada.ca/en/news/web-feeds/defence-security.atom.xml",
       "https://api.io.canada.ca/io-server/gc/news/en/v2?topic=nationalsecurityanddefence&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=National+security+and+defence",
       "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/esrvc-srvce/rss/chrts-eng.xml",
       "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/esrvc-srvce/rss/mdrm-eng.xml",
-      "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/cps-spc/pest-eng.xml",
-      "https://www.canada.ca/en/news/web-feeds/defence-security.atom.xml"
+      "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/rss/cps-spc/pest-eng.xml"
     ],
     "www.canadianarchitect.com": [
       "https://www.canadianarchitect.com/feed/"
     ],
     "www.castanetkamloops.net": [
-      "https://classifieds.castanet.net/external.php?type=RSS2",
-      "https://classifieds.castanet.net/rss.php?type=rss2",
-      "https://www.castanet.net/rss/mostrecent.xml",
-      "https://www.castanet.net/rss/page-1.xml",
-      "https://www.castanet.net/rss/page-10.xml",
-      "https://www.castanet.net/rss/page-101.xml",
-      "https://www.castanet.net/rss/page-11.xml",
-      "https://www.castanet.net/rss/page-2.xml",
-      "https://www.castanet.net/rss/page-21.xml",
-      "https://www.castanet.net/rss/page-3.xml",
-      "https://www.castanet.net/rss/page-4.xml",
-      "https://www.castanet.net/rss/page-48.xml",
-      "https://www.castanet.net/rss/page-5.xml",
-      "https://www.castanet.net/rss/page-6.xml",
-      "https://www.castanet.net/rss/page-61.xml",
-      "https://www.castanet.net/rss/page-7.xml",
-      "https://www.castanet.net/rss/page-8.xml",
-      "https://www.castanet.net/rss/page-86.xml",
-      "https://www.castanet.net/rss/page-87.xml",
-      "https://www.castanet.net/rss/page-91.xml",
-      "https://www.castanet.net/rss/topheadlines.xml",
-      "https://www.castanetkamloops.net/rss/kamloops-top-headlines.xml",
       "https://www.castanetkamloops.net/rss/mostrecent.xml",
       "https://www.castanetkamloops.net/rss/page-1.xml",
       "https://www.castanetkamloops.net/rss/page-10.xml",
@@ -1892,27 +1153,16 @@
       "https://www.castanetkamloops.net/rss/page-11.xml",
       "https://www.castanetkamloops.net/rss/page-2.xml",
       "https://www.castanetkamloops.net/rss/page-21.xml",
-      "https://www.castanetkamloops.net/rss/page-3.xml",
-      "https://www.castanetkamloops.net/rss/page-4.xml",
-      "https://www.castanetkamloops.net/rss/page-48.xml",
-      "https://www.castanetkamloops.net/rss/page-5.xml",
-      "https://www.castanetkamloops.net/rss/page-6.xml",
-      "https://www.castanetkamloops.net/rss/page-61.xml",
-      "https://www.castanetkamloops.net/rss/page-7.xml",
-      "https://www.castanetkamloops.net/rss/page-8.xml",
-      "https://www.castanetkamloops.net/rss/page-86.xml",
-      "https://www.castanetkamloops.net/rss/page-87.xml",
-      "https://www.castanetkamloops.net/rss/page-91.xml"
+      "https://www.castanetkamloops.net/rss/page-3.xml"
     ],
     "www.cathstan.org": [
-      "https://cathstan.org/content/feed",
-      "https://www.cathstan.org/all/rss"
+      "https://www.cathstan.org/all/rss",
+      "https://cathstan.org/content/feed"
     ],
     "www.cfo.com": [
       "https://www.cfo.com/feeds/news/"
     ],
     "www.chch.com": [
-      "https://chzwpenginestg.wpengine.com/feed/",
       "https://www.chch.com/feed/"
     ],
     "www.chowhound.com": [
@@ -1926,13 +1176,13 @@
       "https://www.cornwallnewswatch.com/feed/"
     ],
     "www.courtenay.ca": [
-      "https://www.courtenay.ca/EN/meta/events/data/events.rss",
-      "https://www.courtenay.ca/EN/meta/news/data/news.rss"
+      "https://www.courtenay.ca/EN/meta/news/data/news.rss",
+      "https://www.courtenay.ca/EN/meta/events/data/events.rss"
     ],
     "www.cp24.com": [
-      "https://www.cp24.com/rss/cp24-latest-videos-for-cfto-1.6557767",
+      "https://www.cp24.com/rss/top-stories-1.1129631",
       "https://www.cp24.com/rss/cp24-tonight-full-show-1.5421380",
-      "https://www.cp24.com/rss/top-stories-1.1129631"
+      "https://www.cp24.com/rss/cp24-latest-videos-for-cfto-1.6557767"
     ],
     "www.crea.ca": [
       "https://www.crea.ca/feed/realtime/"
@@ -1942,44 +1192,14 @@
       "https://www.createastir.ca/articles?format=rss"
     ],
     "www.ctvnews.ca": [
-      "https://atlantic.ctvnews.ca/rss/ctv-news-atlantic-public-rss-1.822315",
+      "https://www.ctvnews.ca/rss/business/ctv-news-business-headlines-1.867648",
+      "https://www.ctvnews.ca/rss/world/ctvnews-ca-world-public-rss-1.822289",
+      "https://www.ctvnews.ca/rss/politics/ctvnews-ca-politics-public-rss-1.822302",
+      "https://www.ctvnews.ca/rss/homepage-video-widget-ctv-news-video-network-1.5089339",
       "https://barrie.ctvnews.ca/rss/ctv-news-barrie-1.1293974",
       "https://bc.ctvnews.ca/rss/ctv-news-vancouver-1.822352",
       "https://calgary.ctvnews.ca/rss/ctv-news-calgary-1.822341",
-      "https://edmonton.ctvnews.ca/rss/ctv-news-edmonton-1.822347",
-      "https://kitchener.ctvnews.ca/rss/ctv-news-kitchener-1.822359",
-      "https://london.ctvnews.ca/rss/ctv-news-london-1.1073369",
-      "https://montreal.ctvnews.ca/rss/ctv-news-montreal-1.822366",
-      "https://northernontario.ctvnews.ca/rss/ctv-northern-ontario-latest-news-1.1245445",
-      "https://ottawa.ctvnews.ca/rss/ctv-news-ottawa-1.1245493",
-      "https://regina.ctvnews.ca/rss/ctv-news-regina-1.822371",
-      "https://saskatoon.ctvnews.ca/rss/ctv-news-saskatoon-1.822375",
-      "https://toronto.ctvnews.ca/rss/ctv-news-toronto-1.822319",
-      "https://vancouverisland.ctvnews.ca/rss/ctv-vancouver-island-latest-news-1.1245414",
-      "https://windsor.ctvnews.ca/rss/ctv-news-windsor-1.1073359",
-      "https://winnipeg.ctvnews.ca/rss/ctv-news-winnipeg-1.822382",
-      "https://www.ctvnews.ca/rss/autos/ctv-news-autos-1.867636",
-      "https://www.ctvnews.ca/rss/bell-mobility-covid-19-widget-1.4864414",
-      "https://www.ctvnews.ca/rss/business/ctv-news-business-headlines-1.867648",
-      "https://www.ctvnews.ca/rss/ctv-news-video-boa-1.5539997",
-      "https://www.ctvnews.ca/rss/ctv-news-weather-1.4134741",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-canada-public-rss-1.822284",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-covid-all-news-tag-driven-1.4866013",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-entertainment-public-rss-1.822292",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-health-public-rss-1.822299",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-politics-public-rss-1.822302",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-sci-tech-public-rss-1.822295",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009",
-      "https://www.ctvnews.ca/rss/ctvnews-ca-world-public-rss-1.822289",
-      "https://www.ctvnews.ca/rss/homepage-video-widget-ctv-news-video-network-1.5089339",
-      "https://www.ctvnews.ca/rss/lifestyle/ctv-news-lifestyle-1.3407722",
-      "https://www.ctvnews.ca/rss/most-watched-1.4108797",
-      "https://www.ctvnews.ca/rss/politics/ctvnews-ca-politics-public-rss-1.822302",
-      "https://www.ctvnews.ca/rss/sports/ctv-news-sports-1.3407726",
-      "https://www.ctvnews.ca/rss/test-feed-bell-mobility-1.4596727",
-      "https://www.ctvnews.ca/rss/video/ctv-news-on-the-go-bell-mobility-1.3090626",
-      "https://www.ctvnews.ca/rss/video/ctv-news-video-player-1.867553",
-      "https://www.ctvnews.ca/rss/world/ctvnews-ca-world-public-rss-1.822289"
+      "https://edmonton.ctvnews.ca/rss/ctv-news-edmonton-1.822347"
     ],
     "www.dal.ca": [
       "https://www.dal.ca/news.rss.html"
@@ -1990,57 +1210,42 @@
       "https://www.darkreading.com/rss_simple.asp?f_n=644"
     ],
     "www.dentons.com": [
-      "https://www.dentons.com/de/rss-feeds/events",
-      "https://www.dentons.com/de/rss-feeds/insights",
       "https://www.dentons.com/de/rss-feeds/news",
-      "https://www.dentons.com/en/rss-feeds/events",
-      "https://www.dentons.com/en/rss-feeds/insights",
-      "https://www.dentons.com/en/rss-feeds/insights.aspx",
       "https://www.dentons.com/en/rss-feeds/news",
-      "https://www.dentons.com/en/rss-feeds/news.aspx",
-      "https://www.dentons.com/es/rss-feeds/insights",
       "https://www.dentons.com/es/rss-feeds/news",
-      "https://www.dentons.com/fr-ca/rss-feeds/events",
-      "https://www.dentons.com/fr-ca/rss-feeds/insights",
       "https://www.dentons.com/fr-ca/rss-feeds/news",
-      "https://www.dentons.com/pl/rss-feeds/events",
-      "https://www.dentons.com/pl/rss-feeds/insights",
       "https://www.dentons.com/pl/rss-feeds/news",
-      "https://www.dentons.com/ru/rss-feeds/insights",
-      "https://www.dentons.com/zh/rss-feeds/insights"
+      "https://www.dentons.com/en/rss-feeds/news.aspx",
+      "https://www.dentons.com/de/rss-feeds/events",
+      "https://www.dentons.com/en/rss-feeds/events"
     ],
     "www.durhamregion.com": [
       "https://www.durhamregion.com/rss/latest",
       "https://www.durhamregion.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.ebmag.com": [
-      "https://www.ebmag.com/feed/",
-      "https://www.ebmag.com/topic/blog/feed/"
+      "https://www.ebmag.com/topic/blog/feed/",
+      "https://www.ebmag.com/feed/"
     ],
     "www.eng.mcmaster.ca": [
       "https://www.eng.mcmaster.ca/feed/"
     ],
     "www.foodmanufacturing.com": [
-      "https://www.foodmanufacturing.com/__rss/all-published-content.xml?input=%7B%22pagination%22:%7B%22limit%22:50%7D,%22contentTypes%22:%5B%22Article%22,%22News%22,%22Blog%22,%22PressRelease%22,%22Video%22%5D%7D",
-      "https://www.foodmanufacturing.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22:%22home%22%7D",
-      "https://www.foodmanufacturing.com:443/__rss/all-published-content.xml?input=%7B%22pagination%22:%7B%22limit%22:50%7D,%22contentTypes%22:%5B%22Article%22,%22News%22,%22Blog%22,%22PressRelease%22,%22Video%22%5D%7D",
-      "https://www.foodmanufacturing.com:443/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22:%22home%22%7D"
+      "https://www.foodmanufacturing.com/__rss/all-published-content.xml?input=%7B%22pagination%22%3A%7B%22limit%22%3A50%7D%2C%22contentTypes%22%3A%5B%22Article%22%2C%22News%22%2C%22Blog%22%2C%22PressRelease%22%2C%22Video%22%5D%7D",
+      "https://www.foodmanufacturing.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D"
     ],
     "www.foodprocessing.com": [
-      "https://www.foodprocessing.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22:%22home%22%7D",
-      "https://www.foodprocessing.com/home/rss"
+      "https://www.foodprocessing.com/home/rss",
+      "https://www.foodprocessing.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D"
     ],
     "www.fool.ca": [
-      "http://www.fool.ca/feed/",
       "https://www.fool.ca/feed/"
     ],
     "www.foreignaffairs.com": [
-      "https://feed.podbean.com/foreignaffairsmagazine/feed.xml",
-      "https://www.foreignaffairs.com/google-news-rss.xml",
-      "https://www.foreignaffairs.com/rss.xml"
+      "https://www.foreignaffairs.com/rss.xml",
+      "https://www.foreignaffairs.com/google-news-rss.xml"
     ],
     "www.goldmansachs.com": [
-      "https://feeds.megaphone.fm/GLD9218176758",
       "https://www.goldmansachs.com/careers/blog/index.rss",
       "https://www.goldmansachs.com/media-relations/press-releases-and-comments/current/index.rss"
     ],
@@ -2048,8 +1253,8 @@
       "https://www.gov.nt.ca/en/rss.xml"
     ],
     "www.grocerybusiness.ca": [
-      "https://www.grocerybusiness.ca/category/rss-featured/feed/",
-      "https://www.grocerybusiness.ca/feed/"
+      "https://www.grocerybusiness.ca/feed/",
+      "https://www.grocerybusiness.ca/category/rss-featured/feed/"
     ],
     "www.gtrmag.com": [
       "https://www.gtrmag.com/misc/feed.rss"
@@ -2058,13 +1263,13 @@
       "https://www.guelphhumber.ca/rss.xml"
     ],
     "www.gzeromedia.com": [
+      "https://www.gzeromedia.com/feeds/feed.rss",
       "https://www.gzeromedia.com/feeds/coronavirus.rss",
       "https://www.gzeromedia.com/feeds/energized.rss",
-      "https://www.gzeromedia.com/feeds/feed.rss",
-      "https://www.gzeromedia.com/feeds/gzero-world-podcast.rss",
-      "https://www.gzeromedia.com/feeds/living-beyond-borders-podcasts.rss",
       "https://www.gzeromedia.com/feeds/subscribe.rss",
-      "https://www.gzeromedia.com/feeds/us-elections.rss"
+      "https://www.gzeromedia.com/feeds/us-elections.rss",
+      "https://www.gzeromedia.com/feeds/gzero-world-podcast.rss",
+      "https://www.gzeromedia.com/feeds/living-beyond-borders-podcasts.rss"
     ],
     "www.hamilton.ca": [
       "https://www.hamilton.ca/rss.xml"
@@ -2077,26 +1282,23 @@
       "https://www.hcamag.com/us/rss"
     ],
     "www.hilltimes.com": [
-      "https://www.hilltimes.com/feed",
-      "https://www.hilltimes.com/feed/"
+      "https://www.hilltimes.com/feed"
     ],
     "www.insidehalton.com": [
       "https://www.insidehalton.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.intellinews.com": [
       "https://intellinews.com/feed",
-      "https://intellinews.com/feed/",
-      "https://www.intellinews.com/feed",
-      "https://www.intellinews.com/feed/"
+      "https://www.intellinews.com/feed"
     ],
     "www.ipolitics.ca": [
       "https://www.ipolitics.ca/feed/"
     ],
     "www.jurist.org": [
-      "https://www.jurist.org/feed/jurist-forum-feed",
       "https://www.jurist.org/news/feed/",
       "https://www.jurist.org/news/tag/domestic/feed/",
-      "https://www.jurist.org/news/tag/international/feed/"
+      "https://www.jurist.org/news/tag/international/feed/",
+      "https://www.jurist.org/feed/jurist-forum-feed"
     ],
     "www.kawartha411.ca": [
       "https://www.kawartha411.ca/feed/"
@@ -2111,8 +1313,8 @@
       "https://www.marketbeat.com/rss.ashx?type=headlines"
     ],
     "www.mcgill.ca": [
-      "https://www.mcgill.ca/channels/news_feeds/all/rss?type=announcement",
       "https://www.mcgill.ca/channels/news_feeds/all/rss?type=news",
+      "https://www.mcgill.ca/channels/news_feeds/all/rss?type=announcement",
       "https://www.mcgill.ca/oss/articles/rss"
     ],
     "www.med.ubc.ca": [
@@ -2122,202 +1324,86 @@
       "https://www.mission.ca/feed/"
     ],
     "www.montrealgazette.com": [
+      "https://montrealgazette.com/category/news/local-news/feed.xml",
       "https://montrealgazette.com/feed",
-      "https://montrealgazette.com/feed/atom",
-      "https://montrealgazette.com:443/category/news/local-news/feed.xml",
-      "https://montrealgazette.com:443/feed"
+      "https://montrealgazette.com/feed/atom"
     ],
     "www.motherjones.com": [
-      "http://feeds.feedburner.com/motherjones/feed",
-      "https://www.motherjones.com/blogs/mojo-wire/feed/",
-      "https://www.motherjones.com/criminal-justice/feed/",
-      "https://www.motherjones.com/feed/",
       "https://www.motherjones.com/politics/feed/",
       "https://www.motherjones.com/sections/Politics/feed/",
       "https://www.motherjones.com/topics/reveal-podcast/feed/",
-      "https://www.motherjones.com/topics/the-mother-jones-podcast/feed/"
+      "https://www.motherjones.com/topics/the-mother-jones-podcast/feed/",
+      "https://www.motherjones.com/feed/",
+      "https://www.motherjones.com/blogs/mojo-wire/feed/",
+      "https://www.motherjones.com/criminal-justice/feed/",
+      "http://feeds.feedburner.com/motherjones/feed"
     ],
     "www.mylethbridgenow.com": [
       "https://www.mylethbridgenow.com/feed/"
     ],
     "www.narcity.com": [
+      "https://www.narcity.com/feeds/news.rss",
+      "https://www.narcity.com/feeds/national/ca.rss",
       "https://www.narcity.com/feeds/feed.rss",
       "https://www.narcity.com/feeds/fr.rss",
-      "https://www.narcity.com/feeds/national/ca.rss",
-      "https://www.narcity.com/feeds/news.rss",
       "https://www.narcity.com/feeds/toronto.rss"
     ],
     "www.newscentermaine.com": [
-      "https://www.newscentermaine.com/feeds/syndication/rss/life",
       "https://www.newscentermaine.com/feeds/syndication/rss/news",
       "https://www.newscentermaine.com/feeds/syndication/rss/news/local/outreach/feed-maine",
+      "https://www.newscentermaine.com/feeds/syndication/rss/life",
       "https://www.newscentermaine.com/feeds/syndication/rss/weather",
       "https://www.newscentermaine.com/feeds/syndication/rss/weather/weather-blog"
     ],
     "www.nist.gov": [
-      "https://www.nist.gov/blogs/blogrige/rss.xml",
-      "https://www.nist.gov/blogs/caisi-research-blog/rss.xml",
-      "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml",
-      "https://www.nist.gov/blogs/manufacturing-innovation-blog/rss.xml",
-      "https://www.nist.gov/blogs/taking-measure/rss.xml",
-      "https://www.nist.gov/news-events/Advanced%20communications/rss.xml",
-      "https://www.nist.gov/news-events/Buildings%20and%20Construction/rss.xml",
-      "https://www.nist.gov/news-events/Mathematics%20and%20Statistics/rss.xml",
       "https://www.nist.gov/news-events/Neutron%20research/rss.xml",
-      "https://www.nist.gov/news-events/Performance%20excellence/rss.xml",
       "https://www.nist.gov/news-events/Public%20safety/rss.xml",
       "https://www.nist.gov/news-events/bioscience/rss.xml",
       "https://www.nist.gov/news-events/chemistry/rss.xml",
       "https://www.nist.gov/news-events/cybersecurity/rss.xml",
       "https://www.nist.gov/news-events/electronics/rss.xml",
       "https://www.nist.gov/news-events/energy/rss.xml",
-      "https://www.nist.gov/news-events/environment/rss.xml",
-      "https://www.nist.gov/news-events/events/rss.xml",
-      "https://www.nist.gov/news-events/fire/rss.xml",
-      "https://www.nist.gov/news-events/forensic%20science/rss.xml",
-      "https://www.nist.gov/news-events/health/rss.xml",
-      "https://www.nist.gov/news-events/information%20technology/rss.xml",
-      "https://www.nist.gov/news-events/manufacturing/rss.xml",
-      "https://www.nist.gov/news-events/materials/rss.xml",
-      "https://www.nist.gov/news-events/metrology/rss.xml",
-      "https://www.nist.gov/news-events/nanotechnology/rss.xml",
-      "https://www.nist.gov/news-events/news/rss.xml",
-      "https://www.nist.gov/news-events/physics/rss.xml",
-      "https://www.nist.gov/news-events/resilience/rss.xml",
-      "https://www.nist.gov/news-events/standards/rss.xml",
-      "https://www.nist.gov/news-events/transportation/rss.xml"
+      "https://www.nist.gov/news-events/environment/rss.xml"
     ],
     "www.nnsl.com": [
       "https://nnsl.com/feed/",
       "https://www.nnsl.com/feed/"
     ],
     "www.osler.com": [
+      "https://www.osler.com/en/feed/",
       "http://feeds.feedburner.com/canadianclassactiondefence/mnbN",
       "http://feeds.feedburner.com/employment-labour-law-blog-toac",
       "http://feeds.feedburner.com/riskandcrisismanagement/nvpf",
-      "http://feeds.feedburner.com/theconductofanappealblog",
-      "https://www.osler.com/en/feed/"
+      "http://feeds.feedburner.com/theconductofanappealblog"
     ],
     "www.outsideonline.com": [
-      "https://feeds.megaphone.fm/POM5001301518",
-      "https://www.outsideonline.com/adventure-travel/feed",
-      "https://www.outsideonline.com/adventure-travel/feed/",
-      "https://www.outsideonline.com/adventure-travel/feed/?scope=anon",
-      "https://www.outsideonline.com/adventure-travel/feed?scope=anon",
+      "https://www.outsideonline.com/rss/all/rss.xml",
       "https://www.outsideonline.com/culture/feed",
-      "https://www.outsideonline.com/culture/feed/",
+      "https://www.outsideonline.com/feed/",
+      "https://www.outsideonline.com/health/feed/",
+      "https://www.outsideonline.com/adventure-travel/feed",
       "https://www.outsideonline.com/culture/feed/?scope=anon",
       "https://www.outsideonline.com/culture/feed?scope=anon",
-      "https://www.outsideonline.com/feed/",
-      "https://www.outsideonline.com/feed/?scope=anon",
-      "https://www.outsideonline.com/feed?scope=anon",
-      "https://www.outsideonline.com/health/feed/",
-      "https://www.outsideonline.com/health/feed/?scope=anon",
-      "https://www.outsideonline.com/health/feed?scope=anon",
-      "https://www.outsideonline.com/outdoor-adventure/feed/",
-      "https://www.outsideonline.com/outdoor-adventure/feed/?scope=anon",
-      "https://www.outsideonline.com/outdoor-adventure/feed?scope=anon",
-      "https://www.outsideonline.com/outdoor-gear/feed/",
-      "https://www.outsideonline.com/outdoor-gear/feed/?scope=anon",
-      "https://www.outsideonline.com/outdoor-gear/feed?scope=anon",
-      "https://www.outsideonline.com/rss/adventure/rss.xml",
-      "https://www.outsideonline.com/rss/all/rss.xml",
-      "https://www.outsideonline.com/rss/culture/rss.xml",
-      "https://www.outsideonline.com/rss/gear/rss.xml",
-      "https://www.outsideonline.com/rss/health/rss.xml",
-      "https://www.outsideonline.com/rss/travel/rss.xml",
-      "https://www.outsideonline.com/rss/video/rss.xml",
-      "https://www.outsideonline.com/video/feed/",
-      "https://www.outsideonline.com/video/feed/?scope=anon",
-      "https://www.outsideonline.com/video/feed?scope=anon"
+      "https://www.outsideonline.com/feed/?scope=anon"
     ],
     "www.pcgamer.com": [
-      "https://audioboom.com/channels/4999138.rss",
-      "https://audioboom.com/channels/5024507.rss",
-      "https://audioboom.com/channels/5054633.rss",
-      "https://audioboom.com/channels/5090544.rss",
-      "https://audioboom.com/channels/5090626.rss",
-      "https://audioboom.com/channels/5114286.rss",
-      "https://audioboom.com/channels/5117675.rss",
-      "https://audioboom.com/channels/5118708.rss",
-      "https://audioboom.com/channels/5148356.rss",
-      "https://audioboom.com/channels/5155312.rss",
-      "https://blog.anchor.fm/create/rss.xml",
-      "https://blog.anchor.fm/grow/rss.xml",
-      "https://blog.anchor.fm/hip/rss.xml",
-      "https://blog.anchor.fm/share/rss.xml",
-      "https://blog.anchor.fm/updates/rss.xml",
-      "https://blog.audioboom.com/feed",
-      "https://blog.medium.com/feed",
-      "https://blog.medium.com/feed/tagged/company",
-      "https://blog.medium.com/feed/tagged/legal",
-      "https://de.blog.anchor.fm/create/rss.xml",
-      "https://de.blog.anchor.fm/grow/rss.xml",
-      "https://de.blog.anchor.fm/hip/rss.xml",
-      "https://de.blog.anchor.fm/share/rss.xml",
-      "https://de.blog.anchor.fm/updates/rss.xml",
-      "https://es.blog.anchor.fm/create/rss.xml",
-      "https://es.blog.anchor.fm/grow/rss.xml",
-      "https://es.blog.anchor.fm/hip/rss.xml",
-      "https://es.blog.anchor.fm/share/rss.xml",
-      "https://es.blog.anchor.fm/updates/rss.xml",
-      "https://feeds.megaphone.fm/GLT1158789509",
       "https://forums.pcgamer.com/forums/-/index.rss",
+      "https://www.pcgamer.com/feeds/articletype/news/",
       "https://forums.pcgamer.com/forums/chat-log-podcast.43/index.rss",
-      "https://fr.blog.anchor.fm/create/rss.xml",
-      "https://fr.blog.anchor.fm/grow/rss.xml",
-      "https://fr.blog.anchor.fm/hip/rss.xml",
-      "https://fr.blog.anchor.fm/share/rss.xml",
-      "https://fr.blog.anchor.fm/updates/rss.xml",
-      "https://id.blog.anchor.fm/create/rss.xml",
-      "https://id.blog.anchor.fm/grow/rss.xml",
-      "https://id.blog.anchor.fm/hip/rss.xml",
-      "https://id.blog.anchor.fm/share/rss.xml",
-      "https://it.blog.anchor.fm/create/rss.xml",
-      "https://it.blog.anchor.fm/grow/rss.xml",
-      "https://it.blog.anchor.fm/hip/rss.xml",
-      "https://it.blog.anchor.fm/share/rss.xml",
-      "https://it.blog.anchor.fm/updates/rss.xml",
-      "https://medium.com/feed/audioboom/tagged/audio",
-      "https://medium.com/feed/audioboom/tagged/best-practices",
-      "https://medium.com/feed/audioboom/tagged/buzzfeed",
-      "https://medium.com/feed/audioboom/tagged/editing",
-      "https://medium.com/feed/audioboom/tagged/embed-player",
-      "https://medium.com/feed/audioboom/tagged/huffington-post",
-      "https://medium.com/feed/audioboom/tagged/king-falls-am",
-      "https://medium.com/feed/audioboom/tagged/psychology",
-      "https://medium.com/feed/audioboom/tagged/stock-market",
-      "https://medium.com/feed/audioboom/tagged/studio",
-      "https://medium.com/feed/audioboom/tagged/technical-support",
-      "https://medium.com/feed/blog",
-      "https://medium.com/feed/blog/tagged/legal",
-      "https://medium.com/feed/blog/tagged/medium",
-      "https://medium.com/feed/blog/tagged/product",
-      "https://medium.com/feed/blog/tagged/publishing",
-      "https://medium.com/feed/blog/tagged/vulnerability",
-      "https://medium.com/feed/blog/tagged/what-were-reading",
-      "https://medium.com/feed/blog/tagged/words",
       "https://www.pcgamer.com/au/feeds.xml",
       "https://www.pcgamer.com/feeds.xml",
-      "https://www.pcgamer.com/feeds/articletype/news/",
-      "https://www.pcgamer.com/feeds/tag/gaming-industry/",
-      "https://www.pcgamer.com/uk/feeds.xml"
+      "https://www.pcgamer.com/uk/feeds.xml",
+      "https://www.pcgamer.com/feeds/tag/gaming-industry/"
     ],
     "www.pembinavalleyonline.com": [
-      "https://pembinavalleyonline.com/rss/ag-news",
-      "https://pembinavalleyonline.com/rss/community",
-      "https://pembinavalleyonline.com/rss/funeral-announcements",
       "https://pembinavalleyonline.com/rss/local-news",
-      "https://pembinavalleyonline.com/rss/local-sports",
       "https://pembinavalleyonline.com/rss/national-news",
-      "https://pembinavalleyonline.com/rss/sponsored",
-      "https://www.pembinavalleyonline.com/rss/ag-news",
-      "https://www.pembinavalleyonline.com/rss/community",
-      "https://www.pembinavalleyonline.com/rss/funeral-announcements",
       "https://www.pembinavalleyonline.com/rss/local-news",
-      "https://www.pembinavalleyonline.com/rss/local-sports",
       "https://www.pembinavalleyonline.com/rss/national-news",
-      "https://www.pembinavalleyonline.com/rss/sponsored"
+      "https://pembinavalleyonline.com/rss/local-sports",
+      "https://www.pembinavalleyonline.com/rss/local-sports",
+      "https://pembinavalleyonline.com/rss/ag-news",
+      "https://pembinavalleyonline.com/rss/community"
     ],
     "www.princegeorgecitizen.com": [
       "https://www.princegeorgecitizen.com/rss"
@@ -2327,254 +1413,19 @@
     ],
     "www.progressiverailroading.com": [
       "http://www.progressiverailroading.com/rss/news.asp",
-      "http://www.progressiverailroading.com/rss/prarticles.asp",
-      "http://www.progressiverailroading.com/rss/prnews.asp",
       "https://www.progressiverailroading.com/rss/prarticles.asp",
       "https://www.progressiverailroading.com/rss/prnews.asp",
       "https://www.progressiverailroading.com/rss/railprime.asp"
     ],
     "www.prweb.com": [
-      "http://www.prweb.com/rss2/bizstartup.xml",
-      "http://www.prweb.com/rss2/blogging.xml",
-      "http://www.prweb.com/rss2/indphvac.xml",
-      "http://www.prweb.com/rss2/scienceresearch.xml",
-      "http://www.prweb.com/rss2/technology.xml",
-      "https://www.prweb.com/atom10/9918directmarketing.xml",
-      "https://www.prweb.com/atom10/9944marriage.xml",
-      "https://www.prweb.com/atom10/9946taxes.xml",
-      "https://www.prweb.com/atom10/9964money.xml",
-      "https://www.prweb.com/atom10/9968pets.xml",
-      "https://www.prweb.com/atom10/9974techinfo.xml",
-      "https://www.prweb.com/atom10/9978loss.xml",
-      "https://www.prweb.com/atom10/aemuseums.xml",
-      "https://www.prweb.com/atom10/aerospacedefense.xml",
-      "https://www.prweb.com/atom10/agriculture.xml",
-      "https://www.prweb.com/atom10/americapost911.xml",
-      "https://www.prweb.com/atom10/artbooks.xml",
-      "https://www.prweb.com/atom10/bizecomm.xml",
-      "https://www.prweb.com/atom10/computeros.xml",
-      "https://www.prweb.com/atom10/computerprogram.xml",
-      "https://www.prweb.com/atom10/computers.xml",
-      "https://www.prweb.com/atom10/computersecurity.xml",
-      "https://www.prweb.com/atom10/computerutilities.xml",
-      "https://www.prweb.com/atom10/economy.xml",
-      "https://www.prweb.com/atom10/education.xml",
-      "https://www.prweb.com/atom10/educollege.xml",
-      "https://www.prweb.com/atom10/electronics.xml",
-      "https://www.prweb.com/atom10/electronicssemicond.xml",
-      "https://www.prweb.com/atom10/employmentcareers.xml",
-      "https://www.prweb.com/atom10/enviroalt.xml",
-      "https://www.prweb.com/atom10/fineart.xml",
       "https://www.prweb.com/atom10/homefinance.xml",
-      "https://www.prweb.com/atom10/homeinteriors.xml",
-      "https://www.prweb.com/atom10/homeparenting.xml",
-      "https://www.prweb.com/atom10/indphvac.xml",
-      "https://www.prweb.com/atom10/industry.xml",
-      "https://www.prweb.com/atom10/internet.xml",
-      "https://www.prweb.com/atom10/landscapinggardening.xml",
-      "https://www.prweb.com/atom10/miscellaneous.xml",
-      "https://www.prweb.com/atom10/opensource.xml",
-      "https://www.prweb.com/atom10/socmen.xml",
-      "https://www.prweb.com/atom10/software.xml",
-      "https://www.prweb.com/atom10/sportsgolf.xml",
-      "https://www.prweb.com/atom10/sportsolympics.xml",
-      "https://www.prweb.com/atom10/sportsoutdoors.xml",
-      "https://www.prweb.com/atom10/sportsrugby.xml",
-      "https://www.prweb.com/atom10/sportssoccer.xml",
-      "https://www.prweb.com/atom10/sportswater.xml",
-      "https://www.prweb.com/atom10/sportswinter.xml",
-      "https://www.prweb.com/atom10/techcomputer.xml",
-      "https://www.prweb.com/atom10/techentsoftware.xml",
-      "https://www.prweb.com/atom10/techgames.xml",
-      "https://www.prweb.com/atom10/techgaming.xml",
-      "https://www.prweb.com/atom10/techgov.xml",
-      "https://www.prweb.com/atom10/techhardware.xml",
-      "https://www.prweb.com/atom10/techindustrial.xml",
-      "https://www.prweb.com/atom10/techmobile.xml",
-      "https://www.prweb.com/atom10/techmultimedia.xml",
-      "https://www.prweb.com/atom10/technano.xml",
-      "https://www.prweb.com/atom10/technetworking.xml",
-      "https://www.prweb.com/atom10/technology.xml",
-      "https://www.prweb.com/atom10/techprinting.xml",
-      "https://www.prweb.com/atom10/techrobotics.xml",
-      "https://www.prweb.com/atom10/techsoftware.xml",
-      "https://www.prweb.com/atom10/techtelecom.xml",
-      "https://www.prweb.com/atom10/television.xml",
-      "https://www.prweb.com/atom10/weddingbridal.xml",
-      "https://www.prweb.com/rdf/9944marriage.xml",
-      "https://www.prweb.com/rdf/9946taxes.xml",
-      "https://www.prweb.com/rdf/9964money.xml",
-      "https://www.prweb.com/rdf/9968pets.xml",
-      "https://www.prweb.com/rdf/9974techinfo.xml",
-      "https://www.prweb.com/rdf/9978loss.xml",
-      "https://www.prweb.com/rdf/aerospacedefense.xml",
-      "https://www.prweb.com/rdf/aevideogames.xml",
-      "https://www.prweb.com/rdf/agriculture.xml",
-      "https://www.prweb.com/rdf/appareltextiles.xml",
-      "https://www.prweb.com/rdf/artbooks.xml",
-      "https://www.prweb.com/rdf/bizecomm.xml",
-      "https://www.prweb.com/rdf/computerprogram.xml",
-      "https://www.prweb.com/rdf/computersecurity.xml",
-      "https://www.prweb.com/rdf/computerutilities.xml",
-      "https://www.prweb.com/rdf/economy.xml",
-      "https://www.prweb.com/rdf/education.xml",
-      "https://www.prweb.com/rdf/electronics.xml",
-      "https://www.prweb.com/rdf/electronicssemicond.xml",
-      "https://www.prweb.com/rdf/employmentcareers.xml",
-      "https://www.prweb.com/rdf/enviroalt.xml",
       "https://www.prweb.com/rdf/home.xml",
       "https://www.prweb.com/rdf/homefinance.xml",
       "https://www.prweb.com/rdf/homeinteriors.xml",
       "https://www.prweb.com/rdf/homeparenting.xml",
-      "https://www.prweb.com/rdf/industry.xml",
-      "https://www.prweb.com/rdf/internet.xml",
-      "https://www.prweb.com/rdf/landscapinggardening.xml",
-      "https://www.prweb.com/rdf/lifestyle.xml",
-      "https://www.prweb.com/rdf/mednursing.xml",
-      "https://www.prweb.com/rdf/miscellaneous.xml",
-      "https://www.prweb.com/rdf/socmen.xml",
-      "https://www.prweb.com/rdf/software.xml",
-      "https://www.prweb.com/rdf/sportsmartialarts.xml",
-      "https://www.prweb.com/rdf/sportsolympics.xml",
-      "https://www.prweb.com/rdf/sportsrugby.xml",
-      "https://www.prweb.com/rdf/sportssoccer.xml",
-      "https://www.prweb.com/rdf/sportswater.xml",
-      "https://www.prweb.com/rdf/sportswinter.xml",
-      "https://www.prweb.com/rdf/techcomputer.xml",
-      "https://www.prweb.com/rdf/techentsoftware.xml",
-      "https://www.prweb.com/rdf/techgames.xml",
-      "https://www.prweb.com/rdf/techgaming.xml",
-      "https://www.prweb.com/rdf/techgov.xml",
-      "https://www.prweb.com/rdf/techhardware.xml",
-      "https://www.prweb.com/rdf/techindustrial.xml",
-      "https://www.prweb.com/rdf/techmobile.xml",
-      "https://www.prweb.com/rdf/techmultimedia.xml",
-      "https://www.prweb.com/rdf/technano.xml",
-      "https://www.prweb.com/rdf/technetworking.xml",
-      "https://www.prweb.com/rdf/technology.xml",
-      "https://www.prweb.com/rdf/techprinting.xml",
-      "https://www.prweb.com/rdf/techrobotics.xml",
-      "https://www.prweb.com/rdf/techsoftware.xml",
-      "https://www.prweb.com/rdf/techtelecom.xml",
-      "https://www.prweb.com/rdf/television.xml",
-      "https://www.prweb.com/rdf/weddingbridal.xml",
-      "https://www.prweb.com/rss/business-technology-latest-news/business-technology-latest-news-list.rss",
-      "https://www.prweb.com/rss/consumer-products-retail-latest-news/consumer-products-retail-latest-news-list.rss",
-      "https://www.prweb.com/rss/consumer-technology-latest-news/consumer-technology-latest-news-list.rss",
-      "https://www.prweb.com/rss/energy-latest-news/energy-latest-news-list.rss",
-      "https://www.prweb.com/rss/entertainment-media-latest-news/entertainment-media-latest-news-list.rss",
-      "https://www.prweb.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
-      "https://www.prweb.com/rss/general-business-latest-news/general-business-latest-news-list.rss",
-      "https://www.prweb.com/rss/health-latest-news/health-latest-news-list.rss",
-      "https://www.prweb.com/rss/heavy-industry-manufacturing-latest-news/heavy-industry-manufacturing-latest-news-list.rss",
-      "https://www.prweb.com/rss/multicultural-latest-news/multicultural-latest-news-list.rss",
-      "https://www.prweb.com/rss/news-releases-list.rss",
-      "https://www.prweb.com/rss/policy-public-interest-latest-news/policy-public-interest-latest-news-list.rss",
-      "https://www.prweb.com/rss/sports-latest-news/sports-latest-news-list.rss",
-      "https://www.prweb.com/rss/telecommunications-latest-news/telecommunications-latest-news-list.rss",
-      "https://www.prweb.com/rss2/9920entrepreneurs.xml",
-      "https://www.prweb.com/rss2/aemagazines.xml",
-      "https://www.prweb.com/rss2/aevideogames.xml",
-      "https://www.prweb.com/rss2/artbooks.xml",
-      "https://www.prweb.com/rss2/computermacintosh.xml",
-      "https://www.prweb.com/rss2/computerprogram.xml",
-      "https://www.prweb.com/rss2/computersecurity.xml",
-      "https://www.prweb.com/rss2/computerutilities.xml",
-      "https://www.prweb.com/rss2/daily.xml",
-      "https://www.prweb.com/rss2/electronics.xml",
-      "https://www.prweb.com/rss2/enviroanimal.xml",
       "https://www.prweb.com/rss2/homeschooling.xml",
-      "https://www.prweb.com/rss2/music.xml",
-      "https://www.prweb.com/rss2/software.xml",
-      "https://www.prweb.com/rss2/sportswinter.xml",
-      "https://www.prweb.com/rss2/techgames.xml",
-      "https://www.prweb.com/rss2/techgaming.xml",
-      "https://www.prweb.com/rss2/techhardware.xml",
-      "https://www.prweb.com/rss2/techindustrial.xml",
-      "https://www.prweb.com/rss2/techmobile.xml",
-      "https://www.prweb.com/rss2/technano.xml",
-      "https://www.prweb.com/rss2/technetworking.xml",
-      "https://www.prweb.com/rss2/technology.xml",
-      "https://www.prweb.com/rss2/techrobotics.xml",
-      "https://www.prweb.com/rss2/techsoftware.xml",
-      "https://www.prweb.com/rss2/techtelecom.xml",
-      "https://www.prweb.com/rss2/webmasters.xml",
-      "https://www.prweb.com/rss2a/3543183.xml",
-      "https://www.prweb.com/rss2a/3568643.xml",
-      "https://www.prweb.com/rss2a/3700033.xml",
-      "https://www.prweb.com/rss2a/3726872.xml",
-      "https://www.prweb.com/rss2a/3742276.xml",
-      "https://www.prweb.com/rss2a/3856288.xml",
-      "https://www.prweb.com/rss2a/3901504.xml",
-      "https://www.prweb.com/rss2a/3933972.xml",
-      "https://www.prweb.com/rss2a/4136618.xml",
-      "https://www.prweb.com/rss2a/4150066.xml",
-      "https://www.prweb.com/rss2a/854529.xml",
-      "https://www.prweb.com/xml/9920entrepreneurs.xml",
-      "https://www.prweb.com/xml/9944marriage.xml",
-      "https://www.prweb.com/xml/9946taxes.xml",
-      "https://www.prweb.com/xml/9964money.xml",
-      "https://www.prweb.com/xml/9968pets.xml",
-      "https://www.prweb.com/xml/9974techinfo.xml",
-      "https://www.prweb.com/xml/9978loss.xml",
-      "https://www.prweb.com/xml/aemagazines.xml",
-      "https://www.prweb.com/xml/aerospacedefense.xml",
-      "https://www.prweb.com/xml/aevideogames.xml",
-      "https://www.prweb.com/xml/agriculture.xml",
-      "https://www.prweb.com/xml/appareltextiles.xml",
-      "https://www.prweb.com/xml/artbooks.xml",
-      "https://www.prweb.com/xml/bizecomm.xml",
-      "https://www.prweb.com/xml/computeros.xml",
-      "https://www.prweb.com/xml/computerprogram.xml",
-      "https://www.prweb.com/xml/computers.xml",
-      "https://www.prweb.com/xml/computersecurity.xml",
-      "https://www.prweb.com/xml/computerutilities.xml",
-      "https://www.prweb.com/xml/daily.xml",
-      "https://www.prweb.com/xml/economy.xml",
-      "https://www.prweb.com/xml/education.xml",
-      "https://www.prweb.com/xml/electronics.xml",
-      "https://www.prweb.com/xml/employmentcareers.xml",
-      "https://www.prweb.com/xml/enviroalt.xml",
       "https://www.prweb.com/xml/homefinance.xml",
-      "https://www.prweb.com/xml/homeinteriors.xml",
-      "https://www.prweb.com/xml/homeparenting.xml",
-      "https://www.prweb.com/xml/indfood.xml",
-      "https://www.prweb.com/xml/industry.xml",
-      "https://www.prweb.com/xml/internet.xml",
-      "https://www.prweb.com/xml/landscapinggardening.xml",
-      "https://www.prweb.com/xml/lifestyle.xml",
-      "https://www.prweb.com/xml/mednursing.xml",
-      "https://www.prweb.com/xml/medpediatrics.xml",
-      "https://www.prweb.com/xml/medsurgery.xml",
-      "https://www.prweb.com/xml/politics.xml",
-      "https://www.prweb.com/xml/prwebmain.xml",
-      "https://www.prweb.com/xml/religionjewish.xml",
-      "https://www.prweb.com/xml/socmen.xml",
-      "https://www.prweb.com/xml/software.xml",
-      "https://www.prweb.com/xml/sportshunting.xml",
-      "https://www.prweb.com/xml/sportsmartialarts.xml",
-      "https://www.prweb.com/xml/sportsolympics.xml",
-      "https://www.prweb.com/xml/sportsoutdoors.xml",
-      "https://www.prweb.com/xml/sportsrugby.xml",
-      "https://www.prweb.com/xml/sportssoccer.xml",
-      "https://www.prweb.com/xml/sportswater.xml",
-      "https://www.prweb.com/xml/sportswinter.xml",
-      "https://www.prweb.com/xml/techcomputer.xml",
-      "https://www.prweb.com/xml/techentsoftware.xml",
-      "https://www.prweb.com/xml/techgames.xml",
-      "https://www.prweb.com/xml/techgaming.xml",
-      "https://www.prweb.com/xml/techgov.xml",
-      "https://www.prweb.com/xml/techhardware.xml",
-      "https://www.prweb.com/xml/techindustrial.xml",
-      "https://www.prweb.com/xml/techmobile.xml",
-      "https://www.prweb.com/xml/techmultimedia.xml",
-      "https://www.prweb.com/xml/technano.xml",
-      "https://www.prweb.com/xml/technetworking.xml",
-      "https://www.prweb.com/xml/technology.xml",
-      "https://www.prweb.com/xml/techprinting.xml",
-      "https://www.prweb.com/xml/techsoftware.xml",
-      "https://www.prweb.com/xml/techtelecom.xml",
-      "https://www.prweb.com/xml/weddingbridal.xml"
+      "https://www.prweb.com/xml/homeinteriors.xml"
     ],
     "www.qsrmagazine.com": [
       "https://www.qsrmagazine.com/feed/",
@@ -2599,204 +1450,56 @@
     "www.recorder.ca": [
       "https://www.recorder.ca/category/news/local-news/feed.xml",
       "https://www.recorder.ca/feed",
-      "https://www.recorder.ca/feed/atom",
-      "https://www.recorder.ca:443/category/news/local-news/feed.xml",
-      "https://www.recorder.ca:443/feed"
+      "https://www.recorder.ca/feed/atom"
     ],
     "www.saltwire.com": [
+      "https://www.saltwire.com/feed/atom",
       "https://www.saltwire.com/category/newfoundland-labrador/feed.xml",
       "https://www.saltwire.com/category/nova-scotia/halifax/feed.xml",
-      "https://www.saltwire.com/category/prince-edward-island/feed.xml",
-      "https://www.saltwire.com/feed/atom"
+      "https://www.saltwire.com/category/prince-edward-island/feed.xml"
     ],
     "www.screendaily.com": [
       "https://www.screendaily.com/45187.rss",
       "https://www.screendaily.com/45202.rss"
     ],
     "www.seattletimes.com": [
-      "https://www.seattletimes.com/agriculture/feed/",
-      "https://www.seattletimes.com/amazon/feed/",
-      "https://www.seattletimes.com/author/bob-condotta/feed/",
-      "https://www.seattletimes.com/author/danny-westneat/feed/",
-      "https://www.seattletimes.com/author/jon-talton/feed/",
-      "https://www.seattletimes.com/author/jonathan-martin/feed/",
-      "https://www.seattletimes.com/author/kate-riley/feed/",
-      "https://www.seattletimes.com/author/larry-stone/feed/",
-      "https://www.seattletimes.com/author/mark-higgins/feed/",
-      "https://www.seattletimes.com/author/ron-judd/feed/",
-      "https://www.seattletimes.com/author/ryan-divish/feed/",
-      "https://www.seattletimes.com/author/thanh-tan/feed/",
-      "https://www.seattletimes.com/auto-racing/feed/",
-      "https://www.seattletimes.com/boeing-aerospace/feed/",
-      "https://www.seattletimes.com/books/feed/",
-      "https://www.seattletimes.com/business/agriculture/feed/",
-      "https://www.seattletimes.com/business/amazon/feed/",
-      "https://www.seattletimes.com/business/boeing-aerospace/feed/",
-      "https://www.seattletimes.com/business/feed/",
-      "https://www.seattletimes.com/business/microsoft/feed/",
-      "https://www.seattletimes.com/business/real-estate/feed/",
-      "https://www.seattletimes.com/business/retail/feed/",
-      "https://www.seattletimes.com/business/technology/feed/",
-      "https://www.seattletimes.com/classical-music/feed/",
-      "https://www.seattletimes.com/college/feed/",
-      "https://www.seattletimes.com/crime/feed/",
-      "https://www.seattletimes.com/dance/feed/",
-      "https://www.seattletimes.com/data/feed/",
-      "https://www.seattletimes.com/eastside/feed/",
-      "https://www.seattletimes.com/economy/feed/",
-      "https://www.seattletimes.com/education-lab/feed/",
-      "https://www.seattletimes.com/education/feed/",
-      "https://www.seattletimes.com/entertainment/feed/",
-      "https://www.seattletimes.com/events/feed/",
-      "https://www.seattletimes.com/fashion/feed/",
-      "https://www.seattletimes.com/feed/",
-      "https://www.seattletimes.com/fitness/feed/",
-      "https://www.seattletimes.com/food-drink/feed/",
-      "https://www.seattletimes.com/garden/feed/",
-      "https://www.seattletimes.com/golf/feed/",
-      "https://www.seattletimes.com/gonzaga-bulldogs/feed/",
-      "https://www.seattletimes.com/health/feed/",
-      "https://www.seattletimes.com/high-school/feed/",
-      "https://www.seattletimes.com/hockey/feed/",
       "https://www.seattletimes.com/home-decor/feed/",
-      "https://www.seattletimes.com/horse-racing/feed/",
-      "https://www.seattletimes.com/letters-to-the-editor/feed/",
-      "https://www.seattletimes.com/life/feed/",
-      "https://www.seattletimes.com/lifestyle/feed/",
-      "https://www.seattletimes.com/local-business/feed/",
-      "https://www.seattletimes.com/marijuana/feed/",
-      "https://www.seattletimes.com/mariners/feed/",
-      "https://www.seattletimes.com/markets/feed/",
-      "https://www.seattletimes.com/microsoft/feed/",
-      "https://www.seattletimes.com/movies/feed/",
-      "https://www.seattletimes.com/music/feed/",
-      "https://www.seattletimes.com/nation-world/feed/",
-      "https://www.seattletimes.com/nation-world/nation/feed/",
-      "https://www.seattletimes.com/nation-world/world/feed/",
-      "https://www.seattletimes.com/nation/feed/",
-      "https://www.seattletimes.com/nba/feed/",
-      "https://www.seattletimes.com/ncaa-tournament/feed/",
-      "https://www.seattletimes.com/northwest/feed/",
-      "https://www.seattletimes.com/obituaries/feed/",
-      "https://www.seattletimes.com/oddities/feed/",
-      "https://www.seattletimes.com/opinion/feed/",
-      "https://www.seattletimes.com/outdoors/feed/",
-      "https://www.seattletimes.com/pac-12/feed/",
-      "https://www.seattletimes.com/pacific-nw-magazine/feed/",
-      "https://www.seattletimes.com/photo-video/feed/",
-      "https://www.seattletimes.com/photo-video/video/feed/",
-      "https://www.seattletimes.com/photography/feed/",
+      "https://www.seattletimes.com/business/feed/",
       "https://www.seattletimes.com/politics/feed/",
-      "https://www.seattletimes.com/puget-sound/feed/",
-      "https://www.seattletimes.com/real-estate/feed/",
-      "https://www.seattletimes.com/reign/feed/",
-      "https://www.seattletimes.com/retail/feed/",
-      "https://www.seattletimes.com/science/feed/",
-      "https://www.seattletimes.com/seahawks/feed/",
-      "https://www.seattletimes.com/seattle-news/crime/feed/",
-      "https://www.seattletimes.com/seattle-news/data/feed/",
-      "https://www.seattletimes.com/seattle-news/eastside/feed/",
-      "https://www.seattletimes.com/seattle-news/education/feed/",
-      "https://www.seattletimes.com/seattle-news/feed/",
-      "https://www.seattletimes.com/seattle-news/health/feed/",
-      "https://www.seattletimes.com/seattle-news/law-justice/feed/",
-      "https://www.seattletimes.com/seattle-news/marijuana/feed/",
-      "https://www.seattletimes.com/seattle-news/northwest/feed/",
-      "https://www.seattletimes.com/seattle-news/obituaries/feed/",
-      "https://www.seattletimes.com/seattle-news/politics/feed/",
-      "https://www.seattletimes.com/seattle-news/puget-sound/feed/",
-      "https://www.seattletimes.com/seattle-news/transportation/feed/",
-      "https://www.seattletimes.com/seattle-university/feed/",
-      "https://www.seattletimes.com/snow-sports/feed/",
-      "https://www.seattletimes.com/sounders/feed/",
-      "https://www.seattletimes.com/special-reports/feed/",
-      "https://www.seattletimes.com/sports/feed/",
-      "https://www.seattletimes.com/sports/washington-huskies-football/feed/",
-      "https://www.seattletimes.com/starbucks/feed/",
-      "https://www.seattletimes.com/storm/feed/",
-      "https://www.seattletimes.com/tag/husky-headlines-podcast/feed/",
-      "https://www.seattletimes.com/tag/read-optional-football-podcast/feed/",
-      "https://www.seattletimes.com/technology/feed/",
-      "https://www.seattletimes.com/transportation/feed/",
-      "https://www.seattletimes.com/tv/feed/",
-      "https://www.seattletimes.com/uw-huskies/feed/",
-      "https://www.seattletimes.com/uw-husky-basketball/feed/",
-      "https://www.seattletimes.com/uw-husky-football/feed/",
-      "https://www.seattletimes.com/video-games/feed/",
-      "https://www.seattletimes.com/visual-arts/feed/",
-      "https://www.seattletimes.com/weather/feed/",
-      "https://www.seattletimes.com/wellness/feed/",
       "https://www.seattletimes.com/world-cup/feed/",
       "https://www.seattletimes.com/world/feed/",
-      "https://www.seattletimes.com/wsu-cougar-basketball/feed/",
-      "https://www.seattletimes.com/wsu-cougar-football/feed/",
-      "https://www.seattletimes.com/wsu-cougars/feed/"
+      "https://www.seattletimes.com/business/agriculture/feed/",
+      "https://www.seattletimes.com/business/amazon/feed/",
+      "https://www.seattletimes.com/business/microsoft/feed/"
     ],
     "www.securitysales.com": [
-      "http://feeds.feedburner.com/SecuritySalesIntegration",
-      "http://feeds.feedburner.com/SecuritySalesIntegration-AccessControl",
-      "http://feeds.feedburner.com/SecuritySalesIntegration-Automation",
-      "http://feeds.feedburner.com/SecuritySalesIntegration-Business",
-      "http://feeds.feedburner.com/SecuritySalesIntegration-FireIntrusion",
-      "http://feeds.feedburner.com/SecuritySalesIntegration-News",
-      "http://feeds.feedburner.com/SecuritySalesIntegration-SystemsIntegration",
-      "http://feeds.feedburner.com/SecuritySalesIntegration-VideoSurveillance",
+      "https://www.securitysales.com/category/news/feed/",
+      "https://www.securitysales.com/feed/",
       "https://feeds.feedburner.com/SecuritySalesIntegration",
+      "https://feeds.feedburner.com/SecuritySalesIntegration-News",
       "https://feeds.feedburner.com/SecuritySalesIntegration-AccessControl",
       "https://feeds.feedburner.com/SecuritySalesIntegration-Automation",
       "https://feeds.feedburner.com/SecuritySalesIntegration-Business",
-      "https://feeds.feedburner.com/SecuritySalesIntegration-FireIntrusion",
-      "https://feeds.feedburner.com/SecuritySalesIntegration-News",
-      "https://feeds.feedburner.com/SecuritySalesIntegration-SystemsIntegration",
-      "https://feeds.feedburner.com/SecuritySalesIntegration-VideoSurveillance",
-      "https://www.securitysales.com/category/news/feed/",
-      "https://www.securitysales.com/feed/"
+      "https://feeds.feedburner.com/SecuritySalesIntegration-FireIntrusion"
     ],
     "www.sevendaysvt.com": [
       "https://www.sevendaysvt.com/feed/",
       "https://www.sevendaysvt.com/vermont/Rss.xml"
     ],
     "www.shopify.com": [
-      "https://www.shopify.com.br/blog.atom",
-      "https://www.shopify.com.co/blog.atom",
       "https://www.shopify.com/blog.atom",
       "https://www.shopify.com/br/blog.atom",
-      "https://www.shopify.com/br/content-services/feeds/blog.atom",
       "https://www.shopify.com/ca/blog.atom",
-      "https://www.shopify.com/ca/content-services/feeds/blog.atom",
-      "https://www.shopify.com/content-services/feeds/blog.atom",
-      "https://www.shopify.com/content-services/feeds/enterprise.atom",
-      "https://www.shopify.com/content-services/feeds/partners.atom",
       "https://www.shopify.com/enterprise/feed.atom",
       "https://www.shopify.com/es/blog.atom",
-      "https://www.shopify.com/es/content-services/feeds/blog.atom",
       "https://www.shopify.com/fr/blog.atom",
-      "https://www.shopify.com/fr/content-services/feeds/blog.atom",
       "https://www.shopify.com/hk-en/blog.atom",
-      "https://www.shopify.com/hk-en/content-services/feeds/blog.atom",
-      "https://www.shopify.com/ie/blog.atom",
-      "https://www.shopify.com/ie/content-services/feeds/blog.atom",
-      "https://www.shopify.com/my/blog.atom",
-      "https://www.shopify.com/my/content-services/feeds/blog.atom",
-      "https://www.shopify.com/ng/blog.atom",
-      "https://www.shopify.com/ng/content-services/feeds/blog.atom",
-      "https://www.shopify.com/nz/blog.atom",
-      "https://www.shopify.com/nz/content-services/feeds/blog.atom",
-      "https://www.shopify.com/ph/blog.atom",
-      "https://www.shopify.com/ph/content-services/feeds/blog.atom",
-      "https://www.shopify.com/retail.atom",
-      "https://www.shopify.com/sg/blog.atom",
-      "https://www.shopify.com/sg/content-services/feeds/blog.atom",
-      "https://www.shopify.com/uk/blog.atom",
-      "https://www.shopify.com/uk/content-services/feeds/blog.atom",
-      "https://www.shopify.com/za/blog.atom",
-      "https://www.shopify.com/za/content-services/feeds/blog.atom"
+      "https://www.shopify.com/ie/blog.atom"
     ],
     "www.simcoereformer.ca": [
       "https://www.simcoereformer.ca/category/news/local-news/feed.xml",
       "https://www.simcoereformer.ca/feed",
-      "https://www.simcoereformer.ca/feed/atom",
-      "https://www.simcoereformer.ca:443/category/news/local-news/feed.xml"
+      "https://www.simcoereformer.ca/feed/atom"
     ],
     "www.sportico.com": [
       "https://www.sportico.com/c/business/feed/",
@@ -2810,24 +1513,18 @@
       "https://www.statista.com/rss/studies"
     ],
     "www.stcatharinesstandard.ca": [
-      "http://www.stcatharinesstandard.ca/content/stcatharinesstandard/feed.RSSManagerServlet.articlestopstories.rss",
-      "https://www.stcatharinesstandard.ca/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://www.stcatharinesstandard.ca/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+      "http://www.stcatharinesstandard.ca/content/stcatharinesstandard/feed.RSSManagerServlet.articlestopstories.rss"
     ],
     "www.steinbachonline.com": [
-      "https://steinbachonline.com/rss/ag-news",
-      "https://steinbachonline.com/rss/community",
-      "https://steinbachonline.com/rss/funeral-announcements",
       "https://steinbachonline.com/rss/local-news",
-      "https://steinbachonline.com/rss/local-sports",
       "https://steinbachonline.com/rss/national-news",
-      "https://steinbachonline.com/rss/sponsored",
-      "https://www.steinbachonline.com/rss/ag-news",
-      "https://www.steinbachonline.com/rss/community",
-      "https://www.steinbachonline.com/rss/funeral-announcements",
       "https://www.steinbachonline.com/rss/local-news",
-      "https://www.steinbachonline.com/rss/local-sports",
       "https://www.steinbachonline.com/rss/national-news",
-      "https://www.steinbachonline.com/rss/sponsored"
+      "https://steinbachonline.com/rss/local-sports",
+      "https://www.steinbachonline.com/rss/local-sports",
+      "https://steinbachonline.com/rss/ag-news",
+      "https://steinbachonline.com/rss/community"
     ],
     "www.strathcona.ca": [
       "https://www.strathcona.ca/careers/feed/"
@@ -2836,78 +1533,60 @@
       "https://www.sudbury.com/rss"
     ],
     "www.swiftcurrentonline.com": [
-      "https://swiftcurrentonline.com/rss/ag-news",
-      "https://swiftcurrentonline.com/rss/community",
-      "https://swiftcurrentonline.com/rss/funeral-announcements",
       "https://swiftcurrentonline.com/rss/local-news",
-      "https://swiftcurrentonline.com/rss/local-sports",
       "https://swiftcurrentonline.com/rss/national-news",
-      "https://swiftcurrentonline.com/rss/sponsored",
-      "https://www.swiftcurrentonline.com/rss/ag-news",
-      "https://www.swiftcurrentonline.com/rss/community",
-      "https://www.swiftcurrentonline.com/rss/funeral-announcements",
       "https://www.swiftcurrentonline.com/rss/local-news",
-      "https://www.swiftcurrentonline.com/rss/local-sports",
       "https://www.swiftcurrentonline.com/rss/national-news",
-      "https://www.swiftcurrentonline.com/rss/sponsored"
+      "https://swiftcurrentonline.com/rss/local-sports",
+      "https://www.swiftcurrentonline.com/rss/local-sports",
+      "https://swiftcurrentonline.com/rss/ag-news",
+      "https://swiftcurrentonline.com/rss/community"
     ],
     "www.theglobeandmail.com": [
-      "https://feeds.simplecast.com/AfSKuWVN",
-      "https://feeds.simplecast.com/FJSi7gLl",
-      "https://feeds.simplecast.com/TGclX98p",
-      "https://feeds.simplecast.com/WDMHnSLE",
-      "https://feeds.simplecast.com/rUa_m6ta",
-      "https://feeds.simplecast.com/t2Dw3Pkd",
-      "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/",
       "https://www.theglobeandmail.com/rss/section/business/",
-      "https://www.theglobeandmail.com/rss/section/canada/",
-      "https://www.theglobeandmail.com/rss/section/opinion/",
       "https://www.theglobeandmail.com/rss/section/politics/",
-      "https://www.theglobeandmail.com/rss/section/world/"
+      "https://www.theglobeandmail.com/rss/section/world/",
+      "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/",
+      "https://www.theglobeandmail.com/rss/section/canada/",
+      "https://www.theglobeandmail.com/rss/section/opinion/"
     ],
     "www.theobserver.ca": [
       "https://www.theobserver.ca/category/news/local-news/feed.xml",
       "https://www.theobserver.ca/feed",
-      "https://www.theobserver.ca/feed/atom",
-      "https://www.theobserver.ca:443/category/news/local-news/feed.xml",
-      "https://www.theobserver.ca:443/feed/atom"
+      "https://www.theobserver.ca/feed/atom"
     ],
     "www.thepeterboroughexaminer.com": [
-      "http://www.thepeterboroughexaminer.com/content/thepeterboroughexaminer/feed.RSSManagerServlet.articlestopstories.rss",
-      "https://www.thepeterboroughexaminer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "https://www.thepeterboroughexaminer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+      "http://www.thepeterboroughexaminer.com/content/thepeterboroughexaminer/feed.RSSManagerServlet.articlestopstories.rss"
     ],
     "www.thepioneerwoman.com": [
       "https://www.thepioneerwoman.com/rss/all.xml",
       "https://www.thepioneerwoman.com/rss/default.xml"
     ],
     "www.therecord.com": [
+      "https://www.therecord.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
       "http://www.therecord.com/content/therecord/feed.RSSManagerServlet.articlestopstories.rss",
-      "http://www.therecord.com/content/therecord/feed.RSSManagerServlet.topstories.full.rss",
-      "https://www.therecord.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "http://www.therecord.com/content/therecord/feed.RSSManagerServlet.topstories.full.rss"
     ],
     "www.thespec.com": [
+      "https://www.thespec.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
       "http://www.thespec.com/content/thespec/feed.RSSManagerServlet.articlestopstories.rss",
-      "http://www.thespec.com/content/thespec/feed.RSSManagerServlet.topstories.full.rss",
-      "https://www.thespec.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+      "http://www.thespec.com/content/thespec/feed.RSSManagerServlet.topstories.full.rss"
     ],
     "www.thesudburystar.com": [
       "https://www.thesudburystar.com/category/news/local-news/feed.xml",
       "https://www.thesudburystar.com/feed",
-      "https://www.thesudburystar.com/feed/atom",
-      "https://www.thesudburystar.com:443/category/news/local-news/feed.xml",
-      "https://www.thesudburystar.com:443/feed",
-      "https://www.thesudburystar.com:443/feed/atom"
+      "https://www.thesudburystar.com/feed/atom"
     ],
     "www.thetravel.com": [
       "https://www.thetravel.com/feed/"
     ],
     "www.thetyee.ca": [
-      "http://feeds.feedblitz.com/thetyee",
+      "https://thetyee.ca/rss2.xml",
+      "https://feeds.feedblitz.com/thetyee",
       "http://feeds.feedblitz.com/thetyee/thehook",
       "http://feeds.feedblitz.com/tyee-books",
-      "http://feeds.feedblitz.com/tyee-podcasts",
-      "https://feeds.feedblitz.com/thetyee",
-      "https://thetyee.ca/rss2.xml"
+      "http://feeds.feedblitz.com/tyee-podcasts"
     ],
     "www.thezoereport.com": [
       "https://www.thezoereport.com/rss"
@@ -2919,18 +1598,18 @@
       "https://www.todocanada.ca/feed/"
     ],
     "www.tomshardware.com": [
-      "https://www.tomshardware.com/feeds.xml",
-      "https://www.tomshardware.com/feeds/all",
-      "https://www.tomshardware.com/feeds/articletype/news",
       "https://www.tomshardware.com/rss.xml",
-      "https://www.tomshardware.com/uk/feeds/all"
+      "https://www.tomshardware.com/feeds/all",
+      "https://www.tomshardware.com/uk/feeds/all",
+      "https://www.tomshardware.com/feeds/articletype/news",
+      "https://www.tomshardware.com/feeds.xml"
     ],
     "www.toronto.ca": [
       "https://www.toronto.ca/news/feed/"
     ],
     "www.ualberta.ca": [
-      "https://www.ualberta.ca/campus-community-recreation/drop-in/group-fitness.rss",
-      "https://www.ualberta.ca/campus-community-recreation/drop-in/swimming.rss"
+      "https://www.ualberta.ca/campus-community-recreation/drop-in/swimming.rss",
+      "https://www.ualberta.ca/campus-community-recreation/drop-in/group-fitness.rss"
     ],
     "www.uvic.ca": [
       "https://news.uvic.ca/feed/"
@@ -2939,360 +1618,14 @@
       "https://www.vanityfair.com/feed/rss"
     ],
     "www.washingtontimes.com": [
-      "https://www.washingtontimes.com/atom/headlines/culture/",
-      "https://www.washingtontimes.com/atom/headlines/culture/autos/",
-      "https://www.washingtontimes.com/atom/headlines/culture/culture-clash/",
-      "https://www.washingtontimes.com/atom/headlines/culture/entertainment/",
-      "https://www.washingtontimes.com/atom/headlines/culture/food/",
-      "https://www.washingtontimes.com/atom/headlines/culture/health/",
-      "https://www.washingtontimes.com/atom/headlines/culture/home-living/",
-      "https://www.washingtontimes.com/atom/headlines/culture/technology/",
-      "https://www.washingtontimes.com/atom/headlines/culture/travel/",
-      "https://www.washingtontimes.com/atom/headlines/higher-ground/",
-      "https://www.washingtontimes.com/atom/headlines/higher-ground/higher-ground-commentary/",
-      "https://www.washingtontimes.com/atom/headlines/higher-ground/higher-ground-news/",
-      "https://www.washingtontimes.com/atom/headlines/higher-ground/higher-ground-video/",
       "https://www.washingtontimes.com/atom/headlines/news/",
-      "https://www.washingtontimes.com/atom/headlines/news/2-minute-read/",
-      "https://www.washingtontimes.com/atom/headlines/news/analysis/",
       "https://www.washingtontimes.com/atom/headlines/news/ap/",
-      "https://www.washingtontimes.com/atom/headlines/news/business-economy/",
-      "https://www.washingtontimes.com/atom/headlines/news/dive-deeper/",
       "https://www.washingtontimes.com/atom/headlines/news/doge/",
-      "https://www.washingtontimes.com/atom/headlines/news/editor-favorites/",
-      "https://www.washingtontimes.com/atom/headlines/news/election/",
-      "https://www.washingtontimes.com/atom/headlines/news/european-union/",
-      "https://www.washingtontimes.com/atom/headlines/news/exclusive/",
-      "https://www.washingtontimes.com/atom/headlines/news/faith-family/",
       "https://www.washingtontimes.com/atom/headlines/news/family/",
-      "https://www.washingtontimes.com/atom/headlines/news/inside-politics/",
-      "https://www.washingtontimes.com/atom/headlines/news/inside-the-beltway/",
-      "https://www.washingtontimes.com/atom/headlines/news/inside-the-ring/",
       "https://www.washingtontimes.com/atom/headlines/news/local/",
-      "https://www.washingtontimes.com/atom/headlines/news/national/",
-      "https://www.washingtontimes.com/atom/headlines/news/newsmakers/",
-      "https://www.washingtontimes.com/atom/headlines/news/politics/",
-      "https://www.washingtontimes.com/atom/headlines/news/security/",
-      "https://www.washingtontimes.com/atom/headlines/news/specialreport/",
-      "https://www.washingtontimes.com/atom/headlines/news/spotlight/",
-      "https://www.washingtontimes.com/atom/headlines/news/threat-status/",
-      "https://www.washingtontimes.com/atom/headlines/news/trail-tales/",
-      "https://www.washingtontimes.com/atom/headlines/news/trump-central/",
-      "https://www.washingtontimes.com/atom/headlines/news/waste-fraud-abuse/",
-      "https://www.washingtontimes.com/atom/headlines/news/white-house/",
       "https://www.washingtontimes.com/atom/headlines/news/world/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/advocacy/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/black-voices/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/commentary/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/counter-culture/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/deborah-simmons-life-as-it-happens/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/editorials/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/letters/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/nuclear-option/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/political-theater/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/rapid-reactions/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/sports-columns/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/tammy-bruce/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/us-russia-crosstalk/",
-      "https://www.washingtontimes.com/atom/headlines/opinion/young-voices/",
-      "https://www.washingtontimes.com/atom/headlines/piano/best-of-gertz/",
-      "https://www.washingtontimes.com/atom/headlines/piano/best-of-hurt-newsletter/",
-      "https://www.washingtontimes.com/atom/headlines/piano/opinion-newsletter/",
-      "https://www.washingtontimes.com/atom/headlines/special-content-sections/infrastructure-2025/",
-      "https://www.washingtontimes.com/atom/headlines/special-content-sections/special-health-care-2025/",
-      "https://www.washingtontimes.com/atom/headlines/special-content-sections/sponsored-greece-2025/",
-      "https://www.washingtontimes.com/atom/headlines/sports/",
-      "https://www.washingtontimes.com/atom/headlines/sports/baseball/",
-      "https://www.washingtontimes.com/atom/headlines/sports/basketball/",
-      "https://www.washingtontimes.com/atom/headlines/sports/dc-united/",
-      "https://www.washingtontimes.com/atom/headlines/sports/football/",
-      "https://www.washingtontimes.com/atom/headlines/sports/georgetown-hoyas/",
-      "https://www.washingtontimes.com/atom/headlines/sports/golf/",
-      "https://www.washingtontimes.com/atom/headlines/sports/hockey/",
-      "https://www.washingtontimes.com/atom/headlines/sports/maryland-terrapins/",
-      "https://www.washingtontimes.com/atom/headlines/sports/masters/",
-      "https://www.washingtontimes.com/atom/headlines/sports/ncaa/",
-      "https://www.washingtontimes.com/atom/headlines/sports/olympics/",
-      "https://www.washingtontimes.com/atom/headlines/sports/other/",
-      "https://www.washingtontimes.com/atom/headlines/sports/racing/",
-      "https://www.washingtontimes.com/atom/headlines/sports/soccer/",
-      "https://www.washingtontimes.com/atom/headlines/sports/tennis/",
-      "https://www.washingtontimes.com/atom/headlines/sports/washington-capitals/",
-      "https://www.washingtontimes.com/atom/headlines/sports/washington-mystics/",
-      "https://www.washingtontimes.com/atom/headlines/sports/washington-nationals/",
-      "https://www.washingtontimes.com/atom/headlines/sports/washington-redskins/",
-      "https://www.washingtontimes.com/atom/headlines/sports/washington-wizards/",
-      "https://www.washingtontimes.com/feeds/rss/feedhome/twt_frontpage.rss",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20culture/culture-clash/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20culture/entertainment/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20culture/health/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20culture/technology/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20culture/travel/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/business-economy/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/faith-family/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/inside-politics/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/inside-the-beltway/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/inside-the-ring/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/local/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/national/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/newsmakers/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/politics/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/security/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20news/waste-fraud-abuse/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20opinion/",
-      "https://www.washingtontimes.com/rss/headlines/%0A%20%20%20%20sports/",
-      "https://www.washingtontimes.com/rss/headlines/culture/",
-      "https://www.washingtontimes.com/rss/headlines/culture/autos/",
-      "https://www.washingtontimes.com/rss/headlines/culture/culture-clash/",
-      "https://www.washingtontimes.com/rss/headlines/culture/entertainment/",
-      "https://www.washingtontimes.com/rss/headlines/culture/food/",
-      "https://www.washingtontimes.com/rss/headlines/culture/health/",
-      "https://www.washingtontimes.com/rss/headlines/culture/home-living/",
-      "https://www.washingtontimes.com/rss/headlines/culture/technology",
-      "https://www.washingtontimes.com/rss/headlines/culture/technology/",
-      "https://www.washingtontimes.com/rss/headlines/culture/travel/",
-      "https://www.washingtontimes.com/rss/headlines/higher-ground/",
-      "https://www.washingtontimes.com/rss/headlines/higher-ground/higher-ground-commentary/",
-      "https://www.washingtontimes.com/rss/headlines/higher-ground/higher-ground-news/",
-      "https://www.washingtontimes.com/rss/headlines/higher-ground/higher-ground-video/",
       "https://www.washingtontimes.com/rss/headlines/news/",
-      "https://www.washingtontimes.com/rss/headlines/news/2-minute-read/",
-      "https://www.washingtontimes.com/rss/headlines/news/analysis/",
-      "https://www.washingtontimes.com/rss/headlines/news/ap/",
-      "https://www.washingtontimes.com/rss/headlines/news/business-economy/",
-      "https://www.washingtontimes.com/rss/headlines/news/dive-deeper/",
-      "https://www.washingtontimes.com/rss/headlines/news/doge/",
-      "https://www.washingtontimes.com/rss/headlines/news/editor-favorites/",
-      "https://www.washingtontimes.com/rss/headlines/news/election/",
-      "https://www.washingtontimes.com/rss/headlines/news/european-union/",
-      "https://www.washingtontimes.com/rss/headlines/news/exclusive/",
-      "https://www.washingtontimes.com/rss/headlines/news/faith-family/",
-      "https://www.washingtontimes.com/rss/headlines/news/family/",
-      "https://www.washingtontimes.com/rss/headlines/news/inside-politics/",
-      "https://www.washingtontimes.com/rss/headlines/news/inside-the-beltway/",
-      "https://www.washingtontimes.com/rss/headlines/news/inside-the-ring/",
-      "https://www.washingtontimes.com/rss/headlines/news/local/",
-      "https://www.washingtontimes.com/rss/headlines/news/national",
-      "https://www.washingtontimes.com/rss/headlines/news/national/",
-      "https://www.washingtontimes.com/rss/headlines/news/newsmakers/",
-      "https://www.washingtontimes.com/rss/headlines/news/politics",
-      "https://www.washingtontimes.com/rss/headlines/news/politics/",
-      "https://www.washingtontimes.com/rss/headlines/news/security/",
-      "https://www.washingtontimes.com/rss/headlines/news/specialreport/",
-      "https://www.washingtontimes.com/rss/headlines/news/spotlight/",
-      "https://www.washingtontimes.com/rss/headlines/news/threat-status/",
-      "https://www.washingtontimes.com/rss/headlines/news/trail-tales/",
-      "https://www.washingtontimes.com/rss/headlines/news/trump-central/",
-      "https://www.washingtontimes.com/rss/headlines/news/waste-fraud-abuse/",
-      "https://www.washingtontimes.com/rss/headlines/news/white-house/",
-      "https://www.washingtontimes.com/rss/headlines/news/world",
-      "https://www.washingtontimes.com/rss/headlines/news/world/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/advocacy/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/black-voices/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/commentary/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/counter-culture/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/deborah-simmons-life-as-it-happens/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/editorials/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/letters/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/nuclear-option/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/political-theater/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/rapid-reactions/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/sports-columns/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/tammy-bruce/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/us-russia-crosstalk/",
-      "https://www.washingtontimes.com/rss/headlines/opinion/young-voices/",
-      "https://www.washingtontimes.com/rss/headlines/piano/best-of-gertz/",
-      "https://www.washingtontimes.com/rss/headlines/piano/best-of-hurt-newsletter/",
-      "https://www.washingtontimes.com/rss/headlines/piano/opinion-newsletter/",
-      "https://www.washingtontimes.com/rss/headlines/special-content-sections/infrastructure-2025/",
-      "https://www.washingtontimes.com/rss/headlines/special-content-sections/special-health-care-2025/",
-      "https://www.washingtontimes.com/rss/headlines/special-content-sections/sponsored-greece-2025/",
-      "https://www.washingtontimes.com/rss/headlines/sports/",
-      "https://www.washingtontimes.com/rss/headlines/sports/baseball/",
-      "https://www.washingtontimes.com/rss/headlines/sports/basketball/",
-      "https://www.washingtontimes.com/rss/headlines/sports/dc-united/",
-      "https://www.washingtontimes.com/rss/headlines/sports/football/",
-      "https://www.washingtontimes.com/rss/headlines/sports/georgetown-hoyas/",
-      "https://www.washingtontimes.com/rss/headlines/sports/golf/",
-      "https://www.washingtontimes.com/rss/headlines/sports/hockey/",
-      "https://www.washingtontimes.com/rss/headlines/sports/maryland-terrapins/",
-      "https://www.washingtontimes.com/rss/headlines/sports/masters/",
-      "https://www.washingtontimes.com/rss/headlines/sports/ncaa/",
-      "https://www.washingtontimes.com/rss/headlines/sports/olympics/",
-      "https://www.washingtontimes.com/rss/headlines/sports/other/",
-      "https://www.washingtontimes.com/rss/headlines/sports/racing/",
-      "https://www.washingtontimes.com/rss/headlines/sports/soccer/",
-      "https://www.washingtontimes.com/rss/headlines/sports/tennis/",
-      "https://www.washingtontimes.com/rss/headlines/sports/washington-capitals/",
-      "https://www.washingtontimes.com/rss/headlines/sports/washington-mystics/",
-      "https://www.washingtontimes.com/rss/headlines/sports/washington-nationals/",
-      "https://www.washingtontimes.com/rss/headlines/sports/washington-redskins/",
-      "https://www.washingtontimes.com/rss/headlines/sports/washington-wizards/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/autos/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/culture-clash/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/entertainment/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/food/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/health/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/home-living/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/technology/",
-      "https://www.washingtontimes.com:443/atom/headlines/culture/travel/",
-      "https://www.washingtontimes.com:443/atom/headlines/higher-ground/",
-      "https://www.washingtontimes.com:443/atom/headlines/higher-ground/higher-ground-commentary/",
-      "https://www.washingtontimes.com:443/atom/headlines/higher-ground/higher-ground-news/",
-      "https://www.washingtontimes.com:443/atom/headlines/higher-ground/higher-ground-video/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/2-minute-read/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/analysis/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/ap/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/business-economy/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/dive-deeper/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/doge/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/editor-favorites/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/election/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/european-union/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/exclusive/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/faith-family/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/family/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/inside-politics/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/inside-the-beltway/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/inside-the-ring/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/local/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/national/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/newsmakers/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/politics/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/security/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/specialreport/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/spotlight/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/threat-status/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/trail-tales/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/trump-central/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/waste-fraud-abuse/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/white-house/",
-      "https://www.washingtontimes.com:443/atom/headlines/news/world/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/advocacy/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/black-voices/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/commentary/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/counter-culture/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/deborah-simmons-life-as-it-happens/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/editorials/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/letters/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/nuclear-option/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/political-theater/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/rapid-reactions/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/sports-columns/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/tammy-bruce/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/us-russia-crosstalk/",
-      "https://www.washingtontimes.com:443/atom/headlines/opinion/young-voices/",
-      "https://www.washingtontimes.com:443/atom/headlines/special-content-sections/infrastructure-2025/",
-      "https://www.washingtontimes.com:443/atom/headlines/special-content-sections/special-health-care-2025/",
-      "https://www.washingtontimes.com:443/atom/headlines/special-content-sections/sponsored-greece-2025/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/baseball/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/basketball/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/dc-united/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/football/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/georgetown-hoyas/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/golf/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/hockey/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/maryland-terrapins/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/masters/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/ncaa/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/olympics/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/other/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/racing/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/soccer/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/tennis/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/washington-capitals/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/washington-mystics/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/washington-nationals/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/washington-redskins/",
-      "https://www.washingtontimes.com:443/atom/headlines/sports/washington-wizards/",
-      "https://www.washingtontimes.com:443/feeds/rss/feedhome/twt_frontpage.rss",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/autos/",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/culture-clash/",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/entertainment/",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/food/",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/health/",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/home-living/",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/technology/",
-      "https://www.washingtontimes.com:443/rss/headlines/culture/travel/",
-      "https://www.washingtontimes.com:443/rss/headlines/higher-ground/",
-      "https://www.washingtontimes.com:443/rss/headlines/higher-ground/higher-ground-commentary/",
-      "https://www.washingtontimes.com:443/rss/headlines/higher-ground/higher-ground-news/",
-      "https://www.washingtontimes.com:443/rss/headlines/higher-ground/higher-ground-video/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/2-minute-read/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/analysis/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/ap/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/business-economy/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/dive-deeper/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/doge/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/editor-favorites/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/election/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/european-union/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/exclusive/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/faith-family/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/family/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/inside-politics/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/inside-the-beltway/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/inside-the-ring/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/local/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/national/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/newsmakers/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/politics/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/security/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/specialreport/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/spotlight/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/threat-status/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/trail-tales/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/trump-central/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/waste-fraud-abuse/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/white-house/",
-      "https://www.washingtontimes.com:443/rss/headlines/news/world/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/advocacy/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/black-voices/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/commentary/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/counter-culture/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/deborah-simmons-life-as-it-happens/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/editorials/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/letters/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/nuclear-option/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/political-theater/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/rapid-reactions/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/sports-columns/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/tammy-bruce/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/us-russia-crosstalk/",
-      "https://www.washingtontimes.com:443/rss/headlines/opinion/young-voices/",
-      "https://www.washingtontimes.com:443/rss/headlines/special-content-sections/infrastructure-2025/",
-      "https://www.washingtontimes.com:443/rss/headlines/special-content-sections/special-health-care-2025/",
-      "https://www.washingtontimes.com:443/rss/headlines/special-content-sections/sponsored-greece-2025/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/baseball/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/basketball/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/dc-united/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/football/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/georgetown-hoyas/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/golf/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/hockey/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/maryland-terrapins/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/masters/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/ncaa/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/olympics/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/other/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/racing/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/soccer/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/tennis/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/washington-capitals/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/washington-mystics/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/washington-nationals/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/washington-redskins/",
-      "https://www.washingtontimes.com:443/rss/headlines/sports/washington-wizards/"
+      "https://www.washingtontimes.com/rss/headlines/news/ap/"
     ],
     "www.wbir.com": [
       "https://www.wbir.com/feeds/syndication/rss/news"
@@ -3308,8 +1641,6 @@
       "https://www.wetaskiwintimes.com/feed/atom"
     ],
     "www.whistler.ca": [
-      "https://feeds.buzzsprout.com/773882.rss",
-      "https://rss.buzzsprout.com/773882.rss",
       "https://www.whistler.ca/feed/",
       "https://www.whistler.ca/rss.xml",
       "https://www.whistler.ca/sitemap.rss"
@@ -3324,51 +1655,14 @@
       "https://www.wxyz.com/news/region/macomb-county.rss"
     ],
     "www.zdnet.com": [
-      "https://www.zdnet.com/as/rss.xml",
-      "https://www.zdnet.com/au/rss.xml",
-      "https://www.zdnet.com/blog/big-data/rss.xml",
-      "https://www.zdnet.com/blog/bott/rss.xml",
-      "https://www.zdnet.com/blog/btl/rss.xml",
-      "https://www.zdnet.com/blog/cell-phones/rss.xml",
-      "https://www.zdnet.com/blog/hardware/rss.xml",
-      "https://www.zdnet.com/blog/microsoft/rss.xml",
-      "https://www.zdnet.com/blog/open-source/rss.xml",
-      "https://www.zdnet.com/blog/perlow/rss.xml",
-      "https://www.zdnet.com/blog/robotics/rss.xml",
-      "https://www.zdnet.com/blog/rss.xml",
-      "https://www.zdnet.com/blog/security/rss.xml",
-      "https://www.zdnet.com/blog/the-full-tilt/rss.xml",
-      "https://www.zdnet.com/news/rss.xml",
-      "https://www.zdnet.com/search/?t=1,7&mode=rss",
       "https://www.zdnet.com/topic/apple/rss.xml",
-      "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
       "https://www.zdnet.com/topic/cloud/rss.xml",
-      "https://www.zdnet.com/topic/collaboration/rss.xml",
-      "https://www.zdnet.com/topic/computers-tech/rss.xml",
-      "https://www.zdnet.com/topic/enterprise-software/rss.xml",
       "https://www.zdnet.com/topic/google/rss.xml",
       "https://www.zdnet.com/topic/hardware/rss.xml",
-      "https://www.zdnet.com/topic/home-entertainment/rss.xml",
       "https://www.zdnet.com/topic/ibm/rss.xml",
       "https://www.zdnet.com/topic/ios/rss.xml",
       "https://www.zdnet.com/topic/ipad/rss.xml",
-      "https://www.zdnet.com/topic/iphone/rss.xml",
-      "https://www.zdnet.com/topic/laptops/rss.xml",
-      "https://www.zdnet.com/topic/linux/rss.xml",
-      "https://www.zdnet.com/topic/microsoft/rss.xml",
-      "https://www.zdnet.com/topic/mobility/rss.xml",
-      "https://www.zdnet.com/topic/networking/rss.xml",
-      "https://www.zdnet.com/topic/oracle/rss.xml",
-      "https://www.zdnet.com/topic/processors/rss.xml",
-      "https://www.zdnet.com/topic/reviews/rss.xml",
-      "https://www.zdnet.com/topic/samsung/rss.xml",
-      "https://www.zdnet.com/topic/security/rss.xml",
-      "https://www.zdnet.com/topic/services-software/rss.xml",
-      "https://www.zdnet.com/topic/small-business-going-big-on-mobility/rss.xml",
-      "https://www.zdnet.com/topic/smart-home/rss.xml",
-      "https://www.zdnet.com/uk/rss.xml",
-      "https://www.zdnet.com/us/rss.xml",
-      "https://www.zdnet.com/videos/rss.xml"
+      "https://www.zdnet.com/topic/iphone/rss.xml"
     ],
     "wxyz.com": [
       "https://www.wxyz.com/index.rss",
@@ -3376,51 +1670,14 @@
       "https://www.wxyz.com/news/region/macomb-county.rss"
     ],
     "zdnet.com": [
-      "https://www.zdnet.com/as/rss.xml",
-      "https://www.zdnet.com/au/rss.xml",
-      "https://www.zdnet.com/blog/big-data/rss.xml",
-      "https://www.zdnet.com/blog/bott/rss.xml",
-      "https://www.zdnet.com/blog/btl/rss.xml",
-      "https://www.zdnet.com/blog/cell-phones/rss.xml",
-      "https://www.zdnet.com/blog/hardware/rss.xml",
-      "https://www.zdnet.com/blog/microsoft/rss.xml",
-      "https://www.zdnet.com/blog/open-source/rss.xml",
-      "https://www.zdnet.com/blog/perlow/rss.xml",
-      "https://www.zdnet.com/blog/robotics/rss.xml",
-      "https://www.zdnet.com/blog/rss.xml",
-      "https://www.zdnet.com/blog/security/rss.xml",
-      "https://www.zdnet.com/blog/the-full-tilt/rss.xml",
-      "https://www.zdnet.com/news/rss.xml",
-      "https://www.zdnet.com/search/?t=1,7&mode=rss",
       "https://www.zdnet.com/topic/apple/rss.xml",
-      "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
       "https://www.zdnet.com/topic/cloud/rss.xml",
-      "https://www.zdnet.com/topic/collaboration/rss.xml",
-      "https://www.zdnet.com/topic/computers-tech/rss.xml",
-      "https://www.zdnet.com/topic/enterprise-software/rss.xml",
       "https://www.zdnet.com/topic/google/rss.xml",
       "https://www.zdnet.com/topic/hardware/rss.xml",
-      "https://www.zdnet.com/topic/home-entertainment/rss.xml",
       "https://www.zdnet.com/topic/ibm/rss.xml",
       "https://www.zdnet.com/topic/ios/rss.xml",
       "https://www.zdnet.com/topic/ipad/rss.xml",
-      "https://www.zdnet.com/topic/iphone/rss.xml",
-      "https://www.zdnet.com/topic/laptops/rss.xml",
-      "https://www.zdnet.com/topic/linux/rss.xml",
-      "https://www.zdnet.com/topic/microsoft/rss.xml",
-      "https://www.zdnet.com/topic/mobility/rss.xml",
-      "https://www.zdnet.com/topic/networking/rss.xml",
-      "https://www.zdnet.com/topic/oracle/rss.xml",
-      "https://www.zdnet.com/topic/processors/rss.xml",
-      "https://www.zdnet.com/topic/reviews/rss.xml",
-      "https://www.zdnet.com/topic/samsung/rss.xml",
-      "https://www.zdnet.com/topic/security/rss.xml",
-      "https://www.zdnet.com/topic/services-software/rss.xml",
-      "https://www.zdnet.com/topic/small-business-going-big-on-mobility/rss.xml",
-      "https://www.zdnet.com/topic/smart-home/rss.xml",
-      "https://www.zdnet.com/uk/rss.xml",
-      "https://www.zdnet.com/us/rss.xml",
-      "https://www.zdnet.com/videos/rss.xml"
+      "https://www.zdnet.com/topic/iphone/rss.xml"
     ]
   }
 }

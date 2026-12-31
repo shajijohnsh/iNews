@@ -1,26 +1,20 @@
 {
   "country_code": "BG",
   "language_code": "BG",
-  "total_domains": 239,
-  "total_feeds": 793,
+  "total_domains": 236,
+  "total_feeds": 519,
   "feeds": {
     "24chasa.bg": [
-      "https://www.24chasa.bg/RSS",
-      "https://www.24chasa.bg/Rss",
-      "https://www.24chasa.bg/rss"
+      "https://www.24chasa.bg/RSS"
     ],
     "24novini.bg": [
-      "http://24novini.bg/feed/last",
       "https://24novini.bg/feed/last"
     ],
     "24plovdiv.bg": [
       "https://www.24plovdiv.bg/rss"
     ],
     "3e-news.net": [
-      "https://3e-news.net:443/rss/all.xml"
-    ],
-    "3e-news.net:443": [
-      "https://3e-news.net:443/rss/all.xml"
+      "https://3e-news.net/rss/all.xml"
     ],
     "7dnisport.bg": [
       "https://7dnisport.bg/feed"
@@ -33,9 +27,8 @@
       "https://asenovgrad-online.com/feed/"
     ],
     "auto-press.net": [
-      "http://www.auto-press.net/rss/rss.xml",
-      "https://auto-press.net/rss/rss.xml",
-      "https://www.auto-press.net/rss/rss.xml"
+      "https://www.auto-press.net/rss/rss.xml",
+      "https://auto-press.net/rss/rss.xml"
     ],
     "avtora.com": [
       "https://www.avtora.com/rss"
@@ -44,17 +37,8 @@
       "https://azcheta.com/feed/"
     ],
     "banker.bg": [
-      "http://banker.bg/feed/",
       "https://banker.bg/feed/",
-      "https://www.banker.bg/rss",
-      "https://www.bgonair.bg/rss/c/162-reportazhi",
-      "https://www.bgonair.bg/rss/c/166-kriminalno",
-      "https://www.bgonair.bg/rss/c/199-goreshta-liniya",
-      "https://www.bgonair.bg/rss/c/2-bulgaria",
-      "https://www.bgonair.bg/rss/c/4-world",
-      "https://www.bgonair.bg/rss/c/5-science",
-      "https://www.bgonair.bg/rss/c/7-sport",
-      "https://www.bgonair.bg/rss/latest"
+      "https://www.banker.bg/rss"
     ],
     "basketball.bg": [
       "https://basketball.bg/rss/news.php"
@@ -69,14 +53,14 @@
       "https://bglobal.bg/feed/"
     ],
     "bgonair.bg": [
+      "https://www.bgonair.bg/rss/latest",
       "https://www.bgonair.bg/rss/c/162-reportazhi",
       "https://www.bgonair.bg/rss/c/166-kriminalno",
-      "https://www.bgonair.bg/rss/c/199-goreshta-liniya",
       "https://www.bgonair.bg/rss/c/2-bulgaria",
       "https://www.bgonair.bg/rss/c/4-world",
       "https://www.bgonair.bg/rss/c/5-science",
-      "https://www.bgonair.bg/rss/c/7-sport",
-      "https://www.bgonair.bg/rss/latest"
+      "https://www.bgonair.bg/rss/c/199-goreshta-liniya",
+      "https://www.bgonair.bg/rss/c/7-sport"
     ],
     "bgtourism.bg": [
       "https://bgtourism.bg/feed/"
@@ -97,27 +81,22 @@
       "https://blog.superhosting.bg/feed"
     ],
     "bloombergtv.bg": [
+      "https://www.bloombergtv.bg/rss/latest",
       "https://www.bloombergtv.bg/rss/c/3-pazari",
-      "https://www.bloombergtv.bg/rss/c/35-bloomberg-world",
       "https://www.bloombergtv.bg/rss/c/4-analizi",
-      "https://www.bloombergtv.bg/rss/c/8-novini-ot-sveta",
       "https://www.bloombergtv.bg/rss/c/9-bulgaria",
-      "https://www.bloombergtv.bg/rss/latest"
+      "https://www.bloombergtv.bg/rss/c/35-bloomberg-world",
+      "https://www.bloombergtv.bg/rss/c/8-novini-ot-sveta"
     ],
     "bnr.bg": [
-      "https://bnr.bg/en/rss/news",
-      "https://bnr.bg/radiobulgaria/rss/news",
       "https://bnr.bg/rss",
+      "https://bnr.bg/en/rss/news",
       "https://bnr.bg/ru/rss/news",
+      "https://bnr.bg/radiobulgaria/rss/news",
       "https://bnr.bg/ru/rss/news/culture",
       "https://bnr.bg/ru/rss/news/economy",
       "https://bnr.bg/ru/rss/news/history",
-      "https://bnr.bg/ru/rss/news/lichnosti",
-      "https://bnr.bg/ru/rss/news/life",
-      "https://bnr.bg/ru/rss/news/news",
-      "https://bnr.bg/ru/rss/news/politics",
-      "https://bnr.bg/ru/rss/news/sport",
-      "https://bnr.bg/ru/rss/news/tourism"
+      "https://bnr.bg/ru/rss/news/lichnosti"
     ],
     "bntnews.bg": [
       "https://bntnews.bg/bg/rss/news.xml"
@@ -129,13 +108,11 @@
       "https://boulevardbulgaria.bg/feed.atom"
     ],
     "bta.bg": [
-      "http://www.bta.bg/bg/rss/free",
-      "http://www.bta.bg/bg/rss/pressclub",
-      "http://www.bta.bg/en/rss/free",
-      "https://bta.bg/bg/rss/free",
       "https://www.bta.bg/bg/news/bulgaria/rss",
+      "https://bta.bg/bg/rss/free",
       "https://www.bta.bg/bg/rss/free",
-      "https://www.bta.bg/en/rss/free"
+      "https://www.bta.bg/en/rss/free",
+      "http://www.bta.bg/bg/rss/pressclub"
     ],
     "btvnovinite.bg": [
       "https://btvnovinite.bg/lbin/v3/rss.php"
@@ -165,16 +142,14 @@
       "https://cherga.bg/feed/"
     ],
     "chernomore.bg": [
+      "https://www.chernomore.bg/rss/latest",
       "https://www.chernomore.bg/rss/bulgaria",
       "https://www.chernomore.bg/rss/jivot",
       "https://www.chernomore.bg/rss/krimi",
       "https://www.chernomore.bg/rss/kultura",
-      "https://www.chernomore.bg/rss/latest",
       "https://www.chernomore.bg/rss/morski-biznes",
-      "https://www.chernomore.bg/rss/sport",
       "https://www.chernomore.bg/rss/sviat",
-      "https://www.chernomore.bg/rss/varna",
-      "https://www.chernomore.bg/rss/video"
+      "https://www.chernomore.bg/rss/varna"
     ],
     "cineboom.bg": [
       "https://cineboom.bg/feed/"
@@ -198,23 +173,22 @@
       "https://www.cosmopolitan.bg/rss/articles.xml"
     ],
     "cross.bg": [
-      "http://www.cross.bg/rss.php",
       "https://www.cross.bg/rss.php"
     ],
     "cryptodnes.bg": [
       "https://cryptodnes.bg/feed/",
-      "https://cryptodnes.bg/feed/analyzes",
-      "https://cryptodnes.bg/feed/news"
+      "https://cryptodnes.bg/feed/news",
+      "https://cryptodnes.bg/feed/analyzes"
     ],
     "curiocity.com": [
       "https://curiocity.com/feed/",
       "https://curiocity.com/feed/vancouver"
     ],
     "danybon.com": [
-      "https://danybon.com/category/blog/biliana-milen/feed/",
+      "https://danybon.com/feed/",
       "https://danybon.com/category/blog/feed/",
-      "https://danybon.com/category/blog/moeto-semeistvo/viktor-blagoev/feed/",
-      "https://danybon.com/feed/"
+      "https://danybon.com/category/blog/biliana-milen/feed/",
+      "https://danybon.com/category/blog/moeto-semeistvo/viktor-blagoev/feed/"
     ],
     "dariknews.bg": [
       "https://dariknews.bg/rss.php",
@@ -224,16 +198,16 @@
       "https://debati.bg/feed/"
     ],
     "digital.bg": [
-      "https://digital.bg/feed/",
-      "https://digital.bg/home/feed/"
+      "https://digital.bg/home/feed/",
+      "https://digital.bg/feed/"
     ],
     "dnes.bg": [
+      "https://www.dnes.bg/rss/latest",
       "https://www.dnes.bg/rss.php",
       "https://www.dnes.bg/rss.php?cat=4",
-      "https://www.dnes.bg/rss.php?last",
-      "https://www.dnes.bg/rss.php?today",
-      "https://www.dnes.bg/rss.php?top",
-      "https://www.dnes.bg/rss/latest"
+      "https://www.dnes.bg/rss.php?last=",
+      "https://www.dnes.bg/rss.php?today=",
+      "https://www.dnes.bg/rss.php?top="
     ],
     "dnes.dir.bg": [
       "https://dnes.dir.bg/feeds/rss",
@@ -248,12 +222,12 @@
       "https://www.dnevnik.bg/rssc/?rubrid=303"
     ],
     "dunavmost.com": [
-      "https://www.dunavmost.com/RSS/Category/Bulgaria/",
-      "https://www.dunavmost.com/RSS/Category/Ruse/"
+      "https://www.dunavmost.com/RSS/Category/Ruse/",
+      "https://www.dunavmost.com/RSS/Category/Bulgaria/"
     ],
     "econ.bg": [
-      "https://econ.bg/%D0%9D%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_l.rss_at.1.html",
-      "https://econ.bg/Rss_l.rss.html"
+      "https://econ.bg/Rss_l.rss.html",
+      "https://econ.bg/%D0%9D%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_l.rss_at.1.html"
     ],
     "economic.bg": [
       "https://www.economic.bg/rss/all.xml",
@@ -263,16 +237,7 @@
       "https://www.economic.bg/rss/crypto.xml",
       "https://www.economic.bg/rss/denjat.xml",
       "https://www.economic.bg/rss/ikonomika.xml",
-      "https://www.economic.bg/rss/istorii-na-uspeha.xml",
-      "https://www.economic.bg/rss/izbrano.xml",
-      "https://www.economic.bg/rss/lite.xml",
-      "https://www.economic.bg/rss/obshtestvo.xml",
-      "https://www.economic.bg/rss/proekti.xml",
-      "https://www.economic.bg/rss/reklamno-sydyrjanie.xml",
-      "https://www.economic.bg/rss/sektorni-novini.xml",
-      "https://www.economic.bg/rss/sybitija.xml",
-      "https://www.economic.bg/rss/tehnologii.xml",
-      "https://www.economic.bg/rss/vsichki-novini.xml"
+      "https://www.economic.bg/rss/izbrano.xml"
     ],
     "economy.bg": [
       "https://economy.bg/rss"
@@ -284,15 +249,14 @@
       "https://www.elle.bg/rss/articles.xml"
     ],
     "epicenter.bg": [
-      "https://epicenter.bg/rss/bulgaria.xml",
-      "https://epicenter.bg/rss/business.xml",
-      "https://epicenter.bg/rss/culture.xml",
       "https://epicenter.bg/rss/home.xml",
+      "https://epicenter.bg/rss/business.xml",
+      "https://epicenter.bg/rss/world.xml",
+      "https://epicenter.bg/rss/bulgaria.xml",
+      "https://epicenter.bg/rss/culture.xml",
       "https://epicenter.bg/rss/law.xml",
       "https://epicenter.bg/rss/obstestvo.xml",
-      "https://epicenter.bg/rss/sport.xml",
-      "https://epicenter.bg/rss/weekend.xml",
-      "https://epicenter.bg/rss/world.xml"
+      "https://epicenter.bg/rss/weekend.xml"
     ],
     "epochtimes.bg": [
       "https://epochtimes.bg/feed/"
@@ -305,54 +269,23 @@
     ],
     "fakti.bg": [
       "https://fakti.bg/feed",
+      "https://fakti.bg/feed/world",
+      "https://fakti.bg/feed/technozone",
       "https://fakti.bg/feed/avto",
       "https://fakti.bg/feed/biznes",
-      "https://fakti.bg/feed/bulgaria",
-      "https://fakti.bg/feed/horoskopi",
       "https://fakti.bg/feed/imoti",
       "https://fakti.bg/feed/krimi",
-      "https://fakti.bg/feed/kultura-art",
-      "https://fakti.bg/feed/life",
-      "https://fakti.bg/feed/mnenia",
-      "https://fakti.bg/feed/razsledvania",
-      "https://fakti.bg/feed/sport",
-      "https://fakti.bg/feed/technozone",
-      "https://fakti.bg/feed/video",
-      "https://fakti.bg/feed/world",
-      "https://fakti.bg/feed/zdrave"
+      "https://fakti.bg/feed/life"
     ],
     "feed.offnews.bg": [
-      "https://feed.offnews.bg/rss/%D0%92%D0%BE%D0%B4%D0%BD%D0%B8_18774",
-      "https://feed.offnews.bg/rss/%D0%92%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D0%BE%D0%BB_18779",
-      "https://feed.offnews.bg/rss/%D0%93%D0%B8%D0%BC%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0_18776",
+      "https://feed.offnews.bg/rss/all",
       "https://feed.offnews.bg/rss/%D0%94%D0%BE%D0%BC_18814",
-      "https://feed.offnews.bg/rss/%D0%94%D1%80%D1%83%D0%B3%D0%B8_18773",
-      "https://feed.offnews.bg/rss/%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%B5%20%D0%B8%20%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D1%82%D0%B0_18812",
-      "https://feed.offnews.bg/rss/%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%B5_18753",
-      "https://feed.offnews.bg/rss/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8_18801",
-      "https://feed.offnews.bg/rss/%D0%98%D0%B7%D0%B2%D1%8A%D0%BD%20%D1%82%D0%B5%D1%80%D0%B5%D0%BD%D0%B0_18817",
-      "https://feed.offnews.bg/rss/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B2%D1%8E_66",
-      "https://feed.offnews.bg/rss/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_18809",
-      "https://feed.offnews.bg/rss/%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8_18808",
-      "https://feed.offnews.bg/rss/%D0%9A%D0%BE%D0%BB%D0%BE%D0%B5%D0%B7%D0%B4%D0%B5%D0%BD%D0%B5_18819",
-      "https://feed.offnews.bg/rss/%D0%9A%D0%BE%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8_65",
-      "https://feed.offnews.bg/rss/%D0%9A%D1%83%D0%BB%D1%82%D1%83%D1%80%D0%B0_33",
-      "https://feed.offnews.bg/rss/%D0%9A%D1%83%D1%85%D0%BD%D1%8F_18815",
-      "https://feed.offnews.bg/rss/%D0%9B%D0%B5%D0%BA%D0%B0%20%D0%B0%D1%82%D0%BB%D0%B5%D1%82%D0%B8%D0%BA%D0%B0_18783",
       "https://feed.offnews.bg/rss/%D0%9B%D0%B8%D1%86%D0%B0_18761",
-      "https://feed.offnews.bg/rss/%D0%9C%D0%B0%D0%BC%D0%B0%20%D0%9D%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0_18807",
-      "https://feed.offnews.bg/rss/%D0%9C%D0%B5%D0%B4%D0%B8%D0%B8_73",
-      "https://feed.offnews.bg/rss/%D0%9C%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F_56",
-      "https://feed.offnews.bg/rss/%D0%9D%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_2",
-      "https://feed.offnews.bg/rss/%D0%9E%D1%82%20%D0%B2%D0%B0%D1%81_67",
-      "https://feed.offnews.bg/rss/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_8",
-      "https://feed.offnews.bg/rss/%D0%A0%D0%B0%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D0%BD%D0%B5_68",
       "https://feed.offnews.bg/rss/%D0%A1%D0%B2%D1%8F%D1%82%20_12",
-      "https://feed.offnews.bg/rss/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_18752",
       "https://feed.offnews.bg/rss/%D0%A1%D1%82%D0%B8%D0%BB_18811",
-      "https://feed.offnews.bg/rss/%D0%A2%D1%83%D1%80%D0%B8%D0%B7%D1%8A%D0%BC_75",
-      "https://feed.offnews.bg/rss/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB_18793",
-      "https://feed.offnews.bg/rss/all"
+      "https://feed.offnews.bg/rss/%D0%92%D0%BE%D0%B4%D0%BD%D0%B8_18774",
+      "https://feed.offnews.bg/rss/%D0%94%D1%80%D1%83%D0%B3%D0%B8_18773",
+      "https://feed.offnews.bg/rss/%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%B5_18753"
     ],
     "feeds.fireside.fm": [
       "https://feeds.fireside.fm/parite/rss"
@@ -370,17 +303,16 @@
       "http://fmplus.net/rss.php"
     ],
     "focus-news.net": [
+      "https://www.focus-news.net/rss.php",
       "http://www.focus-news.net/RSS/channel_-1.xml",
       "http://www.focus-news.net/RSS/channel_-2.xml",
       "http://www.focus-news.net/RSS/channel_-3.xml",
-      "http://www.focus-news.net/RSS/channel_0.xml",
-      "https://www.focus-news.net/rss.php"
+      "http://www.focus-news.net/RSS/channel_0.xml"
     ],
     "forbesbulgaria.com": [
       "https://forbesbulgaria.com/feed/"
     ],
     "frognews.bg": [
-      "http://rss.frognews.bg",
       "http://rss.frognews.bg/0/rss.xml",
       "https://rss.frognews.bg/"
     ],
@@ -388,27 +320,26 @@
       "https://games.dir.bg/feeds/top-news"
     ],
     "glasnews.bg": [
+      "https://glasnews.bg/rss/index/",
       "https://glasnews.bg/rss/category/balgariia/",
       "https://glasnews.bg/rss/category/biznes/",
       "https://glasnews.bg/rss/category/horoskopi/",
       "https://glasnews.bg/rss/category/krimi/",
-      "https://glasnews.bg/rss/category/sport/",
       "https://glasnews.bg/rss/category/sviat/",
-      "https://glasnews.bg/rss/category/tehnologii-nauka/",
       "https://glasnews.bg/rss/category/zhivot/",
-      "https://glasnews.bg/rss/index/"
+      "https://glasnews.bg/rss/category/tehnologii-nauka/"
     ],
     "goguide.bg": [
       "https://goguide.bg/feed/"
     ],
     "gol.bg": [
+      "https://www.gol.bg/rss/latest",
       "https://www.gol.bg/rss/c/214-championsleague",
       "https://www.gol.bg/rss/c/217-europaleague",
       "https://www.gol.bg/rss/c/218-volleyball",
       "https://www.gol.bg/rss/c/91-footballsviat",
       "https://www.gol.bg/rss/c/93-tenis",
-      "https://www.gol.bg/rss/c/96-footballbulgaria",
-      "https://www.gol.bg/rss/latest"
+      "https://www.gol.bg/rss/c/96-footballbulgaria"
     ],
     "gong.bg": [
       "https://gong.bg/rss"
@@ -427,8 +358,8 @@
       "https://impressio.dir.bg/feeds/top-news"
     ],
     "inews.bg": [
-      "https://inews.bg/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8_l.osr_i.389_a.g.html",
-      "https://inews.bg/_l.osr.html"
+      "https://inews.bg/_l.osr.html",
+      "https://inews.bg/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8_l.osr_i.389_a.g.html"
     ],
     "informiran.net": [
       "https://informiran.net/rss"
@@ -449,75 +380,29 @@
     ],
     "investor.bg": [
       "https://www.investor.bg/bulletin/rss",
-      "https://www.investor.bg/bulletin/rss/",
+      "https://www.investor.bg/news/rss/top/",
+      "https://www.investor.bg/rss/latest",
       "https://www.investor.bg/news/rss/bg/",
       "https://www.investor.bg/news/rss/last/",
       "https://www.investor.bg/news/rss/last/10/",
       "https://www.investor.bg/news/rss/last/109/",
-      "https://www.investor.bg/news/rss/last/119/",
-      "https://www.investor.bg/news/rss/last/260/",
-      "https://www.investor.bg/news/rss/last/345/",
-      "https://www.investor.bg/news/rss/last/5/",
-      "https://www.investor.bg/news/rss/last/6/",
-      "https://www.investor.bg/news/rss/last/8/",
-      "https://www.investor.bg/news/rss/most/",
-      "https://www.investor.bg/news/rss/top/",
-      "https://www.investor.bg/news/rss/world/",
-      "https://www.investor.bg/rss/c/10-borsa",
-      "https://www.investor.bg/rss/c/109-imoti",
-      "https://www.investor.bg/rss/c/119-obuchenie",
-      "https://www.investor.bg/rss/c/260-tehnologii",
-      "https://www.investor.bg/rss/c/345-style",
-      "https://www.investor.bg/rss/c/5-balgariya",
-      "https://www.investor.bg/rss/c/514-ikonomika-i-politika",
-      "https://www.investor.bg/rss/c/528-kompanii",
-      "https://www.investor.bg/rss/c/533-stroitelstvo-i-imoti",
-      "https://www.investor.bg/rss/c/536-finansi",
-      "https://www.investor.bg/rss/c/550-avtomobili",
-      "https://www.investor.bg/rss/c/553-style",
-      "https://www.investor.bg/rss/c/565-tehnologii",
-      "https://www.investor.bg/rss/c/578-top-novini",
-      "https://www.investor.bg/rss/c/6-svyat",
-      "https://www.investor.bg/rss/c/8-forex",
-      "https://www.investor.bg/rss/latest"
+      "https://www.investor.bg/news/rss/last/119/"
     ],
     "iskra.bg": [
       "https://www.iskra.bg/feed/"
     ],
     "kafene.bg": [
-      "http://kafene.bg/feed/",
-      "https://blog.superhosting.bg/feed",
-      "https://help.superhosting.bg/feed",
       "https://kafene.bg/feed/"
     ],
     "kaldata.com": [
-      "https://www.kaldata.com/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%B8/feed",
+      "https://www.kaldata.com/feed",
       "https://www.kaldata.com/%D0%B8%D0%B3%D1%80%D0%B8/feed",
       "https://www.kaldata.com/%D1%81%D0%BE%D1%84%D1%82%D1%83%D0%B5%D1%80/feed",
-      "https://www.kaldata.com/%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B8/feed",
       "https://www.kaldata.com/%D1%85%D0%B0%D1%80%D0%B4%D1%83%D0%B5%D1%80/feed",
-      "https://www.kaldata.com/feed",
-      "https://www.kaldata.com/forums/blogs/blog/rss/1939-%D1%80%D0%BE%D1%81%D0%B8%D1%86%D0%B0-%D0%BA%D0%BE%D0%BF%D1%83%D0%BA%D0%BE%D0%B2%D0%B0/",
-      "https://www.kaldata.com/forums/blogs/blog/rss/2114-%D0%B0%D1%85%D1%82-sekirata-cekupama/",
-      "https://www.kaldata.com/forums/blogs/blog/rss/2160-isitofia/",
-      "https://www.kaldata.com/forums/discover/all.xml/",
-      "https://www.kaldata.com/forums/rss/1-%D0%B2%D1%81%D0%B8%D1%87%D0%BA%D0%B8-%D1%84%D0%BE%D1%80%D1%83%D0%BC%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/10-%D1%85%D0%BE%D0%B1%D0%B8-%D1%80%D0%B0%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5.xml/",
-      "https://www.kaldata.com/forums/rss/11-%D0%BE%D0%B1%D1%8F%D0%B2%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/12-%D0%B1%D0%BB%D0%BE%D0%B3-%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/2-%D1%81%D0%BE%D1%84%D1%82%D1%83%D0%B5%D1%80.xml/",
-      "https://www.kaldata.com/forums/rss/3-%D1%85%D0%B0%D1%80%D0%B4%D1%83%D0%B5%D1%80.xml/",
-      "https://www.kaldata.com/forums/rss/4-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%BD%D0%B8-%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/5-%D1%83%D0%B5%D0%B1-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D0%BD-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D0%BD%D0%B5.xml/",
-      "https://www.kaldata.com/forums/rss/6-%D0%B1%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0.xml/",
-      "https://www.kaldata.com/forums/rss/7-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D0%BD%D0%B8-%D0%BC%D1%80%D0%B5%D0%B6%D0%B8-%D0%B8-gps-%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/8-%D0%B8%D0%B7%D0%BA%D1%83%D1%81%D1%82%D0%B2%D0%BE.xml/",
-      "https://www.kaldata.com/forums/rss/9-%D0%B4%D1%80%D1%83%D0%B3%D0%B8.xml/",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%B8%D0%B7%D0%BA%D1%83%D1%81%D1%82%D0%B2%D0%B5%D0%BD-%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D1%82/feed",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81/feed",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2%D0%B0%D0%BB%D1%83%D1%82%D0%B8/feed",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BD%D0%B0%D1%83%D0%BA%D0%B0/feed",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/feed"
+      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/feed",
+      "https://www.kaldata.com/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%B8/feed",
+      "https://www.kaldata.com/%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B8/feed",
+      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BD%D0%B0%D1%83%D0%BA%D0%B0/feed"
     ],
     "karlovo-online.com": [
       "https://www.karlovo-online.com/feed/"
@@ -545,35 +430,23 @@
     ],
     "m.investor.bg": [
       "https://m.investor.bg/bulletin/rss/",
+      "https://m.investor.bg/news/rss/top/",
       "https://m.investor.bg/news/rss/bg/",
       "https://m.investor.bg/news/rss/last/",
       "https://m.investor.bg/news/rss/last/10/",
       "https://m.investor.bg/news/rss/last/109/",
       "https://m.investor.bg/news/rss/last/119/",
-      "https://m.investor.bg/news/rss/last/260/",
-      "https://m.investor.bg/news/rss/last/345/",
-      "https://m.investor.bg/news/rss/last/5/",
-      "https://m.investor.bg/news/rss/last/6/",
-      "https://m.investor.bg/news/rss/last/8/",
-      "https://m.investor.bg/news/rss/most/",
-      "https://m.investor.bg/news/rss/top/",
-      "https://m.investor.bg/news/rss/world/"
+      "https://m.investor.bg/news/rss/last/260/"
     ],
     "m.teenproblem.net": [
       "https://m.teenproblem.net/rss/show/art.html",
+      "https://m.teenproblem.net/rss/show/moda.html",
+      "https://m.teenproblem.net/rss/show/sex.html",
       "https://m.teenproblem.net/rss/show/cooltura.html",
       "https://m.teenproblem.net/rss/show/eduguide.html",
       "https://m.teenproblem.net/rss/show/forum.html",
       "https://m.teenproblem.net/rss/show/hi-tek.html",
-      "https://m.teenproblem.net/rss/show/krasota.html",
-      "https://m.teenproblem.net/rss/show/lubov.html",
-      "https://m.teenproblem.net/rss/show/moda.html",
-      "https://m.teenproblem.net/rss/show/sex.html",
-      "https://m.teenproblem.net/rss/show/sport.html",
-      "https://m.teenproblem.net/rss/show/teenlife.html",
-      "https://m.teenproblem.net/rss/show/video.html",
-      "https://m.teenproblem.net/rss/show/zdrave.html",
-      "https://m.teenproblem.net/rss/show/zvezdi.html"
+      "https://m.teenproblem.net/rss/show/krasota.html"
     ],
     "manager.bg": [
       "https://www.manager.bg/rss.xml"
@@ -592,11 +465,9 @@
       "https://www.mediapool.bg/rss/"
     ],
     "medicalnews.bg": [
-      "http://medicalnews.bg/feed/",
       "https://medicalnews.bg/feed/"
     ],
     "metalhangar18.com": [
-      "http://metalhangar18.com/feed",
       "https://metalhangar18.com/feed"
     ],
     "mma.bg": [
@@ -650,40 +521,14 @@
       "https://oblasta.com/feed/"
     ],
     "offnews.bg": [
-      "https://feed.offnews.bg/rss/%D0%92%D0%BE%D0%B4%D0%BD%D0%B8_18774",
-      "https://feed.offnews.bg/rss/%D0%92%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D0%BE%D0%BB_18779",
-      "https://feed.offnews.bg/rss/%D0%93%D0%B8%D0%BC%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0_18776",
-      "https://feed.offnews.bg/rss/%D0%94%D0%BE%D0%BC_18814",
-      "https://feed.offnews.bg/rss/%D0%94%D1%80%D1%83%D0%B3%D0%B8_18773",
-      "https://feed.offnews.bg/rss/%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%B5%20%D0%B8%20%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D1%82%D0%B0_18812",
-      "https://feed.offnews.bg/rss/%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%B5_18753",
-      "https://feed.offnews.bg/rss/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8_18801",
-      "https://feed.offnews.bg/rss/%D0%98%D0%B7%D0%B2%D1%8A%D0%BD%20%D1%82%D0%B5%D1%80%D0%B5%D0%BD%D0%B0_18817",
-      "https://feed.offnews.bg/rss/%D0%98%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0_59",
-      "https://feed.offnews.bg/rss/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B2%D1%8E_66",
-      "https://feed.offnews.bg/rss/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F_18809",
-      "https://feed.offnews.bg/rss/%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8_18808",
-      "https://feed.offnews.bg/rss/%D0%9A%D0%BE%D0%BB%D0%BE%D0%B5%D0%B7%D0%B4%D0%B5%D0%BD%D0%B5_18819",
-      "https://feed.offnews.bg/rss/%D0%9A%D0%BE%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8_65",
-      "https://feed.offnews.bg/rss/%D0%9A%D1%83%D0%BB%D1%82%D1%83%D1%80%D0%B0_33",
-      "https://feed.offnews.bg/rss/%D0%9A%D1%83%D1%85%D0%BD%D1%8F_18815",
-      "https://feed.offnews.bg/rss/%D0%9B%D0%B5%D0%BA%D0%B0%20%D0%B0%D1%82%D0%BB%D0%B5%D1%82%D0%B8%D0%BA%D0%B0_18783",
-      "https://feed.offnews.bg/rss/%D0%9B%D0%B8%D1%86%D0%B0_18761",
-      "https://feed.offnews.bg/rss/%D0%9C%D0%B0%D0%BC%D0%B0%20%D0%9D%D0%B8%D0%BD%D0%B4%D0%B6%D0%B0_18807",
-      "https://feed.offnews.bg/rss/%D0%9C%D0%B5%D0%B4%D0%B8%D0%B8_73",
-      "https://feed.offnews.bg/rss/%D0%9C%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F_56",
-      "https://feed.offnews.bg/rss/%D0%9D%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_2",
-      "https://feed.offnews.bg/rss/%D0%9E%D1%82%20%D0%B2%D0%B0%D1%81_67",
-      "https://feed.offnews.bg/rss/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_8",
-      "https://feed.offnews.bg/rss/%D0%9F%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_18816",
-      "https://feed.offnews.bg/rss/%D0%A0%D0%B0%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D0%BD%D0%B5_68",
-      "https://feed.offnews.bg/rss/%D0%A1%D0%B2%D1%8F%D1%82%20_12",
-      "https://feed.offnews.bg/rss/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_18752",
-      "https://feed.offnews.bg/rss/%D0%A1%D1%82%D0%B8%D0%BB_18811",
-      "https://feed.offnews.bg/rss/%D0%A2%D1%83%D1%80%D0%B8%D0%B7%D1%8A%D0%BC_75",
-      "https://feed.offnews.bg/rss/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB_18793",
+      "https://offnews.bg/rss/all",
       "https://feed.offnews.bg/rss/all",
-      "https://offnews.bg/rss/all"
+      "https://feed.offnews.bg/rss/%D0%94%D0%BE%D0%BC_18814",
+      "https://feed.offnews.bg/rss/%D0%9B%D0%B8%D1%86%D0%B0_18761",
+      "https://feed.offnews.bg/rss/%D0%A1%D0%B2%D1%8F%D1%82%20_12",
+      "https://feed.offnews.bg/rss/%D0%A1%D1%82%D0%B8%D0%BB_18811",
+      "https://feed.offnews.bg/rss/%D0%92%D0%BE%D0%B4%D0%BD%D0%B8_18774",
+      "https://feed.offnews.bg/rss/%D0%94%D1%80%D1%83%D0%B3%D0%B8_18773"
     ],
     "parite-govoriat.com": [
       "https://www.parite-govoriat.com/json"
@@ -692,8 +537,8 @@
       "https://www.pariteni.bg/rss.php"
     ],
     "petel.bg": [
-      "https://petel.bg/index.php?item=rss",
-      "https://petel.bg/rss"
+      "https://petel.bg/rss",
+      "https://petel.bg/index.php?item=rss"
     ],
     "plevenpress.com": [
       "https://www.plevenpress.com/feed/"
@@ -702,10 +547,7 @@
       "https://www.ploshtadslaveikov.com/feed/"
     ],
     "plovdiv-online.com": [
-      "https://asenovgrad-online.com/feed/",
-      "https://myrodopi.com/feed/",
-      "https://plovdiv-online.com/feed/",
-      "https://www.karlovo-online.com/feed/"
+      "https://plovdiv-online.com/feed/"
     ],
     "plovdiv.bg": [
       "http://www.plovdiv.bg/feed/"
@@ -729,10 +571,10 @@
     "president.bg": [
       "https://www.president.bg/rss/all/bg/",
       "https://www.president.bg/rss/all/en/",
-      "https://www.president.bg/rss/interviews-president/bg/",
-      "https://www.president.bg/rss/interviews-president/en/",
       "https://www.president.bg/rss/news/bg/",
       "https://www.president.bg/rss/news/en/",
+      "https://www.president.bg/rss/interviews-president/bg/",
+      "https://www.president.bg/rss/interviews-president/en/",
       "https://www.president.bg/rss/speeches-and-statements/bg/",
       "https://www.president.bg/rss/speeches-and-statements/en/"
     ],
@@ -746,7 +588,6 @@
       "https://www.regnews.net/feed"
     ],
     "rss.frognews.bg": [
-      "http://rss.frognews.bg",
       "http://rss.frognews.bg/0/rss.xml",
       "https://rss.frognews.bg/"
     ],
@@ -790,16 +631,7 @@
       "https://www.teenproblem.net/rss/show/hi-tek.html",
       "https://www.teenproblem.net/rss/show/krasota.html",
       "https://www.teenproblem.net/rss/show/lubov.html",
-      "https://www.teenproblem.net/rss/show/lubov_and_sex.html",
-      "https://www.teenproblem.net/rss/show/moda.html",
-      "https://www.teenproblem.net/rss/show/moda_and_krasota.html",
-      "https://www.teenproblem.net/rss/show/sex.html",
-      "https://www.teenproblem.net/rss/show/sport.html",
-      "https://www.teenproblem.net/rss/show/sport_and_zdrave.html",
-      "https://www.teenproblem.net/rss/show/teenlife.html",
-      "https://www.teenproblem.net/rss/show/video.html",
-      "https://www.teenproblem.net/rss/show/zdrave.html",
-      "https://www.teenproblem.net/rss/show/zvezdi.html"
+      "https://www.teenproblem.net/rss/show/lubov_and_sex.html"
     ],
     "telegraph.bg": [
       "https://telegraph.bg/rss"
@@ -811,54 +643,46 @@
       "https://tennis.bg/feed"
     ],
     "toppresa.com": [
-      "http://toppresa.com/feed",
       "https://toppresa.com/feed"
     ],
     "tourism.government.bg": [
       "https://www.tourism.government.bg/bg/rss.xml"
     ],
     "trafficnews.bg": [
-      "https://trafficnews.bg/rss/category/bulgaria/",
-      "https://trafficnews.bg/rss/category/komentari/",
+      "https://trafficnews.bg/rss/index/",
       "https://trafficnews.bg/rss/category/kultura/",
       "https://trafficnews.bg/rss/category/plovdiv/",
-      "https://trafficnews.bg/rss/category/sport/",
       "https://trafficnews.bg/rss/category/sviat/",
-      "https://trafficnews.bg/rss/index/"
+      "https://trafficnews.bg/rss/category/bulgaria/",
+      "https://trafficnews.bg/rss/category/komentari/",
+      "https://trafficnews.bg/rss/category/sport/"
     ],
     "trud.bg": [
       "https://trud.bg/feed/"
     ],
     "utroruse.com": [
-      "https://feeds.feedburner.com/utroruse/bg",
-      "https://feeds.feedburner.com/utroruse/news",
-      "https://feeds.feedburner.com/utroruse/pdf",
-      "https://feeds.feedburner.com/utroruse/ruse",
-      "https://feeds.feedburner.com/utroruse/world",
       "https://utroruse.com/rss/?rss=news",
       "https://utroruse.com/rss/?rss=news&catid=66",
-      "https://utroruse.com/rss/?rss=news&catid=78"
+      "https://utroruse.com/rss/?rss=news&catid=78",
+      "https://feeds.feedburner.com/utroruse/news",
+      "https://feeds.feedburner.com/utroruse/world",
+      "https://feeds.feedburner.com/utroruse/bg",
+      "https://feeds.feedburner.com/utroruse/pdf",
+      "https://feeds.feedburner.com/utroruse/ruse"
     ],
     "varna24.bg": [
-      "http://varna24.bg/rss.php",
       "https://varna24.bg/rss.php",
       "https://www.varna24.bg/rss.php"
     ],
     "vesti.bg": [
-      "http://www.vesti.bg/rss",
-      "http://www.vesti.bg/rss.php?c=",
-      "https://www.vesti.bg/rss"
-    ],
-    "webcafe.bg": [
-      "https://feeds.soundcloud.com/users/soundcloud:users:330828572/sounds.rss"
+      "https://www.vesti.bg/rss",
+      "http://www.vesti.bg/rss.php?c="
     ],
     "werock.bg": [
       "https://www.werock.bg/news/rss.php"
     ],
     "www.24chasa.bg": [
-      "https://www.24chasa.bg/RSS",
-      "https://www.24chasa.bg/Rss",
-      "https://www.24chasa.bg/rss"
+      "https://www.24chasa.bg/RSS"
     ],
     "www.24plovdiv.bg": [
       "https://www.24plovdiv.bg/rss"
@@ -868,9 +692,8 @@
       "https://www.actualno.com/rss/novini-new"
     ],
     "www.auto-press.net": [
-      "http://www.auto-press.net/rss/rss.xml",
-      "https://auto-press.net/rss/rss.xml",
-      "https://www.auto-press.net/rss/rss.xml"
+      "https://www.auto-press.net/rss/rss.xml",
+      "https://auto-press.net/rss/rss.xml"
     ],
     "www.avtora.com": [
       "https://www.avtora.com/rss"
@@ -882,33 +705,31 @@
       "https://bglobal.bg/feed/"
     ],
     "www.bgonair.bg": [
+      "https://www.bgonair.bg/rss/latest",
       "https://www.bgonair.bg/rss/c/162-reportazhi",
       "https://www.bgonair.bg/rss/c/166-kriminalno",
       "https://www.bgonair.bg/rss/c/2-bulgaria",
       "https://www.bgonair.bg/rss/c/4-world",
       "https://www.bgonair.bg/rss/c/5-science",
-      "https://www.bgonair.bg/rss/c/7-sport",
-      "https://www.bgonair.bg/rss/latest"
+      "https://www.bgonair.bg/rss/c/7-sport"
     ],
     "www.big5.bg": [
       "https://www.big5.bg/feed/"
     ],
     "www.bloombergtv.bg": [
+      "https://www.bloombergtv.bg/rss/latest",
       "https://www.bloombergtv.bg/rss/c/3-pazari",
-      "https://www.bloombergtv.bg/rss/c/35-bloomberg-world",
       "https://www.bloombergtv.bg/rss/c/4-analizi",
-      "https://www.bloombergtv.bg/rss/c/8-novini-ot-sveta",
       "https://www.bloombergtv.bg/rss/c/9-bulgaria",
-      "https://www.bloombergtv.bg/rss/latest"
+      "https://www.bloombergtv.bg/rss/c/35-bloomberg-world",
+      "https://www.bloombergtv.bg/rss/c/8-novini-ot-sveta"
     ],
     "www.bta.bg": [
-      "http://www.bta.bg/bg/rss/free",
-      "http://www.bta.bg/bg/rss/pressclub",
-      "http://www.bta.bg/en/rss/free",
-      "https://bta.bg/bg/rss/free",
       "https://www.bta.bg/bg/news/bulgaria/rss",
+      "https://bta.bg/bg/rss/free",
       "https://www.bta.bg/bg/rss/free",
-      "https://www.bta.bg/en/rss/free"
+      "https://www.bta.bg/en/rss/free",
+      "http://www.bta.bg/bg/rss/pressclub"
     ],
     "www.burgas.bg": [
       "https://www.burgas.bg/bg/rss/news"
@@ -918,49 +739,44 @@
       "https://www.burgas24.bg/rss.php"
     ],
     "www.capital.bg": [
-      "https://feeds.fireside.fm/parite/rss",
       "https://www.capital.bg/rss/",
       "https://www.capital.bg/rss/?rubrid=2248",
       "https://www.capital.bg/rss/?rubrid=2249",
       "https://www.capital.bg/rss/?rubrid=2274",
-      "https://www.capital.bg/rss/?rubrid=2278",
-      "https://www.parite-govoriat.com/json"
+      "https://www.capital.bg/rss/?rubrid=2278"
     ],
     "www.chernomore.bg": [
+      "https://www.chernomore.bg/rss/latest",
       "https://www.chernomore.bg/rss/bulgaria",
       "https://www.chernomore.bg/rss/jivot",
       "https://www.chernomore.bg/rss/krimi",
       "https://www.chernomore.bg/rss/kultura",
-      "https://www.chernomore.bg/rss/latest",
       "https://www.chernomore.bg/rss/morski-biznes",
-      "https://www.chernomore.bg/rss/sport",
       "https://www.chernomore.bg/rss/sviat",
-      "https://www.chernomore.bg/rss/varna",
-      "https://www.chernomore.bg/rss/video"
+      "https://www.chernomore.bg/rss/varna"
     ],
     "www.cinefish.bg": [
       "https://www.cinefish.bg/rss.php?feed=actors",
-      "https://www.cinefish.bg/rss.php?feed=boxoffice",
       "https://www.cinefish.bg/rss.php?feed=exp",
       "https://www.cinefish.bg/rss.php?feed=hot",
       "https://www.cinefish.bg/rss.php?feed=movies",
       "https://www.cinefish.bg/rss.php?feed=prem",
-      "https://www.cinefish.bg/rss.php?feed=tr"
+      "https://www.cinefish.bg/rss.php?feed=tr",
+      "https://www.cinefish.bg/rss.php?feed=boxoffice"
     ],
     "www.cosmopolitan.bg": [
       "https://www.cosmopolitan.bg/rss/articles.xml"
     ],
     "www.cross.bg": [
-      "http://www.cross.bg/rss.php",
       "https://www.cross.bg/rss.php"
     ],
     "www.dnes.bg": [
+      "https://www.dnes.bg/rss/latest",
       "https://www.dnes.bg/rss.php",
       "https://www.dnes.bg/rss.php?cat=4",
-      "https://www.dnes.bg/rss.php?last",
-      "https://www.dnes.bg/rss.php?today",
-      "https://www.dnes.bg/rss.php?top",
-      "https://www.dnes.bg/rss/latest"
+      "https://www.dnes.bg/rss.php?last=",
+      "https://www.dnes.bg/rss.php?today=",
+      "https://www.dnes.bg/rss.php?top="
     ],
     "www.dnevnik.bg": [
       "https://www.dnevnik.bg/rss/",
@@ -971,8 +787,8 @@
       "https://www.dnevnik.bg/rssc/?rubrid=303"
     ],
     "www.dunavmost.com": [
-      "https://www.dunavmost.com/RSS/Category/Bulgaria/",
-      "https://www.dunavmost.com/RSS/Category/Ruse/"
+      "https://www.dunavmost.com/RSS/Category/Ruse/",
+      "https://www.dunavmost.com/RSS/Category/Bulgaria/"
     ],
     "www.economic.bg": [
       "https://www.economic.bg/rss/all.xml",
@@ -982,16 +798,7 @@
       "https://www.economic.bg/rss/crypto.xml",
       "https://www.economic.bg/rss/denjat.xml",
       "https://www.economic.bg/rss/ikonomika.xml",
-      "https://www.economic.bg/rss/istorii-na-uspeha.xml",
-      "https://www.economic.bg/rss/izbrano.xml",
-      "https://www.economic.bg/rss/lite.xml",
-      "https://www.economic.bg/rss/obshtestvo.xml",
-      "https://www.economic.bg/rss/proekti.xml",
-      "https://www.economic.bg/rss/reklamno-sydyrjanie.xml",
-      "https://www.economic.bg/rss/sektorni-novini.xml",
-      "https://www.economic.bg/rss/sybitija.xml",
-      "https://www.economic.bg/rss/tehnologii.xml",
-      "https://www.economic.bg/rss/vsichki-novini.xml"
+      "https://www.economic.bg/rss/izbrano.xml"
     ],
     "www.economy.bg": [
       "https://economy.bg/rss"
@@ -1006,20 +813,20 @@
       "https://www.flashnews.bg/feed/"
     ],
     "www.focus-news.net": [
+      "https://www.focus-news.net/rss.php",
       "http://www.focus-news.net/RSS/channel_-1.xml",
       "http://www.focus-news.net/RSS/channel_-2.xml",
       "http://www.focus-news.net/RSS/channel_-3.xml",
-      "http://www.focus-news.net/RSS/channel_0.xml",
-      "https://www.focus-news.net/rss.php"
+      "http://www.focus-news.net/RSS/channel_0.xml"
     ],
     "www.gol.bg": [
+      "https://www.gol.bg/rss/latest",
       "https://www.gol.bg/rss/c/214-championsleague",
       "https://www.gol.bg/rss/c/217-europaleague",
       "https://www.gol.bg/rss/c/218-volleyball",
       "https://www.gol.bg/rss/c/91-footballsviat",
       "https://www.gol.bg/rss/c/93-tenis",
-      "https://www.gol.bg/rss/c/96-footballbulgaria",
-      "https://www.gol.bg/rss/latest"
+      "https://www.gol.bg/rss/c/96-footballbulgaria"
     ],
     "www.gramofona.com": [
       "https://www.gramofona.com/rss"
@@ -1028,9 +835,8 @@
       "https://www.infostock.bg/infostock/rss/bg"
     ],
     "www.infotourism.net": [
-      "http://infotourism.net/infotourism_rss.xml",
-      "http://www.infotourism.net/infotourism_rss.xml",
-      "https://infotourism.net/infotourism_rss.xml"
+      "https://infotourism.net/infotourism_rss.xml",
+      "http://www.infotourism.net/infotourism_rss.xml"
     ],
     "www.infoz.bg": [
       "https://www.infoz.bg/?format=feed&type=atom",
@@ -1038,84 +844,26 @@
     ],
     "www.investor.bg": [
       "https://m.investor.bg/bulletin/rss/",
+      "https://m.investor.bg/news/rss/top/",
+      "https://www.investor.bg/bulletin/rss",
+      "https://www.investor.bg/news/rss/top/",
+      "https://www.investor.bg/rss/latest",
       "https://m.investor.bg/news/rss/bg/",
       "https://m.investor.bg/news/rss/last/",
-      "https://m.investor.bg/news/rss/last/10/",
-      "https://m.investor.bg/news/rss/last/109/",
-      "https://m.investor.bg/news/rss/last/119/",
-      "https://m.investor.bg/news/rss/last/260/",
-      "https://m.investor.bg/news/rss/last/345/",
-      "https://m.investor.bg/news/rss/last/5/",
-      "https://m.investor.bg/news/rss/last/6/",
-      "https://m.investor.bg/news/rss/last/8/",
-      "https://m.investor.bg/news/rss/most/",
-      "https://m.investor.bg/news/rss/top/",
-      "https://m.investor.bg/news/rss/world/",
-      "https://www.investor.bg/bulletin/rss",
-      "https://www.investor.bg/bulletin/rss/",
-      "https://www.investor.bg/news/rss/bg/",
-      "https://www.investor.bg/news/rss/last/",
-      "https://www.investor.bg/news/rss/last/10/",
-      "https://www.investor.bg/news/rss/last/109/",
-      "https://www.investor.bg/news/rss/last/119/",
-      "https://www.investor.bg/news/rss/last/260/",
-      "https://www.investor.bg/news/rss/last/345/",
-      "https://www.investor.bg/news/rss/last/5/",
-      "https://www.investor.bg/news/rss/last/6/",
-      "https://www.investor.bg/news/rss/last/8/",
-      "https://www.investor.bg/news/rss/most/",
-      "https://www.investor.bg/news/rss/top/",
-      "https://www.investor.bg/news/rss/world/",
-      "https://www.investor.bg/rss/c/10-borsa",
-      "https://www.investor.bg/rss/c/109-imoti",
-      "https://www.investor.bg/rss/c/119-obuchenie",
-      "https://www.investor.bg/rss/c/260-tehnologii",
-      "https://www.investor.bg/rss/c/345-style",
-      "https://www.investor.bg/rss/c/5-balgariya",
-      "https://www.investor.bg/rss/c/514-ikonomika-i-politika",
-      "https://www.investor.bg/rss/c/528-kompanii",
-      "https://www.investor.bg/rss/c/533-stroitelstvo-i-imoti",
-      "https://www.investor.bg/rss/c/536-finansi",
-      "https://www.investor.bg/rss/c/550-avtomobili",
-      "https://www.investor.bg/rss/c/553-style",
-      "https://www.investor.bg/rss/c/565-tehnologii",
-      "https://www.investor.bg/rss/c/578-top-novini",
-      "https://www.investor.bg/rss/c/6-svyat",
-      "https://www.investor.bg/rss/c/8-forex",
-      "https://www.investor.bg/rss/latest"
+      "https://m.investor.bg/news/rss/last/10/"
     ],
     "www.iskra.bg": [
       "https://www.iskra.bg/feed/"
     ],
     "www.kaldata.com": [
-      "https://www.kaldata.com/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%B8/feed",
+      "https://www.kaldata.com/feed",
       "https://www.kaldata.com/%D0%B8%D0%B3%D1%80%D0%B8/feed",
       "https://www.kaldata.com/%D1%81%D0%BE%D1%84%D1%82%D1%83%D0%B5%D1%80/feed",
-      "https://www.kaldata.com/%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B8/feed",
       "https://www.kaldata.com/%D1%85%D0%B0%D1%80%D0%B4%D1%83%D0%B5%D1%80/feed",
-      "https://www.kaldata.com/feed",
-      "https://www.kaldata.com/forums/blogs/blog/rss/1939-%D1%80%D0%BE%D1%81%D0%B8%D1%86%D0%B0-%D0%BA%D0%BE%D0%BF%D1%83%D0%BA%D0%BE%D0%B2%D0%B0/",
-      "https://www.kaldata.com/forums/blogs/blog/rss/2114-%D0%B0%D1%85%D1%82-sekirata-cekupama/",
-      "https://www.kaldata.com/forums/blogs/blog/rss/2160-isitofia/",
-      "https://www.kaldata.com/forums/blogs/blog/rss/2176-%D1%80%D0%B0%D0%B9%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B0/",
-      "https://www.kaldata.com/forums/discover/all.xml/",
-      "https://www.kaldata.com/forums/rss/1-%D0%B2%D1%81%D0%B8%D1%87%D0%BA%D0%B8-%D1%84%D0%BE%D1%80%D1%83%D0%BC%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/10-%D1%85%D0%BE%D0%B1%D0%B8-%D1%80%D0%B0%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5.xml/",
-      "https://www.kaldata.com/forums/rss/11-%D0%BE%D0%B1%D1%8F%D0%B2%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/12-%D0%B1%D0%BB%D0%BE%D0%B3-%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/2-%D1%81%D0%BE%D1%84%D1%82%D1%83%D0%B5%D1%80.xml/",
-      "https://www.kaldata.com/forums/rss/3-%D1%85%D0%B0%D1%80%D0%B4%D1%83%D0%B5%D1%80.xml/",
-      "https://www.kaldata.com/forums/rss/4-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%BD%D0%B8-%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/5-%D1%83%D0%B5%D0%B1-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D0%BD-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D0%BD%D0%B5.xml/",
-      "https://www.kaldata.com/forums/rss/6-%D0%B1%D0%B8%D1%82%D0%BE%D0%B2%D0%B0-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0.xml/",
-      "https://www.kaldata.com/forums/rss/7-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D0%BD%D0%B8-%D0%BC%D1%80%D0%B5%D0%B6%D0%B8-%D0%B8-gps-%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D0%B8.xml/",
-      "https://www.kaldata.com/forums/rss/8-%D0%B8%D0%B7%D0%BA%D1%83%D1%81%D1%82%D0%B2%D0%BE.xml/",
-      "https://www.kaldata.com/forums/rss/9-%D0%B4%D1%80%D1%83%D0%B3%D0%B8.xml/",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%B8%D0%B7%D0%BA%D1%83%D1%81%D1%82%D0%B2%D0%B5%D0%BD-%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D1%82/feed",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81/feed",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2%D0%B0%D0%BB%D1%83%D1%82%D0%B8/feed",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BD%D0%B0%D1%83%D0%BA%D0%B0/feed",
-      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/feed"
+      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/feed",
+      "https://www.kaldata.com/%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%B8/feed",
+      "https://www.kaldata.com/%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B8/feed",
+      "https://www.kaldata.com/it-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BD%D0%B0%D1%83%D0%BA%D0%B0/feed"
     ],
     "www.kotasport.com": [
       "https://www.kotasport.com/feed/"
@@ -1172,10 +920,10 @@
     "www.president.bg": [
       "https://www.president.bg/rss/all/bg/",
       "https://www.president.bg/rss/all/en/",
-      "https://www.president.bg/rss/interviews-president/bg/",
-      "https://www.president.bg/rss/interviews-president/en/",
       "https://www.president.bg/rss/news/bg/",
       "https://www.president.bg/rss/news/en/",
+      "https://www.president.bg/rss/interviews-president/bg/",
+      "https://www.president.bg/rss/interviews-president/en/",
       "https://www.president.bg/rss/speeches-and-statements/bg/",
       "https://www.president.bg/rss/speeches-and-statements/en/"
     ],
@@ -1210,55 +958,27 @@
     ],
     "www.teenproblem.net": [
       "https://m.teenproblem.net/rss/show/art.html",
+      "https://m.teenproblem.net/rss/show/moda.html",
+      "https://m.teenproblem.net/rss/show/sex.html",
       "https://m.teenproblem.net/rss/show/cooltura.html",
       "https://m.teenproblem.net/rss/show/eduguide.html",
       "https://m.teenproblem.net/rss/show/forum.html",
       "https://m.teenproblem.net/rss/show/hi-tek.html",
-      "https://m.teenproblem.net/rss/show/krasota.html",
-      "https://m.teenproblem.net/rss/show/lubov.html",
-      "https://m.teenproblem.net/rss/show/moda.html",
-      "https://m.teenproblem.net/rss/show/sex.html",
-      "https://m.teenproblem.net/rss/show/sport.html",
-      "https://m.teenproblem.net/rss/show/teenlife.html",
-      "https://m.teenproblem.net/rss/show/video.html",
-      "https://m.teenproblem.net/rss/show/zdrave.html",
-      "https://m.teenproblem.net/rss/show/zvezdi.html",
-      "https://www.teenproblem.net/rss/show/art.html",
-      "https://www.teenproblem.net/rss/show/cooltura.html",
-      "https://www.teenproblem.net/rss/show/eduguide.html",
-      "https://www.teenproblem.net/rss/show/forum.html",
-      "https://www.teenproblem.net/rss/show/hi-tek.html",
-      "https://www.teenproblem.net/rss/show/krasota.html",
-      "https://www.teenproblem.net/rss/show/lubov.html",
-      "https://www.teenproblem.net/rss/show/lubov_and_sex.html",
-      "https://www.teenproblem.net/rss/show/moda.html",
-      "https://www.teenproblem.net/rss/show/moda_and_krasota.html",
-      "https://www.teenproblem.net/rss/show/sex.html",
-      "https://www.teenproblem.net/rss/show/sport.html",
-      "https://www.teenproblem.net/rss/show/sport_and_zdrave.html",
-      "https://www.teenproblem.net/rss/show/teenlife.html",
-      "https://www.teenproblem.net/rss/show/video.html",
-      "https://www.teenproblem.net/rss/show/zdrave.html",
-      "https://www.teenproblem.net/rss/show/zvezdi.html"
+      "https://m.teenproblem.net/rss/show/krasota.html"
     ],
     "www.tourism.government.bg": [
       "https://www.tourism.government.bg/bg/rss.xml"
-    ],
-    "www.trt.global": [
-      "https://www.trtworld.com/feed/rss.xml"
     ],
     "www.trud.bg": [
       "https://trud.bg/feed/"
     ],
     "www.varna24.bg": [
-      "http://varna24.bg/rss.php",
       "https://varna24.bg/rss.php",
       "https://www.varna24.bg/rss.php"
     ],
     "www.vesti.bg": [
-      "http://www.vesti.bg/rss",
-      "http://www.vesti.bg/rss.php?c=",
-      "https://www.vesti.bg/rss"
+      "https://www.vesti.bg/rss",
+      "http://www.vesti.bg/rss.php?c="
     ],
     "www.werock.bg": [
       "https://www.werock.bg/news/rss.php"

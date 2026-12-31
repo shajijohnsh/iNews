@@ -1,24 +1,35 @@
 {
   "country_code": "AL",
   "language_code": "EN",
-  "total_domains": 7,
-  "total_feeds": 12,
+  "total_domains": 12,
+  "total_feeds": 16,
   "feeds": {
     "academicus.edu.al": [
       "https://www.academicus.edu.al/current.xml"
     ],
+    "ata.gov.al": [
+      "https://ata.gov.al/feed/"
+    ],
+    "balkaninsight.com": [
+      "https://balkaninsight.com/feed/"
+    ],
     "businessmag.al": [
       "https://businessmag.al/feed/"
     ],
+    "euronews.al": [
+      "https://euronews.al/feed/"
+    ],
     "kosovarja-ks.com": [
       "https://www.kosovarja-ks.com/feed/",
-      "https://www.kosovarja-ks.com/feed/atom/",
-      "https://www.kosovarja-ks.com/feed/"
+      "https://www.kosovarja-ks.com/feed/atom/"
     ],
     "monitor.al": [
       "https://www.monitor.al/feed/",
       "https://monitor.al/monitor-video/podcast-monitor-business-plus/feed/",
       "http://feeds.feedburner.com/monitor/QnFd"
+    ],
+    "panorama.com.al": [
+      "https://news.google.com/rss/search?q=site:panorama.com.al&hl=en&gl=AL&ceid=AL:en"
     ],
     "revistakuvendi.org": [
       "https://revistakuvendi.org/?feed=rss2"
@@ -29,6 +40,9 @@
     ],
     "shqip.al": [
       "https://shqip.al/feed/"
+    ],
+    "tiranatimes.com": [
+      "https://www.tiranatimes.com/feed/"
     ]
   }
 }

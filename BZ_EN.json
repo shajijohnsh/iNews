@@ -1,23 +1,26 @@
 {
   "country_code": "BZ",
   "language_code": "EN",
-  "total_domains": 7,
-  "total_feeds": 12,
+  "total_domains": 9,
+  "total_feeds": 14,
   "feeds": {
     "7newsbelize.com": [
       "https://7newsbelize.com/rss.php",
       "https://www.7newsbelize.com/rss.php"
     ],
     "amandala.com.bz": [
-      "https://amandala.com.bz/news/feed/",
-      "https://amandala.com.bz/news/homepage/feed/"
+      "https://amandala.com.bz/news/homepage/feed/",
+      "https://amandala.com.bz/news/feed/"
     ],
     "ambergristoday.com": [
       "https://ambergristoday.com/feed/"
     ],
     "breakingbelizenews.com": [
-      "https://www.breakingbelizenews.com/feed/",
-      "https://www.breakingbelizenews.com/home-5/feed/"
+      "https://www.breakingbelizenews.com/home-5/feed/",
+      "https://www.breakingbelizenews.com/feed/"
+    ],
+    "edition.channel5belize.com": [
+      "https://news.google.com/rss/search?q=site:edition.channel5belize.com&hl=en&gl=BZ&ceid=BZ:en"
     ],
     "greaterbelize.com": [
       "https://www.greaterbelize.com/feed/"
@@ -26,9 +29,12 @@
       "https://lovefm.com/feed/",
       "https://lovefm.com/feed/atom/"
     ],
+    "reporter.bz": [
+      "https://bachthulo.vip/feed"
+    ],
     "sanpedrosun.com": [
-      "https://www.sanpedrosun.com/feed/",
-      "https://www.sanpedrosun.com/homepage/feed/"
+      "https://www.sanpedrosun.com/homepage/feed/",
+      "https://www.sanpedrosun.com/feed/"
     ]
   }
 }

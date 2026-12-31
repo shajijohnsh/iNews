@@ -2,7 +2,7 @@
   "country_code": "BF",
   "language_code": "EN",
   "total_domains": 17,
-  "total_feeds": 25,
+  "total_feeds": 24,
   "feeds": {
     "aib.media": [
       "https://www.aib.media/feed/"
@@ -15,8 +15,8 @@
       "https://www.burkina24.com/feed/"
     ],
     "burkinainfo.com": [
-      "https://www.burkinainfo.com/feed/",
-      "https://burkinainfo.com/feed/"
+      "https://burkinainfo.com/feed/",
+      "https://www.burkinainfo.com/feed/"
     ],
     "evenement-bf.net": [
       "https://www.evenement-bf.net/feed/"
@@ -38,13 +38,12 @@
       "https://lefaso.net/spip.php?page=backend"
     ],
     "lepays.bf": [
-      "https://lepays.bf/feed/",
-      "https://lepays.bf/home-2/feed/"
+      "https://lepays.bf/home-2/feed/",
+      "https://lepays.bf/feed/"
     ],
     "lesaffairesbf.com": [
       "https://lesaffairesbf.com/feed/",
-      "https://lesaffairesbf.com/feed/atom/",
-      "https://lesaffairesbf.com/feed/"
+      "https://lesaffairesbf.com/feed/atom/"
     ],
     "lexpressdufaso-bf.com": [
       "https://www.lexpressdufaso-bf.com/feed/"
@@ -60,8 +59,8 @@
       "https://www.rtb.bf/feed/"
     ],
     "sidwaya.info": [
-      "https://www.sidwaya.info/feed/",
-      "https://www.sidwaya.info/news/feed/"
+      "https://www.sidwaya.info/news/feed/",
+      "https://www.sidwaya.info/feed/"
     ]
   }
 }

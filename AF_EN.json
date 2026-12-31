@@ -1,8 +1,8 @@
 {
   "country_code": "AF",
   "language_code": "EN",
-  "total_domains": 33,
-  "total_feeds": 65,
+  "total_domains": 32,
+  "total_feeds": 57,
   "feeds": {
     "8am.media": [
       "https://8am.media/feed/"
@@ -31,28 +31,19 @@
     "armanemili.com": [
       "https://armanemili.com/feed/"
     ],
-    "avapress.com": [
-      "https://cdn.avapress.net/rssb5.-er48r6--4qhfle2m.puirug.r.xml"
-    ],
     "azadiradio.com": [
       "https://www.azadiradio.com/api/",
       "https://www.azadiradio.com/sitemap.xml"
     ],
     "bakhtarnews.af": [
-      "https://bakhtarnews.af/dr/feed/",
       "https://bakhtarnews.af/feed/",
+      "https://bakhtarnews.af/dr/feed/",
       "https://www.bakhtarnews.af/rss/latest-posts",
+      "https://www.bakhtarnews.af/rss/category/technology-ps",
       "https://www.bakhtarnews.af/rss/category/social-ps",
       "https://www.bakhtarnews.af/rss/category/Economics-ps",
       "https://www.bakhtarnews.af/rss/category/political-ps",
-      "https://www.bakhtarnews.af/rss/category/culture-ps",
-      "https://www.bakhtarnews.af/rss/category/technology-ps",
-      "https://www.bakhtarnews.af/rss/category/announcement-ps",
-      "https://www.bakhtarnews.af/rss/category/%D8%AF-%D8%A7%D8%A7%D8%A7-%D8%AF-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA%D9%88%D9%86%D9%88-%D9%88%D9%8A%D8%A7%D9%86%D8%AF%D9%88%D9%8A%D8%A7%D9%86",
-      "https://www.bakhtarnews.af/rss/category/%D8%B1%D9%88%D8%BA%D8%AA%DB%8C%D8%A7",
-      "https://www.bakhtarnews.af/rss/category/%D8%B1%D8%A7%D8%B3%D8%AA%D9%86%DB%8C%D8%AF%D9%88%D9%86%DA%A9%D9%8A",
-      "https://www.bakhtarnews.af/rss/category/International-ps",
-      "https://www.bakhtarnews.af/rss/category/education-ps"
+      "https://www.bakhtarnews.af/rss/category/culture-ps"
     ],
     "benawa.com": [
       "http://benawa.com/rss/24.xml",
@@ -84,8 +75,8 @@
       "https://hewaddaily.com/?feed=rss2"
     ],
     "jawedan.com": [
-      "https://jawedan.com/feed/",
-      "https://jawedan.com/homepage-blog-layout/feed/"
+      "https://jawedan.com/homepage-blog-layout/feed/",
+      "https://jawedan.com/feed/"
     ],
     "kabulpress.org": [
       "https://kabulpress.org/spip.php?page=backend"
@@ -97,8 +88,7 @@
     "lemar.tv": [
       "https://www.lemar.tv/en/rss.xml",
       "https://www.lemar.tv/node/feed",
-      "http://lemar.tv/node/feed",
-      "http://www.lemar.tv/node/feed"
+      "http://lemar.tv/node/feed"
     ],
     "nunn.asia": [
       "https://www.nunn.asia/?feed=rss2"

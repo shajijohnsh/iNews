@@ -1,13 +1,97 @@
 {
   "country_code": "AR",
   "language_code": "ES",
-  "total_domains": 1,
-  "total_feeds": 3,
+  "total_domains": 29,
+  "total_feeds": 31,
   "feeds": {
+    "ambito.com": [
+      "https://news.google.com/rss/search?q=site:ambito.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "baenegocios.com": [
+      "https://www.baenegocios.com/files/rss/ultimas-noticias.xml"
+    ],
+    "cadena3.com": [
+      "https://news.google.com/rss/search?q=site:cadena3.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "canal26.com": [
+      "https://news.google.com/rss/search?q=site:canal26.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "clarin.com": [
+      "https://www.clarin.com/rss/lo-ultimo/"
+    ],
+    "cronista.com": [
+      "https://news.google.com/rss/search?q=site:cronista.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diariopopular.com.ar": [
+      "https://news.google.com/rss/search?q=site:diariopopular.com.ar&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diarioregistrado.com": [
+      "https://news.google.com/rss/search?q=site:diarioregistrado.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diariouno.com.ar": [
+      "https://news.google.com/rss/search?q=site:diariouno.com.ar&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "eldestapeweb.com": [
+      "https://news.google.com/rss/search?q=site:eldestapeweb.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "eldia.com": [
+      "https://www.eldia.com/feed",
+      "https://www.eldia.com/rss/all"
+    ],
+    "eleconomista.com.ar": [
+      "https://eleconomista.com.ar/feed/"
+    ],
+    "ellitoral.com": [
+      "https://news.google.com/rss/search?q=site:ellitoral.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "elterritorio.com.ar": [
+      "https://www.elterritorio.com.ar/rss/noticias"
+    ],
+    "infobae.com": [
+      "https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/"
+    ],
+    "iprofesional.com": [
+      "https://www.iprofesional.com/rss/home"
+    ],
+    "lacapital.com.ar": [
+      "https://news.google.com/rss/search?q=site:lacapital.com.ar&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "lagaceta.com.ar": [
+      "https://www.lagaceta.com.ar/rss"
+    ],
+    "lanacion.com.ar": [
+      "https://www.lanacion.com.ar/arc/outboundfeeds/rss/"
+    ],
+    "lavoz.com.ar": [
+      "https://news.google.com/rss/search?q=site:lavoz.com.ar&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "losandes.com.ar": [
+      "https://news.google.com/rss/search?q=site:losandes.com.ar&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "m24digital.com": [
-      "https://m24digital.com/feed/",
-      "https://m24digital.com/comments/feed/",
-      "http://m24digital.com/comments/feed/"
+      "https://m24digital.com/feed/"
+    ],
+    "mdzol.com": [
+      "https://news.google.com/rss/search?q=site:mdzol.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "pagina12.com.ar": [
+      "https://news.google.com/rss/search?q=site:pagina12.com.ar&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "perfil.com": [
+      "https://perfil.com/feed"
+    ],
+    "rionegro.com.ar": [
+      "https://www.rionegro.com.ar/feed/"
+    ],
+    "tiemposur.com.ar": [
+      "https://www.tiemposur.com.ar/feed",
+      "https://www.tiemposur.com.ar/feed/"
+    ],
+    "tn.com.ar": [
+      "https://tn.com.ar/arc/outboundfeeds/google-news-feed/?outputType=xml"
+    ],
+    "unoentrerios.com.ar": [
+      "https://news.google.com/rss/search?q=site:unoentrerios.com.ar&hl=es-419&gl=AR&ceid=AR:es"
     ]
   }
 }

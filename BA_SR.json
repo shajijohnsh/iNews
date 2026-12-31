@@ -1,8 +1,8 @@
 {
   "country_code": "BA",
   "language_code": "SR",
-  "total_domains": 153,
-  "total_feeds": 1060,
+  "total_domains": 150,
+  "total_feeds": 436,
   "feeds": {
     "6yka.com": [
       "https://6yka.com/feed/",
@@ -19,8 +19,8 @@
       "https://www.adria.tv/feed/"
     ],
     "autonomija.info": [
-      "http://feeds.feedburner.com/AutonomijaSrpski",
-      "https://autonomija.info/feed/"
+      "https://autonomija.info/feed/",
+      "http://feeds.feedburner.com/AutonomijaSrpski"
     ],
     "avaz.ba": [
       "https://avaz.ba/rss"
@@ -33,16 +33,13 @@
     ],
     "banjaluka.com": [
       "https://www.banjaluka.com/blog/feed/",
+      "https://www.banjaluka.com/feed/",
+      "https://www.banjaluka.com/t/blog/feed/",
       "https://www.banjaluka.com/blog/intelektualna-prostitucija/feed/",
+      "https://www.banjaluka.com/blog/pismo-malog-srbina-onim-velikima/feed/",
       "https://www.banjaluka.com/blog/kundalini-joga-meditacija-za-smireno-srce/feed/",
       "https://www.banjaluka.com/blog/kundalini-joga-najcesce-zablude-o-kundalini-jogi/feed/",
-      "https://www.banjaluka.com/blog/kundalini-joga-vaznost-kvalitetnog-i-dubokog-opustanja/feed/",
-      "https://www.banjaluka.com/blog/mater-aktivista-jelena-glisic-udruzenje-mrvice/feed/",
-      "https://www.banjaluka.com/blog/pismo-malog-srbina-onim-velikima/feed/",
-      "https://www.banjaluka.com/blog/primjena-slile-u-zivotu-i-radu-sa-psom/feed/",
-      "https://www.banjaluka.com/blog/zaposlene-trudnice-porodilje-i-majke-male-djece-evo-koja-imate-prava/feed/",
-      "https://www.banjaluka.com/feed/",
-      "https://www.banjaluka.com/t/blog/feed/"
+      "https://www.banjaluka.com/blog/mater-aktivista-jelena-glisic-udruzenje-mrvice/feed/"
     ],
     "beogradskevesti.info": [
       "https://beogradskevesti.info/feed/"
@@ -64,140 +61,27 @@
       "http://blog.b92.net/rss/291/128291/index.xml",
       "http://blog.b92.net/rss/317/61317/index.xml",
       "http://blog.b92.net/rss/320/9320/index.xml",
-      "http://blog.b92.net/rss/333/8333/index.xml",
-      "http://blog.b92.net/rss/360/9360/index.xml",
-      "http://blog.b92.net/rss/383/4383/index.xml",
-      "http://blog.b92.net/rss/388/96388/index.xml",
-      "http://blog.b92.net/rss/403/2403/index.xml",
-      "http://blog.b92.net/rss/41/11041/index.xml",
-      "http://blog.b92.net/rss/417/417/index.xml",
-      "http://blog.b92.net/rss/424/424/index.xml",
-      "http://blog.b92.net/rss/440/143440/index.xml",
-      "http://blog.b92.net/rss/442/157442/index.xml",
-      "http://blog.b92.net/rss/444/3444/index.xml",
-      "http://blog.b92.net/rss/453/79453/index.xml",
-      "http://blog.b92.net/rss/505/2505/index.xml",
-      "http://blog.b92.net/rss/519/187519/index.xml",
-      "http://blog.b92.net/rss/553/1553/index.xml",
-      "http://blog.b92.net/rss/560/4560/index.xml",
-      "http://blog.b92.net/rss/560/93560/index.xml",
-      "http://blog.b92.net/rss/586/109586/index.xml",
-      "http://blog.b92.net/rss/631/3631/index.xml",
-      "http://blog.b92.net/rss/634/5634/index.xml",
-      "http://blog.b92.net/rss/662/9662/index.xml",
-      "http://blog.b92.net/rss/673/7673/index.xml",
-      "http://blog.b92.net/rss/675/10675/index.xml",
-      "http://blog.b92.net/rss/706/84706/index.xml",
-      "http://blog.b92.net/rss/712/151712/index.xml",
-      "http://blog.b92.net/rss/73/2073/index.xml",
-      "http://blog.b92.net/rss/761/96761/index.xml",
-      "http://blog.b92.net/rss/769/2769/index.xml",
-      "http://blog.b92.net/rss/79/8079/index.xml",
-      "http://blog.b92.net/rss/798/141798/index.xml",
-      "http://blog.b92.net/rss/805/7805/index.xml",
-      "http://blog.b92.net/rss/861/12861/index.xml",
-      "http://blog.b92.net/rss/863/80863/index.xml",
-      "http://blog.b92.net/rss/886/152886/index.xml",
-      "http://blog.b92.net/rss/89/89/index.xml",
-      "http://blog.b92.net/rss/890/11890/index.xml",
-      "http://blog.b92.net/rss/965/12965/index.xml",
-      "http://blog.b92.net/rss/985/4985/index.xml",
-      "http://blog.b92.net/rss/993/9993/index.xml",
-      "http://blog.b92.net/rss/feed/blogeri.xml",
-      "http://blog.b92.net/rss/feed/english.xml",
-      "http://blog.b92.net/rss/feed/index.xml"
+      "http://blog.b92.net/rss/333/8333/index.xml"
     ],
     "blog.frontiersin.org": [
-      "https://blog.frontiersin.org/2015/04/21/infographic-frontiers-editors-by-the-numbers/feed/",
-      "https://blog.frontiersin.org/2016/05/23/everything-you-need-to-know-about-plagiarism/feed/",
-      "https://blog.frontiersin.org/2017/06/28/quality-impact-journal-analysis-frontiers-in-physiology/feed/",
-      "https://blog.frontiersin.org/2017/07/04/is-it-okay-for-children-to-count-on-their-fingers/feed/",
-      "https://blog.frontiersin.org/2017/09/19/frontiers-in-education-science-communication/feed/",
-      "https://blog.frontiersin.org/2018/02/01/energy-puerto-rico-hurricane-maria/feed/",
-      "https://blog.frontiersin.org/2018/02/07/health-e-cigarette-risk-danger-flavor/feed/",
-      "https://blog.frontiersin.org/2018/06/07/neuroscience-leg-exercise-brain-nervous-system-health/feed/",
-      "https://blog.frontiersin.org/2018/09/28/microbiology-herpes-virus-depression-bipolar-disorder/feed/",
-      "https://blog.frontiersin.org/2018/10/04/marine-science-climate-change-ocean-solutions/feed/",
-      "https://blog.frontiersin.org/2019/03/01/nasa-mars-rover-tested-in-desert/feed/",
-      "https://blog.frontiersin.org/2019/12/06/what-will-political-systems-of-the-future-look-like/feed/",
-      "https://blog.frontiersin.org/2020/07/01/artificial-intelligence-peer-review-assistant-aira/feed/",
-      "https://blog.frontiersin.org/author/communicationsfrontiers/feed/",
-      "https://blog.frontiersin.org/author/frontiersyoungminds/feed/",
+      "https://blog.frontiersin.org/category/top-news/feed/",
+      "https://blog.frontiersin.org/feed/",
+      "https://blog.frontiersin.org/tag/aira/feed/",
+      "https://blog.frontiersin.org/tag/covid/feed/",
       "https://blog.frontiersin.org/category/climate-action/feed/",
       "https://blog.frontiersin.org/category/earth-science/feed/",
       "https://blog.frontiersin.org/category/engineering/feed/",
-      "https://blog.frontiersin.org/category/environment/feed/",
-      "https://blog.frontiersin.org/category/frontiers-in-psychiatry/feed/",
-      "https://blog.frontiersin.org/category/health/feed/",
-      "https://blog.frontiersin.org/category/humanities/feed/",
-      "https://blog.frontiersin.org/category/infographics/feed/",
-      "https://blog.frontiersin.org/category/life-science/feed/",
-      "https://blog.frontiersin.org/category/microbiome/feed/",
-      "https://blog.frontiersin.org/category/neuroscience/feed/",
-      "https://blog.frontiersin.org/category/open-science-policy/feed/",
-      "https://blog.frontiersin.org/category/psychiatry/feed/",
-      "https://blog.frontiersin.org/category/psychology/feed/",
-      "https://blog.frontiersin.org/category/research-topics/feed/",
-      "https://blog.frontiersin.org/category/robotics-and-ai/feed/",
-      "https://blog.frontiersin.org/category/sexual-health/feed/",
-      "https://blog.frontiersin.org/category/society-journal-news/feed/",
-      "https://blog.frontiersin.org/category/society-journal-news/pathology-oncology-research/feed/",
-      "https://blog.frontiersin.org/category/space-sciences-astronomy/feed/",
-      "https://blog.frontiersin.org/category/sustainability/feed/",
-      "https://blog.frontiersin.org/category/top-news/feed/",
-      "https://blog.frontiersin.org/category/young-minds/feed/",
-      "https://blog.frontiersin.org/feed/",
-      "https://blog.frontiersin.org/tag/aira/feed/",
-      "https://blog.frontiersin.org/tag/animal-welfare/feed/",
-      "https://blog.frontiersin.org/tag/anxiety/feed/",
-      "https://blog.frontiersin.org/tag/artificial-intelligence/feed/",
-      "https://blog.frontiersin.org/tag/attention/feed/",
-      "https://blog.frontiersin.org/tag/coral-reefs/feed/",
-      "https://blog.frontiersin.org/tag/coronavirus/feed/",
-      "https://blog.frontiersin.org/tag/covid/feed/",
-      "https://blog.frontiersin.org/tag/covid19/feed/",
-      "https://blog.frontiersin.org/tag/ebooks/feed/",
-      "https://blog.frontiersin.org/tag/editorial-board/feed/",
-      "https://blog.frontiersin.org/tag/editors-summit/feed/",
-      "https://blog.frontiersin.org/tag/engineering/feed/",
-      "https://blog.frontiersin.org/tag/events/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-chemistry/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-ecology-and-evolution/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-environmental-science/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-global-womens-health-2/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-microbiology/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-psychology/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-reproductive-health/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-robotics-and-ai/feed/",
-      "https://blog.frontiersin.org/tag/gender/feed/",
-      "https://blog.frontiersin.org/tag/insomnia/feed/",
-      "https://blog.frontiersin.org/tag/marine-biology/feed/",
-      "https://blog.frontiersin.org/tag/marine-conservation/feed/",
-      "https://blog.frontiersin.org/tag/neuroscience/feed/",
-      "https://blog.frontiersin.org/tag/online-learning/feed/",
-      "https://blog.frontiersin.org/tag/open-access-publishing-agreements/feed/",
-      "https://blog.frontiersin.org/tag/partnerships/feed/",
-      "https://blog.frontiersin.org/tag/peer-review-news/feed/",
-      "https://blog.frontiersin.org/tag/peer-review/feed/",
-      "https://blog.frontiersin.org/tag/physiology/feed/",
-      "https://blog.frontiersin.org/tag/public-health/feed/",
-      "https://blog.frontiersin.org/tag/publishing/feed/",
-      "https://blog.frontiersin.org/tag/seminars/feed/",
-      "https://blog.frontiersin.org/tag/society-journals/feed/",
-      "https://blog.frontiersin.org/tag/spotlight-award/feed/",
-      "https://blog.frontiersin.org/tag/sustainability/feed/"
+      "https://blog.frontiersin.org/category/environment/feed/"
     ],
     "blogs.unicef.org": [
+      "https://blogs.unicef.org/feed/",
+      "https://blogs.unicef.org/fr/feed/",
       "https://blogs.unicef.org/blog/author/ljones/feed/",
       "https://blogs.unicef.org/blog/author/niloufarpourzand/feed/",
       "https://blogs.unicef.org/blog/category/big-picture/feed/",
       "https://blogs.unicef.org/blog/category/experts-speak/feed/",
       "https://blogs.unicef.org/blog/category/impact/feed/",
-      "https://blogs.unicef.org/blog/category/uncategorized/feed/",
-      "https://blogs.unicef.org/evidence-for-action/can-broadcast-media-foster-equitable-learning-amid-the-covid-19-pandemic/feed/",
-      "https://blogs.unicef.org/evidence-for-action/feed/",
-      "https://blogs.unicef.org/feed/",
-      "https://blogs.unicef.org/fr/feed/"
+      "https://blogs.unicef.org/blog/category/uncategorized/feed/"
     ],
     "capital.ba": [
       "https://capital.ba/feed/"
@@ -206,15 +90,15 @@
       "https://chaski.huffpost.com/us/auto/topic/drag-queens"
     ],
     "chroniclesmagazine.org": [
-      "https://chroniclesmagazine.org/feed/",
-      "https://chroniclesmagazine.org/home/feed/"
+      "https://chroniclesmagazine.org/home/feed/",
+      "https://chroniclesmagazine.org/feed/"
     ],
     "communist.red": [
       "https://communist.red/feed/"
     ],
     "cosmeticsdesign-europe.com": [
-      "https://www.cosmeticsdesign-europe.com/Info/CosmeticsDesign-Europe-RSS",
-      "https://www.cosmeticsdesign-europe.com/arc/outboundfeeds/rss/"
+      "https://www.cosmeticsdesign-europe.com/arc/outboundfeeds/rss/",
+      "https://www.cosmeticsdesign-europe.com/Info/CosmeticsDesign-Europe-RSS"
     ],
     "depo.ba": [
       "https://depo.ba/rss/sve"
@@ -236,28 +120,20 @@
       "https://environment.ec.europa.eu/node/92/rss_en"
     ],
     "etonline.com": [
-      "https://www.etonline.com/gallery/rss",
+      "https://www.etonline.com/news/rss",
       "https://www.etonline.com/movies/rss",
       "https://www.etonline.com/music/rss",
-      "https://www.etonline.com/news/rss",
-      "https://www.etonline.com/style/fashion/rss",
       "https://www.etonline.com/style/lifestyle/rss",
       "https://www.etonline.com/style/rss",
       "https://www.etonline.com/style/shopping/rss",
       "https://www.etonline.com/tv/rss",
-      "https://www.etonline.com/video/rss"
+      "https://www.etonline.com/gallery/rss"
     ],
     "eurojust.europa.eu": [
-      "https://www.eurojust.europa.eu/rss/events.xml",
       "https://www.eurojust.europa.eu/rss/news.xml",
+      "https://www.eurojust.europa.eu/rss/events.xml",
       "https://www.eurojust.europa.eu/rss/press-releases.xml",
       "https://www.eurojust.europa.eu/rss/publications.xml"
-    ],
-    "eurojust.europa.eu:443": [
-      "https://www.eurojust.europa.eu:443/rss/events.xml",
-      "https://www.eurojust.europa.eu:443/rss/news.xml",
-      "https://www.eurojust.europa.eu:443/rss/press-releases.xml",
-      "https://www.eurojust.europa.eu:443/rss/publications.xml"
     ],
     "europeandatajournalism.eu": [
       "https://www.europeandatajournalism.eu/category/news/feed/",
@@ -267,26 +143,25 @@
       "https://europeantimes.news/feed/"
     ],
     "europeanwesternbalkans.com": [
-      "http://europeanwesternbalkans.com/feed/",
       "https://europeanwesternbalkans.com/feed/"
     ],
     "feeds.osce.org": [
       "http://feeds.osce.org/ArmsControl",
       "http://feeds.osce.org/CombatingTerrorism",
-      "http://feeds.osce.org/ConflictPreventionResolution",
       "http://feeds.osce.org/Elections",
       "http://feeds.osce.org/OSCE-Events",
       "http://feeds.osce.org/OSCELatestNews",
       "http://feeds.osce.org/OSCEMediaAdvisories",
-      "http://feeds.osce.org/OSCEMissionMoldova"
+      "http://feeds.osce.org/OSCEMissionMoldova",
+      "http://feeds.osce.org/ConflictPreventionResolution"
     ],
     "frontiersin.org": [
       "https://www.frontiersin.org/journals/allergy/rss",
-      "https://www.frontiersin.org/journals/high-performance-computing/rss",
+      "https://www.frontiersin.org/news/rss",
       "https://www.frontiersin.org/journals/neuroscience/rss",
       "https://www.frontiersin.org/journals/ophthalmology/rss",
       "https://www.frontiersin.org/journals/psychology/rss",
-      "https://www.frontiersin.org/news/rss"
+      "https://www.frontiersin.org/journals/high-performance-computing/rss"
     ],
     "glasamerike.net": [
       "https://www.glasamerike.net/api/"
@@ -296,113 +171,19 @@
       "https://www.glassrpske.com/lat/rss/najnovije"
     ],
     "globalvoices.org": [
-      "https://globalvoices.org/-/roundups/feed/",
-      "https://globalvoices.org/-/special/7-billion-actions/feed/",
-      "https://globalvoices.org/-/special/announcements/feed/",
-      "https://globalvoices.org/-/special/conversations-better-world/feed/",
-      "https://globalvoices.org/-/special/covid-19/feed/",
-      "https://globalvoices.org/-/special/global-voices-podcast/feed/",
-      "https://globalvoices.org/-/special/gv-face/feed/",
-      "https://globalvoices.org/-/special/gvcommunity/feed/",
-      "https://globalvoices.org/-/special/human-rights-video/feed/",
-      "https://globalvoices.org/-/special/olympics/feed/",
-      "https://globalvoices.org/-/special/runet-echo/feed/",
-      "https://globalvoices.org/-/special/transparency-technology-network/feed/",
+      "https://globalvoices.org/-/topics/film/feed/",
+      "https://globalvoices.org/-/topics/food/feed/",
+      "https://globalvoices.org/-/topics/law/feed/",
       "https://globalvoices.org/-/topics/arts-culture/feed/",
       "https://globalvoices.org/-/topics/censorship/feed/",
       "https://globalvoices.org/-/topics/economics-business/feed/",
       "https://globalvoices.org/-/topics/education/feed/",
-      "https://globalvoices.org/-/topics/elections/feed/",
-      "https://globalvoices.org/-/topics/environment/feed/",
-      "https://globalvoices.org/-/topics/ethnicity-race/feed/",
-      "https://globalvoices.org/-/topics/film/feed/",
-      "https://globalvoices.org/-/topics/food/feed/",
-      "https://globalvoices.org/-/topics/freedom-of-speech/feed/",
-      "https://globalvoices.org/-/topics/gay-rights-lgbt/feed/",
-      "https://globalvoices.org/-/topics/governance/feed/",
-      "https://globalvoices.org/-/topics/health/feed/",
-      "https://globalvoices.org/-/topics/human-rights/feed/",
-      "https://globalvoices.org/-/topics/humanitarian-response/feed/",
-      "https://globalvoices.org/-/topics/humor/feed/",
-      "https://globalvoices.org/-/topics/international-relations/feed/",
-      "https://globalvoices.org/-/topics/law/feed/",
-      "https://globalvoices.org/-/topics/music/feed/",
-      "https://globalvoices.org/-/topics/photography/feed/",
-      "https://globalvoices.org/-/topics/protest/feed/",
-      "https://globalvoices.org/-/topics/refugees/feed/",
-      "https://globalvoices.org/-/topics/religion/feed/",
-      "https://globalvoices.org/-/topics/science/feed/",
-      "https://globalvoices.org/-/topics/women-gender/feed/",
-      "https://globalvoices.org/-/topics/youth/feed/",
-      "https://globalvoices.org/-/type/feature/feed/",
-      "https://globalvoices.org/-/world/caribbean/belize/feed/",
-      "https://globalvoices.org/-/world/caribbean/bermuda/feed/",
-      "https://globalvoices.org/-/world/caribbean/curacao/feed/",
-      "https://globalvoices.org/-/world/caribbean/dominica/feed/",
-      "https://globalvoices.org/-/world/central-asia-caucasus/feed/",
-      "https://globalvoices.org/-/world/central-asia-caucasus/georgia/feed/",
-      "https://globalvoices.org/-/world/east-asia/brunei/feed/",
-      "https://globalvoices.org/-/world/east-asia/cambodia/feed/",
-      "https://globalvoices.org/-/world/east-asia/feed/",
-      "https://globalvoices.org/-/world/east-asia/indonesia/feed/",
-      "https://globalvoices.org/-/world/east-asia/malaysia/feed/",
-      "https://globalvoices.org/-/world/east-asia/south-korea/feed/",
-      "https://globalvoices.org/-/world/eastern-central-europe/feed/",
-      "https://globalvoices.org/-/world/eastern-central-europe/macedonia/feed/",
-      "https://globalvoices.org/-/world/latin-america/cuba/feed/",
-      "https://globalvoices.org/-/world/latin-america/ecuador/feed/",
-      "https://globalvoices.org/-/world/latin-america/el-salvador/feed/",
-      "https://globalvoices.org/-/world/latin-america/feed/",
-      "https://globalvoices.org/-/world/latin-america/guatemala/feed/",
-      "https://globalvoices.org/-/world/latin-america/honduras/feed/",
-      "https://globalvoices.org/-/world/latin-america/mexico/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/bahrain/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/egypt/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/lebanon/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/oman/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/palestine/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/saudi-arabia/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/syria/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/united-arab-emirates/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/western-sahara/feed/",
-      "https://globalvoices.org/-/world/middle-east-north-africa/yemen/feed/",
-      "https://globalvoices.org/-/world/north-america/canada/feed/",
-      "https://globalvoices.org/-/world/north-america/feed/",
-      "https://globalvoices.org/-/world/north-america/usa/feed/",
-      "https://globalvoices.org/-/world/oceania/american-samoa/feed/",
-      "https://globalvoices.org/-/world/oceania/australia/feed/",
-      "https://globalvoices.org/-/world/oceania/feed/",
-      "https://globalvoices.org/-/world/oceania/fiji/feed/",
-      "https://globalvoices.org/-/world/oceania/palau/feed/",
-      "https://globalvoices.org/-/world/oceania/vanuatu/feed/",
-      "https://globalvoices.org/-/world/south-asia/bhutan/feed/",
-      "https://globalvoices.org/-/world/sub-saharan-africa/burundi/feed/",
-      "https://globalvoices.org/-/world/sub-saharan-africa/lesotho/feed/",
-      "https://globalvoices.org/-/world/sub-saharan-africa/zimbabwe/feed/",
-      "https://globalvoices.org/-/world/western-europe/austria/feed/",
-      "https://globalvoices.org/-/world/western-europe/belgium/feed/",
-      "https://globalvoices.org/-/world/western-europe/cyprus/feed/",
-      "https://globalvoices.org/-/world/western-europe/france/feed/",
-      "https://globalvoices.org/-/world/western-europe/iceland/feed/",
-      "https://globalvoices.org/-/world/western-europe/luxembourg/feed/",
-      "https://globalvoices.org/-/world/western-europe/spain/feed/",
-      "https://globalvoices.org/-/world/western-europe/sweden/feed/",
-      "https://globalvoices.org/feed/",
-      "https://rising.globalvoices.org/blog/author/apcnews/feed/",
-      "https://rising.globalvoices.org/blog/category/community-networks/feed/",
-      "https://rising.globalvoices.org/blog/category/newsletter/feed/",
-      "https://rising.globalvoices.org/blog/category/topics/languages/feed/",
-      "https://rising.globalvoices.org/blog/category/type/announcements/feed/",
-      "https://rising.globalvoices.org/blog/category/type/feature/feed/",
-      "https://rising.globalvoices.org/blog/category/type/rv-community/feed/",
-      "https://rising.globalvoices.org/feed/"
+      "https://globalvoices.org/-/topics/elections/feed/"
     ],
     "gradski.online": [
       "https://gradski.online/feed/"
     ],
     "handball-planet.com": [
-      "http://www.handball-planet.com/feed/",
       "https://www.handball-planet.com/feed/",
       "https://www.handball-planet.com/feed/atom/"
     ],
@@ -414,9 +195,9 @@
       "https://www.hurriyetdailynews.com/rss/news"
     ],
     "iai.tv": [
-      "https://iai.tv/articles-proxy/rss",
       "https://iai.tv/home//rss",
-      "https://iai.tv/home/rss"
+      "https://iai.tv/home/rss",
+      "https://iai.tv/articles-proxy/rss"
     ],
     "in4s.net": [
       "https://www.in4s.net/feed/"
@@ -429,44 +210,7 @@
       "https://www.klix.ba/rss/auto/testovi",
       "https://www.klix.ba/rss/auto/tuning",
       "https://www.klix.ba/rss/biznis",
-      "https://www.klix.ba/rss/biznis/berza",
-      "https://www.klix.ba/rss/biznis/finansije",
-      "https://www.klix.ba/rss/biznis/investicije",
-      "https://www.klix.ba/rss/biznis/posao",
-      "https://www.klix.ba/rss/biznis/privreda",
-      "https://www.klix.ba/rss/biznis/smart-cash",
-      "https://www.klix.ba/rss/biznis/startupi",
-      "https://www.klix.ba/rss/lifestyle",
-      "https://www.klix.ba/rss/lifestyle/bebe",
-      "https://www.klix.ba/rss/lifestyle/gastro",
-      "https://www.klix.ba/rss/lifestyle/kucaiured",
-      "https://www.klix.ba/rss/lifestyle/vezeiseks",
-      "https://www.klix.ba/rss/lifestyle/zdravlje",
-      "https://www.klix.ba/rss/magazin",
-      "https://www.klix.ba/rss/magazin/film-tv",
-      "https://www.klix.ba/rss/magazin/ljepotice",
-      "https://www.klix.ba/rss/magazin/muzika",
-      "https://www.klix.ba/rss/magazin/showbiz",
-      "https://www.klix.ba/rss/magazin/zanimljivosti",
-      "https://www.klix.ba/rss/naslovnica",
-      "https://www.klix.ba/rss/scitech",
-      "https://www.klix.ba/rss/scitech/nauka",
-      "https://www.klix.ba/rss/scitech/tehnologija",
-      "https://www.klix.ba/rss/sport",
-      "https://www.klix.ba/rss/sport/kosarka",
-      "https://www.klix.ba/rss/sport/nogomet",
-      "https://www.klix.ba/rss/sport/rukomet",
-      "https://www.klix.ba/rss/sport/skijanje",
-      "https://www.klix.ba/rss/sport/tenis",
-      "https://www.klix.ba/rss/svevijesti",
-      "https://www.klix.ba/rss/vijesti",
-      "https://www.klix.ba/rss/vijesti/bih",
-      "https://www.klix.ba/rss/vijesti/crna-hronika",
-      "https://www.klix.ba/rss/vijesti/eu-integracije",
-      "https://www.klix.ba/rss/vijesti/humanitarne-akcije",
-      "https://www.klix.ba/rss/vijesti/kultura",
-      "https://www.klix.ba/rss/vijesti/regija",
-      "https://www.klix.ba/rss/vijesti/svijet"
+      "https://www.klix.ba/rss/biznis/berza"
     ],
     "kossev.info": [
       "https://kossev.info/feed/"
@@ -493,19 +237,13 @@
     ],
     "montenegrina.net": [
       "https://montenegrina.net/blog/feed/",
+      "https://montenegrina.net/feed/",
       "https://montenegrina.net/blog/gordanstojovic/feed/",
       "https://montenegrina.net/blog/veskomilovic/feed/",
-      "https://montenegrina.net/blog/veskomilovic/vesko-poezija/basne-u-stihu/feed/",
+      "https://montenegrina.net/blog/zorko-popovic/feed/",
       "https://montenegrina.net/blog/veskomilovic/vesko-poezija/djecija/feed/",
       "https://montenegrina.net/blog/veskomilovic/vesko-poezija/feed/",
-      "https://montenegrina.net/blog/veskomilovic/vesko-poezija/ljubavna/feed/",
-      "https://montenegrina.net/blog/veskomilovic/vesko-poezija/o-stvaraocima/feed/",
-      "https://montenegrina.net/blog/veskomilovic/vesko-poezija/tu-oko-nas/feed/",
-      "https://montenegrina.net/blog/veskomilovic/vesko-proza/feed/",
-      "https://montenegrina.net/blog/veskomilovic/vesko-proza/ostali-tekstovi/feed/",
-      "https://montenegrina.net/blog/veskomilovic/vesko-proza/putopisi/feed/",
-      "https://montenegrina.net/blog/zorko-popovic/feed/",
-      "https://montenegrina.net/feed/"
+      "https://montenegrina.net/blog/veskomilovic/vesko-poezija/ljubavna/feed/"
     ],
     "n1info.ba": [
       "https://n1info.ba/feed/"
@@ -515,9 +253,9 @@
       "https://www.nationalobserver.com/front/rss-simple"
     ],
     "nbcchicago.com": [
-      "https://www.nbcchicago.com/?rss=y",
+      "https://www.nbcchicago.com/news/local/feed/",
       "https://www.nbcchicago.com/news/local/?rss=y&embedThumb=y&summary=y",
-      "https://www.nbcchicago.com/news/local/feed/"
+      "https://www.nbcchicago.com/?rss=y"
     ],
     "nezavisne.com": [
       "https://www.nezavisne.com/rss/automobili",
@@ -525,15 +263,14 @@
       "https://www.nezavisne.com/rss/kultura",
       "https://www.nezavisne.com/rss/magazin",
       "https://www.nezavisne.com/rss/najnovije",
-      "https://www.nezavisne.com/rss/nauka-tehnologija",
       "https://www.nezavisne.com/rss/novosti",
-      "https://www.nezavisne.com/rss/sport",
-      "https://www.nezavisne.com/rss/zivot-stil"
+      "https://www.nezavisne.com/rss/zivot-stil",
+      "https://www.nezavisne.com/rss/nauka-tehnologija"
     ],
     "nspm.rs": [
-      "http://www.nspm.rs/component/option,com_bca-rss-syndicator/feed_id,1/",
       "http://www.nspm.rs/foto-vesti/feed/rss.html",
-      "http://www.nspm.rs/tabela/hronika/feed/rss.html"
+      "http://www.nspm.rs/tabela/hronika/feed/rss.html",
+      "http://www.nspm.rs/component/option,com_bca-rss-syndicator/feed_id,1/"
     ],
     "orthodoxtimes.com": [
       "https://orthodoxtimes.com/feed/"
@@ -557,17 +294,10 @@
       "https://www.probjave.com/rss/grad/Beograd",
       "https://www.probjave.com/rss/grad/novi-sad",
       "https://www.probjave.com/rss/grad/subotica",
+      "https://www.probjave.com/rss/tag/blog",
       "https://www.probjave.com/rss/kategorija/drustvo",
       "https://www.probjave.com/rss/kategorija/ekonomija",
-      "https://www.probjave.com/rss/kategorija/hronika",
-      "https://www.probjave.com/rss/kategorija/kultura-i-umetnost",
-      "https://www.probjave.com/rss/kategorija/politika",
-      "https://www.probjave.com/rss/kategorija/regioni",
-      "https://www.probjave.com/rss/kategorija/sport",
-      "https://www.probjave.com/rss/kategorija/tehnologija",
-      "https://www.probjave.com/rss/kategorija/vojvodina",
-      "https://www.probjave.com/rss/kategorija/zabava",
-      "https://www.probjave.com/rss/tag/blog"
+      "https://www.probjave.com/rss/kategorija/hronika"
     ],
     "radiodunav.com": [
       "https://www.radiodunav.com/feed/"
@@ -588,14 +318,14 @@
       "https://recruitment.eurojust.europa.eu/rss.php"
     ],
     "rising.globalvoices.org": [
+      "https://rising.globalvoices.org/blog/category/topics/languages/feed/",
+      "https://rising.globalvoices.org/blog/category/newsletter/feed/",
+      "https://rising.globalvoices.org/feed/",
       "https://rising.globalvoices.org/blog/author/apcnews/feed/",
       "https://rising.globalvoices.org/blog/category/community-networks/feed/",
-      "https://rising.globalvoices.org/blog/category/newsletter/feed/",
-      "https://rising.globalvoices.org/blog/category/topics/languages/feed/",
       "https://rising.globalvoices.org/blog/category/type/announcements/feed/",
       "https://rising.globalvoices.org/blog/category/type/feature/feed/",
-      "https://rising.globalvoices.org/blog/category/type/rv-community/feed/",
-      "https://rising.globalvoices.org/feed/"
+      "https://rising.globalvoices.org/blog/category/type/rv-community/feed/"
     ],
     "rtrs.tv": [
       "https://www.rtrs.tv/vijesti/rss.php"
@@ -613,14 +343,14 @@
       "https://sarajevotimes.com/feed/"
     ],
     "seecult.org": [
+      "https://www.seecult.org/feed/",
       "http://seecult.org/rss.xml",
-      "http://www.seecult.org/rss.xml",
-      "https://www.seecult.org/feed/"
+      "http://www.seecult.org/rss.xml"
     ],
     "seenews.com": [
-      "https://seenews.com/companies/companies_feed/?term=&sections=companies&date=all",
       "https://seenews.com/news/news_feed/?term=&sections=all&date=all&country=442",
-      "https://seenews.com/news/news_feed/?term=&sections=all&date=all&country=655"
+      "https://seenews.com/news/news_feed/?term=&sections=all&date=all&country=655",
+      "https://seenews.com/companies/companies_feed/?term=&sections=companies&date=all"
     ],
     "severe-weather.eu": [
       "https://www.severe-weather.eu/feed/",
@@ -628,13 +358,13 @@
     ],
     "skoda-storyboard.com": [
       "https://www.skoda-storyboard.com/cs/feed/",
-      "https://www.skoda-storyboard.com/cs/tiskove-zpravy-archiv/feed/",
       "https://www.skoda-storyboard.com/en/feed/",
-      "https://www.skoda-storyboard.com/en/feed/?post_type=press_release",
       "https://www.skoda-storyboard.com/sl/feed/",
-      "https://www.skoda-storyboard.com/sl/press_release/feed/",
       "https://www.skoda-storyboard.com/sr/feed/",
-      "https://www.skoda-storyboard.com/sr/press_release/feed/"
+      "https://www.skoda-storyboard.com/sl/press_release/feed/",
+      "https://www.skoda-storyboard.com/sr/press_release/feed/",
+      "https://www.skoda-storyboard.com/cs/tiskove-zpravy-archiv/feed/",
+      "https://www.skoda-storyboard.com/en/feed/?post_type=press_release"
     ],
     "slobodnaevropa.org": [
       "https://www.slobodnaevropa.org/api/",
@@ -642,8 +372,8 @@
       "https://www.slobodnaevropa.org/api/zototegoiq"
     ],
     "srpskainfo.com": [
-      "https://srpskainfo.com/category-feed/sve-vijesti/",
-      "https://srpskainfo.com/feed/"
+      "https://srpskainfo.com/feed/",
+      "https://srpskainfo.com/category-feed/sve-vijesti/"
     ],
     "stanjestvari.com": [
       "https://stanjestvari.com/feed/"
@@ -662,27 +392,18 @@
       "https://topportal.info/feed/"
     ],
     "untz.ba": [
-      "https://untz.ba/blog/author/adminapunitz-2/feed/",
-      "https://untz.ba/blog/category/aktuelnosti-2025/vodic-za-buduce-studente-2025-26/feed/",
-      "https://untz.ba/blog/category/dogadjaji/feed/",
-      "https://untz.ba/blog/category/nir-novosti/nir-novosti-2025/feed/",
+      "https://untz.ba/feed/",
       "https://untz.ba/blog/category/novosti/feed/",
+      "https://untz.ba/blog/author/adminapunitz-2/feed/",
+      "https://untz.ba/blog/category/dogadjaji/feed/",
       "https://untz.ba/blog/category/odbrane-zmr-mag-radnji/feed/",
       "https://untz.ba/blog/category/ums-novosti/feed/",
-      "https://untz.ba/blog/category/ums-novosti/ums-novosti-2025/feed/",
-      "https://untz.ba/blog/category/unigem-projekat/unigem-2025/feed/",
-      "https://untz.ba/feed/"
+      "https://untz.ba/blog/category/nir-novosti/nir-novosti-2025/feed/",
+      "https://untz.ba/blog/category/ums-novosti/ums-novosti-2025/feed/"
     ],
     "vice.com": [
       "https://www.vice.com/de/feed/",
       "https://www.vice.com/de/rss",
-      "https://www.vice.com/en/feed/?locale=en_uk",
-      "https://www.vice.com/en/feed/?locale=en_us",
-      "https://www.vice.com/en/rss/section/tech?locale=en_us",
-      "https://www.vice.com/en/rss?locale=en_uk",
-      "https://www.vice.com/en/rss?locale=en_us",
-      "https://www.vice.com/en/tag/vice-magazine/feed/",
-      "https://www.vice.com/en_us/rss",
       "https://www.vice.com/es/feed/",
       "https://www.vice.com/es/rss",
       "https://www.vice.com/fr/feed/",
@@ -704,11 +425,11 @@
       "https://wereldreizigers.nl/feed/"
     ],
     "wsvn.com": [
-      "https://wsvn.com/entertainment/belkys-bite-blog/feed/",
-      "https://wsvn.com/feed/",
       "https://wsvn.com/news/feed/",
       "https://wsvn.com/news/local/broward/feed/",
-      "https://wsvn.com/weather-blog/feed/"
+      "https://wsvn.com/feed/",
+      "https://wsvn.com/weather-blog/feed/",
+      "https://wsvn.com/entertainment/belkys-bite-blog/feed/"
     ],
     "www-erl-origin.vice.com": [
       "https://www-erl-origin.vice.com/en/rss?locale=en_us"
@@ -721,146 +442,41 @@
       "https://www.arabnews.com/cat/4/rss.xml",
       "https://www.arabnews.com/cat/47/rss.xml",
       "https://www.arabnews.com/cat/5/rss.xml",
-      "https://www.arabnews.com/cat/8/rss.xml",
-      "https://www.arabnews.com/rss.xml"
+      "https://www.arabnews.com/cat/8/rss.xml"
     ],
     "www.avaz.ba": [
       "https://avaz.ba/rss"
     ],
     "www.banjaluka.com": [
       "https://www.banjaluka.com/blog/feed/",
+      "https://www.banjaluka.com/feed/",
+      "https://www.banjaluka.com/t/blog/feed/",
       "https://www.banjaluka.com/blog/intelektualna-prostitucija/feed/",
+      "https://www.banjaluka.com/blog/pismo-malog-srbina-onim-velikima/feed/",
       "https://www.banjaluka.com/blog/kundalini-joga-meditacija-za-smireno-srce/feed/",
       "https://www.banjaluka.com/blog/kundalini-joga-najcesce-zablude-o-kundalini-jogi/feed/",
-      "https://www.banjaluka.com/blog/kundalini-joga-vaznost-kvalitetnog-i-dubokog-opustanja/feed/",
-      "https://www.banjaluka.com/blog/mater-aktivista-jelena-glisic-udruzenje-mrvice/feed/",
-      "https://www.banjaluka.com/blog/pismo-malog-srbina-onim-velikima/feed/",
-      "https://www.banjaluka.com/blog/primjena-slile-u-zivotu-i-radu-sa-psom/feed/",
-      "https://www.banjaluka.com/blog/zaposlene-trudnice-porodilje-i-majke-male-djece-evo-koja-imate-prava/feed/",
-      "https://www.banjaluka.com/blog/zasto-mi-ovo-ne-bismo-mogli-epizoda-4-u-kopenhagenu-nema-cekanja/feed/",
-      "https://www.banjaluka.com/feed/",
-      "https://www.banjaluka.com/t/blog/feed/"
+      "https://www.banjaluka.com/blog/mater-aktivista-jelena-glisic-udruzenje-mrvice/feed/"
     ],
     "www.bijeljina.org": [
       "https://www.bijeljina.org/novosti/rss.html"
     ],
     "www.cbsnews.com": [
-      "http://feeds.megaphone.fm/CBS1036680163",
-      "http://www.cbsnews.com/latest/rss/48-hours",
-      "http://www.cbsnews.com/latest/rss/60-minutes",
-      "http://www.cbsnews.com/latest/rss/america-decides-segments",
-      "http://www.cbsnews.com/latest/rss/cbs-essentials",
-      "http://www.cbsnews.com/latest/rss/cbs-evening-news-plus-full-episodes",
-      "http://www.cbsnews.com/latest/rss/cbs-mornings-cbs-mornings-plus-full-episodes",
-      "http://www.cbsnews.com/latest/rss/cbs-mornings-clips",
-      "http://www.cbsnews.com/latest/rss/cbs-mornings-saturday-clips",
-      "http://www.cbsnews.com/latest/rss/cbs-news-mornings-clips",
-      "http://www.cbsnews.com/latest/rss/cbs-reports-custom",
-      "http://www.cbsnews.com/latest/rss/cbs-weekender-clips",
-      "http://www.cbsnews.com/latest/rss/daily-report-clips",
-      "http://www.cbsnews.com/latest/rss/entertainment",
-      "http://www.cbsnews.com/latest/rss/evening-news",
-      "http://www.cbsnews.com/latest/rss/evening-news-on-the-road",
-      "http://www.cbsnews.com/latest/rss/evening-news/cbs-news-investigates",
-      "http://www.cbsnews.com/latest/rss/eye-on-america-full-episodes",
-      "http://www.cbsnews.com/latest/rss/face-the-nation",
-      "http://www.cbsnews.com/latest/rss/health",
-      "http://www.cbsnews.com/latest/rss/here-comes-the-sun-full-episodes",
-      "http://www.cbsnews.com/latest/rss/main",
-      "http://www.cbsnews.com/latest/rss/moneywatch",
-      "http://www.cbsnews.com/latest/rss/p2p-full-episodes",
-      "http://www.cbsnews.com/latest/rss/politics",
-      "http://www.cbsnews.com/latest/rss/prime-time-with-john-dickerson-clips",
-      "http://www.cbsnews.com/latest/rss/science",
-      "http://www.cbsnews.com/latest/rss/space",
-      "http://www.cbsnews.com/latest/rss/sunday-morning",
-      "http://www.cbsnews.com/latest/rss/technology",
-      "http://www.cbsnews.com/latest/rss/the-dish-full-episodes",
-      "http://www.cbsnews.com/latest/rss/the-takeout-full-episodes",
-      "http://www.cbsnews.com/latest/rss/uplift-full-episodes",
-      "http://www.cbsnews.com/latest/rss/us",
-      "http://www.cbsnews.com/latest/rss/world",
-      "https://feeds.megaphone.fm/CBS1036680163",
-      "https://feeds.megaphone.fm/CBS1569032958",
-      "https://feeds.megaphone.fm/CBS1672130867",
-      "https://feeds.megaphone.fm/CBS2753513555",
-      "https://feeds.megaphone.fm/CBS4978962809",
-      "https://feeds.megaphone.fm/CBS5518920044",
-      "https://feeds.megaphone.fm/CBS8186808081",
-      "https://feeds.simplecast.com/lTtncWX0",
-      "https://rss.art19.com/48-hours",
-      "https://rss.art19.com/agent-of-betrayal",
-      "https://rss.art19.com/cbs-this-morning",
-      "https://rss.art19.com/cbs-this-morning-notg",
-      "https://rss.art19.com/debriefing-the-briefing",
-      "https://rss.art19.com/face-the-nation",
-      "https://rss.art19.com/facing-forward",
-      "https://rss.art19.com/my-life-of-crime-with-erin-moriarty",
-      "https://rss.art19.com/the-debrief-with-major-garrett",
-      "https://rss.art19.com/the-takeout",
-      "https://rss.art19.com/weekend-roundup",
-      "https://www.cbsnews.com/chicago/latest/rss/local-news",
-      "https://www.cbsnews.com/chicago/latest/rss/main",
-      "https://www.cbsnews.com/latest/rss/48-hours",
-      "https://www.cbsnews.com/latest/rss/60-minutes",
-      "https://www.cbsnews.com/latest/rss/am-clips",
-      "https://www.cbsnews.com/latest/rss/america-decides-segments",
-      "https://www.cbsnews.com/latest/rss/cbs-essentials",
-      "https://www.cbsnews.com/latest/rss/cbs-evening-news-plus-full-episodes",
-      "https://www.cbsnews.com/latest/rss/cbs-mornings",
-      "https://www.cbsnews.com/latest/rss/cbs-mornings-cbs-mornings-plus-full-episodes",
-      "https://www.cbsnews.com/latest/rss/cbs-mornings-clips",
-      "https://www.cbsnews.com/latest/rss/cbs-mornings-saturday-clips",
-      "https://www.cbsnews.com/latest/rss/cbs-news-mornings-clips",
-      "https://www.cbsnews.com/latest/rss/cbs-news-podcasts-page",
-      "https://www.cbsnews.com/latest/rss/cbs-news-politics",
-      "https://www.cbsnews.com/latest/rss/cbs-reports-custom",
-      "https://www.cbsnews.com/latest/rss/cbs-this-morning",
-      "https://www.cbsnews.com/latest/rss/cbs-weekender-clips",
-      "https://www.cbsnews.com/latest/rss/cbsn-local-matters",
-      "https://www.cbsnews.com/latest/rss/cbsn-originals-custom",
-      "https://www.cbsnews.com/latest/rss/crime",
-      "https://www.cbsnews.com/latest/rss/daily-report-clips",
-      "https://www.cbsnews.com/latest/rss/entertainment",
-      "https://www.cbsnews.com/latest/rss/evening-news",
-      "https://www.cbsnews.com/latest/rss/evening-news-cbs-news-investigates",
-      "https://www.cbsnews.com/latest/rss/evening-news-on-the-road",
-      "https://www.cbsnews.com/latest/rss/evening-news/cbs-news-investigates",
-      "https://www.cbsnews.com/latest/rss/eye-on-america-full-episodes",
-      "https://www.cbsnews.com/latest/rss/face-the-nation",
-      "https://www.cbsnews.com/latest/rss/health",
-      "https://www.cbsnews.com/latest/rss/here-comes-the-sun-full-episodes",
-      "https://www.cbsnews.com/latest/rss/main",
-      "https://www.cbsnews.com/latest/rss/moneywatch",
-      "https://www.cbsnews.com/latest/rss/opinion",
-      "https://www.cbsnews.com/latest/rss/p2p-full-episodes",
       "https://www.cbsnews.com/latest/rss/politics",
-      "https://www.cbsnews.com/latest/rss/prime-time-with-john-dickerson-clips",
-      "https://www.cbsnews.com/latest/rss/red-and-blue-segments",
-      "https://www.cbsnews.com/latest/rss/science",
-      "https://www.cbsnews.com/latest/rss/space",
-      "https://www.cbsnews.com/latest/rss/strange",
-      "https://www.cbsnews.com/latest/rss/sunday-morning",
-      "https://www.cbsnews.com/latest/rss/technology",
-      "https://www.cbsnews.com/latest/rss/the-dish-full-episodes",
-      "https://www.cbsnews.com/latest/rss/the-takeout",
-      "https://www.cbsnews.com/latest/rss/the-takeout-full-episodes",
-      "https://www.cbsnews.com/latest/rss/uplift-full-episodes",
-      "https://www.cbsnews.com/latest/rss/us",
-      "https://www.cbsnews.com/latest/rss/video",
       "https://www.cbsnews.com/latest/rss/world",
-      "https://www.cbsnews.com/newyork/latest/rss/community",
-      "https://www.cbsnews.com/newyork/latest/rss/main"
+      "https://www.cbsnews.com/latest/rss/technology",
+      "https://www.cbsnews.com/chicago/latest/rss/local-news",
+      "https://www.cbsnews.com/latest/rss/48-hours",
+      "https://www.cbsnews.com/latest/rss/health",
+      "https://www.cbsnews.com/latest/rss/main",
+      "https://www.cbsnews.com/latest/rss/science"
     ],
     "www.conservation.org": [
-      "https://www.conservation.org/feed.json",
-      "https://www.conservation.org/feed.xml"
+      "https://www.conservation.org/feed.xml",
+      "https://www.conservation.org/feed.json"
     ],
     "www.cosmeticsdesign-europe.com": [
-      "https://feeds.megaphone.fm/WRBM4247761045",
-      "https://www.cosmeticsdesign-europe.com/Info/CosmeticsDesign-Europe-RSS",
       "https://www.cosmeticsdesign-europe.com/arc/outboundfeeds/rss/",
-      "https://www.cosmeticsdesign-europe.com:443/arc/outboundfeeds/rss/"
+      "https://www.cosmeticsdesign-europe.com/Info/CosmeticsDesign-Europe-RSS"
     ],
     "www.dominomagazin.com": [
       "https://www.dominomagazin.com/feed/"
@@ -869,27 +485,21 @@
       "https://www.eiu.com/n/feed/"
     ],
     "www.etonline.com": [
-      "https://www.etonline.com/gallery/rss",
+      "https://www.etonline.com/news/rss",
       "https://www.etonline.com/movies/rss",
       "https://www.etonline.com/music/rss",
-      "https://www.etonline.com/news/rss",
-      "https://www.etonline.com/style/fashion/rss",
       "https://www.etonline.com/style/lifestyle/rss",
       "https://www.etonline.com/style/rss",
       "https://www.etonline.com/style/shopping/rss",
       "https://www.etonline.com/tv/rss",
-      "https://www.etonline.com/video/rss"
+      "https://www.etonline.com/gallery/rss"
     ],
     "www.eurojust.europa.eu": [
+      "https://www.eurojust.europa.eu/rss/news.xml",
       "https://recruitment.eurojust.europa.eu/rss.php",
       "https://www.eurojust.europa.eu/rss/events.xml",
-      "https://www.eurojust.europa.eu/rss/news.xml",
       "https://www.eurojust.europa.eu/rss/press-releases.xml",
-      "https://www.eurojust.europa.eu/rss/publications.xml",
-      "https://www.eurojust.europa.eu:443/rss/events.xml",
-      "https://www.eurojust.europa.eu:443/rss/news.xml",
-      "https://www.eurojust.europa.eu:443/rss/press-releases.xml",
-      "https://www.eurojust.europa.eu:443/rss/publications.xml"
+      "https://www.eurojust.europa.eu/rss/publications.xml"
     ],
     "www.europeandatajournalism.eu": [
       "https://www.europeandatajournalism.eu/category/news/feed/",
@@ -899,91 +509,14 @@
       "https://europeantimes.news/feed/"
     ],
     "www.frontiersin.org": [
-      "https://blog.frontiersin.org/2015/04/21/infographic-frontiers-editors-by-the-numbers/feed/",
-      "https://blog.frontiersin.org/2016/05/23/everything-you-need-to-know-about-plagiarism/feed/",
-      "https://blog.frontiersin.org/2017/06/28/quality-impact-journal-analysis-frontiers-in-physiology/feed/",
-      "https://blog.frontiersin.org/2017/07/04/is-it-okay-for-children-to-count-on-their-fingers/feed/",
-      "https://blog.frontiersin.org/2017/09/19/frontiers-in-education-science-communication/feed/",
-      "https://blog.frontiersin.org/2018/02/01/energy-puerto-rico-hurricane-maria/feed/",
-      "https://blog.frontiersin.org/2018/02/07/health-e-cigarette-risk-danger-flavor/feed/",
-      "https://blog.frontiersin.org/2018/06/07/neuroscience-leg-exercise-brain-nervous-system-health/feed/",
-      "https://blog.frontiersin.org/2018/09/28/microbiology-herpes-virus-depression-bipolar-disorder/feed/",
-      "https://blog.frontiersin.org/2018/10/04/marine-science-climate-change-ocean-solutions/feed/",
-      "https://blog.frontiersin.org/2019/03/01/nasa-mars-rover-tested-in-desert/feed/",
-      "https://blog.frontiersin.org/2019/12/06/what-will-political-systems-of-the-future-look-like/feed/",
-      "https://blog.frontiersin.org/2020/07/01/artificial-intelligence-peer-review-assistant-aira/feed/",
-      "https://blog.frontiersin.org/author/communicationsfrontiers/feed/",
-      "https://blog.frontiersin.org/author/frontiersyoungminds/feed/",
-      "https://blog.frontiersin.org/category/climate-action/feed/",
-      "https://blog.frontiersin.org/category/earth-science/feed/",
-      "https://blog.frontiersin.org/category/engineering/feed/",
-      "https://blog.frontiersin.org/category/environment/feed/",
-      "https://blog.frontiersin.org/category/frontiers-in-psychiatry/feed/",
-      "https://blog.frontiersin.org/category/health/feed/",
-      "https://blog.frontiersin.org/category/humanities/feed/",
-      "https://blog.frontiersin.org/category/infographics/feed/",
-      "https://blog.frontiersin.org/category/life-science/feed/",
-      "https://blog.frontiersin.org/category/microbiome/feed/",
-      "https://blog.frontiersin.org/category/neuroscience/feed/",
-      "https://blog.frontiersin.org/category/open-science-policy/feed/",
-      "https://blog.frontiersin.org/category/psychiatry/feed/",
-      "https://blog.frontiersin.org/category/psychology/feed/",
-      "https://blog.frontiersin.org/category/research-topics/feed/",
-      "https://blog.frontiersin.org/category/robotics-and-ai/feed/",
-      "https://blog.frontiersin.org/category/sexual-health/feed/",
-      "https://blog.frontiersin.org/category/society-journal-news/feed/",
-      "https://blog.frontiersin.org/category/society-journal-news/pathology-oncology-research/feed/",
-      "https://blog.frontiersin.org/category/space-sciences-astronomy/feed/",
-      "https://blog.frontiersin.org/category/sustainability/feed/",
       "https://blog.frontiersin.org/category/top-news/feed/",
-      "https://blog.frontiersin.org/category/young-minds/feed/",
+      "https://www.frontiersin.org/journals/allergy/rss",
+      "https://www.frontiersin.org/news/rss",
       "https://blog.frontiersin.org/feed/",
       "https://blog.frontiersin.org/tag/aira/feed/",
-      "https://blog.frontiersin.org/tag/animal-welfare/feed/",
-      "https://blog.frontiersin.org/tag/anxiety/feed/",
-      "https://blog.frontiersin.org/tag/artificial-intelligence/feed/",
-      "https://blog.frontiersin.org/tag/attention/feed/",
-      "https://blog.frontiersin.org/tag/coral-reefs/feed/",
-      "https://blog.frontiersin.org/tag/coronavirus/feed/",
       "https://blog.frontiersin.org/tag/covid/feed/",
-      "https://blog.frontiersin.org/tag/covid19/feed/",
-      "https://blog.frontiersin.org/tag/ebooks/feed/",
-      "https://blog.frontiersin.org/tag/editorial-board/feed/",
-      "https://blog.frontiersin.org/tag/editors-summit/feed/",
-      "https://blog.frontiersin.org/tag/engineering/feed/",
-      "https://blog.frontiersin.org/tag/events/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-chemistry/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-ecology-and-evolution/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-environmental-science/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-global-womens-health-2/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-microbiology/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-psychology/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-reproductive-health/feed/",
-      "https://blog.frontiersin.org/tag/frontiers-in-robotics-and-ai/feed/",
-      "https://blog.frontiersin.org/tag/gender/feed/",
-      "https://blog.frontiersin.org/tag/insomnia/feed/",
-      "https://blog.frontiersin.org/tag/marine-biology/feed/",
-      "https://blog.frontiersin.org/tag/marine-conservation/feed/",
-      "https://blog.frontiersin.org/tag/neuroscience/feed/",
-      "https://blog.frontiersin.org/tag/online-learning/feed/",
-      "https://blog.frontiersin.org/tag/open-access-publishing-agreements/feed/",
-      "https://blog.frontiersin.org/tag/partnerships/feed/",
-      "https://blog.frontiersin.org/tag/peer-review-news/feed/",
-      "https://blog.frontiersin.org/tag/peer-review/feed/",
-      "https://blog.frontiersin.org/tag/physiology/feed/",
-      "https://blog.frontiersin.org/tag/public-health/feed/",
-      "https://blog.frontiersin.org/tag/publishing/feed/",
-      "https://blog.frontiersin.org/tag/seminars/feed/",
-      "https://blog.frontiersin.org/tag/society-journals/feed/",
-      "https://blog.frontiersin.org/tag/spotlight-award/feed/",
-      "https://blog.frontiersin.org/tag/sustainability/feed/",
-      "https://www.frontiersin.org/journals/allergy/rss",
-      "https://www.frontiersin.org/journals/high-performance-computing/rss",
-      "https://www.frontiersin.org/journals/neuroscience/rss",
-      "https://www.frontiersin.org/journals/ophthalmology/rss",
-      "https://www.frontiersin.org/journals/psychiatry/rss",
-      "https://www.frontiersin.org/journals/psychology/rss",
-      "https://www.frontiersin.org/news/rss"
+      "https://blog.frontiersin.org/category/climate-action/feed/",
+      "https://blog.frontiersin.org/category/earth-science/feed/"
     ],
     "www.glasamerike.net": [
       "https://www.glasamerike.net/api/"
@@ -993,100 +526,27 @@
       "https://www.glassrpske.com/lat/rss/najnovije"
     ],
     "www.handball-planet.com": [
-      "http://www.handball-planet.com/feed/",
       "https://www.handball-planet.com/feed/",
       "https://www.handball-planet.com/feed/atom/"
     ],
-    "www.health.com": [
-      "https://feeds-api.dotdashmeredith.com/v1/rss/google/adf185b2-ff7d-4fe3-a978-b59ff8528c53",
-      "https://feeds-api.dotdashmeredith.com/v1/rss/standard/1833018f-6ff0-4712-b2a9-b0be85e9df19",
-      "https://feeds.distribution.dotdashmeredith.com/v3/rss/3e5c98be-d0f0-46ab-8201-3c3b64bdbcf0"
-    ],
     "www.heraldscotland.com": [
-      "https://www.heraldscotland.com/arts_ents/books_and_poetry/rss/",
-      "https://www.heraldscotland.com/arts_ents/film/rss/",
-      "https://www.heraldscotland.com/arts_ents/music/rss/",
-      "https://www.heraldscotland.com/arts_ents/rss/",
-      "https://www.heraldscotland.com/arts_ents/stage/rss/",
-      "https://www.heraldscotland.com/arts_ents/tv_radio/rss/",
-      "https://www.heraldscotland.com/arts_ents/visual/rss/",
-      "https://www.heraldscotland.com/business_hq/business/rss/",
-      "https://www.heraldscotland.com/business_hq/climateforchange/rss/",
-      "https://www.heraldscotland.com/business_hq/company_news/rss/",
-      "https://www.heraldscotland.com/business_hq/entrepreneur/rss/",
-      "https://www.heraldscotland.com/business_hq/future-of-education/rss/",
-      "https://www.heraldscotland.com/business_hq/markets_economy/rss/",
-      "https://www.heraldscotland.com/business_hq/people/rss/",
-      "https://www.heraldscotland.com/business_hq/rss/",
-      "https://www.heraldscotland.com/business_hq/stem/rss/",
-      "https://www.heraldscotland.com/campaigns/fair-deal-for-glasgow/rss/",
-      "https://www.heraldscotland.com/campaigns/i-remember/rss/",
-      "https://www.heraldscotland.com/campaigns/memorial-garden/rss/",
-      "https://www.heraldscotland.com/campaigns/rss/",
-      "https://www.heraldscotland.com/campaigns/think-dementia/rss/",
       "https://www.heraldscotland.com/homes/news/rss/",
-      "https://www.heraldscotland.com/life_style/arts_ents/books_and_poetry/rss/",
-      "https://www.heraldscotland.com/life_style/arts_ents/film/rss/",
-      "https://www.heraldscotland.com/life_style/arts_ents/music/rss/",
-      "https://www.heraldscotland.com/life_style/arts_ents/rss/",
-      "https://www.heraldscotland.com/life_style/arts_ents/stage/rss/",
-      "https://www.heraldscotland.com/life_style/arts_ents/tv_radio/rss/",
-      "https://www.heraldscotland.com/life_style/arts_ents/visual/rss/",
-      "https://www.heraldscotland.com/life_style/bestofscotland/rss/",
-      "https://www.heraldscotland.com/life_style/food_and_drink/celebrity_recipes/rss/",
-      "https://www.heraldscotland.com/life_style/food_and_drink/drink/rss/",
-      "https://www.heraldscotland.com/life_style/food_and_drink/latest/rss/",
-      "https://www.heraldscotland.com/life_style/food_and_drink/opinion/rss/",
-      "https://www.heraldscotland.com/life_style/food_and_drink/restaurant_reviews/rss/",
-      "https://www.heraldscotland.com/life_style/food_and_drink/rss/",
-      "https://www.heraldscotland.com/life_style/restaurant_reviews/rss/",
-      "https://www.heraldscotland.com/life_style/rss/",
-      "https://www.heraldscotland.com/life_style/travel/discover-ayrshire/rss/",
-      "https://www.heraldscotland.com/life_style/travel/rss/",
-      "https://www.heraldscotland.com/life_style/winterinthecity/rss/",
-      "https://www.heraldscotland.com/life_style/yournextcar/rss/",
-      "https://www.heraldscotland.com/news/coronavirus/rss/",
-      "https://www.heraldscotland.com/news/education/rss/",
-      "https://www.heraldscotland.com/news/environment/rss/",
-      "https://www.heraldscotland.com/news/health/rss/",
       "https://www.heraldscotland.com/news/homenews/rss/",
+      "https://www.heraldscotland.com/life_style/food_and_drink/latest/rss/",
       "https://www.heraldscotland.com/news/rss/",
-      "https://www.heraldscotland.com/news/transport/rss/",
-      "https://www.heraldscotland.com/news/world_news/rss/",
-      "https://www.heraldscotland.com/opinion/columnists/alison_rowat/rss/",
-      "https://www.heraldscotland.com/opinion/columnists/david_torrance/rss/",
-      "https://www.heraldscotland.com/opinion/columnists/iain_macwhirter/rss/",
-      "https://www.heraldscotland.com/opinion/columnists/rosemary_goring/rss/",
-      "https://www.heraldscotland.com/opinion/columnists/rss/",
-      "https://www.heraldscotland.com/opinion/herald_view/rss/",
-      "https://www.heraldscotland.com/opinion/letters/rss/",
-      "https://www.heraldscotland.com/opinion/obituaries/rss/",
-      "https://www.heraldscotland.com/opinion/rss/",
-      "https://www.heraldscotland.com/opinion/the-diary/rss/",
-      "https://www.heraldscotland.com/opinion/voices-live/rss/",
-      "https://www.heraldscotland.com/politics/political_news/rss/",
-      "https://www.heraldscotland.com/politics/referendumnews/rss/",
       "https://www.heraldscotland.com/politics/rss/",
-      "https://www.heraldscotland.com/politics/us-election-2020/rss/",
-      "https://www.heraldscotland.com/sport/euro2020/rss/",
-      "https://www.heraldscotland.com/sport/football/rss/",
-      "https://www.heraldscotland.com/sport/golf/rss/",
-      "https://www.heraldscotland.com/sport/opinion/rss/",
-      "https://www.heraldscotland.com/sport/other_sports/rss/",
-      "https://www.heraldscotland.com/sport/rss/",
-      "https://www.heraldscotland.com/sport/rugby/rss/",
-      "https://www.heraldscotland.com/sport/sport-podcasts/rss/",
-      "https://www.heraldscotland.com/sport/tennis/rss/",
-      "https://www.heraldscotland.com/sport/uk-sport/rss/"
+      "https://www.heraldscotland.com/business_hq/business/rss/",
+      "https://www.heraldscotland.com/business_hq/people/rss/",
+      "https://www.heraldscotland.com/business_hq/rss/"
     ],
     "www.hrvatskarijec.rs": [
       "http://www.hrvatskarijec.rs/feed/"
     ],
     "www.huffpost.com": [
-      "https://chaski.huffpost.com/us/auto/topic/drag-queens",
-      "https://chaski.huffpost.com/us/auto/topic/weight-loss",
       "https://www.huffpost.com/topic/drag-queens/feed",
-      "https://www.huffpost.com/topic/weight-loss/feed"
+      "https://www.huffpost.com/topic/weight-loss/feed",
+      "https://chaski.huffpost.com/us/auto/topic/drag-queens",
+      "https://chaski.huffpost.com/us/auto/topic/weight-loss"
     ],
     "www.hurriyetdailynews.com": [
       "https://www.hurriyetdailynews.com/rss/news"
@@ -1098,12 +558,12 @@
       "https://www.irishnews.com/arc/outboundfeeds/rss/"
     ],
     "www.juznevesti.com": [
-      "https://feeds.feedburner.com/juznevesti",
-      "https://www.juznevesti.com/Politika/index.sr.rss",
-      "https://www.juznevesti.com/drustvo/studentski-protest-i-skup-protiv-blokada-istovremeno-u-nisu-pocela-okupljanja-live-blog/feed/",
       "https://www.juznevesti.com/feed/",
       "https://www.juznevesti.com/politika/feed/",
-      "https://www.juznevesti.com/politika/minut-cutanja-pa-pauza-od-sat-vremena-na-pocetku-sednice-skupstine-nisa-blog-uzivo/feed/"
+      "https://www.juznevesti.com/drustvo/studentski-protest-i-skup-protiv-blokada-istovremeno-u-nisu-pocela-okupljanja-live-blog/feed/",
+      "https://www.juznevesti.com/politika/minut-cutanja-pa-pauza-od-sat-vremena-na-pocetku-sednice-skupstine-nisa-blog-uzivo/feed/",
+      "https://www.juznevesti.com/Politika/index.sr.rss",
+      "https://feeds.feedburner.com/juznevesti"
     ],
     "www.klix.ba": [
       "https://www.klix.ba/rss",
@@ -1113,44 +573,7 @@
       "https://www.klix.ba/rss/auto/testovi",
       "https://www.klix.ba/rss/auto/tuning",
       "https://www.klix.ba/rss/biznis",
-      "https://www.klix.ba/rss/biznis/berza",
-      "https://www.klix.ba/rss/biznis/finansije",
-      "https://www.klix.ba/rss/biznis/investicije",
-      "https://www.klix.ba/rss/biznis/posao",
-      "https://www.klix.ba/rss/biznis/privreda",
-      "https://www.klix.ba/rss/biznis/smart-cash",
-      "https://www.klix.ba/rss/biznis/startupi",
-      "https://www.klix.ba/rss/lifestyle",
-      "https://www.klix.ba/rss/lifestyle/bebe",
-      "https://www.klix.ba/rss/lifestyle/gastro",
-      "https://www.klix.ba/rss/lifestyle/kucaiured",
-      "https://www.klix.ba/rss/lifestyle/vezeiseks",
-      "https://www.klix.ba/rss/lifestyle/zdravlje",
-      "https://www.klix.ba/rss/magazin",
-      "https://www.klix.ba/rss/magazin/film-tv",
-      "https://www.klix.ba/rss/magazin/ljepotice",
-      "https://www.klix.ba/rss/magazin/muzika",
-      "https://www.klix.ba/rss/magazin/showbiz",
-      "https://www.klix.ba/rss/magazin/zanimljivosti",
-      "https://www.klix.ba/rss/naslovnica",
-      "https://www.klix.ba/rss/scitech",
-      "https://www.klix.ba/rss/scitech/nauka",
-      "https://www.klix.ba/rss/scitech/tehnologija",
-      "https://www.klix.ba/rss/sport",
-      "https://www.klix.ba/rss/sport/kosarka",
-      "https://www.klix.ba/rss/sport/nogomet",
-      "https://www.klix.ba/rss/sport/rukomet",
-      "https://www.klix.ba/rss/sport/skijanje",
-      "https://www.klix.ba/rss/sport/tenis",
-      "https://www.klix.ba/rss/svevijesti",
-      "https://www.klix.ba/rss/vijesti",
-      "https://www.klix.ba/rss/vijesti/bih",
-      "https://www.klix.ba/rss/vijesti/crna-hronika",
-      "https://www.klix.ba/rss/vijesti/eu-integracije",
-      "https://www.klix.ba/rss/vijesti/humanitarne-akcije",
-      "https://www.klix.ba/rss/vijesti/kultura",
-      "https://www.klix.ba/rss/vijesti/regija",
-      "https://www.klix.ba/rss/vijesti/svijet"
+      "https://www.klix.ba/rss/biznis/berza"
     ],
     "www.mladibl.com": [
       "https://www.mladibl.com/?feed=comments-rss2",
@@ -1165,77 +588,49 @@
       "https://www.mozzartsport.com/rss/5.xml"
     ],
     "www.nationalobserver.com": [
-      "https://feeds.acast.com/public/shows/645295e06dd2250011375d91",
-      "https://feeds.acast.com/public/shows/645c1dae1096880011379041",
-      "https://feeds.acast.com/public/shows/64875c46b3bf9a0011e07d9a",
-      "https://feeds.acast.com/public/shows/648765fea10c14001159af96",
-      "https://feeds.acast.com/public/shows/659ef38cd18deb0016d471e3",
-      "https://feeds.acast.com/public/shows/65c65b700564050016cb2b99",
-      "https://feeds.acast.com/public/shows/66b240bf129e9b2ef6477354",
-      "https://feeds.acast.com/public/shows/67008c00ee0f87f81d92f529",
-      "https://feeds.acast.com/public/shows/67f3c954e86769259269c847",
-      "https://feeds.simplecast.com/9NBK2oBF",
       "https://www.nationalobserver.com/front/rss",
       "https://www.nationalobserver.com/front/rss-simple"
     ],
     "www.nbcchicago.com": [
-      "https://www.nbcchicago.com/?rss=y",
+      "https://www.nbcchicago.com/news/local/feed/",
       "https://www.nbcchicago.com/entertainment/entertainment-news/feed/",
       "https://www.nbcchicago.com/news/local/?rss=y&embedThumb=y&summary=y",
-      "https://www.nbcchicago.com/news/local/feed/"
+      "https://www.nbcchicago.com/?rss=y"
     ],
     "www.nezavisne.com": [
-      "https://feeds.feedburner.com/Auto-NezavisneNovine",
-      "https://feeds.feedburner.com/Komentari-NezavisneNovine",
-      "https://feeds.feedburner.com/Magazin-NezavisneNovine",
-      "https://feeds.feedburner.com/NaukaITehnologija-NezavisneNovine",
       "https://feeds.feedburner.com/NezavisneNovine",
-      "https://feeds.feedburner.com/Novosti-NezavisneNovine",
-      "https://feeds.feedburner.com/Posao-NezavisneNovine",
-      "https://feeds.feedburner.com/Sport-NezavisneNovine",
-      "https://feeds.feedburner.com/UmjetnostIZabava-NezavisneNovine",
-      "https://feeds.feedburner.com/ZivotIStil-NezavisneNovine",
       "https://www.nezavisne.com/rss/automobili",
       "https://www.nezavisne.com/rss/ekonomija",
       "https://www.nezavisne.com/rss/kultura",
       "https://www.nezavisne.com/rss/magazin",
       "https://www.nezavisne.com/rss/najnovije",
-      "https://www.nezavisne.com/rss/nauka-tehnologija",
       "https://www.nezavisne.com/rss/novosti",
-      "https://www.nezavisne.com/rss/sport",
       "https://www.nezavisne.com/rss/zivot-stil"
     ],
     "www.nspm.rs": [
-      "http://www.nspm.rs/component/option,com_bca-rss-syndicator/feed_id,1/",
       "http://www.nspm.rs/foto-vesti/feed/rss.html",
-      "http://www.nspm.rs/tabela/hronika/feed/rss.html"
+      "http://www.nspm.rs/tabela/hronika/feed/rss.html",
+      "http://www.nspm.rs/component/option,com_bca-rss-syndicator/feed_id,1/"
     ],
     "www.osce.org": [
       "http://feeds.osce.org/ArmsControl",
       "http://feeds.osce.org/CombatingTerrorism",
-      "http://feeds.osce.org/ConflictPreventionResolution",
       "http://feeds.osce.org/Elections",
       "http://feeds.osce.org/OSCE-Events",
       "http://feeds.osce.org/OSCELatestNews",
       "http://feeds.osce.org/OSCEMediaAdvisories",
-      "http://feeds.osce.org/OSCEMissionMoldova"
+      "http://feeds.osce.org/OSCEMissionMoldova",
+      "http://feeds.osce.org/ConflictPreventionResolution"
     ],
     "www.ozonpress.net": [
-      "https://www.ozonpress.net/blog/ekonomski-tigar-i-kupovna-moc-gradjana-srbije-u-vreme-inflacije/feed/",
       "https://www.ozonpress.net/blog/feed/",
-      "https://www.ozonpress.net/blog/i-po-vas-ce-doci-ustajte/feed/",
-      "https://www.ozonpress.net/blog/jos-jedna-obicna-nefunkcionerska-kampanja/feed/",
       "https://www.ozonpress.net/blog/ko-izda/feed/",
+      "https://www.ozonpress.net/feed/",
       "https://www.ozonpress.net/blog/ko-lud-ko-zbunjen/feed/",
       "https://www.ozonpress.net/blog/o-janicari-o-izrodi/feed/",
       "https://www.ozonpress.net/blog/pet-nula-za-vucica/feed/",
-      "https://www.ozonpress.net/blog/price-iz-taksija-ma-kakva-slucajnost-to-je-sudbina-2/feed/",
-      "https://www.ozonpress.net/blog/price-malih-naprednjaka-o-djubrivu-za-laku-noc/feed/",
-      "https://www.ozonpress.net/blog/smej-se-i-kada-bi-plakati-hteo/feed/",
-      "https://www.ozonpress.net/blog/zasto-je-vazno-da-izadjete-na-glasanje-17-decembra/feed/",
-      "https://www.ozonpress.net/blog/zasto-je-vucic-povampirio-tomu/feed/",
       "https://www.ozonpress.net/blog/zbogom-nastavnice/feed/",
-      "https://www.ozonpress.net/feed/"
+      "https://www.ozonpress.net/blog/i-po-vas-ce-doci-ustajte/feed/"
     ],
     "www.pcnen.com": [
       "https://www.pcnen.com/portal/feed/"
@@ -1248,17 +643,10 @@
       "https://www.probjave.com/rss/grad/Beograd",
       "https://www.probjave.com/rss/grad/novi-sad",
       "https://www.probjave.com/rss/grad/subotica",
+      "https://www.probjave.com/rss/tag/blog",
       "https://www.probjave.com/rss/kategorija/drustvo",
       "https://www.probjave.com/rss/kategorija/ekonomija",
-      "https://www.probjave.com/rss/kategorija/hronika",
-      "https://www.probjave.com/rss/kategorija/kultura-i-umetnost",
-      "https://www.probjave.com/rss/kategorija/politika",
-      "https://www.probjave.com/rss/kategorija/regioni",
-      "https://www.probjave.com/rss/kategorija/sport",
-      "https://www.probjave.com/rss/kategorija/tehnologija",
-      "https://www.probjave.com/rss/kategorija/vojvodina",
-      "https://www.probjave.com/rss/kategorija/zabava",
-      "https://www.probjave.com/rss/tag/blog"
+      "https://www.probjave.com/rss/kategorija/hronika"
     ],
     "www.radiodunav.com": [
       "https://www.radiodunav.com/feed/"
@@ -1270,9 +658,9 @@
       "https://www.raskrinkavanje.me/feed/"
     ],
     "www.seecult.org": [
+      "https://www.seecult.org/feed/",
       "http://seecult.org/rss.xml",
-      "http://www.seecult.org/rss.xml",
-      "https://www.seecult.org/feed/"
+      "http://www.seecult.org/rss.xml"
     ],
     "www.severe-weather.eu": [
       "https://www.severe-weather.eu/feed/",
@@ -1280,13 +668,13 @@
     ],
     "www.skoda-storyboard.com": [
       "https://www.skoda-storyboard.com/cs/feed/",
-      "https://www.skoda-storyboard.com/cs/tiskove-zpravy-archiv/feed/",
       "https://www.skoda-storyboard.com/en/feed/",
-      "https://www.skoda-storyboard.com/en/feed/?post_type=press_release",
       "https://www.skoda-storyboard.com/sl/feed/",
-      "https://www.skoda-storyboard.com/sl/press_release/feed/",
       "https://www.skoda-storyboard.com/sr/feed/",
-      "https://www.skoda-storyboard.com/sr/press_release/feed/"
+      "https://www.skoda-storyboard.com/sl/press_release/feed/",
+      "https://www.skoda-storyboard.com/sr/press_release/feed/",
+      "https://www.skoda-storyboard.com/cs/tiskove-zpravy-archiv/feed/",
+      "https://www.skoda-storyboard.com/en/feed/?post_type=press_release"
     ],
     "www.slobodnaevropa.org": [
       "https://www.slobodnaevropa.org/api/",
@@ -1297,34 +685,18 @@
       "https://www.subotica.com/rss/vesti/najnovije"
     ],
     "www.unicef.org": [
+      "https://blogs.unicef.org/feed/",
+      "https://blogs.unicef.org/fr/feed/",
       "https://blogs.unicef.org/blog/author/ljones/feed/",
       "https://blogs.unicef.org/blog/author/niloufarpourzand/feed/",
       "https://blogs.unicef.org/blog/category/big-picture/feed/",
       "https://blogs.unicef.org/blog/category/experts-speak/feed/",
       "https://blogs.unicef.org/blog/category/impact/feed/",
-      "https://blogs.unicef.org/blog/category/uncategorized/feed/",
-      "https://blogs.unicef.org/evidence-for-action/can-broadcast-media-foster-equitable-learning-amid-the-covid-19-pandemic/feed/",
-      "https://blogs.unicef.org/evidence-for-action/feed/",
-      "https://blogs.unicef.org/feed/",
-      "https://blogs.unicef.org/fr/feed/"
-    ],
-    "www.verywellhealth.com": [
-      "https://feeds-api.dotdashmeredith.com/v1/rss/google/e9bc2236-f9bf-46ed-8fb4-be30d91fd32f",
-      "https://feeds-api.dotdashmeredith.com/v1/rss/standard/0e812a15-a997-4f89-9d15-370ee48c586f",
-      "https://feeds.distribution.dotdashmeredith.com/v3/rss/48c31f78-52b6-46a2-9ebf-547edf11d39c"
+      "https://blogs.unicef.org/blog/category/uncategorized/feed/"
     ],
     "www.vice.com": [
-      "https://www-erl-origin.vice.com/en/rss?locale=en_us",
       "https://www.vice.com/de/feed/",
       "https://www.vice.com/de/rss",
-      "https://www.vice.com/en/feed/?locale=en_uk",
-      "https://www.vice.com/en/feed/?locale=en_us",
-      "https://www.vice.com/en/rss/section/tech?locale=en_us",
-      "https://www.vice.com/en/rss?locale=en_uk",
-      "https://www.vice.com/en/rss?locale=en_us",
-      "https://www.vice.com/en/tag/nasa/feed/",
-      "https://www.vice.com/en/tag/vice-magazine/feed/",
-      "https://www.vice.com/en_us/rss",
       "https://www.vice.com/es/feed/",
       "https://www.vice.com/es/rss",
       "https://www.vice.com/fr/feed/",
@@ -1338,15 +710,14 @@
     ],
     "www.vreme.com": [
       "https://vreme.com/feed/",
-      "https://vreme.com/tag/blog/feed/",
       "https://www.vreme.com/feed/",
+      "https://vreme.com/tag/blog/feed/",
       "https://www.vreme.com/rss/novosti-rss.xml"
     ],
     "www.zenicablog.com": [
       "https://www.zenicablog.com/feed/"
     ],
     "www.zrklik.com": [
-      "http://www.zrklik.com/feed/",
       "https://www.zrklik.com/feed/"
     ],
     "www.zvornikdanas.com": [
@@ -1363,7 +734,6 @@
       "https://znatko.com/feed/hot.rss"
     ],
     "zrklik.com": [
-      "http://www.zrklik.com/feed/",
       "https://www.zrklik.com/feed/"
     ],
     "zvornikdanas.com": [

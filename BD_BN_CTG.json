@@ -1,8 +1,9 @@
 {
   "country_code": "BD",
   "language_code": "BN",
+  "state_code": "CTG",
   "total_domains": 13,
-  "total_feeds": 15,
+  "total_feeds": 14,
   "feeds": {
     "chtnews24.com": [
       "https://chtnews24.com/feed/"
@@ -20,8 +21,8 @@
       "https://ctgtimes.com/feed"
     ],
     "dailyrangamati.com": [
-      "https://dailyrangamati.com/feed/",
-      "https://dailyrangamati.com/home/feed/"
+      "https://dailyrangamati.com/home/feed/",
+      "https://dailyrangamati.com/feed/"
     ],
     "dainikazadi.net": [
       "https://dainikazadi.net/feed/"
@@ -42,7 +43,6 @@
       "https://suprobhat.com/feed/"
     ],
     "teknaftoday.com": [
-      "https://teknaftoday.com/feed/",
       "https://teknaftoday.com/feed/"
     ]
   }

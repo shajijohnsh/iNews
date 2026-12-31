@@ -1,15 +1,15 @@
 {
   "country_code": "CH",
   "language_code": "IT",
-  "total_domains": 338,
-  "total_feeds": 1588,
+  "total_domains": 327,
+  "total_feeds": 612,
   "feeds": {
     "3bmeteo.com": [
       "https://www.3bmeteo.com/html/meteogiornale_rss2.xml"
     ],
     "aboutpharma.com": [
-      "https://www.aboutpharma.com/blog/tag/digital-insight-blog/feed/",
-      "https://www.aboutpharma.com/feed/"
+      "https://www.aboutpharma.com/feed/",
+      "https://www.aboutpharma.com/blog/tag/digital-insight-blog/feed/"
     ],
     "acistampa.com": [
       "https://www.acistampa.com/rss"
@@ -18,11 +18,11 @@
       "https://www.adriaeco.eu/feed/"
     ],
     "agendadigitale.eu": [
-      "https://www.agendadigitale.eu/cultura-digitale/competenze-digitali/feed/",
       "https://www.agendadigitale.eu/feed/",
-      "https://www.agendadigitale.eu/mercati-digitali/ecommerce/feed/",
+      "https://www.agendadigitale.eu/startup/feed/",
       "https://www.agendadigitale.eu/smart-city/feed/",
-      "https://www.agendadigitale.eu/startup/feed/"
+      "https://www.agendadigitale.eu/cultura-digitale/competenze-digitali/feed/",
+      "https://www.agendadigitale.eu/mercati-digitali/ecommerce/feed/"
     ],
     "agenparl.eu": [
       "https://agenparl.eu/feed/"
@@ -34,9 +34,9 @@
       "https://agricolae.eu/feed/"
     ],
     "alessandria.today": [
-      "https://alessandria.today/2019/06/06/comunicazione-di-servizio-a-tutti-gli-autori-di-alessandria-today-blog-e-ai-lettori/feed/",
       "https://alessandria.today/feed/",
-      "https://alessandria.today/tag/blog/feed/"
+      "https://alessandria.today/tag/blog/feed/",
+      "https://alessandria.today/2019/06/06/comunicazione-di-servizio-a-tutti-gli-autori-di-alessandria-today-blog-e-ai-lettori/feed/"
     ],
     "altopascio.info": [
       "https://altopascio.info/feed/"
@@ -71,8 +71,8 @@
       "https://www.artribune.com/tag/fotografia/feed/"
     ],
     "artslife.com": [
-      "https://artslife.com/category/fotografia/feed/",
-      "https://artslife.com/feed/"
+      "https://artslife.com/feed/",
+      "https://artslife.com/category/fotografia/feed/"
     ],
     "atpdiary.com": [
       "https://atpdiary.com/feed/"
@@ -91,175 +91,24 @@
       "https://bitterwinter.org/tag/jehovahs-witnesses/feed/"
     ],
     "blog.it.playstation.com": [
-      "https://blog.it.playstation.com/2023/10/10/un-nuovo-design-per-la-console-ps5-per-le-prossime-festivita/feed/",
-      "https://blog.it.playstation.com/2023/10/11/da-questo-mese-sara-disponibile-lo-streaming-nel-cloud-di-ps5-per-i-membri-di-playstation-plus-premium/feed/",
-      "https://blog.it.playstation.com/2024/09/05/festeggiamenti-per-i-30-anni-di-playstation-my-first-gt-colonne-sonore-digitali-collezione-shapes-of-play-e-molto-altro-ancora/feed/",
-      "https://blog.it.playstation.com/2025/01/15/le-offerte-per-lanno-nuovo-arrivano-su-playstation-store/feed/",
-      "https://blog.it.playstation.com/2025/02/06/dal-videogioco-alla-realta-la-serie-tv-twisted-metal-disponibile-per-gli-abbonati-a-ps-plus-premium/feed/",
-      "https://blog.it.playstation.com/2025/04/09/arriva-oggi-laggiornamento-di-sistema-di-remote-player-playstation-portal-con-miglioramenti-dellesperienza-utente-nella-versione-beta-dei-giochi-in-streaming-nel-cloud/feed/",
-      "https://blog.it.playstation.com/2025/04/10/the-last-of-us-complete-ora-disponibile-su-ps5-physical-collectors-edition-in-arrivo-a-luglio/feed/",
-      "https://blog.it.playstation.com/2025/05/15/post-sui-viaggi-alla-ricerca-di-materiale-per-ghost-of-yotei/feed/",
-      "https://blog.it.playstation.com/2025/05/21/playstation-stars-giunge-al-termine-mentre-sie-valuta-nuovi-modi-per-rinnovare-limpegno-con-il-programma-fedelta-in-futuro/feed/",
-      "https://blog.it.playstation.com/2025/05/21/svelato-il-gameplay-ps5-di-mukti/feed/",
-      "https://blog.it.playstation.com/2025/09/24/guida-dettagliata-alle-funzioni-della-modalita-foto-di-ghost-of-yotei/feed/",
-      "https://blog.it.playstation.com/2025/09/25/state-of-play-di-settembre-2025-tutti-gli-annunci-e-i-trailer/feed/",
-      "https://blog.it.playstation.com/2025/11/05/lo-streaming-nel-cloud-arriva-ufficialmente-sul-playstation-portal-domani-con-il-nuovo-supporto-dei-giochi-digitali-per-ps5-nella-tua-raccolta/feed/",
-      "https://blog.it.playstation.com/2025/11/18/offerte-del-black-friday-2025-di-playstation/feed/",
+      "https://blog.it.playstation.com/feed/",
       "https://blog.it.playstation.com/author/adam-2/feed/",
       "https://blog.it.playstation.com/author/itomatis/feed/",
       "https://blog.it.playstation.com/category/ps-store/feed/",
-      "https://blog.it.playstation.com/feed/",
-      "https://blog.it.playstation.com/tag/helldivers-2/feed/"
+      "https://blog.it.playstation.com/tag/helldivers-2/feed/",
+      "https://blog.it.playstation.com/2025/05/21/svelato-il-gameplay-ps5-di-mukti/feed/",
+      "https://blog.it.playstation.com/2025/11/18/offerte-del-black-friday-2025-di-playstation/feed/",
+      "https://blog.it.playstation.com/2023/10/10/un-nuovo-design-per-la-console-ps5-per-le-prossime-festivita/feed/"
     ],
     "blog.libero.it": [
-      "https://blog.libero.it/12754/index.rss",
-      "https://blog.libero.it/12754/index_atom.xml",
-      "https://blog.libero.it/ALFCOSMOS/index.rss",
-      "https://blog.libero.it/ALFCOSMOS/index_atom.xml",
-      "https://blog.libero.it/AmicidiNeruda/index.rss",
-      "https://blog.libero.it/AmicidiNeruda/index_atom.xml",
-      "https://blog.libero.it/Ascoltandoilmare/index.rss",
-      "https://blog.libero.it/Ascoltandoilmare/index_atom.xml",
-      "https://blog.libero.it/AtelierGrafico/index.rss",
-      "https://blog.libero.it/AtelierGrafico/index_atom.xml",
-      "https://blog.libero.it/BlogDiCarta/index.rss",
-      "https://blog.libero.it/BlogDiCarta/index_atom.xml",
-      "https://blog.libero.it/Calliope20091/index.rss",
-      "https://blog.libero.it/Calliope20091/index_atom.xml",
-      "https://blog.libero.it/DORA44/index.rss",
-      "https://blog.libero.it/DORA44/index_atom.xml",
-      "https://blog.libero.it/ELBRIGANTESSSS/index.rss",
-      "https://blog.libero.it/Edelweiss12/index.rss",
-      "https://blog.libero.it/Edelweiss12/index_atom.xml",
-      "https://blog.libero.it/Geaplunner/index.rss",
-      "https://blog.libero.it/Geaplunner/index_atom.xml",
-      "https://blog.libero.it/IRONICROOM/index.rss",
-      "https://blog.libero.it/IRONICROOM/index_atom.xml",
-      "https://blog.libero.it/IotifoVMS/index.rss",
-      "https://blog.libero.it/IotifoVMS/index_atom.xml",
-      "https://blog.libero.it/MISTEROPAGANO/index.rss",
-      "https://blog.libero.it/MISTEROPAGANO/index_atom.xml",
-      "https://blog.libero.it/Mario939/index.rss",
-      "https://blog.libero.it/Mario939/index_atom.xml",
-      "https://blog.libero.it/MassimoPiero/index.rss",
-      "https://blog.libero.it/MassimoPiero/index_atom.xml",
-      "https://blog.libero.it/Mrniceguy/index.rss",
-      "https://blog.libero.it/Mrniceguy/index_atom.xml",
-      "https://blog.libero.it/Nebbieedintorni/index.rss",
-      "https://blog.libero.it/Nebbieedintorni/index_atom.xml",
-      "https://blog.libero.it/NoRiKo/index.rss",
-      "https://blog.libero.it/NoRiKo/index_atom.xml",
-      "https://blog.libero.it/QuidNovi/index.rss",
-      "https://blog.libero.it/QuidNovi/index_atom.xml",
-      "https://blog.libero.it/ScattidAutore/index.rss",
-      "https://blog.libero.it/Setoseallegorie/index.rss",
-      "https://blog.libero.it/Setoseallegorie/index_atom.xml",
-      "https://blog.libero.it/SeventeenthDay/index.rss",
-      "https://blog.libero.it/SeventeenthDay/index_atom.xml",
-      "https://blog.libero.it/TENERALADY/index.rss",
-      "https://blog.libero.it/TENERALADY/index_atom.xml",
-      "https://blog.libero.it/Virtualizzato/index.rss",
-      "https://blog.libero.it/Virtualizzato/index_atom.xml",
-      "https://blog.libero.it/azahar/index.rss",
-      "https://blog.libero.it/azahar/index_atom.xml",
-      "https://blog.libero.it/colibrisoul/index.rss",
-      "https://blog.libero.it/colibrisoul/index_atom.xml",
-      "https://blog.libero.it/ditantestelle/index.rss",
-      "https://blog.libero.it/ditantestelle/index_atom.xml",
-      "https://blog.libero.it/droledebelgique/index.rss",
-      "https://blog.libero.it/droledebelgique/index_atom.xml",
-      "https://blog.libero.it/exietto/index.rss",
-      "https://blog.libero.it/exietto/index_atom.xml",
-      "https://blog.libero.it/falcopoeta/index.rss",
-      "https://blog.libero.it/falcopoeta/index_atom.xml",
-      "https://blog.libero.it/femminefolli/index.rss",
-      "https://blog.libero.it/femminefolli/index_atom.xml",
-      "https://blog.libero.it/forddisseche/index.rss",
-      "https://blog.libero.it/forddisseche/index_atom.xml",
-      "https://blog.libero.it/fumettistica/index.rss",
-      "https://blog.libero.it/fumettistica/index_atom.xml",
-      "https://blog.libero.it/g1b9/index.rss",
-      "https://blog.libero.it/g1b9/index_atom.xml",
-      "https://blog.libero.it/infinytamente/index.rss",
-      "https://blog.libero.it/infinytamente/index_atom.xml",
-      "https://blog.libero.it/lacartavincente/index.rss",
-      "https://blog.libero.it/lacartavincente/index_atom.xml",
-      "https://blog.libero.it/ladamanascosta/index.rss",
-      "https://blog.libero.it/ladamanascosta/index_atom.xml",
-      "https://blog.libero.it/linealibera/index.rss",
-      "https://blog.libero.it/linealibera/index_atom.xml",
-      "https://blog.libero.it/magiaeamore/index.rss",
-      "https://blog.libero.it/magiaeamore/index_atom.xml",
-      "https://blog.libero.it/magneticamente/index.rss",
-      "https://blog.libero.it/magneticamente/index_atom.xml",
-      "https://blog.libero.it/maresogno67/index.rss",
-      "https://blog.libero.it/maresogno67/index_atom.xml",
-      "https://blog.libero.it/massimocoppa/index.rss",
-      "https://blog.libero.it/massimocoppa/index_atom.xml",
-      "https://blog.libero.it/monellaccio19/index.rss",
-      "https://blog.libero.it/monellaccio19/index_atom.xml",
-      "https://blog.libero.it/presidente/index.rss",
-      "https://blog.libero.it/presidente/index_atom.xml",
-      "https://blog.libero.it/ricomincioda7/index.rss",
-      "https://blog.libero.it/ricomincioda7/index_atom.xml",
-      "https://blog.libero.it/rimaniconme/index.rss",
-      "https://blog.libero.it/rimaniconme/index_atom.xml",
-      "https://blog.libero.it/saggezzai/index.rss",
-      "https://blog.libero.it/saggezzai/index_atom.xml",
-      "https://blog.libero.it/scrivoeleggio/index.rss",
-      "https://blog.libero.it/scrivoeleggio/index_atom.xml",
-      "https://blog.libero.it/universoblogger/index.rss",
-      "https://blog.libero.it/vespil/index.rss",
-      "https://blog.libero.it/vespil/index_atom.xml",
-      "https://blog.libero.it/wp/50sfumaturedicupido/feed/",
-      "https://blog.libero.it/wp/50sfumaturedicupido/tag/classifiche/feed/",
-      "https://blog.libero.it/wp/50sfumaturedicupido/tag/fake/feed/",
-      "https://blog.libero.it/wp/artisanattitude/feed/",
-      "https://blog.libero.it/wp/artisanattitude/tag/louise-gluck/feed/",
-      "https://blog.libero.it/wp/bellezzadonna/feed/",
-      "https://blog.libero.it/wp/bellezzaesalutekrty/feed/",
-      "https://blog.libero.it/wp/bellezzaesaluteops2023/feed/",
-      "https://blog.libero.it/wp/corrieredellospettacolo/feed/",
-      "https://blog.libero.it/wp/cosavadimoda/feed/",
-      "https://blog.libero.it/wp/cosavadimoda/tag/belen/feed/",
-      "https://blog.libero.it/wp/cosavadimoda/tag/bernardeschi/feed/",
-      "https://blog.libero.it/wp/cosavadimoda/tag/chiellini/feed/",
-      "https://blog.libero.it/wp/cosavadimoda/tag/droga-stupro/feed/",
-      "https://blog.libero.it/wp/cosavadimoda/tag/maradona/feed/",
-      "https://blog.libero.it/wp/cosavadimoda/tag/scanzi/feed/",
-      "https://blog.libero.it/wp/fashionrunway/feed/",
-      "https://blog.libero.it/wp/feed/",
-      "https://blog.libero.it/wp/fiammeggiante/category/rocknrollrockabilly/feed/",
-      "https://blog.libero.it/wp/focusvip/feed/",
-      "https://blog.libero.it/wp/focusvip/tag/gossip/feed/",
-      "https://blog.libero.it/wp/folliaelogica/feed/",
-      "https://blog.libero.it/wp/glamourbeauty/feed/",
-      "https://blog.libero.it/wp/incerteaffabulazioni/feed/",
-      "https://blog.libero.it/wp/incerteaffabulazioni/tag/emanuele-trevi/feed/",
-      "https://blog.libero.it/wp/labottegadelleanime/feed/",
-      "https://blog.libero.it/wp/lafanzinedeigiovani/feed/",
-      "https://blog.libero.it/wp/lucascialo/feed/",
-      "https://blog.libero.it/wp/lucascialo/tag/beppe-sala/feed/",
-      "https://blog.libero.it/wp/lucascialo/tag/torino/feed/",
-      "https://blog.libero.it/wp/mimmosiena1972/feed/",
-      "https://blog.libero.it/wp/mondoliberobis/feed/",
-      "https://blog.libero.it/wp/mondoliberobis/tag/coronavirus/feed/",
-      "https://blog.libero.it/wp/mondoliberobis/tag/ipersan/feed/",
-      "https://blog.libero.it/wp/navigaria/2021/04/29/275-viaggi-viaggiare/feed/",
-      "https://blog.libero.it/wp/navigaria/feed/",
-      "https://blog.libero.it/wp/news2023/category/senza-categoria/feed/",
       "https://blog.libero.it/wp/news2023/feed/",
-      "https://blog.libero.it/wp/ninnibonaccorso/feed/",
-      "https://blog.libero.it/wp/notiziemediche2023fhj/feed/",
-      "https://blog.libero.it/wp/orezeroallapalla/feed/",
-      "https://blog.libero.it/wp/p0ppy/2021/07/12/carramba-sinistra-strumentalizza-persino-la-carra/feed/",
-      "https://blog.libero.it/wp/p0ppy/feed/",
-      "https://blog.libero.it/wp/personaggifamosi/feed/",
-      "https://blog.libero.it/wp/personaggifamosi/tag/belen-rodriguez/feed/",
-      "https://blog.libero.it/wp/senzatitolobis/2021/07/08/giovani-tacciono-le-ferite/feed/",
-      "https://blog.libero.it/wp/senzatitolobis/2021/07/13/la-vita-insegna-non-si-ripete-mai/feed/",
-      "https://blog.libero.it/wp/senzatitolobis/feed/",
-      "https://blog.libero.it/wp/vololow/feed/"
+      "https://blog.libero.it/wp/news2023/category/senza-categoria/feed/",
+      "https://blog.libero.it/wp/cosavadimoda/feed/",
+      "https://blog.libero.it/wp/feed/",
+      "https://blog.libero.it/wp/focusvip/feed/",
+      "https://blog.libero.it/wp/lucascialo/feed/",
+      "https://blog.libero.it/wp/navigaria/feed/",
+      "https://blog.libero.it/wp/p0ppy/feed/"
     ],
     "bluerating.com": [
       "https://www.bluerating.com/feed"
@@ -284,27 +133,7 @@
       "https://www.calciomercato.com/feed/teams/bologna",
       "https://www.calciomercato.com/feed/teams/cagliari",
       "https://www.calciomercato.com/feed/teams/como",
-      "https://www.calciomercato.com/feed/teams/cremonese",
-      "https://www.calciomercato.com/feed/teams/empoli",
-      "https://www.calciomercato.com/feed/teams/fiorentina",
-      "https://www.calciomercato.com/feed/teams/frosinone",
-      "https://www.calciomercato.com/feed/teams/genoa",
-      "https://www.calciomercato.com/feed/teams/inter",
-      "https://www.calciomercato.com/feed/teams/juventus",
-      "https://www.calciomercato.com/feed/teams/lazio",
-      "https://www.calciomercato.com/feed/teams/lecce",
-      "https://www.calciomercato.com/feed/teams/milan",
-      "https://www.calciomercato.com/feed/teams/monza",
-      "https://www.calciomercato.com/feed/teams/napoli",
-      "https://www.calciomercato.com/feed/teams/roma",
-      "https://www.calciomercato.com/feed/teams/salernitana",
-      "https://www.calciomercato.com/feed/teams/sampdoria",
-      "https://www.calciomercato.com/feed/teams/sassuolo",
-      "https://www.calciomercato.com/feed/teams/spezia",
-      "https://www.calciomercato.com/feed/teams/torino",
-      "https://www.calciomercato.com/feed/teams/udinese",
-      "https://www.calciomercato.com/feed/teams/venezia",
-      "https://www.calciomercato.com/feed/teams/verona"
+      "https://www.calciomercato.com/feed/teams/cremonese"
     ],
     "carlofesta.blog.ilsole24ore.com": [
       "https://carlofesta.blog.ilsole24ore.com/feed/"
@@ -316,7 +145,6 @@
       "https://www.channelcity.it/rss/rss"
     ],
     "cittadellascienza.it": [
-      "http://www.cittadellascienza.it/feed/",
       "https://www.cittadellascienza.it/feed/"
     ],
     "cittadellaspezia.com": [
@@ -333,25 +161,18 @@
       "https://www.comune.firenze.it/comunicati-stampa/rss.xml",
       "https://www.comune.firenze.it/dalle-redazioni/rss.xml"
     ],
-    "comune.firenze.it:443": [
-      "https://www.comune.firenze.it:443/comunicati-stampa/rss.xml",
-      "https://www.comune.firenze.it:443/dalle-redazioni/rss.xml"
-    ],
     "comune.torino.it": [
       "http://www.comune.torino.it/cgi-bin/torss/rssfeed.cgi?id=1",
-      "http://www.comune.torino.it/cgi-bin/torss/rssfeed.cgi?id=106",
       "http://www.comune.torino.it/cgi-bin/torss/rssfeed.cgi?id=2",
       "http://www.comune.torino.it/torinogiovani/feed_concerti",
       "http://www.comune.torino.it/torinogiovani/feed_corsi",
-      "http://www.comune.torino.it/torinogiovani/feed_offerte_lavoro",
-      "http://www.comune.torino.it/torinoplus/bm~feed.xml"
+      "http://www.comune.torino.it/torinoplus/bm~feed.xml",
+      "http://www.comune.torino.it/cgi-bin/torss/rssfeed.cgi?id=106",
+      "http://www.comune.torino.it/torinogiovani/feed_offerte_lavoro"
     ],
     "confcommercioroma.it": [
       "https://confcommercioroma.it/feed/",
       "https://www.confcommercioroma.it/feed/"
-    ],
-    "corriereadriatico.it:443": [
-      "https://www.corriereadriatico.it:443/rss/home.xml"
     ],
     "corrierenazionale.net": [
       "https://www.corrierenazionale.net/feed/"
@@ -419,24 +240,18 @@
       "https://www.explorenicecotedazur.com/feed/"
     ],
     "extraetf.com": [
-      "https://extraetf.com/backend/rss/de/",
       "https://extraetf.com/backend/rss/de/category/news/etf-news/",
-      "https://extraetf.com/backend/rss/de/category/news/etf-videocenter/",
       "https://extraetf.com/backend/rss/de/category/news/etfs-im-fokus/",
       "https://extraetf.com/backend/rss/de/category/news/finanznews/",
       "https://extraetf.com/backend/rss/de/category/news/interview/",
-      "https://extraetf.podigee.io/feed/mp3"
+      "https://extraetf.com/backend/rss/de/",
+      "https://extraetf.com/backend/rss/de/category/news/etf-videocenter/"
     ],
     "extraetf.podigee.io": [
       "https://extraetf.podigee.io/feed/mp3"
     ],
     "fedaiisf.it": [
       "https://www.fedaiisf.it/feed/"
-    ],
-    "federginnastica.it:443": [
-      "https://www.federginnastica.it:443/?format=feed&type=atom",
-      "https://www.federginnastica.it:443/?format=feed&type=rss",
-      "https://www.federginnastica.it:443/news.feed"
     ],
     "federscherma.it": [
       "https://federscherma.it/feed/"
@@ -446,17 +261,6 @@
     ],
     "finanza.com": [
       "https://www.finanza.com/feed"
-    ],
-    "fise.it:443": [
-      "https://www.fise.it:443/?format=feed&type=atom",
-      "https://www.fise.it:443/?format=feed&type=rss",
-      "https://www.fise.it:443/attivita-federazione/veterinaria/news-veterinaria.feed",
-      "https://www.fise.it:443/federazione/news-la-federazione.feed"
-    ],
-    "fitet.org:443": [
-      "https://www.fitet.org:443/?format=feed&type=atom",
-      "https://www.fitet.org:443/?format=feed&type=rss",
-      "https://www.fitet.org:443/news.feed"
     ],
     "fleetmagazine.com": [
       "https://www.fleetmagazine.com/feed/"
@@ -477,33 +281,21 @@
       "https://gabrielecaramellino.nova100.ilsole24ore.com/feed/"
     ],
     "gaming.hwupgrade.it": [
-      "http://feeds.feedburner.com/AppuntiDigitali",
       "https://feeds.hwupgrade.it/rss_download.xml",
       "https://feeds.hwupgrade.it/rss_hwup.xml",
       "https://feeds.hwupgrade.it/rss_news.xml",
-      "https://www.appuntidigitali.it/1521/baywords-arriva-il-network-di-blog-quasi-senza-censura/feed/",
-      "https://www.appuntidigitali.it/1635/guadagna-con-il-tuo-blog-grazie-ai-micropagamenti-di-zong/feed/",
-      "https://www.appuntidigitali.it/1712/blog-twitter-e-wiki-per-imparare-ad-imparare-una-best-practice-tutta-italiana/feed/",
-      "https://www.appuntidigitali.it/1733/google-adsense-entra-nei-feed-rss-con-feedburner/feed/",
-      "https://www.appuntidigitali.it/2203/notaio-certifica-i-post-dei-blog/feed/",
-      "https://www.appuntidigitali.it/2937/microsoft-sfida-wordpress-con-oxite-il-blog-in-aspnet/feed/",
-      "https://www.appuntidigitali.it/297/la-tempesta-dei-blog-si-abbatte-su-tre-italia/feed/",
-      "https://www.appuntidigitali.it/4703/blog-consigli-per-giornalisti/feed/",
-      "https://www.appuntidigitali.it/963/il-blog-come-strumento-di-valorizzazione-del-territorio-e-della-cultura-locale/feed/",
-      "https://www.appuntidigitali.it/feed/",
-      "https://www.appuntidigitali.it/tag/blog/feed/"
+      "http://feeds.feedburner.com/AppuntiDigitali"
     ],
     "gazzettamatin.com": [
       "https://www.gazzettamatin.com/gazzettamatin/feed/"
     ],
     "geopolitica.info": [
-      "http://www.geopolitica.info/feed/",
       "https://www.geopolitica.info/feed/"
     ],
     "ghigliottina.info": [
+      "https://www.ghigliottina.info/feed/",
       "https://www.ghigliottina.info/category/blog/radio-finestraperta/feed/",
-      "https://www.ghigliottina.info/category/blog/storie-ordinaria-disabilita/feed/",
-      "https://www.ghigliottina.info/feed/"
+      "https://www.ghigliottina.info/category/blog/storie-ordinaria-disabilita/feed/"
     ],
     "gianfrancofabi.blog.ilsole24ore.com": [
       "https://gianfrancofabi.blog.ilsole24ore.com/feed/"
@@ -522,9 +314,8 @@
       "https://hotcorn.com/it/feed/"
     ],
     "i400calci.com": [
-      "http://www.i400calci.com/feed/",
-      "https://www.i400calci.com/category/blog/feed/",
-      "https://www.i400calci.com/feed/"
+      "https://www.i400calci.com/feed/",
+      "https://www.i400calci.com/category/blog/feed/"
     ],
     "iari.site": [
       "https://iari.site/feed/"
@@ -538,31 +329,12 @@
     "ildomaniditalia.eu": [
       "https://ildomaniditalia.eu/feed/"
     ],
-    "ilgazzettino.it:443": [
-      "https://www.ilgazzettino.it:443/rss/home.xml",
-      "https://www.ilgazzettino.it:443/rss/italia.xml",
-      "https://www.ilgazzettino.it:443/rss/nordest_venezia.xml"
-    ],
     "ilgiornaledellalogistica.it": [
       "https://ilgiornaledellalogistica.it/feed/",
       "https://www.ilgiornaledellalogistica.it/feed/"
     ],
     "ilgiornaledelturismo.com": [
       "https://ilgiornaledelturismo.com/feed/"
-    ],
-    "ilmattino.it:443": [
-      "https://www.ilmattino.it:443/rss/cultura.xml",
-      "https://www.ilmattino.it:443/rss/economia.xml",
-      "https://www.ilmattino.it:443/rss/home.xml",
-      "https://www.ilmattino.it:443/rss/napoli.xml",
-      "https://www.ilmattino.it:443/rss/sport.xml"
-    ],
-    "ilmessaggero.it:443": [
-      "https://www.ilmessaggero.it:443/rss/economia.xml",
-      "https://www.ilmessaggero.it:443/rss/home.xml",
-      "https://www.ilmessaggero.it:443/rss/roma.xml",
-      "https://www.ilmessaggero.it:443/rss/sport.xml",
-      "https://www.ilmessaggero.it:443/rss/tecnologia.xml"
     ],
     "ilnapolionline.com": [
       "https://www.ilnapolionline.com/feed/"
@@ -571,20 +343,7 @@
       "https://www.ilnuovodiario.com/feed/"
     ],
     "ilpiccolo.org": [
-      "https://ilpiccolo.org/feed/",
-      "https://www.agensir.it/chiesa/feed/",
-      "https://www.agensir.it/europa/feed/",
-      "https://www.agensir.it/feed/",
-      "https://www.agensir.it/italia/feed/",
-      "https://www.agensir.it/mondo/feed/",
-      "https://www.agensir.it/multimedia/feed/",
-      "https://www.agensir.it/quotidiano/feed/",
-      "https://www.agensir.it/territori/feed/"
-    ],
-    "ilpost.it:443": [
-      "https://www.ilpost.it:443/feed",
-      "https://www.ilpost.it:443/mondo/feed/",
-      "https://www.ilpost.it:443/ok-boomer/feed/"
+      "https://ilpiccolo.org/feed/"
     ],
     "ilvideogioco.com": [
       "https://www.ilvideogioco.com/feed/"
@@ -597,8 +356,8 @@
       "https://www.immediato.net/feed/"
     ],
     "indieforbunnies.com": [
-      "https://www.indieforbunnies.com/feed/",
-      "https://www.indieforbunnies.com/homepage/feed/"
+      "https://www.indieforbunnies.com/homepage/feed/",
+      "https://www.indieforbunnies.com/feed/"
     ],
     "infomedianews.com": [
       "https://infomedianews.com/feed/"
@@ -607,7 +366,6 @@
       "https://www.informamolise.com/feed/"
     ],
     "informatore.info": [
-      "http://www.informatore.info/feed/",
       "https://www.informatore.info/feed/"
     ],
     "istitutopsicoterapie.com": [
@@ -621,337 +379,40 @@
       "https://it.fashionnetwork.com/rss/feed/it,3,12.xml",
       "https://it.fashionnetwork.com/rss/feed/it,3,15.xml",
       "https://it.fashionnetwork.com/rss/feed/it,3,5.xml",
-      "https://it.fashionnetwork.com/rss/feed/it,3,50.xml",
-      "https://it.fashionnetwork.com/rss/feed/it,3,60.xml",
-      "https://it.fashionnetwork.com/rss/feed/it,3,70.xml",
-      "https://it.fashionnetwork.com/rss/feed/it,3,80.xml",
-      "https://it.fashionnetwork.com/rss/feed/it,3,90.xml",
-      "https://it.fashionnetwork.com/rss/feed/it,3,95.xml",
-      "https://it.fashionnetwork.com/rss/feed/it,3.xml"
+      "https://it.fashionnetwork.com/rss/feed/it,3,50.xml"
     ],
     "it.gariwo.net": [
       "https://it.gariwo.net/gariwo.rss"
     ],
     "it.ign.com": [
-      "https://it.ign.com/feature.xml",
       "https://it.ign.com/feed.xml",
-      "https://it.ign.com/ign-italia.xml",
       "https://it.ign.com/news.xml",
-      "https://it.ign.com/nintendo-switch.xml",
       "https://it.ign.com/pc.xml",
-      "https://it.ign.com/preview.xml",
       "https://it.ign.com/ps4.xml",
       "https://it.ign.com/ps5.xml",
       "https://it.ign.com/review.xml",
-      "https://it.ign.com/xbox-one.xml",
-      "https://it.ign.com/xbox-series-x.xml"
+      "https://it.ign.com/feature.xml",
+      "https://it.ign.com/ign-italia.xml"
     ],
     "it.motor1.com": [
+      "https://it.motor1.com/rss/news/all/",
       "https://it.motor1.com/rss/articles/all/",
-      "https://it.motor1.com/rss/auto-show/auto-e-moto-depoca/",
-      "https://it.motor1.com/rss/auto-show/auto-shanghai/",
-      "https://it.motor1.com/rss/auto-show/automotive-dealer-day/",
-      "https://it.motor1.com/rss/auto-show/automotoretro/",
-      "https://it.motor1.com/rss/auto-show/brussels-motor-show/",
-      "https://it.motor1.com/rss/auto-show/ces-di-las-vegas/",
-      "https://it.motor1.com/rss/auto-show/concorso-deleganza-villa-deste/",
-      "https://it.motor1.com/rss/auto-show/electric-days-digital/",
-      "https://it.motor1.com/rss/auto-show/formula-e-roma/",
-      "https://it.motor1.com/rss/auto-show/goodwood-festival-of-speed/",
-      "https://it.motor1.com/rss/auto-show/milano-autoclassica/",
-      "https://it.motor1.com/rss/auto-show/milano-monza-motor-show/",
-      "https://it.motor1.com/rss/auto-show/monterey-car-week-pebble-beach/",
-      "https://it.motor1.com/rss/auto-show/motor-show/",
-      "https://it.motor1.com/rss/auto-show/motor-valley-fest/",
-      "https://it.motor1.com/rss/auto-show/parco-valentino/",
-      "https://it.motor1.com/rss/auto-show/salone-detroit/",
-      "https://it.motor1.com/rss/auto-show/salone-di-francoforte/",
-      "https://it.motor1.com/rss/auto-show/salone-di-ginevra/",
-      "https://it.motor1.com/rss/auto-show/salone-di-los-angeles/",
-      "https://it.motor1.com/rss/auto-show/salone-di-monaco/",
-      "https://it.motor1.com/rss/auto-show/salone-di-new-york/",
-      "https://it.motor1.com/rss/auto-show/salone-di-parigi/",
-      "https://it.motor1.com/rss/auto-show/sema-show/",
-      "https://it.motor1.com/rss/auto-show/tokyo-motor-show/",
-      "https://it.motor1.com/rss/auto-show/verona-legend-cars/",
-      "https://it.motor1.com/rss/category/accessori/",
-      "https://it.motor1.com/rss/category/anticipazioni/",
-      "https://it.motor1.com/rss/category/app-e-navigazione/",
-      "https://it.motor1.com/rss/category/assicurazione-auto/",
-      "https://it.motor1.com/rss/category/attualita/",
-      "https://it.motor1.com/rss/category/auto-e-storia/",
-      "https://it.motor1.com/rss/category/auto-usate/",
-      "https://it.motor1.com/rss/category/bollo-auto/",
-      "https://it.motor1.com/rss/category/come-scegliere/",
-      "https://it.motor1.com/rss/category/consumi-reali/",
-      "https://it.motor1.com/rss/category/cura-auto/",
-      "https://it.motor1.com/rss/category/curiosita/",
-      "https://it.motor1.com/rss/category/da-sapere-auto-e-salute/",
-      "https://it.motor1.com/rss/category/da-sapere-codice-della-strada/",
-      "https://it.motor1.com/rss/category/da-sapere-intermodalita/",
-      "https://it.motor1.com/rss/category/da-sapere-multe-e-ricorsi/",
-      "https://it.motor1.com/rss/category/da-sapere-patente/",
-      "https://it.motor1.com/rss/category/da-sapere-pneumatici/",
-      "https://it.motor1.com/rss/category/dimensioni-auto/",
+      "https://it.motor1.com/rss/features/all/",
+      "https://it.motor1.com/rss/reviews/all/",
+      "https://it.motor1.com/rss/videos/all/",
       "https://it.motor1.com/rss/category/eventi/",
       "https://it.motor1.com/rss/category/gponecom/",
-      "https://it.motor1.com/rss/category/history-vintage/",
-      "https://it.motor1.com/rss/category/in-viaggio/",
-      "https://it.motor1.com/rss/category/incentivi-auto/",
-      "https://it.motor1.com/rss/category/insideevsit/",
-      "https://it.motor1.com/rss/category/interview/",
-      "https://it.motor1.com/rss/category/le-dritte-andrea/",
-      "https://it.motor1.com/rss/category/live/",
-      "https://it.motor1.com/rss/category/market/",
-      "https://it.motor1.com/rss/category/motorsport-network/",
-      "https://it.motor1.com/rss/category/motorsportit/",
-      "https://it.motor1.com/rss/category/noleggio-auto/",
-      "https://it.motor1.com/rss/category/novita-furgoni/",
-      "https://it.motor1.com/rss/category/nuove-auto/",
-      "https://it.motor1.com/rss/category/omnifurgoneit/",
-      "https://it.motor1.com/rss/category/omnitrattoreit/",
-      "https://it.motor1.com/rss/category/perche-comprarla-classic/",
-      "https://it.motor1.com/rss/category/perche-comprarla/",
-      "https://it.motor1.com/rss/category/pro-e-contro/",
-      "https://it.motor1.com/rss/category/promozioni-auto/",
-      "https://it.motor1.com/rss/category/prototipi-concept/",
-      "https://it.motor1.com/rss/category/prove-furgoni/",
-      "https://it.motor1.com/rss/category/prove-speciali/",
-      "https://it.motor1.com/rss/category/prove-su-strada/",
-      "https://it.motor1.com/rss/category/rendering/",
-      "https://it.motor1.com/rss/category/speciali/",
-      "https://it.motor1.com/rss/category/spy-foto/",
-      "https://it.motor1.com/rss/category/tecnologia/",
-      "https://it.motor1.com/rss/category/tuning/",
-      "https://it.motor1.com/rss/category/video-games/",
-      "https://it.motor1.com/rss/features/all/",
-      "https://it.motor1.com/rss/make/abarth/",
-      "https://it.motor1.com/rss/make/aiways/",
-      "https://it.motor1.com/rss/make/alfa-romeo/",
-      "https://it.motor1.com/rss/make/alpine/",
-      "https://it.motor1.com/rss/make/aston-martin/",
-      "https://it.motor1.com/rss/make/audi/",
-      "https://it.motor1.com/rss/make/automobili-pininfarina/",
-      "https://it.motor1.com/rss/make/bentley/",
-      "https://it.motor1.com/rss/make/bertone/",
-      "https://it.motor1.com/rss/make/bmw/",
-      "https://it.motor1.com/rss/make/bugatti/",
-      "https://it.motor1.com/rss/make/byd/",
-      "https://it.motor1.com/rss/make/cadillac/",
-      "https://it.motor1.com/rss/make/chevrolet/",
-      "https://it.motor1.com/rss/make/citroen/",
-      "https://it.motor1.com/rss/make/cupra/",
-      "https://it.motor1.com/rss/make/dacia/",
-      "https://it.motor1.com/rss/make/dallara/",
-      "https://it.motor1.com/rss/make/dr/",
-      "https://it.motor1.com/rss/make/ds/",
-      "https://it.motor1.com/rss/make/evo/",
-      "https://it.motor1.com/rss/make/ferrari/",
-      "https://it.motor1.com/rss/make/fiat/",
-      "https://it.motor1.com/rss/make/ford/",
-      "https://it.motor1.com/rss/make/genesis/",
-      "https://it.motor1.com/rss/make/great-wall/",
-      "https://it.motor1.com/rss/make/honda/",
-      "https://it.motor1.com/rss/make/hyundai/",
-      "https://it.motor1.com/rss/make/ickx/",
-      "https://it.motor1.com/rss/make/ineos/",
-      "https://it.motor1.com/rss/make/jaguar/",
-      "https://it.motor1.com/rss/make/jeep/",
-      "https://it.motor1.com/rss/make/kg-mobility/",
-      "https://it.motor1.com/rss/make/kia/",
-      "https://it.motor1.com/rss/make/koenigsegg/",
-      "https://it.motor1.com/rss/make/lamborghini/",
-      "https://it.motor1.com/rss/make/lancia/",
-      "https://it.motor1.com/rss/make/land-rover/",
-      "https://it.motor1.com/rss/make/lexus/",
-      "https://it.motor1.com/rss/make/lotus/",
-      "https://it.motor1.com/rss/make/lynk-co/",
-      "https://it.motor1.com/rss/make/mahindra/",
-      "https://it.motor1.com/rss/make/mazda/",
-      "https://it.motor1.com/rss/make/mclaren/",
-      "https://it.motor1.com/rss/make/mercedes-benz/",
-      "https://it.motor1.com/rss/make/mg/",
-      "https://it.motor1.com/rss/make/micro/",
-      "https://it.motor1.com/rss/make/mini/",
-      "https://it.motor1.com/rss/make/mitsubishi/",
-      "https://it.motor1.com/rss/make/nio/",
-      "https://it.motor1.com/rss/make/nissan/",
-      "https://it.motor1.com/rss/make/omoda/",
-      "https://it.motor1.com/rss/make/opel/",
-      "https://it.motor1.com/rss/make/pagani/",
-      "https://it.motor1.com/rss/make/peugeot/",
-      "https://it.motor1.com/rss/make/polestar/",
-      "https://it.motor1.com/rss/make/porsche/",
-      "https://it.motor1.com/rss/make/renault/",
-      "https://it.motor1.com/rss/make/rimac/",
-      "https://it.motor1.com/rss/make/rolls-royce/",
-      "https://it.motor1.com/rss/make/seat/",
-      "https://it.motor1.com/rss/make/seres/",
-      "https://it.motor1.com/rss/make/skoda/",
-      "https://it.motor1.com/rss/make/smart/",
-      "https://it.motor1.com/rss/make/sportequipe/",
-      "https://it.motor1.com/rss/make/subaru/",
-      "https://it.motor1.com/rss/make/suzuki/",
-      "https://it.motor1.com/rss/make/tesla/",
-      "https://it.motor1.com/rss/make/toyota/",
-      "https://it.motor1.com/rss/make/volkswagen/",
-      "https://it.motor1.com/rss/make/volvo/",
-      "https://it.motor1.com/rss/news/all/",
-      "https://it.motor1.com/rss/reviews/all/",
-      "https://it.motor1.com/rss/videos/all/"
+      "https://it.motor1.com/rss/category/live/"
     ],
     "it.motor1.com:443": [
-      "https://it.motor1.com:443/rss/articles/all/",
-      "https://it.motor1.com:443/rss/auto-show/auto-e-moto-depoca/",
-      "https://it.motor1.com:443/rss/auto-show/auto-shanghai/",
-      "https://it.motor1.com:443/rss/auto-show/automotive-dealer-day/",
-      "https://it.motor1.com:443/rss/auto-show/automotoretro/",
-      "https://it.motor1.com:443/rss/auto-show/brussels-motor-show/",
-      "https://it.motor1.com:443/rss/auto-show/ces-di-las-vegas/",
-      "https://it.motor1.com:443/rss/auto-show/concorso-deleganza-villa-deste/",
-      "https://it.motor1.com:443/rss/auto-show/electric-days-digital/",
-      "https://it.motor1.com:443/rss/auto-show/formula-e-roma/",
-      "https://it.motor1.com:443/rss/auto-show/goodwood-festival-of-speed/",
-      "https://it.motor1.com:443/rss/auto-show/milano-autoclassica/",
-      "https://it.motor1.com:443/rss/auto-show/milano-monza-motor-show/",
-      "https://it.motor1.com:443/rss/auto-show/monterey-car-week-pebble-beach/",
-      "https://it.motor1.com:443/rss/auto-show/motor-show/",
-      "https://it.motor1.com:443/rss/auto-show/motor-valley-fest/",
-      "https://it.motor1.com:443/rss/auto-show/parco-valentino/",
-      "https://it.motor1.com:443/rss/auto-show/salone-detroit/",
-      "https://it.motor1.com:443/rss/auto-show/salone-di-francoforte/",
-      "https://it.motor1.com:443/rss/auto-show/salone-di-ginevra/",
-      "https://it.motor1.com:443/rss/auto-show/salone-di-los-angeles/",
-      "https://it.motor1.com:443/rss/auto-show/salone-di-monaco/",
-      "https://it.motor1.com:443/rss/auto-show/salone-di-new-york/",
-      "https://it.motor1.com:443/rss/auto-show/salone-di-parigi/",
-      "https://it.motor1.com:443/rss/auto-show/sema-show/",
-      "https://it.motor1.com:443/rss/auto-show/tokyo-motor-show/",
-      "https://it.motor1.com:443/rss/auto-show/verona-legend-cars/",
-      "https://it.motor1.com:443/rss/category/accessori/",
-      "https://it.motor1.com:443/rss/category/anticipazioni/",
-      "https://it.motor1.com:443/rss/category/app-e-navigazione/",
-      "https://it.motor1.com:443/rss/category/assicurazione-auto/",
-      "https://it.motor1.com:443/rss/category/attualita/",
-      "https://it.motor1.com:443/rss/category/auto-e-storia/",
-      "https://it.motor1.com:443/rss/category/auto-usate/",
-      "https://it.motor1.com:443/rss/category/bollo-auto/",
-      "https://it.motor1.com:443/rss/category/come-scegliere/",
-      "https://it.motor1.com:443/rss/category/consumi-reali/",
-      "https://it.motor1.com:443/rss/category/cura-auto/",
-      "https://it.motor1.com:443/rss/category/curiosita/",
-      "https://it.motor1.com:443/rss/category/da-sapere-auto-e-salute/",
-      "https://it.motor1.com:443/rss/category/da-sapere-codice-della-strada/",
-      "https://it.motor1.com:443/rss/category/da-sapere-intermodalita/",
-      "https://it.motor1.com:443/rss/category/da-sapere-multe-e-ricorsi/",
-      "https://it.motor1.com:443/rss/category/da-sapere-patente/",
-      "https://it.motor1.com:443/rss/category/da-sapere-pneumatici/",
-      "https://it.motor1.com:443/rss/category/dimensioni-auto/",
-      "https://it.motor1.com:443/rss/category/eventi/",
-      "https://it.motor1.com:443/rss/category/gponecom/",
-      "https://it.motor1.com:443/rss/category/history-vintage/",
-      "https://it.motor1.com:443/rss/category/in-viaggio/",
-      "https://it.motor1.com:443/rss/category/incentivi-auto/",
-      "https://it.motor1.com:443/rss/category/insideevsit/",
-      "https://it.motor1.com:443/rss/category/interview/",
-      "https://it.motor1.com:443/rss/category/le-dritte-andrea/",
-      "https://it.motor1.com:443/rss/category/live/",
-      "https://it.motor1.com:443/rss/category/market/",
-      "https://it.motor1.com:443/rss/category/motorsport-network/",
-      "https://it.motor1.com:443/rss/category/motorsportit/",
-      "https://it.motor1.com:443/rss/category/noleggio-auto/",
-      "https://it.motor1.com:443/rss/category/novita-furgoni/",
-      "https://it.motor1.com:443/rss/category/nuove-auto/",
-      "https://it.motor1.com:443/rss/category/omnifurgoneit/",
-      "https://it.motor1.com:443/rss/category/omnitrattoreit/",
-      "https://it.motor1.com:443/rss/category/perche-comprarla-classic/",
-      "https://it.motor1.com:443/rss/category/perche-comprarla/",
-      "https://it.motor1.com:443/rss/category/pro-e-contro/",
-      "https://it.motor1.com:443/rss/category/promozioni-auto/",
-      "https://it.motor1.com:443/rss/category/prototipi-concept/",
-      "https://it.motor1.com:443/rss/category/prove-furgoni/",
-      "https://it.motor1.com:443/rss/category/prove-speciali/",
-      "https://it.motor1.com:443/rss/category/prove-su-strada/",
-      "https://it.motor1.com:443/rss/category/rendering/",
-      "https://it.motor1.com:443/rss/category/speciali/",
-      "https://it.motor1.com:443/rss/category/spy-foto/",
-      "https://it.motor1.com:443/rss/category/tecnologia/",
-      "https://it.motor1.com:443/rss/category/tuning/",
-      "https://it.motor1.com:443/rss/category/video-games/",
-      "https://it.motor1.com:443/rss/features/all/",
-      "https://it.motor1.com:443/rss/make/abarth/",
-      "https://it.motor1.com:443/rss/make/aiways/",
-      "https://it.motor1.com:443/rss/make/alfa-romeo/",
-      "https://it.motor1.com:443/rss/make/alpine/",
-      "https://it.motor1.com:443/rss/make/aston-martin/",
-      "https://it.motor1.com:443/rss/make/audi/",
-      "https://it.motor1.com:443/rss/make/automobili-pininfarina/",
-      "https://it.motor1.com:443/rss/make/bentley/",
-      "https://it.motor1.com:443/rss/make/bertone/",
-      "https://it.motor1.com:443/rss/make/bmw/",
-      "https://it.motor1.com:443/rss/make/bugatti/",
-      "https://it.motor1.com:443/rss/make/byd/",
-      "https://it.motor1.com:443/rss/make/cadillac/",
-      "https://it.motor1.com:443/rss/make/chevrolet/",
-      "https://it.motor1.com:443/rss/make/citroen/",
-      "https://it.motor1.com:443/rss/make/cupra/",
-      "https://it.motor1.com:443/rss/make/dacia/",
-      "https://it.motor1.com:443/rss/make/dallara/",
-      "https://it.motor1.com:443/rss/make/dr/",
-      "https://it.motor1.com:443/rss/make/ds/",
-      "https://it.motor1.com:443/rss/make/ferrari/",
-      "https://it.motor1.com:443/rss/make/fiat/",
-      "https://it.motor1.com:443/rss/make/ford/",
-      "https://it.motor1.com:443/rss/make/genesis/",
-      "https://it.motor1.com:443/rss/make/great-wall/",
-      "https://it.motor1.com:443/rss/make/honda/",
-      "https://it.motor1.com:443/rss/make/hyundai/",
-      "https://it.motor1.com:443/rss/make/ickx/",
-      "https://it.motor1.com:443/rss/make/ineos/",
-      "https://it.motor1.com:443/rss/make/jaguar/",
-      "https://it.motor1.com:443/rss/make/jeep/",
-      "https://it.motor1.com:443/rss/make/kg-mobility/",
-      "https://it.motor1.com:443/rss/make/kia/",
-      "https://it.motor1.com:443/rss/make/koenigsegg/",
-      "https://it.motor1.com:443/rss/make/lamborghini/",
-      "https://it.motor1.com:443/rss/make/lancia/",
-      "https://it.motor1.com:443/rss/make/land-rover/",
-      "https://it.motor1.com:443/rss/make/lexus/",
-      "https://it.motor1.com:443/rss/make/lotus/",
-      "https://it.motor1.com:443/rss/make/lynk-co/",
-      "https://it.motor1.com:443/rss/make/mahindra/",
-      "https://it.motor1.com:443/rss/make/maserati/",
-      "https://it.motor1.com:443/rss/make/mazda/",
-      "https://it.motor1.com:443/rss/make/mclaren/",
-      "https://it.motor1.com:443/rss/make/mercedes-benz/",
-      "https://it.motor1.com:443/rss/make/mg/",
-      "https://it.motor1.com:443/rss/make/micro/",
-      "https://it.motor1.com:443/rss/make/mini/",
-      "https://it.motor1.com:443/rss/make/mitsubishi/",
-      "https://it.motor1.com:443/rss/make/nio/",
-      "https://it.motor1.com:443/rss/make/nissan/",
-      "https://it.motor1.com:443/rss/make/omoda/",
-      "https://it.motor1.com:443/rss/make/opel/",
-      "https://it.motor1.com:443/rss/make/pagani/",
-      "https://it.motor1.com:443/rss/make/peugeot/",
-      "https://it.motor1.com:443/rss/make/polestar/",
-      "https://it.motor1.com:443/rss/make/porsche/",
-      "https://it.motor1.com:443/rss/make/renault/",
-      "https://it.motor1.com:443/rss/make/rimac/",
-      "https://it.motor1.com:443/rss/make/rolls-royce/",
-      "https://it.motor1.com:443/rss/make/seat/",
-      "https://it.motor1.com:443/rss/make/seres/",
-      "https://it.motor1.com:443/rss/make/skoda/",
-      "https://it.motor1.com:443/rss/make/smart/",
-      "https://it.motor1.com:443/rss/make/sportequipe/",
-      "https://it.motor1.com:443/rss/make/subaru/",
-      "https://it.motor1.com:443/rss/make/suzuki/",
-      "https://it.motor1.com:443/rss/make/tesla/",
-      "https://it.motor1.com:443/rss/make/toyota/",
-      "https://it.motor1.com:443/rss/make/volvo/",
-      "https://it.motor1.com:443/rss/news/all/",
-      "https://it.motor1.com:443/rss/reviews/all/",
-      "https://it.motor1.com:443/rss/videos/all/"
+      "https://it.motor1.com/rss/news/all/",
+      "https://it.motor1.com/rss/articles/all/",
+      "https://it.motor1.com/rss/features/all/",
+      "https://it.motor1.com/rss/reviews/all/",
+      "https://it.motor1.com/rss/videos/all/",
+      "https://it.motor1.com/rss/category/eventi/",
+      "https://it.motor1.com/rss/category/gponecom/",
+      "https://it.motor1.com/rss/category/live/"
     ],
     "italianinelmondosite.wordpress.com": [
       "https://italianinelmondosite.wordpress.com/feed/"
@@ -960,12 +421,12 @@
       "https://italiavola.com/feed/"
     ],
     "italpress.com": [
-      "https://www.italpress.com/blog/editoriale-raffaele-bonanni/feed/",
+      "https://www.italpress.com/feed/",
       "https://www.italpress.com/blog/editoriale_zuccala/feed/",
-      "https://www.italpress.com/blog/la-barba-al-palo-di-italo-cucci/feed/",
       "https://www.italpress.com/blog/la-settimana-economica/feed/",
       "https://www.italpress.com/blog/primo-piano/feed/",
-      "https://www.italpress.com/feed/"
+      "https://www.italpress.com/blog/editoriale-raffaele-bonanni/feed/",
+      "https://www.italpress.com/blog/la-barba-al-palo-di-italo-cucci/feed/"
     ],
     "lacasadelrap.com": [
       "https://www.lacasadelrap.com/feed/"
@@ -975,156 +436,34 @@
     ],
     "latinaoggi.eu": [
       "https://www.latinaoggi.eu/rss",
-      "https://www.latinaoggi.eu/rss.jsp",
-      "https://www.latinaoggi.eu/rss/channel/",
-      "https://www.latinaoggi.eu/rss/channel/cultura-e-spettacoli",
-      "https://www.latinaoggi.eu/rss/channel/lettere",
       "https://www.latinaoggi.eu/rss/channel/news",
-      "https://www.latinaoggi.eu/rss/channel/speciale",
-      "https://www.latinaoggi.eu/rss/channel/sport",
-      "https://www.latinaoggi.eu/rss/section/agenzie/italpress",
-      "https://www.latinaoggi.eu/rss/section/agenzie/lavoro",
       "https://www.latinaoggi.eu/rss/section/agenzie/news",
-      "https://www.latinaoggi.eu/rss/section/agenzie/salute",
-      "https://www.latinaoggi.eu/rss/section/agenzie/sostenibilita",
-      "https://www.latinaoggi.eu/rss/section/cultura-e-spettacoli/cinema",
-      "https://www.latinaoggi.eu/rss/section/cultura-e-spettacoli/eventi",
-      "https://www.latinaoggi.eu/rss/section/cultura-e-spettacoli/tempo-libero",
-      "https://www.latinaoggi.eu/rss/section/lettere/lettere-al-direttore",
       "https://www.latinaoggi.eu/rss/section/news/attualita",
       "https://www.latinaoggi.eu/rss/section/news/cronaca",
       "https://www.latinaoggi.eu/rss/section/news/news",
       "https://www.latinaoggi.eu/rss/section/news/politica",
-      "https://www.latinaoggi.eu/rss/section/news/salute",
-      "https://www.latinaoggi.eu/rss/section/news/servizi",
-      "https://www.latinaoggi.eu/rss/section/rubriche/amalgama",
-      "https://www.latinaoggi.eu/rss/section/rubriche/atlante-dello-sport",
-      "https://www.latinaoggi.eu/rss/section/rubriche/tonj-e-palloni",
-      "https://www.latinaoggi.eu/rss/section/speciale/amministrative-2018",
-      "https://www.latinaoggi.eu/rss/section/speciale/elezioni-2018",
-      "https://www.latinaoggi.eu/rss/section/speciale/elezioni-amministrative-2021",
-      "https://www.latinaoggi.eu/rss/section/speciale/guerra-in-ucraina",
-      "https://www.latinaoggi.eu/rss/section/speciale/sanremo-2019",
-      "https://www.latinaoggi.eu/rss/section/speciale/sanremo-2020",
-      "https://www.latinaoggi.eu/rss/section/speciale/tesori-pontini",
-      "https://www.latinaoggi.eu/rss/section/sport/altri-sport",
-      "https://www.latinaoggi.eu/rss/section/sport/calcio-dilettanti",
-      "https://www.latinaoggi.eu/rss/section/sport/latina-calcio"
+      "https://www.latinaoggi.eu/rss/section/news/salute"
     ],
     "lavocedeltrentino.it": [
       "https://lavocedeltrentino.it/feed/",
       "https://www.lavocedeltrentino.it/feed/"
     ],
     "lavocedinewyork.com": [
-      "https://lavocedinewyork.com/categoria-prodotto/subscribe/feed/",
-      "https://lavocedinewyork.com/feed/"
+      "https://lavocedinewyork.com/feed/",
+      "https://lavocedinewyork.com/categoria-prodotto/subscribe/feed/"
     ],
     "lecconotizie.com": [
       "https://lecconotizie.com/feed/"
     ],
-    "leggo.it:443": [
-      "https://www.leggo.it:443/rss/gossip.xml",
-      "https://www.leggo.it:443/rss/home.xml",
-      "https://www.leggo.it:443/rss/spettacoli.xml",
-      "https://www.leggo.it:443/rss/sport.xml"
-    ],
     "leonardo.com": [
       "https://www.leonardo.com/en/rss/-/rss/66664",
+      "https://www.leonardo.com/en/rss/-/rss/66667",
+      "https://www.leonardo.com/it/rss/-/rss/66667",
       "https://www.leonardo.com/en/rss/-/rss/66664/16624027",
       "https://www.leonardo.com/en/rss/-/rss/66664/16624028",
       "https://www.leonardo.com/en/rss/-/rss/66664/16624029",
       "https://www.leonardo.com/en/rss/-/rss/66664/16624030",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624031",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624032",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624033",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624034",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624035",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624036",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624037",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624038",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624039",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624445",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624448",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624452",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624458",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624460",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624466",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624469",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624470",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624471",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624679",
-      "https://www.leonardo.com/en/rss/-/rss/66664/19592325",
-      "https://www.leonardo.com/en/rss/-/rss/66667",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623959",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623962",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623964",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623965",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623966",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623968",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623970",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623972",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623973",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624040",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624042",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624444",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624445",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624446",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624447",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624448",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624450",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624451",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624452",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624453",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624455",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624456",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624458",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624460",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624461",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624464",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624468",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624469",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624470",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624471",
-      "https://www.leonardo.com/en/rss/-/rss/66667/20680755",
-      "https://www.leonardo.com/en/rss/-/rss/66667/20680756",
-      "https://www.leonardo.com/en/rss/-/rss/66667/22430399",
-      "https://www.leonardo.com/en/rss/-/rss/66667/23095402",
-      "https://www.leonardo.com/en/rss/-/rss/66667/25975258",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624027",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624029",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624030",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624031",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624032",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624034",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624036",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624037",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624445",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624460",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624469",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624471",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624679",
-      "https://www.leonardo.com/it/rss/-/rss/66667",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623959",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623965",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623966",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623972",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623973",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624040",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624443",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624444",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624445",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624446",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624450",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624451",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624452",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624455",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624456",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624460",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624461",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624469",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624470",
-      "https://www.leonardo.com/it/rss/-/rss/66667/20680756",
-      "https://www.leonardo.com/it/rss/-/rss/66667/23095402"
+      "https://www.leonardo.com/en/rss/-/rss/66664/16624031"
     ],
     "letteratitudinenews.wordpress.com": [
       "https://letteratitudinenews.wordpress.com/feed/"
@@ -1155,8 +494,8 @@
       "https://marcobellinazzo.blog.ilsole24ore.com/feed/"
     ],
     "mariocianflone.blog.ilsole24ore.com": [
-      "https://mariocianflone.blog.ilsole24ore.com/category/iphone/feed/",
-      "https://mariocianflone.blog.ilsole24ore.com/feed/"
+      "https://mariocianflone.blog.ilsole24ore.com/feed/",
+      "https://mariocianflone.blog.ilsole24ore.com/category/iphone/feed/"
     ],
     "materanews.net": [
       "https://www.materanews.net/feed/"
@@ -1174,8 +513,8 @@
       "https://www.mestyle.it/feed/"
     ],
     "metalitalia.com": [
-      "https://metalitalia.com/ct_band/feed-her-to-the-sharks/feed/",
-      "https://metalitalia.com/feed/"
+      "https://metalitalia.com/feed/",
+      "https://metalitalia.com/ct_band/feed-her-to-the-sharks/feed/"
     ],
     "metalskunk.com": [
       "https://metalskunk.com/feed/"
@@ -1184,18 +523,18 @@
       "https://www.meteofinanza.com/feed/"
     ],
     "meteoweb.eu": [
-      "https://www.meteoweb.eu/feed/",
       "https://www.meteoweb.eu/news/feed/",
-      "https://www.meteoweb.eu/sezione/news/feed/"
+      "https://www.meteoweb.eu/sezione/news/feed/",
+      "https://www.meteoweb.eu/feed/"
     ],
     "metropolitano.it": [
       "https://www.metropolitano.it/feed/"
     ],
     "montagna.tv": [
-      "https://www.montagna.tv/135681/con-un-podcast-matteo-della-bordella-racconta-la-spedizione-in-patagonia-sul-cerro-torre/feed/",
-      "https://www.montagna.tv/224040/il-mistero-delleverest-il-primo-podcast-di-montagna-tv/feed/",
       "https://www.montagna.tv/feed/",
-      "https://www.montagna.tv/tag/speciale-mistero-everest-podcast/feed/"
+      "https://www.montagna.tv/tag/speciale-mistero-everest-podcast/feed/",
+      "https://www.montagna.tv/224040/il-mistero-delleverest-il-primo-podcast-di-montagna-tv/feed/",
+      "https://www.montagna.tv/135681/con-un-podcast-matteo-della-bordella-racconta-la-spedizione-in-patagonia-sul-cerro-torre/feed/"
     ],
     "motorionline.com": [
       "https://www.motorionline.com/feed/"
@@ -1204,8 +543,8 @@
       "https://www.musicalnews.com/feed/"
     ],
     "nicoladantebasile.blog.ilsole24ore.com": [
-      "https://nicoladantebasile.blog.ilsole24ore.com/category/senza-categoria/feed/",
-      "https://nicoladantebasile.blog.ilsole24ore.com/feed/"
+      "https://nicoladantebasile.blog.ilsole24ore.com/feed/",
+      "https://nicoladantebasile.blog.ilsole24ore.com/category/senza-categoria/feed/"
     ],
     "notiziariomotoristico.com": [
       "https://www.notiziariomotoristico.com/rss/all"
@@ -1224,7 +563,6 @@
       "https://www.paeseitaliapress.it/feed/"
     ],
     "pambianconews.com": [
-      "http://www.pambianconews.com/feed/",
       "https://www.pambianconews.com/feed/"
     ],
     "passalaparola.net": [
@@ -1259,8 +597,8 @@
       "https://www.radiopiu.net/wordpress/feed/"
     ],
     "rapmaniacz.com": [
-      "https://www.rapmaniacz.com/feed/",
-      "https://www.rapmaniacz.com/home/feed/"
+      "https://www.rapmaniacz.com/home/feed/",
+      "https://www.rapmaniacz.com/feed/"
     ],
     "realestate.pambianconews.com": [
       "https://realestate.pambianconews.com/feed/"
@@ -1268,15 +606,12 @@
     "recenserie.com": [
       "https://recenserie.com/feed"
     ],
-    "regione.abruzzo.it:443": [
-      "https://www.regione.abruzzo.it:443/rss.xml"
-    ],
     "requadro.com": [
+      "https://requadro.com/feed/",
+      "https://requadro.com/category/blog/feed/",
       "https://requadro.com/category/blog/building-the-future/feed/",
       "https://requadro.com/category/blog/con-la-coda-dellocio-di-lombardini22/feed/",
-      "https://requadro.com/category/blog/feed/",
-      "https://requadro.com/category/blog/il-mattone-la-grande-mela-e-lamerican-riviera/feed/",
-      "https://requadro.com/feed/"
+      "https://requadro.com/category/blog/il-mattone-la-grande-mela-e-lamerican-riviera/feed/"
     ],
     "riccardosorrentino.blog.ilsole24ore.com": [
       "https://riccardosorrentino.blog.ilsole24ore.com/feed/"
@@ -1294,26 +629,8 @@
       "http://rss.adnkronos.com/RSS_Economia.xml",
       "http://rss.adnkronos.com/RSS_Esteri.xml",
       "http://rss.adnkronos.com/RSS_Finanza.xml",
-      "http://rss.adnkronos.com/RSS_Immediapress.xml",
-      "http://rss.adnkronos.com/RSS_ItaliaEconomia.xml",
       "http://rss.adnkronos.com/RSS_Labitalia.xml",
-      "http://rss.adnkronos.com/RSS_LatestNews_AkiEng.xml",
-      "http://rss.adnkronos.com/RSS_MusaTv.xml",
-      "http://rss.adnkronos.com/RSS_NewsDelGiorno.xml",
-      "http://rss.adnkronos.com/RSS_Politica.xml",
-      "http://rss.adnkronos.com/RSS_PrimaPagina.xml",
-      "http://rss.adnkronos.com/RSS_Rotocalco.xml",
-      "http://rss.adnkronos.com/RSS_SalusTg.xml",
-      "http://rss.adnkronos.com/RSS_SalusTv.xml",
-      "http://rss.adnkronos.com/RSS_Salute.xml",
-      "http://rss.adnkronos.com/RSS_Santo.xml",
-      "http://rss.adnkronos.com/RSS_Sostenibilita.xml",
-      "http://rss.adnkronos.com/RSS_Spettacolo.xml",
-      "http://rss.adnkronos.com/RSS_Sport.xml",
-      "http://rss.adnkronos.com/RSS_TuttiIVideo.xml",
-      "http://rss.adnkronos.com/RSS_Ultimora.xml",
-      "http://rss.adnkronos.com/RSS_Ultimora_AkiIta.xml",
-      "http://rss.adnkronos.com/RSS_Video.xml"
+      "http://rss.adnkronos.com/RSS_MusaTv.xml"
     ],
     "rumoremag.com": [
       "https://rumoremag.com/feed/"
@@ -1360,32 +677,13 @@
     ],
     "staffettaonline.com": [
       "https://www.staffettaonline.com/RSS/RSS_Att_Parl.xml",
-      "https://www.staffettaonline.com/RSS/RSS_Cons_Altre_Fonti.xml",
       "https://www.staffettaonline.com/RSS/RSS_Ener_Elett.xml",
       "https://www.staffettaonline.com/RSS/RSS_Gare_Comm.xml",
       "https://www.staffettaonline.com/RSS/RSS_GasN_Gpl.xml",
       "https://www.staffettaonline.com/RSS/RSS_Home.xml",
       "https://www.staffettaonline.com/RSS/RSS_Inq_Amb_Sic.xml",
       "https://www.staffettaonline.com/RSS/RSS_Leggi_Atti.xml",
-      "https://www.staffettaonline.com/RSS/RSS_Mercati.xml",
-      "https://www.staffettaonline.com/RSS/RSS_Pol_ener.xml",
-      "https://www.staffettaonline.com/RSS/Rss_Distr_Cons.xml",
-      "https://www.staffettaonline.com/RSS/Rss_Segn_Eventi.xml",
-      "https://www.staffettaonline.com/RSS/Rss_Soc_Ass_Sind.xml",
-      "https://www.staffettaonline.com/RSS/rss_staffettaacqua.xml",
-      "https://www.staffettaonline.com/RSS/rss_staffettarifiuti.xml",
-      "https://www.staffettaonline.com/rss/RSS_Att_Parl.xml",
-      "https://www.staffettaonline.com/rss/RSS_Cons_Altre_Fonti.xml",
-      "https://www.staffettaonline.com/rss/RSS_Ener_Elett.xml",
-      "https://www.staffettaonline.com/rss/RSS_GasN_Gpl.xml",
-      "https://www.staffettaonline.com/rss/RSS_Home.xml",
-      "https://www.staffettaonline.com/rss/RSS_Inq_Amb_Sic.xml",
-      "https://www.staffettaonline.com/rss/RSS_Leggi_Atti.xml",
-      "https://www.staffettaonline.com/rss/RSS_Mercati.xml",
-      "https://www.staffettaonline.com/rss/RSS_Pol_ener.xml",
-      "https://www.staffettaonline.com/rss/Rss_Distr_Cons.xml",
-      "https://www.staffettaonline.com/rss/Rss_Segn_Eventi.xml",
-      "https://www.staffettaonline.com/rss/Rss_Soc_Ass_Sind.xml"
+      "https://www.staffettaonline.com/RSS/RSS_Mercati.xml"
     ],
     "startupitalia.eu": [
       "https://startupitalia.eu/feed/"
@@ -1394,7 +692,6 @@
       "https://www.stellenellosport.com/feed/"
     ],
     "swimswam.com": [
-      "https://feed.podbean.com/swimswam/feed.xml%20",
       "https://swimswam.com/feed/"
     ],
     "telebari.it": [
@@ -1413,9 +710,9 @@
       "https://www.ttgitalia.com/feeds/latesthp/99/"
     ],
     "tuttoandroid.net": [
-      "https://www.tuttoandroid.net/applicazioni/feed/",
-      "https://www.tuttoandroid.net/feed/",
       "https://www.tuttoandroid.net/news/feed/",
+      "https://www.tuttoandroid.net/feed/",
+      "https://www.tuttoandroid.net/applicazioni/feed/",
       "https://www.tuttoandroid.net/tablet-android/feed/"
     ],
     "tuttoscuola.com": [
@@ -1426,8 +723,8 @@
       "https://www.uagna.it/feed"
     ],
     "ufficiostampabasilicata.it": [
-      "http://ufficiostampabasilicata.it/feed/",
-      "https://www.ufficiostampabasilicata.it/feed/"
+      "https://www.ufficiostampabasilicata.it/feed/",
+      "http://ufficiostampabasilicata.it/feed/"
     ],
     "ugotramballi.blog.ilsole24ore.com": [
       "https://ugotramballi.blog.ilsole24ore.com/feed/"
@@ -1444,10 +741,10 @@
       "https://www.uominiedonnecomunicazione.com/feed/atom/"
     ],
     "vaticanstate.va": [
+      "https://www.vaticanstate.va/it/component/joomrss/newsfeed-english.feed",
       "https://www.vaticanstate.va/it/component/joomrss/feed-rss-espanol.feed",
       "https://www.vaticanstate.va/it/component/joomrss/feed-rss-francais.feed",
-      "https://www.vaticanstate.va/it/component/joomrss/feed-rss-italiano.feed",
-      "https://www.vaticanstate.va/it/component/joomrss/newsfeed-english.feed"
+      "https://www.vaticanstate.va/it/component/joomrss/feed-rss-italiano.feed"
     ],
     "verbanonews.it": [
       "https://www.verbanonews.it/feed/news24/"
@@ -1465,92 +762,31 @@
       "https://www.3bmeteo.com/html/meteogiornale_rss2.xml"
     ],
     "www.aboutpharma.com": [
-      "https://www.aboutpharma.com/blog/tag/digital-insight-blog/feed/",
-      "https://www.aboutpharma.com/feed/"
+      "https://www.aboutpharma.com/feed/",
+      "https://www.aboutpharma.com/blog/tag/digital-insight-blog/feed/"
     ],
     "www.acistampa.com": [
       "https://www.acistampa.com/rss"
     ],
     "www.adnkronos.com": [
-      "http://rss.adnkronos.com/RSS_Cronaca.xml",
-      "http://rss.adnkronos.com/RSS_Cultura.xml",
-      "http://rss.adnkronos.com/RSS_CyberNews.xml",
-      "http://rss.adnkronos.com/RSS_Economia.xml",
-      "http://rss.adnkronos.com/RSS_Esteri.xml",
-      "http://rss.adnkronos.com/RSS_Finanza.xml",
-      "http://rss.adnkronos.com/RSS_Immediapress.xml",
-      "http://rss.adnkronos.com/RSS_ItaliaEconomia.xml",
-      "http://rss.adnkronos.com/RSS_Labitalia.xml",
-      "http://rss.adnkronos.com/RSS_LatestNews_AkiEng.xml",
-      "http://rss.adnkronos.com/RSS_MusaTv.xml",
-      "http://rss.adnkronos.com/RSS_NewsDelGiorno.xml",
-      "http://rss.adnkronos.com/RSS_Politica.xml",
-      "http://rss.adnkronos.com/RSS_PrimaPagina.xml",
-      "http://rss.adnkronos.com/RSS_Rotocalco.xml",
-      "http://rss.adnkronos.com/RSS_SalusTg.xml",
-      "http://rss.adnkronos.com/RSS_SalusTv.xml",
-      "http://rss.adnkronos.com/RSS_Salute.xml",
-      "http://rss.adnkronos.com/RSS_Santo.xml",
-      "http://rss.adnkronos.com/RSS_Sostenibilita.xml",
-      "http://rss.adnkronos.com/RSS_Spettacolo.xml",
-      "http://rss.adnkronos.com/RSS_Sport.xml",
-      "http://rss.adnkronos.com/RSS_TuttiIVideo.xml",
-      "http://rss.adnkronos.com/RSS_Ultimora.xml",
-      "http://rss.adnkronos.com/RSS_Ultimora_AkiIta.xml",
-      "http://rss.adnkronos.com/RSS_Video.xml",
       "https://www.adnkronos.com//RSS_Cronaca.xml",
       "https://www.adnkronos.com//RSS_Cultura.xml",
       "https://www.adnkronos.com//RSS_CyberNews.xml",
       "https://www.adnkronos.com//RSS_Economia.xml",
       "https://www.adnkronos.com//RSS_Esteri.xml",
       "https://www.adnkronos.com//RSS_Finanza.xml",
-      "https://www.adnkronos.com//RSS_ItaliaEconomia.xml",
       "https://www.adnkronos.com//RSS_Labitalia.xml",
-      "https://www.adnkronos.com//RSS_MusaTv.xml",
-      "https://www.adnkronos.com//RSS_Politica.xml",
-      "https://www.adnkronos.com//RSS_PrimaPagina.xml",
-      "https://www.adnkronos.com//RSS_Rotocalco.xml",
-      "https://www.adnkronos.com//RSS_SalusTv.xml",
-      "https://www.adnkronos.com//RSS_Salute.xml",
-      "https://www.adnkronos.com//RSS_Sostenibilita.xml",
-      "https://www.adnkronos.com//RSS_Spettacolo.xml",
-      "https://www.adnkronos.com//RSS_Sport.xml",
-      "https://www.adnkronos.com//RSS_TuttiIVideo.xml",
-      "https://www.adnkronos.com//RSS_Ultimora.xml",
-      "https://www.adnkronos.com//RSS_Ultimora_AkiIta.xml",
-      "https://www.adnkronos.com//RSS_Video.xml",
-      "https://www.adnkronos.com/RSS_Cronaca.xml",
-      "https://www.adnkronos.com/RSS_Cultura.xml",
-      "https://www.adnkronos.com/RSS_CyberNews.xml",
-      "https://www.adnkronos.com/RSS_Economia.xml",
-      "https://www.adnkronos.com/RSS_Esteri.xml",
-      "https://www.adnkronos.com/RSS_Finanza.xml",
-      "https://www.adnkronos.com/RSS_Immediapress.xml",
-      "https://www.adnkronos.com/RSS_ItaliaEconomia.xml",
-      "https://www.adnkronos.com/RSS_Labitalia.xml",
-      "https://www.adnkronos.com/RSS_MusaTv.xml",
-      "https://www.adnkronos.com/RSS_Politica.xml",
-      "https://www.adnkronos.com/RSS_PrimaPagina.xml",
-      "https://www.adnkronos.com/RSS_Rotocalco.xml",
-      "https://www.adnkronos.com/RSS_SalusTv.xml",
-      "https://www.adnkronos.com/RSS_Salute.xml",
-      "https://www.adnkronos.com/RSS_Sostenibilita.xml",
-      "https://www.adnkronos.com/RSS_Spettacolo.xml",
-      "https://www.adnkronos.com/RSS_Sport.xml",
-      "https://www.adnkronos.com/RSS_TuttiIVideo.xml",
-      "https://www.adnkronos.com/RSS_Ultimora.xml",
-      "https://www.adnkronos.com/RSS_Ultimora_AkiIta.xml",
-      "https://www.adnkronos.com/RSS_Video.xml"
+      "https://www.adnkronos.com//RSS_MusaTv.xml"
     ],
     "www.adriaeco.eu": [
       "https://www.adriaeco.eu/feed/"
     ],
     "www.agendadigitale.eu": [
-      "https://www.agendadigitale.eu/cultura-digitale/competenze-digitali/feed/",
       "https://www.agendadigitale.eu/feed/",
-      "https://www.agendadigitale.eu/mercati-digitali/ecommerce/feed/",
+      "https://www.agendadigitale.eu/startup/feed/",
       "https://www.agendadigitale.eu/smart-city/feed/",
-      "https://www.agendadigitale.eu/startup/feed/"
+      "https://www.agendadigitale.eu/cultura-digitale/competenze-digitali/feed/",
+      "https://www.agendadigitale.eu/mercati-digitali/ecommerce/feed/"
     ],
     "www.agenziacult.it": [
       "https://www.agenziacult.it/feed/"
@@ -1594,7 +830,6 @@
       "https://www.bricomagazine.com/feed/"
     ],
     "www.calciomercato.com": [
-      "https://feeds.footballco.com/calcio/feed/g8r5n1czq4mw7v2k",
       "https://www.calciomercato.com/en/feed",
       "https://www.calciomercato.com/feed",
       "https://www.calciomercato.com/feed/prima-pagina",
@@ -1602,53 +837,11 @@
       "https://www.calciomercato.com/feed/teams/bologna",
       "https://www.calciomercato.com/feed/teams/cagliari",
       "https://www.calciomercato.com/feed/teams/como",
-      "https://www.calciomercato.com/feed/teams/cremonese",
-      "https://www.calciomercato.com/feed/teams/empoli",
-      "https://www.calciomercato.com/feed/teams/fiorentina",
-      "https://www.calciomercato.com/feed/teams/frosinone",
-      "https://www.calciomercato.com/feed/teams/genoa",
-      "https://www.calciomercato.com/feed/teams/inter",
-      "https://www.calciomercato.com/feed/teams/juventus",
-      "https://www.calciomercato.com/feed/teams/lazio",
-      "https://www.calciomercato.com/feed/teams/lecce",
-      "https://www.calciomercato.com/feed/teams/milan",
-      "https://www.calciomercato.com/feed/teams/monza",
-      "https://www.calciomercato.com/feed/teams/napoli",
-      "https://www.calciomercato.com/feed/teams/parma",
-      "https://www.calciomercato.com/feed/teams/pisa",
-      "https://www.calciomercato.com/feed/teams/roma",
-      "https://www.calciomercato.com/feed/teams/salernitana",
-      "https://www.calciomercato.com/feed/teams/sampdoria",
-      "https://www.calciomercato.com/feed/teams/sassuolo",
-      "https://www.calciomercato.com/feed/teams/spezia",
-      "https://www.calciomercato.com/feed/teams/torino",
-      "https://www.calciomercato.com/feed/teams/udinese",
-      "https://www.calciomercato.com/feed/teams/venezia",
-      "https://www.calciomercato.com/feed/teams/verona",
-      "https://www.calciomercato.com:443/feed",
-      "https://www.calciomercato.com:443/feed/teams/atalanta",
-      "https://www.calciomercato.com:443/feed/teams/bologna",
-      "https://www.calciomercato.com:443/feed/teams/cagliari",
-      "https://www.calciomercato.com:443/feed/teams/como",
-      "https://www.calciomercato.com:443/feed/teams/cremonese",
-      "https://www.calciomercato.com:443/feed/teams/fiorentina",
-      "https://www.calciomercato.com:443/feed/teams/genoa",
-      "https://www.calciomercato.com:443/feed/teams/juventus",
-      "https://www.calciomercato.com:443/feed/teams/lazio",
-      "https://www.calciomercato.com:443/feed/teams/lecce",
-      "https://www.calciomercato.com:443/feed/teams/milan",
-      "https://www.calciomercato.com:443/feed/teams/napoli",
-      "https://www.calciomercato.com:443/feed/teams/parma",
-      "https://www.calciomercato.com:443/feed/teams/pisa",
-      "https://www.calciomercato.com:443/feed/teams/roma",
-      "https://www.calciomercato.com:443/feed/teams/sassuolo",
-      "https://www.calciomercato.com:443/feed/teams/torino",
-      "https://www.calciomercato.com:443/feed/teams/udinese",
-      "https://www.calciomercato.com:443/feed/teams/verona"
+      "https://www.calciomercato.com/feed/teams/cremonese"
     ],
     "www.canicattiweb.com": [
-      "http://feeds2.feedburner.com/Canicattiwebcom",
-      "https://feeds.feedburner.com/canicattiwebcom"
+      "https://feeds.feedburner.com/canicattiwebcom",
+      "http://feeds2.feedburner.com/Canicattiwebcom"
     ],
     "www.cdt.ch": [
       "https://www.cdt.ch/rss/home"
@@ -1657,45 +850,35 @@
       "https://www.channelcity.it/rss/rss"
     ],
     "www.cittadellascienza.it": [
-      "http://www.cittadellascienza.it/feed/",
       "https://www.cittadellascienza.it/feed/"
     ],
     "www.cittadellaspezia.com": [
       "https://www.cittadellaspezia.com/?feed=news-news24"
     ],
     "www.comune.firenze.it": [
-      "https://www.comune.fi.it/comunicati-stampa/rss.xml",
-      "https://www.comune.fi.it/dalle-redazioni/rss.xml",
       "https://www.comune.firenze.it/comunicati-stampa/rss.xml",
-      "https://www.comune.firenze.it/dalle-redazioni/rss.xml",
-      "https://www.comune.firenze.it:443/comunicati-stampa/rss.xml",
-      "https://www.comune.firenze.it:443/dalle-redazioni/rss.xml"
+      "https://www.comune.firenze.it/dalle-redazioni/rss.xml"
     ],
     "www.comune.messina.it": [
       "https://comune.messina.it/it/eventi/feed",
       "https://www.comune.messina.it/it/eventi/feed"
     ],
     "www.comune.torino.it": [
+      "https://www.comune.torino.it/novita/rss.xml",
       "http://www.comune.torino.it/cgi-bin/torss/rssfeed.cgi?id=1",
-      "http://www.comune.torino.it/cgi-bin/torss/rssfeed.cgi?id=106",
       "http://www.comune.torino.it/cgi-bin/torss/rssfeed.cgi?id=2",
       "http://www.comune.torino.it/torinogiovani/feed_concerti",
       "http://www.comune.torino.it/torinogiovani/feed_corsi",
-      "http://www.comune.torino.it/torinogiovani/feed_offerte_lavoro",
       "http://www.comune.torino.it/torinoplus/bm~feed.xml",
-      "https://www.comune.torino.it/novita/rss.xml"
+      "http://www.comune.torino.it/cgi-bin/torss/rssfeed.cgi?id=106",
+      "http://www.comune.torino.it/torinogiovani/feed_offerte_lavoro"
     ],
     "www.confcommercioroma.it": [
       "https://confcommercioroma.it/feed/",
       "https://www.confcommercioroma.it/feed/"
     ],
     "www.corrierenazionale.net": [
-      "https://italianinelmondosite.wordpress.com/feed/",
-      "https://www.associazioneitalianinelmondo.org/category/editoriale/cronostoria-articoli/feed/",
-      "https://www.corrierenazionale.net/feed/",
-      "https://www.corrierepl.it/feed/",
-      "https://www.progetto-radici.it/feed/",
-      "https://www.stampaparlamento.it/feed/"
+      "https://www.corrierenazionale.net/feed/"
     ],
     "www.cromosomimedia.com": [
       "https://www.cromosomimedia.com/feed/"
@@ -1754,14 +937,13 @@
       "https://www.fedaiisf.it/feed/"
     ],
     "www.finanza.com": [
-      "https://icebergfinanza.finanza.com/feed/",
-      "https://icebergfinanza.finanzaonline.com/feed/",
-      "https://www.finanza.com/feed"
+      "https://www.finanza.com/feed",
+      "https://icebergfinanza.finanza.com/feed/"
     ],
     "www.fitet.org": [
-      "https://www.fitet.org:443/?format=feed&type=atom",
-      "https://www.fitet.org:443/?format=feed&type=rss",
-      "https://www.fitet.org:443/news.feed"
+      "https://www.fitet.org/news.feed",
+      "https://www.fitet.org/?format=feed&type=atom",
+      "https://www.fitet.org/?format=feed&type=rss"
     ],
     "www.fleetmagazine.com": [
       "https://www.fleetmagazine.com/feed/"
@@ -1776,22 +958,20 @@
       "https://www.gazzettamatin.com/gazzettamatin/feed/"
     ],
     "www.geopolitica.info": [
-      "http://www.geopolitica.info/feed/",
       "https://www.geopolitica.info/feed/"
     ],
     "www.ghigliottina.info": [
+      "https://www.ghigliottina.info/feed/",
       "https://www.ghigliottina.info/category/blog/radio-finestraperta/feed/",
-      "https://www.ghigliottina.info/category/blog/storie-ordinaria-disabilita/feed/",
-      "https://www.ghigliottina.info/feed/"
+      "https://www.ghigliottina.info/category/blog/storie-ordinaria-disabilita/feed/"
     ],
     "www.hdmotori.it": [
-      "http://feeds.feedburner.com/HDmotori",
-      "https://www.hdmotori.it/feed/"
+      "https://www.hdmotori.it/feed/",
+      "http://feeds.feedburner.com/HDmotori"
     ],
     "www.i400calci.com": [
-      "http://www.i400calci.com/feed/",
-      "https://www.i400calci.com/category/blog/feed/",
-      "https://www.i400calci.com/feed/"
+      "https://www.i400calci.com/feed/",
+      "https://www.i400calci.com/category/blog/feed/"
     ],
     "www.ictsecuritymagazine.com": [
       "https://www.ictsecuritymagazine.com/feed/"
@@ -1816,14 +996,13 @@
       "https://www.immediato.net/feed/"
     ],
     "www.indieforbunnies.com": [
-      "https://www.indieforbunnies.com/feed/",
-      "https://www.indieforbunnies.com/homepage/feed/"
+      "https://www.indieforbunnies.com/homepage/feed/",
+      "https://www.indieforbunnies.com/feed/"
     ],
     "www.informamolise.com": [
       "https://www.informamolise.com/feed/"
     ],
     "www.informatore.info": [
-      "http://www.informatore.info/feed/",
       "https://www.informatore.info/feed/"
     ],
     "www.insurzine.com": [
@@ -1833,12 +1012,12 @@
       "https://www.istitutopsicoterapie.com/feed/"
     ],
     "www.italpress.com": [
-      "https://www.italpress.com/blog/editoriale-raffaele-bonanni/feed/",
+      "https://www.italpress.com/feed/",
       "https://www.italpress.com/blog/editoriale_zuccala/feed/",
-      "https://www.italpress.com/blog/la-barba-al-palo-di-italo-cucci/feed/",
       "https://www.italpress.com/blog/la-settimana-economica/feed/",
       "https://www.italpress.com/blog/primo-piano/feed/",
-      "https://www.italpress.com/feed/"
+      "https://www.italpress.com/blog/editoriale-raffaele-bonanni/feed/",
+      "https://www.italpress.com/blog/la-barba-al-palo-di-italo-cucci/feed/"
     ],
     "www.lacasadelrap.com": [
       "https://www.lacasadelrap.com/feed/"
@@ -1848,142 +1027,26 @@
     ],
     "www.latinaoggi.eu": [
       "https://www.latinaoggi.eu/rss",
-      "https://www.latinaoggi.eu/rss.jsp",
-      "https://www.latinaoggi.eu/rss/channel/",
-      "https://www.latinaoggi.eu/rss/channel/cultura-e-spettacoli",
-      "https://www.latinaoggi.eu/rss/channel/lettere",
       "https://www.latinaoggi.eu/rss/channel/news",
-      "https://www.latinaoggi.eu/rss/channel/speciale",
-      "https://www.latinaoggi.eu/rss/channel/sport",
-      "https://www.latinaoggi.eu/rss/section/agenzie/italpress",
-      "https://www.latinaoggi.eu/rss/section/agenzie/lavoro",
       "https://www.latinaoggi.eu/rss/section/agenzie/news",
-      "https://www.latinaoggi.eu/rss/section/agenzie/salute",
-      "https://www.latinaoggi.eu/rss/section/agenzie/sostenibilita",
-      "https://www.latinaoggi.eu/rss/section/cultura-e-spettacoli/cinema",
-      "https://www.latinaoggi.eu/rss/section/cultura-e-spettacoli/eventi",
-      "https://www.latinaoggi.eu/rss/section/cultura-e-spettacoli/tempo-libero",
-      "https://www.latinaoggi.eu/rss/section/lettere/lettere-al-direttore",
       "https://www.latinaoggi.eu/rss/section/news/attualita",
       "https://www.latinaoggi.eu/rss/section/news/cronaca",
       "https://www.latinaoggi.eu/rss/section/news/news",
       "https://www.latinaoggi.eu/rss/section/news/politica",
-      "https://www.latinaoggi.eu/rss/section/news/salute",
-      "https://www.latinaoggi.eu/rss/section/news/servizi",
-      "https://www.latinaoggi.eu/rss/section/rubriche/amalgama",
-      "https://www.latinaoggi.eu/rss/section/rubriche/atlante-dello-sport",
-      "https://www.latinaoggi.eu/rss/section/rubriche/tonj-e-palloni",
-      "https://www.latinaoggi.eu/rss/section/speciale/amministrative-2018",
-      "https://www.latinaoggi.eu/rss/section/speciale/elezioni-2018",
-      "https://www.latinaoggi.eu/rss/section/speciale/elezioni-amministrative-2021",
-      "https://www.latinaoggi.eu/rss/section/speciale/guerra-in-ucraina",
-      "https://www.latinaoggi.eu/rss/section/speciale/sanremo-2019",
-      "https://www.latinaoggi.eu/rss/section/speciale/sanremo-2020",
-      "https://www.latinaoggi.eu/rss/section/speciale/tesori-pontini",
-      "https://www.latinaoggi.eu/rss/section/sport/altri-sport",
-      "https://www.latinaoggi.eu/rss/section/sport/calcio-dilettanti",
-      "https://www.latinaoggi.eu/rss/section/sport/latina-calcio"
+      "https://www.latinaoggi.eu/rss/section/news/salute"
     ],
     "www.laverita.info": [
       "https://www.laverita.info/feeds/feed.rss"
     ],
     "www.leonardo.com": [
       "https://www.leonardo.com/en/rss/-/rss/66664",
+      "https://www.leonardo.com/en/rss/-/rss/66667",
+      "https://www.leonardo.com/it/rss/-/rss/66667",
       "https://www.leonardo.com/en/rss/-/rss/66664/16624027",
       "https://www.leonardo.com/en/rss/-/rss/66664/16624028",
       "https://www.leonardo.com/en/rss/-/rss/66664/16624029",
       "https://www.leonardo.com/en/rss/-/rss/66664/16624030",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624031",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624032",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624033",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624034",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624035",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624036",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624037",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624038",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624039",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624445",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624448",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624452",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624458",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624460",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624466",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624469",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624470",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624471",
-      "https://www.leonardo.com/en/rss/-/rss/66664/16624679",
-      "https://www.leonardo.com/en/rss/-/rss/66664/19592325",
-      "https://www.leonardo.com/en/rss/-/rss/66667",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623959",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623962",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623964",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623965",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623966",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623968",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623970",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623972",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16623973",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624040",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624042",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624444",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624445",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624446",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624447",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624448",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624450",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624451",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624452",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624453",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624455",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624456",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624458",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624460",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624461",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624464",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624468",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624469",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624470",
-      "https://www.leonardo.com/en/rss/-/rss/66667/16624471",
-      "https://www.leonardo.com/en/rss/-/rss/66667/20680755",
-      "https://www.leonardo.com/en/rss/-/rss/66667/20680756",
-      "https://www.leonardo.com/en/rss/-/rss/66667/22430399",
-      "https://www.leonardo.com/en/rss/-/rss/66667/23095402",
-      "https://www.leonardo.com/en/rss/-/rss/66667/25975258",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624027",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624029",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624030",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624031",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624032",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624034",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624036",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624037",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624445",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624460",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624469",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624471",
-      "https://www.leonardo.com/it/rss/-/rss/66664/16624679",
-      "https://www.leonardo.com/it/rss/-/rss/66667",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623959",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623965",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623966",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623972",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16623973",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624040",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624443",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624444",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624445",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624446",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624450",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624451",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624452",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624455",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624456",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624460",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624461",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624469",
-      "https://www.leonardo.com/it/rss/-/rss/66667/16624470",
-      "https://www.leonardo.com/it/rss/-/rss/66667/20680756",
-      "https://www.leonardo.com/it/rss/-/rss/66667/23095402"
+      "https://www.leonardo.com/en/rss/-/rss/66664/16624031"
     ],
     "www.lofficielitalia.com": [
       "https://www.lofficielitalia.com/feed.rss"
@@ -2013,18 +1076,18 @@
       "https://www.meteofinanza.com/feed/"
     ],
     "www.meteoweb.eu": [
-      "https://www.meteoweb.eu/feed/",
       "https://www.meteoweb.eu/news/feed/",
-      "https://www.meteoweb.eu/sezione/news/feed/"
+      "https://www.meteoweb.eu/sezione/news/feed/",
+      "https://www.meteoweb.eu/feed/"
     ],
     "www.metropolitano.it": [
       "https://www.metropolitano.it/feed/"
     ],
     "www.montagna.tv": [
-      "https://www.montagna.tv/135681/con-un-podcast-matteo-della-bordella-racconta-la-spedizione-in-patagonia-sul-cerro-torre/feed/",
-      "https://www.montagna.tv/224040/il-mistero-delleverest-il-primo-podcast-di-montagna-tv/feed/",
       "https://www.montagna.tv/feed/",
-      "https://www.montagna.tv/tag/speciale-mistero-everest-podcast/feed/"
+      "https://www.montagna.tv/tag/speciale-mistero-everest-podcast/feed/",
+      "https://www.montagna.tv/224040/il-mistero-delleverest-il-primo-podcast-di-montagna-tv/feed/",
+      "https://www.montagna.tv/135681/con-un-podcast-matteo-della-bordella-racconta-la-spedizione-in-patagonia-sul-cerro-torre/feed/"
     ],
     "www.motorionline.com": [
       "https://www.motorionline.com/feed/"
@@ -2039,28 +1102,18 @@
       "https://www.notiziariomotoristico.com/rss/all"
     ],
     "www.notiziegeopolitiche.net": [
-      "http://www.notiziegeopolitiche.net/feed/",
       "https://www.notiziegeopolitiche.net/feed/"
     ],
     "www.open.online": [
       "https://www.open.online/feed/"
     ],
     "www.paeseitaliapress.it": [
-      "https://www.adnkronos.com/RSS_Cronaca.xml",
-      "https://www.adnkronos.com/RSS_CyberNews.xml",
-      "https://www.adnkronos.com/RSS_Labitalia.xml",
-      "https://www.adnkronos.com/RSS_Politica.xml",
-      "https://www.adnkronos.com/RSS_PrimaPagina.xml",
-      "https://www.adnkronos.com/RSS_Ultimora.xml",
-      "https://www.adnkronos.com/RSS_Ultimora_AkiIta.xml",
       "https://www.paeseitaliapress.it/feed/"
     ],
     "www.pambianconews.com": [
-      "http://www.pambianconews.com/feed/",
       "https://www.pambianconews.com/feed/"
     ],
     "www.passalaparola.net": [
-      "http://www.passalaparola.net/feed/",
       "https://www.passalaparola.net/feed/"
     ],
     "www.playstationbit.com": [
@@ -2088,8 +1141,8 @@
       "https://www.radiopiu.net/wordpress/feed/"
     ],
     "www.rapmaniacz.com": [
-      "https://www.rapmaniacz.com/feed/",
-      "https://www.rapmaniacz.com/home/feed/"
+      "https://www.rapmaniacz.com/home/feed/",
+      "https://www.rapmaniacz.com/feed/"
     ],
     "www.rivieratime.news": [
       "https://www.rivieratime.news/feed/"
@@ -2113,13 +1166,10 @@
       "https://www.sentireascoltare.com/feed/"
     ],
     "www.siciliaunonews.com": [
-      "http://www.siciliaunonews.com/feeds/posts/default",
-      "https://www.blogger.com/feeds/5585546751019807640/posts/default",
       "https://www.siciliaunonews.com/feeds/posts/default"
     ],
     "www.siderweb.com": [
-      "https://www.siderweb.com/articoli/feedRSS",
-      "https://www.siderweb.com:443/articoli/feedRSS"
+      "https://www.siderweb.com/articoli/feedRSS"
     ],
     "www.sikelian.it": [
       "https://www.sikelian.it/feed"
@@ -2138,36 +1188,17 @@
     ],
     "www.staffettaonline.com": [
       "https://www.staffettaonline.com/RSS/RSS_Att_Parl.xml",
-      "https://www.staffettaonline.com/RSS/RSS_Cons_Altre_Fonti.xml",
       "https://www.staffettaonline.com/RSS/RSS_Ener_Elett.xml",
       "https://www.staffettaonline.com/RSS/RSS_Gare_Comm.xml",
       "https://www.staffettaonline.com/RSS/RSS_GasN_Gpl.xml",
       "https://www.staffettaonline.com/RSS/RSS_Home.xml",
       "https://www.staffettaonline.com/RSS/RSS_Inq_Amb_Sic.xml",
       "https://www.staffettaonline.com/RSS/RSS_Leggi_Atti.xml",
-      "https://www.staffettaonline.com/RSS/RSS_Mercati.xml",
-      "https://www.staffettaonline.com/RSS/RSS_Pol_ener.xml",
-      "https://www.staffettaonline.com/RSS/Rss_Distr_Cons.xml",
-      "https://www.staffettaonline.com/RSS/Rss_Segn_Eventi.xml",
-      "https://www.staffettaonline.com/RSS/Rss_Soc_Ass_Sind.xml",
-      "https://www.staffettaonline.com/RSS/rss_staffettaacqua.xml",
-      "https://www.staffettaonline.com/RSS/rss_staffettarifiuti.xml",
-      "https://www.staffettaonline.com/rss/RSS_Att_Parl.xml",
-      "https://www.staffettaonline.com/rss/RSS_Cons_Altre_Fonti.xml",
-      "https://www.staffettaonline.com/rss/RSS_Ener_Elett.xml",
-      "https://www.staffettaonline.com/rss/RSS_GasN_Gpl.xml",
-      "https://www.staffettaonline.com/rss/RSS_Home.xml",
-      "https://www.staffettaonline.com/rss/RSS_Inq_Amb_Sic.xml",
-      "https://www.staffettaonline.com/rss/RSS_Leggi_Atti.xml",
-      "https://www.staffettaonline.com/rss/RSS_Mercati.xml",
-      "https://www.staffettaonline.com/rss/RSS_Pol_ener.xml",
-      "https://www.staffettaonline.com/rss/Rss_Distr_Cons.xml",
-      "https://www.staffettaonline.com/rss/Rss_Segn_Eventi.xml",
-      "https://www.staffettaonline.com/rss/Rss_Soc_Ass_Sind.xml"
+      "https://www.staffettaonline.com/RSS/RSS_Mercati.xml"
     ],
     "www.stellenellosport.com": [
-      "http://feeds.feedburner.com/Stellenellosport",
-      "https://www.stellenellosport.com/feed/"
+      "https://www.stellenellosport.com/feed/",
+      "http://feeds.feedburner.com/Stellenellosport"
     ],
     "www.telebari.it": [
       "https://www.telebari.it/feed"
@@ -2182,9 +1213,9 @@
       "https://www.ttgitalia.com/feeds/latesthp/99/"
     ],
     "www.tuttoandroid.net": [
-      "https://www.tuttoandroid.net/applicazioni/feed/",
-      "https://www.tuttoandroid.net/feed/",
       "https://www.tuttoandroid.net/news/feed/",
+      "https://www.tuttoandroid.net/feed/",
+      "https://www.tuttoandroid.net/applicazioni/feed/",
       "https://www.tuttoandroid.net/tablet-android/feed/"
     ],
     "www.tuttoscuola.com": [
@@ -2196,46 +1227,19 @@
       "https://www.tuttosport.com/rss/altri-sport",
       "https://www.tuttosport.com/rss/basket",
       "https://www.tuttosport.com/rss/calcio",
-      "https://www.tuttosport.com/rss/calcio/calcio-estero",
-      "https://www.tuttosport.com/rss/calcio/calciomercato",
-      "https://www.tuttosport.com/rss/calcio/champions-league",
-      "https://www.tuttosport.com/rss/calcio/serie-a",
-      "https://www.tuttosport.com/rss/calcio/serie-a/atalanta",
-      "https://www.tuttosport.com/rss/calcio/serie-a/cagliari",
-      "https://www.tuttosport.com/rss/calcio/serie-a/cesena",
-      "https://www.tuttosport.com/rss/calcio/serie-a/chievo",
-      "https://www.tuttosport.com/rss/calcio/serie-a/empoli",
-      "https://www.tuttosport.com/rss/calcio/serie-a/fiorentina",
-      "https://www.tuttosport.com/rss/calcio/serie-a/genoa",
-      "https://www.tuttosport.com/rss/calcio/serie-a/inter",
-      "https://www.tuttosport.com/rss/calcio/serie-a/juventus",
-      "https://www.tuttosport.com/rss/calcio/serie-a/lazio",
-      "https://www.tuttosport.com/rss/calcio/serie-a/milan",
-      "https://www.tuttosport.com/rss/calcio/serie-a/napoli",
-      "https://www.tuttosport.com/rss/calcio/serie-a/palermo",
-      "https://www.tuttosport.com/rss/calcio/serie-a/parma",
-      "https://www.tuttosport.com/rss/calcio/serie-a/roma",
-      "https://www.tuttosport.com/rss/calcio/serie-a/sampdoria",
-      "https://www.tuttosport.com/rss/calcio/serie-a/sassuolo",
-      "https://www.tuttosport.com/rss/calcio/serie-a/torino",
-      "https://www.tuttosport.com/rss/calcio/serie-a/udinese",
-      "https://www.tuttosport.com/rss/calcio/serie-a/verona",
-      "https://www.tuttosport.com/rss/calcio/serie-b",
       "https://www.tuttosport.com/rss/formula-1",
       "https://www.tuttosport.com/rss/moto",
-      "https://www.tuttosport.com/rss/motori"
+      "https://www.tuttosport.com/rss/motori",
+      "https://www.tuttosport.com/rss/calcio/calcio-estero"
     ],
     "www.uagna.it": [
       "https://www.uagna.it/feed"
     ],
     "www.ufficiostampabasilicata.it": [
-      "http://ufficiostampabasilicata.it/feed/",
       "https://ufficiostampabasilicata.it/feed/",
       "https://www.ufficiostampabasilicata.it/feed/"
     ],
     "www.umbriajournal.com": [
-      "https://www.adnkronos.com/RSS_Ultimora.xml",
-      "https://www.ansa.it/umbria/notizie/umbria_rss.xml",
       "https://www.umbriajournal.com/feed/",
       "https://www.umbriajournal.com/umbriajournal/feed/"
     ],
@@ -2244,19 +1248,18 @@
       "https://www.unsertirol24.com/feed/"
     ],
     "www.uominiedonnecomunicazione.com": [
-      "http://www.uominiedonnecomunicazione.com/feed/",
       "https://www.uominiedonnecomunicazione.com/feed/",
       "https://www.uominiedonnecomunicazione.com/feed/atom/"
     ],
     "www.vaticanstate.va": [
+      "https://vaticanstate.va/it/component/joomrss/newsfeed-english.feed",
+      "https://www.vaticanstate.va/it/component/joomrss/newsfeed-english.feed",
       "https://vaticanstate.va/it/component/joomrss/feed-rss-espanol.feed",
       "https://vaticanstate.va/it/component/joomrss/feed-rss-francais.feed",
       "https://vaticanstate.va/it/component/joomrss/feed-rss-italiano.feed",
-      "https://vaticanstate.va/it/component/joomrss/newsfeed-english.feed",
       "https://www.vaticanstate.va/it/component/joomrss/feed-rss-espanol.feed",
       "https://www.vaticanstate.va/it/component/joomrss/feed-rss-francais.feed",
-      "https://www.vaticanstate.va/it/component/joomrss/feed-rss-italiano.feed",
-      "https://www.vaticanstate.va/it/component/joomrss/newsfeed-english.feed"
+      "https://www.vaticanstate.va/it/component/joomrss/feed-rss-italiano.feed"
     ],
     "www.verbanonews.it": [
       "https://www.verbanonews.it/feed/news24/"
@@ -2265,7 +1268,6 @@
       "https://www.voxelmatters.com/feed/"
     ],
     "www.weblombardia.info": [
-      "https://www.ansa.it/lombardia/notizie/lombardia_rss.xml",
       "https://www.weblombardia.info/feed/"
     ]
   }

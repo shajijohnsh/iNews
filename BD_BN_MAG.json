@@ -1,8 +1,9 @@
 {
   "country_code": "BD",
   "language_code": "BN",
-  "total_domains": 16,
-  "total_feeds": 21,
+  "state_code": "MAG",
+  "total_domains": 15,
+  "total_feeds": 19,
   "feeds": {
     "anannya.com.bd": [
       "https://anannya.com.bd/feed.xml"
@@ -14,15 +15,15 @@
       "https://canvasmagazine.com.bd/feed"
     ],
     "centreline.com.pk": [
-      "https://centreline.com.pk/feed/",
-      "https://centreline.com.pk/home/feed/"
+      "https://centreline.com.pk/home/feed/",
+      "https://centreline.com.pk/feed/"
     ],
     "economicoutlook.pk": [
       "https://economicoutlook.pk/feed/"
     ],
     "engineeringreview.com.pk": [
-      "https://engineeringreview.com.pk/feed/",
-      "https://engineeringreview.com.pk/home/feed/"
+      "https://engineeringreview.com.pk/home/feed/",
+      "https://engineeringreview.com.pk/feed/"
     ],
     "fashioncentral.pk": [
       "https://www.fashioncentral.pk/feed/"
@@ -39,10 +40,6 @@
     "pakistangulfeconomist.com": [
       "https://www.pakistangulfeconomist.com/feed/",
       "https://www.pakistangulfeconomist.com/rsslatest.xml"
-    ],
-    "pakpassion.net": [
-      "https://pakpassion.com/?format=feed&type=rss",
-      "https://pakpassion.com/?format=feed&type=atom"
     ],
     "parjatanbichitra.com": [
       "https://www.parjatanbichitra.com/feed"

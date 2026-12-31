@@ -1,12 +1,13 @@
 {
   "country_code": "AU",
   "language_code": "EN",
+  "state_code": "MAG",
   "total_domains": 33,
   "total_feeds": 43,
   "feeds": {
     "ajet.org.au": [
-      "https://ajet.org.au/index.php/AJET/gateway/plugin/WebFeedGatewayPlugin/atom",
       "https://ajet.org.au/index.php/AJET/gateway/plugin/WebFeedGatewayPlugin/rss",
+      "https://ajet.org.au/index.php/AJET/gateway/plugin/WebFeedGatewayPlugin/atom",
       "https://ajet.org.au/index.php/AJET/gateway/plugin/WebFeedGatewayPlugin/rss2"
     ],
     "australasianscience.com.au": [
@@ -82,8 +83,8 @@
       "https://record.adventistchurch.com/feed/"
     ],
     "scienceillustrated.com.au": [
-      "https://scienceillustrated.com.au/blog/feed/atom/",
       "https://scienceillustrated.com.au/blog/feed/",
+      "https://scienceillustrated.com.au/blog/feed/atom/",
       "https://scienceillustrated.com.au/blog/wp-content/plugins/nextgen-gallery/products/photocrati_nextgen/modules/ngglegacy/xml/media-rss.php"
     ],
     "sensesofcinema.com": [
@@ -97,8 +98,8 @@
       "https://www.thatslife.com.au/feed/"
     ],
     "theindiansun.com.au": [
-      "https://www.theindiansun.com.au/feed/",
-      "https://www.theindiansun.com.au/home-responsive/feed/"
+      "https://www.theindiansun.com.au/home-responsive/feed/",
+      "https://www.theindiansun.com.au/feed/"
     ],
     "themonthly.com.au": [
       "https://www.themonthly.com.au/feed.xml"

@@ -1,8 +1,9 @@
 {
   "country_code": "BD",
   "language_code": "BN",
+  "state_code": "KHU",
   "total_domains": 8,
-  "total_feeds": 10,
+  "total_feeds": 9,
   "feeds": {
     "dailyprobaha.com.bd": [
       "https://dailyprobaha.com.bd/feed/"
@@ -15,8 +16,7 @@
     ],
     "meherpurnews.com": [
       "https://www.meherpurnews.com/feed/",
-      "https://www.meherpurnews.com/feed/atom/",
-      "https://www.meherpurnews.com/feed/"
+      "https://www.meherpurnews.com/feed/atom/"
     ],
     "onenewsbd.com": [
       "https://www.onenewsbd.com/feed"

@@ -1,15 +1,16 @@
 {
   "country_code": "BD",
   "language_code": "BN",
+  "state_code": "COM",
   "total_domains": 12,
-  "total_feeds": 14,
+  "total_feeds": 13,
   "feeds": {
     "ajker-cumilla.com": [
       "https://www.ajker-cumilla.com/feed/"
     ],
     "amaderbrahmanbaria.com": [
-      "https://amaderbrahmanbaria.com/feed",
-      "https://amaderbrahmanbaria.com/home/feed"
+      "https://amaderbrahmanbaria.com/home/feed",
+      "https://amaderbrahmanbaria.com/feed"
     ],
     "brahmanbaria24.com": [
       "https://brahmanbaria24.com/feed/"
@@ -39,7 +40,6 @@
       "https://feninewsbd.com/feed/"
     ],
     "lakshmipur24.com": [
-      "https://lakshmipur24.com/feed/",
       "https://lakshmipur24.com/feed/"
     ]
   }

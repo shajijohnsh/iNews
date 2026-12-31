@@ -1,8 +1,9 @@
 {
   "country_code": "AU",
   "language_code": "EN",
+  "state_code": "VIC",
   "total_domains": 20,
-  "total_feeds": 38,
+  "total_feeds": 29,
   "feeds": {
     "alexandranewspapers.com.au": [
       "https://www.alexandranewspapers.com.au/feed/"
@@ -38,8 +39,8 @@
       "https://midlandexpress.com.au/feed/"
     ],
     "ncreview.com.au": [
-      "https://ncreview.com.au/feed/",
-      "https://ncreview.com.au/homepage-3/feed/"
+      "https://ncreview.com.au/homepage-3/feed/",
+      "https://ncreview.com.au/feed/"
     ],
     "numurkahleader.net.au": [
       "https://www.numurkahleader.net.au/rss/"
@@ -57,30 +58,21 @@
       "https://www.tarrangowertimes.com.au/feed/"
     ],
     "theage.com.au": [
-      "https://www.theage.com.au/rss/business.xml",
-      "https://www.theage.com.au/rss/culture.xml",
-      "https://www.theage.com.au/rss/environment.xml",
       "https://www.theage.com.au/rss/feed.xml",
-      "https://www.theage.com.au/rss/goodfood.xml",
-      "https://www.theage.com.au/rss/lifestyle.xml",
+      "https://www.theage.com.au/rss/business.xml",
       "https://www.theage.com.au/rss/national.xml",
+      "https://www.theage.com.au/rss/technology.xml",
+      "https://www.theage.com.au/rss/world.xml",
       "https://www.theage.com.au/rss/national/victoria.xml",
       "https://www.theage.com.au/rss/politics/federal.xml",
-      "https://www.theage.com.au/rss/property.xml",
-      "https://www.theage.com.au/rss/sport.xml",
-      "https://www.theage.com.au/rss/sport/afl.xml",
-      "https://www.theage.com.au/rss/sport/nrl.xml",
-      "https://www.theage.com.au/rss/sport/rugby-union.xml",
-      "https://www.theage.com.au/rss/technology.xml",
-      "https://www.theage.com.au/rss/traveller.xml",
-      "https://www.theage.com.au/rss/world.xml"
+      "https://www.theage.com.au/rss/culture.xml"
     ],
     "wangarattachronicle.com.au": [
       "https://www.wangarattachronicle.com.au/sitemaps/wangaratta/rss"
     ],
     "warrandytediary.com.au": [
-      "https://warrandytediary.com.au/feed/",
-      "https://warrandytediary.com.au/homepage/feed/"
+      "https://warrandytediary.com.au/homepage/feed/",
+      "https://warrandytediary.com.au/feed/"
     ]
   }
 }

@@ -1,11 +1,29 @@
 {
   "country_code": "AM",
   "language_code": "EN",
-  "total_domains": 4,
-  "total_feeds": 4,
+  "total_domains": 12,
+  "total_feeds": 12,
   "feeds": {
+    "arka.am": [
+      "https://news.google.com/rss/search?q=site:arka.am&hl=en&gl=AM&ceid=AM:en"
+    ],
+    "armenpress.am": [
+      "https://news.google.com/rss/search?q=site:armenpress.am&hl=en&gl=AM&ceid=AM:en"
+    ],
+    "armradio.am": [
+      "https://en.armradio.am/feed/"
+    ],
+    "azatutyun.am": [
+      "https://www.azatutyun.am/api/"
+    ],
+    "evnreport.com": [
+      "https://evnreport.com/feed/"
+    ],
     "health.am": [
       "http://www.health.am/ab/rss_2.0/"
+    ],
+    "hetq.am": [
+      "https://hetq.am/hy/rss"
     ],
     "ianyanmag.com": [
       "http://www.ianyanmag.com/feed/"
@@ -13,8 +31,14 @@
     "massismagazine.com": [
       "https://massismagazine.com/feed"
     ],
+    "news.am": [
+      "https://news.google.com/rss/search?q=site:news.am&hl=en&gl=AM&ceid=AM:en"
+    ],
     "orer.eu": [
       "https://orer.eu/feed/"
+    ],
+    "panarmenian.net": [
+      "https://news.google.com/rss/search?q=site:panarmenian.net&hl=en&gl=AM&ceid=AM:en"
     ]
   }
 }

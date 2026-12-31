@@ -2,7 +2,7 @@
   "country_code": "BH",
   "language_code": "AR",
   "total_domains": 71,
-  "total_feeds": 296,
+  "total_feeds": 186,
   "feeds": {
     "addameer.org": [
       "https://www.addameer.org/rss.xml"
@@ -18,58 +18,34 @@
       "https://www.aldawlanews.com/rss/rss13.xml",
       "https://www.aldawlanews.com/rss/rss15.xml",
       "https://www.aldawlanews.com/rss/rss16.xml",
-      "https://www.aldawlanews.com/rss/rss17.xml",
-      "https://www.aldawlanews.com/rss/rss19.xml",
-      "https://www.aldawlanews.com/rss/rss2.xml",
-      "https://www.aldawlanews.com/rss/rss21.xml",
-      "https://www.aldawlanews.com/rss/rss22.xml",
-      "https://www.aldawlanews.com/rss/rss23.xml",
-      "https://www.aldawlanews.com/rss/rss24.xml",
-      "https://www.aldawlanews.com/rss/rss26.xml",
-      "https://www.aldawlanews.com/rss/rss27.xml",
-      "https://www.aldawlanews.com/rss/rss28.xml",
-      "https://www.aldawlanews.com/rss/rss29.xml",
-      "https://www.aldawlanews.com/rss/rss3.xml",
-      "https://www.aldawlanews.com/rss/rss30.xml",
-      "https://www.aldawlanews.com/rss/rss31.xml",
-      "https://www.aldawlanews.com/rss/rss32.xml",
-      "https://www.aldawlanews.com/rss/rss4.xml",
-      "https://www.aldawlanews.com/rss/rss6.xml",
-      "https://www.aldawlanews.com/rss/rss7.xml",
-      "https://www.aldawlanews.com/rss/rss8.xml"
+      "https://www.aldawlanews.com/rss/rss17.xml"
     ],
     "aleqtsad.org": [
       "https://www.aleqtsad.org/feed/"
     ],
     "alhadtha.com": [
-      "https://www.alhadtha.com/rss.aspx",
-      "https://www.alhadtha.com/rss/"
+      "https://www.alhadtha.com/rss/",
+      "https://www.alhadtha.com/rss.aspx"
     ],
     "aljarida.com": [
-      "https://www.aljarida.com/channels/albums/rss/",
-      "https://www.aljarida.com/channels/cases/rss/",
-      "https://www.aljarida.com/channels/economics/rss/",
-      "https://www.aljarida.com/channels/first_news/rss/",
-      "https://www.aljarida.com/channels/international/rss/",
       "https://www.aljarida.com/channels/latest_news/rss/",
       "https://www.aljarida.com/channels/latest_talks/rss/",
       "https://www.aljarida.com/channels/locals/rss/",
-      "https://www.aljarida.com/channels/makalat/rss/",
-      "https://www.aljarida.com/channels/parlement/rss/",
-      "https://www.aljarida.com/channels/sports/rss/",
       "https://www.aljarida.com/channels/technology/rss/",
-      "https://www.aljarida.com/channels/videos/rss/",
-      "https://www.aljarida.com/rssFeed/1"
+      "https://www.aljarida.com/channels/cases/rss/",
+      "https://www.aljarida.com/channels/albums/rss/",
+      "https://www.aljarida.com/channels/economics/rss/",
+      "https://www.aljarida.com/channels/first_news/rss/"
     ],
     "almogaz.com": [
       "https://almogaz.com/rss",
-      "https://almogaz.com/rss/art-culture",
-      "https://almogaz.com/rss/crime",
-      "https://almogaz.com/rss/economy",
+      "https://almogaz.com/rss/tech",
       "https://almogaz.com/rss/politics",
-      "https://almogaz.com/rss/sports",
+      "https://almogaz.com/rss/crime",
+      "https://almogaz.com/rss/art-culture",
+      "https://almogaz.com/rss/economy",
       "https://almogaz.com/rss/talk-show",
-      "https://almogaz.com/rss/tech"
+      "https://almogaz.com/rss/sports"
     ],
     "almontasaf.net": [
       "https://www.almontasaf.net/rss-16.xml",
@@ -110,10 +86,7 @@
       "https://www.bankygate.com/RSS/2",
       "https://www.bankygate.com/RSS/4",
       "https://www.bankygate.com/RSS/5",
-      "https://www.bankygate.com/RSS/54",
-      "https://www.bankygate.com/RSS/6",
-      "https://www.bankygate.com/RSS/7",
-      "https://www.bankygate.com/RSS/8"
+      "https://www.bankygate.com/RSS/54"
     ],
     "bisara7a.com": [
       "https://bisara7a.com/feed"
@@ -135,11 +108,11 @@
       "https://dailynewshungary.com/feed/"
     ],
     "economyplusme.com": [
-      "https://economyplusme.com/category/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/feed/",
-      "https://economyplusme.com/category/%D9%85%D9%84%D9%81%D8%A7%D8%AA/feed/",
+      "https://economyplusme.com/media/newsletter/feed/",
       "https://economyplusme.com/media/articles/feed/",
       "https://economyplusme.com/media/infographs/feed/",
-      "https://economyplusme.com/media/newsletter/feed/",
+      "https://economyplusme.com/category/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/feed/",
+      "https://economyplusme.com/category/%D9%85%D9%84%D9%81%D8%A7%D8%AA/feed/",
       "https://economyplusme.com/media/videos/feed/"
     ],
     "eg.usembassy.gov": [
@@ -152,7 +125,6 @@
       "https://eleqtisadenews.com/feed/"
     ],
     "elmwatin.com": [
-      "http://www.elmwatin.com/rss.aspx",
       "https://www.elmwatin.com/rss.aspx"
     ],
     "elnabaa.net": [
@@ -176,11 +148,7 @@
       "https://www.iskanmisr.com/RSS/3",
       "https://www.iskanmisr.com/RSS/3003",
       "https://www.iskanmisr.com/RSS/4",
-      "https://www.iskanmisr.com/RSS/5",
-      "https://www.iskanmisr.com/RSS/6",
-      "https://www.iskanmisr.com/RSS/7",
-      "https://www.iskanmisr.com/RSS/8",
-      "https://www.iskanmisr.com/RSS/9"
+      "https://www.iskanmisr.com/RSS/5"
     ],
     "islamonline.net": [
       "https://islamonline.net/feed/"
@@ -202,10 +170,10 @@
       "https://www.mwatan.news/rss.aspx"
     ],
     "news.halalkhalij.com": [
-      "https://halalkhalij.com/rss",
-      "https://halalkhalij.com/rss.html",
       "https://news.halalkhalij.com/rss",
-      "https://news.halalkhalij.com/rss.html"
+      "https://halalkhalij.com/rss",
+      "https://news.halalkhalij.com/rss.html",
+      "https://halalkhalij.com/rss.html"
     ],
     "pioneersmisr.com": [
       "https://pioneersmisr.com/feed/"
@@ -222,18 +190,7 @@
       "https://www.safqa.news/RSS/15",
       "https://www.safqa.news/RSS/16",
       "https://www.safqa.news/RSS/17",
-      "https://www.safqa.news/RSS/18",
-      "https://www.safqa.news/RSS/19",
-      "https://www.safqa.news/RSS/2",
-      "https://www.safqa.news/RSS/20",
-      "https://www.safqa.news/RSS/21",
-      "https://www.safqa.news/RSS/22",
-      "https://www.safqa.news/RSS/23",
-      "https://www.safqa.news/RSS/3",
-      "https://www.safqa.news/RSS/5",
-      "https://www.safqa.news/RSS/6",
-      "https://www.safqa.news/RSS/8",
-      "https://www.safqa.news/RSS/9"
+      "https://www.safqa.news/RSS/18"
     ],
     "satv.ma": [
       "https://satv.ma/feed"
@@ -251,8 +208,8 @@
       "https://www.ajnet.me/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"
     ],
     "www.akhbarak.net": [
-      "https://akhbarak.net/api/news.rss",
-      "https://akhbarak.net/api/top_news.rss"
+      "https://akhbarak.net/api/top_news.rss",
+      "https://akhbarak.net/api/news.rss"
     ],
     "www.akhbarelnaselyoum.com": [
       "https://akhbarelnaselyoum.com/feed"
@@ -265,48 +222,24 @@
       "https://www.aldawlanews.com/rss/rss13.xml",
       "https://www.aldawlanews.com/rss/rss15.xml",
       "https://www.aldawlanews.com/rss/rss16.xml",
-      "https://www.aldawlanews.com/rss/rss17.xml",
-      "https://www.aldawlanews.com/rss/rss19.xml",
-      "https://www.aldawlanews.com/rss/rss2.xml",
-      "https://www.aldawlanews.com/rss/rss21.xml",
-      "https://www.aldawlanews.com/rss/rss22.xml",
-      "https://www.aldawlanews.com/rss/rss23.xml",
-      "https://www.aldawlanews.com/rss/rss24.xml",
-      "https://www.aldawlanews.com/rss/rss26.xml",
-      "https://www.aldawlanews.com/rss/rss27.xml",
-      "https://www.aldawlanews.com/rss/rss28.xml",
-      "https://www.aldawlanews.com/rss/rss29.xml",
-      "https://www.aldawlanews.com/rss/rss3.xml",
-      "https://www.aldawlanews.com/rss/rss30.xml",
-      "https://www.aldawlanews.com/rss/rss31.xml",
-      "https://www.aldawlanews.com/rss/rss32.xml",
-      "https://www.aldawlanews.com/rss/rss4.xml",
-      "https://www.aldawlanews.com/rss/rss6.xml",
-      "https://www.aldawlanews.com/rss/rss7.xml",
-      "https://www.aldawlanews.com/rss/rss8.xml"
+      "https://www.aldawlanews.com/rss/rss17.xml"
     ],
     "www.aleqtsad.org": [
       "https://www.aleqtsad.org/feed/"
     ],
     "www.alhadtha.com": [
-      "https://www.alhadtha.com/rss.aspx",
-      "https://www.alhadtha.com/rss/"
+      "https://www.alhadtha.com/rss/",
+      "https://www.alhadtha.com/rss.aspx"
     ],
     "www.aljarida.com": [
-      "https://www.aljarida.com/channels/albums/rss/",
-      "https://www.aljarida.com/channels/cases/rss/",
-      "https://www.aljarida.com/channels/economics/rss/",
-      "https://www.aljarida.com/channels/first_news/rss/",
-      "https://www.aljarida.com/channels/international/rss/",
       "https://www.aljarida.com/channels/latest_news/rss/",
       "https://www.aljarida.com/channels/latest_talks/rss/",
       "https://www.aljarida.com/channels/locals/rss/",
-      "https://www.aljarida.com/channels/makalat/rss/",
-      "https://www.aljarida.com/channels/parlement/rss/",
-      "https://www.aljarida.com/channels/sports/rss/",
       "https://www.aljarida.com/channels/technology/rss/",
-      "https://www.aljarida.com/channels/videos/rss/",
-      "https://www.aljarida.com/rssFeed/1"
+      "https://www.aljarida.com/channels/cases/rss/",
+      "https://www.aljarida.com/channels/albums/rss/",
+      "https://www.aljarida.com/channels/economics/rss/",
+      "https://www.aljarida.com/channels/first_news/rss/"
     ],
     "www.almontasaf.net": [
       "https://www.almontasaf.net/rss-12.xml",
@@ -329,40 +262,31 @@
       "https://www.bankygate.com/RSS/2",
       "https://www.bankygate.com/RSS/3",
       "https://www.bankygate.com/RSS/31",
-      "https://www.bankygate.com/RSS/4",
-      "https://www.bankygate.com/RSS/5",
-      "https://www.bankygate.com/RSS/51",
-      "https://www.bankygate.com/RSS/53",
-      "https://www.bankygate.com/RSS/54",
-      "https://www.bankygate.com/RSS/6",
-      "https://www.bankygate.com/RSS/7",
-      "https://www.bankygate.com/RSS/8"
+      "https://www.bankygate.com/RSS/4"
     ],
     "www.bna.bh": [
       "https://www.bna.bh/GenerateRssFeed.aspx?categoryId=153",
       "https://www.bna.bh/en/GenerateRssFeed.aspx?categoryId=155"
     ],
     "www.btolat.com": [
-      "https://www.btolat.com/RSS/videosfeed?leagueid=1204",
-      "https://www.btolat.com/rss/Professionalsfeed",
       "https://www.btolat.com/rss/newsfeed",
+      "https://www.btolat.com/rss/Professionalsfeed",
       "https://www.btolat.com/rss/sectionnewsxml",
-      "https://www.btolat.com/rss/videosfeed"
+      "https://www.btolat.com/rss/videosfeed",
+      "https://www.btolat.com/RSS/videosfeed?leagueid=1204"
     ],
     "www.chronicle.co.zw": [
       "https://www.chronicle.co.zw/feed/",
       "https://www.chronicle.co.zw/subscribe/feed/"
     ],
     "www.cnewsarab.com": [
-      "https://www.cnewsarab.com/feed",
-      "https://www.cnewsarab.com/feed/"
+      "https://www.cnewsarab.com/feed"
     ],
     "www.elaosboa.com": [
       "https://www.elaosboa.com/feed/",
       "https://www.elaosboa.com/rss.asp"
     ],
     "www.elmwatin.com": [
-      "http://www.elmwatin.com/rss.aspx",
       "https://www.elmwatin.com/rss.aspx"
     ],
     "www.elnabaa.net": [
@@ -383,11 +307,7 @@
       "https://www.iskanmisr.com/RSS/3",
       "https://www.iskanmisr.com/RSS/3003",
       "https://www.iskanmisr.com/RSS/4",
-      "https://www.iskanmisr.com/RSS/5",
-      "https://www.iskanmisr.com/RSS/6",
-      "https://www.iskanmisr.com/RSS/7",
-      "https://www.iskanmisr.com/RSS/8",
-      "https://www.iskanmisr.com/RSS/9"
+      "https://www.iskanmisr.com/RSS/5"
     ],
     "www.manutd.com": [
       "https://www.manutd.com/Feeds/NewsSecondRSSFeed"
@@ -407,37 +327,7 @@
       "https://www.safqa.news/RSS/15",
       "https://www.safqa.news/RSS/16",
       "https://www.safqa.news/RSS/17",
-      "https://www.safqa.news/RSS/18",
-      "https://www.safqa.news/RSS/19",
-      "https://www.safqa.news/RSS/2",
-      "https://www.safqa.news/RSS/20",
-      "https://www.safqa.news/RSS/21",
-      "https://www.safqa.news/RSS/22",
-      "https://www.safqa.news/RSS/23",
-      "https://www.safqa.news/RSS/3",
-      "https://www.safqa.news/RSS/5",
-      "https://www.safqa.news/RSS/6",
-      "https://www.safqa.news/RSS/8",
-      "https://www.safqa.news/RSS/9",
-      "https://www.safqa.news:443/RSS/-1",
-      "https://www.safqa.news:443/RSS/1",
-      "https://www.safqa.news:443/RSS/13",
-      "https://www.safqa.news:443/RSS/14",
-      "https://www.safqa.news:443/RSS/15",
-      "https://www.safqa.news:443/RSS/16",
-      "https://www.safqa.news:443/RSS/17",
-      "https://www.safqa.news:443/RSS/18",
-      "https://www.safqa.news:443/RSS/19",
-      "https://www.safqa.news:443/RSS/2",
-      "https://www.safqa.news:443/RSS/20",
-      "https://www.safqa.news:443/RSS/21",
-      "https://www.safqa.news:443/RSS/22",
-      "https://www.safqa.news:443/RSS/23",
-      "https://www.safqa.news:443/RSS/3",
-      "https://www.safqa.news:443/RSS/5",
-      "https://www.safqa.news:443/RSS/6",
-      "https://www.safqa.news:443/RSS/8",
-      "https://www.safqa.news:443/RSS/9"
+      "https://www.safqa.news/RSS/18"
     ],
     "www.vga4a.com": [
       "https://www.vga4a.com/feed"

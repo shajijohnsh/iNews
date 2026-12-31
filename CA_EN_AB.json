@@ -1,8 +1,9 @@
 {
   "country_code": "CA",
   "language_code": "EN",
+  "state_code": "AB",
   "total_domains": 11,
-  "total_feeds": 26,
+  "total_feeds": 18,
   "feeds": {
     "bmcnews.org": [
       "https://bmcnews.org/rss"
@@ -11,21 +12,13 @@
       "https://claresholmlocalpress.ca/feed/"
     ],
     "drumhellermail.com": [
+      "https://feeds.feedburner.com/",
       "https://www.drumhellermail.com/?format=feed&type=rss",
-      "https://www.drumhellermail.com/?format=feed&type=atom",
-      "https://feeds.feedburner.com/",
-      "https://feeds.feedburner.com/",
-      "https://feeds.feedburner.com/",
-      "https://feeds.feedburner.com/",
-      "https://feeds.feedburner.com/",
-      "https://feeds.feedburner.com/",
-      "https://feeds.feedburner.com/",
-      "https://feeds.feedburner.com/",
-      "https://feeds.feedburner.com/"
+      "https://www.drumhellermail.com/?format=feed&type=atom"
     ],
     "ecareview.com": [
-      "https://ecareview.com/feed/",
-      "https://ecareview.com/home/feed/"
+      "https://ecareview.com/home/feed/",
+      "https://ecareview.com/feed/"
     ],
     "meridiansource.ca": [
       "https://meridiansource.ca/feed/"
@@ -42,8 +35,8 @@
       "https://thegauntlet.ca/feed/"
     ],
     "thenuggetonline.com": [
-      "https://thenuggetonline.com/feed/",
-      "https://thenuggetonline.com/home-page/feed/"
+      "https://thenuggetonline.com/home-page/feed/",
+      "https://thenuggetonline.com/feed/"
     ],
     "thereflector.ca": [
       "https://www.thereflector.ca/feed/"

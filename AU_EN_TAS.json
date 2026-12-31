@@ -1,8 +1,9 @@
 {
   "country_code": "AU",
   "language_code": "EN",
+  "state_code": "TAS",
   "total_domains": 8,
-  "total_feeds": 10,
+  "total_feeds": 9,
   "feeds": {
     "brightoncommunitynews.com.au": [
       "https://brightoncommunitynews.com.au/feed/"
@@ -24,8 +25,7 @@
     ],
     "tasmaniantimes.com": [
       "https://tasmaniantimes.com/feed/",
-      "https://tasmaniantimes.com/feed/atom/",
-      "https://tasmaniantimes.com/feed/"
+      "https://tasmaniantimes.com/feed/atom/"
     ],
     "togatus.com.au": [
       "https://togatus.com.au/rss/"

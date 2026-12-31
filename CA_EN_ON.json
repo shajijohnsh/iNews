@@ -1,8 +1,9 @@
 {
   "country_code": "CA",
   "language_code": "EN",
-  "total_domains": 12,
-  "total_feeds": 13,
+  "state_code": "ON",
+  "total_domains": 11,
+  "total_feeds": 12,
   "feeds": {
     "chroniclejournal.com": [
       "http://www.chroniclejournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -12,9 +13,6 @@
     ],
     "fftimes.com": [
       "https://fftimes.com/feed/"
-    ],
-    "glengarrynews.ca": [
-      "https://glengarry.substack.com/feed"
     ],
     "kenoraminerandnews.com": [
       "http://www.kenoraminerandnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

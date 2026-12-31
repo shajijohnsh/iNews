@@ -2,7 +2,7 @@
   "country_code": "AD",
   "language_code": "EN",
   "total_domains": 6,
-  "total_feeds": 11,
+  "total_feeds": 10,
   "feeds": {
     "andorradifusio.ad": [
       "https://www.andorradifusio.ad/xml/noticies_destacades_rtva"
@@ -12,8 +12,8 @@
       "https://www.ara.ad/rss/latest/"
     ],
     "bondia.ad": [
-      "https://www.bondia.ad/rss-full-factiva.xml",
-      "https://www.bondia.ad/rss.xml"
+      "https://www.bondia.ad/rss.xml",
+      "https://www.bondia.ad/rss-full-factiva.xml"
     ],
     "diariandorra.ad": [
       "https://www.diariandorra.ad/rss",
@@ -24,8 +24,7 @@
       "https://elperiodic.ad/feed/"
     ],
     "forum.ad": [
-      "https://forum.ad/feed/",
-      "http://forum.ad/feed/"
+      "https://forum.ad/feed/"
     ]
   }
 }

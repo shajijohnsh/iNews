@@ -1,14 +1,37 @@
 {
   "country_code": "CD",
   "language_code": "FR",
-  "total_domains": 5,
-  "total_feeds": 5,
+  "total_domains": 13,
+  "total_feeds": 15,
   "feeds": {
+    "7sur7.cd": [
+      "https://news.google.com/rss/search?q=site:7sur7.cd&hl=fr&gl=CD&ceid=CD:fr"
+    ],
+    "acp.cd": [
+      "https://news.google.com/rss/search?q=site:acp.cd&hl=fr&gl=CD&ceid=CD:fr"
+    ],
+    "actualite.cd": [
+      "https://actualite.cd/rss.xml",
+      "https://actualite.cd/feed"
+    ],
     "avere-france.org": [
       "https://www.avere-france.org/feed/"
     ],
+    "deskeco.com": [
+      "https://deskeco.com/rss.xml"
+    ],
+    "mediacongo.net": [
+      "https://news.google.com/rss/search?q=site:mediacongo.net&hl=fr&gl=CD&ceid=CD:fr"
+    ],
     "montres-de-luxe.com": [
       "https://www.montres-de-luxe.com/index.php?preaction=rss"
+    ],
+    "politico.cd": [
+      "https://beto.cd/feed/"
+    ],
+    "radiookapi.net": [
+      "https://www.radiookapi.net/rss.xml",
+      "https://www.radiookapi.net/feed/"
     ],
     "www.avere-france.org": [
       "https://www.avere-france.org/feed/"
@@ -18,6 +41,9 @@
     ],
     "www.pressreader.com": [
       "https://blog.pressreader.com/rss.xml"
+    ],
+    "zoom-eco.net": [
+      "https://news.google.com/rss/search?q=site:zoom-eco.net&hl=fr&gl=CD&ceid=CD:fr"
     ]
   }
 }

@@ -2,7 +2,7 @@
   "country_code": "BY",
   "language_code": "EN",
   "total_domains": 21,
-  "total_feeds": 75,
+  "total_feeds": 39,
   "feeds": {
     "aif.by": [
       "https://aif.by/rss/all.php"
@@ -33,8 +33,8 @@
       "https://www.gs.by/rss.xml"
     ],
     "minsknews.by": [
-      "https://minsknews.by/news-list/blog-post/feed/",
-      "https://minsknews.by/news-list/main/feed/"
+      "https://minsknews.by/news-list/main/feed/",
+      "https://minsknews.by/news-list/blog-post/feed/"
     ],
     "nashaniva.com": [
       "https://nashaniva.com/rss-ca/707/",
@@ -44,52 +44,17 @@
       "https://nashaniva.com/rss-ca/711/",
       "https://nashaniva.com/rss-ca/712/",
       "https://nashaniva.com/rss-ca/713/",
-      "https://nashaniva.com/rss-ca/714/",
-      "https://nashaniva.com/rss-ca/715/",
-      "https://nashaniva.com/rss-ca/716/",
-      "https://nashaniva.com/rss-ca/717/",
-      "https://nashaniva.com/rss-ca/718/",
-      "https://nashaniva.com/rss-ca/615/",
-      "https://nashaniva.com/ru/rss-rt/1/",
-      "https://nashaniva.com/ru/rss-rt/2/",
-      "https://nashaniva.com/rss-ca/706/",
-      "https://nashaniva.com/rss-ca/584/",
-      "https://nashaniva.com/rss-ca/611/",
-      "https://nashaniva.com/ru/rss-rt/3/",
-      "https://nashaniva.com/rss-ca/566/",
-      "https://nashaniva.com/rss-ca/691/",
-      "https://nashaniva.com/rss-ca/619/",
-      "https://nashaniva.com/rss-ca/643/",
-      "https://nashaniva.com/rss-ca/602/",
-      "https://nashaniva.com/rss-ca/612/",
-      "https://nashaniva.com/rss-ca/622/",
-      "https://nashaniva.com/rss-ca/623/",
-      "https://nashaniva.com/rss-ca/624/",
-      "https://nashaniva.com/rss-ca/625/",
-      "https://nashaniva.com/rss-ca/629/",
-      "https://nashaniva.com/rss-ca/639/",
-      "https://nashaniva.com/rss-ca/640/",
-      "https://nashaniva.com/rss-ca/646/",
-      "https://nashaniva.com/rss-ca/647/",
-      "https://nashaniva.com/rss-ca/651/",
-      "https://nashaniva.com/rss-ca/652/",
-      "https://nashaniva.com/rss-ca/658/",
-      "https://nashaniva.com/rss-ca/672/",
-      "https://nashaniva.com/rss-ca/685/",
-      "https://nashaniva.com/rss-ca/700/",
-      "https://nashaniva.com/ru/rss-rt/4/",
-      "https://nashaniva.com/ru/rss-rt/5/"
+      "https://nashaniva.com/rss-ca/714/"
     ],
     "neg.by": [
-      "https://neg.by/rss/",
-      "https://neg.by/rss"
+      "https://neg.by/rss/"
     ],
     "novychas.org": [
       "https://novychas.org/feed"
     ],
     "nv-online.info": [
-      "https://www.nv-online.info/feed",
-      "https://nv-online.info/feed"
+      "https://nv-online.info/feed",
+      "https://www.nv-online.info/feed"
     ],
     "sb.by": [
       "https://www.sb.by/articles/rss/"
@@ -118,8 +83,7 @@
       "https://zviazda.by/ru/taxonomy/term/133/feed",
       "https://zviazda.by/be/taxonomy/term/114742/feed",
       "https://zviazda.by/be/taxonomy/term/84091/feed",
-      "https://zviazda.by/en/taxonomy/term/84091/feed",
-      "https://zviazda.by/ru/taxonomy/term/84091/feed"
+      "https://zviazda.by/en/taxonomy/term/84091/feed"
     ]
   }
 }

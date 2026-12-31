@@ -1,15 +1,24 @@
 {
   "country_code": "BN",
   "language_code": "EN",
-  "total_domains": 2,
-  "total_feeds": 3,
+  "total_domains": 5,
+  "total_feeds": 6,
   "feeds": {
     "borneobulletin.com.bn": [
       "https://borneobulletin.com.bn/category/national/feed/",
       "https://borneobulletin.com.bn/feed/"
     ],
+    "brudirect.com": [
+      "https://news.google.com/rss/search?q=site:brudirect.com&hl=en&gl=BN&ceid=BN:en"
+    ],
     "mediapermata.com.bn": [
       "https://mediapermata.com.bn/feed/"
+    ],
+    "rtbnews.rtb.gov.bn": [
+      "https://news.google.com/rss/search?q=site:rtbnews.rtb.gov.bn&hl=en&gl=BN&ceid=BN:en"
+    ],
+    "thescoop.co": [
+      "https://thescoop.co/feed/"
     ]
   }
 }
