@@ -2,7 +2,7 @@
   "country_code": "LU",
   "language_code": "FR",
   "total_domains": 11,
-  "total_feeds": 76,
+  "total_feeds": 35,
   "feeds": {
     "elcompanies.com": [
       "https://www.elcompanies.com/en/rss/events-and-presentations",
@@ -10,75 +10,36 @@
     ],
     "feeds.aeroweb-fr.net": [
       "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite_actualites",
       "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite_breves",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite_chroniques",
       "http://feeds.aeroweb-fr.net/aerowebfrnet_agenda",
       "http://feeds.aeroweb-fr.net/aerowebfrnet_appareils",
       "http://feeds.aeroweb-fr.net/aerowebfrnet_biographies",
       "http://feeds.aeroweb-fr.net/aerowebfrnet_depeches",
       "http://feeds.aeroweb-fr.net/aerowebfrnet_dossiers",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_evenements",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_forum",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias_audios",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias_documents",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias_images",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias_videos",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_podcast"
+      "http://feeds.aeroweb-fr.net/aerowebfrnet_evenements"
     ],
     "gouvernement.lu": [
-      "https://gouvernement.lu/content/gouvernement/fr/actualites/toutes_actualites.rss",
-      "https://gouvernement.lu/fr/actualites/toutes_actualites.rss"
+      "https://gouvernement.lu/fr/actualites/toutes_actualites.rss",
+      "https://gouvernement.lu/content/gouvernement/fr/actualites/toutes_actualites.rss"
     ],
     "lebigdata.fr": [
       "https://www.lebigdata.fr/feed",
-      "https://www.lebigdata.fr/intelligence-artificielle/feed",
-      "https://www.lebigdata.fr/securite/feed"
+      "https://www.lebigdata.fr/securite/feed",
+      "https://www.lebigdata.fr/intelligence-artificielle/feed"
     ],
     "lequotidien.lu": [
-      "http://www.lequotidien.lu/feed/",
-      "https://lequotidien.lu/feed/"
+      "https://lequotidien.lu/feed/",
+      "http://www.lequotidien.lu/feed/"
     ],
     "virgule.lu": [
       "https://www.virgule.lu/rss"
     ],
     "www.aeroweb-fr.net": [
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite_actualites",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite_breves",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite_chroniques",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_actualite_interviews",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_agenda",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_appareils",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_biographies",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_depeches",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_dossiers",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_evenements",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_forum",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias_audios",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias_documents",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias_images",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_medias_videos",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_podcast",
-      "http://feeds.aeroweb-fr.net/aerowebfrnet_sondages",
-      "https://www.aeroweb-fr.net/rss/actualites-actualites.xml",
-      "https://www.aeroweb-fr.net/rss/actualites-breves.xml",
-      "https://www.aeroweb-fr.net/rss/actualites-chroniques.xml",
-      "https://www.aeroweb-fr.net/rss/actualites-interviews.xml",
-      "https://www.aeroweb-fr.net/rss/actualites.xml",
       "https://www.aeroweb-fr.net/rss/agenda.xml",
-      "https://www.aeroweb-fr.net/rss/biographies.xml",
       "https://www.aeroweb-fr.net/rss/depeches.xml",
       "https://www.aeroweb-fr.net/rss/dossiers.xml",
-      "https://www.aeroweb-fr.net/rss/evenements.xml",
       "https://www.aeroweb-fr.net/rss/fiches.xml",
       "https://www.aeroweb-fr.net/rss/forum.xml",
-      "https://www.aeroweb-fr.net/rss/medias-audios.xml",
-      "https://www.aeroweb-fr.net/rss/medias-documents.xml",
-      "https://www.aeroweb-fr.net/rss/medias-images.xml",
-      "https://www.aeroweb-fr.net/rss/medias-videos.xml",
       "https://www.aeroweb-fr.net/rss/medias.xml",
       "https://www.aeroweb-fr.net/rss/sondages.xml",
       "https://www.aeroweb-fr.net/rss/tout.xml"
@@ -89,15 +50,13 @@
     ],
     "www.lebigdata.fr": [
       "https://www.lebigdata.fr/feed",
-      "https://www.lebigdata.fr/intelligence-artificielle/feed",
-      "https://www.lebigdata.fr/securite/feed"
+      "https://www.lebigdata.fr/securite/feed",
+      "https://www.lebigdata.fr/intelligence-artificielle/feed"
     ],
     "www.thalesgroup.com": [
-      "https://decisivemoments.podigee.io/feed/mp3",
-      "https://thalesgroup.podigee.io/feed/mp3",
+      "https://www.thalesgroup.com/fr/feeds/press-room/rss.xml",
       "https://www.thalesgroup.com/en/feed/articles-all-news/rss.xml",
-      "https://www.thalesgroup.com/en/feeds/press-room/rss.xml?fid=249&taxGroup101=101&taxGroup102=102",
-      "https://www.thalesgroup.com/fr/feeds/press-room/rss.xml"
+      "https://www.thalesgroup.com/en/feeds/press-room/rss.xml?fid=249&taxGroup101=101&taxGroup102=102"
     ],
     "www.virgule.lu": [
       "https://www.virgule.lu/rss"

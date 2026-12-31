@@ -1,33 +1,24 @@
 {
   "country_code": "LU",
   "language_code": "DE",
-  "total_domains": 9,
-  "total_feeds": 42,
+  "total_domains": 8,
+  "total_feeds": 28,
   "feeds": {
     "e-commerce-magazin.de": [
-      "https://www.e-commerce-magazin.de/atom/news.xml",
       "https://www.e-commerce-magazin.de/feed/",
-      "https://www.e-commerce-magazin.de/feed/mp3/",
-      "https://www.e-commerce-magazin.de/rss/news.xml"
-    ],
-    "e-commerce-magazin.de:443": [
-      "https://www.e-commerce-magazin.de:443/atom/news.xml",
-      "https://www.e-commerce-magazin.de:443/rss/news.xml"
+      "https://www.e-commerce-magazin.de/atom/news.xml",
+      "https://www.e-commerce-magazin.de/rss/news.xml",
+      "https://www.e-commerce-magazin.de/feed/mp3/"
     ],
     "lessentiel.lu": [
+      "http://www.lessentiel.lu/rss/news.tmpl",
       "http://www.lessentiel.lu/rss/cinema.tmpl",
       "http://www.lessentiel.lu/rss/concours.tmpl",
       "http://www.lessentiel.lu/rss/economie.tmpl",
       "http://www.lessentiel.lu/rss/front.tmpl",
       "http://www.lessentiel.lu/rss/front_de.tmpl",
       "http://www.lessentiel.lu/rss/hitech.tmpl",
-      "http://www.lessentiel.lu/rss/lifestyle.tmpl",
-      "http://www.lessentiel.lu/rss/luxembourg.tmpl",
-      "http://www.lessentiel.lu/rss/musique.tmpl",
-      "http://www.lessentiel.lu/rss/news.tmpl",
-      "http://www.lessentiel.lu/rss/people.tmpl",
-      "http://www.lessentiel.lu/rss/sport.tmpl",
-      "http://www.lessentiel.lu/rss/video.tmpl"
+      "http://www.lessentiel.lu/rss/lifestyle.tmpl"
     ],
     "nw-ihk.de": [
       "https://www.nw-ihk.de/feed/"
@@ -39,27 +30,20 @@
       "https://wirtschaft.eifel.info/feed/"
     ],
     "www.e-commerce-magazin.de": [
-      "https://www.e-commerce-magazin.de/atom/news.xml",
       "https://www.e-commerce-magazin.de/feed/",
-      "https://www.e-commerce-magazin.de/feed/mp3/",
+      "https://www.e-commerce-magazin.de/atom/news.xml",
       "https://www.e-commerce-magazin.de/rss/news.xml",
-      "https://www.e-commerce-magazin.de:443/atom/news.xml",
-      "https://www.e-commerce-magazin.de:443/rss/news.xml"
+      "https://www.e-commerce-magazin.de/feed/mp3/"
     ],
     "www.lessentiel.lu": [
+      "http://www.lessentiel.lu/rss/news.tmpl",
       "http://www.lessentiel.lu/rss/cinema.tmpl",
       "http://www.lessentiel.lu/rss/concours.tmpl",
       "http://www.lessentiel.lu/rss/economie.tmpl",
       "http://www.lessentiel.lu/rss/front.tmpl",
       "http://www.lessentiel.lu/rss/front_de.tmpl",
       "http://www.lessentiel.lu/rss/hitech.tmpl",
-      "http://www.lessentiel.lu/rss/lifestyle.tmpl",
-      "http://www.lessentiel.lu/rss/luxembourg.tmpl",
-      "http://www.lessentiel.lu/rss/musique.tmpl",
-      "http://www.lessentiel.lu/rss/news.tmpl",
-      "http://www.lessentiel.lu/rss/people.tmpl",
-      "http://www.lessentiel.lu/rss/sport.tmpl",
-      "http://www.lessentiel.lu/rss/video.tmpl"
+      "http://www.lessentiel.lu/rss/lifestyle.tmpl"
     ],
     "www.volkswagen-group.com": [
       "https://www.volkswagen-group.com/en/feeds/press-releases"

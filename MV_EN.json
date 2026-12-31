@@ -1,9 +1,15 @@
 {
   "country_code": "MV",
   "language_code": "EN",
-  "total_domains": 3,
-  "total_feeds": 4,
+  "total_domains": 9,
+  "total_feeds": 11,
   "feeds": {
+    "avas.mv": [
+      "https://news.google.com/rss/search?q=site:avas.mv&hl=en&gl=MV&ceid=MV:en"
+    ],
+    "edition.mv": [
+      "https://news.google.com/rss/search?q=site:edition.mv&hl=en&gl=MV&ceid=MV:en"
+    ],
     "maldivesindependent.com": [
       "https://maldivesindependent.com/api/rss",
       "https://maldivesindependent.com/api/rss/news"
@@ -11,8 +17,21 @@
     "maldivestimes.com": [
       "https://maldivestimes.com/feed/"
     ],
+    "mihaaru.com": [
+      "https://news.google.com/rss/search?q=site:mihaaru.com&hl=en&gl=MV&ceid=MV:en"
+    ],
     "mvhotels.travel": [
       "https://www.mvhotels.travel/feed.xml"
+    ],
+    "psmnews.mv": [
+      "https://psmnews.mv/feed",
+      "https://psmnews.mv/feed/"
+    ],
+    "raajje.mv": [
+      "https://news.google.com/rss/search?q=site:raajje.mv&hl=en&gl=MV&ceid=MV:en"
+    ],
+    "sun.mv": [
+      "https://news.google.com/rss/search?q=site:sun.mv&hl=en&gl=MV&ceid=MV:en"
     ]
   }
 }

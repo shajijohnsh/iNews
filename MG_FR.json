@@ -1,7 +1,27 @@
 {
   "country_code": "MG",
   "language_code": "FR",
-  "total_domains": 0,
-  "total_feeds": 0,
-  "feeds": {}
+  "total_domains": 6,
+  "total_feeds": 7,
+  "feeds": {
+    "2424.mg": [
+      "https://www.2424.mg/feed"
+    ],
+    "lagazette-dgi.com": [
+      "https://news.google.com/rss/search?q=site:lagazette-dgi.com&hl=fr&gl=MG&ceid=MG:fr"
+    ],
+    "laverite.mg": [
+      "https://news.google.com/rss/search?q=site:laverite.mg&hl=fr&gl=MG&ceid=MG:fr"
+    ],
+    "lexpress.mg": [
+      "https://www.lexpress.mg/feeds/posts/default",
+      "https://www.lexpress.mg/feeds/posts/default?alt=rss"
+    ],
+    "midi-madagasikara.mg": [
+      "https://midi-madagasikara.mg/feed/"
+    ],
+    "newsmada.com": [
+      "https://newsmada.com/feed/"
+    ]
+  }
 }

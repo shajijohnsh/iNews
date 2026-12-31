@@ -2,7 +2,7 @@
   "country_code": "MA",
   "language_code": "FR",
   "total_domains": 110,
-  "total_feeds": 241,
+  "total_feeds": 195,
   "feeds": {
     "2m.ma": [
       "https://2m.ma/ar/une.xml",
@@ -12,8 +12,8 @@
       "https://www.agenceafrique.com/feed"
     ],
     "alaan.ma": [
-      "https://alaan.ma/?feed=comments-rss2",
-      "https://alaan.ma/?feed=rss2"
+      "https://alaan.ma/?feed=rss2",
+      "https://alaan.ma/?feed=comments-rss2"
     ],
     "amadalamazigh.press.ma": [
       "https://amadalamazigh.press.ma/feed/"
@@ -22,19 +22,14 @@
       "https://api.outremers360.com/rss/fil-info.xml"
     ],
     "aquitaineonline.com": [
-      "http://www.aquitaineonline.com/actualites-en-aquitaine/landes/feed/rss/",
-      "http://www.aquitaineonline.com/actualites-en-aquitaine/nature-et-environnement/feed/rss/",
-      "https://www.aquitaineonline.com/actualites-en-aquitaine/landes/feed/rss/"
+      "https://www.aquitaineonline.com/actualites-en-aquitaine/landes/feed/rss/",
+      "http://www.aquitaineonline.com/actualites-en-aquitaine/nature-et-environnement/feed/rss/"
     ],
     "aujourdhui.ma": [
-      "http://aujourdhui.ma/category/economie/feed",
-      "http://aujourdhui.ma/category/faits-divers/feed",
-      "http://aujourdhui.ma/category/politique/feed",
-      "http://aujourdhui.ma/feed",
+      "https://aujourdhui.ma/feed",
       "https://aujourdhui.ma/category/economie/feed",
       "https://aujourdhui.ma/category/faits-divers/feed",
       "https://aujourdhui.ma/category/politique/feed",
-      "https://aujourdhui.ma/feed",
       "https://aujourdhui.ma/feed/rdf"
     ],
     "bladi.net": [
@@ -77,14 +72,12 @@
       "https://www.express-dz.com/feed/"
     ],
     "femmesdumaroc.com": [
-      "http://femmesdumaroc.com/feed",
       "https://femmesdumaroc.com/feed"
     ],
     "fr.hespress.com": [
       "https://fr.hespress.com/feed"
     ],
     "fr.le360.ma": [
-      "http://fr.le360.ma/rss/",
       "https://fr.le360.ma/rss/"
     ],
     "geotribune.com": [
@@ -94,7 +87,6 @@
       "https://gomet.net/feed/"
     ],
     "h24info.ma": [
-      "http://www.h24info.ma/feed/",
       "https://www.h24info.ma/feed/"
     ],
     "idea.int": [
@@ -136,48 +128,31 @@
       "https://ledesk.ma/feed/"
     ],
     "lematin.ma": [
-      "https://lematin.ma/feed-rss/activites-royales.xml",
-      "https://lematin.ma/feed-rss/articles.xml",
-      "https://lematin.ma/feed-rss/culture.xml",
-      "https://lematin.ma/feed-rss/eco-actu.xml",
-      "https://lematin.ma/feed-rss/eco-analyse.xml",
-      "https://lematin.ma/feed-rss/eco-entreprise.xml",
-      "https://lematin.ma/feed-rss/eco-monde.xml",
-      "https://lematin.ma/feed-rss/economie.xml",
-      "https://lematin.ma/feed-rss/emploi.xml",
-      "https://lematin.ma/feed-rss/hi-tech.xml",
-      "https://lematin.ma/feed-rss/lifestyle.xml",
-      "https://lematin.ma/feed-rss/opinions.xml",
-      "https://lematin.ma/feed-rss/regions.xml",
-      "https://lematin.ma/feed-rss/societe.xml",
-      "https://lematin.ma/feed-rss/videos.xml",
       "https://lematin.ma/rssFeed/0",
-      "https://lematin.ma/rssFeed/128",
       "https://lematin.ma/rssFeed/2",
       "https://lematin.ma/rssFeed/26",
       "https://lematin.ma/rssFeed/31",
       "https://lematin.ma/rssFeed/32",
       "https://lematin.ma/rssFeed/4",
-      "https://lematin.ma/rssFeed/9"
+      "https://lematin.ma/rssFeed/9",
+      "https://lematin.ma/feed-rss/articles.xml"
     ],
     "lepetitjournal.net": [
       "https://www.lepetitjournal.net/feed/"
     ],
     "leseco.ma": [
-      "https://leseco.ma/feed",
-      "https://leseco.ma/feed/"
+      "https://leseco.ma/feed"
     ],
     "lesiteinfo.com": [
       "https://www.lesiteinfo.com/feed"
     ],
     "lexpressiondz.com": [
-      "http://lexpressiondz.com/feeds/index.rssi",
       "https://lexpressiondz.com/feeds/index.rssi",
       "https://www.lexpressiondz.com/feeds/index.rssi"
     ],
     "libe.ma": [
-      "https://www.libe.ma/index.php?preaction=rss",
       "https://www.libe.ma/xml/atom.xml",
+      "https://www.libe.ma/index.php?preaction=rss",
       "https://www.libe.ma/xml/syndication.rss"
     ],
     "libnanews.com": [
@@ -187,11 +162,11 @@
       "https://linformation.ma/feed/1/20"
     ],
     "lnt.ma": [
-      "https://lnt.ma/author/musique-blog-musique/feed/",
-      "https://lnt.ma/author/photodujour-blog/feed/",
+      "https://lnt.ma/feed/",
       "https://lnt.ma/author/trailer-blog/feed/",
       "https://lnt.ma/categorie/blogs-fr/feed/",
-      "https://lnt.ma/feed/"
+      "https://lnt.ma/author/musique-blog-musique/feed/",
+      "https://lnt.ma/author/photodujour-blog/feed/"
     ],
     "lopinion.ma": [
       "https://www.lopinion.ma/xml/atom.xml",
@@ -213,8 +188,8 @@
       "https://www.mediabask.eus/en/rss/news.rss",
       "https://www.mediabask.eus/es/rss/news.rss",
       "https://www.mediabask.eus/eu/rss/news.rss",
-      "https://www.mediabask.eus/eu/rss/sections/mediabask.rss",
-      "https://www.mediabask.eus/fr/rss/news.rss"
+      "https://www.mediabask.eus/fr/rss/news.rss",
+      "https://www.mediabask.eus/eu/rss/sections/mediabask.rss"
     ],
     "medias24.com": [
       "https://medias24.com/feed/",
@@ -251,8 +226,8 @@
     ],
     "rse-magazine.com": [
       "https://www.rse-magazine.com/feed/",
-      "https://www.rse-magazine.com/index.php?preaction=rss",
       "https://www.rse-magazine.com/xml/atom.xml",
+      "https://www.rse-magazine.com/index.php?preaction=rss",
       "https://www.rse-magazine.com/xml/syndication.rss"
     ],
     "rue89bordeaux.com": [
@@ -262,7 +237,6 @@
       "https://www.sante-sur-le-net.com/feed/"
     ],
     "techno-science.net": [
-      "https://www.techno-science.net/include/bonsplans.xml",
       "https://www.techno-science.net/include/news.xml",
       "https://www.techno-science.net/include/news10.xml",
       "https://www.techno-science.net/include/news11.xml",
@@ -270,25 +244,18 @@
       "https://www.techno-science.net/include/news13.xml",
       "https://www.techno-science.net/include/news14.xml",
       "https://www.techno-science.net/include/news20.xml",
-      "https://www.techno-science.net/include/news24.xml",
-      "https://www.techno-science.net/include/news25.xml",
-      "https://www.techno-science.net/include/news27.xml",
-      "https://www.techno-science.net/include/news6.xml",
-      "https://www.techno-science.net/include/news7.xml",
-      "https://www.techno-science.net/include/news8.xml",
-      "https://www.techno-science.net/include/news9.xml"
+      "https://www.techno-science.net/include/news24.xml"
     ],
     "telquel.ma": [
-      "https://telquel.ma/categorie/maroc/politique/feed",
-      "https://telquel.ma/feed"
+      "https://telquel.ma/feed",
+      "https://telquel.ma/categorie/maroc/politique/feed"
     ],
     "www.agenceafrique.com": [
       "https://www.agenceafrique.com/feed"
     ],
     "www.aquitaineonline.com": [
-      "http://www.aquitaineonline.com/actualites-en-aquitaine/landes/feed/rss/",
-      "http://www.aquitaineonline.com/actualites-en-aquitaine/nature-et-environnement/feed/rss/",
-      "https://www.aquitaineonline.com/actualites-en-aquitaine/landes/feed/rss/"
+      "https://www.aquitaineonline.com/actualites-en-aquitaine/landes/feed/rss/",
+      "http://www.aquitaineonline.com/actualites-en-aquitaine/nature-et-environnement/feed/rss/"
     ],
     "www.bladi.net": [
       "https://www.bladi.net/spip.php?page=backend"
@@ -318,16 +285,13 @@
       "https://www.especes-menacees.fr/feed/"
     ],
     "www.express-dz.com": [
-      "https://www.express-dz.com/feed/",
-      "https://www.expressdz.dz/feed/"
+      "https://www.express-dz.com/feed/"
     ],
     "www.h24info.ma": [
-      "http://www.h24info.ma/feed/",
       "https://www.h24info.ma/feed/"
     ],
     "www.idea.int": [
-      "https://www.idea.int/rss.xml",
-      "https://www.idea.int:443/rss.xml"
+      "https://www.idea.int/rss.xml"
     ],
     "www.infomagazine.ma": [
       "https://www.infomagazine.ma/feed/"
@@ -355,17 +319,16 @@
       "https://www.lepetitjournal.net/feed/"
     ],
     "www.lesiteinfo.com": [
-      "https://feeds.feedburner.com/lesiteinfo/fr",
-      "https://www.lesiteinfo.com/feed"
+      "https://www.lesiteinfo.com/feed",
+      "https://feeds.feedburner.com/lesiteinfo/fr"
     ],
     "www.lexpressiondz.com": [
-      "http://lexpressiondz.com/feeds/index.rssi",
       "https://lexpressiondz.com/feeds/index.rssi",
       "https://www.lexpressiondz.com/feeds/index.rssi"
     ],
     "www.libe.ma": [
-      "https://www.libe.ma/index.php?preaction=rss",
       "https://www.libe.ma/xml/atom.xml",
+      "https://www.libe.ma/index.php?preaction=rss",
       "https://www.libe.ma/xml/syndication.rss"
     ],
     "www.lopinion.ma": [
@@ -385,8 +348,8 @@
       "https://www.mediabask.eus/en/rss/news.rss",
       "https://www.mediabask.eus/es/rss/news.rss",
       "https://www.mediabask.eus/eu/rss/news.rss",
-      "https://www.mediabask.eus/eu/rss/sections/mediabask.rss",
-      "https://www.mediabask.eus/fr/rss/news.rss"
+      "https://www.mediabask.eus/fr/rss/news.rss",
+      "https://www.mediabask.eus/eu/rss/sections/mediabask.rss"
     ],
     "www.objectifgard.com": [
       "https://www.objectifgard.com/feed/"
@@ -398,28 +361,27 @@
       "https://www.plurielle.ma/feed/"
     ],
     "www.presse-citron.net": [
-      "https://www.presse-citron.net/a-la-une/feed/",
-      "https://www.presse-citron.net/category/bon-plan-2/feed/",
-      "https://www.presse-citron.net/category/crypto-monnaies/feed/",
-      "https://www.presse-citron.net/category/startups/feed/",
       "https://www.presse-citron.net/category/tech-gadgets/feed/",
-      "https://www.presse-citron.net/category/web/reseauxsociaux/feed/",
-      "https://www.presse-citron.net/feed/"
+      "https://www.presse-citron.net/a-la-une/feed/",
+      "https://www.presse-citron.net/feed/",
+      "https://www.presse-citron.net/category/bon-plan-2/feed/",
+      "https://www.presse-citron.net/category/startups/feed/",
+      "https://www.presse-citron.net/category/crypto-monnaies/feed/",
+      "https://www.presse-citron.net/category/web/reseauxsociaux/feed/"
     ],
     "www.retronews.fr": [
       "https://www.retronews.fr/rss"
     ],
     "www.rse-magazine.com": [
       "https://www.rse-magazine.com/feed/",
-      "https://www.rse-magazine.com/index.php?preaction=rss",
       "https://www.rse-magazine.com/xml/atom.xml",
+      "https://www.rse-magazine.com/index.php?preaction=rss",
       "https://www.rse-magazine.com/xml/syndication.rss"
     ],
     "www.sante-sur-le-net.com": [
       "https://www.sante-sur-le-net.com/feed/"
     ],
     "www.techno-science.net": [
-      "https://www.techno-science.net/include/bonsplans.xml",
       "https://www.techno-science.net/include/news.xml",
       "https://www.techno-science.net/include/news10.xml",
       "https://www.techno-science.net/include/news11.xml",
@@ -427,13 +389,7 @@
       "https://www.techno-science.net/include/news13.xml",
       "https://www.techno-science.net/include/news14.xml",
       "https://www.techno-science.net/include/news20.xml",
-      "https://www.techno-science.net/include/news24.xml",
-      "https://www.techno-science.net/include/news25.xml",
-      "https://www.techno-science.net/include/news27.xml",
-      "https://www.techno-science.net/include/news6.xml",
-      "https://www.techno-science.net/include/news7.xml",
-      "https://www.techno-science.net/include/news8.xml",
-      "https://www.techno-science.net/include/news9.xml"
+      "https://www.techno-science.net/include/news24.xml"
     ],
     "www.tic-maroc.com": [
       "https://feeds.feedburner.com/tic-maroc"
@@ -448,21 +404,19 @@
       "https://www.webmanagercenter.com/feed/"
     ],
     "www.zinfos974.com": [
+      "https://www.zinfos974.com/feed/",
+      "https://www.zinfos974.com/xml/atom.xml",
       "https://www.zinfos974.com/actualite/blog-de-pierrot/feed/",
       "https://www.zinfos974.com/dossier/le-podcast-de-pierrot/feed/",
-      "https://www.zinfos974.com/feed/",
       "https://www.zinfos974.com/general-rss",
-      "https://www.zinfos974.com/general-rss/",
-      "https://www.zinfos974.com/xml/atom.xml",
       "https://www.zinfos974.com/xml/syndication.rss"
     ],
     "zinfos974.com": [
+      "https://www.zinfos974.com/feed/",
+      "https://www.zinfos974.com/xml/atom.xml",
       "https://www.zinfos974.com/actualite/blog-de-pierrot/feed/",
       "https://www.zinfos974.com/dossier/le-podcast-de-pierrot/feed/",
-      "https://www.zinfos974.com/feed/",
       "https://www.zinfos974.com/general-rss",
-      "https://www.zinfos974.com/general-rss/",
-      "https://www.zinfos974.com/xml/atom.xml",
       "https://www.zinfos974.com/xml/syndication.rss"
     ]
   }

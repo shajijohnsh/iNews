@@ -2,7 +2,7 @@
   "country_code": "KZ",
   "language_code": "RU",
   "total_domains": 26,
-  "total_feeds": 52,
+  "total_feeds": 46,
   "feeds": {
     "altainews.kz": [
       "https://altainews.kz/kz/rss.xml",
@@ -16,8 +16,8 @@
       "https://bluescreen.kz/rss/"
     ],
     "digitalbusiness.kz": [
-      "https://digitalbusiness.kz/feed-google",
-      "https://digitalbusiness.kz/feed/"
+      "https://digitalbusiness.kz/feed/",
+      "https://digitalbusiness.kz/feed-google"
     ],
     "eldala.kz": [
       "https://eldala.kz/rss/blogs.xml"
@@ -31,27 +31,22 @@
       "https://www.eng.kavkaz-uzel.eu/articles.rss"
     ],
     "forbes.kz": [
-      "https://forbes.kz/rss/articles",
+      "https://forbes.kz/rss/news",
       "https://forbes.kz/rss/blogs",
-      "https://forbes.kz/rss/news"
+      "https://forbes.kz/rss/articles"
     ],
     "gurk.kz": [
       "https://gurk.kz/rss.xml"
     ],
     "inbusiness.kz": [
       "https://inbusiness.kz/ru/rss",
+      "https://www.inbusiness.kz/ru/rss",
       "https://inbusiness.kz/ru/rss/avto",
       "https://inbusiness.kz/ru/rss/biznes",
       "https://inbusiness.kz/ru/rss/ekonomika",
-      "https://inbusiness.kz/ru/rss/finance-and-investments",
       "https://inbusiness.kz/ru/rss/finansy",
       "https://inbusiness.kz/ru/rss/mir",
-      "https://inbusiness.kz/ru/rss/nedvizhimost",
-      "https://inbusiness.kz/ru/rss/sport",
-      "https://inbusiness.kz/ru/rss/stil-zhizni",
-      "https://inbusiness.kz/ru/rss/strana",
-      "https://inbusiness.kz/ru/rss/tehnologii",
-      "https://www.inbusiness.kz/ru/rss"
+      "https://inbusiness.kz/ru/rss/nedvizhimost"
     ],
     "informburo.kz": [
       "https://informburo.kz/rss/pubsubhubbub-feed.xml"
@@ -97,8 +92,7 @@
     ],
     "www.sports.kz": [
       "https://www.sports.kz/rss",
-      "https://www.sports.kz/rss.php",
-      "https://www.sports.kz:443/rss"
+      "https://www.sports.kz/rss.php"
     ],
     "www.zakon.kz": [
       "https://www.zakon.kz/our/news/RSS.xml",

@@ -2,7 +2,7 @@
   "country_code": "KZ",
   "language_code": "EN",
   "total_domains": 32,
-  "total_feeds": 49,
+  "total_feeds": 44,
   "feeds": {
     "24.kz": [
       "https://24.kz/ru/news?format=feed"
@@ -19,8 +19,7 @@
       "https://astanatimes.com/feed/atom/"
     ],
     "atr.kz": [
-      "https://atr.kz/feed/",
-      "http://atr.kz/feed/"
+      "https://atr.kz/feed/"
     ],
     "caravan.kz": [
       "https://www.caravan.kz/rss/rss.xml",
@@ -34,12 +33,10 @@
       "http://www.dn.kz/index.php?format=feed&type=rss"
     ],
     "egemen.kz": [
-      "https://egemen.kz/rss",
       "https://egemen.kz/rss"
     ],
     "ekaraganda.kz": [
-      "https://ekaraganda.kz/rss.php",
-      "http://ekaraganda.kz/rss.php"
+      "https://ekaraganda.kz/rss.php"
     ],
     "informburo.kz": [
       "https://informburo.kz/rss/pubsubhubbub-feed.xml"
@@ -69,13 +66,13 @@
       "https://mgorod.kz/feed/news"
     ],
     "ng.kz": [
-      "https://www.ng.kz/modules/newspaper/cache/newspaper.xml",
-      "https://ng.kz/api/rss/forum",
-      "https://www.ng.kz/modules/newbb_plus/cache/forum.xml",
-      "https://ng.kz/api/rss/news",
       "https://ng.kz/api/rss",
+      "https://ng.kz/api/rss/news",
+      "https://www.ng.kz/modules/newspaper/cache/newspaper.xml",
+      "https://www.ng.kz/modules/news/cache/news.xml",
+      "https://ng.kz/api/rss/forum",
       "https://ng.kz/api/rss/articles",
-      "https://www.ng.kz/modules/news/cache/news.xml"
+      "https://www.ng.kz/modules/newbb_plus/cache/forum.xml"
     ],
     "np.kz": [
       "http://www.np.kz/rss.xml"
@@ -84,8 +81,6 @@
       "https://www.nur.kz/rss/all.rss"
     ],
     "nv.kz": [
-      "https://nv.kz/feed/",
-      "https://nv.kz/feed/",
       "https://nv.kz/feed/"
     ],
     "otyrar.kz": [

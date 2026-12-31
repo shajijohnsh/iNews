@@ -1,26 +1,22 @@
 {
   "country_code": "KP",
   "language_code": "KO",
-  "total_domains": 232,
-  "total_feeds": 1636,
+  "total_domains": 227,
+  "total_feeds": 853,
   "feeds": {
     "about.fb.com": [
-      "https://about.fb.com/feed/",
-      "https://about.fb.com/news/category/product-news/feed/"
+      "https://about.fb.com/news/category/product-news/feed/",
+      "https://about.fb.com/feed/"
     ],
     "ajunews.com": [
+      "https://www.ajunews.com/rss/politics.xml",
       "https://www.ajunews.com/rss/china.xml",
-      "https://www.ajunews.com/rss/cultureentertainment.xml",
       "https://www.ajunews.com/rss/digitallab.xml",
       "https://www.ajunews.com/rss/economy.xml",
       "https://www.ajunews.com/rss/global.xml",
       "https://www.ajunews.com/rss/industry.xml",
       "https://www.ajunews.com/rss/investment.xml",
-      "https://www.ajunews.com/rss/photo.xml",
-      "https://www.ajunews.com/rss/politics.xml",
-      "https://www.ajunews.com/rss/presskit.xml",
-      "https://www.ajunews.com/rss/society.xml",
-      "https://www.ajunews.com/rss/sokbo.xml"
+      "https://www.ajunews.com/rss/presskit.xml"
     ],
     "allurekorea.com": [
       "https://www.allurekorea.com/feed/"
@@ -33,17 +29,16 @@
       "http://beautytravelnews.com/rankup_module/rankup_rss/index.html"
     ],
     "behindpress.com": [
+      "https://www.behindpress.com/rss/allArticle.xml",
       "https://www.behindpress.com/rss/S1N15.xml",
       "https://www.behindpress.com/rss/S1N16.xml",
       "https://www.behindpress.com/rss/S1N4.xml",
-      "https://www.behindpress.com/rss/allArticle.xml",
       "https://www.behindpress.com/rss/clickTop.xml"
     ],
     "beopbo.com": [
       "http://www.beopbo.com/rss/allArticle.xml"
     ],
     "biz.heraldcorp.com": [
-      "http://biz.heraldcorp.com/rss_xml.php",
       "https://biz.heraldcorp.com/rss/google/newsAll",
       "https://biz.heraldcorp.com/rss_xml.php"
     ],
@@ -55,15 +50,14 @@
       "http://www.breaknews.com/rss/rss_news.php"
     ],
     "cartvnews.com": [
+      "http://www.cartvnews.com/rss/allArticle.xml",
       "http://www.cartvnews.com/rss/S1N1.xml",
       "http://www.cartvnews.com/rss/S1N2.xml",
       "http://www.cartvnews.com/rss/S1N3.xml",
       "http://www.cartvnews.com/rss/S1N4.xml",
       "http://www.cartvnews.com/rss/S1N5.xml",
       "http://www.cartvnews.com/rss/S1N6.xml",
-      "http://www.cartvnews.com/rss/S1N7.xml",
-      "http://www.cartvnews.com/rss/allArticle.xml",
-      "http://www.cartvnews.com/rss/clickTop.xml"
+      "http://www.cartvnews.com/rss/S1N7.xml"
     ],
     "cdn.dailybizon.com": [
       "https://cdn.dailybizon.com/rss/gn_rss_allArticle.xml"
@@ -79,8 +73,7 @@
       "https://cdn.eroun.net/rss/gns_S1N5.xml",
       "https://cdn.eroun.net/rss/gns_S1N6.xml",
       "https://cdn.eroun.net/rss/gns_S1N7.xml",
-      "https://cdn.eroun.net/rss/gns_S1N8.xml",
-      "https://cdn.eroun.net/rss/gns_allArticle.xml"
+      "https://cdn.eroun.net/rss/gns_S1N8.xml"
     ],
     "cdn.goodmorningcc.com": [
       "https://cdn.goodmorningcc.com/rss/gn_rss_S1N22.xml",
@@ -99,14 +92,7 @@
       "https://cdn.idaegu.com/rss/gns_S1N16.xml",
       "https://cdn.idaegu.com/rss/gns_S1N17.xml",
       "https://cdn.idaegu.com/rss/gns_S1N2.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N3.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N4.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N5.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N6.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N7.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N8.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N9.xml",
-      "https://cdn.idaegu.com/rss/gns_allArticle.xml"
+      "https://cdn.idaegu.com/rss/gns_S1N3.xml"
     ],
     "cdn.ijejutoday.com": [
       "https://cdn.ijejutoday.com/rss/gn_rss_allArticle.xml"
@@ -119,28 +105,7 @@
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N14.xml",
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N15.xml",
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N16.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N17.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N18.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N2.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N21.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N22.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N24.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N25.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N27.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N28.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N29.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N3.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N30.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N34.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N35.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N37.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N4.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N5.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N6.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N7.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N8.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N9.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_allArticle.xml"
+      "https://cdn.incheonilbo.com/rss/gn_rss_S1N17.xml"
     ],
     "cdn.irobotnews.com": [
       "https://cdn.irobotnews.com/rss/gn_rss_allArticle.xml"
@@ -153,11 +118,9 @@
       "https://cdn.it.chosun.com/rss/gns_S1N4.xml",
       "https://cdn.it.chosun.com/rss/gns_S1N5.xml",
       "https://cdn.it.chosun.com/rss/gns_S1N6.xml",
-      "https://cdn.it.chosun.com/rss/gns_S1N9.xml",
-      "https://cdn.it.chosun.com/rss/gns_allArticle.xml"
+      "https://cdn.it.chosun.com/rss/gns_S1N9.xml"
     ],
     "cdn.kidok.com": [
-      "https://cdn.kidok.com/rss/gn_rss_allArticle.xml",
       "https://cdn.kidok.com/rss/gns_S1N10.xml",
       "https://cdn.kidok.com/rss/gns_S1N11.xml",
       "https://cdn.kidok.com/rss/gns_S1N14.xml",
@@ -165,21 +128,7 @@
       "https://cdn.kidok.com/rss/gns_S1N20.xml",
       "https://cdn.kidok.com/rss/gns_S1N24.xml",
       "https://cdn.kidok.com/rss/gns_S1N25.xml",
-      "https://cdn.kidok.com/rss/gns_S1N26.xml",
-      "https://cdn.kidok.com/rss/gns_S1N29.xml",
-      "https://cdn.kidok.com/rss/gns_S1N3.xml",
-      "https://cdn.kidok.com/rss/gns_S1N31.xml",
-      "https://cdn.kidok.com/rss/gns_S1N33.xml",
-      "https://cdn.kidok.com/rss/gns_S1N34.xml",
-      "https://cdn.kidok.com/rss/gns_S1N35.xml",
-      "https://cdn.kidok.com/rss/gns_S1N36.xml",
-      "https://cdn.kidok.com/rss/gns_S1N37.xml",
-      "https://cdn.kidok.com/rss/gns_S1N38.xml",
-      "https://cdn.kidok.com/rss/gns_S1N4.xml",
-      "https://cdn.kidok.com/rss/gns_S1N5.xml",
-      "https://cdn.kidok.com/rss/gns_S1N8.xml",
-      "https://cdn.kidok.com/rss/gns_S1N9.xml",
-      "https://cdn.kidok.com/rss/gns_allArticle.xml"
+      "https://cdn.kidok.com/rss/gns_S1N26.xml"
     ],
     "cdn.monthlymaritimekorea.com": [
       "https://cdn.monthlymaritimekorea.com/rss/gns_S1N1.xml",
@@ -189,13 +138,7 @@
       "https://cdn.monthlymaritimekorea.com/rss/gns_S1N13.xml",
       "https://cdn.monthlymaritimekorea.com/rss/gns_S1N2.xml",
       "https://cdn.monthlymaritimekorea.com/rss/gns_S1N3.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N4.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N5.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N6.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N7.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N8.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N9.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_allArticle.xml"
+      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N4.xml"
     ],
     "cdn.newscj.com": [
       "https://cdn.newscj.com/rss/gns_S1N1.xml",
@@ -205,17 +148,7 @@
       "https://cdn.newscj.com/rss/gns_S1N13.xml",
       "https://cdn.newscj.com/rss/gns_S1N14.xml",
       "https://cdn.newscj.com/rss/gns_S1N15.xml",
-      "https://cdn.newscj.com/rss/gns_S1N16.xml",
-      "https://cdn.newscj.com/rss/gns_S1N2.xml",
-      "https://cdn.newscj.com/rss/gns_S1N28.xml",
-      "https://cdn.newscj.com/rss/gns_S1N3.xml",
-      "https://cdn.newscj.com/rss/gns_S1N4.xml",
-      "https://cdn.newscj.com/rss/gns_S1N5.xml",
-      "https://cdn.newscj.com/rss/gns_S1N6.xml",
-      "https://cdn.newscj.com/rss/gns_S1N7.xml",
-      "https://cdn.newscj.com/rss/gns_S1N8.xml",
-      "https://cdn.newscj.com/rss/gns_S1N9.xml",
-      "https://cdn.newscj.com/rss/gns_allArticle.xml"
+      "https://cdn.newscj.com/rss/gns_S1N16.xml"
     ],
     "cdn.newstheai.com": [
       "https://cdn.newstheai.com/rss/gns_S1N10.xml",
@@ -225,9 +158,7 @@
       "https://cdn.newstheai.com/rss/gns_S1N5.xml",
       "https://cdn.newstheai.com/rss/gns_S1N6.xml",
       "https://cdn.newstheai.com/rss/gns_S1N7.xml",
-      "https://cdn.newstheai.com/rss/gns_S1N8.xml",
-      "https://cdn.newstheai.com/rss/gns_S1N9.xml",
-      "https://cdn.newstheai.com/rss/gns_allArticle.xml"
+      "https://cdn.newstheai.com/rss/gns_S1N8.xml"
     ],
     "cdn.newstof.com": [
       "https://cdn.newstof.com/rss/gns_S1N10.xml",
@@ -237,11 +168,7 @@
       "https://cdn.newstof.com/rss/gns_S1N44.xml",
       "https://cdn.newstof.com/rss/gns_S1N45.xml",
       "https://cdn.newstof.com/rss/gns_S1N46.xml",
-      "https://cdn.newstof.com/rss/gns_S1N47.xml",
-      "https://cdn.newstof.com/rss/gns_S1N7.xml",
-      "https://cdn.newstof.com/rss/gns_S1N8.xml",
-      "https://cdn.newstof.com/rss/gns_S1N9.xml",
-      "https://cdn.newstof.com/rss/gns_allArticle.xml"
+      "https://cdn.newstof.com/rss/gns_S1N47.xml"
     ],
     "cdn.newswhoplus.com": [
       "https://cdn.newswhoplus.com/rss/gns_S1N1.xml",
@@ -273,13 +200,7 @@
       "https://cdn.thebionews.net/rss/gns_S1N3.xml",
       "https://cdn.thebionews.net/rss/gns_S1N4.xml",
       "https://cdn.thebionews.net/rss/gns_S1N5.xml",
-      "https://cdn.thebionews.net/rss/gns_S1N6.xml",
-      "https://cdn.thebionews.net/rss/gns_S1N7.xml",
-      "https://cdn.thebionews.net/rss/gns_S1N8.xml",
-      "https://cdn.thebionews.net/rss/gns_allArticle.xml"
-    ],
-    "christiandaily.co.kr:443": [
-      "https://www.christiandaily.co.kr:443/rss/articles/topnews/all.rss"
+      "https://cdn.thebionews.net/rss/gns_S1N6.xml"
     ],
     "cj-ilbo.com": [
       "http://www.cj-ilbo.com/rss/allArticle.xml",
@@ -293,8 +214,6 @@
       "http://www.cukjournal.com/rss/allArticle.xml"
     ],
     "dailydgnews.com": [
-      "http://dailydgnews.com/data/rss/news.xml",
-      "http://www.dailydgnews.com/data/rss/news.xml",
       "https://dailydgnews.com/data/rss/news.xml",
       "https://www.dailydgnews.com/data/rss/news.xml"
     ],
@@ -306,7 +225,6 @@
       "https://www.dailysecu.com/rss/clickTop.xml"
     ],
     "dentalarirang.com": [
-      "http://www.dentalarirang.com/rss/allArticle.xml",
       "https://www.dentalarirang.com/rss/allArticle.xml",
       "https://www.dentalarirang.com/rss/clickTop.xml"
     ],
@@ -345,36 +263,22 @@
       "https://www.fnnews.com/rss/r20/fn_realnews_culture.xml",
       "https://www.fnnews.com/rss/r20/fn_realnews_economy.xml",
       "https://www.fnnews.com/rss/r20/fn_realnews_edu.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_ent.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_fasion.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_finance.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_health.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_industry.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_international.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_it.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_medical.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_outcolumn.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_people.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_politics.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_realestate.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_society.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_stock.xml"
+      "https://www.fnnews.com/rss/r20/fn_realnews_ent.xml"
     ],
     "foodnews.news": [
-      "http://foodnews.news/data/rss/news.xml",
       "https://foodnews.news/data/rss/news.xml"
     ],
     "futurechosun.com": [
       "https://futurechosun.com/feed"
     ],
     "goodmorningcc.com": [
+      "http://www.goodmorningcc.com/rss/allArticle.xml",
       "http://www.goodmorningcc.com/rss/S1N22.xml",
       "http://www.goodmorningcc.com/rss/S1N23.xml",
       "http://www.goodmorningcc.com/rss/S1N24.xml",
       "http://www.goodmorningcc.com/rss/S1N25.xml",
       "http://www.goodmorningcc.com/rss/S1N26.xml",
       "http://www.goodmorningcc.com/rss/S1N29.xml",
-      "http://www.goodmorningcc.com/rss/allArticle.xml",
       "http://www.goodmorningcc.com/rss/clickTop.xml"
     ],
     "gunchinews.com": [
@@ -389,31 +293,26 @@
     ],
     "hankyung.com": [
       "https://www.hankyung.com/feed/all-news",
+      "https://www.hankyung.com/feed/politics",
       "https://www.hankyung.com/feed/economy",
-      "https://www.hankyung.com/feed/entertainment",
       "https://www.hankyung.com/feed/finance",
       "https://www.hankyung.com/feed/international",
       "https://www.hankyung.com/feed/it",
       "https://www.hankyung.com/feed/life",
-      "https://www.hankyung.com/feed/opinion",
-      "https://www.hankyung.com/feed/politics",
-      "https://www.hankyung.com/feed/realestate",
-      "https://www.hankyung.com/feed/society",
-      "https://www.hankyung.com/feed/sports",
-      "https://www.hankyung.com/feed/video"
+      "https://www.hankyung.com/feed/opinion"
     ],
     "health.chosun.com": [
+      "https://health.chosun.com/site/data/rss/rss.xml",
       "https://health.chosun.com/rss/column.xml",
-      "https://health.chosun.com/rss/healthcaren.xml",
-      "https://health.chosun.com/site/data/rss/rss.xml"
+      "https://health.chosun.com/rss/healthcaren.xml"
     ],
     "hellot.net": [
       "https://hellot.net/data/rss/news.xml",
       "https://www.hellot.net/data/rss/news.xml"
     ],
     "hkn24.com": [
-      "http://www.hkn24.com/rss/S2N155.xml",
       "http://www.hkn24.com/rss/allArticle.xml",
+      "http://www.hkn24.com/rss/S2N155.xml",
       "http://www.hkn24.com/rss/clickTop.xml"
     ],
     "houston.kjhou.com": [
@@ -421,73 +320,24 @@
       "https://houston.kjhou.com/wp-content/plugins/kboard/rss.php"
     ],
     "ibabynews.com": [
+      "https://www.ibabynews.com/rss/allArticle.xml",
       "https://www.ibabynews.com/rss/S1N1.xml",
       "https://www.ibabynews.com/rss/S1N2.xml",
       "https://www.ibabynews.com/rss/S1N3.xml",
       "https://www.ibabynews.com/rss/S1N4.xml",
       "https://www.ibabynews.com/rss/S1N5.xml",
       "https://www.ibabynews.com/rss/S1N6.xml",
-      "https://www.ibabynews.com/rss/S2N31.xml",
-      "https://www.ibabynews.com/rss/S2N36.xml",
-      "https://www.ibabynews.com/rss/allArticle.xml",
-      "https://www.ibabynews.com/rss/clickTop.xml"
+      "https://www.ibabynews.com/rss/S2N31.xml"
     ],
     "ibric.org": [
-      "https://ibric.org/rss/afinterview/",
-      "https://ibric.org/rss/agriff1/",
-      "https://ibric.org/rss/agriff2/",
-      "https://ibric.org/rss/agriff3/",
+      "https://ibric.org/rss/news/",
+      "https://www.ibric.org/rss/news/",
       "https://ibric.org/rss/bmansa/",
-      "https://ibric.org/rss/discount/",
       "https://ibric.org/rss/event/",
       "https://ibric.org/rss/event1/",
       "https://ibric.org/rss/event2/",
       "https://ibric.org/rss/event3/",
-      "https://ibric.org/rss/event4/",
-      "https://ibric.org/rss/findjob/",
-      "https://ibric.org/rss/labinfo/",
-      "https://ibric.org/rss/news/",
-      "https://ibric.org/rss/product/",
-      "https://ibric.org/rss/professor/",
-      "https://ibric.org/rss/recruit/",
-      "https://ibric.org/rss/scientist/",
-      "https://ibric.org/rss/sori/",
-      "https://ibric.org/rss/trinterview/",
-      "https://ibric.org/rss/view/",
-      "https://ibric.org/rss/vod/",
-      "https://www.ibric.org/bric/rss/bio-lab.do",
-      "https://www.ibric.org/bric/rss/bio-news.do",
-      "https://www.ibric.org/bric/rss/bio-report.do",
-      "https://www.ibric.org/bric/rss/bio-tong.do",
-      "https://www.ibric.org/bric/rss/bioevent.do",
-      "https://www.ibric.org/bric/rss/biojob-graduate.do",
-      "https://www.ibric.org/bric/rss/biojob-professor.do",
-      "https://www.ibric.org/bric/rss/biojob-recruit.do",
-      "https://www.ibric.org/bric/rss/biomarket-research.do",
-      "https://www.ibric.org/bric/rss/biomarket-sale.do",
-      "https://www.ibric.org/bric/rss/bms.do",
-      "https://www.ibric.org/bric/rss/hbs-interview.do",
-      "https://www.ibric.org/bric/rss/hbs.do",
-      "https://www.ibric.org/bric/rss/qna.do",
-      "https://www.ibric.org/bric/rss/sori.do",
-      "https://www.ibric.org/rss/afinterview/",
-      "https://www.ibric.org/rss/agriff1/",
-      "https://www.ibric.org/rss/bmansa/",
-      "https://www.ibric.org/rss/discount/",
-      "https://www.ibric.org/rss/event1/",
-      "https://www.ibric.org/rss/event2/",
-      "https://www.ibric.org/rss/event3/",
-      "https://www.ibric.org/rss/event4/",
-      "https://www.ibric.org/rss/findjob/",
-      "https://www.ibric.org/rss/labinfo/",
-      "https://www.ibric.org/rss/news/",
-      "https://www.ibric.org/rss/product/",
-      "https://www.ibric.org/rss/professor/",
-      "https://www.ibric.org/rss/recruit/",
-      "https://www.ibric.org/rss/sori/",
-      "https://www.ibric.org/rss/trinterview/",
-      "https://www.ibric.org/rss/view/",
-      "https://www.ibric.org/rss/vod/"
+      "https://ibric.org/rss/event4/"
     ],
     "idaegu.com": [
       "https://www.idaegu.com/newsRss"
@@ -511,13 +361,13 @@
       "http://www.insidevina.com/rss/clickTop.xml"
     ],
     "irobotnews.com": [
+      "http://www.irobotnews.com/rss/allArticle.xml",
       "http://www.irobotnews.com/rss/S1N1.xml",
       "http://www.irobotnews.com/rss/S1N2.xml",
       "http://www.irobotnews.com/rss/S1N3.xml",
       "http://www.irobotnews.com/rss/S1N4.xml",
       "http://www.irobotnews.com/rss/S1N6.xml",
       "http://www.irobotnews.com/rss/S1N7.xml",
-      "http://www.irobotnews.com/rss/allArticle.xml",
       "http://www.irobotnews.com/rss/clickTop.xml"
     ],
     "isplus.com": [
@@ -531,8 +381,7 @@
       "https://cdn.it.chosun.com/rss/gns_S1N4.xml",
       "https://cdn.it.chosun.com/rss/gns_S1N5.xml",
       "https://cdn.it.chosun.com/rss/gns_S1N6.xml",
-      "https://cdn.it.chosun.com/rss/gns_S1N9.xml",
-      "https://cdn.it.chosun.com/rss/gns_allArticle.xml"
+      "https://cdn.it.chosun.com/rss/gns_S1N9.xml"
     ],
     "jejunews.com": [
       "http://www.jejunews.com/rss/allArticle.xml",
@@ -541,55 +390,27 @@
     "jejusori.net": [
       "http://www.jejusori.net/rss/allArticle.xml"
     ],
-    "jmagazine.joins.com": [
-      "https://cdn.forbeskorea.co.kr/rss/gn_rss_allArticle.xml"
-    ],
     "k-health.com": [
+      "http://www.k-health.com/rss/allArticle.xml",
       "http://www.k-health.com/rss/S1N1.xml",
       "http://www.k-health.com/rss/S1N10.xml",
       "http://www.k-health.com/rss/S1N11.xml",
       "http://www.k-health.com/rss/S1N12.xml",
       "http://www.k-health.com/rss/S1N13.xml",
       "http://www.k-health.com/rss/S1N14.xml",
-      "http://www.k-health.com/rss/S1N4.xml",
-      "http://www.k-health.com/rss/allArticle.xml",
-      "http://www.k-health.com/rss/clickTop.xml"
+      "http://www.k-health.com/rss/S1N4.xml"
     ],
     "kdfnews.com": [
+      "https://www.kdfnews.com/rss/allArticle.xml",
       "https://www.kdfnews.com/rss/S1N1.xml",
       "https://www.kdfnews.com/rss/S1N2.xml",
       "https://www.kdfnews.com/rss/S1N3.xml",
       "https://www.kdfnews.com/rss/S1N4.xml",
       "https://www.kdfnews.com/rss/S1N5.xml",
       "https://www.kdfnews.com/rss/S1N7.xml",
-      "https://www.kdfnews.com/rss/S2N1.xml",
-      "https://www.kdfnews.com/rss/S2N11.xml",
-      "https://www.kdfnews.com/rss/S2N12.xml",
-      "https://www.kdfnews.com/rss/S2N13.xml",
-      "https://www.kdfnews.com/rss/S2N14.xml",
-      "https://www.kdfnews.com/rss/S2N15.xml",
-      "https://www.kdfnews.com/rss/S2N16.xml",
-      "https://www.kdfnews.com/rss/S2N17.xml",
-      "https://www.kdfnews.com/rss/S2N18.xml",
-      "https://www.kdfnews.com/rss/S2N19.xml",
-      "https://www.kdfnews.com/rss/S2N2.xml",
-      "https://www.kdfnews.com/rss/S2N20.xml",
-      "https://www.kdfnews.com/rss/S2N21.xml",
-      "https://www.kdfnews.com/rss/S2N22.xml",
-      "https://www.kdfnews.com/rss/S2N23.xml",
-      "https://www.kdfnews.com/rss/S2N24.xml",
-      "https://www.kdfnews.com/rss/S2N3.xml",
-      "https://www.kdfnews.com/rss/S2N4.xml",
-      "https://www.kdfnews.com/rss/S2N5.xml",
-      "https://www.kdfnews.com/rss/S2N6.xml",
-      "https://www.kdfnews.com/rss/S2N7.xml",
-      "https://www.kdfnews.com/rss/S2N8.xml",
-      "https://www.kdfnews.com/rss/S2N9.xml",
-      "https://www.kdfnews.com/rss/allArticle.xml",
-      "https://www.kdfnews.com/rss/clickTop.xml"
+      "https://www.kdfnews.com/rss/S2N1.xml"
     ],
     "kgfnews.com": [
-      "http://kgfnews.com/data/rss/news.xml",
       "https://kgfnews.com/data/rss/news.xml"
     ],
     "kidok.com": [
@@ -599,35 +420,29 @@
       "https://www.kipost.net/rss/allArticle.xml"
     ],
     "kjhou.com": [
+      "https://kjhou.com/feed/",
       "https://houston.kjhou.com/feed/",
       "https://houston.kjhou.com/wp-content/plugins/kboard/rss.php",
-      "https://kjhou.com/feed/",
       "https://kjhou.com/wp-content/plugins/kboard/rss.php"
     ],
     "koreahealthlog.com": [
       "http://www.koreahealthlog.com/rss/allArticle.xml"
     ],
     "koreaittimes.com": [
+      "https://www.koreaittimes.com/rss/allArticle.xml",
       "https://www.koreaittimes.com/rss/S1N1.xml",
       "https://www.koreaittimes.com/rss/S1N2.xml",
       "https://www.koreaittimes.com/rss/S1N3.xml",
       "https://www.koreaittimes.com/rss/S1N4.xml",
       "https://www.koreaittimes.com/rss/S1N6.xml",
       "https://www.koreaittimes.com/rss/S2N18.xml",
-      "https://www.koreaittimes.com/rss/S2N35.xml",
-      "https://www.koreaittimes.com/rss/S2N7.xml",
-      "https://www.koreaittimes.com/rss/allArticle.xml",
-      "https://www.koreaittimes.com/rss/clickTop.xml"
+      "https://www.koreaittimes.com/rss/S2N35.xml"
     ],
     "korean-vibe.com": [
       "https://korean-vibe.com/news/rss.php"
     ],
     "kormedi.com": [
-      "https://kormedi.com/feed/",
-      "https://kormedi.com:443/feed/"
-    ],
-    "kormedi.com:443": [
-      "https://kormedi.com:443/feed/"
+      "https://kormedi.com/feed/"
     ],
     "kr.cointelegraph.com": [
       "https://cointelegraph.com/rss",
@@ -644,24 +459,14 @@
       "http://m.korean-vibe.com/news/rss.php"
     ],
     "madtimes.org": [
-      "http://www.madtimes.org/rss/S1N35.xml",
-      "http://www.madtimes.org/rss/S1N36.xml",
-      "http://www.madtimes.org/rss/S1N37.xml",
-      "http://www.madtimes.org/rss/S1N38.xml",
-      "http://www.madtimes.org/rss/S1N39.xml",
-      "http://www.madtimes.org/rss/S1N40.xml",
-      "http://www.madtimes.org/rss/S1N41.xml",
-      "http://www.madtimes.org/rss/allArticle.xml",
-      "http://www.madtimes.org/rss/clickTop.xml",
+      "https://www.madtimes.org/rss/allArticle.xml",
       "https://www.madtimes.org/rss/S1N35.xml",
       "https://www.madtimes.org/rss/S1N36.xml",
       "https://www.madtimes.org/rss/S1N37.xml",
       "https://www.madtimes.org/rss/S1N38.xml",
       "https://www.madtimes.org/rss/S1N39.xml",
       "https://www.madtimes.org/rss/S1N40.xml",
-      "https://www.madtimes.org/rss/S1N41.xml",
-      "https://www.madtimes.org/rss/allArticle.xml",
-      "https://www.madtimes.org/rss/clickTop.xml"
+      "https://www.madtimes.org/rss/S1N41.xml"
     ],
     "masilwide.com": [
       "https://masilwide.com/feed/"
@@ -676,21 +481,15 @@
       "https://medifonews.com/data/rss/news.xml",
       "https://www.medifonews.com/data/rss/news.xml"
     ],
-    "metroseoul.co.kr:443": [
-      "https://metroseoul.co.kr:443/news/rss",
-      "https://www.metroseoul.co.kr:443/news/rss",
-      "https://www.metroseoul.co.kr:443/news/rss/"
-    ],
     "mirae.news": [
+      "http://www.mirae.news/rss/allArticle.xml",
       "http://www.mirae.news/rss/S1N1.xml",
       "http://www.mirae.news/rss/S1N2.xml",
       "http://www.mirae.news/rss/S1N3.xml",
       "http://www.mirae.news/rss/S1N5.xml",
       "http://www.mirae.news/rss/S1N6.xml",
       "http://www.mirae.news/rss/S2N1.xml",
-      "http://www.mirae.news/rss/S2N2.xml",
-      "http://www.mirae.news/rss/allArticle.xml",
-      "http://www.mirae.news/rss/clickTop.xml"
+      "http://www.mirae.news/rss/S2N2.xml"
     ],
     "momonews.com": [
       "http://momonews.com/rss/rss_news.php",
@@ -714,31 +513,7 @@
       "https://newsis.com/RSS/entertain.xml",
       "https://newsis.com/RSS/health.xml",
       "https://newsis.com/RSS/industry.xml",
-      "https://newsis.com/RSS/international.xml",
-      "https://newsis.com/RSS/met.xml",
-      "https://newsis.com/RSS/newsiseyes.xml",
-      "https://newsis.com/RSS/photo.xml",
-      "https://newsis.com/RSS/politics.xml",
-      "https://newsis.com/RSS/society.xml",
-      "https://newsis.com/RSS/sokbo.xml",
-      "https://newsis.com/RSS/sports.xml",
-      "https://newsis.com/RSS/square.xml",
-      "https://www.newsis.com/RSS/bank.xml",
-      "https://www.newsis.com/RSS/country.xml",
-      "https://www.newsis.com/RSS/culture.xml",
-      "https://www.newsis.com/RSS/economy.xml",
-      "https://www.newsis.com/RSS/entertain.xml",
-      "https://www.newsis.com/RSS/health.xml",
-      "https://www.newsis.com/RSS/industry.xml",
-      "https://www.newsis.com/RSS/international.xml",
-      "https://www.newsis.com/RSS/met.xml",
-      "https://www.newsis.com/RSS/newsiseyes.xml",
-      "https://www.newsis.com/RSS/photo.xml",
-      "https://www.newsis.com/RSS/politics.xml",
-      "https://www.newsis.com/RSS/society.xml",
-      "https://www.newsis.com/RSS/sokbo.xml",
-      "https://www.newsis.com/RSS/sports.xml",
-      "https://www.newsis.com/RSS/square.xml"
+      "https://newsis.com/RSS/international.xml"
     ],
     "newstof.com": [
       "http://www.newstof.com/rss/allArticle.xml"
@@ -755,26 +530,23 @@
       "http://www.opinionnews.co.kr/rss/clickTop.xml"
     ],
     "paxetv.com": [
+      "http://www.paxetv.com/rss/allArticle.xml",
       "http://www.paxetv.com/rss/S1N12.xml",
       "http://www.paxetv.com/rss/S1N13.xml",
       "http://www.paxetv.com/rss/S1N14.xml",
       "http://www.paxetv.com/rss/S1N15.xml",
       "http://www.paxetv.com/rss/S1N17.xml",
       "http://www.paxetv.com/rss/S1N18.xml",
-      "http://www.paxetv.com/rss/S1N19.xml",
-      "http://www.paxetv.com/rss/allArticle.xml",
-      "http://www.paxetv.com/rss/clickTop.xml",
-      "http://www.paxetv.com/rss/recommend.xml"
+      "http://www.paxetv.com/rss/S1N19.xml"
     ],
     "pcusa.org": [
+      "https://www.pcusa.org/news/feeds/atom/latest/",
       "https://www.pcusa.org/blogs/feeds/atom/latest/",
       "https://www.pcusa.org/blogs/feeds/atom/prep4min/",
       "https://www.pcusa.org/blogs/feeds/atom/spirit-and-truth/",
-      "https://www.pcusa.org/blogs/feeds/atom/stated-clerks-column/",
-      "https://www.pcusa.org/news/feeds/atom/latest/"
+      "https://www.pcusa.org/blogs/feeds/atom/stated-clerks-column/"
     ],
     "peoplepower21.org": [
-      "http://www.peoplepower21.org/feed",
       "https://www.peoplepower21.org/feed",
       "https://www.peoplepower21.org/wp-content/plugins/kboard/rss.php"
     ],
@@ -790,138 +562,34 @@
       "http://www.redian.org/rss/allArticle.xml"
     ],
     "rss.ajunews.com": [
+      "https://rss.ajunews.com/newsquick.xml",
+      "https://rss.ajunews.com/politics.xml",
       "https://rss.ajunews.com/ajutv.xml",
       "https://rss.ajunews.com/china.xml",
       "https://rss.ajunews.com/economy.xml",
       "https://rss.ajunews.com/industry.xml",
       "https://rss.ajunews.com/investment.xml",
-      "https://rss.ajunews.com/newsquick.xml",
-      "https://rss.ajunews.com/photo.xml",
-      "https://rss.ajunews.com/politics.xml",
-      "https://rss.ajunews.com/presskit.xml",
-      "https://rss.ajunews.com/society.xml",
-      "https://rss.ajunews.com/sokbo.xml"
+      "https://rss.ajunews.com/presskit.xml"
     ],
     "rss.donga.com": [
-      "http://rss.donga.com/economy.xml",
-      "http://rss.donga.com/editorials.xml",
-      "http://rss.donga.com/science.xml",
-      "http://rss.donga.com/total.xml",
-      "https://rss.donga.com/book.xml",
-      "https://rss.donga.com/culture.xml",
-      "https://rss.donga.com/economy.xml",
-      "https://rss.donga.com/editorials.xml",
-      "https://rss.donga.com/health.xml",
-      "https://rss.donga.com/inmul.xml",
-      "https://rss.donga.com/international.xml",
-      "https://rss.donga.com/leisure.xml",
-      "https://rss.donga.com/lifeinfo.xml",
       "https://rss.donga.com/national.xml",
       "https://rss.donga.com/politics.xml",
+      "https://rss.donga.com/economy.xml",
+      "https://rss.donga.com/editorials.xml",
       "https://rss.donga.com/science.xml",
-      "https://rss.donga.com/show.xml",
-      "https://rss.donga.com/sports.xml",
-      "https://rss.donga.com/sportsdonga/baseball.xml",
-      "https://rss.donga.com/sportsdonga/entertainment.xml",
-      "https://rss.donga.com/sportsdonga/golf.xml",
-      "https://rss.donga.com/sportsdonga/soccer.xml",
-      "https://rss.donga.com/sportsdonga/sports.xml",
-      "https://rss.donga.com/sportsdonga/sports_game.xml",
-      "https://rss.donga.com/sportsdonga/sports_general.xml",
       "https://rss.donga.com/total.xml",
-      "https://rss.donga.com/travel.xml",
-      "https://rss.donga.com/woman.xml"
+      "https://rss.donga.com/book.xml",
+      "https://rss.donga.com/culture.xml"
     ],
     "rss.etnews.com": [
-      "http://rss.etnews.com/02.xml",
-      "http://rss.etnews.com/02021.xml",
-      "http://rss.etnews.com/02022.xml",
-      "http://rss.etnews.com/02024.xml",
-      "http://rss.etnews.com/02027.xml",
-      "http://rss.etnews.com/03.xml",
-      "http://rss.etnews.com/03025.xml",
-      "http://rss.etnews.com/03033.xml",
-      "http://rss.etnews.com/03225.xml",
-      "http://rss.etnews.com/04.xml",
-      "http://rss.etnews.com/04028.xml",
-      "http://rss.etnews.com/04042.xml",
-      "http://rss.etnews.com/04043.xml",
-      "http://rss.etnews.com/04044.xml",
-      "http://rss.etnews.com/04045.xml",
-      "http://rss.etnews.com/04102.xml",
-      "http://rss.etnews.com/04104.xml",
-      "http://rss.etnews.com/05.xml",
-      "http://rss.etnews.com/06.xml",
-      "http://rss.etnews.com/06061.xml",
-      "http://rss.etnews.com/06062.xml",
-      "http://rss.etnews.com/06064.xml",
-      "http://rss.etnews.com/11.xml",
-      "http://rss.etnews.com/11011.xml",
-      "http://rss.etnews.com/20.xml",
-      "http://rss.etnews.com/20020.xml",
-      "http://rss.etnews.com/20065.xml",
-      "http://rss.etnews.com/20210.xml",
-      "http://rss.etnews.com/20220.xml",
-      "http://rss.etnews.com/25.xml",
-      "http://rss.etnews.com/60.xml",
-      "http://rss.etnews.com/60063.xml",
-      "http://rss.etnews.com/60066.xml",
-      "http://rss.etnews.com/60068.xml",
-      "http://rss.etnews.com/Section901.xml",
-      "http://rss.etnews.com/Section902.xml",
-      "http://rss.etnews.com/Section903.xml",
-      "http://rss.etnews.com/Section904.xml",
       "https://rss.etnews.com/02.xml",
-      "https://rss.etnews.com/02021.xml",
-      "https://rss.etnews.com/02022.xml",
-      "https://rss.etnews.com/02024.xml",
-      "https://rss.etnews.com/02027.xml",
       "https://rss.etnews.com/03.xml",
-      "https://rss.etnews.com/03025.xml",
-      "https://rss.etnews.com/03033.xml",
-      "https://rss.etnews.com/03102.xml",
-      "https://rss.etnews.com/03104.xml",
-      "https://rss.etnews.com/03225.xml",
       "https://rss.etnews.com/04.xml",
-      "https://rss.etnews.com/04043.xml",
-      "https://rss.etnews.com/04044.xml",
-      "https://rss.etnews.com/04045.xml",
-      "https://rss.etnews.com/04046.xml",
       "https://rss.etnews.com/05.xml",
       "https://rss.etnews.com/06.xml",
-      "https://rss.etnews.com/06061.xml",
-      "https://rss.etnews.com/06062.xml",
-      "https://rss.etnews.com/06063.xml",
-      "https://rss.etnews.com/06064.xml",
-      "https://rss.etnews.com/06065.xml",
       "https://rss.etnews.com/11.xml",
-      "https://rss.etnews.com/11011.xml",
-      "https://rss.etnews.com/11350.xml",
-      "https://rss.etnews.com/11351.xml",
-      "https://rss.etnews.com/12.xml",
-      "https://rss.etnews.com/16.xml",
-      "https://rss.etnews.com/16042.xml",
-      "https://rss.etnews.com/16069.xml",
-      "https://rss.etnews.com/17.xml",
-      "https://rss.etnews.com/17063.xml",
-      "https://rss.etnews.com/17066.xml",
       "https://rss.etnews.com/20.xml",
-      "https://rss.etnews.com/20020.xml",
-      "https://rss.etnews.com/20042.xml",
-      "https://rss.etnews.com/20065.xml",
-      "https://rss.etnews.com/22.xml",
-      "https://rss.etnews.com/22069.xml",
-      "https://rss.etnews.com/22210.xml",
-      "https://rss.etnews.com/22220.xml",
-      "https://rss.etnews.com/22230.xml",
-      "https://rss.etnews.com/25.xml",
-      "https://rss.etnews.com/60.xml",
-      "https://rss.etnews.com/60028.xml",
-      "https://rss.etnews.com/60068.xml",
-      "https://rss.etnews.com/Section901.xml",
-      "https://rss.etnews.com/Section902.xml",
-      "https://rss.etnews.com/Section903.xml",
-      "https://rss.etnews.com/Section904.xml"
+      "https://rss.etnews.com/25.xml"
     ],
     "rss.hankooki.com": [
       "http://rss.hankooki.com/daily/dh_biz.xml",
@@ -931,23 +599,7 @@
       "http://rss.hankooki.com/daily/dh_it_tech.xml",
       "http://rss.hankooki.com/daily/dh_life.xml",
       "http://rss.hankooki.com/daily/dh_main.xml",
-      "http://rss.hankooki.com/daily/dh_politics.xml",
-      "http://rss.hankooki.com/daily/dh_series.xml",
-      "http://rss.hankooki.com/daily/dh_society.xml",
-      "http://rss.hankooki.com/daily/dh_world.xml",
-      "http://rss.hankooki.com/eyenews/ey00_list.xml",
-      "http://rss.hankooki.com/eyenews/eye_movie.xml",
-      "http://rss.hankooki.com/eyenews/eye_photo.xml",
-      "http://rss.hankooki.com/sports/sp_baseball.xml",
-      "http://rss.hankooki.com/sports/sp_culture.xml",
-      "http://rss.hankooki.com/sports/sp_economy.xml",
-      "http://rss.hankooki.com/sports/sp_entv.xml",
-      "http://rss.hankooki.com/sports/sp_life.xml",
-      "http://rss.hankooki.com/sports/sp_main.xml",
-      "http://rss.hankooki.com/sports/sp_series.xml",
-      "http://rss.hankooki.com/sports/sp_sisa.xml",
-      "http://rss.hankooki.com/sports/sp_soccer.xml",
-      "http://rss.hankooki.com/sports/sp_sports.xml"
+      "http://rss.hankooki.com/daily/dh_series.xml"
     ],
     "rss.hankyung.com": [
       "https://rss.hankyung.com/feed/headline.xml"
@@ -960,35 +612,28 @@
       "https://rss.inews24.com/rss/news_politics.xml"
     ],
     "rss.ohmynews.com": [
+      "http://rss.ohmynews.com/rss/top.xml",
+      "http://rss.ohmynews.com/rss/politics.xml",
       "http://rss.ohmynews.com/rss/book.xml",
       "http://rss.ohmynews.com/rss/economy.xml",
-      "http://rss.ohmynews.com/rss/ohmynews.xml",
-      "http://rss.ohmynews.com/rss/politics.xml",
-      "http://rss.ohmynews.com/rss/top.xml"
+      "http://rss.ohmynews.com/rss/ohmynews.xml"
     ],
     "rss.segye.com": [
       "http://rss.segye.com/segye_culture.xml",
       "http://rss.segye.com/segye_economy.xml",
-      "http://rss.segye.com/segye_entertainment.xml",
       "http://rss.segye.com/segye_politic.xml",
-      "http://rss.segye.com/segye_recent.xml"
+      "http://rss.segye.com/segye_recent.xml",
+      "http://rss.segye.com/segye_entertainment.xml"
     ],
     "sedaily.com": [
+      "https://www.sedaily.com/rss/newsall",
+      "https://www.sedaily.com/rss/politics",
       "https://www.sedaily.com/rss/artseeing",
       "https://www.sedaily.com/rss/economy",
-      "https://www.sedaily.com/rss/entertainment",
       "https://www.sedaily.com/rss/finance",
       "https://www.sedaily.com/rss/international",
       "https://www.sedaily.com/rss/it",
-      "https://www.sedaily.com/rss/life",
-      "https://www.sedaily.com/rss/newsall",
-      "https://www.sedaily.com/rss/opinion",
-      "https://www.sedaily.com/rss/politics",
-      "https://www.sedaily.com/rss/realestate",
-      "https://www.sedaily.com/rss/sedin",
-      "https://www.sedaily.com/rss/society",
-      "https://www.sedaily.com/rss/sports",
-      "https://www.sedaily.com/rss/video"
+      "https://www.sedaily.com/rss/life"
     ],
     "segye.com": [
       "http://www.segye.com/Articles/RSSList/segye_land.xml"
@@ -1006,37 +651,27 @@
       "http://www.speconomy.com/rss/allArticle.xml"
     ],
     "tongildaily.com": [
+      "http://www.tongildaily.com/rss/allArticle.xml",
       "http://www.tongildaily.com/rss/S1N1.xml",
       "http://www.tongildaily.com/rss/S1N2.xml",
       "http://www.tongildaily.com/rss/S1N3.xml",
       "http://www.tongildaily.com/rss/S1N4.xml",
       "http://www.tongildaily.com/rss/S1N5.xml",
       "http://www.tongildaily.com/rss/S1N6.xml",
-      "http://www.tongildaily.com/rss/S1N7.xml",
-      "http://www.tongildaily.com/rss/allArticle.xml",
-      "http://www.tongildaily.com/rss/clickTop.xml"
+      "http://www.tongildaily.com/rss/S1N7.xml"
     ],
     "ttlnews.com": [
       "https://www.ttlnews.com/rss/gn_rss_allArticle.xml"
     ],
     "ujeil.com": [
+      "http://www.ujeil.com/rss/allArticle.xml",
       "http://www.ujeil.com/rss/S2N107.xml",
       "http://www.ujeil.com/rss/S2N124.xml",
       "http://www.ujeil.com/rss/S2N159.xml",
       "http://www.ujeil.com/rss/S2N161.xml",
       "http://www.ujeil.com/rss/S2N163.xml",
       "http://www.ujeil.com/rss/S2N164.xml",
-      "http://www.ujeil.com/rss/S2N166.xml",
-      "http://www.ujeil.com/rss/S2N168.xml",
-      "http://www.ujeil.com/rss/S2N172.xml",
-      "http://www.ujeil.com/rss/S2N173.xml",
-      "http://www.ujeil.com/rss/S2N175.xml",
-      "http://www.ujeil.com/rss/S2N176.xml",
-      "http://www.ujeil.com/rss/S2N177.xml",
-      "http://www.ujeil.com/rss/S2N178.xml",
-      "http://www.ujeil.com/rss/S2N179.xml",
-      "http://www.ujeil.com/rss/allArticle.xml",
-      "http://www.ujeil.com/rss/clickTop.xml"
+      "http://www.ujeil.com/rss/S2N166.xml"
     ],
     "venturesquare.net": [
       "https://www.venturesquare.net/category/news-contents/feed",
@@ -1044,7 +679,6 @@
       "https://www.venturesquare.net/rss"
     ],
     "veritas-a.com": [
-      "http://www.veritas-a.com/rss/S1N3.xml",
       "http://www.veritas-a.com/rss/allArticle.xml",
       "https://www.veritas-a.com/rss/gns_S1N1.xml",
       "https://www.veritas-a.com/rss/gns_S1N10.xml",
@@ -1052,26 +686,21 @@
       "https://www.veritas-a.com/rss/gns_S1N2.xml",
       "https://www.veritas-a.com/rss/gns_S1N3.xml",
       "https://www.veritas-a.com/rss/gns_S1N4.xml",
-      "https://www.veritas-a.com/rss/gns_S1N5.xml",
-      "https://www.veritas-a.com/rss/gns_S1N6.xml",
-      "https://www.veritas-a.com/rss/gns_S1N7.xml",
-      "https://www.veritas-a.com/rss/gns_S1N8.xml",
-      "https://www.veritas-a.com/rss/gns_S1N9.xml",
-      "https://www.veritas-a.com/rss/gns_allArticle.xml"
+      "https://www.veritas-a.com/rss/gns_S1N5.xml"
     ],
     "viva100.com": [
       "http://www.viva100.com/main/webdata/rss/news_all.xml",
       "http://www.viva100.com/main/webdata/rss/news_economy.xml",
       "https://www.viva100.com/rssAll.xml",
       "https://www.viva100.com/rssCulture.xml",
-      "https://www.viva100.com/rssPhoto.xml",
-      "https://www.viva100.com/rssViva100.xml"
+      "https://www.viva100.com/rssViva100.xml",
+      "https://www.viva100.com/rssPhoto.xml"
     ],
     "voakorea.com": [
+      "https://www.voakorea.com/rss/?count=20&zoneid=2692",
       "https://www.voakorea.com/api/",
       "https://www.voakorea.com/api/z$qkqetkkp",
-      "https://www.voakorea.com/api/zoikoeggkm",
-      "https://www.voakorea.com/rss/?count=20&zoneid=2692"
+      "https://www.voakorea.com/api/zoikoeggkm"
     ],
     "wbsc.org": [
       "https://www.wbsc.org/feed/",
@@ -1081,47 +710,30 @@
       "https://www.wkorea.com/feed/"
     ],
     "worldkorean.net": [
+      "http://www.worldkorean.net/rss/allArticle.xml",
       "http://www.worldkorean.net/rss/S1N2.xml",
       "http://www.worldkorean.net/rss/S1N3.xml",
       "http://www.worldkorean.net/rss/S1N5.xml",
-      "http://www.worldkorean.net/rss/allArticle.xml",
       "http://www.worldkorean.net/rss/clickTop.xml"
     ],
     "wowtale.net": [
       "https://wowtale.net/feed/"
     ],
     "www.ajunews.com": [
+      "https://rss.ajunews.com/newsquick.xml",
+      "https://rss.ajunews.com/politics.xml",
+      "https://www.ajunews.com/rss/politics.xml",
       "https://rss.ajunews.com/ajutv.xml",
       "https://rss.ajunews.com/china.xml",
       "https://rss.ajunews.com/economy.xml",
       "https://rss.ajunews.com/industry.xml",
-      "https://rss.ajunews.com/investment.xml",
-      "https://rss.ajunews.com/newsquick.xml",
-      "https://rss.ajunews.com/photo.xml",
-      "https://rss.ajunews.com/politics.xml",
-      "https://rss.ajunews.com/presskit.xml",
-      "https://rss.ajunews.com/society.xml",
-      "https://rss.ajunews.com/sokbo.xml",
-      "https://www.ajunews.com/rss/ai.xml",
-      "https://www.ajunews.com/rss/china.xml",
-      "https://www.ajunews.com/rss/cultureentertainment.xml",
-      "https://www.ajunews.com/rss/digitallab.xml",
-      "https://www.ajunews.com/rss/economy.xml",
-      "https://www.ajunews.com/rss/global.xml",
-      "https://www.ajunews.com/rss/industry.xml",
-      "https://www.ajunews.com/rss/investment.xml",
-      "https://www.ajunews.com/rss/photo.xml",
-      "https://www.ajunews.com/rss/politics.xml",
-      "https://www.ajunews.com/rss/presskit.xml",
-      "https://www.ajunews.com/rss/society.xml",
-      "https://www.ajunews.com/rss/sokbo.xml"
+      "https://rss.ajunews.com/investment.xml"
     ],
     "www.allurekorea.com": [
       "https://www.allurekorea.com/feed/"
     ],
     "www.atlantajoongang.com": [
       "https://www.atlantajoongang.com/feed",
-      "https://www.atlantajoongang.com/feed/",
       "https://www.atlantajoongang.com/wp-content/plugins/kboard/rss.php"
     ],
     "www.beautytravelnews.com": [
@@ -1129,10 +741,10 @@
       "http://www.beautytravelnews.com/rankup_module/rankup_rss/index.html"
     ],
     "www.behindpress.com": [
+      "https://www.behindpress.com/rss/allArticle.xml",
       "https://www.behindpress.com/rss/S1N15.xml",
       "https://www.behindpress.com/rss/S1N16.xml",
       "https://www.behindpress.com/rss/S1N4.xml",
-      "https://www.behindpress.com/rss/allArticle.xml",
       "https://www.behindpress.com/rss/clickTop.xml"
     ],
     "www.beopbo.com": [
@@ -1143,16 +755,14 @@
       "http://www.breaknews.com/rss/rss_news.php"
     ],
     "www.cartvnews.com": [
+      "http://www.cartvnews.com/rss/allArticle.xml",
+      "https://cdn.cartvnews.com/rss/gn_rss_allArticle.xml",
       "http://www.cartvnews.com/rss/S1N1.xml",
       "http://www.cartvnews.com/rss/S1N2.xml",
       "http://www.cartvnews.com/rss/S1N3.xml",
       "http://www.cartvnews.com/rss/S1N4.xml",
       "http://www.cartvnews.com/rss/S1N5.xml",
-      "http://www.cartvnews.com/rss/S1N6.xml",
-      "http://www.cartvnews.com/rss/S1N7.xml",
-      "http://www.cartvnews.com/rss/allArticle.xml",
-      "http://www.cartvnews.com/rss/clickTop.xml",
-      "https://cdn.cartvnews.com/rss/gn_rss_allArticle.xml"
+      "http://www.cartvnews.com/rss/S1N6.xml"
     ],
     "www.cj-ilbo.com": [
       "http://www.cj-ilbo.com/rss/allArticle.xml",
@@ -1169,8 +779,6 @@
       "https://cdn.dailybizon.com/rss/gn_rss_allArticle.xml"
     ],
     "www.dailydgnews.com": [
-      "http://dailydgnews.com/data/rss/news.xml",
-      "http://www.dailydgnews.com/data/rss/news.xml",
       "https://dailydgnews.com/data/rss/news.xml",
       "https://www.dailydgnews.com/data/rss/news.xml"
     ],
@@ -1181,51 +789,29 @@
       "https://www.dailynk.com/feed/"
     ],
     "www.dailysecu.com": [
-      "http://www.dailysecu.com/rss/allArticle.xml",
-      "https://cdn.dailysecu.com/rss/gn_rss_allArticle.xml",
-      "https://www.dailysecu.com/rss/S1N2.xml",
       "https://www.dailysecu.com/rss/allArticle.xml",
-      "https://www.dailysecu.com/rss/clickTop.xml"
+      "https://www.dailysecu.com/rss/S1N2.xml",
+      "https://www.dailysecu.com/rss/clickTop.xml",
+      "https://cdn.dailysecu.com/rss/gn_rss_allArticle.xml"
     ],
     "www.dentalarirang.com": [
-      "http://www.dentalarirang.com/rss/allArticle.xml",
       "https://www.dentalarirang.com/rss/allArticle.xml",
       "https://www.dentalarirang.com/rss/clickTop.xml"
     ],
     "www.donga.com": [
-      "http://rss.donga.com/economy.xml",
-      "http://rss.donga.com/editorials.xml",
-      "http://rss.donga.com/science.xml",
-      "http://rss.donga.com/total.xml",
-      "https://rss.donga.com/book.xml",
-      "https://rss.donga.com/culture.xml",
-      "https://rss.donga.com/economy.xml",
-      "https://rss.donga.com/editorials.xml",
-      "https://rss.donga.com/health.xml",
-      "https://rss.donga.com/inmul.xml",
-      "https://rss.donga.com/international.xml",
-      "https://rss.donga.com/leisure.xml",
-      "https://rss.donga.com/lifeinfo.xml",
       "https://rss.donga.com/national.xml",
       "https://rss.donga.com/politics.xml",
+      "https://rss.donga.com/economy.xml",
+      "https://rss.donga.com/editorials.xml",
       "https://rss.donga.com/science.xml",
-      "https://rss.donga.com/show.xml",
-      "https://rss.donga.com/sports.xml",
-      "https://rss.donga.com/sportsdonga/baseball.xml",
-      "https://rss.donga.com/sportsdonga/entertainment.xml",
-      "https://rss.donga.com/sportsdonga/golf.xml",
-      "https://rss.donga.com/sportsdonga/soccer.xml",
-      "https://rss.donga.com/sportsdonga/sports.xml",
-      "https://rss.donga.com/sportsdonga/sports_game.xml",
-      "https://rss.donga.com/sportsdonga/sports_general.xml",
       "https://rss.donga.com/total.xml",
-      "https://rss.donga.com/travel.xml",
-      "https://rss.donga.com/woman.xml"
+      "https://rss.donga.com/book.xml",
+      "https://rss.donga.com/culture.xml"
     ],
     "www.dongponews.net": [
       "http://www.dongponews.net/rss/allArticle.xml",
-      "http://www.dongponews.net/rss/clickTop.xml",
-      "https://cdn.dongponews.net/rss/gn_rss_allArticle.xml"
+      "https://cdn.dongponews.net/rss/gn_rss_allArticle.xml",
+      "http://www.dongponews.net/rss/clickTop.xml"
     ],
     "www.dttoday.com": [
       "http://www.dttoday.com/rss/allArticle.xml",
@@ -1245,123 +831,27 @@
       "https://cdn.eroun.net/rss/gns_S1N5.xml",
       "https://cdn.eroun.net/rss/gns_S1N6.xml",
       "https://cdn.eroun.net/rss/gns_S1N7.xml",
-      "https://cdn.eroun.net/rss/gns_S1N8.xml",
-      "https://cdn.eroun.net/rss/gns_allArticle.xml"
+      "https://cdn.eroun.net/rss/gns_S1N8.xml"
     ],
     "www.etnews.com": [
-      "http://rss.etnews.com/02.xml",
-      "http://rss.etnews.com/02021.xml",
-      "http://rss.etnews.com/02022.xml",
-      "http://rss.etnews.com/02024.xml",
-      "http://rss.etnews.com/02027.xml",
-      "http://rss.etnews.com/03.xml",
-      "http://rss.etnews.com/03025.xml",
-      "http://rss.etnews.com/03033.xml",
-      "http://rss.etnews.com/03225.xml",
-      "http://rss.etnews.com/04.xml",
-      "http://rss.etnews.com/04028.xml",
-      "http://rss.etnews.com/04042.xml",
-      "http://rss.etnews.com/04043.xml",
-      "http://rss.etnews.com/04044.xml",
-      "http://rss.etnews.com/04045.xml",
-      "http://rss.etnews.com/04102.xml",
-      "http://rss.etnews.com/04104.xml",
-      "http://rss.etnews.com/05.xml",
-      "http://rss.etnews.com/06.xml",
-      "http://rss.etnews.com/06061.xml",
-      "http://rss.etnews.com/06062.xml",
-      "http://rss.etnews.com/06064.xml",
-      "http://rss.etnews.com/11.xml",
-      "http://rss.etnews.com/11011.xml",
-      "http://rss.etnews.com/20.xml",
-      "http://rss.etnews.com/20020.xml",
-      "http://rss.etnews.com/20065.xml",
-      "http://rss.etnews.com/20210.xml",
-      "http://rss.etnews.com/20220.xml",
-      "http://rss.etnews.com/25.xml",
-      "http://rss.etnews.com/60.xml",
-      "http://rss.etnews.com/60063.xml",
-      "http://rss.etnews.com/60066.xml",
-      "http://rss.etnews.com/60068.xml",
-      "http://rss.etnews.com/Section901.xml",
-      "http://rss.etnews.com/Section902.xml",
-      "http://rss.etnews.com/Section903.xml",
-      "http://rss.etnews.com/Section904.xml",
       "https://rss.etnews.com/02.xml",
-      "https://rss.etnews.com/02021.xml",
-      "https://rss.etnews.com/02022.xml",
-      "https://rss.etnews.com/02024.xml",
-      "https://rss.etnews.com/02027.xml",
       "https://rss.etnews.com/03.xml",
-      "https://rss.etnews.com/03025.xml",
-      "https://rss.etnews.com/03033.xml",
-      "https://rss.etnews.com/03102.xml",
-      "https://rss.etnews.com/03104.xml",
-      "https://rss.etnews.com/03225.xml",
       "https://rss.etnews.com/04.xml",
-      "https://rss.etnews.com/04043.xml",
-      "https://rss.etnews.com/04044.xml",
-      "https://rss.etnews.com/04045.xml",
-      "https://rss.etnews.com/04046.xml",
       "https://rss.etnews.com/05.xml",
       "https://rss.etnews.com/06.xml",
-      "https://rss.etnews.com/06061.xml",
-      "https://rss.etnews.com/06062.xml",
-      "https://rss.etnews.com/06063.xml",
-      "https://rss.etnews.com/06064.xml",
-      "https://rss.etnews.com/06065.xml",
       "https://rss.etnews.com/11.xml",
-      "https://rss.etnews.com/11011.xml",
-      "https://rss.etnews.com/11350.xml",
-      "https://rss.etnews.com/11351.xml",
-      "https://rss.etnews.com/12.xml",
-      "https://rss.etnews.com/16.xml",
-      "https://rss.etnews.com/16042.xml",
-      "https://rss.etnews.com/16069.xml",
-      "https://rss.etnews.com/17.xml",
-      "https://rss.etnews.com/17063.xml",
-      "https://rss.etnews.com/17066.xml",
       "https://rss.etnews.com/20.xml",
-      "https://rss.etnews.com/20020.xml",
-      "https://rss.etnews.com/20042.xml",
-      "https://rss.etnews.com/20065.xml",
-      "https://rss.etnews.com/22.xml",
-      "https://rss.etnews.com/22069.xml",
-      "https://rss.etnews.com/22210.xml",
-      "https://rss.etnews.com/22220.xml",
-      "https://rss.etnews.com/22230.xml",
-      "https://rss.etnews.com/25.xml",
-      "https://rss.etnews.com/60.xml",
-      "https://rss.etnews.com/60028.xml",
-      "https://rss.etnews.com/60068.xml",
-      "https://rss.etnews.com/Section901.xml",
-      "https://rss.etnews.com/Section902.xml",
-      "https://rss.etnews.com/Section903.xml",
-      "https://rss.etnews.com/Section904.xml"
+      "https://rss.etnews.com/25.xml"
     ],
     "www.expressvpn.com": [
-      "https://www.expressvpn.com/blog/13-more-surveillance-themed-movies-and-shows/feed/",
-      "https://www.expressvpn.com/blog/7-best-streaming-services-for-sports-and-live-games/feed/",
+      "https://www.expressvpn.com/blog/feed/",
       "https://www.expressvpn.com/blog/author/expressvpn/feed/",
       "https://www.expressvpn.com/blog/author/jamie/feed/",
       "https://www.expressvpn.com/blog/author/mac/feed/",
       "https://www.expressvpn.com/blog/author/penny/feed/",
-      "https://www.expressvpn.com/blog/best-onion-sites-on-dark-web/feed/",
-      "https://www.expressvpn.com/blog/category/internet-privacy/feed/",
-      "https://www.expressvpn.com/blog/chuck-mcandrew-defends-tor/feed/",
       "https://www.expressvpn.com/blog/connect-five-devices/feed/",
-      "https://www.expressvpn.com/blog/digital-security-lab-location-trackers-smartphone-apps-research/feed/",
-      "https://www.expressvpn.com/blog/expressvpn-adds-help-articles-to-its-ios-and-android-apps/feed/",
-      "https://www.expressvpn.com/blog/expressvpn-rolls-out-apps-and-browser-extensions-in-over-a-dozen-languages/feed/",
-      "https://www.expressvpn.com/blog/feed/",
-      "https://www.expressvpn.com/blog/frightening-reality-you-can-buy-ransomware-as-a-service/feed/",
-      "https://www.expressvpn.com/blog/how-to-boost-home-wifi-fast-internet/feed/",
-      "https://www.expressvpn.com/blog/how-to-make-a-small-server-for-your-home/feed/",
       "https://www.expressvpn.com/blog/new-logo-new-era/feed/",
-      "https://www.expressvpn.com/blog/surveillance-police-violence/feed/",
-      "https://www.expressvpn.com/blog/the-rise-of-telehealth-what-it-means-for-patient-privacy/feed/",
-      "https://www.expressvpn.com/blog/what-is-a-dns-leak/feed/",
-      "https://www.expressvpn.com/blog/why-you-cant-judge-a-vpn-by-its-server-count/feed/"
+      "https://www.expressvpn.com/blog/what-is-a-dns-leak/feed/"
     ],
     "www.fnewstv.com": [
       "http://fnewstv.com/news/rss.php",
@@ -1375,30 +865,10 @@
       "https://www.fnnews.com/rss/r20/fn_realnews_culture.xml",
       "https://www.fnnews.com/rss/r20/fn_realnews_economy.xml",
       "https://www.fnnews.com/rss/r20/fn_realnews_edu.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_ent.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_fasion.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_finance.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_health.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_industry.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_international.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_it.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_medical.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_outcolumn.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_people.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_politics.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_realestate.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_society.xml",
-      "https://www.fnnews.com/rss/r20/fn_realnews_stock.xml"
+      "https://www.fnnews.com/rss/r20/fn_realnews_ent.xml"
     ],
     "www.goodmorningcc.com": [
-      "http://www.goodmorningcc.com/rss/S1N22.xml",
-      "http://www.goodmorningcc.com/rss/S1N23.xml",
-      "http://www.goodmorningcc.com/rss/S1N24.xml",
-      "http://www.goodmorningcc.com/rss/S1N25.xml",
-      "http://www.goodmorningcc.com/rss/S1N26.xml",
-      "http://www.goodmorningcc.com/rss/S1N29.xml",
       "http://www.goodmorningcc.com/rss/allArticle.xml",
-      "http://www.goodmorningcc.com/rss/clickTop.xml",
       "https://cdn.goodmorningcc.com/rss/gn_rss_S1N22.xml",
       "https://cdn.goodmorningcc.com/rss/gn_rss_S1N23.xml",
       "https://cdn.goodmorningcc.com/rss/gn_rss_S1N24.xml",
@@ -1422,135 +892,56 @@
       "http://rss.hankooki.com/daily/dh_it_tech.xml",
       "http://rss.hankooki.com/daily/dh_life.xml",
       "http://rss.hankooki.com/daily/dh_main.xml",
-      "http://rss.hankooki.com/daily/dh_politics.xml",
-      "http://rss.hankooki.com/daily/dh_series.xml",
-      "http://rss.hankooki.com/daily/dh_society.xml",
-      "http://rss.hankooki.com/daily/dh_world.xml",
-      "http://rss.hankooki.com/eyenews/ey00_list.xml",
-      "http://rss.hankooki.com/eyenews/eye_movie.xml",
-      "http://rss.hankooki.com/eyenews/eye_photo.xml",
-      "http://rss.hankooki.com/sports/sp_baseball.xml",
-      "http://rss.hankooki.com/sports/sp_culture.xml",
-      "http://rss.hankooki.com/sports/sp_economy.xml",
-      "http://rss.hankooki.com/sports/sp_entv.xml",
-      "http://rss.hankooki.com/sports/sp_life.xml",
-      "http://rss.hankooki.com/sports/sp_main.xml",
-      "http://rss.hankooki.com/sports/sp_series.xml",
-      "http://rss.hankooki.com/sports/sp_sisa.xml",
-      "http://rss.hankooki.com/sports/sp_soccer.xml",
-      "http://rss.hankooki.com/sports/sp_sports.xml"
+      "http://rss.hankooki.com/daily/dh_series.xml"
     ],
     "www.hankyung.com": [
-      "https://rss.hankyung.com/feed/headline.xml",
       "https://www.hankyung.com/feed/all-news",
+      "https://www.hankyung.com/feed/politics",
+      "https://rss.hankyung.com/feed/headline.xml",
       "https://www.hankyung.com/feed/economy",
-      "https://www.hankyung.com/feed/entertainment",
       "https://www.hankyung.com/feed/finance",
       "https://www.hankyung.com/feed/international",
       "https://www.hankyung.com/feed/it",
-      "https://www.hankyung.com/feed/life",
-      "https://www.hankyung.com/feed/opinion",
-      "https://www.hankyung.com/feed/politics",
-      "https://www.hankyung.com/feed/realestate",
-      "https://www.hankyung.com/feed/society",
-      "https://www.hankyung.com/feed/sports",
-      "https://www.hankyung.com/feed/video"
+      "https://www.hankyung.com/feed/life"
     ],
     "www.hellot.net": [
       "https://hellot.net/data/rss/news.xml",
       "https://www.hellot.net/data/rss/news.xml"
     ],
     "www.hkn24.com": [
-      "http://www.hkn24.com/rss/S2N155.xml",
       "http://www.hkn24.com/rss/allArticle.xml",
+      "http://www.hkn24.com/rss/S2N155.xml",
       "http://www.hkn24.com/rss/clickTop.xml"
     ],
     "www.ibabynews.com": [
+      "https://www.ibabynews.com/rss/allArticle.xml",
       "https://www.ibabynews.com/rss/S1N1.xml",
       "https://www.ibabynews.com/rss/S1N2.xml",
       "https://www.ibabynews.com/rss/S1N3.xml",
       "https://www.ibabynews.com/rss/S1N4.xml",
       "https://www.ibabynews.com/rss/S1N5.xml",
       "https://www.ibabynews.com/rss/S1N6.xml",
-      "https://www.ibabynews.com/rss/S2N31.xml",
-      "https://www.ibabynews.com/rss/S2N36.xml",
-      "https://www.ibabynews.com/rss/allArticle.xml",
-      "https://www.ibabynews.com/rss/clickTop.xml"
+      "https://www.ibabynews.com/rss/S2N31.xml"
     ],
     "www.ibric.org": [
-      "https://ibric.org/rss/afinterview/",
-      "https://ibric.org/rss/agriff1/",
-      "https://ibric.org/rss/agriff2/",
-      "https://ibric.org/rss/agriff3/",
+      "https://ibric.org/rss/news/",
+      "https://www.ibric.org/rss/news/",
       "https://ibric.org/rss/bmansa/",
-      "https://ibric.org/rss/discount/",
       "https://ibric.org/rss/event/",
       "https://ibric.org/rss/event1/",
       "https://ibric.org/rss/event2/",
       "https://ibric.org/rss/event3/",
-      "https://ibric.org/rss/event4/",
-      "https://ibric.org/rss/findjob/",
-      "https://ibric.org/rss/labinfo/",
-      "https://ibric.org/rss/news/",
-      "https://ibric.org/rss/product/",
-      "https://ibric.org/rss/professor/",
-      "https://ibric.org/rss/recruit/",
-      "https://ibric.org/rss/scientist/",
-      "https://ibric.org/rss/sori/",
-      "https://ibric.org/rss/trinterview/",
-      "https://ibric.org/rss/view/",
-      "https://ibric.org/rss/vod/",
-      "https://www.ibric.org/bric/rss/bio-lab.do",
-      "https://www.ibric.org/bric/rss/bio-news.do",
-      "https://www.ibric.org/bric/rss/bio-report.do",
-      "https://www.ibric.org/bric/rss/bio-tong.do",
-      "https://www.ibric.org/bric/rss/bioevent.do",
-      "https://www.ibric.org/bric/rss/biojob-graduate.do",
-      "https://www.ibric.org/bric/rss/biojob-professor.do",
-      "https://www.ibric.org/bric/rss/biojob-recruit.do",
-      "https://www.ibric.org/bric/rss/biomarket-research.do",
-      "https://www.ibric.org/bric/rss/biomarket-sale.do",
-      "https://www.ibric.org/bric/rss/bms.do",
-      "https://www.ibric.org/bric/rss/hbs-interview.do",
-      "https://www.ibric.org/bric/rss/hbs.do",
-      "https://www.ibric.org/bric/rss/qna.do",
-      "https://www.ibric.org/bric/rss/sori.do",
-      "https://www.ibric.org/rss/afinterview/",
-      "https://www.ibric.org/rss/agriff1/",
-      "https://www.ibric.org/rss/bmansa/",
-      "https://www.ibric.org/rss/discount/",
-      "https://www.ibric.org/rss/event1/",
-      "https://www.ibric.org/rss/event2/",
-      "https://www.ibric.org/rss/event3/",
-      "https://www.ibric.org/rss/event4/",
-      "https://www.ibric.org/rss/findjob/",
-      "https://www.ibric.org/rss/labinfo/",
-      "https://www.ibric.org/rss/news/",
-      "https://www.ibric.org/rss/product/",
-      "https://www.ibric.org/rss/professor/",
-      "https://www.ibric.org/rss/recruit/",
-      "https://www.ibric.org/rss/sori/",
-      "https://www.ibric.org/rss/trinterview/",
-      "https://www.ibric.org/rss/view/",
-      "https://www.ibric.org/rss/vod/"
+      "https://ibric.org/rss/event4/"
     ],
     "www.idaegu.com": [
+      "https://www.idaegu.com/newsRss",
       "https://cdn.idaegu.com/rss/gns_S1N1.xml",
       "https://cdn.idaegu.com/rss/gns_S1N10.xml",
       "https://cdn.idaegu.com/rss/gns_S1N11.xml",
       "https://cdn.idaegu.com/rss/gns_S1N12.xml",
       "https://cdn.idaegu.com/rss/gns_S1N16.xml",
       "https://cdn.idaegu.com/rss/gns_S1N17.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N2.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N3.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N4.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N5.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N6.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N7.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N8.xml",
-      "https://cdn.idaegu.com/rss/gns_S1N9.xml",
-      "https://cdn.idaegu.com/rss/gns_allArticle.xml",
-      "https://www.idaegu.com/newsRss"
+      "https://cdn.idaegu.com/rss/gns_S1N2.xml"
     ],
     "www.ijejutoday.com": [
       "https://cdn.ijejutoday.com/rss/gn_rss_allArticle.xml"
@@ -1560,36 +951,13 @@
     ],
     "www.incheonilbo.com": [
       "http://www.incheonilbo.com/rss/allArticle.xml",
-      "http://www.incheonilbo.com/rss/clickTop.xml",
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N10.xml",
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N11.xml",
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N12.xml",
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N13.xml",
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N14.xml",
       "https://cdn.incheonilbo.com/rss/gn_rss_S1N15.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N16.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N17.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N18.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N2.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N21.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N22.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N24.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N25.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N27.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N28.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N29.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N3.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N30.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N34.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N35.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N37.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N4.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N5.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N6.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N7.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N8.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_S1N9.xml",
-      "https://cdn.incheonilbo.com/rss/gn_rss_allArticle.xml"
+      "https://cdn.incheonilbo.com/rss/gn_rss_S1N16.xml"
     ],
     "www.incheonnews.com": [
       "http://www.incheonnews.com/rss/allArticle.xml"
@@ -1607,19 +975,18 @@
     ],
     "www.insidevina.com": [
       "http://www.insidevina.com/rss/allArticle.xml",
-      "http://www.insidevina.com/rss/clickTop.xml",
-      "https://cdn.insidevina.com/rss/gn_rss_allArticle.xml"
+      "https://cdn.insidevina.com/rss/gn_rss_allArticle.xml",
+      "http://www.insidevina.com/rss/clickTop.xml"
     ],
     "www.irobotnews.com": [
+      "http://www.irobotnews.com/rss/allArticle.xml",
+      "https://cdn.irobotnews.com/rss/gn_rss_allArticle.xml",
       "http://www.irobotnews.com/rss/S1N1.xml",
       "http://www.irobotnews.com/rss/S1N2.xml",
       "http://www.irobotnews.com/rss/S1N3.xml",
       "http://www.irobotnews.com/rss/S1N4.xml",
       "http://www.irobotnews.com/rss/S1N6.xml",
-      "http://www.irobotnews.com/rss/S1N7.xml",
-      "http://www.irobotnews.com/rss/allArticle.xml",
-      "http://www.irobotnews.com/rss/clickTop.xml",
-      "https://cdn.irobotnews.com/rss/gn_rss_allArticle.xml"
+      "http://www.irobotnews.com/rss/S1N7.xml"
     ],
     "www.jejunews.com": [
       "http://www.jejunews.com/rss/allArticle.xml",
@@ -1629,74 +996,34 @@
       "http://www.jejusori.net/rss/allArticle.xml"
     ],
     "www.k-health.com": [
+      "http://www.k-health.com/rss/allArticle.xml",
       "http://www.k-health.com/rss/S1N1.xml",
       "http://www.k-health.com/rss/S1N10.xml",
       "http://www.k-health.com/rss/S1N11.xml",
       "http://www.k-health.com/rss/S1N12.xml",
       "http://www.k-health.com/rss/S1N13.xml",
       "http://www.k-health.com/rss/S1N14.xml",
-      "http://www.k-health.com/rss/S1N4.xml",
-      "http://www.k-health.com/rss/allArticle.xml",
-      "http://www.k-health.com/rss/clickTop.xml"
+      "http://www.k-health.com/rss/S1N4.xml"
     ],
     "www.kdfnews.com": [
+      "https://www.kdfnews.com/rss/allArticle.xml",
       "https://www.kdfnews.com/rss/S1N1.xml",
       "https://www.kdfnews.com/rss/S1N2.xml",
       "https://www.kdfnews.com/rss/S1N3.xml",
       "https://www.kdfnews.com/rss/S1N4.xml",
       "https://www.kdfnews.com/rss/S1N5.xml",
       "https://www.kdfnews.com/rss/S1N7.xml",
-      "https://www.kdfnews.com/rss/S2N1.xml",
-      "https://www.kdfnews.com/rss/S2N11.xml",
-      "https://www.kdfnews.com/rss/S2N12.xml",
-      "https://www.kdfnews.com/rss/S2N13.xml",
-      "https://www.kdfnews.com/rss/S2N14.xml",
-      "https://www.kdfnews.com/rss/S2N15.xml",
-      "https://www.kdfnews.com/rss/S2N16.xml",
-      "https://www.kdfnews.com/rss/S2N17.xml",
-      "https://www.kdfnews.com/rss/S2N18.xml",
-      "https://www.kdfnews.com/rss/S2N19.xml",
-      "https://www.kdfnews.com/rss/S2N2.xml",
-      "https://www.kdfnews.com/rss/S2N20.xml",
-      "https://www.kdfnews.com/rss/S2N21.xml",
-      "https://www.kdfnews.com/rss/S2N22.xml",
-      "https://www.kdfnews.com/rss/S2N23.xml",
-      "https://www.kdfnews.com/rss/S2N24.xml",
-      "https://www.kdfnews.com/rss/S2N3.xml",
-      "https://www.kdfnews.com/rss/S2N4.xml",
-      "https://www.kdfnews.com/rss/S2N5.xml",
-      "https://www.kdfnews.com/rss/S2N6.xml",
-      "https://www.kdfnews.com/rss/S2N7.xml",
-      "https://www.kdfnews.com/rss/S2N8.xml",
-      "https://www.kdfnews.com/rss/S2N9.xml",
-      "https://www.kdfnews.com/rss/allArticle.xml",
-      "https://www.kdfnews.com/rss/clickTop.xml"
+      "https://www.kdfnews.com/rss/S2N1.xml"
     ],
     "www.kidok.com": [
       "http://www.kidok.com/rss/allArticle.xml",
-      "https://cdn.kidok.com/rss/gn_rss_allArticle.xml",
       "https://cdn.kidok.com/rss/gns_S1N10.xml",
       "https://cdn.kidok.com/rss/gns_S1N11.xml",
       "https://cdn.kidok.com/rss/gns_S1N14.xml",
       "https://cdn.kidok.com/rss/gns_S1N16.xml",
       "https://cdn.kidok.com/rss/gns_S1N20.xml",
       "https://cdn.kidok.com/rss/gns_S1N24.xml",
-      "https://cdn.kidok.com/rss/gns_S1N25.xml",
-      "https://cdn.kidok.com/rss/gns_S1N26.xml",
-      "https://cdn.kidok.com/rss/gns_S1N29.xml",
-      "https://cdn.kidok.com/rss/gns_S1N3.xml",
-      "https://cdn.kidok.com/rss/gns_S1N31.xml",
-      "https://cdn.kidok.com/rss/gns_S1N33.xml",
-      "https://cdn.kidok.com/rss/gns_S1N34.xml",
-      "https://cdn.kidok.com/rss/gns_S1N35.xml",
-      "https://cdn.kidok.com/rss/gns_S1N36.xml",
-      "https://cdn.kidok.com/rss/gns_S1N37.xml",
-      "https://cdn.kidok.com/rss/gns_S1N38.xml",
-      "https://cdn.kidok.com/rss/gns_S1N4.xml",
-      "https://cdn.kidok.com/rss/gns_S1N5.xml",
-      "https://cdn.kidok.com/rss/gns_S1N8.xml",
-      "https://cdn.kidok.com/rss/gns_S1N9.xml",
-      "https://cdn.kidok.com/rss/gns_allArticle.xml"
+      "https://cdn.kidok.com/rss/gns_S1N25.xml"
     ],
     "www.kipost.net": [
       "https://www.kipost.net/rss/allArticle.xml"
@@ -1705,16 +1032,14 @@
       "http://www.koreahealthlog.com/rss/allArticle.xml"
     ],
     "www.koreaittimes.com": [
+      "https://www.koreaittimes.com/rss/allArticle.xml",
       "https://www.koreaittimes.com/rss/S1N1.xml",
       "https://www.koreaittimes.com/rss/S1N2.xml",
       "https://www.koreaittimes.com/rss/S1N3.xml",
       "https://www.koreaittimes.com/rss/S1N4.xml",
       "https://www.koreaittimes.com/rss/S1N6.xml",
       "https://www.koreaittimes.com/rss/S2N18.xml",
-      "https://www.koreaittimes.com/rss/S2N35.xml",
-      "https://www.koreaittimes.com/rss/S2N7.xml",
-      "https://www.koreaittimes.com/rss/allArticle.xml",
-      "https://www.koreaittimes.com/rss/clickTop.xml"
+      "https://www.koreaittimes.com/rss/S2N35.xml"
     ],
     "www.kspnews.com": [
       "http://www.kspnews.com/rss/rss_news.php"
@@ -1724,33 +1049,14 @@
       "http://www.kyeonggi.com/rss/clickTop.xml"
     ],
     "www.madtimes.org": [
-      "http://www.madtimes.org/rss/S1N35.xml",
-      "http://www.madtimes.org/rss/S1N36.xml",
-      "http://www.madtimes.org/rss/S1N37.xml",
-      "http://www.madtimes.org/rss/S1N38.xml",
-      "http://www.madtimes.org/rss/S1N39.xml",
-      "http://www.madtimes.org/rss/S1N40.xml",
-      "http://www.madtimes.org/rss/S1N41.xml",
-      "http://www.madtimes.org/rss/allArticle.xml",
-      "http://www.madtimes.org/rss/clickTop.xml",
-      "https://www.madtimes.co.kr/rss/S1N35.xml",
-      "https://www.madtimes.co.kr/rss/S1N36.xml",
-      "https://www.madtimes.co.kr/rss/S1N37.xml",
-      "https://www.madtimes.co.kr/rss/S1N38.xml",
-      "https://www.madtimes.co.kr/rss/S1N39.xml",
-      "https://www.madtimes.co.kr/rss/S1N40.xml",
-      "https://www.madtimes.co.kr/rss/S1N41.xml",
-      "https://www.madtimes.co.kr/rss/allArticle.xml",
-      "https://www.madtimes.co.kr/rss/clickTop.xml",
+      "https://www.madtimes.org/rss/allArticle.xml",
       "https://www.madtimes.org/rss/S1N35.xml",
       "https://www.madtimes.org/rss/S1N36.xml",
       "https://www.madtimes.org/rss/S1N37.xml",
       "https://www.madtimes.org/rss/S1N38.xml",
       "https://www.madtimes.org/rss/S1N39.xml",
       "https://www.madtimes.org/rss/S1N40.xml",
-      "https://www.madtimes.org/rss/S1N41.xml",
-      "https://www.madtimes.org/rss/allArticle.xml",
-      "https://www.madtimes.org/rss/clickTop.xml"
+      "https://www.madtimes.org/rss/S1N41.xml"
     ],
     "www.marieclairekorea.com": [
       "https://www.marieclairekorea.com/feed/"
@@ -1763,15 +1069,14 @@
       "https://www.medifonews.com/data/rss/news.xml"
     ],
     "www.mirae.news": [
+      "http://www.mirae.news/rss/allArticle.xml",
       "http://www.mirae.news/rss/S1N1.xml",
       "http://www.mirae.news/rss/S1N2.xml",
       "http://www.mirae.news/rss/S1N3.xml",
       "http://www.mirae.news/rss/S1N5.xml",
       "http://www.mirae.news/rss/S1N6.xml",
       "http://www.mirae.news/rss/S2N1.xml",
-      "http://www.mirae.news/rss/S2N2.xml",
-      "http://www.mirae.news/rss/allArticle.xml",
-      "http://www.mirae.news/rss/clickTop.xml"
+      "http://www.mirae.news/rss/S2N2.xml"
     ],
     "www.momonews.com": [
       "http://momonews.com/rss/rss_news.php",
@@ -1785,14 +1090,7 @@
       "https://cdn.monthlymaritimekorea.com/rss/gns_S1N12.xml",
       "https://cdn.monthlymaritimekorea.com/rss/gns_S1N13.xml",
       "https://cdn.monthlymaritimekorea.com/rss/gns_S1N2.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N3.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N4.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N5.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N6.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N7.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N8.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N9.xml",
-      "https://cdn.monthlymaritimekorea.com/rss/gns_allArticle.xml"
+      "https://cdn.monthlymaritimekorea.com/rss/gns_S1N3.xml"
     ],
     "www.newschange.co.kr": [
       "http://newschange.co.kr/rss/rss_news.php",
@@ -1806,18 +1104,7 @@
       "https://cdn.newscj.com/rss/gns_S1N12.xml",
       "https://cdn.newscj.com/rss/gns_S1N13.xml",
       "https://cdn.newscj.com/rss/gns_S1N14.xml",
-      "https://cdn.newscj.com/rss/gns_S1N15.xml",
-      "https://cdn.newscj.com/rss/gns_S1N16.xml",
-      "https://cdn.newscj.com/rss/gns_S1N2.xml",
-      "https://cdn.newscj.com/rss/gns_S1N28.xml",
-      "https://cdn.newscj.com/rss/gns_S1N3.xml",
-      "https://cdn.newscj.com/rss/gns_S1N4.xml",
-      "https://cdn.newscj.com/rss/gns_S1N5.xml",
-      "https://cdn.newscj.com/rss/gns_S1N6.xml",
-      "https://cdn.newscj.com/rss/gns_S1N7.xml",
-      "https://cdn.newscj.com/rss/gns_S1N8.xml",
-      "https://cdn.newscj.com/rss/gns_S1N9.xml",
-      "https://cdn.newscj.com/rss/gns_allArticle.xml"
+      "https://cdn.newscj.com/rss/gns_S1N15.xml"
     ],
     "www.newsis.com": [
       "https://newsis.com/RSS/bank.xml",
@@ -1827,31 +1114,7 @@
       "https://newsis.com/RSS/entertain.xml",
       "https://newsis.com/RSS/health.xml",
       "https://newsis.com/RSS/industry.xml",
-      "https://newsis.com/RSS/international.xml",
-      "https://newsis.com/RSS/met.xml",
-      "https://newsis.com/RSS/newsiseyes.xml",
-      "https://newsis.com/RSS/photo.xml",
-      "https://newsis.com/RSS/politics.xml",
-      "https://newsis.com/RSS/society.xml",
-      "https://newsis.com/RSS/sokbo.xml",
-      "https://newsis.com/RSS/sports.xml",
-      "https://newsis.com/RSS/square.xml",
-      "https://www.newsis.com/RSS/bank.xml",
-      "https://www.newsis.com/RSS/country.xml",
-      "https://www.newsis.com/RSS/culture.xml",
-      "https://www.newsis.com/RSS/economy.xml",
-      "https://www.newsis.com/RSS/entertain.xml",
-      "https://www.newsis.com/RSS/health.xml",
-      "https://www.newsis.com/RSS/industry.xml",
-      "https://www.newsis.com/RSS/international.xml",
-      "https://www.newsis.com/RSS/met.xml",
-      "https://www.newsis.com/RSS/newsiseyes.xml",
-      "https://www.newsis.com/RSS/photo.xml",
-      "https://www.newsis.com/RSS/politics.xml",
-      "https://www.newsis.com/RSS/society.xml",
-      "https://www.newsis.com/RSS/sokbo.xml",
-      "https://www.newsis.com/RSS/sports.xml",
-      "https://www.newsis.com/RSS/square.xml"
+      "https://newsis.com/RSS/international.xml"
     ],
     "www.newstheai.com": [
       "https://cdn.newstheai.com/rss/gns_S1N10.xml",
@@ -1861,26 +1124,17 @@
       "https://cdn.newstheai.com/rss/gns_S1N5.xml",
       "https://cdn.newstheai.com/rss/gns_S1N6.xml",
       "https://cdn.newstheai.com/rss/gns_S1N7.xml",
-      "https://cdn.newstheai.com/rss/gns_S1N8.xml",
-      "https://cdn.newstheai.com/rss/gns_S1N9.xml",
-      "https://cdn.newstheai.com/rss/gns_allArticle.xml"
+      "https://cdn.newstheai.com/rss/gns_S1N8.xml"
     ],
     "www.newstof.com": [
       "http://www.newstof.com/rss/allArticle.xml",
-      "http://www.newstopkorea.com/rss/allArticle.xml",
       "https://cdn.newstof.com/rss/gns_S1N10.xml",
       "https://cdn.newstof.com/rss/gns_S1N41.xml",
       "https://cdn.newstof.com/rss/gns_S1N42.xml",
       "https://cdn.newstof.com/rss/gns_S1N43.xml",
       "https://cdn.newstof.com/rss/gns_S1N44.xml",
       "https://cdn.newstof.com/rss/gns_S1N45.xml",
-      "https://cdn.newstof.com/rss/gns_S1N46.xml",
-      "https://cdn.newstof.com/rss/gns_S1N47.xml",
-      "https://cdn.newstof.com/rss/gns_S1N7.xml",
-      "https://cdn.newstof.com/rss/gns_S1N8.xml",
-      "https://cdn.newstof.com/rss/gns_S1N9.xml",
-      "https://cdn.newstof.com/rss/gns_allArticle.xml",
-      "https://cdn.newstopkorea.com/rss/gn_rss_allArticle.xml"
+      "https://cdn.newstof.com/rss/gns_S1N46.xml"
     ],
     "www.newswhoplus.com": [
       "https://cdn.newswhoplus.com/rss/gns_S1N1.xml",
@@ -1896,30 +1150,27 @@
       "http://www.nkeconomy.com/rss/allArticle.xml"
     ],
     "www.ohmynews.com": [
+      "http://rss.ohmynews.com/rss/top.xml",
+      "http://rss.ohmynews.com/rss/politics.xml",
       "http://rss.ohmynews.com/rss/book.xml",
       "http://rss.ohmynews.com/rss/economy.xml",
-      "http://rss.ohmynews.com/rss/ohmynews.xml",
-      "http://rss.ohmynews.com/rss/politics.xml",
-      "http://rss.ohmynews.com/rss/top.xml"
+      "http://rss.ohmynews.com/rss/ohmynews.xml"
     ],
     "www.opinionnews.co.kr": [
       "http://www.opinionnews.co.kr/rss/allArticle.xml",
       "http://www.opinionnews.co.kr/rss/clickTop.xml"
     ],
     "www.paxetv.com": [
+      "http://www.paxetv.com/rss/allArticle.xml",
       "http://www.paxetv.com/rss/S1N12.xml",
       "http://www.paxetv.com/rss/S1N13.xml",
       "http://www.paxetv.com/rss/S1N14.xml",
       "http://www.paxetv.com/rss/S1N15.xml",
       "http://www.paxetv.com/rss/S1N17.xml",
       "http://www.paxetv.com/rss/S1N18.xml",
-      "http://www.paxetv.com/rss/S1N19.xml",
-      "http://www.paxetv.com/rss/allArticle.xml",
-      "http://www.paxetv.com/rss/clickTop.xml",
-      "http://www.paxetv.com/rss/recommend.xml"
+      "http://www.paxetv.com/rss/S1N19.xml"
     ],
     "www.peoplepower21.org": [
-      "http://www.peoplepower21.org/feed",
       "https://www.peoplepower21.org/feed",
       "https://www.peoplepower21.org/wp-content/plugins/kboard/rss.php"
     ],
@@ -1937,30 +1188,23 @@
       "https://cdn.redian.org/rss/gns_allArticle.xml"
     ],
     "www.sedaily.com": [
+      "https://www.sedaily.com/rss/newsall",
+      "https://www.sedaily.com/rss/politics",
       "https://www.sedaily.com/rss/artseeing",
       "https://www.sedaily.com/rss/economy",
-      "https://www.sedaily.com/rss/entertainment",
       "https://www.sedaily.com/rss/finance",
       "https://www.sedaily.com/rss/international",
       "https://www.sedaily.com/rss/it",
-      "https://www.sedaily.com/rss/life",
-      "https://www.sedaily.com/rss/newsall",
-      "https://www.sedaily.com/rss/opinion",
-      "https://www.sedaily.com/rss/politics",
-      "https://www.sedaily.com/rss/realestate",
-      "https://www.sedaily.com/rss/sedin",
-      "https://www.sedaily.com/rss/society",
-      "https://www.sedaily.com/rss/sports",
-      "https://www.sedaily.com/rss/video"
+      "https://www.sedaily.com/rss/life"
     ],
     "www.segye.com": [
       "http://rss.segye.com/segye_culture.xml",
       "http://rss.segye.com/segye_economy.xml",
-      "http://rss.segye.com/segye_entertainment.xml",
       "http://rss.segye.com/segye_opinion.xml",
       "http://rss.segye.com/segye_politic.xml",
       "http://rss.segye.com/segye_recent.xml",
-      "http://www.segye.com/Articles/RSSList/segye_land.xml"
+      "http://www.segye.com/Articles/RSSList/segye_land.xml",
+      "http://rss.segye.com/segye_entertainment.xml"
     ],
     "www.shinmoongo.net": [
       "http://www.shinmoongo.net/rss/rss_news.php"
@@ -1969,19 +1213,14 @@
       "https://cdn.sisajournal-e.com/rss/gns_allArticle.xml"
     ],
     "www.sisajournal.com": [
+      "http://www.sisajournal.com/rss/allArticle.xml",
+      "https://cdn.sisajournal.com/rss/gn_rss_allArticle.xml",
       "http://www.sisajournal.com/rss/S1N47.xml",
       "http://www.sisajournal.com/rss/S1N54.xml",
       "http://www.sisajournal.com/rss/S1N56.xml",
       "http://www.sisajournal.com/rss/S1N57.xml",
       "http://www.sisajournal.com/rss/S1N58.xml",
-      "http://www.sisajournal.com/rss/S1N59.xml",
-      "http://www.sisajournal.com/rss/S1N64.xml",
-      "http://www.sisajournal.com/rss/S1N65.xml",
-      "http://www.sisajournal.com/rss/S2N106.xml",
-      "http://www.sisajournal.com/rss/S2N107.xml",
-      "http://www.sisajournal.com/rss/allArticle.xml",
-      "http://www.sisajournal.com/rss/clickTop.xml",
-      "https://cdn.sisajournal.com/rss/gn_rss_allArticle.xml"
+      "http://www.sisajournal.com/rss/S1N59.xml"
     ],
     "www.sisaweek.com": [
       "http://www.sisaweek.com/rss/allArticle.xml"
@@ -2001,46 +1240,32 @@
       "https://cdn.thebionews.net/rss/gns_S1N3.xml",
       "https://cdn.thebionews.net/rss/gns_S1N4.xml",
       "https://cdn.thebionews.net/rss/gns_S1N5.xml",
-      "https://cdn.thebionews.net/rss/gns_S1N6.xml",
-      "https://cdn.thebionews.net/rss/gns_S1N7.xml",
-      "https://cdn.thebionews.net/rss/gns_S1N8.xml",
-      "https://cdn.thebionews.net/rss/gns_allArticle.xml"
+      "https://cdn.thebionews.net/rss/gns_S1N6.xml"
     ],
     "www.tongildaily.com": [
+      "http://www.tongildaily.com/rss/allArticle.xml",
       "http://www.tongildaily.com/rss/S1N1.xml",
       "http://www.tongildaily.com/rss/S1N2.xml",
       "http://www.tongildaily.com/rss/S1N3.xml",
       "http://www.tongildaily.com/rss/S1N4.xml",
       "http://www.tongildaily.com/rss/S1N5.xml",
       "http://www.tongildaily.com/rss/S1N6.xml",
-      "http://www.tongildaily.com/rss/S1N7.xml",
-      "http://www.tongildaily.com/rss/allArticle.xml",
-      "http://www.tongildaily.com/rss/clickTop.xml"
+      "http://www.tongildaily.com/rss/S1N7.xml"
     ],
     "www.ttlnews.com": [
       "https://www.ttlnews.com/rss/gn_rss_allArticle.xml"
     ],
     "www.ujeil.com": [
+      "http://www.ujeil.com/rss/allArticle.xml",
       "http://www.ujeil.com/rss/S2N107.xml",
       "http://www.ujeil.com/rss/S2N124.xml",
       "http://www.ujeil.com/rss/S2N159.xml",
       "http://www.ujeil.com/rss/S2N161.xml",
       "http://www.ujeil.com/rss/S2N163.xml",
       "http://www.ujeil.com/rss/S2N164.xml",
-      "http://www.ujeil.com/rss/S2N166.xml",
-      "http://www.ujeil.com/rss/S2N168.xml",
-      "http://www.ujeil.com/rss/S2N172.xml",
-      "http://www.ujeil.com/rss/S2N173.xml",
-      "http://www.ujeil.com/rss/S2N175.xml",
-      "http://www.ujeil.com/rss/S2N176.xml",
-      "http://www.ujeil.com/rss/S2N177.xml",
-      "http://www.ujeil.com/rss/S2N178.xml",
-      "http://www.ujeil.com/rss/S2N179.xml",
-      "http://www.ujeil.com/rss/allArticle.xml",
-      "http://www.ujeil.com/rss/clickTop.xml"
+      "http://www.ujeil.com/rss/S2N166.xml"
     ],
     "www.umnews.org": [
-      "http://feeds.feedburner.com/umnsheadlines",
       "https://feeds.feedburner.com/umnsheadlines"
     ],
     "www.venturesquare.net": [
@@ -2049,7 +1274,6 @@
       "https://www.venturesquare.net/rss"
     ],
     "www.veritas-a.com": [
-      "http://www.veritas-a.com/rss/S1N3.xml",
       "http://www.veritas-a.com/rss/allArticle.xml",
       "https://www.veritas-a.com/rss/gns_S1N1.xml",
       "https://www.veritas-a.com/rss/gns_S1N10.xml",
@@ -2057,26 +1281,21 @@
       "https://www.veritas-a.com/rss/gns_S1N2.xml",
       "https://www.veritas-a.com/rss/gns_S1N3.xml",
       "https://www.veritas-a.com/rss/gns_S1N4.xml",
-      "https://www.veritas-a.com/rss/gns_S1N5.xml",
-      "https://www.veritas-a.com/rss/gns_S1N6.xml",
-      "https://www.veritas-a.com/rss/gns_S1N7.xml",
-      "https://www.veritas-a.com/rss/gns_S1N8.xml",
-      "https://www.veritas-a.com/rss/gns_S1N9.xml",
-      "https://www.veritas-a.com/rss/gns_allArticle.xml"
+      "https://www.veritas-a.com/rss/gns_S1N5.xml"
     ],
     "www.viva100.com": [
       "http://www.viva100.com/main/webdata/rss/news_all.xml",
       "http://www.viva100.com/main/webdata/rss/news_economy.xml",
       "https://www.viva100.com/rssAll.xml",
       "https://www.viva100.com/rssCulture.xml",
-      "https://www.viva100.com/rssPhoto.xml",
-      "https://www.viva100.com/rssViva100.xml"
+      "https://www.viva100.com/rssViva100.xml",
+      "https://www.viva100.com/rssPhoto.xml"
     ],
     "www.voakorea.com": [
+      "https://www.voakorea.com/rss/?count=20&zoneid=2692",
       "https://www.voakorea.com/api/",
       "https://www.voakorea.com/api/z$qkqetkkp",
-      "https://www.voakorea.com/api/zoikoeggkm",
-      "https://www.voakorea.com/rss/?count=20&zoneid=2692"
+      "https://www.voakorea.com/api/zoikoeggkm"
     ],
     "www.wbsc.org": [
       "https://www.wbsc.org/feed/",
@@ -2086,23 +1305,11 @@
       "https://www.wkorea.com/feed/"
     ],
     "www.worldkorean.net": [
+      "http://www.worldkorean.net/rss/allArticle.xml",
       "http://www.worldkorean.net/rss/S1N2.xml",
       "http://www.worldkorean.net/rss/S1N3.xml",
       "http://www.worldkorean.net/rss/S1N5.xml",
-      "http://www.worldkorean.net/rss/allArticle.xml",
       "http://www.worldkorean.net/rss/clickTop.xml"
-    ],
-    "yonhapnewstv.co.kr:443": [
-      "https://www.yonhapnewstv.co.kr:443/browse/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/culture/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/economy/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/headline/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/international/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/local/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/politics/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/society/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/sports/feed/",
-      "https://www.yonhapnewstv.co.kr:443/category/news/weather/feed/"
     ]
   }
 }

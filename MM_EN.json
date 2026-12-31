@@ -1,20 +1,32 @@
 {
   "country_code": "MM",
   "language_code": "EN",
-  "total_domains": 3,
-  "total_feeds": 6,
+  "total_domains": 7,
+  "total_feeds": 10,
   "feeds": {
+    "bnionline.net": [
+      "https://www.bnionline.net/en/rss.xml"
+    ],
+    "dvb.no": [
+      "https://burmese.dvb.no/feed"
+    ],
+    "elevenmyanmar.com": [
+      "https://elevenmyanmar.com/rss.xml"
+    ],
     "frontiermyanmar.net": [
-      "https://www.frontiermyanmar.net/feed/",
       "https://www.frontiermyanmar.net/en/category/news-feed-mm/feed/",
-      "https://www.frontiermyanmar.net/en/category/news/news-feed/feed/"
+      "https://www.frontiermyanmar.net/en/category/news/news-feed/feed/",
+      "https://www.frontiermyanmar.net/feed/"
     ],
     "irrawaddy.com": [
       "https://www.irrawaddy.com/feed"
     ],
+    "myanmar-now.org": [
+      "https://news.google.com/rss/search?q=site:myanmar-now.org&hl=en&gl=MM&ceid=MM:en"
+    ],
     "popularmyanmar.com": [
-      "https://www.popularmyanmar.com/feed/",
-      "https://www.popularmyanmar.com/homepage/feed/"
+      "https://www.popularmyanmar.com/homepage/feed/",
+      "https://www.popularmyanmar.com/feed/"
     ]
   }
 }

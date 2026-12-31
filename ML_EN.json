@@ -2,7 +2,7 @@
   "country_code": "ML",
   "language_code": "EN",
   "total_domains": 13,
-  "total_feeds": 21,
+  "total_feeds": 20,
   "feeds": {
     "afribone.com": [
       "https://afribone.com/feed/"
@@ -11,7 +11,6 @@
       "https://amap.ml/feed/"
     ],
     "bamada.net": [
-      "http://bamada.net/feed",
       "https://bamada.net/feed"
     ],
     "info-matin.ml": [
@@ -25,8 +24,8 @@
       "https://mali-info.net/feed/"
     ],
     "mali-web.org": [
-      "https://mali-web.org/feed/atom/",
-      "https://mali-web.org/feed/"
+      "https://mali-web.org/feed/",
+      "https://mali-web.org/feed/atom/"
     ],
     "maliactu.net": [
       "https://maliactu.net/feed/",
@@ -47,9 +46,9 @@
     ],
     "studiotamani.org": [
       "https://www.studiotamani.org/index.php/rss?format=feed&type=atom",
-      "https://www.studiotamani.org/index.php?format=feed&type=atom",
+      "https://www.studiotamani.org/index.php/rss?format=feed&type=rss",
       "https://www.studiotamani.org/index.php?format=feed&type=rss",
-      "https://www.studiotamani.org/index.php/rss?format=feed&type=rss"
+      "https://www.studiotamani.org/index.php?format=feed&type=atom"
     ]
   }
 }

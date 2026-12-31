@@ -1,8 +1,8 @@
 {
   "country_code": "LV",
   "language_code": "LV",
-  "total_domains": 80,
-  "total_feeds": 274,
+  "total_domains": 79,
+  "total_feeds": 165,
   "feeds": {
     "1188.lv": [
       "https://www.1188.lv/rss"
@@ -15,14 +15,7 @@
       "https://admiralmarkets.com/es/analytics/traders-blog/feed.xml",
       "https://admiralmarkets.com/hu/analytics/traders-blog/feed.xml",
       "https://admiralmarkets.com/it/analytics/traders-blog/feed.xml",
-      "https://admiralmarkets.com/latam/analytics/traders-blog/feed.xml",
-      "https://admiralmarkets.com/lt/analytics/traders-blog/feed.xml",
-      "https://admiralmarkets.com/lv/analytics/traders-blog/feed.xml",
-      "https://admiralmarkets.com/nl/analyse/traders-blog-opinie/feed.xml",
-      "https://admiralmarkets.com/pl/analytics/traders-blog/feed.xml",
-      "https://admiralmarkets.com/pt/analytics/traders-blog/feed.xml",
-      "https://admiralmarkets.com/ro/analytics/traders-blog/feed.xml",
-      "https://admiralmarkets.com/ru/analytics/traders-blog/feed.xml"
+      "https://admiralmarkets.com/latam/analytics/traders-blog/feed.xml"
     ],
     "apollo.lv": [
       "https://www.apollo.lv/rss"
@@ -35,15 +28,14 @@
       "https://attistibai.lv/feed/"
     ],
     "autoexpress.co.uk": [
-      "https://www.autoexpress.co.uk/accessories-tyres/feed",
       "https://www.autoexpress.co.uk/best-cars/feed",
       "https://www.autoexpress.co.uk/car-news/feed",
+      "https://www.autoexpress.co.uk/accessories-tyres/feed",
       "https://www.autoexpress.co.uk/car-reviews/feed",
       "https://www.autoexpress.co.uk/feed/all",
       "https://www.autoexpress.co.uk/feeds/all"
     ],
     "baltic-course.com": [
-      "http://www.baltic-course.com/eng/help/rss/",
       "https://www.baltic-course.com/eng/help/rss/"
     ],
     "bauskasdzive.lv": [
@@ -51,17 +43,17 @@
       "https://www.bauskasdzive.lv/site_feed.xml"
     ],
     "bnn-news.com": [
-      "https://bnn-news.com/category/baltics/latvia/feed",
-      "https://bnn-news.com/feed"
+      "https://bnn-news.com/feed",
+      "https://bnn-news.com/category/baltics/latvia/feed"
     ],
     "bnn.lv": [
       "https://bnn.lv/feed"
     ],
     "delfi.lv": [
-      "https://www.delfi.lv/bizness/rss/index.xml",
-      "https://www.delfi.lv/rss.php",
       "https://www.delfi.lv/rss/?channel=bizness",
-      "https://www.delfi.lv/rss/index.xml"
+      "https://www.delfi.lv/bizness/rss/index.xml",
+      "https://www.delfi.lv/rss/index.xml",
+      "https://www.delfi.lv/rss.php"
     ],
     "diena.lv": [
       "https://www.diena.lv/rss/"
@@ -84,39 +76,21 @@
       "https://euro-sd.com/feed/"
     ],
     "f1.lv": [
-      "http://f1.lv/feed/",
-      "https://f1.lv/category/blog/feed/",
-      "https://f1.lv/feed/"
+      "https://f1.lv/feed/",
+      "https://f1.lv/category/blog/feed/"
     ],
     "farmacija-mic.lv": [
       "https://farmacija-mic.lv/feed/"
     ],
     "fdiintelligence.com": [
+      "https://www.fdiintelligence.com/stream/news/feed.xml",
       "https://www.fdiintelligence.com/events/feed.xml",
       "https://www.fdiintelligence.com/global/americas/feed.xml",
-      "https://www.fdiintelligence.com/global/asia-pacific/feed.xml",
       "https://www.fdiintelligence.com/global/europe/feed.xml",
-      "https://www.fdiintelligence.com/global/middle-east-africa/feed.xml",
-      "https://www.fdiintelligence.com/layout/set/rss/Companies%20",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations/Americas",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations/Asia-Pacific",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations/Europe",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations/Middle-East-Africa",
-      "https://www.fdiintelligence.com/layout/set/rss/News",
-      "https://www.fdiintelligence.com/layout/set/rss/Rankings",
-      "https://www.fdiintelligence.com/layout/set/rss/Sectors%20",
-      "https://www.fdiintelligence.com/layout/set/rss/Special-Reports",
-      "https://www.fdiintelligence.com/layout/set/rss/Trend-Tracker",
       "https://www.fdiintelligence.com/opinion/feed.xml",
-      "https://www.fdiintelligence.com/rankings-and-awards/feed.xml",
-      "https://www.fdiintelligence.com/reports-and-whitepapers/feed.xml",
       "https://www.fdiintelligence.com/stream/advertorial/feed.xml",
       "https://www.fdiintelligence.com/stream/data-trends/feed.xml",
-      "https://www.fdiintelligence.com/stream/feature/feed.xml",
-      "https://www.fdiintelligence.com/stream/interview/feed.xml",
-      "https://www.fdiintelligence.com/stream/news/feed.xml",
-      "https://www.fdiintelligence.com/stream/video/feed.xml"
+      "https://www.fdiintelligence.com/stream/feature/feed.xml"
     ],
     "fide.com": [
       "https://www.fide.com/feed/"
@@ -143,22 +117,14 @@
       "https://www.la.lv/feed"
     ],
     "likumi.lv": [
+      "https://likumi.lv/rss/spz.xml",
+      "https://likumi.lv/rss/sst.xml",
       "https://likumi.lv/rss/cvk_lem.xml",
       "https://likumi.lv/rss/fktk_not.xml",
       "https://likumi.lv/rss/lb_not.xml",
       "https://likumi.lv/rss/likumi.xml",
       "https://likumi.lv/rss/mk_instr.xml",
-      "https://likumi.lv/rss/mk_not.xml",
-      "https://likumi.lv/rss/mk_rik.xml",
-      "https://likumi.lv/rss/mp_rik.xml",
-      "https://likumi.lv/rss/pv_riga.xml",
-      "https://likumi.lv/rss/sprk_lem.xml",
-      "https://likumi.lv/rss/spz.xml",
-      "https://likumi.lv/rss/sst.xml",
-      "https://likumi.lv/rss/st_nolemumi.xml",
-      "https://likumi.lv/rss/visi_ta.xml",
-      "https://likumi.lv/rss/vp_takti.xml",
-      "https://www.likumi.lv/rss/likumi.xml"
+      "https://likumi.lv/rss/mk_not.xml"
     ],
     "lsm.lv": [
       "https://www.lsm.lv/rss/?lang=lv&catid=19"
@@ -202,10 +168,6 @@
       "https://www.riga.lv/lv/rss/articles",
       "https://www.riga.lv/lv/rss/events"
     ],
-    "ritakafija.lv": [
-      "https://bnn.lv/category/izklaide/feed",
-      "https://bnn.lv/feed"
-    ],
     "ropazi.lv": [
       "https://www.ropazi.lv/lv/rss/articles",
       "https://www.ropazi.lv/lv/rss/events"
@@ -221,67 +183,14 @@
       "https://www.socialeurope.eu/feed"
     ],
     "sportacentrs.com": [
-      "https://sportacentrs.com/static/non-publish/rss/sc/(bez)maksas_sports/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/(bez)maksas_sports/video/rss.xml",
+      "https://sportacentrs.com/static/non-publish/rss/sc/rss.xml",
       "https://sportacentrs.com/static/non-publish/rss/sc/amatieru_sports/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/basketbols/eirokausi/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/basketbols/eirokausi/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/basketbols/eirokausi/video/rss.xml",
       "https://sportacentrs.com/static/non-publish/rss/sc/basketbols/rss.xml",
       "https://sportacentrs.com/static/non-publish/rss/sc/bokss/rss.xml",
       "https://sportacentrs.com/static/non-publish/rss/sc/cinas_sports/rss.xml",
       "https://sportacentrs.com/static/non-publish/rss/sc/florbols/rss.xml",
       "https://sportacentrs.com/static/non-publish/rss/sc/futbols/anglija/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/futbols/latvijas_izlase/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/futbols/latvijas_izlase/video/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/futbols/legionari/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/futbols/naciju_liga/video/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/futbols/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/futbols/spanija/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/handbols/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/hokejs/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/hokejs/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/hokejs/video/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/klausitava/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/lasitava/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/motoru_sports/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/paralimpiskais_sports/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/parize_2024/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/peldesana/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/pludmales_volejbols/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/podkasts_arpus_kadra/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/raidijums_exi/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/raidijums_exi/video/rss_top.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/regbijs/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/rita_vingrosana/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ritenbrauksana/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/solis_pa_kreisi/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/speka_sports/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sporta_spikeris/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sportacentrs_tv/basketbols_tv/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sportacentrs_tv/citi/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sportacentrs_tv/futbols_tv/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sportacentrs_tv/hokejs/video/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sportacentrs_tv/pilna_spele/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sportacentrs_tv/pilna_spele/rss_top.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sportacentrs_tv/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/sportacentrs_tv/video_intervija/video/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/teniss/french_open/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/teniss/izlases/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/teniss/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/video/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/vieglatletika/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/volejbols/izlases/video/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/volejbols/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ziemas_sports/biatlons/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ziemas_sports/biatlons/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ziemas_sports/bobslejs/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ziemas_sports/kamaninas/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ziemas_sports/kamaninas/video/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ziemas_sports/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ziemas_sports/skeletons/foto/rss.xml",
-      "https://sportacentrs.com/static/non-publish/rss/sc/ziemas_sports/skeletons/rss.xml"
+      "https://sportacentrs.com/static/non-publish/rss/sc/futbols/rss.xml"
     ],
     "sports.tvnet.lv": [
       "https://sports.tvnet.lv/rss"
@@ -291,8 +200,8 @@
     ],
     "travelnews.lv": [
       "https://travelnews.lv/feed_lv.rss",
-      "https://www.travelnews.lv/feed_lastminute_lv.rss",
-      "https://www.travelnews.lv/feed_lv.rss"
+      "https://www.travelnews.lv/feed_lv.rss",
+      "https://www.travelnews.lv/feed_lastminute_lv.rss"
     ],
     "tvnet.lv": [
       "https://www.tvnet.lv/rss"
@@ -315,54 +224,34 @@
       "https://www.aprinkis.lv/index.php?format=feed&type=rss"
     ],
     "www.autoexpress.co.uk": [
-      "https://www.autoexpress.co.uk/accessories-tyres/feed",
       "https://www.autoexpress.co.uk/best-cars/feed",
       "https://www.autoexpress.co.uk/car-news/feed",
+      "https://www.autoexpress.co.uk/accessories-tyres/feed",
       "https://www.autoexpress.co.uk/car-reviews/feed",
       "https://www.autoexpress.co.uk/feed/all",
       "https://www.autoexpress.co.uk/feeds/all"
     ],
     "www.baltic-course.com": [
-      "http://www.baltic-course.com/eng/help/rss/",
       "https://www.baltic-course.com/eng/help/rss/"
     ],
     "www.delfi.lv": [
-      "https://www.delfi.lv/bizness/rss/index.xml",
-      "https://www.delfi.lv/rss.php",
       "https://www.delfi.lv/rss/?channel=bizness",
-      "https://www.delfi.lv/rss/index.xml"
+      "https://www.delfi.lv/bizness/rss/index.xml",
+      "https://www.delfi.lv/rss/index.xml",
+      "https://www.delfi.lv/rss.php"
     ],
     "www.diena.lv": [
       "https://www.diena.lv/rss/"
     ],
     "www.fdiintelligence.com": [
-      "http://rss.acast.com/fdipodcast",
-      "https://feeds.acast.com/public/shows/d90bb617-5451-4492-bd46-098900f12d2c",
+      "https://www.fdiintelligence.com/stream/news/feed.xml",
       "https://www.fdiintelligence.com/events/feed.xml",
       "https://www.fdiintelligence.com/global/americas/feed.xml",
-      "https://www.fdiintelligence.com/global/asia-pacific/feed.xml",
       "https://www.fdiintelligence.com/global/europe/feed.xml",
-      "https://www.fdiintelligence.com/global/middle-east-africa/feed.xml",
-      "https://www.fdiintelligence.com/layout/set/rss/Companies%20",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations/Americas",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations/Asia-Pacific",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations/Europe",
-      "https://www.fdiintelligence.com/layout/set/rss/Locations/Middle-East-Africa",
-      "https://www.fdiintelligence.com/layout/set/rss/News",
-      "https://www.fdiintelligence.com/layout/set/rss/Rankings",
-      "https://www.fdiintelligence.com/layout/set/rss/Sectors%20",
-      "https://www.fdiintelligence.com/layout/set/rss/Special-Reports",
-      "https://www.fdiintelligence.com/layout/set/rss/Trend-Tracker",
       "https://www.fdiintelligence.com/opinion/feed.xml",
-      "https://www.fdiintelligence.com/rankings-and-awards/feed.xml",
-      "https://www.fdiintelligence.com/reports-and-whitepapers/feed.xml",
       "https://www.fdiintelligence.com/stream/advertorial/feed.xml",
       "https://www.fdiintelligence.com/stream/data-trends/feed.xml",
-      "https://www.fdiintelligence.com/stream/feature/feed.xml",
-      "https://www.fdiintelligence.com/stream/interview/feed.xml",
-      "https://www.fdiintelligence.com/stream/news/feed.xml",
-      "https://www.fdiintelligence.com/stream/video/feed.xml"
+      "https://www.fdiintelligence.com/stream/feature/feed.xml"
     ],
     "www.fide.com": [
       "https://www.fide.com/feed/"
@@ -420,8 +309,8 @@
     ],
     "www.travelnews.lv": [
       "https://travelnews.lv/feed_lv.rss",
-      "https://www.travelnews.lv/feed_lastminute_lv.rss",
-      "https://www.travelnews.lv/feed_lv.rss"
+      "https://www.travelnews.lv/feed_lv.rss",
+      "https://www.travelnews.lv/feed_lastminute_lv.rss"
     ],
     "www.tvnet.lv": [
       "https://www.tvnet.lv/rss"

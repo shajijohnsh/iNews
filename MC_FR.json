@@ -2,27 +2,25 @@
   "country_code": "MC",
   "language_code": "FR",
   "total_domains": 2,
-  "total_feeds": 16,
+  "total_feeds": 14,
   "feeds": {
     "rmc.bfmtv.com": [
       "https://rmc.bfmtv.com/rss/actualites/tech/",
       "https://rmc.bfmtv.com/rss/emission/",
+      "https://rmc.bfmtv.com/rss/point-de-vue/",
       "https://rmc.bfmtv.com/rss/emission/bourdin-direct/",
       "https://rmc.bfmtv.com/rss/emission/les-grandes-gueules/",
-      "https://rmc.bfmtv.com/rss/point-de-vue/",
       "https://rmc.bfmtv.com/rss/replay-emissions/les-grandes-gueules/"
     ],
     "www.ins2i.cnrs.fr": [
+      "https://news.cnrs.fr/rss",
+      "https://lejournal.cnrs.fr/rss",
       "https://lejournal.cnrs.fr/blog/rss/10116",
       "https://lejournal.cnrs.fr/blog/rss/10667",
       "https://lejournal.cnrs.fr/blog/rss/10706",
       "https://lejournal.cnrs.fr/blog/rss/3048",
       "https://lejournal.cnrs.fr/blog/rss/6169",
-      "https://lejournal.cnrs.fr/blog/rss/7123",
-      "https://lejournal.cnrs.fr/crss/node/2422",
-      "https://lejournal.cnrs.fr/crss/node/3468",
-      "https://lejournal.cnrs.fr/rss",
-      "https://news.cnrs.fr/rss"
+      "https://lejournal.cnrs.fr/blog/rss/7123"
     ]
   }
 }

@@ -1,24 +1,21 @@
 {
   "country_code": "MD",
   "language_code": "RO",
-  "total_domains": 58,
-  "total_feeds": 227,
+  "total_domains": 56,
+  "total_feeds": 136,
   "feeds": {
     "agerpres-ro.directorylib.com": [
-      "https://agerpres-ro.directorylib.com/?/home.rss"
+      "https://agerpres-ro.directorylib.com/?%2Fhome.rss="
     ],
     "agora.md": [
+      "https://api.agora.md/rss",
       "https://agora.md/rss/actual.xml",
-      "https://agora.md/rss/b%C4%83nci-%C8%99i-asigur%C4%83ri.xml",
       "https://agora.md/rss/economic.xml",
       "https://agora.md/rss/externe.xml",
       "https://agora.md/rss/lifestyle.xml",
       "https://agora.md/rss/media.xml",
       "https://agora.md/rss/politic.xml",
-      "https://agora.md/rss/sanatate.xml",
-      "https://agora.md/rss/social.xml",
-      "https://agora.md/rss/tehnologii.xml",
-      "https://api.agora.md/rss"
+      "https://agora.md/rss/sanatate.xml"
     ],
     "api.agora.md": [
       "https://api.agora.md/rss"
@@ -35,55 +32,25 @@
     "christianpost.com": [
       "https://www.christianpost.com/business/rss",
       "https://www.christianpost.com/category/business/rss",
-      "https://www.christianpost.com/category/church-ministries/rss",
-      "https://www.christianpost.com/category/education/rss",
-      "https://www.christianpost.com/category/entertainment/rss",
-      "https://www.christianpost.com/category/featured-news/rss",
-      "https://www.christianpost.com/category/living/rss",
       "https://www.christianpost.com/category/politics/rss",
-      "https://www.christianpost.com/category/sports/rss",
-      "https://www.christianpost.com/category/us/rss",
       "https://www.christianpost.com/category/world/rss",
       "https://www.christianpost.com/feed.xml",
       "https://www.christianpost.com/opinion/rss",
-      "https://www.christianpost.com/rss"
-    ],
-    "christianpost.com:443": [
-      "https://www.christianpost.com:443/business/rss",
-      "https://www.christianpost.com:443/category/business/rss",
-      "https://www.christianpost.com:443/category/church-ministries/rss",
-      "https://www.christianpost.com:443/category/education/rss",
-      "https://www.christianpost.com:443/category/entertainment/rss",
-      "https://www.christianpost.com:443/category/featured-news/rss",
-      "https://www.christianpost.com:443/category/living/rss",
-      "https://www.christianpost.com:443/category/politics/rss",
-      "https://www.christianpost.com:443/category/sports/rss",
-      "https://www.christianpost.com:443/category/us/rss",
-      "https://www.christianpost.com:443/category/world/rss",
-      "https://www.christianpost.com:443/opinion/rss",
-      "https://www.christianpost.com:443/rss",
-      "https://www.christianpost.com:443/rss/feed/"
+      "https://www.christianpost.com/rss",
+      "https://www.christianpost.com/category/education/rss"
     ],
     "defensemirror.com": [
       "https://www.defensemirror.com/rss"
     ],
     "diez.md": [
+      "https://diez.md/feed/",
       "https://diez.md/category/advertoriale/feed/",
       "https://diez.md/category/be-better/feed/",
       "https://diez.md/category/calatorii/feed/",
       "https://diez.md/category/cultura/feed/",
       "https://diez.md/category/economie/feed/",
       "https://diez.md/category/educatie-2/feed/",
-      "https://diez.md/category/evenimente/feed/",
-      "https://diez.md/category/international-2/feed/",
-      "https://diez.md/category/lifestyle/feed/",
-      "https://diez.md/category/oportunitati/feed/",
-      "https://diez.md/category/politica/feed/",
-      "https://diez.md/category/social-media/feed/",
-      "https://diez.md/category/social/feed/",
-      "https://diez.md/category/social/unde-s-tinerii/feed/",
-      "https://diez.md/category/sport/feed/",
-      "https://diez.md/feed/"
+      "https://diez.md/category/evenimente/feed/"
     ],
     "economica.net": [
       "https://www.economica.net/feed"
@@ -115,16 +82,6 @@
     "hoteldive.com": [
       "https://www.hoteldive.com/feeds/news/"
     ],
-    "hotnews.ro:443": [
-      "https://www.hotnews.ro:443/rss",
-      "https://www.hotnews.ro:443/rss/actualitate",
-      "https://www.hotnews.ro:443/rss/economie",
-      "https://www.hotnews.ro:443/rss/english",
-      "https://www.hotnews.ro:443/rss/life",
-      "https://www.hotnews.ro:443/rss/politic",
-      "https://www.hotnews.ro:443/rss/revista",
-      "https://www.hotnews.ro:443/rss/sport"
-    ],
     "ipn.md": [
       "https://www.ipn.md/ro/feed"
     ],
@@ -138,30 +95,6 @@
       "https://mai.gov.md/ro/news.xml"
     ],
     "moldova.europalibera.org": [
-      "https://blog.anchor.fm/create/rss.xml",
-      "https://blog.anchor.fm/grow/rss.xml",
-      "https://blog.anchor.fm/share/rss.xml",
-      "https://blog.anchor.fm/updates/rss.xml",
-      "https://de.blog.anchor.fm/create/rss.xml",
-      "https://de.blog.anchor.fm/grow/rss.xml",
-      "https://de.blog.anchor.fm/share/rss.xml",
-      "https://de.blog.anchor.fm/updates/rss.xml",
-      "https://es.blog.anchor.fm/create/rss.xml",
-      "https://es.blog.anchor.fm/grow/rss.xml",
-      "https://es.blog.anchor.fm/share/rss.xml",
-      "https://es.blog.anchor.fm/updates/rss.xml",
-      "https://fr.blog.anchor.fm/create/rss.xml",
-      "https://fr.blog.anchor.fm/grow/rss.xml",
-      "https://fr.blog.anchor.fm/share/rss.xml",
-      "https://fr.blog.anchor.fm/updates/rss.xml",
-      "https://id.blog.anchor.fm/create/rss.xml",
-      "https://id.blog.anchor.fm/grow/rss.xml",
-      "https://id.blog.anchor.fm/share/rss.xml",
-      "https://id.blog.anchor.fm/updates/rss.xml",
-      "https://it.blog.anchor.fm/create/rss.xml",
-      "https://it.blog.anchor.fm/grow/rss.xml",
-      "https://it.blog.anchor.fm/share/rss.xml",
-      "https://it.blog.anchor.fm/updates/rss.xml",
       "https://moldova.europalibera.org/api/"
     ],
     "moldova.org": [
@@ -194,19 +127,14 @@
       "https://www.romaniatv.net/feed"
     ],
     "rss.realitatea.net": [
+      "https://rss.realitatea.net/homepage.xml",
       "http://rss.realitatea.net/actual.xml",
-      "http://rss.realitatea.net/altesporturi.xml",
       "http://rss.realitatea.net/economie.xml",
       "http://rss.realitatea.net/educatie.xml",
       "http://rss.realitatea.net/extern.xml",
       "http://rss.realitatea.net/horoscop.xml",
       "http://rss.realitatea.net/justitie.xml",
-      "http://rss.realitatea.net/social.xml",
-      "http://rss.realitatea.net/stiinta.xml",
-      "http://rss.realitatea.net/stiri.xml",
-      "http://rss.realitatea.net/timpliber.xml",
-      "http://rss.realitatea.net/vremea.xml",
-      "https://rss.realitatea.net/homepage.xml"
+      "http://rss.realitatea.net/social.xml"
     ],
     "sindicateuropol.ro": [
       "https://sindicateuropol.ro/feed/"
@@ -225,20 +153,13 @@
     ],
     "unimedia.info": [
       "https://unimedia.info/ro/rss/all/",
+      "https://unimedia.info/ro/rss/category/tech-media/",
       "https://unimedia.info/ro/rss/category/auto/",
       "https://unimedia.info/ro/rss/category/cultura-turism/",
       "https://unimedia.info/ro/rss/category/diaspora/",
       "https://unimedia.info/ro/rss/category/economic/",
       "https://unimedia.info/ro/rss/category/externe/",
-      "https://unimedia.info/ro/rss/category/justitie/",
-      "https://unimedia.info/ro/rss/category/monden-altfel/",
-      "https://unimedia.info/ro/rss/category/politic/",
-      "https://unimedia.info/ro/rss/category/shok-md/",
-      "https://unimedia.info/ro/rss/category/social/",
-      "https://unimedia.info/ro/rss/category/sport/",
-      "https://unimedia.info/ro/rss/category/tech-media/",
-      "https://unimedia.info/ro/rss/category/wine-of-moldova/",
-      "https://unimedia.info/ro/rss/category/youtube-fb/"
+      "https://unimedia.info/ro/rss/category/justitie/"
     ],
     "universul.net": [
       "https://universul.net/feed/"
@@ -275,26 +196,21 @@
       "https://www.israelhayom.com/feed/"
     ],
     "www.moldova.org": [
-      "https://www.moldova.org/en/feed/",
-      "https://www.moldova.org/feed/"
+      "https://www.moldova.org/feed/",
+      "https://www.moldova.org/en/feed/"
     ],
     "www.novinite.com": [
       "https://www.novinite.com/services/news_rdf.php"
     ],
     "www.realitatea.net": [
+      "https://rss.realitatea.net/homepage.xml",
       "http://rss.realitatea.net/actual.xml",
-      "http://rss.realitatea.net/altesporturi.xml",
       "http://rss.realitatea.net/economie.xml",
       "http://rss.realitatea.net/educatie.xml",
       "http://rss.realitatea.net/extern.xml",
       "http://rss.realitatea.net/horoscop.xml",
       "http://rss.realitatea.net/justitie.xml",
-      "http://rss.realitatea.net/social.xml",
-      "http://rss.realitatea.net/stiinta.xml",
-      "http://rss.realitatea.net/stiri.xml",
-      "http://rss.realitatea.net/timpliber.xml",
-      "http://rss.realitatea.net/vremea.xml",
-      "https://rss.realitatea.net/homepage.xml"
+      "http://rss.realitatea.net/social.xml"
     ],
     "www.romaniatv.net": [
       "https://www.romaniatv.net/feed",
@@ -311,27 +227,20 @@
       "https://www.ziarulnational.md/events/item/index/22.rss",
       "https://www.ziarulnational.md/events/item/index/315.rss",
       "https://www.ziarulnational.md/events/item/index/4.rss",
-      "https://www.ziarulnational.md/events/item/index/5.rss",
-      "https://www.ziarulnational.md/events/item/index/6.rss",
-      "https://www.ziarulnational.md/events/item/index/7.rss",
-      "https://www.ziarulnational.md/events/item/index/8.rss",
-      "https://www.ziarulnational.md/events/item/index/9.rss"
+      "https://www.ziarulnational.md/events/item/index/5.rss"
     ],
     "ziar.md": [
       "https://ziar.md/rss/"
     ],
     "ziare.com": [
+      "https://www.ziare.com/rss/breaking_news.xml",
+      "https://ziare.com/rss/breaking_news.xml",
+      "https://www.ziare.com/rss/business.xml",
+      "https://ziare.com/rss/business.xml",
       "https://www.ziare.com/rss/12h.xml",
       "https://www.ziare.com/rss/actualitate.xml",
-      "https://www.ziare.com/rss/breaking_news.xml",
-      "https://www.ziare.com/rss/business.xml",
       "https://ziare.com/rss/actualitate.xml",
-      "https://ziare.com/rss/breaking_news.xml",
-      "https://ziare.com/rss/business.xml",
-      "https://ziare.com/rss/lifeshow.xml",
-      "https://ziare.com/rss/politic.xml",
-      "https://ziare.com/rss/sport.xml",
-      "https://ziare.com/rss/stiri.xml"
+      "https://ziare.com/rss/lifeshow.xml"
     ],
     "ziarulnational.md": [
       "https://www.ziarulnational.md/events/item/index.rss",
@@ -341,11 +250,7 @@
       "https://www.ziarulnational.md/events/item/index/22.rss",
       "https://www.ziarulnational.md/events/item/index/315.rss",
       "https://www.ziarulnational.md/events/item/index/4.rss",
-      "https://www.ziarulnational.md/events/item/index/5.rss",
-      "https://www.ziarulnational.md/events/item/index/6.rss",
-      "https://www.ziarulnational.md/events/item/index/7.rss",
-      "https://www.ziarulnational.md/events/item/index/8.rss",
-      "https://www.ziarulnational.md/events/item/index/9.rss"
+      "https://www.ziarulnational.md/events/item/index/5.rss"
     ]
   }
 }

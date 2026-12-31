@@ -2,15 +2,13 @@
   "country_code": "MA",
   "language_code": "EN",
   "total_domains": 6,
-  "total_feeds": 10,
+  "total_feeds": 8,
   "feeds": {
     "emarrakech.info": [
       "https://www.emarrakech.info/feed/",
-      "https://www.emarrakech.info/feed/atom/",
-      "https://www.emarrakech.info/feed/"
+      "https://www.emarrakech.info/feed/atom/"
     ],
     "femmesdumaroc.com": [
-      "http://femmesdumaroc.com/feed",
       "https://femmesdumaroc.com/feed"
     ],
     "infomagazine.ma": [
@@ -23,8 +21,8 @@
       "https://north-africa.com/feed/"
     ],
     "telquel.ma": [
-      "https://telquel.ma/categorie/maroc/politique/feed",
-      "https://telquel.ma/feed"
+      "https://telquel.ma/feed",
+      "https://telquel.ma/categorie/maroc/politique/feed"
     ]
   }
 }

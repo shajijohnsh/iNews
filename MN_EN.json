@@ -1,21 +1,33 @@
 {
   "country_code": "MN",
   "language_code": "EN",
-  "total_domains": 6,
-  "total_feeds": 8,
+  "total_domains": 11,
+  "total_feeds": 13,
   "feeds": {
     "caak.mn": [
       "https://www.caak.mn/rss"
     ],
     "dnn.mn": [
-      "http://dnn.mn/rss/",
       "https://dnn.mn/rss/"
     ],
     "dorgio.mn": [
       "https://www.dorgio.mn/rss"
     ],
+    "eagle.mn": [
+      "https://news.google.com/rss/search?q=site:eagle.mn&hl=en&gl=MN&ceid=MN:en"
+    ],
+    "gogo.mn": [
+      "https://news.google.com/rss/search?q=site:gogo.mn&hl=en&gl=MN&ceid=MN:en"
+    ],
+    "ikon.mn": [
+      "https://ikon.mn/rss",
+      "https://ikon.mn/rss.xml"
+    ],
     "mnb.mn": [
       "https://www.mnb.mn/rss"
+    ],
+    "montsame.mn": [
+      "https://montsame.mn/mn/rss.xml"
     ],
     "mse.mn": [
       "https://mse.mn/mn/feed"
@@ -23,6 +35,9 @@
     "news.mn": [
       "https://news.mn/feed/",
       "https://news.mn/en/feed/"
+    ],
+    "ubpost.mn": [
+      "https://news.google.com/rss/search?q=site:ubpost.mn&hl=en&gl=MN&ceid=MN:en"
     ]
   }
 }

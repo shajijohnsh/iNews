@@ -1,19 +1,40 @@
 {
   "country_code": "LK",
   "language_code": "EN",
-  "total_domains": 9,
-  "total_feeds": 15,
+  "total_domains": 20,
+  "total_feeds": 24,
   "feeds": {
+    "adaderana.lk": [
+      "https://adaderana.lk/rss.xml"
+    ],
     "brideandgroom.lk": [
       "https://brideandgroom.lk/feed/",
       "https://brideandgroom.lk/blog/feed/"
+    ],
+    "colombogazette.com": [
+      "https://news.google.com/rss/search?q=site:colombogazette.com&hl=en&gl=LK&ceid=LK:en"
+    ],
+    "dailymirror.lk": [
+      "https://news.google.com/rss/search?q=site:dailymirror.lk&hl=en&gl=LK&ceid=LK:en"
+    ],
+    "dailynews.lk": [
+      "https://dailynews.lk/feed/"
     ],
     "echelon.lk": [
       "https://www.echelon.lk/feed/",
       "https://www.echelon.lk/category/shamindras-blog/feed/"
     ],
+    "economynext.com": [
+      "https://economynext.com/feed/"
+    ],
     "exploresrilanka.lk": [
       "https://exploresrilanka.lk/feed/"
+    ],
+    "ft.lk": [
+      "https://news.google.com/rss/search?q=site:ft.lk&hl=en&gl=LK&ceid=LK:en"
+    ],
+    "island.lk": [
+      "https://island.lk/feed/"
     ],
     "lmd.lk": [
       "https://lmd.lk/feed/"
@@ -24,18 +45,28 @@
     "navaliya.lk": [
       "https://www.navaliya.lk/feed/"
     ],
+    "newsfirst.lk": [
+      "https://news.google.com/rss/search?q=site:newsfirst.lk&hl=en&gl=LK&ceid=LK:en"
+    ],
+    "newswire.lk": [
+      "https://www.newswire.lk/feed/"
+    ],
     "sarasaviya.lk": [
-      "https://sarasaviya.lk/feed/atom/",
-      "https://sarasaviya.lk/feed/"
+      "https://sarasaviya.lk/feed/",
+      "https://sarasaviya.lk/feed/atom/"
     ],
     "scientist.lk": [
       "https://scientist.lk/feed/"
     ],
+    "sundaytimes.lk": [
+      "https://news.google.com/rss/search?q=site:sundaytimes.lk&hl=en&gl=LK&ceid=LK:en"
+    ],
+    "themorning.lk": [
+      "https://news.google.com/rss/search?q=site:themorning.lk&hl=en&gl=LK&ceid=LK:en"
+    ],
     "vidusara.lk": [
-      "https://www.vidusara.lk/feed/atom/",
       "https://www.vidusara.lk/feed/",
-      "http://www.vidusara.lk/feed/atom/",
-      "http://www.vidusara.lk/feed/"
+      "https://www.vidusara.lk/feed/atom/"
     ]
   }
 }

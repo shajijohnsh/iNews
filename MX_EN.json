@@ -1,11 +1,10 @@
 {
   "country_code": "MX",
   "language_code": "EN",
-  "total_domains": 12,
-  "total_feeds": 31,
+  "total_domains": 11,
+  "total_feeds": 24,
   "feeds": {
     "americaeconomia.com": [
-      "https://www.americaeconomia.com/feeds/feed.rss",
       "https://www.americaeconomia.com/rss.xml",
       "https://www.americaeconomia.com/taxonomy/term/6927/feed",
       "https://www.americaeconomia.com/taxonomy/term/6935/feed",
@@ -13,11 +12,7 @@
       "https://www.americaeconomia.com/taxonomy/term/6942/feed",
       "https://www.americaeconomia.com/taxonomy/term/6943/feed",
       "https://www.americaeconomia.com/taxonomy/term/6951/feed",
-      "https://www.americaeconomia.com/taxonomy/term/6952/feed",
-      "https://www.americaeconomia.com/taxonomy/term/6953/feed",
-      "https://www.americaeconomia.com/taxonomy/term/6954/feed",
-      "https://www.americaeconomia.com/taxonomy/term/6955/feed",
-      "https://www.americaeconomia.com/taxonomy/term/6956/feed"
+      "https://www.americaeconomia.com/taxonomy/term/6952/feed"
     ],
     "arqueologiamexicana.mx": [
       "https://arqueologiamexicana.mx/rss.xml"
@@ -36,12 +31,8 @@
       "https://mundoejecutivo.com.mx/feed/",
       "https://mundoejecutivo.com.mx/feed/atom/"
     ],
-    "muyinteresante.com.mx": [
-      "https://muyinteresante.okdiario.com/feed"
-    ],
     "ngenespanol.com": [
-      "https://www.ngenespanol.com/feed/",
-      "https://www.nationalgeographicla.com/api/rss/latest_contents.xml"
+      "https://www.ngenespanol.com/feed/"
     ],
     "proceso.com.mx": [
       "https://www.proceso.com.mx/feed",

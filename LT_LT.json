@@ -2,16 +2,15 @@
   "country_code": "LT",
   "language_code": "LT",
   "total_domains": 72,
-  "total_feeds": 402,
+  "total_feeds": 171,
   "feeds": {
     "15min.lt": [
-      "http://www.15min.lt/gyvenimas/rss",
-      "https://www.15min.lt/gyvenimas/rss",
       "https://www.15min.lt/rss",
-      "https://www.15min.lt/rss/aktualu/lietuva",
-      "https://www.15min.lt/rss/aktualu/pasaulis",
+      "https://www.15min.lt/gyvenimas/rss",
+      "https://www.15min.lt/verslas/rss",
       "https://www.15min.lt/sportas/rss",
-      "https://www.15min.lt/verslas/rss"
+      "https://www.15min.lt/rss/aktualu/lietuva",
+      "https://www.15min.lt/rss/aktualu/pasaulis"
     ],
     "aina.lt": [
       "https://aina.lt/feed/"
@@ -20,17 +19,14 @@
       "https://alkas.lt/feed/"
     ],
     "alytusplius.lt": [
-      "https://alytusplius.lt/blog/2025/06/04/alytiskis-su-trenksmu-pradejo-sezona-gerina-lietuvos-rekordus-ir-siekia-pergaliu-galiunu-varzybose/feed/",
-      "https://alytusplius.lt/blog/2025/06/04/alytiskius-miesto-gimtadienio-metu-vel-dziugins-muzikinis-keltas-per-nemuna/feed/",
-      "https://alytusplius.lt/blog/2025/06/05/aiksteleje-miesto-centre-automobilius-statyti-bus-patogiau-tvarkomos-duobes/feed/",
+      "https://alytusplius.lt/feed/",
+      "https://alytusplius.lt/rss.xml",
+      "https://alytusplius.lt/blog/2025/06/05/kvieciame-balsuoti-uz-bendruomenines-iniciatyvas/feed/",
       "https://alytusplius.lt/blog/2025/06/05/amzinyben-iskeliavo-mylima-mokytoja-visuomet-nese-sviesa-ir-geri/feed/",
       "https://alytusplius.lt/blog/2025/06/05/avarija-pramones-gatveje-nukentejusi-moteris-isvezta-i-ligonine/feed/",
-      "https://alytusplius.lt/blog/2025/06/05/kvieciame-balsuoti-uz-bendruomenines-iniciatyvas/feed/",
-      "https://alytusplius.lt/blog/2025/06/05/miskai-it-savartynai-aplinkosaugos-dienos-proga-miskininkai-skelbia-sokiruojancius-skaicius/feed/",
-      "https://alytusplius.lt/blog/2025/06/06/cepkeliu-rezervate-prauzes-viesulas-medzius-gulde-kaip-degtukus-video/feed/",
-      "https://alytusplius.lt/blog/2025/06/06/policija-uzfiksavo-ka-alytaus-gatvese-isdarineja-paspirtukininkai-turi-rimta-ispejima/feed/",
-      "https://alytusplius.lt/feed/",
-      "https://alytusplius.lt/rss.xml"
+      "https://alytusplius.lt/blog/2025/06/04/alytiskius-miesto-gimtadienio-metu-vel-dziugins-muzikinis-keltas-per-nemuna/feed/",
+      "https://alytusplius.lt/blog/2025/06/05/aiksteleje-miesto-centre-automobilius-statyti-bus-patogiau-tvarkomos-duobes/feed/",
+      "https://alytusplius.lt/blog/2025/06/06/policija-uzfiksavo-ka-alytaus-gatvese-isdarineja-paspirtukininkai-turi-rimta-ispejima/feed/"
     ],
     "atviraklaipeda.lt": [
       "https://www.atviraklaipeda.lt/feed/"
@@ -39,36 +35,28 @@
       "https://www.basketnews.lt/naujienos/rss"
     ],
     "bernardinai.lt": [
-      "http://www.bernardinai.lt/rss/feeds/all",
-      "https://www.bernardinai.lt/feed/atom/"
+      "https://www.bernardinai.lt/feed/atom/",
+      "http://www.bernardinai.lt/rss/feeds/all"
     ],
     "bilis.lt": [
       "https://bilis.lt/feed"
     ],
     "delfi.lt": [
+      "https://www.delfi.lt/rss/feeds/world.xml",
       "https://www.delfi.lt/rss/feeds/daily.xml",
-      "https://www.delfi.lt/rss/feeds/lithuania.xml",
-      "https://www.delfi.lt/rss/feeds/world.xml"
+      "https://www.delfi.lt/rss/feeds/lithuania.xml"
     ],
     "diena.lt": [
       "https://diena.lt/rss.xml",
+      "https://www.diena.lt/rss.xml",
       "https://kauno.diena.lt/rss.xml",
       "https://kauno.diena.lt/rss/ivairenybe-straipsniai.xml",
       "https://kauno.diena.lt/rss/kaunas-straipsniai.xml",
       "https://kauno.diena.lt/rss/kriminalai-straipsniai.xml",
-      "https://kauno.diena.lt/rss/laisvalaikis-ir-kultura-straipsniai.xml",
       "https://kauno.diena.lt/rss/lietuva-straipsniai.xml",
-      "https://kauno.diena.lt/rss/pasaulis-straipsniai.xml",
-      "https://kauno.diena.lt/rss/sportas-straipsniai.xml",
-      "https://kauno.diena.lt/rss/sveikata-straipsniai.xml",
-      "https://kauno.diena.lt/rss/verslas-straipsniai.xml",
-      "https://kauno.diena.lt/rss/visi-straipsniai.xml",
-      "https://www.diena.lt/rss.xml",
-      "https://www.diena.lt/rss/nuomones-straipsniai.xml",
-      "https://www.diena.lt/rss/vilnius-straipsniai.xml"
+      "https://kauno.diena.lt/rss/pasaulis-straipsniai.xml"
     ],
     "ebus.lt": [
-      "http://ebus.lt/feed/",
       "https://ebus.lt/feed/"
     ],
     "etm.lt": [
@@ -83,21 +71,21 @@
       "https://feed.delfi.lt/v2/channel/f506bb47-4a2b-11ed-94c9-0242c0a88103?format=rss"
     ],
     "govtech.com": [
-      "https://www.govtech.com/artificial-intelligence.rss",
-      "https://www.govtech.com/blogs/lohrmann-on-cybersecurity.rss",
+      "https://www.govtech.com/rss/",
       "https://www.govtech.com/education.rss",
       "https://www.govtech.com/rss.rss",
-      "https://www.govtech.com/rss/",
       "https://www.govtech.com/rss/app_rss/",
-      "https://www.govtech.com/security.rss"
+      "https://www.govtech.com/security.rss",
+      "https://www.govtech.com/artificial-intelligence.rss",
+      "https://www.govtech.com/blogs/lohrmann-on-cybersecurity.rss"
     ],
     "grokiskis.lt": [
-      "https://grokiskis.lt/aktualijos/feed",
-      "https://grokiskis.lt/bendruomeniu-vartai/feed",
       "https://grokiskis.lt/feed",
+      "https://www.grokiskis.lt/feed",
+      "https://grokiskis.lt/aktualijos/feed",
       "https://www.grokiskis.lt/aktualijos/feed",
-      "https://www.grokiskis.lt/bendruomeniu-vartai/feed",
-      "https://www.grokiskis.lt/feed"
+      "https://grokiskis.lt/bendruomeniu-vartai/feed",
+      "https://www.grokiskis.lt/bendruomeniu-vartai/feed"
     ],
     "infa.lt": [
       "https://infa.lt/feed/"
@@ -120,38 +108,23 @@
     ],
     "kauno.diena.lt": [
       "https://diena.lt/rss.xml",
+      "https://www.diena.lt/rss.xml",
       "https://kauno.diena.lt/rss.xml",
       "https://kauno.diena.lt/rss/ivairenybe-straipsniai.xml",
       "https://kauno.diena.lt/rss/kaunas-straipsniai.xml",
       "https://kauno.diena.lt/rss/kriminalai-straipsniai.xml",
-      "https://kauno.diena.lt/rss/laisvalaikis-ir-kultura-straipsniai.xml",
       "https://kauno.diena.lt/rss/lietuva-straipsniai.xml",
-      "https://kauno.diena.lt/rss/pasaulis-straipsniai.xml",
-      "https://kauno.diena.lt/rss/sportas-straipsniai.xml",
-      "https://kauno.diena.lt/rss/sveikata-straipsniai.xml",
-      "https://kauno.diena.lt/rss/verslas-straipsniai.xml",
-      "https://kauno.diena.lt/rss/visi-straipsniai.xml",
-      "https://www.diena.lt/rss.xml",
-      "https://www.diena.lt/rss/nuomones-straipsniai.xml",
-      "https://www.diena.lt/rss/vilnius-straipsniai.xml"
+      "https://kauno.diena.lt/rss/pasaulis-straipsniai.xml"
     ],
     "klaipeda.diena.lt": [
       "https://diena.lt/rss.xml",
+      "https://www.diena.lt/rss.xml",
       "https://kauno.diena.lt/rss.xml",
+      "https://klaipeda.diena.lt/rss.xml",
       "https://kauno.diena.lt/rss/ivairenybe-straipsniai.xml",
       "https://kauno.diena.lt/rss/kriminalai-straipsniai.xml",
-      "https://kauno.diena.lt/rss/laisvalaikis-ir-kultura-straipsniai.xml",
       "https://kauno.diena.lt/rss/lietuva-straipsniai.xml",
-      "https://kauno.diena.lt/rss/pasaulis-straipsniai.xml",
-      "https://kauno.diena.lt/rss/sportas-straipsniai.xml",
-      "https://kauno.diena.lt/rss/sveikata-straipsniai.xml",
-      "https://kauno.diena.lt/rss/verslas-straipsniai.xml",
-      "https://kauno.diena.lt/rss/visi-straipsniai.xml",
-      "https://klaipeda.diena.lt/rss.xml",
-      "https://klaipeda.diena.lt/rss/klaipeda-straipsniai.xml",
-      "https://www.diena.lt/rss.xml",
-      "https://www.diena.lt/rss/nuomones-straipsniai.xml",
-      "https://www.diena.lt/rss/vilnius-straipsniai.xml"
+      "https://kauno.diena.lt/rss/pasaulis-straipsniai.xml"
     ],
     "kreditai.info": [
       "https://kreditai.info/?format=feed&type=atom",
@@ -164,12 +137,11 @@
       "https://www.londoniete.com/rss.xml"
     ],
     "lrt.lt": [
-      "https://www.lrt.lt/?rss",
-      "https://www.lrt.lt/ru/novosti?rss"
+      "https://www.lrt.lt/?rss=",
+      "https://www.lrt.lt/ru/novosti?rss="
     ],
     "lrytas.lt": [
-      "https://www.lrytas.lt/rss",
-      "https://www.lrytas.lt/rss/"
+      "https://www.lrytas.lt/rss"
     ],
     "m.kauno.diena.lt": [
       "https://m.kauno.diena.lt/rss.xml"
@@ -184,7 +156,6 @@
       "https://menufaktura.lt/feed/"
     ],
     "mokslolietuva.lt": [
-      "http://mokslolietuva.lt/feed/",
       "https://mokslolietuva.lt/feed/"
     ],
     "muge.eu": [
@@ -211,37 +182,29 @@
     ],
     "sekunde.lt": [
       "https://sekunde.lt/feed/",
-      "https://sekunde.lt/leidinys/paneveziobalsas/feed/",
-      "https://sekunde.lt/leidinys/sekunde/feed/"
+      "https://sekunde.lt/leidinys/sekunde/feed/",
+      "https://sekunde.lt/leidinys/paneveziobalsas/feed/"
     ],
     "speedhunters.com": [
-      "http://www.speedhunters.com/feed/",
       "https://www.speedhunters.com/feed/"
     ],
     "udiena.lt": [
+      "https://udiena.lt/feed/",
       "http://udiena.lt/?format=feed&type=atom",
-      "http://udiena.lt/?format=feed&type=rss",
-      "https://udiena.lt/feed/"
+      "http://udiena.lt/?format=feed&type=rss"
     ],
     "ukzinios.lt": [
       "https://www.ukzinios.lt/feed/"
     ],
     "ve.lt": [
+      "https://ve.lt/rss",
       "http://www.ve.lt/rss/",
-      "http://www.ve.lt/rss/as-tikrai-myliu-lietuviu-kalba/",
+      "http://www.ve.lt/rss/kultura/",
       "http://www.ve.lt/rss/ekonomika/",
       "http://www.ve.lt/rss/klaipeda1/",
       "http://www.ve.lt/rss/kriminalai/",
-      "http://www.ve.lt/rss/kultura/",
       "http://www.ve.lt/rss/laisvalaikis/",
-      "http://www.ve.lt/rss/nuomones/",
-      "http://www.ve.lt/rss/projektai/",
-      "http://www.ve.lt/rss/savaites-ekspresas/",
-      "http://www.ve.lt/rss/sportas/",
-      "http://www.ve.lt/rss/sveikata/",
-      "http://www.ve.lt/rss/ve-rekomenduoja1/",
-      "http://www.ve.lt/rss/visuomene/",
-      "https://ve.lt/rss"
+      "http://www.ve.lt/rss/nuomones/"
     ],
     "veidas.lt": [
       "http://www.veidas.lt/feed"
@@ -260,46 +223,45 @@
       "https://www.vz.lt/section/?template=rss"
     ],
     "www.15min.lt": [
-      "http://www.15min.lt/gyvenimas/rss",
-      "https://www.15min.lt/gyvenimas/rss",
       "https://www.15min.lt/rss",
-      "https://www.15min.lt/rss/aktualu/lietuva",
-      "https://www.15min.lt/rss/aktualu/pasaulis",
+      "https://www.15min.lt/gyvenimas/rss",
+      "https://www.15min.lt/verslas/rss",
       "https://www.15min.lt/sportas/rss",
-      "https://www.15min.lt/verslas/rss"
+      "https://www.15min.lt/rss/aktualu/lietuva",
+      "https://www.15min.lt/rss/aktualu/pasaulis"
     ],
     "www.atviraklaipeda.lt": [
       "https://www.atviraklaipeda.lt/feed/"
     ],
     "www.basketnews.lt": [
-      "https://feeds.feedburner.com/tv-transliacijos",
-      "https://www.basketnews.lt/naujienos/rss"
+      "https://www.basketnews.lt/naujienos/rss",
+      "https://feeds.feedburner.com/tv-transliacijos"
     ],
     "www.bernardinai.lt": [
-      "http://www.bernardinai.lt/rss/feeds/all",
-      "https://www.bernardinai.lt/feed/atom/"
+      "https://www.bernardinai.lt/feed/atom/",
+      "http://www.bernardinai.lt/rss/feeds/all"
     ],
     "www.delfi.lt": [
-      "https://feed.delfi.lt/v2/articles/7?format=rss",
-      "https://feed.delfi.lt/v2/articles/8?format=rss",
-      "https://feed.delfi.lt/v2/channel/f506bb47-4a2b-11ed-94c9-0242c0a88103?format=rss",
+      "https://www.delfi.lt/rss/feeds/world.xml",
       "https://feed.delfi.lt/v2?format=rss",
       "https://www.delfi.lt/rss/feeds/daily.xml",
       "https://www.delfi.lt/rss/feeds/lithuania.xml",
-      "https://www.delfi.lt/rss/feeds/world.xml"
+      "https://feed.delfi.lt/v2/articles/7?format=rss",
+      "https://feed.delfi.lt/v2/articles/8?format=rss",
+      "https://feed.delfi.lt/v2/channel/f506bb47-4a2b-11ed-94c9-0242c0a88103?format=rss"
     ],
     "www.eureporter.co": [
       "https://www.eureporter.co/feed/"
     ],
     "www.govtech.com": [
-      "http://feeds.feedburner.com/govtech/blogs/lohrmann_on_infrastructure",
-      "https://www.govtech.com/artificial-intelligence.rss",
-      "https://www.govtech.com/blogs/lohrmann-on-cybersecurity.rss",
+      "https://www.govtech.com/rss/",
       "https://www.govtech.com/education.rss",
       "https://www.govtech.com/rss.rss",
-      "https://www.govtech.com/rss/",
       "https://www.govtech.com/rss/app_rss/",
-      "https://www.govtech.com/security.rss"
+      "https://www.govtech.com/security.rss",
+      "https://www.govtech.com/artificial-intelligence.rss",
+      "https://www.govtech.com/blogs/lohrmann-on-cybersecurity.rss",
+      "http://feeds.feedburner.com/govtech/blogs/lohrmann_on_infrastructure"
     ],
     "www.jonavoszinios.lt": [
       "https://www.jonavoszinios.lt/rss"
@@ -309,227 +271,34 @@
       "https://www.kaipkada.lt/feed/gn"
     ],
     "www.londoniete.com": [
-      "https://feeds.feedburner.com/londoniete",
-      "https://www.londoniete.com/rss.xml"
+      "https://www.londoniete.com/rss.xml",
+      "https://feeds.feedburner.com/londoniete"
     ],
     "www.lrt.lt": [
-      "https://www.lrt.lt/?rss",
-      "https://www.lrt.lt/en/news-in-english?rss",
-      "https://www.lrt.lt/naujienos/nuomones?rss",
-      "https://www.lrt.lt/ru/novosti?rss"
+      "https://www.lrt.lt/en/news-in-english?rss=",
+      "https://www.lrt.lt/?rss=",
+      "https://www.lrt.lt/naujienos/nuomones?rss=",
+      "https://www.lrt.lt/ru/novosti?rss="
     ],
     "www.lrytas.lt": [
-      "https://www.lrytas.lt/rss",
-      "https://www.lrytas.lt/rss/"
+      "https://www.lrytas.lt/rss"
     ],
     "www.madeinvilnius.lt": [
       "https://madeinvilnius.lt/feed/"
     ],
     "www.patheos.com": [
-      "https://www.patheos.com/blogs/3pagansandacat/feed/",
-      "https://www.patheos.com/blogs/3pagansandacat/tag/chanting/feed/",
-      "https://www.patheos.com/blogs/3pagansandacat/tag/herbalism/feed/",
-      "https://www.patheos.com/blogs/3pagansandacat/tag/lgbtq/feed/",
-      "https://www.patheos.com/blogs/3pagansandacat/tag/lil-nas-x/feed/",
-      "https://www.patheos.com/blogs/3pagansandacat/tag/michigan-republicans/feed/",
-      "https://www.patheos.com/blogs/3pagansandacat/tag/ron-weiser/feed/",
-      "https://www.patheos.com/blogs/3pagansandacat/tag/satanic-imagery/feed/",
-      "https://www.patheos.com/blogs/adrianwarnock/2012/03/killing-newborn-babies-is-perfectly-logical-after-birth-abortion/feed/",
-      "https://www.patheos.com/blogs/adrianwarnock/author/awarnock/feed/",
-      "https://www.patheos.com/blogs/adrianwarnock/feed/",
-      "https://www.patheos.com/blogs/agora/feed/",
-      "https://www.patheos.com/blogs/allsetfree/category/hell/feed/",
-      "https://www.patheos.com/blogs/allsetfree/category/theology/eschatology/feed/",
-      "https://www.patheos.com/blogs/allsetfree/category/theology/soteriology/feed/",
       "https://www.patheos.com/blogs/allsetfree/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/augustine/feed/",
       "https://www.patheos.com/blogs/allsetfree/tag/bisexual/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/brad-jersak/feed/",
       "https://www.patheos.com/blogs/allsetfree/tag/disqus/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/evangelicalism/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/gay-christian/feed/",
       "https://www.patheos.com/blogs/allsetfree/tag/gehenna/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/girardian/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/john-piper/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/paul-washer/feed/",
       "https://www.patheos.com/blogs/allsetfree/tag/pride/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/salvation/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/universal-reconciliation/feed/",
-      "https://www.patheos.com/blogs/allsetfree/tag/universalism/feed/",
-      "https://www.patheos.com/blogs/americanbuddhist/category/politics/feed",
-      "https://www.patheos.com/blogs/americanbuddhist/feed",
-      "https://www.patheos.com/blogs/anabaptistrevisions/feed/",
-      "https://www.patheos.com/blogs/ancientrootmodernfruits/feed/",
-      "https://www.patheos.com/blogs/anxiousbench/feed/",
-      "https://www.patheos.com/blogs/anxiousbench/tag/c-s-forester/feed/",
-      "https://www.patheos.com/blogs/askamuslim/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/biden-inauguration/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/capitol-insurrection/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/christ/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/covid-19/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/donald-trump/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/facebook/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/fact-checking/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/joe-biden/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/loving-god/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/malik-al-ashar/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/muslim-ban/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/one-nation-under-god/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/pledge-of-allegiance/feed/",
-      "https://www.patheos.com/blogs/askamuslim/tag/refugees/feed/",
-      "https://www.patheos.com/blogs/backstagepass/author/deseretnews/feed/",
-      "https://www.patheos.com/blogs/backstagepass/category/movies/feed/",
-      "https://www.patheos.com/blogs/backstagepass/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/box-office/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/byu-holiday-programming/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/christian-film/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/christian/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/christs-last-days/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/holidays/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/lamb-of-god/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/life-after-death/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/life-of-jesus/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/mourning-traditions/feed/",
-      "https://www.patheos.com/blogs/backstagepass/tag/series/feed/",
-      "https://www.patheos.com/blogs/beloved/feed/",
-      "https://www.patheos.com/blogs/bibleandculture/feed/",
-      "https://www.patheos.com/blogs/bodhisattvaroad/feed/",
-      "https://www.patheos.com/blogs/carlgregg/feed/",
-      "https://www.patheos.com/blogs/carlmccolman/feed/",
-      "https://www.patheos.com/blogs/catholicbard/feed/",
-      "https://www.patheos.com/blogs/chargedbythegoddess/feed/",
-      "https://www.patheos.com/blogs/churched/feed/",
-      "https://www.patheos.com/blogs/companionsonthejourney/feed/",
-      "https://www.patheos.com/blogs/connectingwithchrist/author/amills/feed/",
-      "https://www.patheos.com/blogs/connectingwithchrist/author/jplatt/feed/",
-      "https://www.patheos.com/blogs/connectingwithchrist/feed/",
-      "https://www.patheos.com/blogs/connectingwithchrist/tag/struggle/feed/",
-      "https://www.patheos.com/blogs/cruxsola/feed/",
-      "https://www.patheos.com/blogs/danpeterson/feed",
-      "https://www.patheos.com/blogs/davidrupert/feed/",
-      "https://www.patheos.com/blogs/determinetruth/feed/",
-      "https://www.patheos.com/blogs/drybones/feed/",
-      "https://www.patheos.com/blogs/duncanedwardpile/feed/",
-      "https://www.patheos.com/blogs/ecopreacher/feed/",
-      "https://www.patheos.com/blogs/ecopreacher/tag/pastors/feed/",
-      "https://www.patheos.com/blogs/eidos/feed/",
-      "https://www.patheos.com/blogs/electiadeoexperience/feed/",
-      "https://www.patheos.com/blogs/euangelion/feed/",
-      "https://www.patheos.com/blogs/evangelicalpulpit/feed/",
-      "https://www.patheos.com/blogs/faith4today/feed/",
-      "https://www.patheos.com/blogs/faithnotes/feed/",
-      "https://www.patheos.com/blogs/faithonthefringe/2018/10/conservative-evangelicals-hurt-people/feed/",
-      "https://www.patheos.com/blogs/faithonthefringe/about/feed/",
-      "https://www.patheos.com/blogs/faithonthefringe/feed/",
-      "https://www.patheos.com/blogs/faithonthefringe/tag/kintsugi/feed/",
-      "https://www.patheos.com/blogs/feettofaith/feed/",
-      "https://www.patheos.com/blogs/freedhearts/feed/",
-      "https://www.patheos.com/blogs/fromacommonwell/author/cgoodwin/feed/",
-      "https://www.patheos.com/blogs/fromacommonwell/category/folklore/feed/",
-      "https://www.patheos.com/blogs/fromacommonwell/category/midsummer/feed/",
-      "https://www.patheos.com/blogs/fromacommonwell/category/winter-solstice/feed/",
-      "https://www.patheos.com/blogs/fromacommonwell/feed/",
-      "https://www.patheos.com/blogs/fromacommonwell/tag/adfdruidry-rdna/feed/",
-      "https://www.patheos.com/blogs/fromacommonwell/tag/gods/feed/",
-      "https://www.patheos.com/blogs/fromacommonwell/tag/spirits/feed/",
-      "https://www.patheos.com/blogs/geneveith/author/geneveith/feed/",
-      "https://www.patheos.com/blogs/geneveith/category/food/feed/",
-      "https://www.patheos.com/blogs/geneveith/category/nature/feed/",
-      "https://www.patheos.com/blogs/geneveith/category/politics/feed/",
-      "https://www.patheos.com/blogs/geneveith/category/technology/feed/",
-      "https://www.patheos.com/blogs/geneveith/feed/",
-      "https://www.patheos.com/blogs/geneveith/tag/islam-and-christianity/feed/",
-      "https://www.patheos.com/blogs/geneveith/tag/limits-of-technology/feed/",
-      "https://www.patheos.com/blogs/geneveith/tag/metaverse/feed/",
-      "https://www.patheos.com/blogs/geneveith/tag/technology/feed/",
-      "https://www.patheos.com/blogs/geneveith/tag/virtual-reality/feed/",
-      "https://www.patheos.com/blogs/gracefulawakening/feed/",
-      "https://www.patheos.com/blogs/henrykarlson/feed/",
-      "https://www.patheos.com/blogs/inchrist/2020/07/jesus-in-the-gospels-as-ancient-biography-craig-s-keener/feed/",
-      "https://www.patheos.com/blogs/inchrist/category/1-corinthians/feed/",
-      "https://www.patheos.com/blogs/inchrist/category/corinthian-letters/feed/",
-      "https://www.patheos.com/blogs/inchrist/category/encouragement/feed/",
-      "https://www.patheos.com/blogs/inchrist/category/new-covenant/feed/",
-      "https://www.patheos.com/blogs/inchrist/category/roman-antiquity/feed/",
-      "https://www.patheos.com/blogs/inchrist/category/salvation/feed/",
-      "https://www.patheos.com/blogs/inchrist/feed/",
-      "https://www.patheos.com/blogs/inchrist/tag/angel/feed/",
-      "https://www.patheos.com/blogs/inchrist/tag/ark/feed/",
-      "https://www.patheos.com/blogs/inchrist/tag/commandments/feed/",
-      "https://www.patheos.com/blogs/inchrist/tag/deluge/feed/",
-      "https://www.patheos.com/blogs/inchrist/tag/head-covering/feed/",
-      "https://www.patheos.com/blogs/inchrist/tag/noah/feed/",
-      "https://www.patheos.com/blogs/inchrist/tag/promise/feed/",
-      "https://www.patheos.com/blogs/intentionalinsights/feed/",
-      "https://www.patheos.com/blogs/irreverin/feed/",
-      "https://www.patheos.com/blogs/islamahmadiyya/feed/",
-      "https://www.patheos.com/blogs/jacksonwu/feed/",
-      "https://www.patheos.com/blogs/johnbeckett/author/johnbeckett/feed",
-      "https://www.patheos.com/blogs/johnbeckett/feed",
-      "https://www.patheos.com/blogs/johnbeckett/tag/birth-rate/feed",
-      "https://www.patheos.com/blogs/kateohare/feed/",
-      "https://www.patheos.com/blogs/keithgiles/2018/04/what-if-god-is-not-in-control/feed/",
-      "https://www.patheos.com/blogs/keithgiles/category/preemptive-love/feed/",
-      "https://www.patheos.com/blogs/keithgiles/category/universalism/feed/",
-      "https://www.patheos.com/blogs/keithgiles/feed/",
-      "https://www.patheos.com/blogs/kermitzarleyblog/feed/",
-      "https://www.patheos.com/blogs/kpyohannan/feed/",
-      "https://www.patheos.com/blogs/leadershiponfire/feed/",
-      "https://www.patheos.com/blogs/livingtradition/author/sdyer/feed/",
-      "https://www.patheos.com/blogs/livingtradition/feed/",
-      "https://www.patheos.com/blogs/livingtradition/tag/activist/feed/",
-      "https://www.patheos.com/blogs/livingtradition/tag/consciousness/feed/",
-      "https://www.patheos.com/blogs/lovejoyfeminism/feed",
-      "https://www.patheos.com/blogs/messyinspirations/feed/",
-      "https://www.patheos.com/blogs/messyinspirations/tag/the-historical-jesus/feed/",
-      "https://www.patheos.com/blogs/messyinspirations/tag/was-jesus-a-disobedient-son/feed/",
-      "https://www.patheos.com/blogs/messyinspirations/tag/was-jesus-disobedient/feed/",
-      "https://www.patheos.com/blogs/monkeymind/feed",
-      "https://www.patheos.com/blogs/newgenerationsexplorefaith/feed/",
-      "https://www.patheos.com/blogs/onthecontrary/feed/",
-      "https://www.patheos.com/blogs/panmankey/feed/",
-      "https://www.patheos.com/blogs/panmankey/tag/gerald-gardner/feed/",
-      "https://www.patheos.com/blogs/pastorkelly/feed/",
-      "https://www.patheos.com/blogs/ponderanew/feed/",
-      "https://www.patheos.com/blogs/progressivesecularhumanist/feed/",
-      "https://www.patheos.com/blogs/randyalcorn/feed/",
-      "https://www.patheos.com/blogs/ravenswritingdesk/feed/",
-      "https://www.patheos.com/blogs/reclaimingthetruth/feed/",
-      "https://www.patheos.com/blogs/redbudwritersguild/feed/",
-      "https://www.patheos.com/blogs/reelfaith/feed",
-      "https://www.patheos.com/blogs/religionqanda/feed/",
-      "https://www.patheos.com/blogs/rogereolson/author/rogereolson/feed/",
-      "https://www.patheos.com/blogs/rogereolson/biography-2/feed/",
-      "https://www.patheos.com/blogs/rogereolson/feed/",
-      "https://www.patheos.com/blogs/schaeffersghost/feed/",
-      "https://www.patheos.com/blogs/secularworldbyaai/feed/",
-      "https://www.patheos.com/blogs/seventyfacesoftorah/feed/",
-      "https://www.patheos.com/blogs/slacktivist/feed/",
-      "https://www.patheos.com/blogs/starlight/feed/",
-      "https://www.patheos.com/blogs/steelmagnificat/feed/",
-      "https://www.patheos.com/blogs/summacatholic/feed/",
-      "https://www.patheos.com/blogs/suspendedinherjar/feed/",
-      "https://www.patheos.com/blogs/thedesertsanctuary/feed/",
-      "https://www.patheos.com/blogs/thepursuitofholiness/feed/",
-      "https://www.patheos.com/blogs/thereligioushistorynerd/feed/",
-      "https://www.patheos.com/blogs/theshoelessbanshee/feed/",
-      "https://www.patheos.com/blogs/throughcatholiclenses/category/news-analysis/feed/",
-      "https://www.patheos.com/blogs/throughcatholiclenses/feed/",
-      "https://www.patheos.com/blogs/throughcatholiclenses/tag/eucharist/feed/",
-      "https://www.patheos.com/blogs/throughtheeyesoffaith/feed/",
-      "https://www.patheos.com/blogs/tippling/feed/",
-      "https://www.patheos.com/blogs/unbelievable/feed/",
-      "https://www.patheos.com/blogs/uncommongodcommongood/feed/",
-      "https://www.patheos.com/blogs/wakeupcall/feed/",
-      "https://www.patheos.com/blogs/walkhumbly/feed/",
-      "https://www.patheos.com/blogs/watchinggod/feed/",
-      "https://www.patheos.com/blogs/youmightberight/feed/",
-      "https://www.patheos.com/blogs/youngfogey/feed/"
+      "https://www.patheos.com/blogs/allsetfree/category/hell/feed/",
+      "https://www.patheos.com/blogs/allsetfree/tag/augustine/feed/",
+      "https://www.patheos.com/blogs/allsetfree/tag/brad-jersak/feed/"
     ],
     "www.speedhunters.com": [
-      "http://feeds.feedburner.com/speedhunters",
-      "http://www.speedhunters.com/feed/",
-      "https://www.speedhunters.com/feed/"
+      "https://www.speedhunters.com/feed/",
+      "http://feeds.feedburner.com/speedhunters"
     ],
     "www.ukzinios.lt": [
       "https://www.ukzinios.lt/feed/"

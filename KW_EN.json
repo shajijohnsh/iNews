@@ -1,17 +1,29 @@
 {
   "country_code": "KW",
   "language_code": "EN",
-  "total_domains": 3,
-  "total_feeds": 3,
+  "total_domains": 7,
+  "total_feeds": 7,
   "feeds": {
     "al-forqan.net": [
       "https://al-forqan.net/feed/"
     ],
+    "arabtimesonline.com": [
+      "https://news.google.com/rss/search?q=site:arabtimesonline.com&hl=en&gl=KW&ceid=KW:en"
+    ],
     "bazaar.town": [
       "https://bazaar.town/feed/"
     ],
+    "kuna.net.kw": [
+      "https://news.google.com/rss/search?q=site:kuna.net.kw&hl=en&gl=KW&ceid=KW:en"
+    ],
+    "kuwaittimes.com": [
+      "https://news.google.com/rss/search?q=site:kuwaittimes.com&hl=en&gl=KW&ceid=KW:en"
+    ],
     "thouq.com": [
       "https://thouq.com/feed/"
+    ],
+    "timeskuwait.com": [
+      "https://timeskuwait.com/feed/"
     ]
   }
 }

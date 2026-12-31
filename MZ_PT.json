@@ -1,0 +1,30 @@
+{
+  "country_code": "MZ",
+  "language_code": "PT",
+  "total_domains": 7,
+  "total_feeds": 8,
+  "feeds": {
+    "cartamz.com": [
+      "https://cartamz.com/feed/"
+    ],
+    "clubofmozambique.com": [
+      "https://clubofmozambique.com/feed/"
+    ],
+    "diarioeconomico.co.mz": [
+      "https://www.diarioeconomico.co.mz/feed/"
+    ],
+    "jornalnoticias.co.mz": [
+      "https://www.jornalnoticias.co.mz/feed/"
+    ],
+    "mznews.co.mz": [
+      "https://mznews.co.mz/feed/"
+    ],
+    "opais.co.mz": [
+      "https://opais.co.mz/feed/",
+      "https://opais.co.mz/sitemap.rss"
+    ],
+    "verdade.co.mz": [
+      "https://news.google.com/rss/search?q=site:verdade.co.mz&hl=pt-PT&gl=MZ&ceid=MZ:pt"
+    ]
+  }
+}
