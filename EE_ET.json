@@ -2,7 +2,7 @@
   "country_code": "EE",
   "language_code": "ET",
   "total_domains": 79,
-  "total_feeds": 113,
+  "total_feeds": 109,
   "feeds": {
     "60pluss.postimees.ee": [
       "https://60pluss.postimees.ee/rss"
@@ -36,8 +36,8 @@
       "https://www.eesti.ca/rss.php?sectionid=all"
     ],
     "eestielu.goodnews.ee": [
-      "https://eestielu.goodnews.ee/feed/",
-      "https://goodnews.ee/feed/"
+      "https://goodnews.ee/feed/",
+      "https://eestielu.goodnews.ee/feed/"
     ],
     "ehitusuudised.ee": [
       "https://www.ehitusuudised.ee/rss"
@@ -113,11 +113,11 @@
       "https://objektiiv.ee/rubriik/uudised/feed/"
     ],
     "ohtuleht.ee": [
+      "https://www.ohtuleht.ee/rss",
       "https://www.ohtuleht.ee/elu/rss",
       "https://www.ohtuleht.ee/melu/rss",
       "https://www.ohtuleht.ee/mystika/rss",
-      "https://www.ohtuleht.ee/oltv-raadio/rss",
-      "https://www.ohtuleht.ee/rss"
+      "https://www.ohtuleht.ee/oltv-raadio/rss"
     ],
     "online.le.ee": [
       "https://online.le.ee/feed/"
@@ -184,8 +184,8 @@
       "https://tervis.postimees.ee/rss"
     ],
     "trip.ee": [
-      "https://trip.ee/odavad-lennupiletid/rss",
-      "https://trip.ee/uudised/rss"
+      "https://trip.ee/uudised/rss",
+      "https://trip.ee/odavad-lennupiletid/rss"
     ],
     "tv.postimees.ee": [
       "https://tv.postimees.ee/rss"
@@ -198,20 +198,17 @@
       "https://virumaateataja.postimees.ee/rss"
     ],
     "worldbeyondwar.org": [
-      "https://worldbeyondwar.org/ceb/feed/wbwpodcast",
       "https://worldbeyondwar.org/feed/",
-      "https://worldbeyondwar.org/feed/wbwpodcast"
+      "https://worldbeyondwar.org/feed/wbwpodcast",
+      "https://worldbeyondwar.org/ceb/feed/wbwpodcast"
     ],
     "www.actualidadmotor.com": [
-      "http://feeds.feedburner.com/actualidadmotor",
-      "https://feeds.feedburner.com/actualidadmotor",
-      "https://www.actualidadmotor.com/feed/"
+      "https://www.actualidadmotor.com/feed/",
+      "https://feeds.feedburner.com/actualidadmotor"
     ],
     "www.aripaev.ee": [
-      "http://feeds.feedburner.com/aripaev-rss",
-      "https://feeds.feedburner.com/aripaev-rss",
       "https://www.aripaev.ee/rss",
-      "https://www.aripaev.ee:443/rss"
+      "https://feeds.feedburner.com/aripaev-rss"
     ],
     "www.delfi.ee": [
       "https://feeds2.feedburner.com/delfi110-112",
@@ -219,8 +216,8 @@
       "https://feeds2.feedburner.com/delfieesti",
       "https://feeds2.feedburner.com/delfimaailm",
       "https://feeds2.feedburner.com/delfimajandus",
-      "https://feeds2.feedburner.com/delfisport",
-      "https://feeds2.feedburner.com/delfiuudised"
+      "https://feeds2.feedburner.com/delfiuudised",
+      "https://feeds2.feedburner.com/delfisport"
     ],
     "www.eesc.europa.eu": [
       "https://www.eesc.europa.eu/en/recent-content.rss"
@@ -232,7 +229,6 @@
       "https://www.ehitusuudised.ee/rss"
     ],
     "www.laanevirumaauudised.ee": [
-      "https://www.aripaev.ee/rss",
       "https://www.laanevirumaauudised.ee/rss"
     ],
     "www.laanlane.ee": [
@@ -248,16 +244,16 @@
       "https://www.muurileht.ee/feed/"
     ],
     "www.ohtuleht.ee": [
+      "https://www.ohtuleht.ee/rss",
       "https://www.ohtuleht.ee/elu/rss",
       "https://www.ohtuleht.ee/melu/rss",
       "https://www.ohtuleht.ee/mystika/rss",
-      "https://www.ohtuleht.ee/oltv-raadio/rss",
-      "https://www.ohtuleht.ee/rss"
+      "https://www.ohtuleht.ee/oltv-raadio/rss"
     ],
     "www.postimees.ee": [
+      "https://www.postimees.ee/rss",
       "https://tartu.postimees.ee/rss",
-      "https://tehnika.postimees.ee/rss",
-      "https://www.postimees.ee/rss"
+      "https://tehnika.postimees.ee/rss"
     ],
     "www.sei.org": [
       "https://www.sei.org/feed/latest"

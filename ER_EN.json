@@ -2,7 +2,7 @@
   "country_code": "ER",
   "language_code": "EN",
   "total_domains": 12,
-  "total_feeds": 21,
+  "total_feeds": 19,
   "feeds": {
     "adoulis.net": [
       "https://adoulis.net/feed/"
@@ -11,8 +11,8 @@
       "https://asenatv.com/feed/"
     ],
     "asmarino.com": [
-      "https://asmarino.com/?Ã¨Â¢Â¦Ã¨Å%20Â¯Ã¨Â°Â¢Ã¦â¡ËÃ¨Â¤ÅÃ¨ÆÃ©âÂª_AND_EXTRACTVALUE(8936,CONCAT(0x5c,0x7170626271,(SELECT_(ELT(8936=8936,1))),0x7170707871))&format=feed&type=rss",
-      "https://asmarino.com/?Ã¨Â¢Â¦Ã¨Å%20Â¯Ã¨Â°Â¢Ã¦â¡ËÃ¨Â¤ÅÃ¨ÆÃ©âÂª_AND_EXTRACTVALUE(8936,CONCAT(0x5c,0x7170626271,(SELECT_(ELT(8936=8936,1))),0x7170707871))&format=feed&type=atom"
+      "https://asmarino.com/?%C3%83%C2%A8%C3%82%C2%A2%C3%82%C2%A6%C3%83%C2%A8%C3%85+%C3%82%C2%AF%C3%83%C2%A8%C3%82%C2%B0%C3%82%C2%A2%C3%83%C2%A6%C3%A2%C2%80%C2%A1%C3%8B%C2%86%C3%83%C2%A8%C3%82%C2%A4%C3%85%C2%92%C3%83%C2%A8%C3%86%C2%92%C3%83%C2%A9%C3%A2%C2%80%C2%9A%C3%82%C2%AA_AND_EXTRACTVALUE%288936%2CCONCAT%280x5c%2C0x7170626271%2C%28SELECT_%28ELT%288936=8936%2C1%29%29%29%2C0x7170707871%29%29&format=feed&type=rss",
+      "https://asmarino.com/?%C3%83%C2%A8%C3%82%C2%A2%C3%82%C2%A6%C3%83%C2%A8%C3%85+%C3%82%C2%AF%C3%83%C2%A8%C3%82%C2%B0%C3%82%C2%A2%C3%83%C2%A6%C3%A2%C2%80%C2%A1%C3%8B%C2%86%C3%83%C2%A8%C3%82%C2%A4%C3%85%C2%92%C3%83%C2%A8%C3%86%C2%92%C3%83%C2%A9%C3%A2%C2%80%C2%9A%C3%82%C2%AA_AND_EXTRACTVALUE%288936%2CCONCAT%280x5c%2C0x7170626271%2C%28SELECT_%28ELT%288936=8936%2C1%29%29%29%2C0x7170707871%29%29&format=feed&type=atom"
     ],
     "awate.com": [
       "https://awate.com/feed/"
@@ -29,10 +29,8 @@
     ],
     "madote.com": [
       "http://www.madote.com/feeds/posts/default",
-      "http://www.madote.com/feeds/posts/default?alt=rss",
       "http://feeds.feedburner.com/madote/oFqt",
-      "https://draft.blogger.com/feeds/774364245587719244/posts/default",
-      "https://www.blogger.com/feeds/774364245587719244/posts/default"
+      "http://www.madote.com/feeds/posts/default?alt=rss"
     ],
     "meskerem.net": [
       "https://meskerem.net/feed/"

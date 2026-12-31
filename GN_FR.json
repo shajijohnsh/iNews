@@ -2,22 +2,20 @@
   "country_code": "GN",
   "language_code": "FR",
   "total_domains": 3,
-  "total_feeds": 9,
+  "total_feeds": 7,
   "feeds": {
     "factornews.com": [
-      "https://www.factornews.com/rss.php",
-      "https://www.factornews.com/rss.xml"
+      "https://www.factornews.com/rss.xml",
+      "https://www.factornews.com/rss.php"
     ],
     "www.aixenprovence.fr": [
       "https://aixenprovence.fr/spip.php?page=backend",
       "https://www.aixenprovence.fr/spip.php?page=backend"
     ],
     "www.factornews.com": [
-      "http://feeds.feedburner.com/factorcast",
-      "http://feeds.soundcloud.com/users/soundcloud:users:239157122/sounds.rss",
-      "https://feeds.acast.com/public/shows/6669aa943484e0001246c158",
+      "https://www.factornews.com/rss.xml",
       "https://www.factornews.com/rss.php",
-      "https://www.factornews.com/rss.xml"
+      "http://feeds.feedburner.com/factorcast"
     ]
   }
 }

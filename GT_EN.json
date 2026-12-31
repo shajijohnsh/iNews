@@ -2,11 +2,11 @@
   "country_code": "GT",
   "language_code": "EN",
   "total_domains": 23,
-  "total_feeds": 37,
+  "total_feeds": 34,
   "feeds": {
     "canalantigua.tv": [
-      "https://www.canalantigua.tv/feed/",
-      "https://canalantigua.tv/feed/"
+      "https://canalantigua.tv/feed/",
+      "https://www.canalantigua.tv/feed/"
     ],
     "cmiguate.org": [
       "https://cmiguate.org/feed/"
@@ -18,9 +18,9 @@
       "https://dca.gob.gt/feed/"
     ],
     "deguate.com": [
-      "https://www.deguate.com/sitemap.xml",
       "https://www.deguate.com/feed/",
-      "https://www.deguate.com/guatemala/feed/"
+      "https://www.deguate.com/guatemala/feed/",
+      "https://www.deguate.com/sitemap.xml"
     ],
     "elmetropolitano.com.gt": [
       "https://elmetropolitano.com.gt/es/feed/"
@@ -61,8 +61,8 @@
       "https://www.prensalibre.com/deportes/feed/",
       "https://www.prensalibre.com/economia/feed/",
       "https://www.prensalibre.com/feed/",
-      "https://www.prensalibre.com/feed/?rss=Guatemala",
       "https://www.prensalibre.com/guatemala/feed/",
+      "https://www.prensalibre.com/feed/?rss=Guatemala",
       "https://www.prensalibre.com/web-stories/feed/"
     ],
     "publicogt.com": [
@@ -79,13 +79,10 @@
       "https://radiotgw.gob.gt/feed/"
     ],
     "republica.gt": [
-      "https://republica.gt/feed",
-      "https://republica.gt/feed/",
-      "https://republica.com/feed"
+      "https://republica.gt/feed"
     ],
     "revuemag.com": [
-      "https://www.revuemag.com/feed/",
-      "http://www.revuemag.com/feed/"
+      "https://www.revuemag.com/feed/"
     ]
   }
 }

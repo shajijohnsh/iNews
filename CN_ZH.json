@@ -1,13 +1,13 @@
 {
   "country_code": "CN",
   "language_code": "ZH",
-  "total_domains": 144,
-  "total_feeds": 617,
+  "total_domains": 141,
+  "total_feeds": 330,
   "feeds": {
     "199it.com": [
+      "http://www.199it.com/feed",
       "http://www.199it.com/archives/category/info-graphics/feed",
-      "http://www.199it.com/archives/category/report/feed",
-      "http://www.199it.com/feed"
+      "http://www.199it.com/archives/category/report/feed"
     ],
     "36kr.com": [
       "https://36kr.com/feed",
@@ -16,8 +16,7 @@
       "https://36kr.com/feed-newsflash"
     ],
     "80.lv": [
-      "https://80.lv/feed",
-      "https://80.lv/feed/"
+      "https://80.lv/feed"
     ],
     "9shares.my": [
       "https://9shares.my/feed/"
@@ -26,102 +25,16 @@
       "https://www.acamstoday.org/feed/"
     ],
     "acnnewswire.com": [
+      "https://www.acnnewswire.com/rss/sector/Business_acn.xml",
+      "https://www.acnnewswire.com/rss/sector/Local_Biz_acn.xml",
+      "https://www.acnnewswire.com/rss/sector/Technology_acn.xml",
       "https://www.acnnewswire.com/rss/lang/Korean.xml",
       "https://www.acnnewswire.com/rss/lang/Simplified_Chinese.xml",
-      "https://www.acnnewswire.com/rss/lang/Traditional_Chinese.xml",
       "https://www.acnnewswire.com/rss/lang/english.xml",
       "https://www.acnnewswire.com/rss/sector/ASEAN_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Advertising_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Aerospace__Defence_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Agritech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Airlines_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Alternative_Energy_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Art_Music__Design_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Artificial_Intel_%5BAI%5D_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Automation_%5BIoT%5D_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Automotive_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Banking__Insurance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Beauty__Skin_Care_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/BioTech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Blockchain_Technology_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Boating_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Broadcast_Film__Sat_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Business_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Cards__Payments_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Chemicals_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Clinical_Trials_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Cloud__Enterprise_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Communications_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Construct_Engineering_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/CryptoCurrency_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Crypto_Exchange_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/CyberSecurity_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Daily_Finance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Daily_News_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Design__Art_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Digitalization_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Drones_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/EVs_Transportation_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Education_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Electronics_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Energy_Alternatives_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Energy_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Engineering_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Environment_ESG_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Environment_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Exchanges__Software_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Fashion__Apparel_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/FinTech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Finance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Financial_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Food__Beverage_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Funds__Equities_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Gaming_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Government_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/HR_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Healthcare__Pharm_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Hospitality_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Human_Resources_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/ICOs__Tokens_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Industrial_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Industry_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Legal__Compliance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Lifestyle_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Local_Biz_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Manufacturing_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Marine__Offshore_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/MedTech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Media__Marketing_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Medicine_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Metals__Mining_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Metaverse_Games_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Motorsports_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/NFTs_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Oil__Gas_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/PE_VC__Alternatives_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Print__Package_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Real_Estate__REIT_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Real_Estate_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Regional_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Retail__eCommerce_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/SMEs_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Science__Nanotech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Smart_Cities_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Sports_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Startups_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Sustainablity_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Technology_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Telecoms_5G_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Trade_Shows_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Transport__Logistics_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Travel__Tourism_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Watches__Jewelry_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Water_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Wireless_Apps_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/eSports_Gaming_acn.xml"
+      "https://www.acnnewswire.com/rss/sector/Advertising_acn.xml"
     ],
     "admin.blog.sohu.com": [
-      "http://admin.blog.sohu.com/rss",
       "https://admin.blog.sohu.com/rss"
     ],
     "airtrunk.com": [
@@ -155,22 +68,13 @@
       "http://binktang.blog.sohu.com/rss"
     ],
     "blog.huxiu.com": [
-      "https://blog.huxiu.com/2017/05/12/v4-5-1/feed/",
-      "https://blog.huxiu.com/2017/05/15/%E4%BA%94%E5%91%A8%E5%B9%B4%EF%BC%9A%E7%A5%9D%E4%BD%A0%E5%A5%94%E8%B7%91%E4%BE%9D%E7%84%B6%EF%BC%8C%E5%90%8C%E6%97%B6%E4%B8%8D%E8%BF%87%E4%BB%BD%E7%84%A6%E8%99%91/feed/",
-      "https://blog.huxiu.com/2017/06/06/%E5%B0%8F%E7%89%87%E6%80%A1%E6%83%85%EF%BC%9A%E4%BD%A0%E6%9C%89%E5%90%A6%E8%A7%81%E8%BF%87%E4%BD%A0%E7%9A%84%E6%A2%A6%EF%BC%9F/feed/",
-      "https://blog.huxiu.com/2017/07/17/%E6%96%B0%E7%89%88%E8%99%8E%E5%97%85app%EF%BC%8C%E9%87%8D%E6%96%B0%E5%AE%9A%E4%B9%8924%E5%B0%8F%E6%97%B6/feed/",
-      "https://blog.huxiu.com/2017/10/31/%E8%99%8E%E5%97%85%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%EF%BC%8C%E5%96%8A%E4%BD%A0%E6%9D%A5%E4%BD%93%E9%AA%8C%EF%BC%81/feed/",
-      "https://blog.huxiu.com/2017/12/08/%E6%96%B0%E7%89%88%E8%99%8E%E5%97%85app-%E7%B2%BE%E9%80%89%E7%9A%84%E8%BF%9B%E5%8C%96%E8%AE%BA/feed/",
-      "https://blog.huxiu.com/2019/05/15/%E8%99%8E%E5%97%85%E4%B8%83%E5%91%A8%E5%B9%B4%E6%9A%A8%E8%BF%81%E6%96%B0%E5%9D%80%E5%91%8A%E7%A4%BA/feed/",
+      "https://blog.huxiu.com/feed/",
       "https://blog.huxiu.com/author/huxiu803/feed/",
       "https://blog.huxiu.com/author/om/feed/",
       "https://blog.huxiu.com/author/pm/feed/",
-      "https://blog.huxiu.com/category/%E4%BA%A7%E5%93%81%E6%9B%B4%E6%96%B0/feed/",
-      "https://blog.huxiu.com/category/%E5%85%AC%E5%8F%B8%E5%8A%A8%E6%80%81/feed/",
+      "https://blog.huxiu.com/2017/05/12/v4-5-1/feed/",
       "https://blog.huxiu.com/category/uncategorized/feed/",
-      "https://blog.huxiu.com/feed/",
       "https://blog.huxiu.com/tag/%E7%9B%B4%E6%92%AD/feed/",
-      "https://blog.huxiu.com/tag/%E7%BC%96%E8%BE%91%E9%83%A8%E7%9A%84%E6%95%85%E4%BA%8B/feed/",
       "https://blog.huxiu.com/tag/%E8%99%8E%E5%97%85app/feed/"
     ],
     "chaincatcher.com": [
@@ -205,8 +109,8 @@
       "https://cn.cointelegraph.com/rss"
     ],
     "cn.nytimes.com": [
-      "https://cn.nytimes.com/rss.html",
       "https://cn.nytimes.com/rss/",
+      "https://cn.nytimes.com/rss.html",
       "https://cn.nytimes.com/rss/zh-hant/"
     ],
     "cn.wsj.com": [
@@ -228,9 +132,8 @@
       "https://dxy316.blog.sohu.com/rss"
     ],
     "ecns.cn": [
-      "http://ecns.cn/rss/rss.xml",
-      "http://www.ecns.cn/rss/rss.xml",
-      "https://www.ecns.cn/rss/rss.xml"
+      "https://www.ecns.cn/rss/rss.xml",
+      "http://ecns.cn/rss/rss.xml"
     ],
     "editorials.voa.gov": [
       "https://editorials.voa.gov/api/"
@@ -240,8 +143,8 @@
       "https://www.ellechina.com/rss/default.xml"
     ],
     "epochtimes.com": [
-      "https://www.epochtimes.com/b5/n24hr.xml",
       "https://www.epochtimes.com/b5/nimpart.htm/feed",
+      "https://www.epochtimes.com/b5/n24hr.xml",
       "https://www.epochtimes.com/b5/nsc415.xml",
       "https://www.epochtimes.com/gb/n24hr.xml",
       "https://www.epochtimes.com/gb/nimpart.xml",
@@ -261,7 +164,7 @@
       "https://feed.epochtimes.com/gb/nsc418.htm/feed"
     ],
     "feed.koreastardaily.com": [
-      "http://feed.koreastardaily.com",
+      "http://feed.koreastardaily.com/",
       "http://feed.koreastardaily.com/tc"
     ],
     "feeds.initium.news": [
@@ -274,11 +177,9 @@
       "https://www.freshplaza.cn/rss.xml/"
     ],
     "geekpark.net": [
-      "http://www.geekpark.net/rss",
       "https://www.geekpark.net/rss"
     ],
     "gingcong.blog.sohu.com": [
-      "http://gingcong.blog.sohu.com/rss",
       "https://gingcong.blog.sohu.com/rss"
     ],
     "gov.cn": [
@@ -314,7 +215,6 @@
       "https://www.jcnnewswire.com/rss/JCNJapanese.xml"
     ],
     "jingdaily.com": [
-      "http://jingdaily.com/feed/",
       "https://jingdaily.com/feed/"
     ],
     "job.nweon.com": [
@@ -325,9 +225,6 @@
     ],
     "koreastardaily.com": [
       "https://www.koreastardaily.com/rss/tc"
-    ],
-    "legalbusinessonline.com:443": [
-      "https://www.legalbusinessonline.com:443/rss.xml"
     ],
     "lexology.com": [
       "https://www.lexology.com/email/rss.aspx?tagType=8&tagRef=1650&tagTitle=GDPR"
@@ -348,12 +245,9 @@
       "http://maolvdui666.blog.sohu.com/rss"
     ],
     "mobileworldlive.com": [
-      "https://www.mobileworldlive.com/devices/feed/",
+      "https://www.mobileworldlive.com/homepage/feed/",
       "https://www.mobileworldlive.com/feed/",
-      "https://www.mobileworldlive.com/homepage/feed/"
-    ],
-    "mobileworldlive.com:443": [
-      "https://www.mobileworldlive.com:443/category/devices/feed"
+      "https://www.mobileworldlive.com/devices/feed/"
     ],
     "news.lgdisplay.com": [
       "https://news.lgdisplay.com/feed/"
@@ -365,20 +259,14 @@
       "https://nutritionsource.hsph.harvard.edu/feed/"
     ],
     "orientaldaily.com.my": [
-      "https://www.orientaldaily.com.my/feeds/rss/advertorial",
       "https://www.orientaldaily.com.my/feeds/rss/business",
+      "https://www.orientaldaily.com.my/feeds/rss/local",
+      "https://www.orientaldaily.com.my/feeds/rss/advertorial",
       "https://www.orientaldaily.com.my/feeds/rss/columns",
-      "https://www.orientaldaily.com.my/feeds/rss/entertainment",
       "https://www.orientaldaily.com.my/feeds/rss/features",
       "https://www.orientaldaily.com.my/feeds/rss/funnews",
       "https://www.orientaldaily.com.my/feeds/rss/galleries",
-      "https://www.orientaldaily.com.my/feeds/rss/international",
-      "https://www.orientaldaily.com.my/feeds/rss/lifestyle",
-      "https://www.orientaldaily.com.my/feeds/rss/local",
-      "https://www.orientaldaily.com.my/feeds/rss/nation",
-      "https://www.orientaldaily.com.my/feeds/rss/society",
-      "https://www.orientaldaily.com.my/feeds/rss/sports",
-      "https://www.orientaldaily.com.my/feeds/rss/videos"
+      "https://www.orientaldaily.com.my/feeds/rss/international"
     ],
     "paper.nweon.com": [
       "https://paper.nweon.com/feed"
@@ -390,58 +278,38 @@
       "http://peterhl.blog.sohu.com/rss"
     ],
     "prnasia.com": [
-      "http://www.prnasia.com/story/industry-group/1-1.rss",
-      "http://www.prnasia.com/story/industry-group/7-1.rss",
-      "http://www.prnasia.com/story/industry-group/9-1.rss",
       "https://www.prnasia.com/blog/feed",
-      "https://www.prnasia.com/story/industry-group/0-1.rss",
+      "https://www.prnasia.com/story/industry-group/all-1.rss",
       "https://www.prnasia.com/story/industry-group/1-1.rss",
-      "https://www.prnasia.com/story/industry-group/10-1.rss",
-      "https://www.prnasia.com/story/industry-group/11-1.rss",
-      "https://www.prnasia.com/story/industry-group/12-1.rss",
-      "https://www.prnasia.com/story/industry-group/13-1.rss",
-      "https://www.prnasia.com/story/industry-group/14-1.rss",
-      "https://www.prnasia.com/story/industry-group/15-1.rss",
-      "https://www.prnasia.com/story/industry-group/16-1.rss",
-      "https://www.prnasia.com/story/industry-group/17-1.rss",
-      "https://www.prnasia.com/story/industry-group/18-1.rss",
-      "https://www.prnasia.com/story/industry-group/2-1.rss",
-      "https://www.prnasia.com/story/industry-group/3-1.rss",
-      "https://www.prnasia.com/story/industry-group/4-1.rss",
-      "https://www.prnasia.com/story/industry-group/5-1.rss",
-      "https://www.prnasia.com/story/industry-group/6-1.rss",
       "https://www.prnasia.com/story/industry-group/7-1.rss",
-      "https://www.prnasia.com/story/industry-group/8-1.rss",
       "https://www.prnasia.com/story/industry-group/9-1.rss",
-      "https://www.prnasia.com/story/industry-group/all-1.rss"
+      "https://www.prnasia.com/story/industry-group/0-1.rss",
+      "https://www.prnasia.com/story/industry-group/10-1.rss",
+      "https://www.prnasia.com/story/industry-group/11-1.rss"
     ],
     "pub.fotmob.com": [
       "https://pub.fotmob.com/prod/news/api/rss/world?fmt=atom"
     ],
     "rfa.org": [
-      "https://www.rfa.org/arc/outboundfeeds/english/rss/",
-      "https://www.rfa.org/arc/outboundfeeds/mandarin/rss/",
-      "https://www.rfa.org/arc/outboundfeeds/vietnamese/rss/",
-      "https://www.rfa.org/english/atom.xml",
-      "https://www.rfa.org/english/feed/RSS",
       "https://www.rfa.org/english/news/burma_news/RSS",
       "https://www.rfa.org/english/news/cambodia_news/RSS",
       "https://www.rfa.org/english/news/chinese-news/RSS",
       "https://www.rfa.org/english/news/vietnam_news/RSS",
-      "https://www.rfa.org/english/rss2.xml"
+      "https://www.rfa.org/english/atom.xml",
+      "https://www.rfa.org/english/feed/RSS",
+      "https://www.rfa.org/arc/outboundfeeds/english/rss/",
+      "https://www.rfa.org/arc/outboundfeeds/mandarin/rss/"
     ],
     "rss.beehiiv.com": [
       "https://rss.beehiiv.com/feeds/qT4boIVwM3.xml"
     ],
     "rss.cnbeta.com.tw": [
-      "http://rss.cnbeta.com.tw",
       "https://rss.cnbeta.com.tw/"
     ],
     "rss.donews.com": [
       "https://rss.donews.com/rss/rss.xml"
     ],
     "rss.huxiu.com": [
-      "https://rss.huxiu.com",
       "https://rss.huxiu.com/"
     ],
     "rss.panewslab.com": [
@@ -473,17 +341,13 @@
       "https://www.thebeijinger.com/events/recently-added/feed"
     ],
     "theinitium.com": [
-      "http://feeds.initium.news/theinitium",
       "https://theinitium.com/feed",
-      "https://theinitium.com/newsfeed/",
-      "https://theinitium.com/rss/"
+      "https://theinitium.com/rss/",
+      "https://theinitium.com/newsfeed/"
     ],
     "travel.taipei": [
-      "https://travel.taipei/zh-tw/activity/rss",
-      "https://travel.taipei/zh-tw/news/rss"
-    ],
-    "trt.global": [
-      "https://www.trtworld.com/feed/rss.xml"
+      "https://travel.taipei/zh-tw/news/rss",
+      "https://travel.taipei/zh-tw/activity/rss"
     ],
     "vaticannews.cn": [
       "http://www.vaticannews.cn/en.rss.xml",
@@ -491,15 +355,14 @@
       "http://www.vaticannews.cn/zht.rss.xml"
     ],
     "voachinese.com": [
+      "https://www.voachinese.com/rss/?count=50&zoneid=1739",
+      "https://www.voachinese.com/rss/?count=50&zoneid=1757",
+      "https://www.voachinese.com/rss/?count=50&zoneid=1769",
       "https://www.voachinese.com/api/",
       "https://www.voachinese.com/api/z-_yoevrvi",
       "https://www.voachinese.com/api/z_vyverovr",
       "https://www.voachinese.com/api/zm_yqe$$yi",
-      "https://www.voachinese.com/api/zm_yqebbyi",
-      "https://www.voachinese.com/api/zyyyoeqqvi",
-      "https://www.voachinese.com/rss/?count=50&zoneid=1739",
-      "https://www.voachinese.com/rss/?count=50&zoneid=1757",
-      "https://www.voachinese.com/rss/?count=50&zoneid=1769"
+      "https://www.voachinese.com/api/zm_yqebbyi"
     ],
     "wallstreetcn.com": [
       "https://dedicated.wallstreetcn.com/rss.xml"
@@ -511,113 +374,22 @@
       "https://web.scanews.com/feed/"
     ],
     "www.199it.com": [
+      "http://www.199it.com/feed",
       "http://www.199it.com/archives/category/info-graphics/feed",
-      "http://www.199it.com/archives/category/report/feed",
-      "http://www.199it.com/feed"
+      "http://www.199it.com/archives/category/report/feed"
     ],
     "www.acamstoday.org": [
       "https://www.acamstoday.org/feed/"
     ],
     "www.acnnewswire.com": [
+      "https://www.acnnewswire.com/rss/sector/Business_acn.xml",
+      "https://www.acnnewswire.com/rss/sector/Local_Biz_acn.xml",
+      "https://www.acnnewswire.com/rss/sector/Technology_acn.xml",
       "https://www.acnnewswire.com/rss/lang/Korean.xml",
       "https://www.acnnewswire.com/rss/lang/Simplified_Chinese.xml",
-      "https://www.acnnewswire.com/rss/lang/Traditional_Chinese.xml",
       "https://www.acnnewswire.com/rss/lang/english.xml",
       "https://www.acnnewswire.com/rss/sector/ASEAN_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Advertising_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Aerospace__Defence_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Agritech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Airlines_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Alternative_Energy_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Art_Music__Design_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Artificial_Intel_%5BAI%5D_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Automation_%5BIoT%5D_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Automotive_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Banking__Insurance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Beauty__Skin_Care_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/BioTech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Blockchain_Technology_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Boating_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Broadcast_Film__Sat_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Business_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Cards__Payments_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Chemicals_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Clinical_Trials_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Cloud__Enterprise_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Communications_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Construct_Engineering_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/CryptoCurrency_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Crypto_Exchange_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/CyberSecurity_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Daily_Finance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Daily_News_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Datacenter__Cloud_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Design__Art_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Digitalization_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Drones_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/EVs_Transportation_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Education_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Electronics_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Energy_Alternatives_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Energy_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Engineering_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Enterprise_IT_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Environment_ESG_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Environment_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Exchanges__Software_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Fashion__Apparel_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/FinTech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Finance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Financial_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Food__Beverage_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Funds__Equities_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Gaming_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Government_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/HR_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Healthcare__Pharm_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Hospitality_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Human_Resources_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/ICOs__Tokens_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Industrial_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Industry_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Legal__Compliance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Lifestyle_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Local_Biz_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Manufacturing_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Marine__Offshore_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Materials__Nanotech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/MedTech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Media__Marketing_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Medicine_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Metals__Mining_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Metaverse_Games_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Mining__Staking_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Motorsports_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/NFTs_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Oil__Gas_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/PE_VC__Alternatives_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Print__Package_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Real_Estate__REIT_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Real_Estate_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Regional_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Retail__eCommerce_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/SMEs_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Science__Nanotech_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Smart_Cities_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Sports_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Startups_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Sustainablity_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Technology_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Telecoms_5G_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Trade_Finance_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Trade_Shows_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Transport__Logistics_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Travel__Tourism_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Watches__Jewelry_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Water_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/Wireless_Apps_acn.xml",
-      "https://www.acnnewswire.com/rss/sector/eSports_Gaming_acn.xml",
-      "https://www.jcnnewswire.com/rss/JCNJapanese.xml"
+      "https://www.acnnewswire.com/rss/sector/Advertising_acn.xml"
     ],
     "www.al-monitor.com": [
       "https://www.al-monitor.com/rss"
@@ -645,22 +417,14 @@
       "http://www.chinadaily.com.cn/rss/china_rss.xml"
     ],
     "www.chinanews.com.cn": [
+      "https://www.chinanews.com.cn/rss/world.xml",
       "https://www.chinanews.com.cn/rss/china.xml",
       "https://www.chinanews.com.cn/rss/chinese.xml",
-      "https://www.chinanews.com.cn/rss/chuangyi.xml",
       "https://www.chinanews.com.cn/rss/culture.xml",
       "https://www.chinanews.com.cn/rss/dwq.xml",
       "https://www.chinanews.com.cn/rss/dxw.xml",
       "https://www.chinanews.com.cn/rss/finance.xml",
-      "https://www.chinanews.com.cn/rss/importnews.xml",
-      "https://www.chinanews.com.cn/rss/life.xml",
-      "https://www.chinanews.com.cn/rss/photo.xml",
-      "https://www.chinanews.com.cn/rss/scroll-news.xml",
-      "https://www.chinanews.com.cn/rss/society.xml",
-      "https://www.chinanews.com.cn/rss/sp.xml",
-      "https://www.chinanews.com.cn/rss/sports.xml",
-      "https://www.chinanews.com.cn/rss/world.xml",
-      "https://www.chinanews.com.cn/rss/zhibo.xml"
+      "https://www.chinanews.com.cn/rss/life.xml"
     ],
     "www.chineseherald.co.nz": [
       "https://www.chineseherald.co.nz/home/rss"
@@ -673,16 +437,14 @@
       "https://www.climatebonds.net/taxonomy/term/72/feed"
     ],
     "www.cnbeta.com.tw": [
-      "http://rss.cnbeta.com.tw",
       "https://rss.cnbeta.com.tw/"
     ],
     "www.donews.com": [
       "https://rss.donews.com/rss/rss.xml"
     ],
     "www.ecns.cn": [
-      "http://ecns.cn/rss/rss.xml",
-      "http://www.ecns.cn/rss/rss.xml",
-      "https://www.ecns.cn/rss/rss.xml"
+      "https://www.ecns.cn/rss/rss.xml",
+      "http://ecns.cn/rss/rss.xml"
     ],
     "www.ellechina.com": [
       "https://www.ellechina.com/rss/all.xml",
@@ -696,25 +458,16 @@
       "https://feed.epochtimes.com/gb/n24hr.htm/feed",
       "https://feed.epochtimes.com/gb/nimpart.htm/feed",
       "https://feed.epochtimes.com/gb/nsc413.htm/feed",
-      "https://feed.epochtimes.com/gb/nsc418.htm/feed",
-      "https://www.epochtimes.com/b5/n24hr.xml",
-      "https://www.epochtimes.com/b5/nimpart.htm/feed",
-      "https://www.epochtimes.com/b5/nsc415.xml",
-      "https://www.epochtimes.com/gb/n24hr.xml",
-      "https://www.epochtimes.com/gb/nimpart.xml",
-      "https://www.epochtimes.com/gb/nsc413.xml",
-      "https://www.epochtimes.com/gb/nsc418.xml"
+      "https://feed.epochtimes.com/gb/nsc418.htm/feed"
     ],
     "www.fotmob.com": [
-      "https://pub.fotmob.com/prod/news/api/rss/world?fmt=atom",
-      "https://rss.beehiiv.com/feeds/qT4boIVwM3.xml",
-      "https://www.fotmob.com/topnews/feed"
+      "https://www.fotmob.com/topnews/feed",
+      "https://pub.fotmob.com/prod/news/api/rss/world?fmt=atom"
     ],
     "www.freshplaza.cn": [
       "https://www.freshplaza.cn/rss.xml/"
     ],
     "www.geekpark.net": [
-      "http://www.geekpark.net/rss",
       "https://www.geekpark.net/rss"
     ],
     "www.gov.cn": [
@@ -724,27 +477,14 @@
       "https://www.hapag-lloyd.com/feeds/en/news/liner_services.rss"
     ],
     "www.huxiu.com": [
-      "https://blog.huxiu.com/2017/05/12/v4-5-1/feed/",
-      "https://blog.huxiu.com/2017/05/15/%E4%BA%94%E5%91%A8%E5%B9%B4%EF%BC%9A%E7%A5%9D%E4%BD%A0%E5%A5%94%E8%B7%91%E4%BE%9D%E7%84%B6%EF%BC%8C%E5%90%8C%E6%97%B6%E4%B8%8D%E8%BF%87%E4%BB%BD%E7%84%A6%E8%99%91/feed/",
-      "https://blog.huxiu.com/2017/06/06/%E5%B0%8F%E7%89%87%E6%80%A1%E6%83%85%EF%BC%9A%E4%BD%A0%E6%9C%89%E5%90%A6%E8%A7%81%E8%BF%87%E4%BD%A0%E7%9A%84%E6%A2%A6%EF%BC%9F/feed/",
-      "https://blog.huxiu.com/2017/07/17/%E6%96%B0%E7%89%88%E8%99%8E%E5%97%85app%EF%BC%8C%E9%87%8D%E6%96%B0%E5%AE%9A%E4%B9%8924%E5%B0%8F%E6%97%B6/feed/",
-      "https://blog.huxiu.com/2017/10/31/%E8%99%8E%E5%97%85%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0%EF%BC%8C%E5%96%8A%E4%BD%A0%E6%9D%A5%E4%BD%93%E9%AA%8C%EF%BC%81/feed/",
-      "https://blog.huxiu.com/2017/12/08/%E6%96%B0%E7%89%88%E8%99%8E%E5%97%85app-%E7%B2%BE%E9%80%89%E7%9A%84%E8%BF%9B%E5%8C%96%E8%AE%BA/feed/",
-      "https://blog.huxiu.com/2019/05/15/%E8%99%8E%E5%97%85%E4%B8%83%E5%91%A8%E5%B9%B4%E6%9A%A8%E8%BF%81%E6%96%B0%E5%9D%80%E5%91%8A%E7%A4%BA/feed/",
+      "https://blog.huxiu.com/feed/",
       "https://blog.huxiu.com/author/huxiu803/feed/",
       "https://blog.huxiu.com/author/om/feed/",
       "https://blog.huxiu.com/author/pm/feed/",
-      "https://blog.huxiu.com/category/%E4%BA%A7%E5%93%81%E6%9B%B4%E6%96%B0/feed/",
-      "https://blog.huxiu.com/category/%E5%85%AC%E5%8F%B8%E5%8A%A8%E6%80%81/feed/",
+      "https://blog.huxiu.com/2017/05/12/v4-5-1/feed/",
       "https://blog.huxiu.com/category/uncategorized/feed/",
-      "https://blog.huxiu.com/feed/",
       "https://blog.huxiu.com/tag/%E7%9B%B4%E6%92%AD/feed/",
-      "https://blog.huxiu.com/tag/%E7%BC%96%E8%BE%91%E9%83%A8%E7%9A%84%E6%95%85%E4%BA%8B/feed/",
-      "https://blog.huxiu.com/tag/%E8%99%8E%E5%97%85app/feed/",
-      "https://rss.huxiu.com",
-      "https://rss.huxiu.com/",
-      "https://www.huxiu.com/rss/0.xml",
-      "https://www.huxiu.com/rss/1.xml"
+      "https://blog.huxiu.com/tag/%E8%99%8E%E5%97%85app/feed/"
     ],
     "www.idtechex.com": [
       "https://www.idtechex.com/research/rssfeed/?t2id=0&userid=undefined"
@@ -753,37 +493,31 @@
       "https://www.kejixun.com/feed"
     ],
     "www.koreastardaily.com": [
-      "http://feed.koreastardaily.com",
-      "http://feed.koreastardaily.com/tc",
-      "https://www.koreastardaily.com/rss/tc"
+      "https://www.koreastardaily.com/rss/tc",
+      "http://feed.koreastardaily.com/",
+      "http://feed.koreastardaily.com/tc"
     ],
     "www.legalbusinessonline.com": [
-      "https://www.legalbusinessonline.com:443/rss.xml"
+      "https://www.legalbusinessonline.com/rss.xml"
     ],
     "www.lexology.com": [
       "https://www.lexology.com/email/rss.aspx?tagType=8&tagRef=1650&tagTitle=GDPR"
     ],
     "www.mobileworldlive.com": [
-      "https://www.mobileworldlive.com/devices/feed/",
-      "https://www.mobileworldlive.com/feed/",
       "https://www.mobileworldlive.com/homepage/feed/",
-      "https://www.mobileworldlive.com:443/category/devices/feed"
+      "https://www.mobileworldlive.com/feed/",
+      "https://www.mobileworldlive.com/devices/feed/",
+      "https://www.mobileworldlive.com/category/devices/feed"
     ],
     "www.orientaldaily.com.my": [
-      "https://www.orientaldaily.com.my/feeds/rss/advertorial",
       "https://www.orientaldaily.com.my/feeds/rss/business",
+      "https://www.orientaldaily.com.my/feeds/rss/local",
+      "https://www.orientaldaily.com.my/feeds/rss/advertorial",
       "https://www.orientaldaily.com.my/feeds/rss/columns",
-      "https://www.orientaldaily.com.my/feeds/rss/entertainment",
       "https://www.orientaldaily.com.my/feeds/rss/features",
       "https://www.orientaldaily.com.my/feeds/rss/funnews",
       "https://www.orientaldaily.com.my/feeds/rss/galleries",
-      "https://www.orientaldaily.com.my/feeds/rss/international",
-      "https://www.orientaldaily.com.my/feeds/rss/lifestyle",
-      "https://www.orientaldaily.com.my/feeds/rss/local",
-      "https://www.orientaldaily.com.my/feeds/rss/nation",
-      "https://www.orientaldaily.com.my/feeds/rss/society",
-      "https://www.orientaldaily.com.my/feeds/rss/sports",
-      "https://www.orientaldaily.com.my/feeds/rss/videos"
+      "https://www.orientaldaily.com.my/feeds/rss/international"
     ],
     "www.panewslab.com": [
       "https://rss.panewslab.com/zh/gtimg/rss",
@@ -795,42 +529,24 @@
       "https://www.panewslab.com/zh/rss/newsflash.xml"
     ],
     "www.prnasia.com": [
-      "http://www.prnasia.com/story/industry-group/1-1.rss",
-      "http://www.prnasia.com/story/industry-group/7-1.rss",
-      "http://www.prnasia.com/story/industry-group/9-1.rss",
       "https://www.prnasia.com/blog/feed",
-      "https://www.prnasia.com/story/industry-group/0-1.rss",
+      "https://www.prnasia.com/story/industry-group/all-1.rss",
       "https://www.prnasia.com/story/industry-group/1-1.rss",
-      "https://www.prnasia.com/story/industry-group/10-1.rss",
-      "https://www.prnasia.com/story/industry-group/11-1.rss",
-      "https://www.prnasia.com/story/industry-group/12-1.rss",
-      "https://www.prnasia.com/story/industry-group/13-1.rss",
-      "https://www.prnasia.com/story/industry-group/14-1.rss",
-      "https://www.prnasia.com/story/industry-group/15-1.rss",
-      "https://www.prnasia.com/story/industry-group/16-1.rss",
-      "https://www.prnasia.com/story/industry-group/17-1.rss",
-      "https://www.prnasia.com/story/industry-group/18-1.rss",
-      "https://www.prnasia.com/story/industry-group/2-1.rss",
-      "https://www.prnasia.com/story/industry-group/3-1.rss",
-      "https://www.prnasia.com/story/industry-group/4-1.rss",
-      "https://www.prnasia.com/story/industry-group/5-1.rss",
-      "https://www.prnasia.com/story/industry-group/6-1.rss",
       "https://www.prnasia.com/story/industry-group/7-1.rss",
-      "https://www.prnasia.com/story/industry-group/8-1.rss",
       "https://www.prnasia.com/story/industry-group/9-1.rss",
-      "https://www.prnasia.com/story/industry-group/all-1.rss"
+      "https://www.prnasia.com/story/industry-group/0-1.rss",
+      "https://www.prnasia.com/story/industry-group/10-1.rss",
+      "https://www.prnasia.com/story/industry-group/11-1.rss"
     ],
     "www.rfa.org": [
-      "https://www.rfa.org/arc/outboundfeeds/english/rss/",
-      "https://www.rfa.org/arc/outboundfeeds/mandarin/rss/",
-      "https://www.rfa.org/arc/outboundfeeds/vietnamese/rss/",
-      "https://www.rfa.org/english/atom.xml",
-      "https://www.rfa.org/english/feed/RSS",
       "https://www.rfa.org/english/news/burma_news/RSS",
       "https://www.rfa.org/english/news/cambodia_news/RSS",
       "https://www.rfa.org/english/news/chinese-news/RSS",
       "https://www.rfa.org/english/news/vietnam_news/RSS",
-      "https://www.rfa.org/english/rss2.xml"
+      "https://www.rfa.org/english/atom.xml",
+      "https://www.rfa.org/english/feed/RSS",
+      "https://www.rfa.org/arc/outboundfeeds/english/rss/",
+      "https://www.rfa.org/arc/outboundfeeds/mandarin/rss/"
     ],
     "www.thaiheadlines.com": [
       "https://www.thaiheadlines.com/feed/"
@@ -844,62 +560,53 @@
       "https://www.thebeijinger.com/events/recently-added/feed"
     ],
     "www.theworldofchinese.com": [
-      "https://feeds.buzzsprout.com/1763226.rss",
       "https://www.theworldofchinese.com/feed/"
     ],
     "www.travel.taipei": [
-      "https://travel.taipei/zh-tw/activity/rss",
       "https://travel.taipei/zh-tw/news/rss",
-      "https://www.travel.taipei/zh-tw/activity/rss",
-      "https://www.travel.taipei/zh-tw/news/rss"
+      "https://www.travel.taipei/zh-tw/news/rss",
+      "https://travel.taipei/zh-tw/activity/rss",
+      "https://www.travel.taipei/zh-tw/activity/rss"
     ],
     "www.vaticannews.cn": [
       "http://www.vaticannews.cn/en.rss.xml",
       "http://www.vaticannews.cn/zh.rss.xml",
-      "http://www.vaticannews.cn/zht.rss.xml",
-      "https://www.vaticannews.va/en.rss.xml"
+      "http://www.vaticannews.cn/zht.rss.xml"
     ],
     "www.visitmonaco.com": [
       "https://www.visitmonaco.com/rss",
       "https://www.visitmonaco.com/rss/feed/visitmonaco"
     ],
     "www.voachinese.com": [
+      "https://www.voachinese.com/rss/?count=50&zoneid=1739",
+      "https://www.voachinese.com/rss/?count=50&zoneid=1757",
+      "https://www.voachinese.com/rss/?count=50&zoneid=1769",
       "https://www.voachinese.com/api/",
       "https://www.voachinese.com/api/z-_yoevrvi",
       "https://www.voachinese.com/api/z_vyverovr",
       "https://www.voachinese.com/api/zm_yqe$$yi",
-      "https://www.voachinese.com/api/zm_yqebbyi",
-      "https://www.voachinese.com/api/zyyyoeqqvi",
-      "https://www.voachinese.com/rss/?count=50&zoneid=1739",
-      "https://www.voachinese.com/rss/?count=50&zoneid=1757",
-      "https://www.voachinese.com/rss/?count=50&zoneid=1769"
+      "https://www.voachinese.com/api/zm_yqebbyi"
     ],
     "www.xinhuanet.com": [
-      "http://www.xinhuanet.com/fortune/news_fortune.xml",
       "http://www.xinhuanet.com/mil/news_mil.xml",
-      "http://www.xinhuanet.com/politics/news_politics.xml",
       "http://www.xinhuanet.com/tech/news_tech.xml",
+      "http://www.xinhuanet.com/fortune/news_fortune.xml",
+      "http://www.xinhuanet.com/politics/news_politics.xml",
       "http://www.xinhuanet.com/world/news_world.xml"
     ],
     "www1.ftchinese.com": [
-      "http://www1.ftchinese.com/rss/column/007000012",
-      "http://www1.ftchinese.com/rss/feed",
-      "http://www1.ftchinese.com/rss/hotstoryby7day",
-      "http://www1.ftchinese.com/rss/hotusercomment",
-      "http://www1.ftchinese.com/rss/lifestyle",
-      "http://www1.ftchinese.com/rss/news",
-      "https://www1.ftchinese.com/rss/column/007000012",
       "https://www1.ftchinese.com/rss/feed",
-      "https://www1.ftchinese.com/rss/hotstoryby7day",
-      "https://www1.ftchinese.com/rss/hotusercomment",
+      "https://www1.ftchinese.com/rss/news",
       "https://www1.ftchinese.com/rss/lifestyle",
-      "https://www1.ftchinese.com/rss/news"
+      "https://www1.ftchinese.com/rss/column/007000012",
+      "https://www1.ftchinese.com/rss/hotstoryby7day",
+      "https://www1.ftchinese.com/rss/hotusercomment"
     ],
     "xinhuanet.com": [
-      "http://www.xinhuanet.com/fortune/news_fortune.xml",
       "http://www.xinhuanet.com/mil/news_mil.xml",
-      "http://www.xinhuanet.com/politics/news_politics.xml",
       "http://www.xinhuanet.com/tech/news_tech.xml",
+      "http://www.xinhuanet.com/fortune/news_fortune.xml",
+      "http://www.xinhuanet.com/politics/news_politics.xml",
       "http://www.xinhuanet.com/world/news_world.xml"
     ],
     "zh.vietnamplus.vn": [

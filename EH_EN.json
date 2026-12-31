@@ -2,7 +2,7 @@
   "country_code": "EH",
   "language_code": "EN",
   "total_domains": 6,
-  "total_feeds": 17,
+  "total_feeds": 14,
   "feeds": {
     "ceas-sahara.es": [
       "https://ceas-sahara.es/feed/"
@@ -18,17 +18,14 @@
     "reliefweb.int": [
       "https://reliefweb.int/blog/rss.xml",
       "https://reliefweb.int/jobs/rss.xml",
-      "https://reliefweb.int:443/blog/rss.xml",
-      "https://reliefweb.int:443/disasters/rss.xml",
-      "https://reliefweb.int:443/jobs/rss.xml",
-      "https://reliefweb.int:443/training/rss.xml",
-      "https://reliefweb.int:443/updates/rss.xml",
-      "https://reliefweb.int:443/updates/rss.xml?view=headlines"
+      "https://reliefweb.int/disasters/rss.xml",
+      "https://reliefweb.int/training/rss.xml",
+      "https://reliefweb.int/updates/rss.xml",
+      "https://reliefweb.int/updates/rss.xml?view=headlines"
     ],
     "saharaoccidental.blogspot.com": [
       "https://saharaoccidental.blogspot.com/feeds/posts/default",
-      "https://saharaoccidental.blogspot.com/feeds/posts/default?alt=rss",
-      "https://www.blogger.com/feeds/6333562/posts/default"
+      "https://saharaoccidental.blogspot.com/feeds/posts/default?alt=rss"
     ],
     "wsrw.org": [
       "https://wsrw.org/en/feed"

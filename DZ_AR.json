@@ -1,30 +1,87 @@
 {
   "country_code": "DZ",
   "language_code": "AR",
-  "total_domains": 6,
-  "total_feeds": 13,
+  "total_domains": 25,
+  "total_feeds": 32,
   "feeds": {
     "24saa.com": [
       "https://24saa.com/feed/"
     ],
+    "algeria-watch.org": [
+      "https://news.google.com/rss/search?q=site:algeria-watch.org&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "algerie360.com": [
+      "https://www.algerie360.com/feed/"
+    ],
+    "aljazairalyoum.dz": [
+      "https://news.google.com/rss/search?q=site:aljazairalyoum.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "aps.dz": [
+      "https://news.google.com/rss/search?q=site:aps.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "awras.com": [
+      "https://www.awras.com/feed/",
+      "https://www.awras.com/web-stories/feed/"
+    ],
     "bnokonline.com": [
       "https://www.bnokonline.com/rss.xml"
+    ],
+    "djazairess.com": [
+      "https://news.google.com/rss/search?q=site:djazairess.com&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "echoroukonline.com": [
+      "https://www.echoroukonline.com/feed"
+    ],
+    "el-massa.com": [
+      "https://news.google.com/rss/search?q=site:el-massa.com&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "elbilad.net": [
+      "https://www.elbilad.net/feed"
+    ],
+    "eldjoumhouria.dz": [
+      "https://news.google.com/rss/search?q=site:eldjoumhouria.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "elhiwar.dz": [
+      "https://news.google.com/rss/search?q=site:elhiwar.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "elikhbaria.dz": [
+      "https://news.google.com/rss/search?q=site:elikhbaria.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "elkhabar.com": [
+      "https://www.elkhabar.com/feed"
+    ],
+    "ennaharonline.com": [
+      "https://www.ennaharonline.com/feed/"
+    ],
+    "entv.dz": [
+      "https://news.google.com/rss/search?q=site:entv.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "fibladi.com": [
+      "https://news.google.com/rss/search?q=site:fibladi.com&hl=ar&gl=DZ&ceid=DZ:ar"
     ],
     "hawarnews.com": [
       "https://hawarnews.com/ar/rss.rss"
     ],
     "machahid24.com": [
-      "http://machahid24.com/feed",
       "https://machahid24.com/feed"
     ],
     "qudsn.co": [
+      "https://qudsn.co/rss/category/all",
       "https://qudsn.co/rss/category/1",
       "https://qudsn.co/rss/category/2",
       "https://qudsn.co/rss/category/293",
       "https://qudsn.co/rss/category/32",
       "https://qudsn.co/rss/category/4",
-      "https://qudsn.co/rss/category/6024",
-      "https://qudsn.co/rss/category/all"
+      "https://qudsn.co/rss/category/6024"
+    ],
+    "radioalgerie.dz": [
+      "https://news.google.com/rss/search?q=site:radioalgerie.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "sabqpress.dz": [
+      "https://news.google.com/rss/search?q=site:sabqpress.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "tsa-algerie.com": [
+      "https://www.tsa-algerie.com/feed/"
     ],
     "www.bnokonline.com": [
       "https://www.bnokonline.com/rss.xml"

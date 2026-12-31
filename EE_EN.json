@@ -1,8 +1,8 @@
 {
   "country_code": "EE",
   "language_code": "EN",
-  "total_domains": 27,
-  "total_feeds": 38,
+  "total_domains": 26,
+  "total_feeds": 36,
   "feeds": {
     "aripaev.ee": [
       "https://www.aripaev.ee/rss"
@@ -48,20 +48,17 @@
       "https://narvaleht.ee/feed/"
     ],
     "ohtuleht.ee": [
+      "https://www.ohtuleht.ee/rss",
       "https://www.ohtuleht.ee/elu/rss",
       "https://www.ohtuleht.ee/melu/rss",
       "https://www.ohtuleht.ee/mystika/rss",
-      "https://www.ohtuleht.ee/oltv-raadio/rss",
-      "https://www.ohtuleht.ee/rss"
+      "https://www.ohtuleht.ee/oltv-raadio/rss"
     ],
     "online.le.ee": [
       "https://online.le.ee/feed/"
     ],
     "postimees.ee": [
       "https://www.postimees.ee/rss"
-    ],
-    "saartehaal.ee": [
-      "https://saartehaal.postimees.ee/rss"
     ],
     "sakala.postimees.ee": [
       "https://sakala.postimees.ee/rss"
@@ -71,9 +68,8 @@
     ],
     "sonumid.ee": [
       "https://sonumid.ee/feed/",
-      "https://sonumid.ee/podcast/show/elust-raplamaa-votmes/feed/",
-      "https://xn--snumid-pxa.ee/feed/",
       "https://sonumid.ee/podcast/feed/",
+      "https://sonumid.ee/podcast/show/elust-raplamaa-votmes/feed/",
       "https://sonumid.ee/podcast/author/admin/feed/"
     ],
     "sonumitooja.ee": [

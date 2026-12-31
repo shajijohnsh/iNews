@@ -2,7 +2,7 @@
   "country_code": "DO",
   "language_code": "EN",
   "total_domains": 32,
-  "total_feeds": 66,
+  "total_feeds": 49,
   "feeds": {
     "acento.com.do": [
       "https://acento.com.do/inicio/feed/"
@@ -11,7 +11,6 @@
       "https://almomento.net/feed/"
     ],
     "cachicha.com": [
-      "http://www.cachicha.com/feed/",
       "https://www.cachicha.com/feed/"
     ],
     "ciudadoriental.com": [
@@ -30,14 +29,12 @@
       "https://diario55.com/feed/"
     ],
     "diariodigitalrd.com": [
-      "https://diariodigitalrd.com/feed/",
-      "https://www.diariodigital.com.do/feed/"
+      "https://diariodigitalrd.com/feed/"
     ],
     "diariodominicano.com": [
       "https://diariodominicano.com/?feed=rss2"
     ],
     "diariolibre.com": [
-      "https://www.diariolibre.com/rss/actualidad.xml",
       "https://www.diariolibre.com/rss/deportes.xml",
       "https://www.diariolibre.com/rss/dl-usa.xml",
       "https://www.diariolibre.com/rss/economia.xml",
@@ -45,10 +42,7 @@
       "https://www.diariolibre.com/rss/mundo.xml",
       "https://www.diariolibre.com/rss/opinion.xml",
       "https://www.diariolibre.com/rss/planeta.xml",
-      "https://www.diariolibre.com/rss/politica.xml",
-      "https://www.diariolibre.com/rss/portada.xml",
-      "https://www.diariolibre.com/rss/revista.xml",
-      "https://www.diariolibre.com/rss/videos.xml"
+      "https://www.diariolibre.com/rss/politica.xml"
     ],
     "dominicantoday.com": [
       "https://dominicantoday.com/feed/"
@@ -61,8 +55,7 @@
     ],
     "elfogondesanjuan.com": [
       "https://www.elfogondesanjuan.com/feeds/posts/default",
-      "https://www.elfogondesanjuan.com/feeds/posts/default?alt=rss",
-      "https://www.blogger.com/feeds/1693132077457051398/posts/default"
+      "https://www.elfogondesanjuan.com/feeds/posts/default?alt=rss"
     ],
     "elgranerodelsur.com": [
       "https://elgranerodelsur.com/feed/"
@@ -77,26 +70,17 @@
       "https://www.eljaya.com/feed/"
     ],
     "elnacional.com.do": [
-      "https://elnacional.com.do/feed",
-      "https://elnacional.com.do/feed/"
+      "https://elnacional.com.do/feed"
     ],
     "elnuevodiario.com.do": [
+      "https://elnuevodiario.com.do/feed/",
+      "https://elnuevodiario.com.do/categoria-podcast/salud/feed/",
       "https://elnuevodiario.com.do/categoria-podcast/economia/feed/",
       "https://elnuevodiario.com.do/categoria-podcast/emprendedurismo/feed/",
       "https://elnuevodiario.com.do/categoria-podcast/finanzas-personales/feed/",
       "https://elnuevodiario.com.do/categoria-podcast/negocios/feed/",
       "https://elnuevodiario.com.do/categoria-podcast/politica/feed/",
-      "https://elnuevodiario.com.do/categoria-podcast/rd-es-bienestar/feed/",
-      "https://elnuevodiario.com.do/categoria-podcast/salud/feed/",
-      "https://elnuevodiario.com.do/feed/",
-      "https://elnuevodiario.com.do/programa-podcast/alborotando-el-diario/feed/",
-      "https://elnuevodiario.com.do/programa-podcast/circulo-de-cultura-democratica/feed/",
-      "https://elnuevodiario.com.do/programa-podcast/con-la-ropa-puesta/feed/",
-      "https://elnuevodiario.com.do/programa-podcast/ecopolitica/feed/",
-      "https://elnuevodiario.com.do/programa-podcast/el-nuevo-diario-podcast/feed/",
-      "https://elnuevodiario.com.do/programa-podcast/negocios-lo-que-no-te-cuentan/feed/",
-      "https://elnuevodiario.com.do/programa-podcast/politica-chevere/feed/",
-      "https://elnuevodiario.com.do/programa-podcast/sin-prigilio/feed/"
+      "https://elnuevodiario.com.do/categoria-podcast/rd-es-bienestar/feed/"
     ],
     "elsoldesantiago.com": [
       "https://elsoldesantiago.com/feed/"
@@ -118,12 +102,11 @@
       "https://minutoaminuto.com.do/feed/"
     ],
     "noticiassin.com": [
-      "https://feeds.feedburner.com/noticiassin1",
-      "https://noticiassin.com/feed/"
+      "https://noticiassin.com/feed/",
+      "https://feeds.feedburner.com/noticiassin1"
     ],
     "periodicoelfaro.com.do": [
-      "https://periodicoelfaro.com.do/feed/",
-      "http://periodicoelfaro.com.do/feed/"
+      "https://periodicoelfaro.com.do/feed/"
     ],
     "primicias.net": [
       "https://primicias.net/web/feed/"

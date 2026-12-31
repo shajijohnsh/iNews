@@ -1,0 +1,32 @@
+{
+  "country_code": "GE",
+  "language_code": "EN",
+  "total_domains": 8,
+  "total_feeds": 8,
+  "feeds": {
+    "1tv.ge": [
+      "https://news.google.com/rss/search?q=site:1tv.ge&hl=en&gl=GE&ceid=GE:en"
+    ],
+    "apsny.ge": [
+      "https://www.apsny.ge/feed/"
+    ],
+    "bm.ge": [
+      "https://news.google.com/rss/search?q=site:bm.ge&hl=en&gl=GE&ceid=GE:en"
+    ],
+    "civil.ge": [
+      "https://civil.ge/feed"
+    ],
+    "georgiatoday.ge": [
+      "https://news.google.com/rss/search?q=site:georgiatoday.ge&hl=en&gl=GE&ceid=GE:en"
+    ],
+    "interpressnews.ge": [
+      "https://news.google.com/rss/search?q=site:interpressnews.ge&hl=en&gl=GE&ceid=GE:en"
+    ],
+    "jam-news.net": [
+      "https://jam-news.net/feed/"
+    ],
+    "oc-media.org": [
+      "https://oc-media.org/feed/"
+    ]
+  }
+}

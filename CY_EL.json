@@ -1,16 +1,16 @@
 {
   "country_code": "CY",
   "language_code": "EL",
-  "total_domains": 50,
-  "total_feeds": 161,
+  "total_domains": 49,
+  "total_feeds": 104,
   "feeds": {
     "alphanews.live": [
-      "https://www.alphanews.live/category/alpha-podcasts/election-talks/feed/",
       "https://www.alphanews.live/category/alpha-podcasts/feed/",
+      "https://www.alphanews.live/category/alpha-podcasts/election-talks/feed/",
       "https://www.alphanews.live/category/alpha-podcasts/speezone/feed/",
-      "https://www.alphanews.live/category/alpha-podcasts/ston-dromo-gia-to-parisi/feed/",
       "https://www.alphanews.live/category/alpha-podcasts/tv-stories/feed/",
-      "https://www.alphanews.live/category/alpha-podcasts/unorthodox/feed/"
+      "https://www.alphanews.live/category/alpha-podcasts/unorthodox/feed/",
+      "https://www.alphanews.live/category/alpha-podcasts/ston-dromo-gia-to-parisi/feed/"
     ],
     "autokinito.com.cy": [
       "https://autokinito.com.cy/feed/"
@@ -19,19 +19,18 @@
       "https://carselectric.gr/feed/"
     ],
     "city.sigmalive.com": [
-      "http://city.sigmalive.com/latest-rss.xml/",
       "https://city.sigmalive.com/latest-rss.xml/"
     ],
     "corfupress.com": [
-      "https://www.corfupress.com/category/rss-feed/feed/",
-      "https://www.corfupress.com/feed/"
+      "https://www.corfupress.com/feed/",
+      "https://www.corfupress.com/category/rss-feed/feed/"
     ],
     "cyprustimes.com": [
+      "https://cyprustimes.com/feed/",
       "https://cyprustimes.com/blogs/feed/",
       "https://cyprustimes.com/category/blogs/feed/",
-      "https://cyprustimes.com/feed/",
-      "https://mconair.cyprustimes.com/category/ct-podcast/feed/",
-      "https://mconair.cyprustimes.com/feed/"
+      "https://mconair.cyprustimes.com/feed/",
+      "https://mconair.cyprustimes.com/category/ct-podcast/feed/"
     ],
     "doureios.com": [
       "https://doureios.com/feed/",
@@ -43,9 +42,9 @@
     ],
     "eurohoops.net": [
       "https://www.eurohoops.net/en/feed/",
-      "https://www.eurohoops.net/en/milos-teodosic-blog/feed/",
       "https://www.eurohoops.net/es/feed/",
-      "https://www.eurohoops.net/feed/"
+      "https://www.eurohoops.net/feed/",
+      "https://www.eurohoops.net/en/milos-teodosic-blog/feed/"
     ],
     "foni-lemesos.com": [
       "https://www.foni-lemesos.com/?format=feed&type=atom",
@@ -63,15 +62,14 @@
       "https://gr.ign.com/feed.xml"
     ],
     "greeknewsusa.com": [
-      "http://www.greeknewsusa.com/feed/",
       "https://www.greeknewsusa.com/feed/"
     ],
     "hania.news": [
       "https://hania.news/feed/"
     ],
     "lesvosnews.net": [
-      "https://www.lesvosnews.net/rss.xml",
-      "https://www.lesvosnews.net/taxonomy/term/all/all/feed"
+      "https://www.lesvosnews.net/taxonomy/term/all/all/feed",
+      "https://www.lesvosnews.net/rss.xml"
     ],
     "megatv.com": [
       "https://www.megatv.com/feed/",
@@ -81,64 +79,14 @@
       "https://motorsite.gr/feed/"
     ],
     "mykonosticker.com": [
-      "https://mykonosticker.com/rss/category/%CF%83%CF%84%CE%B1%CF%85%CF%81%CE%B1%CE%BA%CE%BF%CF%80%CE%BF%CF%8D%CE%BB%CE%BF%CF%85-%CE%BC%CE%B1%CF%81%CE%AF%CE%B1",
-      "https://mykonosticker.com/rss/category/%CF%86%CF%84%CE%B1%CE%BA%CE%BB%CE%AC%CE%BA%CE%B7-%CE%B5%CE%BB%CE%B5%CF%85%CE%B8%CE%B5%CF%81%CE%AF%CE%B1",
-      "https://mykonosticker.com/rss/category/aegean-regional-elections",
       "https://mykonosticker.com/rss/category/all-news",
-      "https://mykonosticker.com/rss/category/books",
-      "https://mykonosticker.com/rss/category/climate-change",
-      "https://mykonosticker.com/rss/category/computer",
-      "https://mykonosticker.com/rss/category/coronavirus-delta-plus-variant",
-      "https://mykonosticker.com/rss/category/culture",
-      "https://mykonosticker.com/rss/category/cybersecurity",
-      "https://mykonosticker.com/rss/category/dinning-out",
-      "https://mykonosticker.com/rss/category/easter-seasons-greetings",
-      "https://mykonosticker.com/rss/category/elections",
-      "https://mykonosticker.com/rss/category/elections-2023",
-      "https://mykonosticker.com/rss/category/english-edition",
-      "https://mykonosticker.com/rss/category/entertainment",
-      "https://mykonosticker.com/rss/category/eu",
-      "https://mykonosticker.com/rss/category/euro-2020",
-      "https://mykonosticker.com/rss/category/european-eu-elections",
-      "https://mykonosticker.com/rss/category/events-eng",
-      "https://mykonosticker.com/rss/category/f-c-ano-mera",
-      "https://mykonosticker.com/rss/category/foreign-policy",
       "https://mykonosticker.com/rss/category/frontpages",
-      "https://mykonosticker.com/rss/category/leisure",
-      "https://mykonosticker.com/rss/category/living-mag",
       "https://mykonosticker.com/rss/category/local-elections-2023",
-      "https://mykonosticker.com/rss/category/luxury-travel",
-      "https://mykonosticker.com/rss/category/man",
-      "https://mykonosticker.com/rss/category/media",
-      "https://mykonosticker.com/rss/category/mind",
-      "https://mykonosticker.com/rss/category/municipal-elections",
-      "https://mykonosticker.com/rss/category/music-clubbing",
-      "https://mykonosticker.com/rss/category/mykonos",
-      "https://mykonosticker.com/rss/category/mykonos-celebrities",
-      "https://mykonosticker.com/rss/category/mykonos-mayoral-election",
-      "https://mykonosticker.com/rss/category/mykonos-opinions",
-      "https://mykonosticker.com/rss/category/mykonos-town-council",
       "https://mykonosticker.com/rss/category/news-in-russia",
-      "https://mykonosticker.com/rss/category/nutrition-diet",
-      "https://mykonosticker.com/rss/category/opinion",
-      "https://mykonosticker.com/rss/category/opinion-analysis",
-      "https://mykonosticker.com/rss/category/outdoors",
-      "https://mykonosticker.com/rss/category/parties",
-      "https://mykonosticker.com/rss/category/puplic-administration-mobility-governance",
-      "https://mykonosticker.com/rss/category/recipes",
-      "https://mykonosticker.com/rss/category/regional-election-2019",
-      "https://mykonosticker.com/rss/category/sciences",
-      "https://mykonosticker.com/rss/category/seasons-greetings",
-      "https://mykonosticker.com/rss/category/social-media",
-      "https://mykonosticker.com/rss/category/social-security",
       "https://mykonosticker.com/rss/category/technology",
-      "https://mykonosticker.com/rss/category/transportation",
-      "https://mykonosticker.com/rss/category/un",
-      "https://mykonosticker.com/rss/category/uncategorized",
-      "https://mykonosticker.com/rss/category/wines"
-    ],
-    "newmoney.gr:443": [
-      "https://www.newmoney.gr:443/category/roh/feed/"
+      "https://mykonosticker.com/rss/category/books",
+      "https://mykonosticker.com/rss/category/eu",
+      "https://mykonosticker.com/rss/category/man"
     ],
     "nomisma.com.cy": [
       "https://nomisma.com.cy/feed/"
@@ -150,22 +98,19 @@
       "https://www.philenews.com/feed/"
     ],
     "pireaspiraeus.com": [
-      "https://www.pireaspiraeus.com/feed/",
-      "https://www.pireaspiraeus.com/news-piraeus/feed/"
+      "https://www.pireaspiraeus.com/news-piraeus/feed/",
+      "https://www.pireaspiraeus.com/feed/"
     ],
     "politis.com.cy": [
       "https://politis.com.cy/feed",
-      "https://politis.com.cy/feed/",
       "https://politis.com.cy/rss",
-      "https://www.politis.com.cy/feed",
-      "https://www.politis.com.cy/feed/"
+      "https://www.politis.com.cy/feed"
     ],
     "pontosnews.gr": [
       "https://www.pontosnews.gr/feed/",
       "https://www.pontosnews.gr/pontos-blog/feed/"
     ],
     "sigmalive.com": [
-      "http://www.sigmalive.com/rss",
       "https://www.sigmalive.com/rss",
       "https://www.sigmalive.com/rss/simerini"
     ],
@@ -176,21 +121,21 @@
       "https://thetotalbusiness.com/feed/"
     ],
     "unboxholics.com": [
-      "https://unboxholics.com/news/gaming?format=rss",
       "https://unboxholics.com/news/tech?format=rss",
-      "https://unboxholics.com/news?format=rss"
+      "https://unboxholics.com/news?format=rss",
+      "https://unboxholics.com/news/gaming?format=rss"
     ],
     "www.alphanews.live": [
-      "https://www.alphanews.live/category/alpha-podcasts/election-talks/feed/",
       "https://www.alphanews.live/category/alpha-podcasts/feed/",
+      "https://www.alphanews.live/category/alpha-podcasts/election-talks/feed/",
       "https://www.alphanews.live/category/alpha-podcasts/speezone/feed/",
-      "https://www.alphanews.live/category/alpha-podcasts/ston-dromo-gia-to-parisi/feed/",
       "https://www.alphanews.live/category/alpha-podcasts/tv-stories/feed/",
-      "https://www.alphanews.live/category/alpha-podcasts/unorthodox/feed/"
+      "https://www.alphanews.live/category/alpha-podcasts/unorthodox/feed/",
+      "https://www.alphanews.live/category/alpha-podcasts/ston-dromo-gia-to-parisi/feed/"
     ],
     "www.corfupress.com": [
-      "https://www.corfupress.com/category/rss-feed/feed/",
-      "https://www.corfupress.com/feed/"
+      "https://www.corfupress.com/feed/",
+      "https://www.corfupress.com/category/rss-feed/feed/"
     ],
     "www.ekirikas.com": [
       "https://www.ekirikas.com/feed/"
@@ -198,10 +143,10 @@
     "www.eurohoops.net": [
       "https://www.eurohoops.net/el/feed/",
       "https://www.eurohoops.net/en/feed/",
-      "https://www.eurohoops.net/en/kostas-sloukas-official-blog/feed/",
-      "https://www.eurohoops.net/en/milos-teodosic-blog/feed/",
       "https://www.eurohoops.net/es/feed/",
-      "https://www.eurohoops.net/feed/"
+      "https://www.eurohoops.net/feed/",
+      "https://www.eurohoops.net/en/milos-teodosic-blog/feed/",
+      "https://www.eurohoops.net/en/kostas-sloukas-official-blog/feed/"
     ],
     "www.foni-lemesos.com": [
       "https://www.foni-lemesos.com/?format=feed&type=atom",
@@ -213,15 +158,14 @@
       "https://www.fortunegreece.com/feed/"
     ],
     "www.greeknewsusa.com": [
-      "http://www.greeknewsusa.com/feed/",
       "https://www.greeknewsusa.com/feed/"
     ],
     "www.kranosgr.com": [
       "https://www.kranosgr.com/feed/"
     ],
     "www.lesvosnews.net": [
-      "https://www.lesvosnews.net/rss.xml",
-      "https://www.lesvosnews.net/taxonomy/term/all/all/feed"
+      "https://www.lesvosnews.net/taxonomy/term/all/all/feed",
+      "https://www.lesvosnews.net/rss.xml"
     ],
     "www.megatv.com": [
       "https://www.megatv.com/feed/",
@@ -234,22 +178,19 @@
       "https://www.philenews.com/feed/"
     ],
     "www.pireaspiraeus.com": [
-      "https://www.pireaspiraeus.com/feed/",
-      "https://www.pireaspiraeus.com/news-piraeus/feed/"
+      "https://www.pireaspiraeus.com/news-piraeus/feed/",
+      "https://www.pireaspiraeus.com/feed/"
     ],
     "www.politis.com.cy": [
       "https://politis.com.cy/feed",
-      "https://politis.com.cy/feed/",
       "https://politis.com.cy/rss",
-      "https://www.politis.com.cy/feed",
-      "https://www.politis.com.cy/feed/"
+      "https://www.politis.com.cy/feed"
     ],
     "www.pontosnews.gr": [
       "https://www.pontosnews.gr/feed/",
       "https://www.pontosnews.gr/pontos-blog/feed/"
     ],
     "www.sigmalive.com": [
-      "http://www.sigmalive.com/rss",
       "https://www.sigmalive.com/rss",
       "https://www.sigmalive.com/rss/simerini"
     ],

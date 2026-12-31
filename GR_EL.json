@@ -2,7 +2,7 @@
   "country_code": "GR",
   "language_code": "EL",
   "total_domains": 503,
-  "total_feeds": 1347,
+  "total_feeds": 997,
   "feeds": {
     "2wo.gr": [
       "https://2wo.gr/?format=feed&type=atom",
@@ -11,63 +11,31 @@
       "https://www.2wo.gr/?format=feed&type=rss"
     ],
     "4troxoi.gr": [
-      "https://www.4troxoi.gr/blog/feed/",
-      "https://www.4troxoi.gr/feed/"
+      "https://www.4troxoi.gr/feed/",
+      "https://www.4troxoi.gr/blog/feed/"
     ],
     "902.gr": [
+      "https://www.902.gr/feed/newspapers",
       "https://www.902.gr/feed/1142",
       "https://www.902.gr/feed/1143",
-      "https://www.902.gr/feed/128515",
       "https://www.902.gr/feed/31",
       "https://www.902.gr/feed/32",
       "https://www.902.gr/feed/33",
       "https://www.902.gr/feed/34",
-      "https://www.902.gr/feed/35",
-      "https://www.902.gr/feed/36",
-      "https://www.902.gr/feed/37",
-      "https://www.902.gr/feed/38",
-      "https://www.902.gr/feed/39",
-      "https://www.902.gr/feed/40",
-      "https://www.902.gr/feed/41",
-      "https://www.902.gr/feed/42",
-      "https://www.902.gr/feed/42208",
-      "https://www.902.gr/feed/42226",
-      "https://www.902.gr/feed/42228",
-      "https://www.902.gr/feed/42230",
-      "https://www.902.gr/feed/42232",
-      "https://www.902.gr/feed/42234",
-      "https://www.902.gr/feed/42235",
-      "https://www.902.gr/feed/42236",
-      "https://www.902.gr/feed/42237",
-      "https://www.902.gr/feed/42244",
-      "https://www.902.gr/feed/43",
-      "https://www.902.gr/feed/44",
-      "https://www.902.gr/feed/45",
-      "https://www.902.gr/feed/49",
-      "https://www.902.gr/feed/73480",
-      "https://www.902.gr/feed/98562",
-      "https://www.902.gr/feed/featured",
-      "https://www.902.gr/feed/newspapers",
-      "https://www.902.gr/feed/recent",
-      "https://www.902.gr/feed/timeline",
-      "https://www.902.gr/feed/video"
+      "https://www.902.gr/feed/35"
     ],
     "aegeanews.gr": [
       "http://aegeanews.gr/feed/"
     ],
     "aftodioikisi.gr": [
+      "https://www.aftodioikisi.gr/feed/",
       "https://www.aftodioikisi.gr/category/dimosio/feed/",
       "https://www.aftodioikisi.gr/category/epidomata/feed/",
-      "https://www.aftodioikisi.gr/category/ergasiaka-asfalistika/feed/",
       "https://www.aftodioikisi.gr/category/koinonia/feed/",
       "https://www.aftodioikisi.gr/category/oikonomia/feed/",
       "https://www.aftodioikisi.gr/category/ota/feed/",
       "https://www.aftodioikisi.gr/category/paideia/feed/",
-      "https://www.aftodioikisi.gr/category/paraskinia/feed/",
-      "https://www.aftodioikisi.gr/category/politiki/feed/",
-      "https://www.aftodioikisi.gr/category/proslipseis/feed/",
-      "https://www.aftodioikisi.gr/category/sunenteuxeis/feed/",
-      "https://www.aftodioikisi.gr/feed/"
+      "https://www.aftodioikisi.gr/category/paraskinia/feed/"
     ],
     "agronews.dev.atcom.gr": [
       "http://agronews.dev.atcom.gr/rss"
@@ -107,25 +75,24 @@
       "https://argolikivivliothiki.gr/feed/"
     ],
     "asaed.gr": [
+      "https://feeds.feedburner.com/asaed/main-feed",
+      "https://feeds.feedburner.com/asaed/news-announcements-feed",
       "https://feeds.feedburner.com/asaed/articles-feed",
       "https://feeds.feedburner.com/asaed/game-announcements-feed",
-      "https://feeds.feedburner.com/asaed/game-results-feed",
-      "https://feeds.feedburner.com/asaed/main-feed",
-      "https://feeds.feedburner.com/asaed/news-announcements-feed"
+      "https://feeds.feedburner.com/asaed/game-results-feed"
     ],
     "athensvoice.gr": [
       "https://www.athensvoice.gr/rss/echobox/"
     ],
     "athina984.gr": [
+      "https://athina984.gr/feed/",
+      "https://athina984.gr/category/blogs/feed/",
+      "https://athina984.gr/category/blogs/giannis-lavranos/feed/",
+      "https://athina984.gr/category/blogs/viviana-vardi/feed/",
       "https://athina984.gr/category/blogs/dimitris-triantafyllidis/feed/",
       "https://athina984.gr/category/blogs/dimitris-tzivelekis/feed/",
       "https://athina984.gr/category/blogs/elena-chatziioannoy/feed/",
-      "https://athina984.gr/category/blogs/feed/",
-      "https://athina984.gr/category/blogs/giannis-lavranos/feed/",
-      "https://athina984.gr/category/blogs/giorgos-apostolidis/feed/",
-      "https://athina984.gr/category/blogs/margarita-mitilinaiou/feed/",
-      "https://athina984.gr/category/blogs/viviana-vardi/feed/",
-      "https://athina984.gr/feed/"
+      "https://athina984.gr/category/blogs/giorgos-apostolidis/feed/"
     ],
     "athinorama.gr": [
       "https://www.athinorama.gr/digital/rss/",
@@ -143,16 +110,14 @@
       "https://www.autotypos.gr/tag/ariel-atom/feed/"
     ],
     "avgi.gr": [
-      "http://www.avgi.gr/newsstream/-/asset_publisher/CATEGORY/rss",
-      "https://www.avgi.gr/rss.xml"
+      "https://www.avgi.gr/rss.xml",
+      "http://www.avgi.gr/newsstream/-/asset_publisher/CATEGORY/rss"
     ],
     "bankingnews.gr": [
       "https://www.bankingnews.gr/rss"
     ],
     "banks.com.gr": [
-      "https://banks.com.gr/feed/",
-      "https://insuranceworld.gr/feed/",
-      "https://virus.com.gr/feed/"
+      "https://banks.com.gr/feed/"
     ],
     "basket.gr": [
       "https://www.basket.gr/feed/"
@@ -177,7 +142,6 @@
     ],
     "capital.gr": [
       "https://www.capital.gr/api/tags/all",
-      "https://www.capital.gr/api/tags/all/",
       "https://www.capital.gr/api/tags/allfeed",
       "https://www.capital.gr/api/tags/oikonomia"
     ],
@@ -186,10 +150,10 @@
       "https://www.caranddriver.gr/eidiseis/rss/"
     ],
     "caroto.gr": [
-      "https://www.caroto.gr/2021/02/08/ta-tamplo-twn-autokiniton-einai-polyploka-periploka-blog/feed/",
-      "https://www.caroto.gr/2022/09/07/%CF%84%CE%B1%CE%BE%CE%AF%CE%B4%CE%B9-%CE%BC%CE%B5-%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%B9%CE%BA%CF%8C-%CE%B1%CF%85%CF%84%CE%BF%CE%BA%CE%AF%CE%BD%CE%B7%CF%84%CE%BF-blog/feed/",
       "https://www.caroto.gr/category/all-articles/blog/feed/",
-      "https://www.caroto.gr/feed/"
+      "https://www.caroto.gr/feed/",
+      "https://www.caroto.gr/2021/02/08/ta-tamplo-twn-autokiniton-einai-polyploka-periploka-blog/feed/",
+      "https://www.caroto.gr/2022/09/07/%CF%84%CE%B1%CE%BE%CE%AF%CE%B4%CE%B9-%CE%BC%CE%B5-%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%B9%CE%BA%CF%8C-%CE%B1%CF%85%CF%84%CE%BF%CE%BA%CE%AF%CE%BD%CE%B7%CF%84%CE%BF-blog/feed/"
     ],
     "carsnews.gr": [
       "https://carsnews.gr/feed/"
@@ -232,19 +196,18 @@
       "https://cultureisathens.gr/feed/"
     ],
     "culturenow.gr": [
+      "https://www.culturenow.gr/feed/",
       "https://www.culturenow.gr/feed-agenda/",
-      "https://www.culturenow.gr/feed-lightbox/",
-      "https://www.culturenow.gr/feed/"
+      "https://www.culturenow.gr/feed-lightbox/"
     ],
     "daynight.gr": [
-      "https://www.daynight.gr/feed/",
-      "https://www.daynight.gr/homepage/feed/"
+      "https://www.daynight.gr/homepage/feed/",
+      "https://www.daynight.gr/feed/"
     ],
     "depart.gr": [
       "https://depart.gr/feed/"
     ],
     "dete.gr": [
-      "http://dete.gr/feed/",
       "https://dete.gr/feed/"
     ],
     "digital.athinorama.gr": [
@@ -282,37 +245,18 @@
     ],
     "ekt.gr": [
       "http://www.ekt.gr/el/events/all/feed",
-      "http://www.ekt.gr/el/events/feed",
-      "http://www.ekt.gr/el/news/feed"
+      "http://www.ekt.gr/el/news/feed",
+      "http://www.ekt.gr/el/events/feed"
     ],
     "elculture.gr": [
-      "https://www.elculture.gr/blog/archeolatria-ke-filellinismos-syllogi-thanasi-ke-marinas-martinou-archea-aristourgimata-synomiloun-me-tis-neoklasikes-ekdoches-tous-sto-mousio-kykladikis-technis/feed/",
+      "https://www.elculture.gr/blog/feed-me/feed/",
+      "https://www.elculture.gr/feed/",
       "https://www.elculture.gr/blog/arxaiologiko-mouseio-thessalonikis/feed/",
+      "https://www.elculture.gr/blog/i-robin-mckelle-sto-gazarte/feed/",
       "https://www.elculture.gr/blog/category/ektheseis/eidh-texnhs/skitso-sxedio/feed/",
-      "https://www.elculture.gr/blog/category/ektheseis/eidh-texnhs/video-art/feed/",
-      "https://www.elculture.gr/blog/category/ektheseis/kathgories-ektheseon/atomikes-ektheseis/feed/",
-      "https://www.elculture.gr/blog/category/ektheseis/kathgories-ektheseon/sugxronh-texnh/feed/",
-      "https://www.elculture.gr/blog/category/ektheseis/kathgories-ektheseon/sulloges-texnhs/feed/",
       "https://www.elculture.gr/blog/category/elcBlog/elcmag/culture-at-home/feed/",
       "https://www.elculture.gr/blog/category/mousikh/eidh-mousikhs/jazz-blues/feed/",
-      "https://www.elculture.gr/blog/category/mousikh/eidh-mousikhs/soul-funk/feed/",
-      "https://www.elculture.gr/blog/category/theatro-xoros/eidh-theatrou-xorou/arxaio-drama/feed/",
-      "https://www.elculture.gr/blog/category/theatro-xoros/eidh-theatrou-xorou/koinoniko-ergo/feed/",
-      "https://www.elculture.gr/blog/category/theatro-xoros/eidh-theatrou-xorou/komodia/feed/",
-      "https://www.elculture.gr/blog/category/theatro-xoros/eidh-theatrou-xorou/opera/feed/",
-      "https://www.elculture.gr/blog/category/theatro-xoros/eidh-theatrou-xorou/performance/feed/",
-      "https://www.elculture.gr/blog/feed-me/feed/",
-      "https://www.elculture.gr/blog/i-massive-attack-sto-release-athens-2021/feed/",
-      "https://www.elculture.gr/blog/i-metamorfosi-tou-frants-kafka-se-skinothesia-tasou-sagri-gia-2i-chronia-sto-theatro-porta/feed/",
-      "https://www.elculture.gr/blog/i-robin-mckelle-sto-gazarte/feed/",
-      "https://www.elculture.gr/blog/minds-eye-psilafontas-tin-techni-to-protoporiako-programma-prosvasimotitas-gia-atoma-me-oliki-i-meriki-apolia-orasis-sto-momus-mousio-sygchronis-technis/feed/",
-      "https://www.elculture.gr/blog/omirou-iliada-enas-idiorithmos-polemos-stous-dromous-tis-thessalonikis/feed/",
-      "https://www.elculture.gr/blog/pou-tha-doume-ton-septemvrio-ti-lysistrati-tou-aristofani-ke-tous-perses-tou-eschylou-apo-to-ethniko-theatro/feed/",
-      "https://www.elculture.gr/blog/tag/%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF-%CF%84%CE%BF%CF%85-%CE%BD%CE%AD%CE%BF%CF%85-%CE%BA%CF%8C%CF%83%CE%BC%CE%BF%CF%85/feed/",
-      "https://www.elculture.gr/blog/tag/%CE%BB%CF%85%CF%83%CE%B9%CF%83%CF%84%CF%81%CE%AC%CF%84%CE%B7/feed/",
-      "https://www.elculture.gr/blog/tag/%CE%BD%CE%AF%CE%BA%CE%BF%CF%82-%CE%BA%CE%B1%CF%81%CE%B1%CE%B8%CE%AC%CE%BD%CE%BF%CF%82/feed/",
-      "https://www.elculture.gr/blog/tag/%CF%83%CF%84%CE%AD%CE%B3%CE%B7-%CE%B9%CE%B4%CF%81%CF%8D%CE%BC%CE%B1%CF%84%CE%BF%CF%82-%CF%89%CE%BD%CE%AC%CF%83%CE%B7/feed/",
-      "https://www.elculture.gr/feed/"
+      "https://www.elculture.gr/blog/category/mousikh/eidh-mousikhs/soul-funk/feed/"
     ],
     "eleftherostypos.gr": [
       "https://eleftherostypos.gr/feed",
@@ -341,12 +285,11 @@
       "https://enimerosi.com/rss/"
     ],
     "enimerosi24.gr": [
-      "https://www.enimerosi24.gr/category/media/feed/",
-      "https://www.enimerosi24.gr/feed/"
+      "https://www.enimerosi24.gr/feed/",
+      "https://www.enimerosi24.gr/category/media/feed/"
     ],
     "enne.gr": [
-      "https://enne.gr/feed",
-      "https://enne.gr/feed/"
+      "https://enne.gr/feed"
     ],
     "enromiosini.gr": [
       "https://enromiosini.gr/feed/"
@@ -388,11 +331,11 @@
       "https://fibernews.gr/feed/"
     ],
     "flight.com.gr": [
-      "https://flight.com.gr/c-130j-for-hellenic-air-force-teaser-podcast-interview-with-lawrence-gallogly-of-lockheed-martin-aeronautics/feed/",
       "https://flight.com.gr/feed/",
-      "https://flight.com.gr/flight-podcasts-present-and-future-for-hellenic-defense-indusstry-interview-with-sekpy-president-tasos-rozolis/feed/",
       "https://flight.com.gr/in-the-foreground-and-background-of-the-turkish-eurofighter-market-podcast/feed/",
-      "https://flight.com.gr/uh60m-black-hawk-podcast-teaser-two-million-people-rescues-worldwide-exceptional-mro-facilities-in-greece/feed/"
+      "https://flight.com.gr/uh60m-black-hawk-podcast-teaser-two-million-people-rescues-worldwide-exceptional-mro-facilities-in-greece/feed/",
+      "https://flight.com.gr/c-130j-for-hellenic-air-force-teaser-podcast-interview-with-lawrence-gallogly-of-lockheed-martin-aeronautics/feed/",
+      "https://flight.com.gr/flight-podcasts-present-and-future-for-hellenic-defense-indusstry-interview-with-sekpy-president-tasos-rozolis/feed/"
     ],
     "flix.gr": [
       "https://flix.gr/feed.rss",
@@ -437,10 +380,10 @@
       "https://www.gossip-tv.gr/stories?format=feed&type=rss"
     ],
     "govastileto.gr": [
+      "https://www.govastileto.gr/feed/",
       "https://www.govastileto.gr/category/blog/editors-blog/feed/",
       "https://www.govastileto.gr/category/blog/feed/",
-      "https://www.govastileto.gr/category/blog/kims-blog/feed/",
-      "https://www.govastileto.gr/feed/"
+      "https://www.govastileto.gr/category/blog/kims-blog/feed/"
     ],
     "grtimes.gr": [
       "https://www.grtimes.gr/feed"
@@ -461,30 +404,30 @@
       "https://hmerisiakorinthou.gr/feed/"
     ],
     "hub.uoa.gr": [
-      "http://feeds.feedburner.com/uoa/hubRSS",
-      "https://hub.uoa.gr/feed/"
+      "https://hub.uoa.gr/feed/",
+      "http://feeds.feedburner.com/uoa/hubRSS"
     ],
     "huffingtonpost.gr": [
       "https://www.huffingtonpost.gr/feeds/index.xml"
     ],
     "ictplus.gr": [
-      "https://www.ictplus.gr/category/blog/epi-pantos-epistitou/feed/",
       "https://www.ictplus.gr/category/blog/feed/",
       "https://www.ictplus.gr/category/blog/i-apopsi-mas/feed/",
       "https://www.ictplus.gr/category/blog/papagallos/feed/",
-      "https://www.ictplus.gr/category/blog/point-of-views/feed/"
+      "https://www.ictplus.gr/category/blog/point-of-views/feed/",
+      "https://www.ictplus.gr/category/blog/epi-pantos-epistitou/feed/"
     ],
     "iefimerida.gr": [
-      "https://www.iefimerida.gr/rss.xml",
       "https://www.iefimerida.gr/taxonomy/term/2/all/feed",
       "https://www.iefimerida.gr/taxonomy/term/20/all/feed",
-      "https://www.iefimerida.gr/taxonomy/term/21/all/feed"
+      "https://www.iefimerida.gr/taxonomy/term/21/all/feed",
+      "https://www.iefimerida.gr/rss.xml"
     ],
     "ieidiseis.gr": [
-      "https://www.ieidiseis.gr/?format=feed",
-      "https://www.ieidiseis.gr/feed/",
       "https://www.ieidiseis.gr/news/feed/",
-      "https://www.ieidiseis.gr/news?format=feed"
+      "https://www.ieidiseis.gr/feed/",
+      "https://www.ieidiseis.gr/news?format=feed",
+      "https://www.ieidiseis.gr/?format=feed"
     ],
     "ifarsala.gr": [
       "https://www.ifarsala.gr/feed/"
@@ -496,11 +439,11 @@
       "https://ilioupoli.gr/index.php/feed/"
     ],
     "in.gr": [
-      "https://www.in.gr/culture/feed/",
-      "https://www.in.gr/feed/",
-      "https://www.in.gr/greece/feed/",
       "https://www.in.gr/tech/feed/",
-      "https://www.in.gr/world/feed/"
+      "https://www.in.gr/world/feed/",
+      "https://www.in.gr/feed/",
+      "https://www.in.gr/culture/feed/",
+      "https://www.in.gr/greece/feed/"
     ],
     "in2life.gr": [
       "https://www.in2life.gr/1024/RSSCategory.html",
@@ -510,52 +453,14 @@
       "https://www.in2life.gr/2007/rsscategory.xml",
       "https://www.in2life.gr/2009/rsscategory.xml",
       "https://www.in2life.gr/2010/rsscategory.xml",
-      "https://www.in2life.gr/2011/rsscategory.xml",
-      "https://www.in2life.gr/2012/rsscategory.xml",
-      "https://www.in2life.gr/2013/rsscategory.xml",
-      "https://www.in2life.gr/2014/rsscategory.xml",
-      "https://www.in2life.gr/2015/rsscategory.xml",
-      "https://www.in2life.gr/2016/rsscategory.xml",
-      "https://www.in2life.gr/2017/rsscategory.xml",
-      "https://www.in2life.gr/2018/rsscategory.xml",
-      "https://www.in2life.gr/2019/rsscategory.xml",
-      "https://www.in2life.gr/2020/rsscategory.xml",
-      "https://www.in2life.gr/2021/rsscategory.xml",
-      "https://www.in2life.gr/2022/rsscategory.xml",
-      "https://www.in2life.gr/2023/rsscategory.xml",
-      "https://www.in2life.gr/2024/rsscategory.xml",
-      "https://www.in2life.gr/2025/rsscategory.xml",
-      "https://www.in2life.gr/2026/rsscategory.xml",
-      "https://www.in2life.gr/2027/rsscategory.xml",
-      "https://www.in2life.gr/2028/rsscategory.xml",
-      "https://www.in2life.gr/2029/rsscategory.xml",
-      "https://www.in2life.gr/2030/rsscategory.xml",
-      "https://www.in2life.gr/2031/rsscategory.xml",
-      "https://www.in2life.gr/2032/rsscategory.xml",
-      "https://www.in2life.gr/2033/rsscategory.xml",
-      "https://www.in2life.gr/2034/rsscategory.xml",
-      "https://www.in2life.gr/2035/rsscategory.xml",
-      "https://www.in2life.gr/2036/rsscategory.xml",
-      "https://www.in2life.gr/2037/rsscategory.xml",
-      "https://www.in2life.gr/2038/rsscategory.xml",
-      "https://www.in2life.gr/2039/rsscategory.xml",
-      "https://www.in2life.gr/2040/rsscategory.xml",
-      "https://www.in2life.gr/2041/rsscategory.xml",
-      "https://www.in2life.gr/2042/rsscategory.xml",
-      "https://www.in2life.gr/2043/rsscategory.xml",
-      "https://www.in2life.gr/2044/rsscategory.xml",
-      "https://www.in2life.gr/2045/rsscategory.xml",
-      "https://www.in2life.gr/2046/rsscategory.xml",
-      "https://www.in2life.gr/2052/rsscategory.xml",
-      "https://www.in2life.gr/36/RSSCategory.html",
-      "https://www.in2life.gr/46/RSSCategory.html"
+      "https://www.in2life.gr/2011/rsscategory.xml"
     ],
     "indicator.gr": [
-      "https://indicator.gr/category/economy/feed",
       "https://indicator.gr/category/politics/feed",
-      "https://indicator.gr/category/society/feed",
       "https://indicator.gr/category/world/feed",
-      "https://indicator.gr/feed"
+      "https://indicator.gr/feed",
+      "https://indicator.gr/category/economy/feed",
+      "https://indicator.gr/category/society/feed"
     ],
     "infowoman.gr": [
       "https://www.infowoman.gr/feed/"
@@ -566,23 +471,13 @@
     ],
     "insomnia.gr": [
       "https://www.insomnia.gr/articles/?rss=1",
+      "https://www.insomnia.gr/rss/16-offers.xml/",
       "https://www.insomnia.gr/classifieds/adverts.xml/",
-      "https://www.insomnia.gr/forums/forum/56-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%BF%CF%81%CE%AD%CF%82.xml/",
       "https://www.insomnia.gr/rss/10-os-browsers-news.xml/",
       "https://www.insomnia.gr/rss/11-software-news.xml/",
       "https://www.insomnia.gr/rss/12-space-news.xml/",
       "https://www.insomnia.gr/rss/13-providers-telecom-news.xml/",
-      "https://www.insomnia.gr/rss/14-transport-news.xml/",
-      "https://www.insomnia.gr/rss/15-various-news.xml/",
-      "https://www.insomnia.gr/rss/16-offers.xml/",
-      "https://www.insomnia.gr/rss/17-%CE%BC%CF%80%CE%BB%CE%B1-%CE%BC%CF%80%CE%BB%CE%B1.xml/",
-      "https://www.insomnia.gr/rss/3-apple-news.xml/",
-      "https://www.insomnia.gr/rss/4-entertainment-news.xml/",
-      "https://www.insomnia.gr/rss/5-games-news.xml/",
-      "https://www.insomnia.gr/rss/6-google-news.xml/",
-      "https://www.insomnia.gr/rss/7-hardware-news.xml/",
-      "https://www.insomnia.gr/rss/8-internet-news.xml/",
-      "https://www.insomnia.gr/rss/9-microsoft-news.xml/"
+      "https://www.insomnia.gr/rss/15-various-news.xml/"
     ],
     "instyle.gr": [
       "https://www.instyle.gr/feed/"
@@ -609,8 +504,7 @@
       "https://jenny.gr/rss"
     ],
     "ka-business.gr": [
-      "https://ka-business.gr/feed",
-      "https://ka-business.gr/feed/"
+      "https://ka-business.gr/feed"
     ],
     "kalamaria.gr": [
       "https://kalamaria.gr/feed/"
@@ -664,13 +558,13 @@
       "https://www.libre.gr/feed/"
     ],
     "lifo.gr": [
+      "https://www.lifo.gr/now.rss",
+      "https://www.lifo.gr/print.rss",
       "https://www.lifo.gr/articles.rss",
       "https://www.lifo.gr/confessions.rss",
       "https://www.lifo.gr/dedications.rss",
       "https://www.lifo.gr/i_saw_you.rss",
       "https://www.lifo.gr/lifoland.rss",
-      "https://www.lifo.gr/now.rss",
-      "https://www.lifo.gr/print.rss",
       "https://www.lifo.gr/videos.rss"
     ],
     "limenikanea.gr": [
@@ -687,8 +581,8 @@
       "https://www.lykavitos.gr/feed"
     ],
     "mad.gr": [
-      "https://www.mad.gr/category/technology/radio-amp-amp-podcast/feed/",
       "https://www.mad.gr/feed/",
+      "https://www.mad.gr/category/technology/radio-amp-amp-podcast/feed/",
       "https://www.mad.gr/feed/json/"
     ],
     "madamefigaro.gr": [
@@ -709,8 +603,8 @@
       "https://www.maxmag.gr/feed/"
     ],
     "megaron.gr": [
-      "https://www.megaron.gr/category/megaron-podcasts/feed/",
-      "https://www.megaron.gr/feed/"
+      "https://www.megaron.gr/feed/",
+      "https://www.megaron.gr/category/megaron-podcasts/feed/"
     ],
     "metaforespress.gr": [
       "https://www.metaforespress.gr/feed/"
@@ -735,7 +629,6 @@
       "https://minsports.gov.gr/feed/"
     ],
     "mixanitouxronou.gr": [
-      "http://www.mixanitouxronou.gr/feed/",
       "https://www.mixanitouxronou.gr/feed/"
     ],
     "money-tourism.gr": [
@@ -745,23 +638,14 @@
       "https://www.mononews.gr/feed"
     ],
     "mothersblog.gr": [
+      "https://www.mothersblog.gr/content/?format=feed",
       "https://www.mothersblog.gr/blogs/career-gate?format=feed&type=atom",
       "https://www.mothersblog.gr/blogs/career-gate?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/despoinas-little-stories?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/despoinas-little-stories?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/food-art-by-foivi-geller?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/food-art-by-foivi-geller?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/mamatsita-so-far-so-food?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/mamatsita-so-far-so-food?format=feed&type=rss",
       "https://www.mothersblog.gr/blogs/mommy-fine?format=feed&type=atom",
       "https://www.mothersblog.gr/blogs/mommy-fine?format=feed&type=rss",
       "https://www.mothersblog.gr/blogs/momtessori-stories?format=feed&type=atom",
       "https://www.mothersblog.gr/blogs/momtessori-stories?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/o-ali-mpampas-kai-oi-dyo-kores?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/o-ali-mpampas-kai-oi-dyo-kores?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/silia-in-school-land?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/silia-in-school-land?format=feed&type=rss",
-      "https://www.mothersblog.gr/content/?format=feed"
+      "https://www.mothersblog.gr/blogs/silia-in-school-land?format=feed&type=rss"
     ],
     "motomag.gr": [
       "https://www.motomag.gr/rss.xml"
@@ -783,39 +667,34 @@
     ],
     "naftemporiki.gr": [
       "https://www.naftemporiki.gr/business/feed/",
-      "https://www.naftemporiki.gr/feed/",
       "https://www.naftemporiki.gr/politics/feed/",
+      "https://www.naftemporiki.gr/techscience/feed/",
+      "https://www.naftemporiki.gr/feed/",
       "https://www.naftemporiki.gr/rssFeed",
       "https://www.naftemporiki.gr/rssFeed?mode=categ&id=8&atype=story",
       "https://www.naftemporiki.gr/rssFeed?mode=section&id=1&atype=story",
-      "https://www.naftemporiki.gr/rssFeed?mode=section&id=2&atype=story",
-      "https://www.naftemporiki.gr/techscience/feed/"
+      "https://www.naftemporiki.gr/rssFeed?mode=section&id=2&atype=story"
     ],
     "naftikachronika.gr": [
       "https://www.naftikachronika.gr/feed/"
     ],
     "neakriti.gr": [
+      "https://www.neakriti.gr/rss",
+      "https://www.neakriti.gr/rss.xml",
       "https://www.neakriti.gr/category/editors-blogs/adonis-gortzis/rss",
-      "https://www.neakriti.gr/category/editors-blogs/aggelidaki-andriani-blog/rss",
       "https://www.neakriti.gr/category/editors-blogs/doulgeraki-aggela-blog/rss",
       "https://www.neakriti.gr/category/editors-blogs/giorgos-mimikos-blog/rss",
       "https://www.neakriti.gr/category/editors-blogs/giorgos-sahinis-blog/rss",
       "https://www.neakriti.gr/category/editors-blogs/manos-daskalakis-blog/rss",
-      "https://www.neakriti.gr/category/editors-blogs/maria-paulaki/rss",
-      "https://www.neakriti.gr/category/editors-blogs/mary-kariotaki-blog/rss",
-      "https://www.neakriti.gr/category/editors-blogs/nikos-kosmadakis/rss",
-      "https://www.neakriti.gr/category/editors-blogs/nikos-panagiotopoulos/rss",
-      "https://www.neakriti.gr/category/editors-blogs/sfakianaki-blog/rss",
-      "https://www.neakriti.gr/rss",
-      "https://www.neakriti.gr/rss.xml"
+      "https://www.neakriti.gr/category/editors-blogs/maria-paulaki/rss"
     ],
     "neosagon.gr": [
       "https://neosagon.gr/feed/"
     ],
     "newmoney.gr": [
-      "https://www.newmoney.gr/category/dark-room/feed/",
+      "https://www.newmoney.gr/feed/",
       "https://www.newmoney.gr/category/roh/feed/",
-      "https://www.newmoney.gr/feed/"
+      "https://www.newmoney.gr/category/dark-room/feed/"
     ],
     "newpost.gr": [
       "https://newpost.gr/blogs/feed/"
@@ -835,26 +714,14 @@
       "https://www.newsauto.gr/tag/newsmoto-podcast/feed/"
     ],
     "newsbeast.gr": [
-      "https://www.newsbeast.gr/car/feed",
-      "https://www.newsbeast.gr/entertainment/feed",
-      "https://www.newsbeast.gr/environment/feed",
+      "https://www.newsbeast.gr/technology/feed",
+      "https://www.newsbeast.gr/world/feed",
       "https://www.newsbeast.gr/feed",
+      "https://www.newsbeast.gr/car/feed",
+      "https://www.newsbeast.gr/environment/feed",
       "https://www.newsbeast.gr/financial/feed",
       "https://www.newsbeast.gr/geuseis/feed",
-      "https://www.newsbeast.gr/greece/feed",
-      "https://www.newsbeast.gr/health/feed",
-      "https://www.newsbeast.gr/lifestyle/feed",
-      "https://www.newsbeast.gr/media/feed",
-      "https://www.newsbeast.gr/moto/feed",
-      "https://www.newsbeast.gr/politiki/feed",
-      "https://www.newsbeast.gr/society/feed",
-      "https://www.newsbeast.gr/sports/feed",
-      "https://www.newsbeast.gr/technology/feed",
-      "https://www.newsbeast.gr/travel/feed",
-      "https://www.newsbeast.gr/weird/feed",
-      "https://www.newsbeast.gr/woman/feed",
-      "https://www.newsbeast.gr/world/feed",
-      "https://www.newsbeast.gr/zwdia/feed"
+      "https://www.newsbeast.gr/greece/feed"
     ],
     "newsbomb.gr": [
       "https://www.newsbomb.gr/oles-oi-eidhseis?format=feed&type=atom",
@@ -864,14 +731,13 @@
       "https://www.newsbreak.gr/feed/"
     ],
     "newsit.gr": [
-      "https://www.newsit.gr/category/blogs/politikh-kouzina/feed/",
-      "https://www.newsit.gr/feed/"
+      "https://www.newsit.gr/feed/",
+      "https://www.newsit.gr/category/blogs/politikh-kouzina/feed/"
     ],
     "novasports.gr": [
       "https://www.novasports.gr/feed/"
     ],
     "oanagnostis.gr": [
-      "http://www.oanagnostis.gr/feed/",
       "https://www.oanagnostis.gr/feed/"
     ],
     "odelalis.gr": [
@@ -930,7 +796,6 @@
       "https://www.paron.gr/feed/"
     ],
     "patrasevents.gr": [
-      "https://www.patrasevents.gr/feeds/event",
       "https://www.patrasevents.gr/feeds/news",
       "https://www.patrasevents.gr/feeds/news/1",
       "https://www.patrasevents.gr/feeds/news/2",
@@ -938,12 +803,7 @@
       "https://www.patrasevents.gr/feeds/news/33",
       "https://www.patrasevents.gr/feeds/news/4",
       "https://www.patrasevents.gr/feeds/news/5",
-      "https://www.patrasevents.gr/feeds/news/51",
-      "https://www.patrasevents.gr/feeds/news/6",
-      "https://www.patrasevents.gr/feeds/news/7",
-      "https://www.patrasevents.gr/feeds/photo",
-      "https://www.patrasevents.gr/feeds/roi",
-      "https://www.patrasevents.gr/feeds/video"
+      "https://www.patrasevents.gr/feeds/news/51"
     ],
     "patrisnews.com": [
       "https://www.patrisnews.com/feed/"
@@ -962,15 +822,14 @@
       "https://perpetual.gr/feed/"
     ],
     "photo.gr": [
+      "https://www.photo.gr/feed/",
+      "https://www.photo.gr/category/blogs/feed/",
       "https://www.photo.gr/category/blogs/%CE%B2echet/feed/",
       "https://www.photo.gr/category/blogs/avramakou/feed/",
-      "https://www.photo.gr/category/blogs/feed/",
       "https://www.photo.gr/category/blogs/gkitakou/feed/",
       "https://www.photo.gr/category/blogs/history/feed/",
       "https://www.photo.gr/category/blogs/panagiotis-kaldis/feed/",
-      "https://www.photo.gr/category/blogs/takis-tzimas/feed/",
-      "https://www.photo.gr/category/blogs/thodoris-markou/feed/",
-      "https://www.photo.gr/feed/"
+      "https://www.photo.gr/category/blogs/takis-tzimas/feed/"
     ],
     "piraeus.gov.gr": [
       "https://piraeus.gov.gr/feed/"
@@ -997,12 +856,12 @@
       "https://popaganda.gr/feed/"
     ],
     "portnet.gr": [
-      "https://portnet.gr/?format=feed&type=atom",
-      "https://portnet.gr/feed/"
+      "https://portnet.gr/feed/",
+      "https://portnet.gr/?format=feed&type=atom"
     ],
     "powergame.gr": [
-      "https://www.powergame.gr/category/big-mouth/feed/",
-      "https://www.powergame.gr/feed/"
+      "https://www.powergame.gr/feed/",
+      "https://www.powergame.gr/category/big-mouth/feed/"
     ],
     "ppel.gov.gr": [
       "https://www.ppel.gov.gr/feed/"
@@ -1024,75 +883,43 @@
       "https://proodos.com.gr/feed/atom/"
     ],
     "protagon.gr": [
-      "https://protagon.gr/apopseis/blogs/feed",
       "https://protagon.gr/feed",
+      "https://www.protagon.gr/feed",
+      "https://protagon.gr/apopseis/blogs/feed",
       "https://www.protagon.gr/apopseis/blogs/feed",
       "https://www.protagon.gr/epikairotita/feed",
-      "https://www.protagon.gr/feed",
       "https://www.protagon.gr/feed?i=protagon.el.article"
     ],
     "protionline.gr": [
       "https://protionline.gr/feed/"
     ],
     "protothema.gr": [
-      "https://www.protothema.gr/blogs/aleksandros-kasimatis/rss",
-      "https://www.protothema.gr/blogs/basilis-stefanakidis/rss",
-      "https://www.protothema.gr/blogs/dimitris-anastasopoylos/rss",
-      "https://www.protothema.gr/blogs/dimitris-danikas/rss",
-      "https://www.protothema.gr/blogs/dimitris-pagadakis/rss",
-      "https://www.protothema.gr/blogs/fofi-giotaki/rss",
-      "https://www.protothema.gr/blogs/g-x-papagewrgioy/rss",
-      "https://www.protothema.gr/blogs/georgios-sanidas/rss",
-      "https://www.protothema.gr/blogs/giannis-paidas/rss",
-      "https://www.protothema.gr/blogs/giorgos-apostolopoulos/rss",
-      "https://www.protothema.gr/blogs/giwrgos-d-andreoy/rss",
-      "https://www.protothema.gr/blogs/giwrgos-stylios/rss",
-      "https://www.protothema.gr/blogs/gr-nikolopoylos/rss",
-      "https://www.protothema.gr/blogs/grigoris-tziobaras/rss",
-      "https://www.protothema.gr/blogs/ilias-papatheodorou/rss",
-      "https://www.protothema.gr/blogs/katerina-papakosta/rss",
-      "https://www.protothema.gr/blogs/kwstas-melas/rss",
-      "https://www.protothema.gr/blogs/makis-pollatos/rss",
-      "https://www.protothema.gr/blogs/maria-sureggela/rss",
-      "https://www.protothema.gr/blogs/mihalis-stoukas/rss",
-      "https://www.protothema.gr/blogs/mpampis-koytras/rss",
-      "https://www.protothema.gr/blogs/nikos-felekis/rss",
-      "https://www.protothema.gr/blogs/nikos-meletis/rss",
-      "https://www.protothema.gr/blogs/padelis-kapsis/rss",
+      "https://www.protothema.gr/politics/rss",
+      "https://www.protothema.gr/technology/rss",
+      "https://www.protothema.gr/rss",
       "https://www.protothema.gr/blogs/rss",
-      "https://www.protothema.gr/blogs/rss/",
-      "https://www.protothema.gr/blogs/spilios-livanos/rss",
-      "https://www.protothema.gr/blogs/stefanos-tzanakis/rss",
-      "https://www.protothema.gr/blogs/takis-trakoysellis/rss",
-      "https://www.protothema.gr/blogs/tasos-gaitanis/rss",
-      "https://www.protothema.gr/blogs/tasos-karamitsos/rss",
-      "https://www.protothema.gr/blogs/theodoros-loukakis/rss",
       "https://www.protothema.gr/economy/rss",
       "https://www.protothema.gr/greece/rss",
-      "https://www.protothema.gr/politics/rss",
-      "https://www.protothema.gr/rss",
-      "https://www.protothema.gr/technology/rss"
+      "https://www.protothema.gr/blogs/aleksandros-kasimatis/rss",
+      "https://www.protothema.gr/blogs/basilis-stefanakidis/rss"
     ],
     "provocateur.gr": [
       "https://www.provocateur.gr/feed/"
     ],
     "psaddict.gr": [
-      "http://psaddict.gr/feed/",
       "https://psaddict.gr/feed/"
     ],
     "pttl.gr": [
-      "http://www.pttl.gr/feed/",
       "https://www.pttl.gr/feed/"
     ],
     "queen.gr": [
       "https://www.queen.gr/latest?format=feed",
-      "https://www.queen.gr/tag/beauty-podcast?format=feed&type=atom",
-      "https://www.queen.gr/tag/beauty-podcast?format=feed&type=rss",
       "https://www.queen.gr/tag/sex-podcast?format=feed&type=atom",
-      "https://www.queen.gr/tag/sex-podcast?format=feed&type=rss"
+      "https://www.queen.gr/tag/sex-podcast?format=feed&type=rss",
+      "https://www.queen.gr/tag/beauty-podcast?format=feed&type=atom",
+      "https://www.queen.gr/tag/beauty-podcast?format=feed&type=rss"
     ],
     "radio-net.gr": [
-      "https://lamianet.gr/feed/",
       "https://radio-net.gr/feed/"
     ],
     "radiopolis.gr": [
@@ -1102,8 +929,8 @@
       "https://www.reader.gr/rss.xml"
     ],
     "rocking.gr": [
-      "https://www.rocking.gr/feed",
       "https://www.rocking.gr/news/feed",
+      "https://www.rocking.gr/feed",
       "https://www.rocking.gr/reviews/feed"
     ],
     "rockrooster.gr": [
@@ -1138,15 +965,10 @@
       "https://socialpolicy.gr/feed"
     ],
     "sofokleous10.gr": [
-      "https://carsnews.gr/feed/",
-      "https://fibernews.gr/feed/",
-      "https://sofokleous10.gr/feed/",
-      "https://thebanker.gr/cover-story/feed/",
-      "https://thetimes.gr/feed/"
+      "https://sofokleous10.gr/feed/"
     ],
     "sofokleousin.gr": [
-      "https://www.sofokleousin.gr/feed",
-      "https://www.sofokleousin.gr/feed/"
+      "https://www.sofokleousin.gr/feed"
     ],
     "soundarts.gr": [
       "https://www.soundarts.gr/feed/"
@@ -1169,18 +991,17 @@
       "https://www.sportal.gr/feed/videos"
     ],
     "sportime.gr": [
-      "https://www.sportime.gr/category/ellinotourkika/feed/",
-      "https://www.sportime.gr/feed/"
+      "https://www.sportime.gr/feed/",
+      "https://www.sportime.gr/category/ellinotourkika/feed/"
     ],
     "sportsroom.gr": [
-      "https://sportsroom.gr/category/blog/feed/",
-      "https://sportsroom.gr/feed/"
+      "https://sportsroom.gr/feed/",
+      "https://sportsroom.gr/category/blog/feed/"
     ],
     "stagenews.gr": [
       "https://stagenews.gr/feed/"
     ],
     "startupper.gr": [
-      "http://startupper.gr/feed/",
       "https://startupper.gr/feed/"
     ],
     "symboulos.gr": [
@@ -1196,23 +1017,21 @@
       "https://www.taxheaven.gr/acforum/files/files.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_art.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_dat.xml",
-      "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_forum.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_law.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_lawl.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_new.xml",
-      "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_nletter.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_sse.xml",
-      "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_wnletter.xml"
+      "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_forum.xml"
     ],
     "techgear.gr": [
       "https://www.techgear.gr/feed",
-      "https://www.techgear.gr/feed/android",
       "https://www.techgear.gr/feed/atom",
-      "https://www.techgear.gr/feed/entertainment",
+      "https://www.techgear.gr/feed/technology",
+      "https://www.techgear.gr/feed/android",
       "https://www.techgear.gr/feed/gadgets",
       "https://www.techgear.gr/feed/gaming",
       "https://www.techgear.gr/feed/science",
-      "https://www.techgear.gr/feed/technology"
+      "https://www.techgear.gr/feed/entertainment"
     ],
     "techmaniacs.gr": [
       "https://techmaniacs.gr/feed/"
@@ -1259,8 +1078,8 @@
       "https://tirnavospress.gr/feed/"
     ],
     "tlife.gr": [
-      "https://www.tlife.gr/category/tatianas-blog/feed/",
-      "https://www.tlife.gr/feed/"
+      "https://www.tlife.gr/feed/",
+      "https://www.tlife.gr/category/tatianas-blog/feed/"
     ],
     "todaypress.gr": [
       "https://todaypress.gr/feed/"
@@ -1279,11 +1098,11 @@
       "https://www.tourismtoday.gr/feed/"
     ],
     "tovima.gr": [
+      "https://www.tovima.gr/category/world/feed/",
+      "https://www.tovima.gr/category/politics/feed/",
+      "https://www.tovima.gr/feed/",
       "https://www.tovima.gr/category/finance/feed/",
       "https://www.tovima.gr/category/opinions/feed/",
-      "https://www.tovima.gr/category/politics/feed/",
-      "https://www.tovima.gr/category/world/feed/",
-      "https://www.tovima.gr/feed/",
       "https://www.tovima.gr/tag/sinema-sti-sentra-podcast/feed/",
       "https://www.tovima.gr/tag/to-vima-simera-podcast/feed/",
       "https://www.tovima.gr/tag/to-vima-stin-istoria-podcast/feed/"
@@ -1307,12 +1126,11 @@
       "https://tvstar.gr/feed/"
     ],
     "tvxs.gr": [
-      "https://tvxs.gr/feed/",
-      "https://tvxs.gr/feeds/all/feed.xml"
+      "https://tvxs.gr/feeds/all/feed.xml",
+      "https://tvxs.gr/feed/"
     ],
     "typologies.gr": [
-      "https://typologies.gr/feed/",
-      "https://www.paron.gr/feed/"
+      "https://typologies.gr/feed/"
     ],
     "veriotis.gr": [
       "https://www.veriotis.gr/feeds/posts/default"
@@ -1340,63 +1158,30 @@
       "https://www.2wo.gr/?format=feed&type=rss"
     ],
     "www.4troxoi.gr": [
-      "https://www.4troxoi.gr/blog/feed/",
-      "https://www.4troxoi.gr/feed/"
+      "https://www.4troxoi.gr/feed/",
+      "https://www.4troxoi.gr/blog/feed/"
     ],
     "www.902.gr": [
+      "https://www.902.gr/feed/newspapers",
       "https://www.902.gr/feed/1142",
       "https://www.902.gr/feed/1143",
-      "https://www.902.gr/feed/128515",
       "https://www.902.gr/feed/31",
       "https://www.902.gr/feed/32",
       "https://www.902.gr/feed/33",
       "https://www.902.gr/feed/34",
-      "https://www.902.gr/feed/35",
-      "https://www.902.gr/feed/36",
-      "https://www.902.gr/feed/37",
-      "https://www.902.gr/feed/38",
-      "https://www.902.gr/feed/39",
-      "https://www.902.gr/feed/40",
-      "https://www.902.gr/feed/41",
-      "https://www.902.gr/feed/42",
-      "https://www.902.gr/feed/42208",
-      "https://www.902.gr/feed/42226",
-      "https://www.902.gr/feed/42228",
-      "https://www.902.gr/feed/42230",
-      "https://www.902.gr/feed/42232",
-      "https://www.902.gr/feed/42234",
-      "https://www.902.gr/feed/42235",
-      "https://www.902.gr/feed/42236",
-      "https://www.902.gr/feed/42237",
-      "https://www.902.gr/feed/42244",
-      "https://www.902.gr/feed/43",
-      "https://www.902.gr/feed/44",
-      "https://www.902.gr/feed/45",
-      "https://www.902.gr/feed/49",
-      "https://www.902.gr/feed/73480",
-      "https://www.902.gr/feed/98562",
-      "https://www.902.gr/feed/featured",
-      "https://www.902.gr/feed/newspapers",
-      "https://www.902.gr/feed/recent",
-      "https://www.902.gr/feed/timeline",
-      "https://www.902.gr/feed/video"
+      "https://www.902.gr/feed/35"
     ],
     "www.aftodioikisi.gr": [
+      "https://www.aftodioikisi.gr/feed/",
       "https://www.aftodioikisi.gr/category/dimosio/feed/",
       "https://www.aftodioikisi.gr/category/epidomata/feed/",
-      "https://www.aftodioikisi.gr/category/ergasiaka-asfalistika/feed/",
       "https://www.aftodioikisi.gr/category/koinonia/feed/",
       "https://www.aftodioikisi.gr/category/oikonomia/feed/",
       "https://www.aftodioikisi.gr/category/ota/feed/",
       "https://www.aftodioikisi.gr/category/paideia/feed/",
-      "https://www.aftodioikisi.gr/category/paraskinia/feed/",
-      "https://www.aftodioikisi.gr/category/politiki/feed/",
-      "https://www.aftodioikisi.gr/category/proslipseis/feed/",
-      "https://www.aftodioikisi.gr/category/sunenteuxeis/feed/",
-      "https://www.aftodioikisi.gr/feed/"
+      "https://www.aftodioikisi.gr/category/paraskinia/feed/"
     ],
     "www.agronews.gr": [
-      "http://agronews.dev.atcom.gr/rss",
       "https://www.agronews.gr/rss"
     ],
     "www.aixmi-news.gr": [
@@ -1421,14 +1206,12 @@
       "https://www.archisearch.gr/feed/"
     ],
     "www.athensvoice.gr": [
-      "https://feeds.simplecast.com/IAcu9dhU",
-      "https://feeds.simplecast.com/bSNFAvmx",
       "https://www.athensvoice.gr/rss/echobox/"
     ],
     "www.athinorama.gr": [
       "https://digital.athinorama.gr/rss/",
-      "https://digital.athinorama.gr/rss/default.aspx",
       "https://www.athinorama.gr/digital/rss/",
+      "https://digital.athinorama.gr/rss/default.aspx",
       "https://www.athinorama.gr/digital/rss/default.aspx"
     ],
     "www.autonomous.gr": [
@@ -1443,8 +1226,8 @@
       "https://www.autotypos.gr/tag/ariel-atom/feed/"
     ],
     "www.avgi.gr": [
-      "http://www.avgi.gr/newsstream/-/asset_publisher/CATEGORY/rss",
-      "https://www.avgi.gr/rss.xml"
+      "https://www.avgi.gr/rss.xml",
+      "http://www.avgi.gr/newsstream/-/asset_publisher/CATEGORY/rss"
     ],
     "www.bankingnews.gr": [
       "https://www.bankingnews.gr/rss"
@@ -1464,7 +1247,6 @@
     ],
     "www.capital.gr": [
       "https://www.capital.gr/api/tags/all",
-      "https://www.capital.gr/api/tags/all/",
       "https://www.capital.gr/api/tags/allfeed",
       "https://www.capital.gr/api/tags/oikonomia"
     ],
@@ -1473,11 +1255,11 @@
       "https://www.caranddriver.gr/eidiseis/rss/"
     ],
     "www.caroto.gr": [
-      "https://www.caroto.gr/2021/02/08/ta-tamplo-twn-autokiniton-einai-polyploka-periploka-blog/feed/",
-      "https://www.caroto.gr/2022/09/07/%CF%84%CE%B1%CE%BE%CE%AF%CE%B4%CE%B9-%CE%BC%CE%B5-%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%B9%CE%BA%CF%8C-%CE%B1%CF%85%CF%84%CE%BF%CE%BA%CE%AF%CE%BD%CE%B7%CF%84%CE%BF-blog/feed/",
       "https://www.caroto.gr/category/all-articles/blog/feed/",
       "https://www.caroto.gr/feed/",
-      "https://www.caroto.gr/tag/blog-2/feed/"
+      "https://www.caroto.gr/tag/blog-2/feed/",
+      "https://www.caroto.gr/2021/02/08/ta-tamplo-twn-autokiniton-einai-polyploka-periploka-blog/feed/",
+      "https://www.caroto.gr/2022/09/07/%CF%84%CE%B1%CE%BE%CE%AF%CE%B4%CE%B9-%CE%BC%CE%B5-%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%B9%CE%BA%CF%8C-%CE%B1%CF%85%CF%84%CE%BF%CE%BA%CE%AF%CE%BD%CE%B7%CF%84%CE%BF-blog/feed/"
     ],
     "www.carzine.gr": [
       "https://www.carzine.gr/feed/"
@@ -1500,13 +1282,13 @@
       "https://www.crisismonitor.gr/feed/"
     ],
     "www.culturenow.gr": [
+      "https://www.culturenow.gr/feed/",
       "https://www.culturenow.gr/feed-agenda/",
-      "https://www.culturenow.gr/feed-lightbox/",
-      "https://www.culturenow.gr/feed/"
+      "https://www.culturenow.gr/feed-lightbox/"
     ],
     "www.daynight.gr": [
-      "https://www.daynight.gr/feed/",
-      "https://www.daynight.gr/homepage/feed/"
+      "https://www.daynight.gr/homepage/feed/",
+      "https://www.daynight.gr/feed/"
     ],
     "www.digitallife.gr": [
       "https://feeds.feedburner.com/digitallifemag"
@@ -1523,7 +1305,6 @@
       "https://www.drive.gr/rss"
     ],
     "www.e-forologia.gr": [
-      "http://www.e-forologia.gr/_RSS/rss_id1.xml",
       "https://www.e-forologia.gr/_RSS/rss_id1.xml"
     ],
     "www.e-radio.gr": [
@@ -1537,8 +1318,8 @@
     ],
     "www.ekt.gr": [
       "http://www.ekt.gr/el/events/all/feed",
-      "http://www.ekt.gr/el/events/feed",
-      "http://www.ekt.gr/el/news/feed"
+      "http://www.ekt.gr/el/news/feed",
+      "http://www.ekt.gr/el/events/feed"
     ],
     "www.emakedonia.gr": [
       "https://www.emakedonia.gr/feed"
@@ -1554,8 +1335,8 @@
       "https://www.enikos.gr/rss/latest.xml"
     ],
     "www.enimerosi24.gr": [
-      "https://www.enimerosi24.gr/category/media/feed/",
-      "https://www.enimerosi24.gr/feed/"
+      "https://www.enimerosi24.gr/feed/",
+      "https://www.enimerosi24.gr/category/media/feed/"
     ],
     "www.enternity.gr": [
       "https://www.enternity.gr/Rssfeeds/News.html"
@@ -1615,25 +1396,25 @@
       "https://www.googlareis.gr/feed/"
     ],
     "www.gossip-tv.gr": [
+      "https://www.gossip-tv.gr/stories?format=feed&type=rss",
       "https://blogs.gossip-tv.gr/fwtostefano/?format=feed&type=atom",
       "https://blogs.gossip-tv.gr/fwtostefano/?format=feed&type=rss",
       "https://blogs.gossip-tv.gr/sportsradar/?format=feed&type=atom",
-      "https://blogs.gossip-tv.gr/sportsradar/?format=feed&type=rss",
-      "https://www.gossip-tv.gr/stories?format=feed&type=rss"
+      "https://blogs.gossip-tv.gr/sportsradar/?format=feed&type=rss"
     ],
     "www.govastileto.gr": [
+      "https://www.govastileto.gr/feed/",
       "https://www.govastileto.gr/category/blog/editors-blog/feed/",
       "https://www.govastileto.gr/category/blog/feed/",
-      "https://www.govastileto.gr/category/blog/kims-blog/feed/",
-      "https://www.govastileto.gr/feed/"
+      "https://www.govastileto.gr/category/blog/kims-blog/feed/"
     ],
     "www.grtimes.gr": [
       "https://www.grtimes.gr/feed"
     ],
     "www.haf.gr": [
+      "http://feeds.feedburner.com/haf/news-feed",
       "http://feeds.feedburner.com/HellenicAirForce",
       "http://feeds.feedburner.com/haf-call-for-tenders",
-      "http://feeds.feedburner.com/haf/news-feed",
       "http://feeds.feedburner.com/haf/social-service"
     ],
     "www.healthreport.gr": [
@@ -1647,23 +1428,23 @@
       "https://www.huffingtonpost.gr/feeds/index.xml"
     ],
     "www.ictplus.gr": [
-      "https://www.ictplus.gr/category/blog/epi-pantos-epistitou/feed/",
       "https://www.ictplus.gr/category/blog/feed/",
       "https://www.ictplus.gr/category/blog/i-apopsi-mas/feed/",
       "https://www.ictplus.gr/category/blog/papagallos/feed/",
-      "https://www.ictplus.gr/category/blog/point-of-views/feed/"
+      "https://www.ictplus.gr/category/blog/point-of-views/feed/",
+      "https://www.ictplus.gr/category/blog/epi-pantos-epistitou/feed/"
     ],
     "www.iefimerida.gr": [
-      "https://www.iefimerida.gr/rss.xml",
       "https://www.iefimerida.gr/taxonomy/term/2/all/feed",
       "https://www.iefimerida.gr/taxonomy/term/20/all/feed",
-      "https://www.iefimerida.gr/taxonomy/term/21/all/feed"
+      "https://www.iefimerida.gr/taxonomy/term/21/all/feed",
+      "https://www.iefimerida.gr/rss.xml"
     ],
     "www.ieidiseis.gr": [
-      "https://www.ieidiseis.gr/?format=feed",
-      "https://www.ieidiseis.gr/feed/",
       "https://www.ieidiseis.gr/news/feed/",
-      "https://www.ieidiseis.gr/news?format=feed"
+      "https://www.ieidiseis.gr/feed/",
+      "https://www.ieidiseis.gr/news?format=feed",
+      "https://www.ieidiseis.gr/?format=feed"
     ],
     "www.ifarsala.gr": [
       "https://www.ifarsala.gr/feed/"
@@ -1675,12 +1456,11 @@
       "https://www.ilamia.gr/feed/"
     ],
     "www.in.gr": [
-      "https://www.in.gr/culture/feed/",
-      "https://www.in.gr/feed",
-      "https://www.in.gr/feed/",
-      "https://www.in.gr/greece/feed/",
       "https://www.in.gr/tech/feed/",
-      "https://www.in.gr/world/feed/"
+      "https://www.in.gr/world/feed/",
+      "https://www.in.gr/feed",
+      "https://www.in.gr/culture/feed/",
+      "https://www.in.gr/greece/feed/"
     ],
     "www.in2life.gr": [
       "https://www.in2life.gr/1024/RSSCategory.html",
@@ -1690,45 +1470,7 @@
       "https://www.in2life.gr/2007/rsscategory.xml",
       "https://www.in2life.gr/2009/rsscategory.xml",
       "https://www.in2life.gr/2010/rsscategory.xml",
-      "https://www.in2life.gr/2011/rsscategory.xml",
-      "https://www.in2life.gr/2012/rsscategory.xml",
-      "https://www.in2life.gr/2013/rsscategory.xml",
-      "https://www.in2life.gr/2014/rsscategory.xml",
-      "https://www.in2life.gr/2015/rsscategory.xml",
-      "https://www.in2life.gr/2016/rsscategory.xml",
-      "https://www.in2life.gr/2017/rsscategory.xml",
-      "https://www.in2life.gr/2018/rsscategory.xml",
-      "https://www.in2life.gr/2019/rsscategory.xml",
-      "https://www.in2life.gr/2020/rsscategory.xml",
-      "https://www.in2life.gr/2021/rsscategory.xml",
-      "https://www.in2life.gr/2022/rsscategory.xml",
-      "https://www.in2life.gr/2023/rsscategory.xml",
-      "https://www.in2life.gr/2024/rsscategory.xml",
-      "https://www.in2life.gr/2025/rsscategory.xml",
-      "https://www.in2life.gr/2026/rsscategory.xml",
-      "https://www.in2life.gr/2027/rsscategory.xml",
-      "https://www.in2life.gr/2028/rsscategory.xml",
-      "https://www.in2life.gr/2029/rsscategory.xml",
-      "https://www.in2life.gr/2030/rsscategory.xml",
-      "https://www.in2life.gr/2031/rsscategory.xml",
-      "https://www.in2life.gr/2032/rsscategory.xml",
-      "https://www.in2life.gr/2033/rsscategory.xml",
-      "https://www.in2life.gr/2034/rsscategory.xml",
-      "https://www.in2life.gr/2035/rsscategory.xml",
-      "https://www.in2life.gr/2036/rsscategory.xml",
-      "https://www.in2life.gr/2037/rsscategory.xml",
-      "https://www.in2life.gr/2038/rsscategory.xml",
-      "https://www.in2life.gr/2039/rsscategory.xml",
-      "https://www.in2life.gr/2040/rsscategory.xml",
-      "https://www.in2life.gr/2041/rsscategory.xml",
-      "https://www.in2life.gr/2042/rsscategory.xml",
-      "https://www.in2life.gr/2043/rsscategory.xml",
-      "https://www.in2life.gr/2044/rsscategory.xml",
-      "https://www.in2life.gr/2045/rsscategory.xml",
-      "https://www.in2life.gr/2046/rsscategory.xml",
-      "https://www.in2life.gr/2052/rsscategory.xml",
-      "https://www.in2life.gr/36/RSSCategory.html",
-      "https://www.in2life.gr/46/RSSCategory.html"
+      "https://www.in2life.gr/2011/rsscategory.xml"
     ],
     "www.infowoman.gr": [
       "https://www.infowoman.gr/feed/"
@@ -1739,23 +1481,13 @@
     ],
     "www.insomnia.gr": [
       "https://www.insomnia.gr/articles/?rss=1",
+      "https://www.insomnia.gr/rss/16-offers.xml/",
       "https://www.insomnia.gr/classifieds/adverts.xml/",
-      "https://www.insomnia.gr/forums/forum/56-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%BF%CF%81%CE%AD%CF%82.xml/",
       "https://www.insomnia.gr/rss/10-os-browsers-news.xml/",
       "https://www.insomnia.gr/rss/11-software-news.xml/",
       "https://www.insomnia.gr/rss/12-space-news.xml/",
       "https://www.insomnia.gr/rss/13-providers-telecom-news.xml/",
-      "https://www.insomnia.gr/rss/14-transport-news.xml/",
-      "https://www.insomnia.gr/rss/15-various-news.xml/",
-      "https://www.insomnia.gr/rss/16-offers.xml/",
-      "https://www.insomnia.gr/rss/17-%CE%BC%CF%80%CE%BB%CE%B1-%CE%BC%CF%80%CE%BB%CE%B1.xml/",
-      "https://www.insomnia.gr/rss/3-apple-news.xml/",
-      "https://www.insomnia.gr/rss/4-entertainment-news.xml/",
-      "https://www.insomnia.gr/rss/5-games-news.xml/",
-      "https://www.insomnia.gr/rss/6-google-news.xml/",
-      "https://www.insomnia.gr/rss/7-hardware-news.xml/",
-      "https://www.insomnia.gr/rss/8-internet-news.xml/",
-      "https://www.insomnia.gr/rss/9-microsoft-news.xml/"
+      "https://www.insomnia.gr/rss/15-various-news.xml/"
     ],
     "www.instyle.gr": [
       "https://www.instyle.gr/feed/"
@@ -1773,9 +1505,9 @@
       "https://www.karfitsa.gr/feed/"
     ],
     "www.kathimerini.gr": [
-      "https://feeds.feedburner.com/kathimerini/DJpy",
       "https://www.kathimerini.gr/feed/",
-      "https://www.kathimerini.gr/rss"
+      "https://www.kathimerini.gr/rss",
+      "https://feeds.feedburner.com/kathimerini/DJpy"
     ],
     "www.kavalanews.gr": [
       "https://kavalanews.gr/rss.xml",
@@ -1791,7 +1523,6 @@
       "https://www.larissanet.gr/feed/"
     ],
     "www.larissapress.gr": [
-      "https://feeds.simplecast.com/RjuZIp1m",
       "https://www.larissapress.gr/feed/"
     ],
     "www.lawspot.gr": [
@@ -1802,13 +1533,13 @@
       "https://www.libre.gr/feed/"
     ],
     "www.lifo.gr": [
+      "https://www.lifo.gr/now.rss",
+      "https://www.lifo.gr/print.rss",
       "https://www.lifo.gr/articles.rss",
       "https://www.lifo.gr/confessions.rss",
       "https://www.lifo.gr/dedications.rss",
       "https://www.lifo.gr/i_saw_you.rss",
       "https://www.lifo.gr/lifoland.rss",
-      "https://www.lifo.gr/now.rss",
-      "https://www.lifo.gr/print.rss",
       "https://www.lifo.gr/videos.rss"
     ],
     "www.loutrakiblog.gr": [
@@ -1825,8 +1556,8 @@
       "https://www.marieclaire.gr/tag/marie-claire-podcast/feed/"
     ],
     "www.megaron.gr": [
-      "https://www.megaron.gr/category/megaron-podcasts/feed/",
-      "https://www.megaron.gr/feed/"
+      "https://www.megaron.gr/feed/",
+      "https://www.megaron.gr/category/megaron-podcasts/feed/"
     ],
     "www.metaforespress.gr": [
       "https://www.metaforespress.gr/feed/"
@@ -1841,7 +1572,6 @@
       "https://www.militaire.gr/feed/"
     ],
     "www.mixanitouxronou.gr": [
-      "http://www.mixanitouxronou.gr/feed/",
       "https://www.mixanitouxronou.gr/feed/"
     ],
     "www.moneyreview.gr": [
@@ -1849,27 +1579,18 @@
     ],
     "www.mononews.gr": [
       "https://www.mononews.gr/category/business/feed",
-      "https://www.mononews.gr/category/oikonomia/thewiseman/feed",
-      "https://www.mononews.gr/feed"
+      "https://www.mononews.gr/feed",
+      "https://www.mononews.gr/category/oikonomia/thewiseman/feed"
     ],
     "www.mothersblog.gr": [
+      "https://www.mothersblog.gr/content/?format=feed",
       "https://www.mothersblog.gr/blogs/career-gate?format=feed&type=atom",
       "https://www.mothersblog.gr/blogs/career-gate?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/despoinas-little-stories?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/despoinas-little-stories?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/food-art-by-foivi-geller?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/food-art-by-foivi-geller?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/mamatsita-so-far-so-food?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/mamatsita-so-far-so-food?format=feed&type=rss",
       "https://www.mothersblog.gr/blogs/mommy-fine?format=feed&type=atom",
       "https://www.mothersblog.gr/blogs/mommy-fine?format=feed&type=rss",
       "https://www.mothersblog.gr/blogs/momtessori-stories?format=feed&type=atom",
       "https://www.mothersblog.gr/blogs/momtessori-stories?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/o-ali-mpampas-kai-oi-dyo-kores?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/o-ali-mpampas-kai-oi-dyo-kores?format=feed&type=rss",
-      "https://www.mothersblog.gr/blogs/silia-in-school-land?format=feed&type=atom",
-      "https://www.mothersblog.gr/blogs/silia-in-school-land?format=feed&type=rss",
-      "https://www.mothersblog.gr/content/?format=feed"
+      "https://www.mothersblog.gr/blogs/silia-in-school-land?format=feed&type=rss"
     ],
     "www.motomag.gr": [
       "https://www.motomag.gr/rss.xml"
@@ -1888,38 +1609,31 @@
     ],
     "www.naftemporiki.gr": [
       "https://www.naftemporiki.gr/business/feed/",
+      "https://www.naftemporiki.gr/politics/feed/",
+      "https://www.naftemporiki.gr/techscience/feed/",
       "https://www.naftemporiki.gr/feed/",
       "https://www.naftemporiki.gr/finance/feed/",
-      "https://www.naftemporiki.gr/politics/feed/",
       "https://www.naftemporiki.gr/rssFeed",
       "https://www.naftemporiki.gr/rssFeed?mode=categ&id=8&atype=story",
-      "https://www.naftemporiki.gr/rssFeed?mode=section&id=1&atype=story",
-      "https://www.naftemporiki.gr/rssFeed?mode=section&id=2&atype=story",
-      "https://www.naftemporiki.gr/techscience/feed/"
+      "https://www.naftemporiki.gr/rssFeed?mode=section&id=1&atype=story"
     ],
     "www.naftikachronika.gr": [
       "https://www.naftikachronika.gr/feed/"
     ],
     "www.neakriti.gr": [
+      "https://www.neakriti.gr/rss",
+      "https://www.neakriti.gr/rss.xml",
       "https://www.neakriti.gr/category/editors-blogs/adonis-gortzis/rss",
-      "https://www.neakriti.gr/category/editors-blogs/aggelidaki-andriani-blog/rss",
       "https://www.neakriti.gr/category/editors-blogs/doulgeraki-aggela-blog/rss",
       "https://www.neakriti.gr/category/editors-blogs/giorgos-mimikos-blog/rss",
       "https://www.neakriti.gr/category/editors-blogs/giorgos-sahinis-blog/rss",
       "https://www.neakriti.gr/category/editors-blogs/manos-daskalakis-blog/rss",
-      "https://www.neakriti.gr/category/editors-blogs/maria-paulaki/rss",
-      "https://www.neakriti.gr/category/editors-blogs/mary-kariotaki-blog/rss",
-      "https://www.neakriti.gr/category/editors-blogs/nikos-kosmadakis/rss",
-      "https://www.neakriti.gr/category/editors-blogs/nikos-panagiotopoulos/rss",
-      "https://www.neakriti.gr/category/editors-blogs/sfakianaki-blog/rss",
-      "https://www.neakriti.gr/rss",
-      "https://www.neakriti.gr/rss.xml"
+      "https://www.neakriti.gr/category/editors-blogs/maria-paulaki/rss"
     ],
     "www.newmoney.gr": [
-      "https://www.newmoney.gr/category/dark-room/feed/",
-      "https://www.newmoney.gr/category/roh/feed/",
       "https://www.newmoney.gr/feed/",
-      "https://www.newmoney.gr:443/category/roh/feed/"
+      "https://www.newmoney.gr/category/roh/feed/",
+      "https://www.newmoney.gr/category/dark-room/feed/"
     ],
     "www.news.gr": [
       "https://www.news.gr/rss.ashx"
@@ -1933,26 +1647,14 @@
       "https://www.newsauto.gr/tag/newsmoto-podcast/feed/"
     ],
     "www.newsbeast.gr": [
-      "https://www.newsbeast.gr/car/feed",
-      "https://www.newsbeast.gr/entertainment/feed",
-      "https://www.newsbeast.gr/environment/feed",
+      "https://www.newsbeast.gr/technology/feed",
+      "https://www.newsbeast.gr/world/feed",
       "https://www.newsbeast.gr/feed",
+      "https://www.newsbeast.gr/car/feed",
+      "https://www.newsbeast.gr/environment/feed",
       "https://www.newsbeast.gr/financial/feed",
       "https://www.newsbeast.gr/geuseis/feed",
-      "https://www.newsbeast.gr/greece/feed",
-      "https://www.newsbeast.gr/health/feed",
-      "https://www.newsbeast.gr/lifestyle/feed",
-      "https://www.newsbeast.gr/media/feed",
-      "https://www.newsbeast.gr/moto/feed",
-      "https://www.newsbeast.gr/politiki/feed",
-      "https://www.newsbeast.gr/society/feed",
-      "https://www.newsbeast.gr/sports/feed",
-      "https://www.newsbeast.gr/technology/feed",
-      "https://www.newsbeast.gr/travel/feed",
-      "https://www.newsbeast.gr/weird/feed",
-      "https://www.newsbeast.gr/woman/feed",
-      "https://www.newsbeast.gr/world/feed",
-      "https://www.newsbeast.gr/zwdia/feed"
+      "https://www.newsbeast.gr/greece/feed"
     ],
     "www.newsbomb.gr": [
       "https://www.newsbomb.gr/en?format=feed&type=atom",
@@ -1961,24 +1663,23 @@
       "https://www.newsbomb.gr/oles-oi-eidhseis?format=feed&type=rss"
     ],
     "www.newsbreak.gr": [
-      "https://feeds.feedburner.com/newsbreakGR",
-      "https://www.newsbreak.gr/feed/"
+      "https://www.newsbreak.gr/feed/",
+      "https://feeds.feedburner.com/newsbreakGR"
     ],
     "www.newsit.gr": [
+      "https://www.newsit.gr/feed/",
       "https://www.newsit.gr/category/blogs/apocryptografos/feed/",
       "https://www.newsit.gr/category/blogs/maximas-house/feed/",
       "https://www.newsit.gr/category/blogs/me-to-ganti/feed/",
       "https://www.newsit.gr/category/blogs/melas-blog/feed/",
       "https://www.newsit.gr/category/blogs/no-filters/feed/",
       "https://www.newsit.gr/category/blogs/oikonoklastika/feed/",
-      "https://www.newsit.gr/category/blogs/politikh-kouzina/feed/",
-      "https://www.newsit.gr/feed/"
+      "https://www.newsit.gr/category/blogs/politikh-kouzina/feed/"
     ],
     "www.novasports.gr": [
       "https://www.novasports.gr/feed/"
     ],
     "www.oanagnostis.gr": [
-      "http://www.oanagnostis.gr/feed/",
       "https://www.oanagnostis.gr/feed/"
     ],
     "www.okmag.gr": [
@@ -1988,7 +1689,6 @@
       "https://www.olivenews.gr/el/feed/"
     ],
     "www.oneman.gr": [
-      "https://feeds.simplecast.com/f2k4WM_A",
       "https://www.oneman.gr/feed/"
     ],
     "www.onlarissa.gr": [
@@ -2014,7 +1714,6 @@
       "https://www.paratiritis-news.gr/feed/"
     ],
     "www.patrasevents.gr": [
-      "https://www.patrasevents.gr/feeds/event",
       "https://www.patrasevents.gr/feeds/news",
       "https://www.patrasevents.gr/feeds/news/1",
       "https://www.patrasevents.gr/feeds/news/2",
@@ -2022,12 +1721,7 @@
       "https://www.patrasevents.gr/feeds/news/33",
       "https://www.patrasevents.gr/feeds/news/4",
       "https://www.patrasevents.gr/feeds/news/5",
-      "https://www.patrasevents.gr/feeds/news/51",
-      "https://www.patrasevents.gr/feeds/news/6",
-      "https://www.patrasevents.gr/feeds/news/7",
-      "https://www.patrasevents.gr/feeds/photo",
-      "https://www.patrasevents.gr/feeds/roi",
-      "https://www.patrasevents.gr/feeds/video"
+      "https://www.patrasevents.gr/feeds/news/51"
     ],
     "www.patt.gov.gr": [
       "https://www.patt.gov.gr/feed/"
@@ -2036,25 +1730,23 @@
       "https://www.pemptousia.gr/feed/"
     ],
     "www.photo.gr": [
+      "https://www.photo.gr/feed/",
+      "https://www.photo.gr/category/blogs/feed/",
       "https://www.photo.gr/category/blogs/%CE%B2echet/feed/",
       "https://www.photo.gr/category/blogs/avramakou/feed/",
-      "https://www.photo.gr/category/blogs/feed/",
       "https://www.photo.gr/category/blogs/gkitakou/feed/",
       "https://www.photo.gr/category/blogs/history/feed/",
       "https://www.photo.gr/category/blogs/panagiotis-kaldis/feed/",
-      "https://www.photo.gr/category/blogs/takis-tzimas/feed/",
-      "https://www.photo.gr/category/blogs/thodoris-markou/feed/",
-      "https://www.photo.gr/category/blogs/vintage/feed/",
-      "https://www.photo.gr/feed/"
+      "https://www.photo.gr/category/blogs/takis-tzimas/feed/"
     ],
     "www.platform.gr": [
       "https://www.platform.gr/?format=feed&type=atom",
       "https://www.platform.gr/?format=feed&type=rss"
     ],
     "www.pna.gr": [
+      "https://www.pna.gr/feed",
       "https://www.pna.gr/component/fpss/module/421?format=feed&type=atom",
-      "https://www.pna.gr/component/fpss/module/421?format=feed&type=rss",
-      "https://www.pna.gr/feed"
+      "https://www.pna.gr/component/fpss/module/421?format=feed&type=rss"
     ],
     "www.policenet.gr": [
       "https://www.policenet.gr/rss.xml"
@@ -2067,8 +1759,8 @@
       "https://popaganda.gr/feed/"
     ],
     "www.powergame.gr": [
-      "https://www.powergame.gr/category/big-mouth/feed/",
-      "https://www.powergame.gr/feed/"
+      "https://www.powergame.gr/feed/",
+      "https://www.powergame.gr/category/big-mouth/feed/"
     ],
     "www.ppel.gov.gr": [
       "https://www.ppel.gov.gr/feed/"
@@ -2082,69 +1774,36 @@
       "https://www.proininews.gr/feed/"
     ],
     "www.protagon.gr": [
-      "https://protagon.gr/apopseis/blogs/feed",
       "https://protagon.gr/feed",
+      "https://www.protagon.gr/feed",
+      "https://protagon.gr/apopseis/blogs/feed",
       "https://www.protagon.gr/apopseis/blogs/feed",
       "https://www.protagon.gr/epikairotita/feed",
-      "https://www.protagon.gr/feed",
       "https://www.protagon.gr/feed?i=protagon.el.article"
     ],
     "www.protothema.gr": [
-      "https://www.protothema.gr/blogs/aleksandros-kasimatis/rss",
-      "https://www.protothema.gr/blogs/basilis-stefanakidis/rss",
-      "https://www.protothema.gr/blogs/dimitris-anastasopoylos/rss",
-      "https://www.protothema.gr/blogs/dimitris-danikas/rss",
-      "https://www.protothema.gr/blogs/dimitris-pagadakis/rss",
-      "https://www.protothema.gr/blogs/fofi-giotaki/rss",
-      "https://www.protothema.gr/blogs/g-x-papagewrgioy/rss",
-      "https://www.protothema.gr/blogs/georgios-sanidas/rss",
-      "https://www.protothema.gr/blogs/giannis-paidas/rss",
-      "https://www.protothema.gr/blogs/giorgos-apostolopoulos/rss",
-      "https://www.protothema.gr/blogs/giwrgos-d-andreoy/rss",
-      "https://www.protothema.gr/blogs/giwrgos-stylios/rss",
-      "https://www.protothema.gr/blogs/gr-nikolopoylos/rss",
-      "https://www.protothema.gr/blogs/grigoris-tziobaras/rss",
-      "https://www.protothema.gr/blogs/ilias-papatheodorou/rss",
-      "https://www.protothema.gr/blogs/katerina-papakosta/rss",
-      "https://www.protothema.gr/blogs/kwstas-melas/rss",
-      "https://www.protothema.gr/blogs/makis-pollatos/rss",
-      "https://www.protothema.gr/blogs/maria-sureggela/rss",
-      "https://www.protothema.gr/blogs/mihalis-stoukas/rss",
-      "https://www.protothema.gr/blogs/mpampis-koytras/rss",
-      "https://www.protothema.gr/blogs/nikos-felekis/rss",
-      "https://www.protothema.gr/blogs/nikos-meletis/rss",
-      "https://www.protothema.gr/blogs/padelis-kapsis/rss",
+      "https://www.protothema.gr/politics/rss",
+      "https://www.protothema.gr/technology/rss",
+      "https://www.protothema.gr/rss",
       "https://www.protothema.gr/blogs/rss",
-      "https://www.protothema.gr/blogs/rss/",
-      "https://www.protothema.gr/blogs/spilios-livanos/rss",
-      "https://www.protothema.gr/blogs/sports-blog/rss/",
-      "https://www.protothema.gr/blogs/stefanos-tzanakis/rss",
-      "https://www.protothema.gr/blogs/takis-trakoysellis/rss",
-      "https://www.protothema.gr/blogs/tasos-gaitanis/rss",
-      "https://www.protothema.gr/blogs/tasos-karamitsos/rss",
-      "https://www.protothema.gr/blogs/theodoros-loukakis/rss",
       "https://www.protothema.gr/economy/rss",
       "https://www.protothema.gr/greece/rss",
-      "https://www.protothema.gr/politics/rss",
-      "https://www.protothema.gr/rss",
-      "https://www.protothema.gr/technology/rss"
+      "https://www.protothema.gr/blogs/aleksandros-kasimatis/rss",
+      "https://www.protothema.gr/blogs/basilis-stefanakidis/rss"
     ],
     "www.provocateur.gr": [
       "https://www.provocateur.gr/feed/"
     ],
     "www.pttl.gr": [
-      "http://www.pttl.gr/feed/",
-      "https://feeds.feedburner.com/feedburner/GDCW",
-      "https://www.pttl.gr/feed/"
+      "https://www.pttl.gr/feed/",
+      "https://feeds.feedburner.com/feedburner/GDCW"
     ],
     "www.queen.gr": [
-      "https://feeds.transistor.fm/beauty-with-a-sense-of-duty",
-      "https://feeds.transistor.fm/power-to-inspire",
       "https://www.queen.gr/latest?format=feed",
-      "https://www.queen.gr/tag/beauty-podcast?format=feed&type=atom",
-      "https://www.queen.gr/tag/beauty-podcast?format=feed&type=rss",
       "https://www.queen.gr/tag/sex-podcast?format=feed&type=atom",
-      "https://www.queen.gr/tag/sex-podcast?format=feed&type=rss"
+      "https://www.queen.gr/tag/sex-podcast?format=feed&type=rss",
+      "https://www.queen.gr/tag/beauty-podcast?format=feed&type=atom",
+      "https://www.queen.gr/tag/beauty-podcast?format=feed&type=rss"
     ],
     "www.radiopolis.gr": [
       "https://www.radiopolis.gr/feed/"
@@ -2157,8 +1816,8 @@
       "https://www.reporter.gr/newsfeed?format=feed"
     ],
     "www.rocking.gr": [
-      "https://www.rocking.gr/feed",
       "https://www.rocking.gr/news/feed",
+      "https://www.rocking.gr/feed",
       "https://www.rocking.gr/reviews/feed"
     ],
     "www.rockrooster.gr": [
@@ -2180,23 +1839,17 @@
       "https://www.sev.org.gr/feed/"
     ],
     "www.skai.gr": [
+      "https://www.skai.gr/feed.xml",
       "http://feeds.feedburner.com/skai/HCCc",
       "http://feeds.feedburner.com/skai/PLwa",
       "http://feeds.feedburner.com/skai/TABn",
       "http://feeds.feedburner.com/skai/TfmK",
       "http://feeds.feedburner.com/skai/Uulu",
       "http://feeds.feedburner.com/skai/aqOL",
-      "http://feeds.feedburner.com/skai/bpAR",
-      "http://feeds.feedburner.com/skai/fqsg",
-      "http://feeds.feedburner.com/skai/jVWs",
-      "http://feeds.feedburner.com/skai/oPUt",
-      "http://feeds.feedburner.com/skai/ppGl",
-      "http://feeds.feedburner.com/skai/yinm",
-      "https://www.skai.gr/feed.xml"
+      "http://feeds.feedburner.com/skai/bpAR"
     ],
     "www.sofokleousin.gr": [
-      "https://www.sofokleousin.gr/feed",
-      "https://www.sofokleousin.gr/feed/"
+      "https://www.sofokleousin.gr/feed"
     ],
     "www.soundarts.gr": [
       "https://www.soundarts.gr/feed/"
@@ -2219,9 +1872,9 @@
       "https://www.sportal.gr/feed/videos"
     ],
     "www.sportime.gr": [
-      "https://feeds.feedburner.com/sportime/feeding",
+      "https://www.sportime.gr/feed/",
       "https://www.sportime.gr/category/ellinotourkika/feed/",
-      "https://www.sportime.gr/feed/"
+      "https://feeds.feedburner.com/sportime/feeding"
     ],
     "www.symboulos.gr": [
       "https://www.symboulos.gr/feed/"
@@ -2233,23 +1886,21 @@
       "https://www.taxheaven.gr/acforum/files/files.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_art.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_dat.xml",
-      "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_forum.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_law.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_lawl.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_new.xml",
-      "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_nletter.xml",
       "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_sse.xml",
-      "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_wnletter.xml"
+      "https://www.taxheaven.gr/bibliothiki/soft/xml/soft_forum.xml"
     ],
     "www.techgear.gr": [
       "https://www.techgear.gr/feed",
-      "https://www.techgear.gr/feed/android",
       "https://www.techgear.gr/feed/atom",
-      "https://www.techgear.gr/feed/entertainment",
+      "https://www.techgear.gr/feed/technology",
+      "https://www.techgear.gr/feed/android",
       "https://www.techgear.gr/feed/gadgets",
       "https://www.techgear.gr/feed/gaming",
       "https://www.techgear.gr/feed/science",
-      "https://www.techgear.gr/feed/technology"
+      "https://www.techgear.gr/feed/entertainment"
     ],
     "www.theopinion.gr": [
       "https://www.theopinion.gr/feed/"
@@ -2269,12 +1920,12 @@
       "https://www.thetoc.gr/newsfeed/rss/"
     ],
     "www.tlife.gr": [
-      "https://www.tlife.gr/category/tatianas-blog/feed/",
-      "https://www.tlife.gr/feed/"
+      "https://www.tlife.gr/feed/",
+      "https://www.tlife.gr/category/tatianas-blog/feed/"
     ],
     "www.topontiki.gr": [
-      "http://www.topontiki.gr/rss",
-      "https://www.topontiki.gr/feed/"
+      "https://www.topontiki.gr/feed/",
+      "http://www.topontiki.gr/rss"
     ],
     "www.tornosnews.gr": [
       "https://tornosnews.gr/feed",
@@ -2285,11 +1936,11 @@
       "https://www.tourismtoday.gr/feed/"
     ],
     "www.tovima.gr": [
+      "https://www.tovima.gr/category/world/feed/",
+      "https://www.tovima.gr/category/politics/feed/",
+      "https://www.tovima.gr/feed/",
       "https://www.tovima.gr/category/finance/feed/",
       "https://www.tovima.gr/category/opinions/feed/",
-      "https://www.tovima.gr/category/politics/feed/",
-      "https://www.tovima.gr/category/world/feed/",
-      "https://www.tovima.gr/feed/",
       "https://www.tovima.gr/tag/sinema-sti-sentra-podcast/feed/",
       "https://www.tovima.gr/tag/to-vima-simera-podcast/feed/",
       "https://www.tovima.gr/tag/to-vima-stin-istoria-podcast/feed/"
@@ -2298,14 +1949,13 @@
       "https://www.travel.gr/feed/"
     ],
     "www.traveldailynews.gr": [
-      "https://feeds.feedburner.com/traveldailynewsgrlatestarticles",
-      "https://www.traveldailynews.gr/feed/"
+      "https://www.traveldailynews.gr/feed/",
+      "https://feeds.feedburner.com/traveldailynewsgrlatestarticles"
     ],
     "www.tvopen.gr": [
       "https://www.tvopen.gr/rss"
     ],
     "www.veriotis.gr": [
-      "https://www.blogger.com/feeds/1487844613131567095/posts/default",
       "https://www.veriotis.gr/feeds/posts/default"
     ],
     "www.vita.gr": [
@@ -2316,8 +1966,8 @@
       "https://www.voria.gr/rss-feed"
     ],
     "www.ypaithros.gr": [
-      "https://www.ypaithros.gr/category/oikonomia/feed/",
-      "https://www.ypaithros.gr/feed/"
+      "https://www.ypaithros.gr/feed/",
+      "https://www.ypaithros.gr/category/oikonomia/feed/"
     ],
     "www.zappit.gr": [
       "https://www.zappit.gr/feed"

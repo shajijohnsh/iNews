@@ -1,26 +1,21 @@
 {
   "country_code": "CY",
   "language_code": "TR",
-  "total_domains": 303,
-  "total_feeds": 1785,
+  "total_domains": 301,
+  "total_feeds": 722,
   "feeds": {
     "99bitcoins.com": [
       "https://99bitcoins.com/feed/"
     ],
     "abdpost.com": [
-      "https://www.abdpost.com/makaleler.xml",
       "https://www.abdpost.com/rss.xml",
+      "https://www.abdpost.com/makaleler.xml",
       "https://www.abdpost.com/rss_egitim_10.xml",
       "https://www.abdpost.com/rss_firmalar_34.xml",
       "https://www.abdpost.com/rss_guncel_2.xml",
       "https://www.abdpost.com/rss_magazin_38.xml",
       "https://www.abdpost.com/rss_roportaj_13.xml",
-      "https://www.abdpost.com/rss_siyaset_11.xml",
-      "https://www.abdpost.com/rss_spor_3.xml",
-      "https://www.abdpost.com/rss_teknoloji_6.xml",
-      "https://www.abdpost.com/rss_turkiye_18.xml",
-      "https://www.abdpost.com/rss_usa-abd_32.xml",
-      "https://www.abdpost.com/rss_who-is-who-kim-kimdir_33.xml"
+      "https://www.abdpost.com/rss_siyaset_11.xml"
     ],
     "adventofcomputing.com": [
       "https://adventofcomputing.com/flop-cast/flop-cast.rss"
@@ -29,112 +24,14 @@
       "https://adventofcomputing.libsyn.com/rss"
     ],
     "ahaber.com.tr": [
+      "https://www.ahaber.com.tr/rss/news.xml",
+      "https://www.ahaber.com.tr/rss/program/toplumsal-hafiza-videolari.xml",
       "https://www.ahaber.com.tr/rss/alanyaspor.xml",
       "https://www.ahaber.com.tr/rss/analiz.xml",
       "https://www.ahaber.com.tr/rss/anasayfa.xml",
       "https://www.ahaber.com.tr/rss/ankaragucu.xml",
-      "https://www.ahaber.com.tr/rss/antalyaspor.xml",
       "https://www.ahaber.com.tr/rss/basaksehir.xml",
-      "https://www.ahaber.com.tr/rss/besiktas.xml",
-      "https://www.ahaber.com.tr/rss/denizlispor.xml",
-      "https://www.ahaber.com.tr/rss/dunya.xml",
-      "https://www.ahaber.com.tr/rss/ekonomi.xml",
-      "https://www.ahaber.com.tr/rss/fenerbahce.xml",
-      "https://www.ahaber.com.tr/rss/galatasaray.xml",
-      "https://www.ahaber.com.tr/rss/galeri/anasayfa.xml",
-      "https://www.ahaber.com.tr/rss/galeri/dunya.xml",
-      "https://www.ahaber.com.tr/rss/galeri/ekonomi.xml",
-      "https://www.ahaber.com.tr/rss/galeri/gundem.xml",
-      "https://www.ahaber.com.tr/rss/galeri/magazin.xml",
-      "https://www.ahaber.com.tr/rss/galeri/otomobil.xml",
-      "https://www.ahaber.com.tr/rss/galeri/spor.xml",
-      "https://www.ahaber.com.tr/rss/galeri/teknoloji.xml",
-      "https://www.ahaber.com.tr/rss/galeri/yasam.xml",
-      "https://www.ahaber.com.tr/rss/gazisehir-gaziantep.xml",
-      "https://www.ahaber.com.tr/rss/genclerbirligi.xml",
-      "https://www.ahaber.com.tr/rss/goztepe.xml",
-      "https://www.ahaber.com.tr/rss/gundem.xml",
-      "https://www.ahaber.com.tr/rss/kasimpasa.xml",
-      "https://www.ahaber.com.tr/rss/kayserispor.xml",
-      "https://www.ahaber.com.tr/rss/konyaspor.xml",
-      "https://www.ahaber.com.tr/rss/magazin.xml",
-      "https://www.ahaber.com.tr/rss/news.xml",
-      "https://www.ahaber.com.tr/rss/otomobil.xml",
-      "https://www.ahaber.com.tr/rss/ozel-haberler.xml",
-      "https://www.ahaber.com.tr/rss/program/15-temmuz-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/aklin-yolu-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/arka-plan-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/arsivden-cikan-gercek-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/banu-el-ile-ajans.xml",
-      "https://www.ahaber.com.tr/rss/program/belgesel-kusagi-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/bir-insan-bir-hikaye-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/canan-barlas-ile-gundem-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/dunya-atlasi.xml",
-      "https://www.ahaber.com.tr/rss/program/erkan-tan-ile-sabah-ajansi.xml",
-      "https://www.ahaber.com.tr/rss/program/haber-ozel-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/haktan-uysal-ile-ahaber-bugun.xml",
-      "https://www.ahaber.com.tr/rss/program/hatirla-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/klipler-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/meli%CC%87h-altinok-i%CC%87le-sebep-sonuc-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/melih-altinok-ile-sebep-sonuc-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/memleket-meselesi-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/ozel-video-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/perde-arkasi-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/portre-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/satir-arasi-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/toplumsal-hafiza-videolari.xml",
-      "https://www.ahaber.com.tr/rss/program/unutma-videolari.xml",
-      "https://www.ahaber.com.tr/rss/rizespor.xml",
-      "https://www.ahaber.com.tr/rss/saglik.xml",
-      "https://www.ahaber.com.tr/rss/sivasspor.xml",
-      "https://www.ahaber.com.tr/rss/son24saat.xml",
-      "https://www.ahaber.com.tr/rss/spor.xml",
-      "https://www.ahaber.com.tr/rss/teknoloji.xml",
-      "https://www.ahaber.com.tr/rss/trabzonspor.xml",
-      "https://www.ahaber.com.tr/rss/tum-mansetler.xml",
-      "https://www.ahaber.com.tr/rss/turkiye-kupasi.xml",
-      "https://www.ahaber.com.tr/rss/video/anasayfa.xml",
-      "https://www.ahaber.com.tr/rss/video/dunya.xml",
-      "https://www.ahaber.com.tr/rss/video/ekonomi.xml",
-      "https://www.ahaber.com.tr/rss/video/gundem.xml",
-      "https://www.ahaber.com.tr/rss/video/kultursanat.xml",
-      "https://www.ahaber.com.tr/rss/video/otomobil.xml",
-      "https://www.ahaber.com.tr/rss/video/spor.xml",
-      "https://www.ahaber.com.tr/rss/video/teknoloji.xml",
-      "https://www.ahaber.com.tr/rss/video/yasam.xml",
-      "https://www.ahaber.com.tr/rss/video/ziraatturkiyekupasi.xml",
-      "https://www.ahaber.com.tr/rss/yasam.xml",
-      "https://www.ahaber.com.tr/rss/yazar/abbas-ulu",
-      "https://www.ahaber.com.tr/rss/yazar/ahmet-cakar",
-      "https://www.ahaber.com.tr/rss/yazar/bekir-hazar",
-      "https://www.ahaber.com.tr/rss/yazar/bulent-erandac",
-      "https://www.ahaber.com.tr/rss/yazar/burhanettin-duran",
-      "https://www.ahaber.com.tr/rss/yazar/cihan-narli",
-      "https://www.ahaber.com.tr/rss/yazar/ekrem-kiziltas",
-      "https://www.ahaber.com.tr/rss/yazar/ergun-diler",
-      "https://www.ahaber.com.tr/rss/yazar/erhan-afyoncu",
-      "https://www.ahaber.com.tr/rss/yazar/erkan-tan",
-      "https://www.ahaber.com.tr/rss/yazar/erman-toroglu",
-      "https://www.ahaber.com.tr/rss/yazar/gurcan-bilgic",
-      "https://www.ahaber.com.tr/rss/yazar/hasan-basri-yalcin",
-      "https://www.ahaber.com.tr/rss/yazar/hasmet-babaoglu",
-      "https://www.ahaber.com.tr/rss/yazar/hilal-kaplan",
-      "https://www.ahaber.com.tr/rss/yazar/ipek-paksoy",
-      "https://www.ahaber.com.tr/rss/yazar/iskender-gunen",
-      "https://www.ahaber.com.tr/rss/yazar/kerem-alkin",
-      "https://www.ahaber.com.tr/rss/yazar/levent-tuzemen",
-      "https://www.ahaber.com.tr/rss/yazar/mahmut-ovur",
-      "https://www.ahaber.com.tr/rss/yazar/melih-altinok",
-      "https://www.ahaber.com.tr/rss/yazar/muhammed-emin-karadag",
-      "https://www.ahaber.com.tr/rss/yazar/nasuh-ozer",
-      "https://www.ahaber.com.tr/rss/yazar/nihat-hatipoglu",
-      "https://www.ahaber.com.tr/rss/yazar/okan-muderrisoglu",
-      "https://www.ahaber.com.tr/rss/yazar/omer-urundul",
-      "https://www.ahaber.com.tr/rss/yazar/osman-imece",
-      "https://www.ahaber.com.tr/rss/yazar/ramazan-almacayir",
-      "https://www.ahaber.com.tr/rss/yazar/salih-tuna",
-      "https://www.ahaber.com.tr/rss/yazar/tahir-inan",
-      "https://www.ahaber.com.tr/rss/yazarlar.xml"
+      "https://www.ahaber.com.tr/rss/besiktas.xml"
     ],
     "airnewstimes.com": [
       "https://www.airnewstimes.com/feed"
@@ -161,7 +58,6 @@
       "https://www.avmdergi.com/feed/"
     ],
     "aydinses.com": [
-      "http://www.aydinses.com/rss",
       "https://www.aydinses.com/rss"
     ],
     "bagimsiz.com": [
@@ -179,41 +75,18 @@
     ],
     "bilimsenligi.com": [
       "https://www.bilimsenligi.com/blog/feed/",
-      "https://www.bilimsenligi.com/egitim/blog/feed/",
-      "https://www.bilimsenligi.com/feed/"
+      "https://www.bilimsenligi.com/feed/",
+      "https://www.bilimsenligi.com/egitim/blog/feed/"
     ],
     "birgun.net": [
       "https://www.birgun.net/rss/home",
-      "https://www.birgun.net/rss/kategori/avrupa-36",
       "https://www.birgun.net/rss/kategori/bilim-40",
-      "https://www.birgun.net/rss/kategori/bilisim-25",
-      "https://www.birgun.net/rss/kategori/birbilgi-17",
-      "https://www.birgun.net/rss/kategori/birgun-daily-30",
-      "https://www.birgun.net/rss/kategori/birgun-ege-32",
-      "https://www.birgun.net/rss/kategori/birgun-karikatur-22",
-      "https://www.birgun.net/rss/kategori/birgun-kitap-21",
-      "https://www.birgun.net/rss/kategori/birgun-pazar-19",
-      "https://www.birgun.net/rss/kategori/calisma-yasami-10",
       "https://www.birgun.net/rss/kategori/cevre-15",
       "https://www.birgun.net/rss/kategori/dunya-13",
-      "https://www.birgun.net/rss/kategori/egitim-31",
-      "https://www.birgun.net/rss/kategori/ekonomi-9",
       "https://www.birgun.net/rss/kategori/gezi-37",
       "https://www.birgun.net/rss/kategori/guncel-7",
       "https://www.birgun.net/rss/kategori/guney-39",
-      "https://www.birgun.net/rss/kategori/kadin-33",
-      "https://www.birgun.net/rss/kategori/kultur-sanat-11",
-      "https://www.birgun.net/rss/kategori/medya-16",
-      "https://www.birgun.net/rss/kategori/ozel-34",
-      "https://www.birgun.net/rss/kategori/saglik-27",
-      "https://www.birgun.net/rss/kategori/siyaset-8",
-      "https://www.birgun.net/rss/kategori/soylesi-29",
-      "https://www.birgun.net/rss/kategori/spor-12",
-      "https://www.birgun.net/rss/kategori/teknoloji-28",
-      "https://www.birgun.net/rss/kategori/yasam-14",
-      "https://www.birgun.net/rss/kategori/yerel-38",
-      "https://www.birgun.net/rss/kategori/yesil-birgun-35",
-      "https://www.birgun.net/rss/yazarlar"
+      "https://www.birgun.net/rss/kategori/kadin-33"
     ],
     "birikimdergisi.com": [
       "https://birikimdergisi.com/rss/guncel",
@@ -234,10 +107,9 @@
       "https://www.bolumsonucanavari.com/Rss/Haberler.htm",
       "https://www.bolumsonucanavari.com/Rss/Incelemeler.htm",
       "https://www.bolumsonucanavari.com/Rss/OnIncelemeler.htm",
-      "https://www.bolumsonucanavari.com/Rss/OyunVideolari.htm",
       "https://www.bolumsonucanavari.com/Rss/Oyunlar.htm",
       "https://www.bolumsonucanavari.com/Rss/TamCozum.htm",
-      "https://www.bolumsonucanavari.com/Rss/VideoIncelemeler.htm"
+      "https://www.bolumsonucanavari.com/Rss/OyunVideolari.htm"
     ],
     "btgunlugu.com": [
       "https://www.btgunlugu.com/feed/"
@@ -258,69 +130,36 @@
       "https://www.cafesiyaset.com/rss.rss"
     ],
     "campaigntr.com": [
-      "http://www.campaigntr.com/category/kampanyalar/feed/",
-      "http://www.campaigntr.com/feed/",
+      "https://www.campaigntr.com/feed/",
       "https://www.campaigntr.com/category/yazarlar/blog-2/feed/",
-      "https://www.campaigntr.com/feed/"
+      "http://www.campaigntr.com/category/kampanyalar/feed/"
     ],
     "cdn.hackernoon.com": [
       "https://cdn.hackernoon.com/feed"
     ],
     "cnnturk.com": [
-      "https://www.cnnturk.com/feed/rss/all/gallery",
       "https://www.cnnturk.com/feed/rss/all/news",
-      "https://www.cnnturk.com/feed/rss/all/video",
-      "https://www.cnnturk.com/feed/rss/bilim-teknoloji/gallery",
-      "https://www.cnnturk.com/feed/rss/bilim-teknoloji/news",
-      "https://www.cnnturk.com/feed/rss/bilim-teknoloji/video",
-      "https://www.cnnturk.com/feed/rss/dunya/gallery",
       "https://www.cnnturk.com/feed/rss/dunya/news",
-      "https://www.cnnturk.com/feed/rss/dunya/video",
-      "https://www.cnnturk.com/feed/rss/ekonomi/gallery",
-      "https://www.cnnturk.com/feed/rss/ekonomi/news",
-      "https://www.cnnturk.com/feed/rss/ekonomi/video",
-      "https://www.cnnturk.com/feed/rss/kultur-sanat/gallery",
-      "https://www.cnnturk.com/feed/rss/kultur-sanat/news",
-      "https://www.cnnturk.com/feed/rss/kultur-sanat/video",
-      "https://www.cnnturk.com/feed/rss/magazin/gallery",
-      "https://www.cnnturk.com/feed/rss/magazin/news",
-      "https://www.cnnturk.com/feed/rss/magazin/video",
       "https://www.cnnturk.com/feed/rss/news",
-      "https://www.cnnturk.com/feed/rss/otomobil/gallery",
-      "https://www.cnnturk.com/feed/rss/otomobil/news",
-      "https://www.cnnturk.com/feed/rss/otomobil/video",
-      "https://www.cnnturk.com/feed/rss/saglik/gallery",
       "https://www.cnnturk.com/feed/rss/saglik/news",
-      "https://www.cnnturk.com/feed/rss/saglik/video",
-      "https://www.cnnturk.com/feed/rss/seyahat/gallery",
-      "https://www.cnnturk.com/feed/rss/seyahat/news",
-      "https://www.cnnturk.com/feed/rss/seyahat/video",
-      "https://www.cnnturk.com/feed/rss/spor/gallery",
       "https://www.cnnturk.com/feed/rss/spor/news",
-      "https://www.cnnturk.com/feed/rss/spor/video",
-      "https://www.cnnturk.com/feed/rss/turkiye/gallery",
-      "https://www.cnnturk.com/feed/rss/turkiye/news",
-      "https://www.cnnturk.com/feed/rss/turkiye/news.xml",
-      "https://www.cnnturk.com/feed/rss/turkiye/video",
-      "https://www.cnnturk.com/feed/rss/yasam/gallery",
-      "https://www.cnnturk.com/feed/rss/yasam/video",
-      "https://www.cnnturk.com/feed/rss/yazarlar"
+      "https://www.cnnturk.com/feed/rss/bilim-teknoloji/news",
+      "https://www.cnnturk.com/feed/rss/ekonomi/news",
+      "https://www.cnnturk.com/feed/rss/kultur-sanat/news"
     ],
     "cozumpark.com": [
       "https://www.cozumpark.com/feed/"
     ],
     "cryptonews.com": [
-      "https://cryptonews.com/feed/",
-      "https://cryptonews.com/feed//",
-      "https://cryptonews.com/news/feed/"
+      "https://cryptonews.com/news/feed/",
+      "https://cryptonews.com/feed/"
     ],
     "cryptopotato.com": [
       "https://cryptopotato.com/feed",
-      "https://cryptopotato.com/feed/",
-      "https://cryptopotato.com/language/tr/category/haberler/feed/",
       "https://cryptopotato.com/language/tr/feed/",
+      "https://cryptopotato.com/tr/feed/",
       "https://cryptopotato.com/tr/category/haberler/feed/",
-      "https://cryptopotato.com/tr/feed/"
+      "https://cryptopotato.com/language/tr/category/haberler/feed/"
     ],
     "defenceturk.net": [
       "https://www.defenceturk.net/feed"
@@ -344,8 +183,7 @@
       "https://www.dizidoktoru.com/rss"
     ],
     "donanimhaber.com": [
-      "https://www.donanimhaber.com/rss/tum",
-      "https://www.donanimhaber.com/rss/tum/"
+      "https://www.donanimhaber.com/rss/tum"
     ],
     "dorukmedya.com": [
       "https://www.dorukmedya.com/rss.xml",
@@ -355,14 +193,7 @@
       "https://www.dorukmedya.com/rss/egitim.xml",
       "https://www.dorukmedya.com/rss/ekonomi.xml",
       "https://www.dorukmedya.com/rss/guncel.xml",
-      "https://www.dorukmedya.com/rss/kultur.xml",
-      "https://www.dorukmedya.com/rss/saglik.xml",
-      "https://www.dorukmedya.com/rss/sanat.xml",
-      "https://www.dorukmedya.com/rss/siyaset.xml",
-      "https://www.dorukmedya.com/rss/spor.xml",
-      "https://www.dorukmedya.com/rss/teknoloji.xml",
-      "https://www.dorukmedya.com/rss/yasam.xml",
-      "https://www.dorukmedya.com/rss/yerel.xml"
+      "https://www.dorukmedya.com/rss/kultur.xml"
     ],
     "dunya.com": [
       "https://www.dunya.com/rss"
@@ -377,12 +208,9 @@
     "egirisim.com": [
       "https://egirisim.com/feed/"
     ],
-    "ekonomi.haber7.com": [
-      "https://i12.haber7.net/sondakika/newsstand/latest.xml"
-    ],
     "ekonomim.com": [
-      "https://www.ekonomim.com/export/rss",
-      "https://www.ekonomim.com/rss"
+      "https://www.ekonomim.com/rss",
+      "https://www.ekonomim.com/export/rss"
     ],
     "ekoturk.com": [
       "https://www.ekoturk.com/feed/",
@@ -392,16 +220,15 @@
       "https://www.ekovitrin.com/rss"
     ],
     "elazigsonhaber.com": [
-      "http://www.elazigsonhaber.com/rss",
       "https://www.elazigsonhaber.com/rss"
     ],
     "elmas67.com": [
       "https://www.elmas67.com/rss"
     ],
     "emlakkulisi.com": [
+      "https://emlakkulisi.com/feed",
       "https://emlakkulisi.com/Atom/Rss",
-      "https://emlakkulisi.com/Atom/Rss?id=-2",
-      "https://emlakkulisi.com/feed"
+      "https://emlakkulisi.com/Atom/Rss?id=-2"
     ],
     "en.trend.az": [
       "https://en.trend.az/feeds/index.rss",
@@ -410,9 +237,9 @@
     "ensonhaber.com": [
       "https://www.ensonhaber.com/rss/dunya.xml",
       "https://www.ensonhaber.com/rss/ekonomi.xml",
-      "https://www.ensonhaber.com/rss/ensonhaber.xml",
       "https://www.ensonhaber.com/rss/gundem.xml",
-      "https://www.ensonhaber.com/rss/teknoloji.xml"
+      "https://www.ensonhaber.com/rss/teknoloji.xml",
+      "https://www.ensonhaber.com/rss/ensonhaber.xml"
     ],
     "ereglidemokratmedya.com": [
       "http://ereglidemokratmedya.com/rss/",
@@ -429,174 +256,40 @@
       "https://www.evrensel.net/rss/haber_bolge.xml",
       "https://www.evrensel.net/rss/haber_cevre.xml",
       "https://www.evrensel.net/rss/haber_dunya.xml",
-      "https://www.evrensel.net/rss/haber_ekonomi.xml",
-      "https://www.evrensel.net/rss/haber_guncel.xml",
-      "https://www.evrensel.net/rss/haber_isci-sendika.xml",
       "https://www.evrensel.net/rss/haber_kadin.xml",
-      "https://www.evrensel.net/rss/haber_kultur.xml",
       "https://www.evrensel.net/rss/haber_medya.xml",
-      "https://www.evrensel.net/rss/haber_mektup.xml",
-      "https://www.evrensel.net/rss/haber_politika.xml",
       "https://www.evrensel.net/rss/haber_spor.xml",
-      "https://www.evrensel.net/rss/haber_video-haberler.xml",
-      "https://www.evrensel.net/rss/haber_yasam.xml",
-      "https://www.evrensel.net/rss/yazar_a-cihan-soylu.xml",
-      "https://www.evrensel.net/rss/yazar_adnan-gumus.xml",
-      "https://www.evrensel.net/rss/yazar_adnan-ozyalciner.xml",
-      "https://www.evrensel.net/rss/yazar_ahmet-ergin.xml",
-      "https://www.evrensel.net/rss/yazar_ahmet-yasaroglu.xml",
-      "https://www.evrensel.net/rss/yazar_alper-kaya.xml",
-      "https://www.evrensel.net/rss/yazar_aras-coskuntuncel.xml",
-      "https://www.evrensel.net/rss/yazar_arif-kosar.xml",
-      "https://www.evrensel.net/rss/yazar_arif-nacaroglu.xml",
-      "https://www.evrensel.net/rss/yazar_aydin-cubukcu.xml",
-      "https://www.evrensel.net/rss/yazar_aysen-sahin.xml",
-      "https://www.evrensel.net/rss/yazar_aysen-uysal.xml",
-      "https://www.evrensel.net/rss/yazar_bulent-falakaoglu.xml",
-      "https://www.evrensel.net/rss/yazar_cemalettin-kucuk.xml",
-      "https://www.evrensel.net/rss/yazar_ceren-ergenc.xml",
-      "https://www.evrensel.net/rss/yazar_ceren-sozeri.xml",
-      "https://www.evrensel.net/rss/yazar_cihan-tugal.xml",
-      "https://www.evrensel.net/rss/yazar_deniz-ipek.xml",
-      "https://www.evrensel.net/rss/yazar_devrim-avci.xml",
-      "https://www.evrensel.net/rss/yazar_dr-murat-ozveri.xml",
-      "https://www.evrensel.net/rss/yazar_ender-imrek.xml",
-      "https://www.evrensel.net/rss/yazar_ercument-akdeniz.xml",
-      "https://www.evrensel.net/rss/yazar_erkan-aydoganoglu.xml",
-      "https://www.evrensel.net/rss/yazar_erol-aral.xml",
-      "https://www.evrensel.net/rss/yazar_ertan-erol.xml",
-      "https://www.evrensel.net/rss/yazar_evrensel-bilgin.xml",
-      "https://www.evrensel.net/rss/yazar_fatih-polat.xml",
-      "https://www.evrensel.net/rss/yazar_gunseli-bayram.xml",
-      "https://www.evrensel.net/rss/yazar_hakki-ozdal.xml",
-      "https://www.evrensel.net/rss/yazar_hediye-levent.xml",
-      "https://www.evrensel.net/rss/yazar_husnu-ondul.xml",
-      "https://www.evrensel.net/rss/yazar_ihsan-caralan.xml",
-      "https://www.evrensel.net/rss/yazar_ismail-gokhan-bayram.xml",
-      "https://www.evrensel.net/rss/yazar_izzettin-onder.xml",
-      "https://www.evrensel.net/rss/yazar_kamil-tekin-surek.xml",
-      "https://www.evrensel.net/rss/yazar_kansu-yildirim.xml",
-      "https://www.evrensel.net/rss/yazar_koray-r-yilmaz.xml",
-      "https://www.evrensel.net/rss/yazar_m-sinan-birdal.xml",
-      "https://www.evrensel.net/rss/yazar_mehmet-ozyazanlar.xml",
-      "https://www.evrensel.net/rss/yazar_melih-sabanoglu.xml",
-      "https://www.evrensel.net/rss/yazar_melih-yilmaz.xml",
-      "https://www.evrensel.net/rss/yazar_mesut-kara.xml",
-      "https://www.evrensel.net/rss/yazar_mithat-fabian-sozmen.xml",
-      "https://www.evrensel.net/rss/yazar_mumia-abu-jamal.xml",
-      "https://www.evrensel.net/rss/yazar_murat-birdal.xml",
-      "https://www.evrensel.net/rss/yazar_mustafa-koz.xml",
-      "https://www.evrensel.net/rss/yazar_mustafa-yalciner.xml",
-      "https://www.evrensel.net/rss/yazar_nuray-sancar.xml",
-      "https://www.evrensel.net/rss/yazar_ozcan-yaman.xml",
-      "https://www.evrensel.net/rss/yazar_ozer-akdemir.xml",
-      "https://www.evrensel.net/rss/yazar_pinar-ogunc.xml",
-      "https://www.evrensel.net/rss/yazar_ragip-zarakolu.xml",
-      "https://www.evrensel.net/rss/yazar_sebnem-korur-fincanci.xml",
-      "https://www.evrensel.net/rss/yazar_senay-aydemir.xml",
-      "https://www.evrensel.net/rss/yazar_senem-gulkar.xml",
-      "https://www.evrensel.net/rss/yazar_sennur-sezer.xml",
-      "https://www.evrensel.net/rss/yazar_serdar-m-degirmencioglu.xml",
-      "https://www.evrensel.net/rss/yazar_sinan-alcin.xml",
-      "https://www.evrensel.net/rss/yazar_suat-basar-caglan.xml",
-      "https://www.evrensel.net/rss/yazar_sultan-ozer.xml",
-      "https://www.evrensel.net/rss/yazar_t-gul-koksal.xml",
-      "https://www.evrensel.net/rss/yazar_turgay-olcayto.xml",
-      "https://www.evrensel.net/rss/yazar_vedat-ilbeyoglu.xml",
-      "https://www.evrensel.net/rss/yazar_yasar-atan.xml",
-      "https://www.evrensel.net/rss/yazar_yucel-demirer.xml",
-      "https://www.evrensel.net/rss/yazar_yucel-ozdemir.xml",
-      "https://www.evrensel.net/rss/yazar_yucel-sayman.xml",
-      "https://www.evrensel.net/rss/yazar_yusuf-karadas.xml",
-      "https://www.evrensel.net/rss/yazar_zeki-gul.xml"
+      "https://www.evrensel.net/rss/haber_yasam.xml"
     ],
     "evrimagaci.org": [
+      "https://evrimagaci.org/rss.xml",
       "https://evrimagaci.org/kategori/adli-bilimler-868/rss.xml",
       "https://evrimagaci.org/kategori/agronomi-567/rss.xml",
-      "https://evrimagaci.org/kategori/aktuarya-bilimleri-365/rss.xml",
       "https://evrimagaci.org/kategori/antropoloji-367/rss.xml",
       "https://evrimagaci.org/kategori/askeri-bilimler-911/rss.xml",
       "https://evrimagaci.org/kategori/bilgi-teorisi-1220/rss.xml",
       "https://evrimagaci.org/kategori/biyoloji-21/rss.xml",
-      "https://evrimagaci.org/kategori/cevre-bilimleri-302/rss.xml",
-      "https://evrimagaci.org/kategori/cinsiyet-ve-cinsellik-arastirmalari-447/rss.xml",
-      "https://evrimagaci.org/kategori/demografi-398/rss.xml",
-      "https://evrimagaci.org/kategori/denizcilik-2775/rss.xml",
-      "https://evrimagaci.org/kategori/dilbilim-455/rss.xml",
-      "https://evrimagaci.org/kategori/edebiyat-1720/rss.xml",
-      "https://evrimagaci.org/kategori/egitim-bilimleri-445/rss.xml",
-      "https://evrimagaci.org/kategori/ekonomi-iktisat-400/rss.xml",
-      "https://evrimagaci.org/kategori/endustriyel-iliskiler-449/rss.xml",
-      "https://evrimagaci.org/kategori/enerji-teknolojileri-810/rss.xml",
-      "https://evrimagaci.org/kategori/felsefe-493/rss.xml",
-      "https://evrimagaci.org/kategori/fizik-23/rss.xml",
-      "https://evrimagaci.org/kategori/gelisim-arastirmalari-399/rss.xml",
-      "https://evrimagaci.org/kategori/hesaplama-bilimleri-590/rss.xml",
-      "https://evrimagaci.org/kategori/hukuk-452/rss.xml",
-      "https://evrimagaci.org/kategori/iletisim-2377/rss.xml",
-      "https://evrimagaci.org/kategori/isletme-386/rss.xml",
-      "https://evrimagaci.org/kategori/istatistik-996/rss.xml",
-      "https://evrimagaci.org/kategori/kimya-22/rss.xml",
-      "https://evrimagaci.org/kategori/klasikler-1274/rss.xml",
-      "https://evrimagaci.org/kategori/kriminoloji-396/rss.xml",
-      "https://evrimagaci.org/kategori/kulturel-arastirmalar-397/rss.xml",
-      "https://evrimagaci.org/kategori/matematik-917/rss.xml",
-      "https://evrimagaci.org/kategori/medya-arastirmalari-491/rss.xml",
-      "https://evrimagaci.org/kategori/mikroteknoloji-910/rss.xml",
-      "https://evrimagaci.org/kategori/muhendislik-839/rss.xml",
-      "https://evrimagaci.org/kategori/planlama-506/rss.xml",
-      "https://evrimagaci.org/kategori/psikoloji-525/rss.xml",
-      "https://evrimagaci.org/kategori/saglik-bilimleri-869/rss.xml",
-      "https://evrimagaci.org/kategori/sanat-1271/rss.xml",
-      "https://evrimagaci.org/kategori/sistem-bilimi-1023/rss.xml",
-      "https://evrimagaci.org/kategori/siyaset-bilimi-509/rss.xml",
-      "https://evrimagaci.org/kategori/sosyal-hizmet-557/rss.xml",
-      "https://evrimagaci.org/kategori/sosyoloji-558/rss.xml",
-      "https://evrimagaci.org/kategori/surdurulebilir-gelisme-563/rss.xml",
-      "https://evrimagaci.org/kategori/tarih-1376/rss.xml",
-      "https://evrimagaci.org/kategori/teoloji-ilahiyat-1659/rss.xml",
-      "https://evrimagaci.org/kategori/yer-bilimleri-24/rss.xml",
-      "https://evrimagaci.org/rss.xml"
+      "https://evrimagaci.org/kategori/cevre-bilimleri-302/rss.xml"
     ],
     "expressvpn.com": [
-      "https://www.expressvpn.com/blog/13-more-surveillance-themed-movies-and-shows/feed/",
-      "https://www.expressvpn.com/blog/7-best-streaming-services-for-sports-and-live-games/feed/",
+      "https://www.expressvpn.com/blog/feed/",
       "https://www.expressvpn.com/blog/author/expressvpn/feed/",
       "https://www.expressvpn.com/blog/author/jamie/feed/",
       "https://www.expressvpn.com/blog/author/mac/feed/",
       "https://www.expressvpn.com/blog/author/penny/feed/",
-      "https://www.expressvpn.com/blog/best-onion-sites-on-dark-web/feed/",
-      "https://www.expressvpn.com/blog/category/internet-privacy/feed/",
-      "https://www.expressvpn.com/blog/chuck-mcandrew-defends-tor/feed/",
       "https://www.expressvpn.com/blog/connect-five-devices/feed/",
-      "https://www.expressvpn.com/blog/digital-security-lab-location-trackers-smartphone-apps-research/feed/",
-      "https://www.expressvpn.com/blog/expressvpn-adds-help-articles-to-its-ios-and-android-apps/feed/",
-      "https://www.expressvpn.com/blog/expressvpn-rolls-out-apps-and-browser-extensions-in-over-a-dozen-languages/feed/",
-      "https://www.expressvpn.com/blog/feed/",
-      "https://www.expressvpn.com/blog/frightening-reality-you-can-buy-ransomware-as-a-service/feed/",
-      "https://www.expressvpn.com/blog/how-to-boost-home-wifi-fast-internet/feed/",
-      "https://www.expressvpn.com/blog/how-to-make-a-small-server-for-your-home/feed/",
       "https://www.expressvpn.com/blog/new-logo-new-era/feed/",
-      "https://www.expressvpn.com/blog/surveillance-police-violence/feed/",
-      "https://www.expressvpn.com/blog/the-rise-of-telehealth-what-it-means-for-patient-privacy/feed/",
-      "https://www.expressvpn.com/blog/what-is-a-dns-leak/feed/",
-      "https://www.expressvpn.com/blog/why-you-cant-judge-a-vpn-by-its-server-count/feed/"
+      "https://www.expressvpn.com/blog/what-is-a-dns-leak/feed/"
     ],
     "finans.mynet.com": [
+      "https://www.mynet.com/spor/rss",
+      "https://www.mynet.com/haber/rss/gununozeti/",
+      "https://www.mynet.com/haber/rss/sondakika",
       "https://finans.mynet.com/haber/rss/gununozeti/",
       "https://finans.mynet.com/haber/rss/kategori/borsa/",
-      "https://www.mynet.com/haber/rss/gununozeti/",
       "https://www.mynet.com/haber/rss/kategori/dunya/",
       "https://www.mynet.com/haber/rss/kategori/guncel/",
-      "https://www.mynet.com/haber/rss/kategori/politika/",
-      "https://www.mynet.com/haber/rss/kategori/saglik/",
-      "https://www.mynet.com/haber/rss/kategori/teknoloji/",
-      "https://www.mynet.com/haber/rss/kategori/yasam/",
-      "https://www.mynet.com/haber/rss/sondakika",
-      "https://www.mynet.com/rss/publisher-anasayfa.rss",
-      "https://www.mynet.com/rss/publisher-finans.rss",
-      "https://www.mynet.com/spor/rss",
-      "https://www.mynet.com/yerel-haberler/rss/kategori/ana"
+      "https://www.mynet.com/haber/rss/kategori/politika/"
     ],
     "firstonline.info": [
       "https://www.firstonline.info/feed/"
@@ -613,9 +306,9 @@
     ],
     "gazeteanadolu.com": [
       "https://www.gazeteanadolu.com/rss.xml",
-      "https://www.gazeteanadolu.com/rss_1-temmuz-31-temmuz-1949_34.xml",
       "https://www.gazeteanadolu.com/rss_karaman-tanitim_31.xml",
-      "https://www.gazeteanadolu.com/rss_tarihi-sahsiyetler_28.xml"
+      "https://www.gazeteanadolu.com/rss_tarihi-sahsiyetler_28.xml",
+      "https://www.gazeteanadolu.com/rss_1-temmuz-31-temmuz-1949_34.xml"
     ],
     "gazetepencere.com": [
       "https://www.gazetepencere.com/service/rss.php"
@@ -624,26 +317,16 @@
       "https://gaziantepsoz.com/feed"
     ],
     "gercekhaberci.com": [
-      "https://www.gercekhaberci.com/makaleler.xml",
       "https://www.gercekhaberci.com/rss.xml",
+      "https://www.gercekhaberci.com/makaleler.xml",
+      "https://www.gercekhaberci.com/rss_spor_4.xml",
       "https://www.gercekhaberci.com/rss_asayis_10.xml",
       "https://www.gercekhaberci.com/rss_dunya_2.xml",
       "https://www.gercekhaberci.com/rss_egitim_12.xml",
       "https://www.gercekhaberci.com/rss_ekonomi_1.xml",
-      "https://www.gercekhaberci.com/rss_gundem_5.xml",
-      "https://www.gercekhaberci.com/rss_izmir_9.xml",
-      "https://www.gercekhaberci.com/rss_kultur-sanat_8.xml",
-      "https://www.gercekhaberci.com/rss_magazin_3.xml",
-      "https://www.gercekhaberci.com/rss_medya_16.xml",
-      "https://www.gercekhaberci.com/rss_roportaj_15.xml",
-      "https://www.gercekhaberci.com/rss_saglik_7.xml",
-      "https://www.gercekhaberci.com/rss_siyaset_6.xml",
-      "https://www.gercekhaberci.com/rss_spor_4.xml",
-      "https://www.gercekhaberci.com/rss_teknoloji_13.xml",
-      "https://www.gercekhaberci.com/rss_yasam_14.xml"
+      "https://www.gercekhaberci.com/rss_gundem_5.xml"
     ],
     "gercekizmir.com": [
-      "http://www.gercekizmir.com/sondakika.xml",
       "https://www.gercekizmir.com/sondakika.xml"
     ],
     "getmidas.com": [
@@ -654,7 +337,6 @@
       "https://www.gezelim.com/feed"
     ],
     "gijn.org": [
-      "http://gijn.org/feed/",
       "http://gijn.org/series/top-10-data-journalism-links/feed/",
       "https://gijn.org/feed/",
       "https://gijn.org/tag/investigative-podcasts/feed/"
@@ -672,47 +354,26 @@
       "https://haberkibris.com/rss.php"
     ],
     "haberturk.com": [
-      "https://www.haberturk.com/haberturk.xml",
       "https://www.haberturk.com/rss",
+      "https://www.haberturk.com/haberturk.xml",
       "https://www.haberturk.com/rss/ekonomi.xml",
-      "https://www.haberturk.com/rss/kategori/astroloji.xml",
-      "https://www.haberturk.com/rss/kategori/dunya.xml",
-      "https://www.haberturk.com/rss/kategori/gida.xml",
-      "https://www.haberturk.com/rss/kategori/gundem.xml",
-      "https://www.haberturk.com/rss/kategori/is-yasam.xml",
-      "https://www.haberturk.com/rss/kategori/kadin.xml",
-      "https://www.haberturk.com/rss/kategori/kitap.xml",
-      "https://www.haberturk.com/rss/kategori/kultur-sanat.xml",
-      "https://www.haberturk.com/rss/kategori/medya.xml",
-      "https://www.haberturk.com/rss/kategori/otomobil.xml",
-      "https://www.haberturk.com/rss/kategori/saglik.xml",
-      "https://www.haberturk.com/rss/kategori/sinema.xml",
-      "https://www.haberturk.com/rss/kategori/siyaset.xml",
-      "https://www.haberturk.com/rss/kategori/tatil.xml",
-      "https://www.haberturk.com/rss/kategori/teknoloji.xml",
-      "https://www.haberturk.com/rss/kategori/video.xml",
-      "https://www.haberturk.com/rss/kategori/yasam.xml",
-      "https://www.haberturk.com/rss/kategori/yazarlar.xml",
       "https://www.haberturk.com/rss/magazin.xml",
       "https://www.haberturk.com/rss/manset.xml",
       "https://www.haberturk.com/rss/spor.xml",
-      "https://www.haberturk.com/rss/yerel-haberler.xml"
+      "https://www.haberturk.com/rss/kategori/dunya.xml",
+      "https://www.haberturk.com/rss/kategori/gida.xml"
     ],
     "haberuskudar.com": [
       "https://haberuskudar.com/rss"
     ],
     "hackernoon.com": [
-      "https://adventofcomputing.com/flop-cast/flop-cast.rss",
-      "https://adventofcomputing.libsyn.com/rss",
-      "https://cdn.hackernoon.com/feed",
-      "https://feeds.libsyn.com/177941/rss",
       "https://hackernoon.com/feed",
+      "https://cdn.hackernoon.com/feed",
       "https://hackernoon.com/tagged/coding/feed",
       "https://hackernoon.com/tagged/frontend/feed",
       "https://hackernoon.com/tagged/hackernoon-top-story/feed",
       "https://hackernoon.com/tagged/javascript/feed",
       "https://hackernoon.com/tagged/programming/feed",
-      "https://rss.libsyn.com/shows/177941/destinations/1206722.xml",
       "https://sponsor.hackernoon.com/blog?format=rss"
     ],
     "halk54.com": [
@@ -756,33 +417,24 @@
       "https://www.konhaber.com/rss/"
     ],
     "kulahaber.net": [
-      "https://www.kulahaber.net/makaleler.xml",
       "https://www.kulahaber.net/rss.xml",
+      "https://www.kulahaber.net/makaleler.xml",
       "https://www.kulahaber.net/rss_asayis_175.xml",
       "https://www.kulahaber.net/rss_egitim_3.xml",
-      "https://www.kulahaber.net/rss_guncel-kula-haber_7.xml",
-      "https://www.kulahaber.net/rss_resmi-ilan_176.xml",
       "https://www.kulahaber.net/rss_saglik_6.xml",
       "https://www.kulahaber.net/rss_siyaset_4.xml",
-      "https://www.kulahaber.net/rss_spor_5.xml"
+      "https://www.kulahaber.net/rss_spor_5.xml",
+      "https://www.kulahaber.net/rss_guncel-kula-haber_7.xml"
     ],
     "lalehaber.com": [
       "https://www.lalehaber.com/rss.xml",
       "https://www.lalehaber.com/rss/asayis.xml",
-      "https://www.lalehaber.com/rss/belediyeler.xml",
       "https://www.lalehaber.com/rss/egitim.xml",
       "https://www.lalehaber.com/rss/guncel.xml",
       "https://www.lalehaber.com/rss/ilceler.xml",
-      "https://www.lalehaber.com/rss/kultur-sanat.xml",
       "https://www.lalehaber.com/rss/magazin.xml",
       "https://www.lalehaber.com/rss/nevsehir.xml",
-      "https://www.lalehaber.com/rss/saglik.xml",
-      "https://www.lalehaber.com/rss/siyaset.xml",
-      "https://www.lalehaber.com/rss/sizden_gelenler.xml",
-      "https://www.lalehaber.com/rss/spor.xml",
-      "https://www.lalehaber.com/rss/turizm.xml",
-      "https://www.lalehaber.com/rss/turkiye_gundemi.xml",
-      "https://www.lalehaber.com/rss/vefat.xml"
+      "https://www.lalehaber.com/rss/saglik.xml"
     ],
     "lojiport.com": [
       "https://www.lojiport.com/service/rss.php"
@@ -798,13 +450,7 @@
       "http://www.manisamansetgazetesi.com/rss/ekonomi-6",
       "http://www.manisamansetgazetesi.com/rss/genel-0",
       "http://www.manisamansetgazetesi.com/rss/genel-7",
-      "http://www.manisamansetgazetesi.com/rss/gundem-8",
-      "http://www.manisamansetgazetesi.com/rss/kultur-9",
-      "http://www.manisamansetgazetesi.com/rss/manisa-haberleri-177",
-      "http://www.manisamansetgazetesi.com/rss/ozel-haber-178",
-      "http://www.manisamansetgazetesi.com/rss/resmi-ilan-176",
-      "http://www.manisamansetgazetesi.com/rss/teknoloji-50",
-      "http://www.manisamansetgazetesi.com/rss/yasam-44"
+      "http://www.manisamansetgazetesi.com/rss/gundem-8"
     ],
     "mansethaber.com": [
       "https://mansethaber.com/feed/"
@@ -825,62 +471,14 @@
       "https://www.muglayenigun.com/feed/"
     ],
     "mygazete.com": [
-      "https://www.mygazete.com/makaleler.xml",
       "https://www.mygazete.com/rss.xml",
-      "https://www.mygazete.com/rss_advertorial-haber_86694.xml",
+      "https://www.mygazete.com/makaleler.xml",
       "https://www.mygazete.com/rss_akseki_185.xml",
       "https://www.mygazete.com/rss_aksu_195.xml",
       "https://www.mygazete.com/rss_ankara_221.xml",
       "https://www.mygazete.com/rss_antalya_151.xml",
       "https://www.mygazete.com/rss_asayis_171.xml",
-      "https://www.mygazete.com/rss_bayburt_243.xml",
-      "https://www.mygazete.com/rss_bilecik_240.xml",
-      "https://www.mygazete.com/rss_canakkale_244.xml",
-      "https://www.mygazete.com/rss_corum_261.xml",
-      "https://www.mygazete.com/rss_dunya_158.xml",
-      "https://www.mygazete.com/rss_edirne_246.xml",
-      "https://www.mygazete.com/rss_erzincan_234.xml",
-      "https://www.mygazete.com/rss_erzurum_229.xml",
-      "https://www.mygazete.com/rss_eskisehir_222.xml",
-      "https://www.mygazete.com/rss_gaziantep_239.xml",
-      "https://www.mygazete.com/rss_gazipasa_199.xml",
-      "https://www.mygazete.com/rss_giresun_262.xml",
-      "https://www.mygazete.com/rss_guncel_1.xml",
-      "https://www.mygazete.com/rss_gundem_150.xml",
-      "https://www.mygazete.com/rss_hakkari_230.xml",
-      "https://www.mygazete.com/rss_istanbul_260.xml",
-      "https://www.mygazete.com/rss_izmir_214.xml",
-      "https://www.mygazete.com/rss_karabuk_227.xml",
-      "https://www.mygazete.com/rss_kars_252.xml",
-      "https://www.mygazete.com/rss_kastamonu_270.xml",
-      "https://www.mygazete.com/rss_kemer_180.xml",
-      "https://www.mygazete.com/rss_kilis_242.xml",
-      "https://www.mygazete.com/rss_kocaeli_253.xml",
-      "https://www.mygazete.com/rss_konyaalti_188.xml",
-      "https://www.mygazete.com/rss_malatya_236.xml",
-      "https://www.mygazete.com/rss_manavgat_184.xml",
-      "https://www.mygazete.com/rss_manisa_245.xml",
-      "https://www.mygazete.com/rss_mardin_258.xml",
-      "https://www.mygazete.com/rss_mersin_218.xml",
-      "https://www.mygazete.com/rss_mugla_264.xml",
-      "https://www.mygazete.com/rss_muratpasa_186.xml",
-      "https://www.mygazete.com/rss_mus_232.xml",
-      "https://www.mygazete.com/rss_osmaniye_269.xml",
-      "https://www.mygazete.com/rss_ozel-haber_169.xml",
-      "https://www.mygazete.com/rss_resmi-reklamlar_86674.xml",
-      "https://www.mygazete.com/rss_roportaj-2_148.xml",
-      "https://www.mygazete.com/rss_sakarya_256.xml",
-      "https://www.mygazete.com/rss_serik_183.xml",
-      "https://www.mygazete.com/rss_sinop_231.xml",
-      "https://www.mygazete.com/rss_spor_153.xml",
-      "https://www.mygazete.com/rss_teknoloji_154.xml",
-      "https://www.mygazete.com/rss_tokat_274.xml",
-      "https://www.mygazete.com/rss_trabzon_271.xml",
-      "https://www.mygazete.com/rss_turizm_157.xml",
-      "https://www.mygazete.com/rss_van_226.xml",
-      "https://www.mygazete.com/rss_yalova_268.xml",
-      "https://www.mygazete.com/rss_yasam_152.xml",
-      "https://www.mygazete.com/rss_yozgat_215.xml"
+      "https://www.mygazete.com/rss_bayburt_243.xml"
     ],
     "mynet.com": [
       "https://www.mynet.com/rss/publisher-finans.rss"
@@ -895,28 +493,14 @@
       "https://www.oggusto.com/rss/all.xml"
     ],
     "oncusehir.com": [
-      "https://www.oncusehir.com/makaleler.xml",
       "https://www.oncusehir.com/rss.xml",
+      "https://www.oncusehir.com/makaleler.xml",
       "https://www.oncusehir.com/rss_asayis_5.xml",
       "https://www.oncusehir.com/rss_aydin_55.xml",
-      "https://www.oncusehir.com/rss_belediyeler_53.xml",
-      "https://www.oncusehir.com/rss_bornova_511.xml",
       "https://www.oncusehir.com/rss_buca_509.xml",
-      "https://www.oncusehir.com/rss_cevre-ve-doga-haberleri_507.xml",
-      "https://www.oncusehir.com/rss_dunya-haberleri_6.xml",
-      "https://www.oncusehir.com/rss_ege-haberleri_502.xml",
       "https://www.oncusehir.com/rss_ekonomi_9.xml",
       "https://www.oncusehir.com/rss_gundem_10.xml",
-      "https://www.oncusehir.com/rss_izmir-ege-haberler_503.xml",
-      "https://www.oncusehir.com/rss_konak_510.xml",
-      "https://www.oncusehir.com/rss_kooperatif-haberleri_506.xml",
-      "https://www.oncusehir.com/rss_kovid_508.xml",
-      "https://www.oncusehir.com/rss_oncusehir-tv_512.xml",
-      "https://www.oncusehir.com/rss_sanat_18.xml",
-      "https://www.oncusehir.com/rss_teknoloji_14.xml",
-      "https://www.oncusehir.com/rss_turizm_21.xml",
-      "https://www.oncusehir.com/rss_yasam_16.xml",
-      "https://www.oncusehir.com/rss_yerel_7.xml"
+      "https://www.oncusehir.com/rss_konak_510.xml"
     ],
     "onedio.com": [
       "https://onedio.com/Publisher/publisher-daily.rss",
@@ -926,19 +510,7 @@
       "https://onedio.com/Publisher/publisher-gaming.rss",
       "https://onedio.com/Publisher/publisher-genel+kultur.rss",
       "https://onedio.com/Publisher/publisher-goygoy.rss",
-      "https://onedio.com/Publisher/publisher-gundem.rss",
-      "https://onedio.com/Publisher/publisher-magazin.rss",
-      "https://onedio.com/Publisher/publisher-saglik.rss",
-      "https://onedio.com/Publisher/publisher-seyahat.rss",
-      "https://onedio.com/Publisher/publisher-spor.rss",
-      "https://onedio.com/Publisher/publisher-teknoloji.rss",
-      "https://onedio.com/Publisher/publisher-test.rss",
-      "https://onedio.com/Publisher/publisher-tv.rss",
-      "https://onedio.com/Publisher/publisher-video.rss",
-      "https://onedio.com/Publisher/publisher-vitrin.rss",
-      "https://onedio.com/Publisher/publisher-yasam.rss",
-      "https://onedio.com/Publisher/publisher-yazio.rss",
-      "https://onedio.com/Publisher/publisher-yemek.rss"
+      "https://onedio.com/Publisher/publisher-gundem.rss"
     ],
     "otoajanda.com": [
       "https://www.otoajanda.com/feed/"
@@ -955,18 +527,7 @@
       "https://www.patronlardunyasi.com/rss/ekonomi",
       "https://www.patronlardunyasi.com/rss/emlak",
       "https://www.patronlardunyasi.com/rss/finans",
-      "https://www.patronlardunyasi.com/rss/gundem",
-      "https://www.patronlardunyasi.com/rss/kultur-sanat",
-      "https://www.patronlardunyasi.com/rss/lux",
-      "https://www.patronlardunyasi.com/rss/medya",
-      "https://www.patronlardunyasi.com/rss/otomobil",
-      "https://www.patronlardunyasi.com/rss/patronlar",
-      "https://www.patronlardunyasi.com/rss/saglik",
-      "https://www.patronlardunyasi.com/rss/spor",
-      "https://www.patronlardunyasi.com/rss/teknoloji",
-      "https://www.patronlardunyasi.com/rss/tekstil",
-      "https://www.patronlardunyasi.com/rss/videolar",
-      "https://www.patronlardunyasi.com/sondakika.xml"
+      "https://www.patronlardunyasi.com/rss/gundem"
     ],
     "pinecast.com": [
       "https://pinecast.com/feed/uskudar-universitesi-podcast"
@@ -978,19 +539,19 @@
       "https://www.politikam.com/rss"
     ],
     "rss.haberler.com": [
+      "https://rss.haberler.com/rss.asp",
       "http://rss.haberler.com/rss.asp?kategori=antalya",
       "http://rss.haberler.com/rss.asp?kategori=dunya",
       "http://rss.haberler.com/rss.asp?kategori=ekonomi",
       "http://rss.haberler.com/rss.asp?kategori=sondakika",
       "http://rss.haberler.com/rsskonu.asp?konu=hurriyet",
-      "http://rss.haberler.com/rsskonu.asp?konu=milliyet",
-      "https://rss.haberler.com/rss.asp"
+      "http://rss.haberler.com/rsskonu.asp?konu=milliyet"
     ],
     "rss.sondakika.com": [
-      "http://rss.sondakika.com/rss.asp",
-      "http://rss.sondakika.com/rss_standart.asp",
       "https://rss.sondakika.com/rss.asp?kategori=coin",
-      "https://rss.sondakika.com/rss.asp?kategori=guncel"
+      "https://rss.sondakika.com/rss.asp?kategori=guncel",
+      "http://rss.sondakika.com/rss.asp",
+      "http://rss.sondakika.com/rss_standart.asp"
     ],
     "saglikaktuel.com": [
       "https://www.saglikaktuel.com/rss/"
@@ -1039,8 +600,8 @@
     ],
     "techacute.com": [
       "https://techacute.com/category/general/feed/",
-      "https://techacute.com/category/social-media/feed/",
-      "https://techacute.com/feed/"
+      "https://techacute.com/feed/",
+      "https://techacute.com/category/social-media/feed/"
     ],
     "technopat.net": [
       "https://www.technopat.net/feed/",
@@ -1048,7 +609,6 @@
       "https://www.technopat.net/sosyal/bolum/-/index.rss"
     ],
     "tekirdagyenihaber.com": [
-      "https://tekirdagkulishaber.com.tr/feed/",
       "https://tekirdagyenihaber.com/feed/",
       "https://www.tekirdagyenihaber.com/feed/"
     ],
@@ -1074,27 +634,14 @@
       "https://www.theportugalnews.com/rss"
     ],
     "theweek.com": [
-      "https://theweek.com/authors/damon-linker.xml",
       "https://theweek.com/business/feed",
-      "https://theweek.com/feed/rss",
-      "https://theweek.com/feeds.xml",
-      "https://theweek.com/feeds/all",
-      "https://theweek.com/feeds/articletype/in-the-spotlight",
-      "https://theweek.com/feeds/articletype/the-week-recommends",
-      "https://theweek.com/feeds/tag/books",
-      "https://theweek.com/feeds/tag/business",
-      "https://theweek.com/feeds/tag/culture-life",
-      "https://theweek.com/feeds/tag/politics",
-      "https://theweek.com/feeds/tag/science",
-      "https://theweek.com/feeds/tag/tv-radio",
       "https://theweek.com/politics/feed",
+      "https://theweek.com/world/feed",
+      "https://theweek.com/feed/rss",
       "https://theweek.com/rss.xml",
       "https://theweek.com/science/feed",
-      "https://theweek.com/section/business.xml",
-      "https://theweek.com/section/politics.xml",
-      "https://theweek.com/section/world.xml",
       "https://theweek.com/speedreads/feed",
-      "https://theweek.com/world/feed"
+      "https://theweek.com/feeds/all"
     ],
     "tolgaozbek.com": [
       "https://tolgaozbek.com/feed/"
@@ -1110,252 +657,45 @@
     ],
     "tr.investing.com": [
       "https://tr.investing.com/academy/feed/",
-      "https://tr.investing.com/rss/market_overview.rss",
-      "https://tr.investing.com/rss/market_overview_Technical.rss",
       "https://tr.investing.com/rss/news.rss",
-      "https://tr.investing.com/rss/news_301.rss"
+      "https://tr.investing.com/rss/news_301.rss",
+      "https://tr.investing.com/rss/market_overview.rss",
+      "https://tr.investing.com/rss/market_overview_Technical.rss"
     ],
     "tr.mashable.com": [
       "https://tr.mashable.com/feed.xml"
     ],
     "tr.motor1.com": [
-      "https://tr.motor1.com/rss/articles/all/",
-      "https://tr.motor1.com/rss/category/aftermaket-tuning/",
-      "https://tr.motor1.com/rss/category/akaryakit/",
-      "https://tr.motor1.com/rss/category/arac-alim/",
-      "https://tr.motor1.com/rss/category/autonomous-cars/",
-      "https://tr.motor1.com/rss/category/awards/",
-      "https://tr.motor1.com/rss/category/breaking/",
-      "https://tr.motor1.com/rss/category/car-reviews/",
-      "https://tr.motor1.com/rss/category/celebrity-entertainment/",
-      "https://tr.motor1.com/rss/category/classics/",
-      "https://tr.motor1.com/rss/category/commercial-vehicles/",
-      "https://tr.motor1.com/rss/category/concept-car/",
-      "https://tr.motor1.com/rss/category/crashes-wrecks/",
-      "https://tr.motor1.com/rss/category/devlet/",
-      "https://tr.motor1.com/rss/category/electric-hybrid-vehicles/",
-      "https://tr.motor1.com/rss/category/exclusive/",
-      "https://tr.motor1.com/rss/category/facelift/",
-      "https://tr.motor1.com/rss/category/features/",
-      "https://tr.motor1.com/rss/category/first-drives/",
-      "https://tr.motor1.com/rss/category/for-sale/",
-      "https://tr.motor1.com/rss/category/general/",
-      "https://tr.motor1.com/rss/category/green/",
-      "https://tr.motor1.com/rss/category/guvenlik/",
-      "https://tr.motor1.com/rss/category/humor/",
-      "https://tr.motor1.com/rss/category/imalat-uretim/",
-      "https://tr.motor1.com/rss/category/insideevs/",
-      "https://tr.motor1.com/rss/category/interview/",
-      "https://tr.motor1.com/rss/category/karavan/",
-      "https://tr.motor1.com/rss/category/karsi-karsiya/",
-      "https://tr.motor1.com/rss/category/karsilastirma/",
-      "https://tr.motor1.com/rss/category/kose-yazilari/",
-      "https://tr.motor1.com/rss/category/kurumsal-finansal/",
-      "https://tr.motor1.com/rss/category/lastik-dunyasi/",
-      "https://tr.motor1.com/rss/category/lists/",
-      "https://tr.motor1.com/rss/category/military-police/",
-      "https://tr.motor1.com/rss/category/motor-101/",
-      "https://tr.motor1.com/rss/category/motor1-announcements/",
-      "https://tr.motor1.com/rss/category/motor1-arsivden/",
-      "https://tr.motor1.com/rss/category/motor1in-favorileri/",
-      "https://tr.motor1.com/rss/category/motorcycles/",
-      "https://tr.motor1.com/rss/category/motorsport/",
-      "https://tr.motor1.com/rss/category/neden-almali/",
-      "https://tr.motor1.com/rss/category/off-road/",
-      "https://tr.motor1.com/rss/category/official/",
-      "https://tr.motor1.com/rss/category/opinion/",
-      "https://tr.motor1.com/rss/category/otomotiv-tarihi/",
-      "https://tr.motor1.com/rss/category/otomotiv/",
-      "https://tr.motor1.com/rss/category/ozel-test-surusu/",
-      "https://tr.motor1.com/rss/category/patents/",
-      "https://tr.motor1.com/rss/category/pricing/",
-      "https://tr.motor1.com/rss/category/recalls/",
-      "https://tr.motor1.com/rss/category/records/",
-      "https://tr.motor1.com/rss/category/render/",
-      "https://tr.motor1.com/rss/category/rumors/",
-      "https://tr.motor1.com/rss/category/slideshow/",
-      "https://tr.motor1.com/rss/category/special-editions/",
-      "https://tr.motor1.com/rss/category/special-offers/",
-      "https://tr.motor1.com/rss/category/spy-photos/",
-      "https://tr.motor1.com/rss/category/supercars/",
-      "https://tr.motor1.com/rss/category/tasarim/",
-      "https://tr.motor1.com/rss/category/teasers/",
-      "https://tr.motor1.com/rss/category/technology/",
-      "https://tr.motor1.com/rss/category/ticari/",
-      "https://tr.motor1.com/rss/category/toys/",
-      "https://tr.motor1.com/rss/category/video-games/",
-      "https://tr.motor1.com/rss/category/weird/",
-      "https://tr.motor1.com/rss/category/yaris-kovalamaca/",
-      "https://tr.motor1.com/rss/category/yerli-otomobil/",
-      "https://tr.motor1.com/rss/features/all/",
       "https://tr.motor1.com/rss/news/all/",
+      "https://tr.motor1.com/rss/articles/all/",
+      "https://tr.motor1.com/rss/category/breaking/",
+      "https://tr.motor1.com/rss/category/general/",
+      "https://tr.motor1.com/rss/features/all/",
       "https://tr.motor1.com/rss/reviews/all/",
-      "https://tr.motor1.com/rss/videos/all/",
-      "https://tr.motor1.com:443/rss/articles/all/",
-      "https://tr.motor1.com:443/rss/category/aftermaket-tuning/",
-      "https://tr.motor1.com:443/rss/category/akaryakit/",
-      "https://tr.motor1.com:443/rss/category/arac-alim/",
-      "https://tr.motor1.com:443/rss/category/autonomous-cars/",
-      "https://tr.motor1.com:443/rss/category/awards/",
-      "https://tr.motor1.com:443/rss/category/breaking/",
-      "https://tr.motor1.com:443/rss/category/car-reviews/",
-      "https://tr.motor1.com:443/rss/category/celebrity-entertainment/",
-      "https://tr.motor1.com:443/rss/category/classics/",
-      "https://tr.motor1.com:443/rss/category/commercial-vehicles/",
-      "https://tr.motor1.com:443/rss/category/concept-car/",
-      "https://tr.motor1.com:443/rss/category/crashes-wrecks/",
-      "https://tr.motor1.com:443/rss/category/devlet/",
-      "https://tr.motor1.com:443/rss/category/electric-hybrid-vehicles/",
-      "https://tr.motor1.com:443/rss/category/exclusive/",
-      "https://tr.motor1.com:443/rss/category/facelift/",
-      "https://tr.motor1.com:443/rss/category/features/",
-      "https://tr.motor1.com:443/rss/category/first-drives/",
-      "https://tr.motor1.com:443/rss/category/for-sale/",
-      "https://tr.motor1.com:443/rss/category/general/",
-      "https://tr.motor1.com:443/rss/category/green/",
-      "https://tr.motor1.com:443/rss/category/guvenlik/",
-      "https://tr.motor1.com:443/rss/category/humor/",
-      "https://tr.motor1.com:443/rss/category/imalat-uretim/",
-      "https://tr.motor1.com:443/rss/category/insideevs/",
-      "https://tr.motor1.com:443/rss/category/interview/",
-      "https://tr.motor1.com:443/rss/category/karavan/",
-      "https://tr.motor1.com:443/rss/category/karsi-karsiya/",
-      "https://tr.motor1.com:443/rss/category/karsilastirma/",
-      "https://tr.motor1.com:443/rss/category/kose-yazilari/",
-      "https://tr.motor1.com:443/rss/category/kurumsal-finansal/",
-      "https://tr.motor1.com:443/rss/category/lastik-dunyasi/",
-      "https://tr.motor1.com:443/rss/category/lists/",
-      "https://tr.motor1.com:443/rss/category/military-police/",
-      "https://tr.motor1.com:443/rss/category/motor-101/",
-      "https://tr.motor1.com:443/rss/category/motor1-announcements/",
-      "https://tr.motor1.com:443/rss/category/motor1-arsivden/",
-      "https://tr.motor1.com:443/rss/category/motor1in-favorileri/",
-      "https://tr.motor1.com:443/rss/category/motorcycles/",
-      "https://tr.motor1.com:443/rss/category/motorsport/",
-      "https://tr.motor1.com:443/rss/category/neden-almali/",
-      "https://tr.motor1.com:443/rss/category/off-road/",
-      "https://tr.motor1.com:443/rss/category/official/",
-      "https://tr.motor1.com:443/rss/category/opinion/",
-      "https://tr.motor1.com:443/rss/category/otomotiv-tarihi/",
-      "https://tr.motor1.com:443/rss/category/otomotiv/",
-      "https://tr.motor1.com:443/rss/category/ozel-test-surusu/",
-      "https://tr.motor1.com:443/rss/category/patents/",
-      "https://tr.motor1.com:443/rss/category/pricing/",
-      "https://tr.motor1.com:443/rss/category/recalls/",
-      "https://tr.motor1.com:443/rss/category/records/",
-      "https://tr.motor1.com:443/rss/category/render/",
-      "https://tr.motor1.com:443/rss/category/rumors/",
-      "https://tr.motor1.com:443/rss/category/slideshow/",
-      "https://tr.motor1.com:443/rss/category/special-editions/",
-      "https://tr.motor1.com:443/rss/category/special-offers/",
-      "https://tr.motor1.com:443/rss/category/spy-photos/",
-      "https://tr.motor1.com:443/rss/category/supercars/",
-      "https://tr.motor1.com:443/rss/category/tasarim/",
-      "https://tr.motor1.com:443/rss/category/teasers/",
-      "https://tr.motor1.com:443/rss/category/technology/",
-      "https://tr.motor1.com:443/rss/category/ticari/",
-      "https://tr.motor1.com:443/rss/category/toys/",
-      "https://tr.motor1.com:443/rss/category/video-games/",
-      "https://tr.motor1.com:443/rss/category/weird/",
-      "https://tr.motor1.com:443/rss/category/yaris-kovalamaca/",
-      "https://tr.motor1.com:443/rss/category/yerli-otomobil/",
-      "https://tr.motor1.com:443/rss/features/all/",
-      "https://tr.motor1.com:443/rss/news/all/",
-      "https://tr.motor1.com:443/rss/reviews/all/",
-      "https://tr.motor1.com:443/rss/videos/all/"
+      "https://tr.motor1.com/rss/category/technology/",
+      "https://tr.motor1.com/rss/videos/all/"
     ],
     "tr.motor1.com:443": [
-      "https://tr.motor1.com:443/rss/articles/all/",
-      "https://tr.motor1.com:443/rss/category/aftermaket-tuning/",
-      "https://tr.motor1.com:443/rss/category/autonomous-cars/",
-      "https://tr.motor1.com:443/rss/category/awards/",
-      "https://tr.motor1.com:443/rss/category/breaking/",
-      "https://tr.motor1.com:443/rss/category/car-reviews/",
-      "https://tr.motor1.com:443/rss/category/celebrity-entertainment/",
-      "https://tr.motor1.com:443/rss/category/commercial-vehicles/",
-      "https://tr.motor1.com:443/rss/category/concept-car/",
-      "https://tr.motor1.com:443/rss/category/crashes-wrecks/",
-      "https://tr.motor1.com:443/rss/category/devlet/",
-      "https://tr.motor1.com:443/rss/category/electric-hybrid-vehicles/",
-      "https://tr.motor1.com:443/rss/category/exclusive/",
-      "https://tr.motor1.com:443/rss/category/facelift/",
-      "https://tr.motor1.com:443/rss/category/features/",
-      "https://tr.motor1.com:443/rss/category/first-drives/",
-      "https://tr.motor1.com:443/rss/category/for-sale/",
-      "https://tr.motor1.com:443/rss/category/general/",
-      "https://tr.motor1.com:443/rss/category/green/",
-      "https://tr.motor1.com:443/rss/category/humor/",
-      "https://tr.motor1.com:443/rss/category/imalat-uretim/",
-      "https://tr.motor1.com:443/rss/category/insideevs/",
-      "https://tr.motor1.com:443/rss/category/karavan/",
-      "https://tr.motor1.com:443/rss/category/karsi-karsiya/",
-      "https://tr.motor1.com:443/rss/category/karsilastirma/",
-      "https://tr.motor1.com:443/rss/category/kose-yazilari/",
-      "https://tr.motor1.com:443/rss/category/kurumsal-finansal/",
-      "https://tr.motor1.com:443/rss/category/lastik-dunyasi/",
-      "https://tr.motor1.com:443/rss/category/motor1-announcements/",
-      "https://tr.motor1.com:443/rss/category/motor1in-favorileri/",
-      "https://tr.motor1.com:443/rss/category/motorcycles/",
-      "https://tr.motor1.com:443/rss/category/motorsport/",
-      "https://tr.motor1.com:443/rss/category/off-road/",
-      "https://tr.motor1.com:443/rss/category/official/",
-      "https://tr.motor1.com:443/rss/category/otomotiv-tarihi/",
-      "https://tr.motor1.com:443/rss/category/otomotiv/",
-      "https://tr.motor1.com:443/rss/category/patents/",
-      "https://tr.motor1.com:443/rss/category/pricing/",
-      "https://tr.motor1.com:443/rss/category/records/",
-      "https://tr.motor1.com:443/rss/category/render/",
-      "https://tr.motor1.com:443/rss/category/rumors/",
-      "https://tr.motor1.com:443/rss/category/slideshow/",
-      "https://tr.motor1.com:443/rss/category/special-editions/",
-      "https://tr.motor1.com:443/rss/category/special-offers/",
-      "https://tr.motor1.com:443/rss/category/spy-photos/",
-      "https://tr.motor1.com:443/rss/category/supercars/",
-      "https://tr.motor1.com:443/rss/category/tasarim/",
-      "https://tr.motor1.com:443/rss/category/teasers/",
-      "https://tr.motor1.com:443/rss/category/technology/",
-      "https://tr.motor1.com:443/rss/category/ticari/",
-      "https://tr.motor1.com:443/rss/category/toys/",
-      "https://tr.motor1.com:443/rss/category/video-games/",
-      "https://tr.motor1.com:443/rss/category/weird/",
-      "https://tr.motor1.com:443/rss/category/yaris-kovalamaca/",
-      "https://tr.motor1.com:443/rss/category/yerli-otomobil/",
-      "https://tr.motor1.com:443/rss/features/all/",
-      "https://tr.motor1.com:443/rss/news/all/",
-      "https://tr.motor1.com:443/rss/reviews/all/",
-      "https://tr.motor1.com:443/rss/videos/all/"
+      "https://tr.motor1.com/rss/news/all/",
+      "https://tr.motor1.com/rss/articles/all/",
+      "https://tr.motor1.com/rss/category/breaking/",
+      "https://tr.motor1.com/rss/category/general/",
+      "https://tr.motor1.com/rss/features/all/",
+      "https://tr.motor1.com/rss/reviews/all/",
+      "https://tr.motor1.com/rss/category/technology/",
+      "https://tr.motor1.com/rss/videos/all/"
     ],
     "tr.motorsport.com": [
       "https://tr.motorsport.com/rss/all/news/",
       "https://tr.motorsport.com/rss/all/photos/",
       "https://tr.motorsport.com/rss/all/videos/",
-      "https://tr.motorsport.com/rss/category/acik-tekerlek/news/",
-      "https://tr.motorsport.com/rss/category/acik-tekerlek/photos/",
-      "https://tr.motorsport.com/rss/category/acik-tekerlek/videos/",
-      "https://tr.motorsport.com/rss/category/gt-t/news/",
-      "https://tr.motorsport.com/rss/category/gt-t/photos/",
-      "https://tr.motorsport.com/rss/category/gt-t/videos/",
-      "https://tr.motorsport.com/rss/category/motogp/news/",
-      "https://tr.motorsport.com/rss/category/motogp/photos/",
-      "https://tr.motorsport.com/rss/category/motogp/videos/",
-      "https://tr.motorsport.com/rss/category/other/news/",
-      "https://tr.motorsport.com/rss/category/other/photos/",
-      "https://tr.motorsport.com/rss/category/other/videos/",
-      "https://tr.motorsport.com/rss/category/rally/news/",
-      "https://tr.motorsport.com/rss/category/rally/photos/",
-      "https://tr.motorsport.com/rss/category/rally/videos/",
       "https://tr.motorsport.com/rss/f1/news/",
-      "https://tr.motorsport.com/rss/f1/photos/",
-      "https://tr.motorsport.com/rss/f1/videos/",
-      "https://tr.motorsport.com/rss/google/",
-      "https://tr.motorsport.com/rss/transanatolia/news/",
-      "https://tr.motorsport.com/rss/transanatolia/photos/",
-      "https://tr.motorsport.com/rss/transanatolia/videos/",
-      "https://tr.motorsport.com/rss/turkish-sports/news/",
-      "https://tr.motorsport.com/rss/turkish-sports/videos/"
+      "https://tr.motorsport.com/rss/category/acik-tekerlek/news/",
+      "https://tr.motorsport.com/rss/category/gt-t/news/",
+      "https://tr.motorsport.com/rss/category/motogp/news/",
+      "https://tr.motorsport.com/rss/category/other/news/"
     ],
     "tr724.com": [
-      "http://www.tr724.com/feed/",
       "https://www.tr724.com/feed/"
     ],
     "trend.az": [
@@ -1379,37 +719,27 @@
       "https://www.turizmguncel.com/rss/yazarlar"
     ],
     "turkelihaber.com": [
-      "https://www.turkelihaber.com/makaleler.xml",
       "https://www.turkelihaber.com/rss.xml",
-      "https://www.turkelihaber.com/rss_asayis_1.xml",
-      "https://www.turkelihaber.com/rss_bilim-ve-teknoloji_2.xml",
+      "https://www.turkelihaber.com/makaleler.xml",
       "https://www.turkelihaber.com/rss_cevre_3.xml",
       "https://www.turkelihaber.com/rss_dunya_4.xml",
-      "https://www.turkelihaber.com/rss_egitim_5.xml",
-      "https://www.turkelihaber.com/rss_ekonomi_6.xml",
       "https://www.turkelihaber.com/rss_genel_7.xml",
-      "https://www.turkelihaber.com/rss_gundem_8.xml",
-      "https://www.turkelihaber.com/rss_kultur-sanat_9.xml",
-      "https://www.turkelihaber.com/rss_magazin_10.xml",
-      "https://www.turkelihaber.com/rss_politika_11.xml",
-      "https://www.turkelihaber.com/rss_saglik_12.xml",
       "https://www.turkelihaber.com/rss_spor_13.xml",
-      "https://www.turkelihaber.com/rss_yerel_14.xml",
-      "https://www.turkelihaber.com/sondakika.xml"
+      "https://www.turkelihaber.com/sondakika.xml",
+      "https://www.turkelihaber.com/rss_asayis_1.xml"
     ],
     "turkiyeturizm.com": [
       "https://www.turkiyeturizm.com/rss/"
     ],
     "turkmmo.com": [
-      "https://www.turkmmo.com/feed",
-      "https://www.turkmmo.com/feed/"
+      "https://www.turkmmo.com/feed"
     ],
     "uncut.co.uk": [
-      "https://www.uncut.co.uk/category/features/blogs/feed/",
-      "https://www.uncut.co.uk/features/blogs/feed/",
-      "https://www.uncut.co.uk/feed/",
       "https://www.uncut.co.uk/news/feed/",
-      "https://www.uncut.co.uk/reviews/feed/"
+      "https://www.uncut.co.uk/feed/",
+      "https://www.uncut.co.uk/features/blogs/feed/",
+      "https://www.uncut.co.uk/reviews/feed/",
+      "https://www.uncut.co.uk/category/features/blogs/feed/"
     ],
     "uplifers.com": [
       "https://www.uplifers.com/feed/"
@@ -1442,33 +772,18 @@
       "https://www.winally.com/feed/"
     ],
     "www.abdpost.com": [
-      "https://www.abdpost.com/makaleler.xml",
       "https://www.abdpost.com/rss.xml",
-      "https://www.abdpost.com/rss_abd-polisiye_37.xml",
+      "https://www.abdpost.com/makaleler.xml",
       "https://www.abdpost.com/rss_dunya_9.xml",
       "https://www.abdpost.com/rss_egitim_10.xml",
       "https://www.abdpost.com/rss_ekonomi_4.xml",
       "https://www.abdpost.com/rss_english_15.xml",
       "https://www.abdpost.com/rss_firmalar_34.xml",
-      "https://www.abdpost.com/rss_guncel_2.xml",
-      "https://www.abdpost.com/rss_kitap_14.xml",
-      "https://www.abdpost.com/rss_kultur-sanat_7.xml",
-      "https://www.abdpost.com/rss_magazin_38.xml",
-      "https://www.abdpost.com/rss_new-york_35.xml",
-      "https://www.abdpost.com/rss_roportaj_13.xml",
-      "https://www.abdpost.com/rss_saglik_8.xml",
-      "https://www.abdpost.com/rss_siyaset_11.xml",
-      "https://www.abdpost.com/rss_sosyal-medya_36.xml",
-      "https://www.abdpost.com/rss_spor_3.xml",
-      "https://www.abdpost.com/rss_teknoloji_6.xml",
-      "https://www.abdpost.com/rss_turkiye_18.xml",
-      "https://www.abdpost.com/rss_usa-abd_32.xml",
-      "https://www.abdpost.com/rss_who-is-who-kim-kimdir_33.xml",
-      "https://www.abdpost.com/rss_yasam_5.xml"
+      "https://www.abdpost.com/rss_guncel_2.xml"
     ],
     "www.actualidadiphone.com": [
-      "http://feeds.feedburner.com/actualidadiphone",
-      "https://www.actualidadiphone.com/feed/"
+      "https://www.actualidadiphone.com/feed/",
+      "http://feeds.feedburner.com/actualidadiphone"
     ],
     "www.adayorum.com": [
       "https://www.adayorum.com/rss",
@@ -1494,7 +809,6 @@
       "https://www.avmdergi.com/feed/"
     ],
     "www.aydinses.com": [
-      "http://www.aydinses.com/rss",
       "https://www.aydinses.com/rss"
     ],
     "www.bagimsiz.com": [
@@ -1508,8 +822,8 @@
     ],
     "www.bilimsenligi.com": [
       "https://www.bilimsenligi.com/blog/feed/",
-      "https://www.bilimsenligi.com/egitim/blog/feed/",
-      "https://www.bilimsenligi.com/feed/"
+      "https://www.bilimsenligi.com/feed/",
+      "https://www.bilimsenligi.com/egitim/blog/feed/"
     ],
     "www.birsenaltuntas.com": [
       "https://www.birsenaltuntas.com/feed/"
@@ -1523,10 +837,9 @@
       "https://www.bolumsonucanavari.com/Rss/Haberler.htm",
       "https://www.bolumsonucanavari.com/Rss/Incelemeler.htm",
       "https://www.bolumsonucanavari.com/Rss/OnIncelemeler.htm",
-      "https://www.bolumsonucanavari.com/Rss/OyunVideolari.htm",
       "https://www.bolumsonucanavari.com/Rss/Oyunlar.htm",
       "https://www.bolumsonucanavari.com/Rss/TamCozum.htm",
-      "https://www.bolumsonucanavari.com/Rss/VideoIncelemeler.htm"
+      "https://www.bolumsonucanavari.com/Rss/OyunVideolari.htm"
     ],
     "www.btgunlugu.com": [
       "https://www.btgunlugu.com/feed/"
@@ -1547,53 +860,22 @@
       "https://www.cafesiyaset.com/rss.rss"
     ],
     "www.campaigntr.com": [
-      "http://www.campaigntr.com/category/kampanyalar/feed/",
-      "http://www.campaigntr.com/feed/",
+      "https://www.campaigntr.com/feed/",
       "https://www.campaigntr.com/category/yazarlar/blog-2/feed/",
-      "https://www.campaigntr.com/feed/"
+      "http://www.campaigntr.com/category/kampanyalar/feed/"
     ],
     "www.cnbce.com": [
       "https://www.cnbce.com/rss"
     ],
     "www.cnnturk.com": [
-      "https://www.cnnturk.com/feed/rss/all/gallery",
       "https://www.cnnturk.com/feed/rss/all/news",
-      "https://www.cnnturk.com/feed/rss/all/video",
-      "https://www.cnnturk.com/feed/rss/bilim-teknoloji/gallery",
-      "https://www.cnnturk.com/feed/rss/bilim-teknoloji/news",
-      "https://www.cnnturk.com/feed/rss/bilim-teknoloji/video",
-      "https://www.cnnturk.com/feed/rss/dunya/gallery",
       "https://www.cnnturk.com/feed/rss/dunya/news",
-      "https://www.cnnturk.com/feed/rss/dunya/video",
-      "https://www.cnnturk.com/feed/rss/ekonomi/gallery",
-      "https://www.cnnturk.com/feed/rss/ekonomi/news",
-      "https://www.cnnturk.com/feed/rss/ekonomi/video",
-      "https://www.cnnturk.com/feed/rss/kultur-sanat/gallery",
-      "https://www.cnnturk.com/feed/rss/kultur-sanat/news",
-      "https://www.cnnturk.com/feed/rss/kultur-sanat/video",
-      "https://www.cnnturk.com/feed/rss/magazin/gallery",
-      "https://www.cnnturk.com/feed/rss/magazin/news",
-      "https://www.cnnturk.com/feed/rss/magazin/video",
       "https://www.cnnturk.com/feed/rss/news",
-      "https://www.cnnturk.com/feed/rss/otomobil/gallery",
-      "https://www.cnnturk.com/feed/rss/otomobil/news",
-      "https://www.cnnturk.com/feed/rss/otomobil/video",
-      "https://www.cnnturk.com/feed/rss/saglik/gallery",
       "https://www.cnnturk.com/feed/rss/saglik/news",
-      "https://www.cnnturk.com/feed/rss/saglik/video",
-      "https://www.cnnturk.com/feed/rss/seyahat/gallery",
-      "https://www.cnnturk.com/feed/rss/seyahat/news",
-      "https://www.cnnturk.com/feed/rss/seyahat/video",
-      "https://www.cnnturk.com/feed/rss/spor/gallery",
       "https://www.cnnturk.com/feed/rss/spor/news",
-      "https://www.cnnturk.com/feed/rss/spor/video",
-      "https://www.cnnturk.com/feed/rss/turkiye/gallery",
-      "https://www.cnnturk.com/feed/rss/turkiye/news",
-      "https://www.cnnturk.com/feed/rss/turkiye/news.xml",
-      "https://www.cnnturk.com/feed/rss/turkiye/video",
-      "https://www.cnnturk.com/feed/rss/yasam/gallery",
-      "https://www.cnnturk.com/feed/rss/yasam/video",
-      "https://www.cnnturk.com/feed/rss/yazarlar"
+      "https://www.cnnturk.com/feed/rss/bilim-teknoloji/news",
+      "https://www.cnnturk.com/feed/rss/ekonomi/news",
+      "https://www.cnnturk.com/feed/rss/kultur-sanat/news"
     ],
     "www.cozumpark.com": [
       "https://www.cozumpark.com/feed/"
@@ -1620,8 +902,7 @@
       "https://www.dizidoktoru.com/rss"
     ],
     "www.donanimhaber.com": [
-      "https://www.donanimhaber.com/rss/tum",
-      "https://www.donanimhaber.com/rss/tum/"
+      "https://www.donanimhaber.com/rss/tum"
     ],
     "www.dorukmedya.com": [
       "https://www.dorukmedya.com/rss.xml",
@@ -1631,14 +912,7 @@
       "https://www.dorukmedya.com/rss/egitim.xml",
       "https://www.dorukmedya.com/rss/ekonomi.xml",
       "https://www.dorukmedya.com/rss/guncel.xml",
-      "https://www.dorukmedya.com/rss/kultur.xml",
-      "https://www.dorukmedya.com/rss/saglik.xml",
-      "https://www.dorukmedya.com/rss/sanat.xml",
-      "https://www.dorukmedya.com/rss/siyaset.xml",
-      "https://www.dorukmedya.com/rss/spor.xml",
-      "https://www.dorukmedya.com/rss/teknoloji.xml",
-      "https://www.dorukmedya.com/rss/yasam.xml",
-      "https://www.dorukmedya.com/rss/yerel.xml"
+      "https://www.dorukmedya.com/rss/kultur.xml"
     ],
     "www.dunya.com": [
       "https://www.dunya.com/rss"
@@ -1651,8 +925,8 @@
       "https://www.egedesonsoz.com/sondakika.xml"
     ],
     "www.ekonomim.com": [
-      "https://www.ekonomim.com/export/rss",
-      "https://www.ekonomim.com/rss"
+      "https://www.ekonomim.com/rss",
+      "https://www.ekonomim.com/export/rss"
     ],
     "www.ekoturk.com": [
       "https://www.ekoturk.com/feed/",
@@ -1662,7 +936,6 @@
       "https://www.ekovitrin.com/rss"
     ],
     "www.elazigsonhaber.com": [
-      "http://www.elazigsonhaber.com/rss",
       "https://www.elazigsonhaber.com/rss"
     ],
     "www.elmas67.com": [
@@ -1672,28 +945,19 @@
       "https://www.ensonhaber.com/rss/3-sayfa.xml",
       "https://www.ensonhaber.com/rss/dunya.xml",
       "https://www.ensonhaber.com/rss/ekonomi.xml",
-      "https://www.ensonhaber.com/rss/ensonhaber.xml",
       "https://www.ensonhaber.com/rss/gundem.xml",
       "https://www.ensonhaber.com/rss/kadin.xml",
       "https://www.ensonhaber.com/rss/kralspor.xml",
-      "https://www.ensonhaber.com/rss/kultur-sanat.xml",
       "https://www.ensonhaber.com/rss/magazin.xml",
-      "https://www.ensonhaber.com/rss/mansetler.xml",
-      "https://www.ensonhaber.com/rss/medya.xml",
-      "https://www.ensonhaber.com/rss/otomobil.xml",
-      "https://www.ensonhaber.com/rss/politika.xml",
-      "https://www.ensonhaber.com/rss/saglik.xml",
-      "https://www.ensonhaber.com/rss/teknoloji.xml",
-      "https://www.ensonhaber.com/rss/yasam.xml"
+      "https://www.ensonhaber.com/rss/mansetler.xml"
     ],
     "www.ereglidemokratmedya.com": [
-      "http://ereglidemokratmedya.com/rss/",
-      "http://www.ereglidemokratmedya.com/rss/",
-      "https://ereglidemokratmedya.com/rss/"
+      "https://ereglidemokratmedya.com/rss/",
+      "http://www.ereglidemokratmedya.com/rss/"
     ],
     "www.ermenihaber.am": [
-      "https://ermenihaber.am/feed/",
-      "https://www.ermenihaber.am/tr/news/rss"
+      "https://www.ermenihaber.am/tr/news/rss",
+      "https://ermenihaber.am/feed/"
     ],
     "www.eskisehir.net": [
       "https://www.eskisehir.net/rss"
@@ -1703,86 +967,10 @@
       "https://www.evrensel.net/rss/haber_bolge.xml",
       "https://www.evrensel.net/rss/haber_cevre.xml",
       "https://www.evrensel.net/rss/haber_dunya.xml",
-      "https://www.evrensel.net/rss/haber_ekonomi.xml",
-      "https://www.evrensel.net/rss/haber_guncel.xml",
-      "https://www.evrensel.net/rss/haber_isci-sendika.xml",
       "https://www.evrensel.net/rss/haber_kadin.xml",
-      "https://www.evrensel.net/rss/haber_kultur.xml",
       "https://www.evrensel.net/rss/haber_medya.xml",
-      "https://www.evrensel.net/rss/haber_mektup.xml",
-      "https://www.evrensel.net/rss/haber_politika.xml",
       "https://www.evrensel.net/rss/haber_spor.xml",
-      "https://www.evrensel.net/rss/haber_video-haberler.xml",
-      "https://www.evrensel.net/rss/haber_yasam.xml",
-      "https://www.evrensel.net/rss/yazar_a-cihan-soylu.xml",
-      "https://www.evrensel.net/rss/yazar_adnan-gumus.xml",
-      "https://www.evrensel.net/rss/yazar_adnan-ozyalciner.xml",
-      "https://www.evrensel.net/rss/yazar_ahmet-ergin.xml",
-      "https://www.evrensel.net/rss/yazar_ahmet-yasaroglu.xml",
-      "https://www.evrensel.net/rss/yazar_alper-kaya.xml",
-      "https://www.evrensel.net/rss/yazar_aras-coskuntuncel.xml",
-      "https://www.evrensel.net/rss/yazar_arif-kosar.xml",
-      "https://www.evrensel.net/rss/yazar_arif-nacaroglu.xml",
-      "https://www.evrensel.net/rss/yazar_aydin-cubukcu.xml",
-      "https://www.evrensel.net/rss/yazar_aysen-sahin.xml",
-      "https://www.evrensel.net/rss/yazar_aysen-uysal.xml",
-      "https://www.evrensel.net/rss/yazar_bulent-falakaoglu.xml",
-      "https://www.evrensel.net/rss/yazar_cemalettin-kucuk.xml",
-      "https://www.evrensel.net/rss/yazar_ceren-ergenc.xml",
-      "https://www.evrensel.net/rss/yazar_ceren-sozeri.xml",
-      "https://www.evrensel.net/rss/yazar_cihan-tugal.xml",
-      "https://www.evrensel.net/rss/yazar_deniz-ipek.xml",
-      "https://www.evrensel.net/rss/yazar_devrim-avci.xml",
-      "https://www.evrensel.net/rss/yazar_dr-murat-ozveri.xml",
-      "https://www.evrensel.net/rss/yazar_ender-imrek.xml",
-      "https://www.evrensel.net/rss/yazar_ercument-akdeniz.xml",
-      "https://www.evrensel.net/rss/yazar_erkan-aydoganoglu.xml",
-      "https://www.evrensel.net/rss/yazar_erol-aral.xml",
-      "https://www.evrensel.net/rss/yazar_ertan-erol.xml",
-      "https://www.evrensel.net/rss/yazar_evrensel-bilgin.xml",
-      "https://www.evrensel.net/rss/yazar_fatih-polat.xml",
-      "https://www.evrensel.net/rss/yazar_gunseli-bayram.xml",
-      "https://www.evrensel.net/rss/yazar_hakki-ozdal.xml",
-      "https://www.evrensel.net/rss/yazar_hediye-levent.xml",
-      "https://www.evrensel.net/rss/yazar_husnu-ondul.xml",
-      "https://www.evrensel.net/rss/yazar_ihsan-caralan.xml",
-      "https://www.evrensel.net/rss/yazar_ismail-gokhan-bayram.xml",
-      "https://www.evrensel.net/rss/yazar_izzettin-onder.xml",
-      "https://www.evrensel.net/rss/yazar_kamil-tekin-surek.xml",
-      "https://www.evrensel.net/rss/yazar_kansu-yildirim.xml",
-      "https://www.evrensel.net/rss/yazar_koray-r-yilmaz.xml",
-      "https://www.evrensel.net/rss/yazar_m-sinan-birdal.xml",
-      "https://www.evrensel.net/rss/yazar_mehmet-ozyazanlar.xml",
-      "https://www.evrensel.net/rss/yazar_melih-sabanoglu.xml",
-      "https://www.evrensel.net/rss/yazar_melih-yilmaz.xml",
-      "https://www.evrensel.net/rss/yazar_mesut-kara.xml",
-      "https://www.evrensel.net/rss/yazar_mithat-fabian-sozmen.xml",
-      "https://www.evrensel.net/rss/yazar_mumia-abu-jamal.xml",
-      "https://www.evrensel.net/rss/yazar_murat-birdal.xml",
-      "https://www.evrensel.net/rss/yazar_mustafa-koz.xml",
-      "https://www.evrensel.net/rss/yazar_mustafa-yalciner.xml",
-      "https://www.evrensel.net/rss/yazar_nuray-sancar.xml",
-      "https://www.evrensel.net/rss/yazar_ozcan-yaman.xml",
-      "https://www.evrensel.net/rss/yazar_ozer-akdemir.xml",
-      "https://www.evrensel.net/rss/yazar_pinar-ogunc.xml",
-      "https://www.evrensel.net/rss/yazar_ragip-zarakolu.xml",
-      "https://www.evrensel.net/rss/yazar_sebnem-korur-fincanci.xml",
-      "https://www.evrensel.net/rss/yazar_senay-aydemir.xml",
-      "https://www.evrensel.net/rss/yazar_senem-gulkar.xml",
-      "https://www.evrensel.net/rss/yazar_sennur-sezer.xml",
-      "https://www.evrensel.net/rss/yazar_serdar-m-degirmencioglu.xml",
-      "https://www.evrensel.net/rss/yazar_sinan-alcin.xml",
-      "https://www.evrensel.net/rss/yazar_suat-basar-caglan.xml",
-      "https://www.evrensel.net/rss/yazar_sultan-ozer.xml",
-      "https://www.evrensel.net/rss/yazar_t-gul-koksal.xml",
-      "https://www.evrensel.net/rss/yazar_turgay-olcayto.xml",
-      "https://www.evrensel.net/rss/yazar_vedat-ilbeyoglu.xml",
-      "https://www.evrensel.net/rss/yazar_yasar-atan.xml",
-      "https://www.evrensel.net/rss/yazar_yucel-demirer.xml",
-      "https://www.evrensel.net/rss/yazar_yucel-ozdemir.xml",
-      "https://www.evrensel.net/rss/yazar_yucel-sayman.xml",
-      "https://www.evrensel.net/rss/yazar_yusuf-karadas.xml",
-      "https://www.evrensel.net/rss/yazar_zeki-gul.xml"
+      "https://www.evrensel.net/rss/haber_yasam.xml"
     ],
     "www.firstonline.info": [
       "https://www.firstonline.info/feed/"
@@ -1800,47 +988,24 @@
     "www.gazeteanadolu.com": [
       "https://www.gazeteanadolu.com/rss",
       "https://www.gazeteanadolu.com/rss.xml",
-      "https://www.gazeteanadolu.com/rss_1-temmuz-31-temmuz-1949_34.xml",
       "https://www.gazeteanadolu.com/rss_karaman-tanitim_31.xml",
-      "https://www.gazeteanadolu.com/rss_tarihi-sahsiyetler_28.xml"
+      "https://www.gazeteanadolu.com/rss_tarihi-sahsiyetler_28.xml",
+      "https://www.gazeteanadolu.com/rss_1-temmuz-31-temmuz-1949_34.xml"
     ],
     "www.gazetepencere.com": [
       "https://www.gazetepencere.com/service/rss.php"
     ],
     "www.gercekhaberci.com": [
-      "https://www.gercekhaberci.com/makaleler.xml",
       "https://www.gercekhaberci.com/rss",
       "https://www.gercekhaberci.com/rss.xml",
+      "https://www.gercekhaberci.com/makaleler.xml",
+      "https://www.gercekhaberci.com/rss_spor_4.xml",
       "https://www.gercekhaberci.com/rss/category/asayis",
       "https://www.gercekhaberci.com/rss/category/dunya",
       "https://www.gercekhaberci.com/rss/category/egitim",
-      "https://www.gercekhaberci.com/rss/category/ekonomi",
-      "https://www.gercekhaberci.com/rss/category/gundem",
-      "https://www.gercekhaberci.com/rss/category/izmir",
-      "https://www.gercekhaberci.com/rss/category/magazin",
-      "https://www.gercekhaberci.com/rss/category/medya",
-      "https://www.gercekhaberci.com/rss/category/saglik",
-      "https://www.gercekhaberci.com/rss/category/siyaset",
-      "https://www.gercekhaberci.com/rss/category/spor",
-      "https://www.gercekhaberci.com/rss/category/teknoloji",
-      "https://www.gercekhaberci.com/rss_asayis_10.xml",
-      "https://www.gercekhaberci.com/rss_dunya_2.xml",
-      "https://www.gercekhaberci.com/rss_egitim_12.xml",
-      "https://www.gercekhaberci.com/rss_ekonomi_1.xml",
-      "https://www.gercekhaberci.com/rss_gundem_5.xml",
-      "https://www.gercekhaberci.com/rss_izmir_9.xml",
-      "https://www.gercekhaberci.com/rss_kultur-sanat_8.xml",
-      "https://www.gercekhaberci.com/rss_magazin_3.xml",
-      "https://www.gercekhaberci.com/rss_medya_16.xml",
-      "https://www.gercekhaberci.com/rss_roportaj_15.xml",
-      "https://www.gercekhaberci.com/rss_saglik_7.xml",
-      "https://www.gercekhaberci.com/rss_siyaset_6.xml",
-      "https://www.gercekhaberci.com/rss_spor_4.xml",
-      "https://www.gercekhaberci.com/rss_teknoloji_13.xml",
-      "https://www.gercekhaberci.com/rss_yasam_14.xml"
+      "https://www.gercekhaberci.com/rss/category/ekonomi"
     ],
     "www.gercekizmir.com": [
-      "http://www.gercekizmir.com/sondakika.xml",
       "https://www.gercekizmir.com/sondakika.xml"
     ],
     "www.getmidas.com": [
@@ -1853,51 +1018,28 @@
     "www.gzt.com": [
       "https://www.gzt.com/rss"
     ],
-    "www.haber7.com": [
-      "https://i12.haber7.net/sondakika/newsstand/latest.xml"
-    ],
     "www.haberinnabzi.com": [
       "https://www.haberinnabzi.com/service/rss.php"
     ],
     "www.haberler.com": [
+      "https://rss.haberler.com/RssNew.aspx",
+      "https://rss.haberler.com/rss.asp",
+      "https://rss.haberler.com/rssnew.aspx?kategori=dunya",
+      "https://rss.haberler.com/rssnew.aspx?konu=hurriyet",
       "http://rss.haberler.com/rss.asp?kategori=antalya",
       "http://rss.haberler.com/rss.asp?kategori=dunya",
       "http://rss.haberler.com/rss.asp?kategori=ekonomi",
-      "http://rss.haberler.com/rss.asp?kategori=sondakika",
-      "http://rss.haberler.com/rsskonu.asp?konu=hurriyet",
-      "http://rss.haberler.com/rsskonu.asp?konu=milliyet",
-      "https://rss.haberler.com/RssNew.aspx",
-      "https://rss.haberler.com/rss.asp",
-      "https://rss.haberler.com/rssnew.aspx",
-      "https://rss.haberler.com/rssnew.aspx?kategori=dunya",
-      "https://rss.haberler.com/rssnew.aspx?konu=hurriyet"
+      "http://rss.haberler.com/rss.asp?kategori=sondakika"
     ],
     "www.haberturk.com": [
-      "https://www.haberturk.com/haberturk.xml",
       "https://www.haberturk.com/rss",
+      "https://www.haberturk.com/haberturk.xml",
       "https://www.haberturk.com/rss/ekonomi.xml",
-      "https://www.haberturk.com/rss/kategori/astroloji.xml",
-      "https://www.haberturk.com/rss/kategori/dunya.xml",
-      "https://www.haberturk.com/rss/kategori/gida.xml",
-      "https://www.haberturk.com/rss/kategori/gundem.xml",
-      "https://www.haberturk.com/rss/kategori/is-yasam.xml",
-      "https://www.haberturk.com/rss/kategori/kadin.xml",
-      "https://www.haberturk.com/rss/kategori/kitap.xml",
-      "https://www.haberturk.com/rss/kategori/kultur-sanat.xml",
-      "https://www.haberturk.com/rss/kategori/medya.xml",
-      "https://www.haberturk.com/rss/kategori/otomobil.xml",
-      "https://www.haberturk.com/rss/kategori/saglik.xml",
-      "https://www.haberturk.com/rss/kategori/sinema.xml",
-      "https://www.haberturk.com/rss/kategori/siyaset.xml",
-      "https://www.haberturk.com/rss/kategori/tatil.xml",
-      "https://www.haberturk.com/rss/kategori/teknoloji.xml",
-      "https://www.haberturk.com/rss/kategori/video.xml",
-      "https://www.haberturk.com/rss/kategori/yasam.xml",
-      "https://www.haberturk.com/rss/kategori/yazarlar.xml",
       "https://www.haberturk.com/rss/magazin.xml",
       "https://www.haberturk.com/rss/manset.xml",
       "https://www.haberturk.com/rss/spor.xml",
-      "https://www.haberturk.com/rss/yerel-haberler.xml"
+      "https://www.haberturk.com/rss/kategori/dunya.xml",
+      "https://www.haberturk.com/rss/kategori/gida.xml"
     ],
     "www.halk54.com": [
       "https://www.halk54.com/rss"
@@ -1918,71 +1060,43 @@
       "https://www.karshakimiyet.com/service/rss.php"
     ],
     "www.kesinkarar.com": [
+      "https://www.kesinkarar.com/rss/news",
       "https://www.kesinkarar.com/rss/categorynews/alaca",
       "https://www.kesinkarar.com/rss/categorynews/asayis",
       "https://www.kesinkarar.com/rss/categorynews/bayat",
       "https://www.kesinkarar.com/rss/categorynews/bogazkale",
       "https://www.kesinkarar.com/rss/categorynews/dodurga",
       "https://www.kesinkarar.com/rss/categorynews/egitim",
-      "https://www.kesinkarar.com/rss/categorynews/ekonomi",
-      "https://www.kesinkarar.com/rss/categorynews/genel",
-      "https://www.kesinkarar.com/rss/categorynews/gundem",
-      "https://www.kesinkarar.com/rss/categorynews/ilce-haberleri",
-      "https://www.kesinkarar.com/rss/categorynews/iskilip",
-      "https://www.kesinkarar.com/rss/categorynews/kargi",
-      "https://www.kesinkarar.com/rss/categorynews/lacin",
-      "https://www.kesinkarar.com/rss/categorynews/mecitozu",
-      "https://www.kesinkarar.com/rss/categorynews/oguzlar",
-      "https://www.kesinkarar.com/rss/categorynews/ortakoy",
-      "https://www.kesinkarar.com/rss/categorynews/osmancik",
-      "https://www.kesinkarar.com/rss/categorynews/resmi-ilan",
-      "https://www.kesinkarar.com/rss/categorynews/saglik",
-      "https://www.kesinkarar.com/rss/categorynews/siyaset",
-      "https://www.kesinkarar.com/rss/categorynews/spor",
-      "https://www.kesinkarar.com/rss/categorynews/sungurlu",
-      "https://www.kesinkarar.com/rss/categorynews/ugurludag",
-      "https://www.kesinkarar.com/rss/categorynews/ulusal",
-      "https://www.kesinkarar.com/rss/categorynews/yasam",
-      "https://www.kesinkarar.com/rss/news"
+      "https://www.kesinkarar.com/rss/categorynews/ekonomi"
     ],
     "www.kibrispostasi.com": [
       "https://www.kibrispostasi.com/rss.xml?cat=35"
     ],
     "www.kibristurk.com": [
-      "http://www.kibristurk.com/rss",
       "https://www.kibristurk.com/rss"
     ],
     "www.konhaber.com": [
       "https://www.konhaber.com/rss/"
     ],
     "www.kulahaber.net": [
-      "https://www.kulahaber.net/makaleler.xml",
       "https://www.kulahaber.net/rss.xml",
+      "https://www.kulahaber.net/makaleler.xml",
       "https://www.kulahaber.net/rss_asayis_175.xml",
       "https://www.kulahaber.net/rss_egitim_3.xml",
-      "https://www.kulahaber.net/rss_guncel-kula-haber_7.xml",
-      "https://www.kulahaber.net/rss_resmi-ilan_176.xml",
       "https://www.kulahaber.net/rss_saglik_6.xml",
       "https://www.kulahaber.net/rss_siyaset_4.xml",
-      "https://www.kulahaber.net/rss_spor_5.xml"
+      "https://www.kulahaber.net/rss_spor_5.xml",
+      "https://www.kulahaber.net/rss_guncel-kula-haber_7.xml"
     ],
     "www.lalehaber.com": [
       "https://www.lalehaber.com/rss.xml",
       "https://www.lalehaber.com/rss/asayis.xml",
-      "https://www.lalehaber.com/rss/belediyeler.xml",
       "https://www.lalehaber.com/rss/egitim.xml",
       "https://www.lalehaber.com/rss/guncel.xml",
       "https://www.lalehaber.com/rss/ilceler.xml",
-      "https://www.lalehaber.com/rss/kultur-sanat.xml",
       "https://www.lalehaber.com/rss/magazin.xml",
       "https://www.lalehaber.com/rss/nevsehir.xml",
-      "https://www.lalehaber.com/rss/saglik.xml",
-      "https://www.lalehaber.com/rss/siyaset.xml",
-      "https://www.lalehaber.com/rss/sizden_gelenler.xml",
-      "https://www.lalehaber.com/rss/spor.xml",
-      "https://www.lalehaber.com/rss/turizm.xml",
-      "https://www.lalehaber.com/rss/turkiye_gundemi.xml",
-      "https://www.lalehaber.com/rss/vefat.xml"
+      "https://www.lalehaber.com/rss/saglik.xml"
     ],
     "www.lojiport.com": [
       "https://www.lojiport.com/service/rss.php"
@@ -1991,37 +1105,14 @@
       "https://www.magazinci.com/rss"
     ],
     "www.manisamansetgazetesi.com": [
-      "http://www.manisamansetgazetesi.com/rss/asayis-1",
-      "http://www.manisamansetgazetesi.com/rss/cevre-3",
-      "http://www.manisamansetgazetesi.com/rss/dunya-4",
-      "http://www.manisamansetgazetesi.com/rss/egitim-5",
-      "http://www.manisamansetgazetesi.com/rss/ekonomi-6",
-      "http://www.manisamansetgazetesi.com/rss/genel-0",
-      "http://www.manisamansetgazetesi.com/rss/genel-7",
-      "http://www.manisamansetgazetesi.com/rss/gundem-8",
-      "http://www.manisamansetgazetesi.com/rss/kultur-9",
-      "http://www.manisamansetgazetesi.com/rss/manisa-haberleri-177",
-      "http://www.manisamansetgazetesi.com/rss/ozel-haber-178",
-      "http://www.manisamansetgazetesi.com/rss/resmi-ilan-176",
-      "http://www.manisamansetgazetesi.com/rss/teknoloji-50",
-      "http://www.manisamansetgazetesi.com/rss/yasam-44",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/asayis",
+      "https://www.manisamansetgazetesi.com/rss/news",
       "https://www.manisamansetgazetesi.com/rss/categorynews/cevre",
       "https://www.manisamansetgazetesi.com/rss/categorynews/dunya",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/egitim",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/ekonomi",
       "https://www.manisamansetgazetesi.com/rss/categorynews/genel",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/gundem",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/kultur",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/magazin",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/manisa-haberleri",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/ozel-haber",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/politika",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/resmi-ilan",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/saglik",
       "https://www.manisamansetgazetesi.com/rss/categorynews/spor",
-      "https://www.manisamansetgazetesi.com/rss/categorynews/teknoloji",
-      "https://www.manisamansetgazetesi.com/rss/news"
+      "https://www.manisamansetgazetesi.com/rss/categorynews/asayis",
+      "https://www.manisamansetgazetesi.com/rss/categorynews/egitim",
+      "https://www.manisamansetgazetesi.com/rss/categorynews/ekonomi"
     ],
     "www.medyagazete.com": [
       "https://www.medyagazete.com/rss/asayis-332",
@@ -2031,107 +1122,20 @@
       "https://www.medyagazete.com/rss/ekonomi-317",
       "https://www.medyagazete.com/rss/genel-0",
       "https://www.medyagazete.com/rss/guncel-309",
-      "https://www.medyagazete.com/rss/kultur-sanat-208",
-      "https://www.medyagazete.com/rss/magazin-382",
-      "https://www.medyagazete.com/rss/politika-326",
-      "https://www.medyagazete.com/rss/saglik-8",
-      "https://www.medyagazete.com/rss/spor-5",
-      "https://www.medyagazete.com/rss/tanitimlar-320",
-      "https://www.medyagazete.com/rss/teknoloji-202",
-      "https://www.medyagazete.com/rss/yasam-322",
-      "https://www.medyagazete.com/rss/yerel-212"
+      "https://www.medyagazete.com/rss/magazin-382"
     ],
     "www.muglayenigun.com": [
       "https://www.muglayenigun.com/feed/"
     ],
     "www.mygazete.com": [
-      "https://www.mygazete.com/makaleler.xml",
       "https://www.mygazete.com/rss.xml",
+      "https://www.mygazete.com/makaleler.xml",
       "https://www.mygazete.com/rss_adana_220.xml",
-      "https://www.mygazete.com/rss_advertorial-haber_86694.xml",
-      "https://www.mygazete.com/rss_afyonkarahisar_225.xml",
       "https://www.mygazete.com/rss_akseki_185.xml",
       "https://www.mygazete.com/rss_aksu_195.xml",
       "https://www.mygazete.com/rss_alanya_182.xml",
       "https://www.mygazete.com/rss_ankara_221.xml",
-      "https://www.mygazete.com/rss_antalya_151.xml",
-      "https://www.mygazete.com/rss_asayis_171.xml",
-      "https://www.mygazete.com/rss_balikesir_217.xml",
-      "https://www.mygazete.com/rss_batman_247.xml",
-      "https://www.mygazete.com/rss_bayburt_243.xml",
-      "https://www.mygazete.com/rss_bilecik_240.xml",
-      "https://www.mygazete.com/rss_bitlis_216.xml",
-      "https://www.mygazete.com/rss_canakkale_244.xml",
-      "https://www.mygazete.com/rss_corum_261.xml",
-      "https://www.mygazete.com/rss_dosemealti_198.xml",
-      "https://www.mygazete.com/rss_dunya_158.xml",
-      "https://www.mygazete.com/rss_duzce_265.xml",
-      "https://www.mygazete.com/rss_edirne_246.xml",
-      "https://www.mygazete.com/rss_egitim_159.xml",
-      "https://www.mygazete.com/rss_ekonomi_156.xml",
-      "https://www.mygazete.com/rss_elazig_273.xml",
-      "https://www.mygazete.com/rss_elmali_194.xml",
-      "https://www.mygazete.com/rss_erzincan_234.xml",
-      "https://www.mygazete.com/rss_erzurum_229.xml",
-      "https://www.mygazete.com/rss_eskisehir_222.xml",
-      "https://www.mygazete.com/rss_gaziantep_239.xml",
-      "https://www.mygazete.com/rss_gazipasa_199.xml",
-      "https://www.mygazete.com/rss_giresun_262.xml",
-      "https://www.mygazete.com/rss_gumushane_267.xml",
-      "https://www.mygazete.com/rss_guncel_1.xml",
-      "https://www.mygazete.com/rss_gundem_150.xml",
-      "https://www.mygazete.com/rss_hakkari_230.xml",
-      "https://www.mygazete.com/rss_istanbul_260.xml",
-      "https://www.mygazete.com/rss_izmir_214.xml",
-      "https://www.mygazete.com/rss_karabuk_227.xml",
-      "https://www.mygazete.com/rss_kars_252.xml",
-      "https://www.mygazete.com/rss_kas_190.xml",
-      "https://www.mygazete.com/rss_kastamonu_270.xml",
-      "https://www.mygazete.com/rss_kayseri_233.xml",
-      "https://www.mygazete.com/rss_kemer_180.xml",
-      "https://www.mygazete.com/rss_kepez_181.xml",
-      "https://www.mygazete.com/rss_kilis_242.xml",
-      "https://www.mygazete.com/rss_kocaeli_253.xml",
-      "https://www.mygazete.com/rss_konya_254.xml",
-      "https://www.mygazete.com/rss_konyaalti_188.xml",
-      "https://www.mygazete.com/rss_korkuteli_191.xml",
-      "https://www.mygazete.com/rss_kultur-sanat_27067.xml",
-      "https://www.mygazete.com/rss_kutahya_237.xml",
-      "https://www.mygazete.com/rss_magazin_149.xml",
-      "https://www.mygazete.com/rss_malatya_236.xml",
-      "https://www.mygazete.com/rss_manavgat_184.xml",
-      "https://www.mygazete.com/rss_manisa_245.xml",
-      "https://www.mygazete.com/rss_mardin_258.xml",
-      "https://www.mygazete.com/rss_mersin_218.xml",
-      "https://www.mygazete.com/rss_mugla_264.xml",
-      "https://www.mygazete.com/rss_muratpasa_186.xml",
-      "https://www.mygazete.com/rss_mus_232.xml",
-      "https://www.mygazete.com/rss_nevsehir_235.xml",
-      "https://www.mygazete.com/rss_ordu_255.xml",
-      "https://www.mygazete.com/rss_osmaniye_269.xml",
-      "https://www.mygazete.com/rss_ozel-haber_169.xml",
-      "https://www.mygazete.com/rss_politika_155.xml",
-      "https://www.mygazete.com/rss_resmi-reklamlar_86674.xml",
-      "https://www.mygazete.com/rss_rize_251.xml",
-      "https://www.mygazete.com/rss_roportaj-2_148.xml",
-      "https://www.mygazete.com/rss_saglik_164.xml",
-      "https://www.mygazete.com/rss_sakarya_256.xml",
-      "https://www.mygazete.com/rss_samsun_238.xml",
-      "https://www.mygazete.com/rss_serik_183.xml",
-      "https://www.mygazete.com/rss_sinop_231.xml",
-      "https://www.mygazete.com/rss_sivas_223.xml",
-      "https://www.mygazete.com/rss_spor_153.xml",
-      "https://www.mygazete.com/rss_tekirdag_224.xml",
-      "https://www.mygazete.com/rss_teknoloji_154.xml",
-      "https://www.mygazete.com/rss_tokat_274.xml",
-      "https://www.mygazete.com/rss_trabzon_271.xml",
-      "https://www.mygazete.com/rss_turizm_157.xml",
-      "https://www.mygazete.com/rss_usak_266.xml",
-      "https://www.mygazete.com/rss_van_226.xml",
-      "https://www.mygazete.com/rss_yalova_268.xml",
-      "https://www.mygazete.com/rss_yasam_152.xml",
-      "https://www.mygazete.com/rss_yozgat_215.xml",
-      "https://www.mygazete.com/rss_zonguldak_249.xml"
+      "https://www.mygazete.com/rss_antalya_151.xml"
     ],
     "www.ntvspor.net": [
       "https://www.ntvspor.net/rss/anasayfa"
@@ -2143,40 +1147,14 @@
       "https://www.oggusto.com/rss/all.xml"
     ],
     "www.oncusehir.com": [
-      "https://www.oncusehir.com/makaleler.xml",
       "https://www.oncusehir.com/rss.xml",
+      "https://www.oncusehir.com/makaleler.xml",
       "https://www.oncusehir.com/rss_asayis_5.xml",
       "https://www.oncusehir.com/rss_aydin_55.xml",
-      "https://www.oncusehir.com/rss_bayrakli_513.xml",
-      "https://www.oncusehir.com/rss_belediyeler_53.xml",
-      "https://www.oncusehir.com/rss_bornova_511.xml",
       "https://www.oncusehir.com/rss_buca_509.xml",
-      "https://www.oncusehir.com/rss_cevre-ve-doga-haberleri_507.xml",
       "https://www.oncusehir.com/rss_cigli_515.xml",
-      "https://www.oncusehir.com/rss_dunya-haberleri_6.xml",
-      "https://www.oncusehir.com/rss_ege-haber_504.xml",
-      "https://www.oncusehir.com/rss_ege-haberleri_502.xml",
-      "https://www.oncusehir.com/rss_egitim-haberleri_13.xml",
       "https://www.oncusehir.com/rss_ekonomi_9.xml",
-      "https://www.oncusehir.com/rss_gundem_10.xml",
-      "https://www.oncusehir.com/rss_izmir-ege-haberler_503.xml",
-      "https://www.oncusehir.com/rss_karsiyaka_514.xml",
-      "https://www.oncusehir.com/rss_konak_510.xml",
-      "https://www.oncusehir.com/rss_kooperatif-haberleri_506.xml",
-      "https://www.oncusehir.com/rss_kovid_508.xml",
-      "https://www.oncusehir.com/rss_kultur_15.xml",
-      "https://www.oncusehir.com/rss_magazin_2.xml",
-      "https://www.oncusehir.com/rss_manisa_54.xml",
-      "https://www.oncusehir.com/rss_oncusehir-tv_512.xml",
-      "https://www.oncusehir.com/rss_ozel-haberler_501.xml",
-      "https://www.oncusehir.com/rss_resmi-ilanlar_45.xml",
-      "https://www.oncusehir.com/rss_saglik_12.xml",
-      "https://www.oncusehir.com/rss_sanat_18.xml",
-      "https://www.oncusehir.com/rss_spor-haberleri_3.xml",
-      "https://www.oncusehir.com/rss_teknoloji_14.xml",
-      "https://www.oncusehir.com/rss_turizm_21.xml",
-      "https://www.oncusehir.com/rss_yasam_16.xml",
-      "https://www.oncusehir.com/rss_yerel_7.xml"
+      "https://www.oncusehir.com/rss_gundem_10.xml"
     ],
     "www.otoajanda.com": [
       "https://www.otoajanda.com/feed/"
@@ -2215,23 +1193,18 @@
       "https://www.sivasekspres.com/service/rss.php"
     ],
     "www.sondakika.com": [
-      "http://rss.sondakika.com/rss.asp",
-      "http://rss.sondakika.com/rss_standart.asp",
-      "https://rss.haberler.com/RssNew.aspx",
-      "https://rss.haberler.com/rss.asp",
-      "https://rss.haberler.com/rssnew.aspx",
       "https://rss.sondakika.com/rss.asp?kategori=coin",
-      "https://rss.sondakika.com/rss.asp?kategori=guncel"
+      "https://rss.sondakika.com/rss.asp?kategori=guncel",
+      "http://rss.sondakika.com/rss.asp",
+      "http://rss.sondakika.com/rss_standart.asp"
     ],
     "www.sporx.com": [
       "https://www.sporx.com/_xml/rss.php"
     ],
     "www.tamindir.com": [
-      "http://feeds.feedburner.com/tamindir/stream",
       "https://feeds.feedburner.com/tamindir/stream"
     ],
     "www.technopat.net": [
-      "https://feedpress.me/technopat",
       "https://www.technopat.net/feed/",
       "https://www.technopat.net/oyun/feed/",
       "https://www.technopat.net/sosyal/bolum/-/index.rss",
@@ -2244,8 +1217,8 @@
       "https://www.teknoburada.net/feed/"
     ],
     "www.teknolojioku.com": [
-      "https://feeds.feedburner.com/teknolojiokucom",
-      "https://www.teknolojioku.com/export/rss"
+      "https://www.teknolojioku.com/export/rss",
+      "https://feeds.feedburner.com/teknolojiokucom"
     ],
     "www.tgrthaber.com": [
       "https://www.tgrthaber.com/rss/manset"
@@ -2257,7 +1230,6 @@
       "https://www.theportugalnews.com/rss"
     ],
     "www.tr724.com": [
-      "http://www.tr724.com/feed/",
       "https://www.tr724.com/feed/"
     ],
     "www.trthaber.com": [
@@ -2279,23 +1251,14 @@
       "https://www.turizmguncel.com/rss/yazarlar"
     ],
     "www.turkelihaber.com": [
-      "https://www.turkelihaber.com/makaleler.xml",
       "https://www.turkelihaber.com/rss.xml",
-      "https://www.turkelihaber.com/rss_asayis_1.xml",
-      "https://www.turkelihaber.com/rss_bilim-ve-teknoloji_2.xml",
+      "https://www.turkelihaber.com/makaleler.xml",
       "https://www.turkelihaber.com/rss_cevre_3.xml",
       "https://www.turkelihaber.com/rss_dunya_4.xml",
-      "https://www.turkelihaber.com/rss_egitim_5.xml",
-      "https://www.turkelihaber.com/rss_ekonomi_6.xml",
       "https://www.turkelihaber.com/rss_genel_7.xml",
-      "https://www.turkelihaber.com/rss_gundem_8.xml",
-      "https://www.turkelihaber.com/rss_kultur-sanat_9.xml",
-      "https://www.turkelihaber.com/rss_magazin_10.xml",
-      "https://www.turkelihaber.com/rss_politika_11.xml",
-      "https://www.turkelihaber.com/rss_saglik_12.xml",
       "https://www.turkelihaber.com/rss_spor_13.xml",
-      "https://www.turkelihaber.com/rss_yerel_14.xml",
-      "https://www.turkelihaber.com/sondakika.xml"
+      "https://www.turkelihaber.com/sondakika.xml",
+      "https://www.turkelihaber.com/rss_asayis_1.xml"
     ],
     "www.turkiyeturizm.com": [
       "https://www.turkiyeturizm.com/rss/"
@@ -2304,15 +1267,14 @@
       "https://turkmenportal.com/rss"
     ],
     "www.turkmmo.com": [
-      "https://www.turkmmo.com/feed",
-      "https://www.turkmmo.com/feed/"
+      "https://www.turkmmo.com/feed"
     ],
     "www.uncut.co.uk": [
-      "https://www.uncut.co.uk/category/features/blogs/feed/",
-      "https://www.uncut.co.uk/features/blogs/feed/",
-      "https://www.uncut.co.uk/feed/",
       "https://www.uncut.co.uk/news/feed/",
-      "https://www.uncut.co.uk/reviews/feed/"
+      "https://www.uncut.co.uk/feed/",
+      "https://www.uncut.co.uk/features/blogs/feed/",
+      "https://www.uncut.co.uk/reviews/feed/",
+      "https://www.uncut.co.uk/category/features/blogs/feed/"
     ],
     "www.uplifers.com": [
       "https://www.uplifers.com/feed/"
@@ -2327,8 +1289,8 @@
       "https://www.webaslan.com/_xml/rss.php"
     ],
     "www.webtekno.com": [
-      "https://feeds.feedburner.com/webteknocom",
       "https://www.webtekno.com/rss.xml",
+      "https://feeds.feedburner.com/webteknocom",
       "https://www.webtekno.com/rss/kripto-para/en-yeniler.xml",
       "https://www.webtekno.com/rss/oyun/en-cok-okunanlar.xml",
       "https://www.webtekno.com/rss/oyun/en-yeniler.xml"
@@ -2340,52 +1302,23 @@
       "https://www.yalovagazetesi.com/rss"
     ],
     "www.yeniduzen.com": [
-      "http://www.yeniduzen.com/rss/",
       "https://www.yeniduzen.com/rss/"
     ],
     "yalovagazetesi.com": [
       "https://www.yalovagazetesi.com/rss"
     ],
     "yeniduzen.com": [
-      "http://www.yeniduzen.com/rss/",
       "https://www.yeniduzen.com/rss/"
     ],
     "yesilgazete.org": [
+      "https://yesilgazete.org/blog/kategori/news/feed/",
+      "https://yesilgazete.org/feed/",
       "https://yesilgazete.org/blog/etiket/akbelen/feed/",
       "https://yesilgazete.org/blog/etiket/ikizdere/feed/",
       "https://yesilgazete.org/blog/etiket/ilic-faciasi/feed/",
       "https://yesilgazete.org/blog/etiket/kanal-istanbul/feed/",
       "https://yesilgazete.org/blog/etiket/kaz-daglari/feed/",
-      "https://yesilgazete.org/blog/kategori/2023-kahramanmaras-depremi/feed/",
-      "https://yesilgazete.org/blog/kategori/cop/cop29-cop/feed/",
-      "https://yesilgazete.org/blog/kategori/dunyadan/avrupada-yesil-dalga/feed/",
-      "https://yesilgazete.org/blog/kategori/dunyadan/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/egitim/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/ekonomi-haber/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/emek/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/ifade-ozgurlugu/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/saglik/cinsel-saglik/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/saglik/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/spor/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/turkiye/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/ulasim/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/yasam/bilim-teknoloji/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/yasam/medyainternet/feed/",
-      "https://yesilgazete.org/blog/kategori/haber/yerel/feed/",
-      "https://yesilgazete.org/blog/kategori/insan-haklari/feed/",
-      "https://yesilgazete.org/blog/kategori/kitap/feed/",
-      "https://yesilgazete.org/blog/kategori/manset/editorun-sectikleri/feed/",
-      "https://yesilgazete.org/blog/kategori/news/feed/",
-      "https://yesilgazete.org/blog/kategori/sanat/feed/",
-      "https://yesilgazete.org/blog/kategori/yesil-gundem/ekoloji/doga-mucadelesi/feed/",
-      "https://yesilgazete.org/blog/kategori/yesil-gundem/ekoloji/ekolojikyasam/feed/",
-      "https://yesilgazete.org/blog/kategori/yesil-gundem/ekoloji/feed/",
-      "https://yesilgazete.org/blog/kategori/yesil-gundem/enerji/feed/",
-      "https://yesilgazete.org/blog/kategori/yesil-gundem/hayvanhaklari/feed/",
-      "https://yesilgazete.org/blog/kategori/yesil-gundem/iklimkrizi/feed/",
-      "https://yesilgazete.org/blog/kategori/yesil-gundem/kent/feed/",
-      "https://yesilgazete.org/blog/kategori/yesil-gundem/tarimgida/feed/",
-      "https://yesilgazete.org/feed/"
+      "https://yesilgazete.org/blog/kategori/cop/cop29-cop/feed/"
     ],
     "yetkinreport.com": [
       "https://yetkinreport.com/feed/"

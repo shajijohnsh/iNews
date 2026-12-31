@@ -1,8 +1,8 @@
 {
   "country_code": "GH",
   "language_code": "EN",
-  "total_domains": 111,
-  "total_feeds": 593,
+  "total_domains": 109,
+  "total_feeds": 285,
   "feeds": {
     "3news.com": [
       "https://3news.com/feed.xml",
@@ -10,16 +10,13 @@
     ],
     "aci.aero": [
       "https://aci.aero/feed/",
-      "https://blog.aci.aero/category/accessibility-and-facilitation/feed/",
+      "https://blog.aci.aero/feed/",
       "https://blog.aci.aero/category/airport-it/feed/",
       "https://blog.aci.aero/category/airport-security/feed/",
       "https://blog.aci.aero/category/championing-change/feed/",
       "https://blog.aci.aero/category/customer-experience/feed/",
       "https://blog.aci.aero/category/cybersecurity/feed/",
-      "https://blog.aci.aero/category/environment-and-sustainability/feed/",
-      "https://blog.aci.aero/category/future-trends/feed/",
-      "https://blog.aci.aero/category/interviews-and-messages/feed/",
-      "https://blog.aci.aero/feed/"
+      "https://blog.aci.aero/category/future-trends/feed/"
     ],
     "adomonline.com": [
       "https://www.adomonline.com/feed/"
@@ -35,69 +32,41 @@
       "https://ameyawdebrah.com/ghana-celebrity-news/feed/"
     ],
     "automotive-iq.com": [
+      "https://www.automotive-iq.com/rss/news",
+      "https://www.automotive-iq.com/rss/news-trends",
       "https://www.automotive-iq.com/rss/articles",
       "https://www.automotive-iq.com/rss/books",
-      "https://www.automotive-iq.com/rss/case-studies",
-      "https://www.automotive-iq.com/rss/categories/autonomous-drive",
-      "https://www.automotive-iq.com/rss/categories/car-body-and-materials",
-      "https://www.automotive-iq.com/rss/categories/chassis-systems",
-      "https://www.automotive-iq.com/rss/categories/connected-car",
-      "https://www.automotive-iq.com/rss/categories/cybersecurity",
-      "https://www.automotive-iq.com/rss/categories/electrics-electronics",
-      "https://www.automotive-iq.com/rss/categories/functional-safety",
-      "https://www.automotive-iq.com/rss/categories/generative-ai",
-      "https://www.automotive-iq.com/rss/categories/hydrogen",
-      "https://www.automotive-iq.com/rss/categories/industry-reports",
-      "https://www.automotive-iq.com/rss/categories/powertrain",
-      "https://www.automotive-iq.com/rss/categories/thermal-management",
       "https://www.automotive-iq.com/rss/columns",
       "https://www.automotive-iq.com/rss/editorials",
       "https://www.automotive-iq.com/rss/events",
-      "https://www.automotive-iq.com/rss/how-to-guides",
-      "https://www.automotive-iq.com/rss/infographics",
-      "https://www.automotive-iq.com/rss/interviews",
-      "https://www.automotive-iq.com/rss/news",
-      "https://www.automotive-iq.com/rss/news-trends",
-      "https://www.automotive-iq.com/rss/post-show-reports",
-      "https://www.automotive-iq.com/rss/presentations",
-      "https://www.automotive-iq.com/rss/questions",
-      "https://www.automotive-iq.com/rss/reports",
-      "https://www.automotive-iq.com/rss/surveys",
-      "https://www.automotive-iq.com/rss/videos",
-      "https://www.automotive-iq.com/rss/webinars",
-      "https://www.automotive-iq.com/rss/whitepapers"
+      "https://www.automotive-iq.com/rss/interviews"
     ],
     "bethesdamagazine.com": [
-      "https://bethesdamagazine.com/feed/",
       "https://bethesdamagazine.com/tag/news/feed/",
-      "https://bethesdamagazine.com:443/feed/",
-      "https://moco360.media/feed/"
+      "https://bethesdamagazine.com/feed/"
     ],
     "bf.usembassy.gov": [
       "https://bf.usembassy.gov/feed/"
     ],
     "blog.aci.aero": [
-      "https://blog.aci.aero/category/accessibility-and-facilitation/feed/",
+      "https://blog.aci.aero/feed/",
       "https://blog.aci.aero/category/airport-it/feed/",
       "https://blog.aci.aero/category/championing-change/feed/",
       "https://blog.aci.aero/category/customer-experience/feed/",
       "https://blog.aci.aero/category/cybersecurity/feed/",
+      "https://blog.aci.aero/category/accessibility-and-facilitation/feed/",
       "https://blog.aci.aero/category/environment-and-sustainability/feed/",
-      "https://blog.aci.aero/category/interviews-and-messages/feed/",
-      "https://blog.aci.aero/feed/"
+      "https://blog.aci.aero/category/interviews-and-messages/feed/"
     ],
     "blog.inshorts.com": [
+      "https://blog.inshorts.com/feed/",
+      "https://blog.inshorts.com/tag/poll/feed/",
       "https://blog.inshorts.com/author/prakharinshorts/feed/",
       "https://blog.inshorts.com/author/publicappteam/feed/",
       "https://blog.inshorts.com/author/trishanayyar/feed/",
       "https://blog.inshorts.com/category/announcements/feed/",
       "https://blog.inshorts.com/category/careers/feed/",
-      "https://blog.inshorts.com/category/cricket/feed/",
-      "https://blog.inshorts.com/category/employee-speak/feed/",
-      "https://blog.inshorts.com/category/olympics/feed/",
-      "https://blog.inshorts.com/category/uncategorized/feed/",
-      "https://blog.inshorts.com/feed/",
-      "https://blog.inshorts.com/tag/poll/feed/"
+      "https://blog.inshorts.com/category/cricket/feed/"
     ],
     "businessalabama.com": [
       "https://businessalabama.com/feed/",
@@ -111,17 +80,17 @@
       "https://www.businessdailyafrica.com/service/rss/bd/4184516/feed.rss"
     ],
     "businessden.com": [
-      "https://businessden.com/blog/feed/",
-      "https://businessden.com/feed/"
+      "https://businessden.com/feed/",
+      "https://businessden.com/blog/feed/"
     ],
     "cdn.ghanaweb.com": [
       "https://cdn.ghanaweb.com/feed/newsfeed.xml"
     ],
     "chicago.suntimes.com": [
-      "https://chicago.suntimes.com/rss/best-movies-podcast/index.xml",
-      "https://chicago.suntimes.com/rss/front-page/index.xml",
       "https://chicago.suntimes.com/rss/index.xml",
-      "https://chicago.suntimes.com/rss/motive-podcast/index.xml"
+      "https://chicago.suntimes.com/rss/front-page/index.xml",
+      "https://chicago.suntimes.com/rss/motive-podcast/index.xml",
+      "https://chicago.suntimes.com/rss/best-movies-podcast/index.xml"
     ],
     "citinewsroom.com": [
       "https://citinewsroom.com/feed/"
@@ -136,66 +105,20 @@
       "https://energycapitalpower.com/feed/"
     ],
     "feeds.foxbusiness.com": [
-      "http://feeds.foxbusiness.com/foxbusiness/investing/mixed",
       "http://feeds.foxbusiness.com/foxbusiness/latest",
+      "http://feeds.foxbusiness.com/foxbusiness/investing/mixed",
       "http://feeds.foxbusiness.com/foxbusiness/leaders",
       "http://feeds.foxbusiness.com/foxbusiness/video"
     ],
     "fox2detroit.com": [
       "https://www.fox2detroit.com/latest.xml",
-      "https://www.fox2detroit.com/rss/category/about-us",
-      "https://www.fox2detroit.com/rss/category/airport-delays",
-      "https://www.fox2detroit.com/rss/category/closed-captions",
-      "https://www.fox2detroit.com/rss/category/closings",
-      "https://www.fox2detroit.com/rss/category/contact-us",
-      "https://www.fox2detroit.com/rss/category/contests",
-      "https://www.fox2detroit.com/rss/category/fox-2-weather-app",
       "https://www.fox2detroit.com/rss/category/local-news",
-      "https://www.fox2detroit.com/rss/category/money-saver",
-      "https://www.fox2detroit.com/rss/category/mug-contest",
       "https://www.fox2detroit.com/rss/category/national-news",
       "https://www.fox2detroit.com/rss/category/news",
-      "https://www.fox2detroit.com/rss/category/photos",
-      "https://www.fox2detroit.com/rss/category/poll",
-      "https://www.fox2detroit.com/rss/category/problem-solvers-resources",
-      "https://www.fox2detroit.com/rss/category/public-file-inquiries",
-      "https://www.fox2detroit.com/rss/category/shows,criticlee-speaking",
-      "https://www.fox2detroit.com/rss/category/shows,fox-content",
-      "https://www.fox2detroit.com/rss/category/shows,let-it-rip",
-      "https://www.fox2detroit.com/rss/category/shows,mornings",
-      "https://www.fox2detroit.com/rss/category/shows,the-nine",
-      "https://www.fox2detroit.com/rss/category/shows,the-noon",
-      "https://www.fox2detroit.com/rss/category/shows,weekend-mornings",
-      "https://www.fox2detroit.com/rss/category/sports",
-      "https://www.fox2detroit.com/rss/category/traffic",
-      "https://www.fox2detroit.com/rss/category/weather",
-      "https://www.fox2detroit.com/rss/category/weather-quiz",
-      "https://www.fox2detroit.com/rss/category/whats-on-fox",
       "https://www.fox2detroit.com/rss/tags/business",
-      "https://www.fox2detroit.com/rss/tags/business,personal-finance",
-      "https://www.fox2detroit.com/rss/tags/business,small-business",
       "https://www.fox2detroit.com/rss/tags/business,stock-market",
-      "https://www.fox2detroit.com/rss/tags/crime-publicsafety,crimestoppers",
-      "https://www.fox2detroit.com/rss/tags/entertainment",
-      "https://www.fox2detroit.com/rss/tags/job-shop",
-      "https://www.fox2detroit.com/rss/tags/lifestyle,things-to-do-detroit",
-      "https://www.fox2detroit.com/rss/tags/mlb,tigers",
-      "https://www.fox2detroit.com/rss/tags/money",
-      "https://www.fox2detroit.com/rss/tags/money,us-economy",
-      "https://www.fox2detroit.com/rss/tags/nba,pistons",
-      "https://www.fox2detroit.com/rss/tags/ncaa,spartans",
-      "https://www.fox2detroit.com/rss/tags/ncaa,wolverines",
       "https://www.fox2detroit.com/rss/tags/news,the-interview",
-      "https://www.fox2detroit.com/rss/tags/nfl,lions",
-      "https://www.fox2detroit.com/rss/tags/nhl,red-wings",
-      "https://www.fox2detroit.com/rss/tags/politics",
-      "https://www.fox2detroit.com/rss/tags/series,cooking-school",
-      "https://www.fox2detroit.com/rss/tags/series,doctor-is-in",
-      "https://www.fox2detroit.com/rss/tags/series,get-fit",
-      "https://www.fox2detroit.com/rss/tags/series,hall-of-shame",
-      "https://www.fox2detroit.com/rss/tags/series,healthworks",
-      "https://www.fox2detroit.com/rss/tags/series,nosh-with-josh",
-      "https://www.fox2detroit.com/rss/tags/us,mi"
+      "https://www.fox2detroit.com/rss/tags/politics"
     ],
     "gbcghanaonline.com": [
       "https://www.gbcghanaonline.com/feed/"
@@ -215,8 +138,8 @@
       "https://www.ghanaiantimes.com.gh/feed/"
     ],
     "ghananewspage.com": [
-      "https://ghananewspage.com/feed/",
-      "https://ghananewspage.com/home/feed/"
+      "https://ghananewspage.com/home/feed/",
+      "https://ghananewspage.com/feed/"
     ],
     "ghanasoccernet.com": [
       "https://ghanasoccernet.com/feed",
@@ -233,7 +156,6 @@
     ],
     "ghheadlines.com": [
       "https://ghheadlines.com/rss",
-      "http://ghheadlines.com/rss",
       "http://www.ghheadlines.com/rss"
     ],
     "ghpage.com": [
@@ -255,18 +177,14 @@
       "https://www.harlemworldmagazine.com/feed/"
     ],
     "inshorts.com": [
+      "https://inshorts.com/data/rss",
+      "https://blog.inshorts.com/feed/",
+      "https://blog.inshorts.com/tag/poll/feed/",
       "https://blog.inshorts.com/author/prakharinshorts/feed/",
       "https://blog.inshorts.com/author/publicappteam/feed/",
       "https://blog.inshorts.com/author/trishanayyar/feed/",
       "https://blog.inshorts.com/category/announcements/feed/",
-      "https://blog.inshorts.com/category/careers/feed/",
-      "https://blog.inshorts.com/category/cricket/feed/",
-      "https://blog.inshorts.com/category/employee-speak/feed/",
-      "https://blog.inshorts.com/category/olympics/feed/",
-      "https://blog.inshorts.com/category/uncategorized/feed/",
-      "https://blog.inshorts.com/feed/",
-      "https://blog.inshorts.com/tag/poll/feed/",
-      "https://inshorts.com/data/rss"
+      "https://blog.inshorts.com/category/careers/feed/"
     ],
     "lonelyplanet.com": [
       "https://www.lonelyplanet.com/articles/feature/feed"
@@ -281,152 +199,56 @@
       "https://moco360.media/feed/"
     ],
     "modernghana.com": [
-      "https://rss.modernghana.com"
+      "https://rss.modernghana.com/"
     ],
     "moxie.foxbusiness.com": [
+      "https://moxie.foxbusiness.com/google-publisher/latest.xml",
+      "https://moxie.foxbusiness.com/google-publisher/technology.xml",
       "https://moxie.foxbusiness.com/google-publisher/college.xml",
       "https://moxie.foxbusiness.com/google-publisher/economy.xml",
-      "https://moxie.foxbusiness.com/google-publisher/latest.xml",
-      "https://moxie.foxbusiness.com/google-publisher/lifestyle.xml",
       "https://moxie.foxbusiness.com/google-publisher/markets.xml",
+      "https://moxie.foxbusiness.com/google-publisher/lifestyle.xml",
       "https://moxie.foxbusiness.com/google-publisher/personal-finance.xml",
-      "https://moxie.foxbusiness.com/google-publisher/real-estate.xml",
-      "https://moxie.foxbusiness.com/google-publisher/retirement.xml",
-      "https://moxie.foxbusiness.com/google-publisher/small-business.xml",
-      "https://moxie.foxbusiness.com/google-publisher/tax-planning.xml",
-      "https://moxie.foxbusiness.com/google-publisher/technology.xml",
-      "https://moxie.foxbusiness.com/google-publisher/videos.xml"
+      "https://moxie.foxbusiness.com/google-publisher/real-estate.xml"
     ],
     "mycouriertribune.com": [
       "https://www.mycouriertribune.com/feed/",
-      "https://www.mycouriertribune.com/search/?f=rss&t=article&c=news/state_news&l=50&s=start_time&sd=desc",
+      "https://www.mycouriertribune.com/search/?f=rss&t=article&c=news%2Fstate_news&l=50&s=start_time&sd=desc",
       "https://www.mycouriertribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "myjoyonline.com": [
       "https://www.myjoyonline.com/feed/"
     ],
     "mymcmedia.org": [
-      "http://www.mymcmedia.org/category/community-blogs/feed/",
-      "http://www.mymcmedia.org/feed/",
       "https://www.mymcmedia.org/category/community-blogs/financial-cents/feed/",
       "https://www.mymcmedia.org/category/community-blogs/financially-free/feed/",
       "https://www.mymcmedia.org/category/community-blogs/my-new-normal/feed/",
-      "https://www.mymcmedia.org/category/community-blogs/travel-tales/feed/"
+      "https://www.mymcmedia.org/category/community-blogs/travel-tales/feed/",
+      "http://www.mymcmedia.org/feed/",
+      "http://www.mymcmedia.org/category/community-blogs/feed/"
     ],
     "nation.africa": [
       "https://nation.africa/kenya/rss.xml"
     ],
     "news.cornell.edu": [
-      "https://news.cornell.edu/rss/colleges-schools/cis/feed",
       "https://news.cornell.edu/rss/topics/cis/feed",
+      "https://news.cornell.edu/rss/colleges-schools/cis/feed",
       "https://news.cornell.edu/rss/weill-cornell-medicine-ny/feed",
-      "https://news.cornell.edu/rss/weill-cornell-medicine-qatar/feed",
       "https://news.cornell.edu/taxonomy/term/14242/feed",
       "https://news.cornell.edu/taxonomy/term/14243/feed",
       "https://news.cornell.edu/taxonomy/term/14244/feed",
       "https://news.cornell.edu/taxonomy/term/14247/feed",
-      "https://news.cornell.edu/taxonomy/term/14248/feed",
-      "https://news.cornell.edu/taxonomy/term/14249/feed",
-      "https://news.cornell.edu/taxonomy/term/14250/feed",
-      "https://news.cornell.edu/taxonomy/term/14252/feed",
-      "https://news.cornell.edu/taxonomy/term/14253/feed",
-      "https://news.cornell.edu/taxonomy/term/14254/feed",
-      "https://news.cornell.edu/taxonomy/term/14255/feed",
-      "https://news.cornell.edu/taxonomy/term/14257/feed",
-      "https://news.cornell.edu/taxonomy/term/14259/feed",
-      "https://news.cornell.edu/taxonomy/term/15056/feed",
-      "https://news.cornell.edu/taxonomy/term/15621/feed",
-      "https://news.cornell.edu/taxonomy/term/21/feed",
-      "https://news.cornell.edu/taxonomy/term/22/feed",
-      "https://news.cornell.edu/taxonomy/term/23/feed",
-      "https://news.cornell.edu/taxonomy/term/23613/feed",
-      "https://news.cornell.edu/taxonomy/term/26/feed",
-      "https://news.cornell.edu/taxonomy/term/27/feed",
-      "https://news.cornell.edu/taxonomy/term/29/feed",
-      "https://news.cornell.edu/taxonomy/term/30/feed",
-      "https://news.cornell.edu/taxonomy/term/32/feed",
-      "https://news.cornell.edu/taxonomy/term/33/feed",
-      "https://news.cornell.edu/taxonomy/term/34/feed",
-      "https://news.cornell.edu/taxonomy/term/35/feed",
-      "https://news.cornell.edu/taxonomy/term/61/feed",
-      "https://news.cornell.edu/taxonomy/term/62/feed",
-      "https://news.cornell.edu/taxonomy/term/63/feed",
-      "https://news.cornell.edu/taxonomy/term/64/feed",
-      "https://news.cornell.edu/taxonomy/term/65/feed",
-      "https://news.cornell.edu/taxonomy/term/81/feed",
-      "https://news.cornell.edu/taxonomy/term/82/feed",
-      "https://news.cornell.edu/taxonomy/term/83/feed",
-      "https://news.cornell.edu/taxonomy/term/84/feed",
-      "https://news.cornell.edu/taxonomy/term/89/feed"
+      "https://news.cornell.edu/taxonomy/term/14248/feed"
     ],
     "news.ucr.edu": [
-      "https://news.ucr.edu/custom/academic-senate/rss.xml",
-      "https://news.ucr.edu/custom/bioengineering/rss.xml",
-      "https://news.ucr.edu/custom/biomedical-sciences/rss.xml",
-      "https://news.ucr.edu/custom/bourns-college-engineering/rss.xml",
-      "https://news.ucr.edu/custom/california/rss.xml",
-      "https://news.ucr.edu/custom/campus-operations/rss.xml",
+      "https://news.ucr.edu/rss.xml",
       "https://news.ucr.edu/custom/ce-cert/rss.xml",
-      "https://news.ucr.edu/custom/center-for-healthy-communities/rss.xml",
-      "https://news.ucr.edu/custom/chancellorevc/rss.xml",
-      "https://news.ucr.edu/custom/chemical-and-environmental-engineering/rss.xml",
       "https://news.ucr.edu/custom/cib/rss.xml",
-      "https://news.ucr.edu/custom/college-humanities-arts-social-sciences/rss.xml",
-      "https://news.ucr.edu/custom/college-natural-and-agricultural-sciences/rss.xml",
-      "https://news.ucr.edu/custom/community/rss.xml",
-      "https://news.ucr.edu/custom/computer-engineering/rss.xml",
-      "https://news.ucr.edu/custom/computer-science-and-engineering/rss.xml",
       "https://news.ucr.edu/custom/cris/rss.xml",
-      "https://news.ucr.edu/custom/department-anthropology/rss.xml",
-      "https://news.ucr.edu/custom/department-art-history/rss.xml",
-      "https://news.ucr.edu/custom/department-art/rss.xml",
-      "https://news.ucr.edu/custom/department-dance/rss.xml",
-      "https://news.ucr.edu/custom/department-economics/rss.xml",
-      "https://news.ucr.edu/custom/department-english/rss.xml",
-      "https://news.ucr.edu/custom/department-ethnic-studies/rss.xml",
-      "https://news.ucr.edu/custom/department-gender-and-sexuality-studies/rss.xml",
-      "https://news.ucr.edu/custom/department-history/rss.xml",
-      "https://news.ucr.edu/custom/department-media-and-cultural-studies/rss.xml",
-      "https://news.ucr.edu/custom/department-music/rss.xml",
-      "https://news.ucr.edu/custom/department-of-creative-writing/rss.xml",
-      "https://news.ucr.edu/custom/department-philosophy/rss.xml",
-      "https://news.ucr.edu/custom/department-political-science/rss.xml",
-      "https://news.ucr.edu/custom/department-psychology/rss.xml",
-      "https://news.ucr.edu/custom/department-religious-studies/rss.xml",
-      "https://news.ucr.edu/custom/department-sociology/rss.xml",
-      "https://news.ucr.edu/custom/department-theatre-film-and-digital-production/rss.xml",
-      "https://news.ucr.edu/custom/diversity/rss.xml",
-      "https://news.ucr.edu/custom/economic-forecasting/rss.xml",
-      "https://news.ucr.edu/custom/electrical-and-computer-engineering/rss.xml",
       "https://news.ucr.edu/custom/finance/rss.xml",
-      "https://news.ucr.edu/custom/graduate-division/rss.xml",
-      "https://news.ucr.edu/custom/graduate-school-education/rss.xml",
-      "https://news.ucr.edu/custom/information-systems/rss.xml",
-      "https://news.ucr.edu/custom/inland-southern-california/rss.xml",
-      "https://news.ucr.edu/custom/intercollegiate-athletics/rss.xml",
-      "https://news.ucr.edu/custom/international-affairs/rss.xml",
-      "https://news.ucr.edu/custom/management/rss.xml",
-      "https://news.ucr.edu/custom/marketing/rss.xml",
-      "https://news.ucr.edu/custom/materials-science-and-engineering/rss.xml",
-      "https://news.ucr.edu/custom/mechanical-engineering/rss.xml",
       "https://news.ucr.edu/custom/nc4/rss.xml",
-      "https://news.ucr.edu/custom/operations-and-supply-chain-management/rss.xml",
-      "https://news.ucr.edu/custom/palm-desert-center/rss.xml",
-      "https://news.ucr.edu/custom/press-releases/rss.xml",
       "https://news.ucr.edu/custom/research/rss.xml",
-      "https://news.ucr.edu/custom/school-business/rss.xml",
-      "https://news.ucr.edu/custom/school-medicine/rss.xml",
-      "https://news.ucr.edu/custom/school-public-policy/rss.xml",
-      "https://news.ucr.edu/custom/students/rss.xml",
-      "https://news.ucr.edu/custom/sustainability/rss.xml",
-      "https://news.ucr.edu/custom/ucr-extension/rss.xml",
-      "https://news.ucr.edu/custom/undergraduate-education/rss.xml",
-      "https://news.ucr.edu/custom/university-library/rss.xml",
-      "https://news.ucr.edu/custom/vice-chancellor-business-and-administrative-services/rss.xml",
-      "https://news.ucr.edu/custom/vice-chancellor-research-and-economic-development/rss.xml",
-      "https://news.ucr.edu/custom/vice-chancellor-student-affairs/rss.xml",
-      "https://news.ucr.edu/custom/vice-chancellor-university-advancement/rss.xml",
-      "https://news.ucr.edu/rss.xml"
+      "https://news.ucr.edu/custom/students/rss.xml"
     ],
     "newsghana.com.gh": [
       "https://newsghana.com.gh/feed/",
@@ -440,20 +262,14 @@
       "https://www.newwavemagazine.com/blog-feed.xml"
     ],
     "noradarealestate.com": [
-      "https://www.noradarealestate.com/blog/10-rules-of-successful-real-estate-investing/feed/",
+      "https://www.noradarealestate.com/blog/category/general/feed/",
+      "https://www.noradarealestate.com/feed/",
+      "https://www.noradarealestate.com/blog/tag/inc-5000/feed/",
+      "https://www.noradarealestate.com/web-stories/feed/",
       "https://www.noradarealestate.com/blog/author/marco-santarelli/feed/",
       "https://www.noradarealestate.com/blog/category/emerging-markets/feed/",
-      "https://www.noradarealestate.com/blog/category/general/feed/",
       "https://www.noradarealestate.com/blog/category/georgia/investing/feed/",
-      "https://www.noradarealestate.com/blog/category/housing-market/feed/",
-      "https://www.noradarealestate.com/blog/category/passive-income/feed/",
-      "https://www.noradarealestate.com/blog/category/real-estate-investing/feed/",
-      "https://www.noradarealestate.com/blog/new-york-real-estate-market/feed/",
-      "https://www.noradarealestate.com/blog/risks-of-real-estate-investing-and-what-you-can-do-about-them/feed/",
-      "https://www.noradarealestate.com/blog/tag/fastest-growing-companies/feed/",
-      "https://www.noradarealestate.com/blog/tag/inc-5000/feed/",
-      "https://www.noradarealestate.com/feed/",
-      "https://www.noradarealestate.com/web-stories/feed/"
+      "https://www.noradarealestate.com/blog/category/housing-market/feed/"
     ],
     "onlyinyourstate.com": [
       "https://www.onlyinyourstate.com/feed/",
@@ -463,9 +279,9 @@
       "https://www.onlyinyourstate.com/states/ohio/feed/"
     ],
     "opiniojuris.org": [
-      "http://feeds2.feedburner.com/opiniojurisfeed",
+      "http://opiniojuris.org/feed/",
       "http://opiniojuris.org/2013/11/08/opinio-juris-podcast-arguments-bond-v-united-states/feed/",
-      "http://opiniojuris.org/feed/"
+      "http://feeds2.feedburner.com/opiniojurisfeed"
     ],
     "peacefmonline.com": [
       "https://peacefmonline.com/pages/news.xml",
@@ -480,7 +296,7 @@
       "https://www.pulse.com.gh/rss-articles.xml"
     ],
     "rss.modernghana.com": [
-      "https://rss.modernghana.com"
+      "https://rss.modernghana.com/"
     ],
     "sourceofthespring.com": [
       "https://www.sourceofthespring.com/feed/"
@@ -493,26 +309,22 @@
       "https://thebftonline.com/tag/time-is-running-out-to-help-africa-feed-itself/feed/"
     ],
     "thechronicle.com.gh": [
-      "https://thechronicle.com.gh/feed/",
-      "https://thechronicle.com.gh/home-16/feed/"
+      "https://thechronicle.com.gh/home-16/feed/",
+      "https://thechronicle.com.gh/feed/"
     ],
     "thisdaylive.com": [
-      "http://www.thisdaylive.com/index.php/feed/",
-      "https://www.thisdaylive.com/feed/",
-      "https://www.thisdaylive.com/index.php/feed/"
-    ],
-    "thisdaylive.com:443": [
-      "https://www.thisdaylive.com:443/index.php/feed/"
+      "https://www.thisdaylive.com/index.php/feed/",
+      "https://www.thisdaylive.com/feed/"
     ],
     "timesnownews.com": [
-      "https://www.timesnownews.com/feeds/gns-en-business-economy.xml",
-      "https://www.timesnownews.com/feeds/gns-en-entertainment.xml",
+      "https://www.timesnownews.com/feeds/newsletter-en-top-stories.xml",
       "https://www.timesnownews.com/feeds/gns-en-health.xml",
       "https://www.timesnownews.com/feeds/gns-en-latest.xml",
       "https://www.timesnownews.com/feeds/gns-en-lifestyle.xml",
-      "https://www.timesnownews.com/feeds/gns-en-podcasts.xml",
       "https://www.timesnownews.com/feeds/gns-en-the-buzz.xml",
-      "https://www.timesnownews.com/feeds/newsletter-en-top-stories.xml"
+      "https://www.timesnownews.com/feeds/gns-en-business-economy.xml",
+      "https://www.timesnownews.com/feeds/gns-en-entertainment.xml",
+      "https://www.timesnownews.com/feeds/gns-en-podcasts.xml"
     ],
     "todaygh.com": [
       "https://www.todaygh.com/feed/"
@@ -530,44 +342,20 @@
       "https://www.adomonline.com/feed/"
     ],
     "www.automotive-iq.com": [
+      "https://www.automotive-iq.com/rss/news",
+      "https://www.automotive-iq.com/rss/news-trends",
       "https://www.automotive-iq.com/rss/articles",
       "https://www.automotive-iq.com/rss/books",
-      "https://www.automotive-iq.com/rss/case-studies",
-      "https://www.automotive-iq.com/rss/categories/autonomous-drive",
-      "https://www.automotive-iq.com/rss/categories/car-body-and-materials",
-      "https://www.automotive-iq.com/rss/categories/chassis-systems",
-      "https://www.automotive-iq.com/rss/categories/connected-car",
-      "https://www.automotive-iq.com/rss/categories/cybersecurity",
-      "https://www.automotive-iq.com/rss/categories/electrics-electronics",
-      "https://www.automotive-iq.com/rss/categories/functional-safety",
-      "https://www.automotive-iq.com/rss/categories/generative-ai",
-      "https://www.automotive-iq.com/rss/categories/hydrogen",
-      "https://www.automotive-iq.com/rss/categories/industry-reports",
-      "https://www.automotive-iq.com/rss/categories/powertrain",
-      "https://www.automotive-iq.com/rss/categories/thermal-management",
       "https://www.automotive-iq.com/rss/columns",
       "https://www.automotive-iq.com/rss/editorials",
       "https://www.automotive-iq.com/rss/events",
-      "https://www.automotive-iq.com/rss/how-to-guides",
-      "https://www.automotive-iq.com/rss/infographics",
-      "https://www.automotive-iq.com/rss/interviews",
-      "https://www.automotive-iq.com/rss/news",
-      "https://www.automotive-iq.com/rss/news-trends",
-      "https://www.automotive-iq.com/rss/post-show-reports",
-      "https://www.automotive-iq.com/rss/presentations",
-      "https://www.automotive-iq.com/rss/questions",
-      "https://www.automotive-iq.com/rss/reports",
-      "https://www.automotive-iq.com/rss/surveys",
-      "https://www.automotive-iq.com/rss/videos",
-      "https://www.automotive-iq.com/rss/webinars",
-      "https://www.automotive-iq.com/rss/whitepapers"
+      "https://www.automotive-iq.com/rss/interviews"
     ],
     "www.berkshireeagle.com": [
       "https://www.berkshireeagle.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
-      "https://www.berkshireeagle.com/search/?f=rss&t=article&c=news/southern_berkshires&l=50&s=start_time&sd=desc"
+      "https://www.berkshireeagle.com/search/?f=rss&t=article&c=news%2Fsouthern_berkshires&l=50&s=start_time&sd=desc"
     ],
     "www.businessdailyafrica.com": [
-      "https://nation.africa/kenya/rss.xml",
       "https://www.businessdailyafrica.com/bd/rss.xml",
       "https://www.businessdailyafrica.com/latestrss.rss",
       "https://www.businessdailyafrica.com/service/rss/bd/1939132/feed.rss",
@@ -581,82 +369,24 @@
       "https://www.constructionweekonline.com/feed"
     ],
     "www.fox2detroit.com": [
-      "https://www.fox2detroit.com/latest.xml",
       "https://www.fox2detroit.com/rss.xml",
-      "https://www.fox2detroit.com/rss/category/about-us",
-      "https://www.fox2detroit.com/rss/category/airport-delays",
-      "https://www.fox2detroit.com/rss/category/closed-captions",
-      "https://www.fox2detroit.com/rss/category/closings",
-      "https://www.fox2detroit.com/rss/category/contact-us",
-      "https://www.fox2detroit.com/rss/category/contests",
-      "https://www.fox2detroit.com/rss/category/fox-2-weather-app",
+      "https://www.fox2detroit.com/latest.xml",
       "https://www.fox2detroit.com/rss/category/local-news",
-      "https://www.fox2detroit.com/rss/category/money-saver",
-      "https://www.fox2detroit.com/rss/category/mug-contest",
       "https://www.fox2detroit.com/rss/category/national-news",
       "https://www.fox2detroit.com/rss/category/news",
-      "https://www.fox2detroit.com/rss/category/photos",
-      "https://www.fox2detroit.com/rss/category/poll",
-      "https://www.fox2detroit.com/rss/category/problem-solvers-resources",
-      "https://www.fox2detroit.com/rss/category/public-file-inquiries",
-      "https://www.fox2detroit.com/rss/category/shows,criticlee-speaking",
-      "https://www.fox2detroit.com/rss/category/shows,fox-content",
-      "https://www.fox2detroit.com/rss/category/shows,let-it-rip",
-      "https://www.fox2detroit.com/rss/category/shows,mornings",
-      "https://www.fox2detroit.com/rss/category/shows,the-nine",
-      "https://www.fox2detroit.com/rss/category/shows,the-noon",
-      "https://www.fox2detroit.com/rss/category/shows,weekend-mornings",
-      "https://www.fox2detroit.com/rss/category/sports",
-      "https://www.fox2detroit.com/rss/category/traffic",
-      "https://www.fox2detroit.com/rss/category/weather",
-      "https://www.fox2detroit.com/rss/category/weather-quiz",
-      "https://www.fox2detroit.com/rss/category/whats-on-fox",
       "https://www.fox2detroit.com/rss/tags/business",
-      "https://www.fox2detroit.com/rss/tags/business,personal-finance",
-      "https://www.fox2detroit.com/rss/tags/business,small-business",
       "https://www.fox2detroit.com/rss/tags/business,stock-market",
-      "https://www.fox2detroit.com/rss/tags/crime-publicsafety,crimestoppers",
-      "https://www.fox2detroit.com/rss/tags/entertainment",
-      "https://www.fox2detroit.com/rss/tags/job-shop",
-      "https://www.fox2detroit.com/rss/tags/lifestyle,things-to-do-detroit",
-      "https://www.fox2detroit.com/rss/tags/mlb,tigers",
-      "https://www.fox2detroit.com/rss/tags/money",
-      "https://www.fox2detroit.com/rss/tags/money,us-economy",
-      "https://www.fox2detroit.com/rss/tags/nba,pistons",
-      "https://www.fox2detroit.com/rss/tags/ncaa,spartans",
-      "https://www.fox2detroit.com/rss/tags/ncaa,wolverines",
-      "https://www.fox2detroit.com/rss/tags/news,the-interview",
-      "https://www.fox2detroit.com/rss/tags/nfl,lions",
-      "https://www.fox2detroit.com/rss/tags/nhl,red-wings",
-      "https://www.fox2detroit.com/rss/tags/politics",
-      "https://www.fox2detroit.com/rss/tags/series,cooking-school",
-      "https://www.fox2detroit.com/rss/tags/series,doctor-is-in",
-      "https://www.fox2detroit.com/rss/tags/series,get-fit",
-      "https://www.fox2detroit.com/rss/tags/series,hall-of-shame",
-      "https://www.fox2detroit.com/rss/tags/series,healthworks",
-      "https://www.fox2detroit.com/rss/tags/series,nosh-with-josh",
-      "https://www.fox2detroit.com/rss/tags/the-pulse",
-      "https://www.fox2detroit.com/rss/tags/us,mi"
+      "https://www.fox2detroit.com/rss/tags/news,the-interview"
     ],
     "www.foxbusiness.com": [
-      "http://feeds.foxbusiness.com/foxbusiness/investing/mixed",
-      "http://feeds.foxbusiness.com/foxbusiness/latest",
-      "http://feeds.foxbusiness.com/foxbusiness/leaders",
-      "http://feeds.foxbusiness.com/foxbusiness/video",
+      "https://www.foxbusiness.com/rss.xml?category=sports",
       "https://feeds.feedburner.com/foxnews/latest",
+      "https://moxie.foxbusiness.com/google-publisher/latest.xml",
+      "https://moxie.foxbusiness.com/google-publisher/technology.xml",
+      "http://feeds.foxbusiness.com/foxbusiness/latest",
       "https://moxie.foxbusiness.com/google-publisher/college.xml",
       "https://moxie.foxbusiness.com/google-publisher/economy.xml",
-      "https://moxie.foxbusiness.com/google-publisher/latest.xml",
-      "https://moxie.foxbusiness.com/google-publisher/lifestyle.xml",
-      "https://moxie.foxbusiness.com/google-publisher/markets.xml",
-      "https://moxie.foxbusiness.com/google-publisher/personal-finance.xml",
-      "https://moxie.foxbusiness.com/google-publisher/real-estate.xml",
-      "https://moxie.foxbusiness.com/google-publisher/retirement.xml",
-      "https://moxie.foxbusiness.com/google-publisher/small-business.xml",
-      "https://moxie.foxbusiness.com/google-publisher/tax-planning.xml",
-      "https://moxie.foxbusiness.com/google-publisher/technology.xml",
-      "https://moxie.foxbusiness.com/google-publisher/videos.xml",
-      "https://www.foxbusiness.com/rss.xml?category=sports"
+      "https://moxie.foxbusiness.com/google-publisher/markets.xml"
     ],
     "www.gbcghanaonline.com": [
       "https://www.gbcghanaonline.com/feed/"
@@ -669,15 +399,13 @@
     ],
     "www.gjsentinel.com": [
       "https://www.gjsentinel.com/search/?f=rss&t=article&c=lifestyle&l=50&s=start_time&sd=desc",
-      "https://www.gjsentinel.com/search/?f=rss&t=article&c=news/western_colorado&l=50&s=start_time&sd=desc",
+      "https://www.gjsentinel.com/search/?f=rss&t=article&c=news%2Fwestern_colorado&l=50&s=start_time&sd=desc",
       "https://www.gjsentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.graphic.com.gh": [
       "https://www.graphic.com.gh/news.feed?type=rss"
     ],
     "www.harlemworldmagazine.com": [
-      "https://feeds.buzzsprout.com/443509.rss",
-      "https://rss.buzzsprout.com/443509.rss",
       "https://www.harlemworldmagazine.com/feed/"
     ],
     "www.lonelyplanet.com": [
@@ -690,23 +418,23 @@
       "https://www.mint.gov.gh/feed/"
     ],
     "www.modernghana.com": [
-      "https://rss.modernghana.com"
+      "https://rss.modernghana.com/"
     ],
     "www.mycouriertribune.com": [
       "https://www.mycouriertribune.com/feed/",
-      "https://www.mycouriertribune.com/search/?f=rss&t=article&c=news/state_news&l=50&s=start_time&sd=desc",
+      "https://www.mycouriertribune.com/search/?f=rss&t=article&c=news%2Fstate_news&l=50&s=start_time&sd=desc",
       "https://www.mycouriertribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.myjoyonline.com": [
       "https://www.myjoyonline.com/feed/"
     ],
     "www.mymcmedia.org": [
-      "http://www.mymcmedia.org/category/community-blogs/feed/",
-      "http://www.mymcmedia.org/feed/",
       "https://www.mymcmedia.org/category/community-blogs/financial-cents/feed/",
       "https://www.mymcmedia.org/category/community-blogs/financially-free/feed/",
       "https://www.mymcmedia.org/category/community-blogs/my-new-normal/feed/",
-      "https://www.mymcmedia.org/category/community-blogs/travel-tales/feed/"
+      "https://www.mymcmedia.org/category/community-blogs/travel-tales/feed/",
+      "http://www.mymcmedia.org/feed/",
+      "http://www.mymcmedia.org/category/community-blogs/feed/"
     ],
     "www.newstalkkzrg.com": [
       "https://newstalkkzrg.com/feed/",
@@ -716,24 +444,17 @@
       "https://www.newwavemagazine.com/blog-feed.xml"
     ],
     "www.noradarealestate.com": [
-      "https://www.noradarealestate.com/blog/10-rules-of-successful-real-estate-investing/feed/",
+      "https://www.noradarealestate.com/blog/category/general/feed/",
+      "https://www.noradarealestate.com/feed/",
+      "https://www.noradarealestate.com/blog/tag/inc-5000/feed/",
+      "https://www.noradarealestate.com/web-stories/feed/",
       "https://www.noradarealestate.com/blog/author/marco-santarelli/feed/",
       "https://www.noradarealestate.com/blog/category/emerging-markets/feed/",
-      "https://www.noradarealestate.com/blog/category/general/feed/",
       "https://www.noradarealestate.com/blog/category/georgia/investing/feed/",
-      "https://www.noradarealestate.com/blog/category/housing-market/feed/",
-      "https://www.noradarealestate.com/blog/category/passive-income/feed/",
-      "https://www.noradarealestate.com/blog/category/real-estate-investing/feed/",
-      "https://www.noradarealestate.com/blog/new-york-real-estate-market/feed/",
-      "https://www.noradarealestate.com/blog/risks-of-real-estate-investing-and-what-you-can-do-about-them/feed/",
-      "https://www.noradarealestate.com/blog/tag/fastest-growing-companies/feed/",
-      "https://www.noradarealestate.com/blog/tag/inc-5000/feed/",
-      "https://www.noradarealestate.com/feed/",
-      "https://www.noradarealestate.com/web-stories/feed/"
+      "https://www.noradarealestate.com/blog/category/housing-market/feed/"
     ],
     "www.onlyinyourstate.com": [
       "https://www.onlyinyourstate.com/feed",
-      "https://www.onlyinyourstate.com/feed/",
       "https://www.onlyinyourstate.com/states/florida/feed/",
       "https://www.onlyinyourstate.com/states/massachusetts/feed/",
       "https://www.onlyinyourstate.com/states/michigan/feed/",
@@ -754,55 +475,22 @@
     "www.sourceofthespring.com": [
       "https://www.sourceofthespring.com/feed/"
     ],
-    "www.theafricareport.com": [
-      "https://www.spreaker.com/show/1174891/episodes/feed",
-      "https://www.spreaker.com/show/2701308/episodes/feed",
-      "https://www.spreaker.com/show/2707869/episodes/feed",
-      "https://www.spreaker.com/show/2805697/episodes/feed",
-      "https://www.spreaker.com/show/2986104/episodes/feed",
-      "https://www.spreaker.com/show/3025819/episodes/feed",
-      "https://www.spreaker.com/show/3098066/episodes/feed",
-      "https://www.spreaker.com/show/3101278/episodes/feed",
-      "https://www.spreaker.com/show/3134753/episodes/feed",
-      "https://www.spreaker.com/show/3203003/episodes/feed",
-      "https://www.spreaker.com/show/3268019/episodes/feed",
-      "https://www.spreaker.com/show/3335815/episodes/feed",
-      "https://www.spreaker.com/show/3397569/episodes/feed",
-      "https://www.spreaker.com/show/3430820/episodes/feed",
-      "https://www.spreaker.com/show/3647242/episodes/feed",
-      "https://www.spreaker.com/show/4062890/episodes/feed",
-      "https://www.spreaker.com/show/4099177/episodes/feed",
-      "https://www.spreaker.com/show/4107338/episodes/feed",
-      "https://www.spreaker.com/show/4166917/episodes/feed",
-      "https://www.spreaker.com/show/4244281/episodes/feed",
-      "https://www.spreaker.com/show/4299051/episodes/feed",
-      "https://www.spreaker.com/show/4373213/episodes/feed",
-      "https://www.spreaker.com/show/4395072/episodes/feed",
-      "https://www.spreaker.com/show/4433638/episodes/feed",
-      "https://www.spreaker.com/show/4499086/episodes/feed",
-      "https://www.spreaker.com/show/4524161/episodes/feed",
-      "https://www.spreaker.com/show/4559995/episodes/feed",
-      "https://www.spreaker.com/show/4652058/episodes/feed",
-      "https://www.spreaker.com/show/4697880/episodes/feed"
-    ],
     "www.thecentralvirginian.com": [
       "https://www.thecentralvirginian.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.thisdaylive.com": [
-      "http://www.thisdaylive.com/index.php/feed/",
-      "https://www.thisdaylive.com/feed/",
       "https://www.thisdaylive.com/index.php/feed/",
-      "https://www.thisdaylive.com:443/index.php/feed/"
+      "https://www.thisdaylive.com/feed/"
     ],
     "www.timesnownews.com": [
-      "https://www.timesnownews.com/feeds/gns-en-business-economy.xml",
-      "https://www.timesnownews.com/feeds/gns-en-entertainment.xml",
+      "https://www.timesnownews.com/feeds/newsletter-en-top-stories.xml",
       "https://www.timesnownews.com/feeds/gns-en-health.xml",
       "https://www.timesnownews.com/feeds/gns-en-latest.xml",
       "https://www.timesnownews.com/feeds/gns-en-lifestyle.xml",
-      "https://www.timesnownews.com/feeds/gns-en-podcasts.xml",
       "https://www.timesnownews.com/feeds/gns-en-the-buzz.xml",
-      "https://www.timesnownews.com/feeds/newsletter-en-top-stories.xml"
+      "https://www.timesnownews.com/feeds/gns-en-business-economy.xml",
+      "https://www.timesnownews.com/feeds/gns-en-entertainment.xml",
+      "https://www.timesnownews.com/feeds/gns-en-podcasts.xml"
     ],
     "www.wbls.com": [
       "https://www.wbls.com/feed/"

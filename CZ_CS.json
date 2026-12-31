@@ -1,8 +1,8 @@
 {
   "country_code": "CZ",
   "language_code": "CS",
-  "total_domains": 512,
-  "total_feeds": 1980,
+  "total_domains": 509,
+  "total_feeds": 1310,
   "feeds": {
     "abclinuxu.cz": [
       "https://www.abclinuxu.cz/auto/zpravicky.rss"
@@ -16,8 +16,7 @@
       "https://adamovic.blog.respekt.cz/prekvapi-nas-neco/feed/"
     ],
     "aeroweb.cz": [
-      "https://www.aeroweb.cz/rss",
-      "https://www.aeroweb.cz/rss/"
+      "https://www.aeroweb.cz/rss"
     ],
     "airways.cz": [
       "https://www.airways.cz/rss/"
@@ -41,8 +40,8 @@
       "https://www.armyweb.cz/rss"
     ],
     "atletika.cz": [
-      "https://www.atletika.cz/_sys_/RSS/atom/aktuality/cs/",
-      "https://www.atletika.cz/rss/"
+      "https://www.atletika.cz/rss/",
+      "https://www.atletika.cz/_sys_/RSS/atom/aktuality/cs/"
     ],
     "auto.cz": [
       "https://www.auto.cz/rss",
@@ -77,11 +76,8 @@
     ],
     "avmania.zive.cz": [
       "https://avmania.zive.cz/rss",
-      "https://avmania.zive.cz/rss/",
-      "https://feeds.buzzsprout.com/1866889.rss",
       "https://www.zive.cz/rss",
-      "https://www.zive.cz/rss/sc-47",
-      "https://www.zive.cz/rss/sc-47/"
+      "https://www.zive.cz/rss/sc-47"
     ],
     "benesovsky.denik.cz": [
       "https://benesovsky.denik.cz/rss/magazin.html",
@@ -89,7 +85,6 @@
       "https://benesovsky.denik.cz/rss/nazory_region.html",
       "https://benesovsky.denik.cz/rss/podnikani.html",
       "https://benesovsky.denik.cz/rss/server-original.html",
-      "https://benesovsky.denik.cz/rss/sport_region.html",
       "https://benesovsky.denik.cz/rss/volby-ps-2021.html",
       "https://benesovsky.denik.cz/rss/z_regionu.html",
       "https://benesovsky.denik.cz/rss/zpravy_region.html"
@@ -100,53 +95,16 @@
       "https://berounsky.denik.cz/rss/nazory_region.html",
       "https://berounsky.denik.cz/rss/podnikani.html",
       "https://berounsky.denik.cz/rss/server-original.html",
-      "https://berounsky.denik.cz/rss/sport_region.html",
       "https://berounsky.denik.cz/rss/z_regionu.html",
-      "https://berounsky.denik.cz/rss/zpravy_region.html"
+      "https://berounsky.denik.cz/rss/zpravy_region.html",
+      "https://berounsky.denik.cz/rss/sport_region.html"
     ],
     "bezpecnostpotravin.cz": [
       "https://bezpecnostpotravin.cz/feed/",
-      "https://bezpecnostpotravin.cz/varovani/feed/",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/dotace.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/dotace.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/farmar.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/farmar.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/lesy.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/lesy.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/ministerstvo-zemedelstvi.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/ministerstvo-zemedelstvi.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/poradenstvi-a-vyzkum.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/poradenstvi-a-vyzkum.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/potraviny.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/potraviny.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/puda.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/puda.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/venkov.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/venkov.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/voda.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/voda.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/zemedelstvi.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/eagri/zemedelstvi.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/nove-pravni-predpisy.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/nove-pravni-predpisy.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/op-rybarstvi.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/op-rybarstvi.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/pripravovana-legislativa.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/pripravovana-legislativa.rss",
-      "https://mze.gov.cz/public/portal/mze/rss/vsechen-novy-obsah-eagri.atom",
-      "https://mze.gov.cz/public/portal/mze/rss/vsechen-novy-obsah-eagri.rss",
-      "https://ukzuz.gov.cz/public/portal/ukzuz/rss/ukzuz.atom",
-      "https://ukzuz.gov.cz/public/portal/ukzuz/rss/ukzuz.rss",
-      "https://www.svscr.cz/feed/",
-      "https://www.szpi.gov.cz/rss.aspx"
+      "https://bezpecnostpotravin.cz/varovani/feed/"
     ],
     "biatlon.cz": [
       "https://www.biatlon.cz/feed/"
-    ],
-    "biatlon.cz:443": [
-      "https://www.biatlon.cz:443/feed/"
     ],
     "bilybalet.cz": [
       "https://www.bilybalet.cz/feed/"
@@ -157,9 +115,9 @@
       "https://blanensky.denik.cz/rss/nazory_region.html",
       "https://blanensky.denik.cz/rss/podnikani.html",
       "https://blanensky.denik.cz/rss/server-original.html",
-      "https://blanensky.denik.cz/rss/sport_region.html",
       "https://blanensky.denik.cz/rss/z_regionu.html",
-      "https://blanensky.denik.cz/rss/zpravy_region.html"
+      "https://blanensky.denik.cz/rss/zpravy_region.html",
+      "https://blanensky.denik.cz/rss/sport_region.html"
     ],
     "blesk.cz": [
       "https://www.blesk.cz/rss",
@@ -172,36 +130,29 @@
       "https://www.blesk.cz/rss/7"
     ],
     "blog.idnes.cz": [
+      "https://blog.idnes.cz/rss",
       "https://blog.idnes.cz/?mode=rss",
       "https://blog.idnes.cz/info?mode=rss",
       "https://blog.idnes.cz/jaroslavflegr?mode=rss",
       "https://blog.idnes.cz/lhotska?mode=rss",
       "https://blog.idnes.cz/milansalek?mode=rss",
-      "https://blog.idnes.cz/nazoryakomentare?mode=rss",
-      "https://blog.idnes.cz/richardneugebauer?mode=rss",
-      "https://blog.idnes.cz/rss",
       "https://blog.idnes.cz/rss.aspx",
-      "https://blog.idnes.cz/sichtarova?mode=rss",
-      "https://blog.idnes.cz/zdechovsky?mode=rss",
-      "https://blog.idnes.cz/zdenkaortova?mode=rss"
+      "https://blog.idnes.cz/sichtarova?mode=rss"
     ],
     "blog.respekt.cz": [
       "https://blog.respekt.cz/category/homepage/feed/",
-      "https://blog.respekt.cz/category/homepage/feed/index.html",
-      "https://blog.respekt.cz/category/vyber-respektu/feed/"
+      "https://blog.respekt.cz/category/vyber-respektu/feed/",
+      "https://blog.respekt.cz/category/homepage/feed/index.html"
     ],
     "blog.root.cz": [
-      "https://blog.root.cz/maertienuv-obcasny-blog/rss-nazory/",
-      "https://blog.root.cz/maertienuv-obcasny-blog/rss/",
-      "https://blog.root.cz/novacisko/rss/",
-      "https://blog.root.cz/rss-nazory/",
       "https://blog.root.cz/rss/",
-      "https://blog.root.cz/rss/knihy/",
-      "https://blog.root.cz/systemakuv-blog/rss-nazory/",
+      "https://blog.root.cz/novacisko/rss/",
       "https://blog.root.cz/systemakuv-blog/rss/",
       "https://blog.root.cz/tomuv-blog/rss/",
-      "https://blog.root.cz/trpaslikuv-blog/rss-nazory/",
-      "https://blog.root.cz/trpaslikuv-blog/rss/"
+      "https://blog.root.cz/trpaslikuv-blog/rss/",
+      "https://blog.root.cz/maertienuv-obcasny-blog/rss/",
+      "https://blog.root.cz/rss-nazory/",
+      "https://blog.root.cz/rss/knihy/"
     ],
     "blog.seznam.cz": [
       "https://blog.seznam.cz/sluzby-a-obsah/feed/",
@@ -213,22 +164,19 @@
       "https://boleslavsky.denik.cz/rss/nazory_region.html",
       "https://boleslavsky.denik.cz/rss/podnikani.html",
       "https://boleslavsky.denik.cz/rss/server-original.html",
-      "https://boleslavsky.denik.cz/rss/sport_region.html",
       "https://boleslavsky.denik.cz/rss/z_regionu.html",
-      "https://boleslavsky.denik.cz/rss/zpravy_region.html"
+      "https://boleslavsky.denik.cz/rss/zpravy_region.html",
+      "https://boleslavsky.denik.cz/rss/sport_region.html"
     ],
     "brnensky.denik.cz": [
-      "https://brnensky.denik.cz/rss/cerna_kronika.html",
-      "https://brnensky.denik.cz/rss/kultura_region.html",
       "https://brnensky.denik.cz/rss/magazin.html",
       "https://brnensky.denik.cz/rss/miminka.html",
-      "https://brnensky.denik.cz/rss/nazory_region.html",
       "https://brnensky.denik.cz/rss/podnikani.html",
-      "https://brnensky.denik.cz/rss/server-original.html",
-      "https://brnensky.denik.cz/rss/sport_region.html",
-      "https://brnensky.denik.cz/rss/volby-ps-2021.html",
       "https://brnensky.denik.cz/rss/z_regionu.html",
-      "https://brnensky.denik.cz/rss/zpravy_region.html"
+      "https://brnensky.denik.cz/rss/cerna_kronika.html",
+      "https://brnensky.denik.cz/rss/kultura_region.html",
+      "https://brnensky.denik.cz/rss/nazory_region.html",
+      "https://brnensky.denik.cz/rss/server-original.html"
     ],
     "budejovice.rozhlas.cz": [
       "https://budejovice.rozhlas.cz/rss.xml"
@@ -249,8 +197,7 @@
       "https://www.casopis.ochranaprirody.cz/rss/"
     ],
     "cc.cz": [
-      "https://cc.cz/feed/",
-      "https://feeds.buzzsprout.com/1104554.rss"
+      "https://cc.cz/feed/"
     ],
     "cdr.cz": [
       "https://cdr.cz/rss",
@@ -268,97 +215,24 @@
       "https://www.ceskatelevize.cz/rss/nova-videa/",
       "https://www.ceskatelevize.cz/rss/prave-vysilame/",
       "https://www.ceskatelevize.cz/rss/tiskove-zpravy/",
+      "https://www.ceskatelevize.cz/sport/rss/moto/",
       "https://www.ceskatelevize.cz/sport/rss/atletika/",
       "https://www.ceskatelevize.cz/sport/rss/cyklistika/",
       "https://www.ceskatelevize.cz/sport/rss/euro-21-2017/",
-      "https://www.ceskatelevize.cz/sport/rss/euro-21/",
-      "https://www.ceskatelevize.cz/sport/rss/exkluzivne-na-ct-sport/",
-      "https://www.ceskatelevize.cz/sport/rss/extraliga-buly-2012-2013/",
-      "https://www.ceskatelevize.cz/sport/rss/extraliga-buly-2013-2014/",
-      "https://www.ceskatelevize.cz/sport/rss/extraliga-buly-2014-2015/",
-      "https://www.ceskatelevize.cz/sport/rss/extraliga-buly-2015-2016/",
-      "https://www.ceskatelevize.cz/sport/rss/fotbal/",
-      "https://www.ceskatelevize.cz/sport/rss/historicke-navraty/",
-      "https://www.ceskatelevize.cz/sport/rss/hlavni-zpravy/",
-      "https://www.ceskatelevize.cz/sport/rss/hme-v-atletice-2015/",
-      "https://www.ceskatelevize.cz/sport/rss/hme-v-atletice/",
-      "https://www.ceskatelevize.cz/sport/rss/hokej/",
-      "https://www.ceskatelevize.cz/sport/rss/hoste-ct-sport/",
-      "https://www.ceskatelevize.cz/sport/rss/loh-2012/",
-      "https://www.ceskatelevize.cz/sport/rss/me-basketbalistu-2022/",
-      "https://www.ceskatelevize.cz/sport/rss/me-v-atletice-2018/",
-      "https://www.ceskatelevize.cz/sport/rss/me-v-atletice-2022/",
-      "https://www.ceskatelevize.cz/sport/rss/me-v-atletice-2024/",
-      "https://www.ceskatelevize.cz/sport/rss/me-v-basketbalu-zen/",
-      "https://www.ceskatelevize.cz/sport/rss/me-ve-fotbale-2024/",
-      "https://www.ceskatelevize.cz/sport/rss/micove-sporty/",
-      "https://www.ceskatelevize.cz/sport/rss/moto/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-florbalistu/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-akrobatickem-lyzovani-a-snowboardingu/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-alpskem-lyzovani/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-atletice-2015/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-atletice-2017/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-atletice-2019/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-atletice-2022/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-atletice-2023/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-basketbale-muzu-2019/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-biatlonu-2015/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-biatlonu-2016/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-biatlonu-2017/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-biatlonu-2019/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-biatlonu-2020/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-biatlonu-2024/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-hazene-2015/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-hokeji-2018/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-hokeji-2019/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-hokeji-2021/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-hokeji-2022/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-hokeji-2023/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-hokeji-2024/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-hokeji-2025/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-klasickem-lyzovani/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-ragby-2019/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-v-ragby-2023/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-ve-florbalu-zen/",
-      "https://www.ceskatelevize.cz/sport/rss/ms-ve-fotbale-2018/",
-      "https://www.ceskatelevize.cz/sport/rss/nejvetsi-momenty-ceskeho-sportu/",
-      "https://www.ceskatelevize.cz/sport/rss/neprehlednete/",
-      "https://www.ceskatelevize.cz/sport/rss/oh-v-tokiu-2020/",
-      "https://www.ceskatelevize.cz/sport/rss/ostatni/",
-      "https://www.ceskatelevize.cz/sport/rss/paralympiada-pariz-2024/",
-      "https://www.ceskatelevize.cz/sport/rss/paralympiada-tokio-2020/",
-      "https://www.ceskatelevize.cz/sport/rss/pariz-2024/",
-      "https://www.ceskatelevize.cz/sport/rss/peking-2022/",
-      "https://www.ceskatelevize.cz/sport/rss/rio-2016/",
-      "https://www.ceskatelevize.cz/sport/rss/sport-2016/",
-      "https://www.ceskatelevize.cz/sport/rss/tabulky/",
-      "https://www.ceskatelevize.cz/sport/rss/tenis/",
-      "https://www.ceskatelevize.cz/sport/rss/testovaci-rubrika/",
-      "https://www.ceskatelevize.cz/sport/rss/tour-de-france-2014/",
-      "https://www.ceskatelevize.cz/sport/rss/tour-de-france-2015/",
-      "https://www.ceskatelevize.cz/sport/rss/tour-de-france-2016/",
-      "https://www.ceskatelevize.cz/sport/rss/tour-de-france-2018/",
-      "https://www.ceskatelevize.cz/sport/rss/vas-sportovni-zazitek/",
-      "https://www.ceskatelevize.cz/sport/rss/vsechny-zpravy/",
-      "https://www.ceskatelevize.cz/sport/rss/zimni-sporty/",
-      "https://www.ceskatelevize.cz/sport/rss/zoh-2014/"
+      "https://www.ceskatelevize.cz/sport/rss/euro-21/"
     ],
     "ceske-novinky.cz": [
       "https://www.ceske-novinky.cz/feed/"
     ],
     "ceskenoviny.cz": [
-      "https://www.ceskenoviny.cz/sluzby/rss/autonaelektrinu.php",
+      "https://www.ceskenoviny.cz/sluzby/rss/index.php",
       "https://www.ceskenoviny.cz/sluzby/rss/cr.php",
+      "https://www.ceskenoviny.cz/sluzby/rss/autonaelektrinu.php",
       "https://www.ceskenoviny.cz/sluzby/rss/ekonomika.php",
       "https://www.ceskenoviny.cz/sluzby/rss/fotbal.php",
       "https://www.ceskenoviny.cz/sluzby/rss/hokej.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/index.php",
       "https://www.ceskenoviny.cz/sluzby/rss/kultura.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/magazin.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/sport.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/svet.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/tenis.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/zpravy.php"
+      "https://www.ceskenoviny.cz/sluzby/rss/magazin.php"
     ],
     "ceskestavby.cz": [
       "https://www.ceskestavby.cz/clanky/rss/"
@@ -369,7 +243,6 @@
       "https://ceskobudejovicky.denik.cz/rss/nazory_region.html",
       "https://ceskobudejovicky.denik.cz/rss/podnikani.html",
       "https://ceskobudejovicky.denik.cz/rss/server-original.html",
-      "https://ceskobudejovicky.denik.cz/rss/sport_region.html",
       "https://ceskobudejovicky.denik.cz/rss/volby-ps-2021.html",
       "https://ceskobudejovicky.denik.cz/rss/z_regionu.html",
       "https://ceskobudejovicky.denik.cz/rss/zpravy_region.html"
@@ -380,9 +253,9 @@
       "https://ceskokrumlovsky.denik.cz/rss/nazory_region.html",
       "https://ceskokrumlovsky.denik.cz/rss/podnikani.html",
       "https://ceskokrumlovsky.denik.cz/rss/server-original.html",
-      "https://ceskokrumlovsky.denik.cz/rss/sport_region.html",
       "https://ceskokrumlovsky.denik.cz/rss/z_regionu.html",
-      "https://ceskokrumlovsky.denik.cz/rss/zpravy_region.html"
+      "https://ceskokrumlovsky.denik.cz/rss/zpravy_region.html",
+      "https://ceskokrumlovsky.denik.cz/rss/sport_region.html"
     ],
     "ceskolipsky.denik.cz": [
       "https://ceskolipsky.denik.cz/rss/magazin.html",
@@ -390,9 +263,9 @@
       "https://ceskolipsky.denik.cz/rss/nazory_region.html",
       "https://ceskolipsky.denik.cz/rss/podnikani.html",
       "https://ceskolipsky.denik.cz/rss/server-original.html",
-      "https://ceskolipsky.denik.cz/rss/sport_region.html",
       "https://ceskolipsky.denik.cz/rss/z_regionu.html",
-      "https://ceskolipsky.denik.cz/rss/zpravy_region.html"
+      "https://ceskolipsky.denik.cz/rss/zpravy_region.html",
+      "https://ceskolipsky.denik.cz/rss/sport_region.html"
     ],
     "cesky.radio.cz": [
       "https://cesky.radio.cz/rcz-rss/cz",
@@ -420,9 +293,9 @@
       "https://chomutovsky.denik.cz/rss/nazory_region.html",
       "https://chomutovsky.denik.cz/rss/podnikani.html",
       "https://chomutovsky.denik.cz/rss/server-original.html",
-      "https://chomutovsky.denik.cz/rss/sport_region.html",
       "https://chomutovsky.denik.cz/rss/z_regionu.html",
-      "https://chomutovsky.denik.cz/rss/zpravy_region.html"
+      "https://chomutovsky.denik.cz/rss/zpravy_region.html",
+      "https://chomutovsky.denik.cz/rss/sport_region.html"
     ],
     "cirkev.cz": [
       "https://www.cirkev.cz/rss"
@@ -439,13 +312,12 @@
     "ct24.ceskatelevize.cz": [
       "https://ct24.ceskatelevize.cz/rss",
       "https://ct24.ceskatelevize.cz/rss.xml",
-      "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
       "https://ct24.ceskatelevize.cz/rss/morava",
-      "https://ct24.ceskatelevize.cz/rss/rubrika/regiony/jihomoravsky-kraj-26",
-      "https://ct24.ceskatelevize.cz/rss/rubrika/regiony/moravskoslezsky-kraj-14",
       "https://ct24.ceskatelevize.cz/rss/slezsko",
+      "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
       "https://ct24.ceskatelevize.cz/rss/tema/hlavni-zpravy-84313",
-      "https://ct24.ceskatelevize.cz/rss/tema/vyber-redakce-84313"
+      "https://ct24.ceskatelevize.cz/rss/tema/vyber-redakce-84313",
+      "https://ct24.ceskatelevize.cz/rss/rubrika/regiony/jihomoravsky-kraj-26"
     ],
     "cysnews.cz": [
       "https://www.cysnews.cz/feed/"
@@ -464,40 +336,27 @@
       "https://www.denik.cz/rss/magazin.html",
       "https://www.denik.cz/rss/nazory.html",
       "https://www.denik.cz/rss/podnikani.html",
-      "https://www.denik.cz/rss/server-original.html",
       "https://www.denik.cz/rss/souteze.html",
-      "https://www.denik.cz/rss/sport.html",
       "https://www.denik.cz/rss/volby-ps-2021.html",
       "https://www.denik.cz/rss/z_domova.html",
-      "https://www.denik.cz/rss/zpravy.html"
+      "https://www.denik.cz/rss/zpravy.html",
+      "https://www.denik.cz/rss/server-original.html"
     ],
     "denik.to": [
       "https://denik.to/feed/"
     ],
     "denikalarm.cz": [
-      "https://denikalarm.cz/feed/",
-      "https://feeds.transistor.fm/baraky-v-ohrozeni",
-      "https://feeds.transistor.fm/dejiny-bez-konce",
-      "https://feeds.transistor.fm/hysterie",
-      "https://feeds.transistor.fm/kolaps",
-      "https://feeds.transistor.fm/moshpit",
-      "https://feeds.transistor.fm/outsider",
-      "https://feeds.transistor.fm/pay-gap",
-      "https://feeds.transistor.fm/soundsystem",
-      "https://feeds.transistor.fm/tl-dr",
-      "https://feeds.transistor.fm/vsichni-tady-umreme"
+      "https://denikalarm.cz/feed/"
     ],
     "denikn.cz": [
       "https://denikn.cz/cesko/feed/",
       "https://denikn.cz/feed/",
-      "https://denikn.cz/kultura/feed",
-      "https://denikn.cz/minuta/feed/",
-      "https://denikn.cz/minuta/feed/?cat=738",
-      "https://denikn.cz/minuta/feed/?ref=inc",
       "https://denikn.cz/rss",
       "https://denikn.cz/svet/feed",
       "https://denikn.cz/veda/feed",
-      "https://feed.podbean.com/denikn/feed.xml"
+      "https://denikn.cz/kultura/feed",
+      "https://denikn.cz/minuta/feed/",
+      "https://denikn.cz/minuta/feed/?cat=738"
     ],
     "denikreferendum.cz": [
       "https://denikreferendum.cz/rss.xml"
@@ -512,7 +371,6 @@
       "https://digital.rozhlas.cz/rss.xml"
     ],
     "dnoviny.cz": [
-      "http://www.dnoviny.cz/rss/nove-clanky",
       "https://www.dnoviny.cz/rss/nove-clanky"
     ],
     "domazlicky.denik.cz": [
@@ -521,50 +379,29 @@
       "https://domazlicky.denik.cz/rss/nazory_region.html",
       "https://domazlicky.denik.cz/rss/podnikani.html",
       "https://domazlicky.denik.cz/rss/server-original.html",
-      "https://domazlicky.denik.cz/rss/sport_region.html",
       "https://domazlicky.denik.cz/rss/z_regionu.html",
-      "https://domazlicky.denik.cz/rss/zpravy_region.html"
+      "https://domazlicky.denik.cz/rss/zpravy_region.html",
+      "https://domazlicky.denik.cz/rss/sport_region.html"
     ],
     "dopravacek.eu": [
       "https://dopravacek.eu/feed/"
     ],
     "dotekomanie.cz": [
-      "http://dotekomanie.cz/feed/",
-      "http://feeds.feedburner.com/PodLampou",
-      "https://dotekomanie.cz/feed/"
+      "https://dotekomanie.cz/feed/",
+      "http://feeds.feedburner.com/PodLampou"
     ],
     "doupe.zive.cz": [
       "https://doupe.zive.cz/rss"
     ],
     "dtest.cz": [
+      "https://www.dtest.cz/rss.xml",
       "https://www.dtest.cz/aktualni-vydani.xml",
       "https://www.dtest.cz/casopisy-dtest.xml",
-      "https://www.dtest.cz/clanky-auto-a-doprava.xml",
       "https://www.dtest.cz/clanky-deti.xml",
       "https://www.dtest.cz/clanky-finance.xml",
       "https://www.dtest.cz/clanky-jidlo-a-piti.xml",
       "https://www.dtest.cz/clanky-obraz-a-zvuk.xml",
-      "https://www.dtest.cz/clanky-odevy-a-obuv.xml",
-      "https://www.dtest.cz/clanky-pravo.xml",
-      "https://www.dtest.cz/clanky-sport-a-turistika.xml",
-      "https://www.dtest.cz/clanky-telefony-a-pocitace.xml",
-      "https://www.dtest.cz/clanky-zahrada-dilna-hobby.xml",
-      "https://www.dtest.cz/clanky-zdravi-a-kosmetika.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-chemicke-vyrobky.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-dekorativni-predmety-sperky.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-deti-vybaveni.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-elektricka-zarizeni-ostatni.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-elektricka-zarizeni-svetla.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-hracky-a-zabav-predmety.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-motorova-vozidla-a-prislusenstvi.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-obleceni-textil-a-modni-doplnky.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-ochranne-pomucky.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-ostatni.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-vybaveni-pro-sport-a-volny-cas.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky.xml",
-      "https://www.dtest.cz/press.xml",
-      "https://www.dtest.cz/rss.xml",
-      "https://www.dtest.cz/spotrebitele.xml"
+      "https://www.dtest.cz/clanky-odevy-a-obuv.xml"
     ],
     "dumazahrada.cz": [
       "https://www.dumazahrada.cz/rss/vse.xml"
@@ -584,55 +421,24 @@
       "https://www.e15.cz/rss/vse"
     ],
     "echo24.cz": [
-      "https://echo24.cz/rss/author/lenka-zlamalova",
-      "https://echo24.cz/rss/author/vaclav-cilek",
+      "https://echo24.cz/rss/s/homepage",
+      "https://www.echo24.cz/rss/s/homepage",
       "https://echo24.cz/rss/s",
       "https://echo24.cz/rss/s/blogy",
       "https://echo24.cz/rss/s/domov",
-      "https://echo24.cz/rss/s/echo-pavla-strunce",
-      "https://echo24.cz/rss/s/echoporada",
-      "https://echo24.cz/rss/s/echosalon",
-      "https://echo24.cz/rss/s/homepage",
-      "https://echo24.cz/rss/s/hrot-pavla-strunce",
-      "https://echo24.cz/rss/s/kratke-zpravy",
-      "https://echo24.cz/rss/s/matrix-lenky-zlamalove",
-      "https://echo24.cz/rss/s/muzi-za-pultem",
-      "https://echo24.cz/rss/s/panorama",
-      "https://echo24.cz/rss/s/pravda-neexistuje-tm",
       "https://echo24.cz/rss/s/svet",
-      "https://echo24.cz/rss/s/tydenik",
-      "https://echo24.cz/rss/s/vypravy-jiriho-penase",
-      "https://www.echo24.cz/rss/author/lenka-zlamalova",
-      "https://www.echo24.cz/rss/author/vaclav-cilek",
       "https://www.echo24.cz/rss/s",
-      "https://www.echo24.cz/rss/s/blogy",
-      "https://www.echo24.cz/rss/s/domov",
-      "https://www.echo24.cz/rss/s/echo-pavla-strunce",
-      "https://www.echo24.cz/rss/s/echoporada",
-      "https://www.echo24.cz/rss/s/echosalon",
-      "https://www.echo24.cz/rss/s/hej-slovane",
-      "https://www.echo24.cz/rss/s/homepage",
-      "https://www.echo24.cz/rss/s/hrot-pavla-strunce",
-      "https://www.echo24.cz/rss/s/kratke-zpravy",
-      "https://www.echo24.cz/rss/s/matrix-lenky-zlamalove",
-      "https://www.echo24.cz/rss/s/mens-factor",
-      "https://www.echo24.cz/rss/s/minulost-neni-historie",
-      "https://www.echo24.cz/rss/s/muzi-za-pultem",
-      "https://www.echo24.cz/rss/s/panorama",
-      "https://www.echo24.cz/rss/s/pravda-neexistuje-tm",
-      "https://www.echo24.cz/rss/s/svet",
-      "https://www.echo24.cz/rss/s/tydenik",
-      "https://www.echo24.cz/rss/s/vypravy-jiriho-penase"
+      "https://echo24.cz/rss/author/lenka-zlamalova"
     ],
     "edna.cz": [
+      "https://www.edna.cz/rss/",
       "https://www.edna.cz/avengers/rss/",
       "https://www.edna.cz/big-bang-theory/rss/",
       "https://www.edna.cz/dexter/rss/",
       "https://www.edna.cz/doctor-who/rss/",
       "https://www.edna.cz/game-of-thrones/rss/",
-      "https://www.edna.cz/rss/",
-      "https://www.edna.cz/vysilani/rss-aired/",
-      "https://www.edna.cz/walking-dead/rss/"
+      "https://www.edna.cz/walking-dead/rss/",
+      "https://www.edna.cz/vysilani/rss-aired/"
     ],
     "ekolist.cz": [
       "https://ekolist.cz/rss2/"
@@ -648,20 +454,13 @@
     ],
     "enviweb.cz": [
       "https://www.enviweb.cz/rss",
-      "https://www.enviweb.cz/rss/agriculture/articleall",
-      "https://www.enviweb.cz/rss/air/articleall",
       "https://www.enviweb.cz/rss/business/articleall",
-      "https://www.enviweb.cz/rss/education/articleall",
-      "https://www.enviweb.cz/rss/ekostyle/articleall",
+      "https://www.enviweb.cz/rss/air/articleall",
       "https://www.enviweb.cz/rss/energy/articleall",
       "https://www.enviweb.cz/rss/event",
       "https://www.enviweb.cz/rss/global/articleall",
       "https://www.enviweb.cz/rss/misc/articleall",
-      "https://www.enviweb.cz/rss/mobility/articleall",
-      "https://www.enviweb.cz/rss/municipality/articleall",
-      "https://www.enviweb.cz/rss/nature/articleall",
-      "https://www.enviweb.cz/rss/waste/articleall",
-      "https://www.enviweb.cz/rss/water/articleall"
+      "https://www.enviweb.cz/rss/nature/articleall"
     ],
     "epochtimes.cz": [
       "https://www.epochtimes.cz/feed/"
@@ -670,8 +469,7 @@
       "https://www.estate.cz/feed/"
     ],
     "euractiv.cz": [
-      "https://euractiv.cz/feed",
-      "https://euractiv.cz/feed/"
+      "https://euractiv.cz/feed"
     ],
     "euro.cz": [
       "https://www.euro.cz/rss/clanky/",
@@ -679,13 +477,13 @@
     ],
     "eurozpravy.cz": [
       "https://eurozpravy.cz/rss/all/",
+      "https://rss.eurozpravy.cz/all/",
       "https://eurozpravy.cz/rss/auto/",
       "https://eurozpravy.cz/rss/domaci/",
       "https://eurozpravy.cz/rss/krimi/",
       "https://eurozpravy.cz/rss/kultura/",
       "https://eurozpravy.cz/rss/veda-a-technika/",
-      "https://eurozpravy.cz/rss/zahranicni/",
-      "https://rss.eurozpravy.cz/all/"
+      "https://eurozpravy.cz/rss/zahranicni/"
     ],
     "extra.cz": [
       "https://www.extra.cz/rss.xml"
@@ -716,8 +514,7 @@
       "https://www.finance.cz/aktuality/pojisteni/rss/",
       "https://www.finance.cz/aktuality/spotrebitel/rss/",
       "https://www.finance.cz/aktuality/ucty-a-sporeni/rss/",
-      "https://www.finance.cz/aktuality/uvery-a-pujcky/rss/",
-      "https://www.finance.cz/rss/newsfeed/"
+      "https://www.finance.cz/aktuality/uvery-a-pujcky/rss/"
     ],
     "finex.cz": [
       "https://finex.cz/feed/"
@@ -732,9 +529,9 @@
       "https://fm.denik.cz/rss/nazory_region.html",
       "https://fm.denik.cz/rss/podnikani.html",
       "https://fm.denik.cz/rss/server-original.html",
-      "https://fm.denik.cz/rss/sport_region.html",
       "https://fm.denik.cz/rss/z_regionu.html",
-      "https://fm.denik.cz/rss/zpravy_region.html"
+      "https://fm.denik.cz/rss/zpravy_region.html",
+      "https://fm.denik.cz/rss/sport_region.html"
     ],
     "fonetech.cz": [
       "https://www.fonetech.cz/feed/"
@@ -744,7 +541,7 @@
       "https://forbes.cz/tag/forbes-podcast/feed/"
     ],
     "forum.root.cz": [
-      "https://forum.root.cz/index.php?action=.xml;type=rss2;limit=30;sa=news"
+      "https://forum.root.cz/index.php?action=.xml%3Btype%3Drss2%3Blimit%3D30%3Bsa%3Dnews"
     ],
     "forum24.cz": [
       "https://www.forum24.cz/feed"
@@ -778,36 +575,7 @@
       "https://www.goethe.de/de/feed/des.rss",
       "https://www.goethe.de/de/feed/flm.rss",
       "https://www.goethe.de/de/feed/fut.rss",
-      "https://www.goethe.de/de/feed/kul.rss",
-      "https://www.goethe.de/de/feed/lit.rss",
-      "https://www.goethe.de/de/feed/med.rss",
-      "https://www.goethe.de/de/feed/mol.rss",
-      "https://www.goethe.de/de/feed/mus.rss",
-      "https://www.goethe.de/de/feed/pok.rss",
-      "https://www.goethe.de/de/feed/prs.rss",
-      "https://www.goethe.de/de/feed/rop.rss",
-      "https://www.goethe.de/de/feed/spr.rss",
-      "https://www.goethe.de/de/feed/tut.rss",
-      "https://www.goethe.de/en/feed/arc.rss",
-      "https://www.goethe.de/en/feed/bdu.rss",
-      "https://www.goethe.de/en/feed/bib.rss",
-      "https://www.goethe.de/en/feed/bku.rss",
-      "https://www.goethe.de/en/feed/des.rss",
-      "https://www.goethe.de/en/feed/flm.rss",
-      "https://www.goethe.de/en/feed/fut.rss",
-      "https://www.goethe.de/en/feed/kul.rss",
-      "https://www.goethe.de/en/feed/lit.rss",
-      "https://www.goethe.de/en/feed/med.rss",
-      "https://www.goethe.de/en/feed/mol.rss",
-      "https://www.goethe.de/en/feed/mus.rss",
-      "https://www.goethe.de/en/feed/pok.rss",
-      "https://www.goethe.de/en/feed/rop.rss",
-      "https://www.goethe.de/en/feed/spr.rss",
-      "https://www.goethe.de/en/feed/tut.rss",
-      "https://www.goethe.de/ins/fr/fr/rss/mag.rss",
-      "https://www.goethe.de/ins/tr/tr/rss/ank/ver.rss",
-      "https://www.goethe.de/prj/ger/de/rss/rop.rss",
-      "https://www.goethe.de/prj/ger/en/rss/rop.rss"
+      "https://www.goethe.de/de/feed/kul.rss"
     ],
     "golfdigest.cz": [
       "https://www.golfdigest.cz/rss.xml"
@@ -818,8 +586,8 @@
     "hedvabnastezka.cz": [
       "https://www.hedvabnastezka.cz/clanky/feed/",
       "https://www.hedvabnastezka.cz/diskuse/feed/",
-      "https://www.hedvabnastezka.cz/kalendar-akci/feed/",
-      "https://www.hedvabnastezka.cz/zeme/feed/"
+      "https://www.hedvabnastezka.cz/zeme/feed/",
+      "https://www.hedvabnastezka.cz/kalendar-akci/feed/"
     ],
     "herda.blog.respekt.cz": [
       "https://herda.blog.respekt.cz/mel-by-viset/feed/",
@@ -834,9 +602,9 @@
       "https://hodoninsky.denik.cz/rss/nazory_region.html",
       "https://hodoninsky.denik.cz/rss/podnikani.html",
       "https://hodoninsky.denik.cz/rss/server-original.html",
-      "https://hodoninsky.denik.cz/rss/sport_region.html",
       "https://hodoninsky.denik.cz/rss/z_regionu.html",
-      "https://hodoninsky.denik.cz/rss/zpravy_region.html"
+      "https://hodoninsky.denik.cz/rss/zpravy_region.html",
+      "https://hodoninsky.denik.cz/rss/sport_region.html"
     ],
     "hokejkv.cz": [
       "https://hokejkv.cz/rss.asp"
@@ -847,12 +615,11 @@
     "hradecky.denik.cz": [
       "https://hradecky.denik.cz/rss/magazin.html",
       "https://hradecky.denik.cz/rss/miminka.html",
-      "https://hradecky.denik.cz/rss/nazory_region.html",
       "https://hradecky.denik.cz/rss/podnikani.html",
-      "https://hradecky.denik.cz/rss/server-original.html",
-      "https://hradecky.denik.cz/rss/sport_region.html",
-      "https://hradecky.denik.cz/rss/volby-ps-2021.html",
       "https://hradecky.denik.cz/rss/z_regionu.html",
+      "https://hradecky.denik.cz/rss/nazory_region.html",
+      "https://hradecky.denik.cz/rss/server-original.html",
+      "https://hradecky.denik.cz/rss/volby-ps-2021.html",
       "https://hradecky.denik.cz/rss/zpravy_region.html"
     ],
     "hrej.cz": [
@@ -885,15 +652,13 @@
     ],
     "info.cz": [
       "https://www.info.cz/rss",
+      "https://www.info.cz/rss/categories/topol-show-podcast",
+      "https://www.info.cz/rss/rubriky/topol-show-podcast",
       "https://www.info.cz/rss/autori/martin-maly",
       "https://www.info.cz/rss/categories/cerna-historie-podcast",
       "https://www.info.cz/rss/categories/insider-podcast",
       "https://www.info.cz/rss/categories/kapitola-podcast",
-      "https://www.info.cz/rss/categories/topol-show-podcast",
-      "https://www.info.cz/rss/rubriky/cerna-historie-podcast",
-      "https://www.info.cz/rss/rubriky/insider-podcast",
-      "https://www.info.cz/rss/rubriky/kapitola-podcast",
-      "https://www.info.cz/rss/rubriky/topol-show-podcast"
+      "https://www.info.cz/rss/rubriky/cerna-historie-podcast"
     ],
     "info.sso.vsb.cz": [
       "https://info.sso.vsb.cz/cz.vsb.edison.info.web/rss?orgUnitId=1"
@@ -915,24 +680,20 @@
       "https://www.irozhlas.cz/rss/irozhlas/section/ekonomika",
       "https://www.irozhlas.cz/rss/irozhlas/section/komentare",
       "https://www.irozhlas.cz/rss/irozhlas/section/kultura",
-      "https://www.irozhlas.cz/rss/irozhlas/section/sport",
-      "https://www.irozhlas.cz/rss/irozhlas/section/veda-technologie",
       "https://www.irozhlas.cz/rss/irozhlas/section/zivotni-styl",
       "https://www.irozhlas.cz/rss/irozhlas/section/zpravy-domov",
       "https://www.irozhlas.cz/rss/irozhlas/section/zpravy-svet%20",
-      "https://www.irozhlas.cz/rss/irozhlas/sportovni-zpravy",
       "https://www.irozhlas.cz/rss/irozhlas/tag/7708693"
     ],
     "isport.blesk.cz": [
       "https://isport.blesk.cz/rss",
+      "https://tv.isport.blesk.cz/rss",
       "https://isport.blesk.cz/rss/54",
       "https://isport.blesk.cz/rss/55",
       "https://isport.blesk.cz/rss/56",
       "https://isport.blesk.cz/rss/8360",
       "https://isport.blesk.cz/rss/8627",
-      "https://isport.blesk.cz/rss/98",
-      "https://tv.isport.blesk.cz/rss",
-      "https://tv.isport.blesk.cz/rss/7674"
+      "https://isport.blesk.cz/rss/98"
     ],
     "itbiz.cz": [
       "https://www.itbiz.cz/feed/"
@@ -949,9 +710,9 @@
       "https://jablonecky.denik.cz/rss/nazory_region.html",
       "https://jablonecky.denik.cz/rss/podnikani.html",
       "https://jablonecky.denik.cz/rss/server-original.html",
-      "https://jablonecky.denik.cz/rss/sport_region.html",
       "https://jablonecky.denik.cz/rss/z_regionu.html",
-      "https://jablonecky.denik.cz/rss/zpravy_region.html"
+      "https://jablonecky.denik.cz/rss/zpravy_region.html",
+      "https://jablonecky.denik.cz/rss/sport_region.html"
     ],
     "jaroslavflegr.blog.idnes.cz": [
       "https://jaroslavflegr.blog.idnes.cz/rss.aspx"
@@ -971,9 +732,9 @@
       "https://jihlavsky.denik.cz/rss/nazory_region.html",
       "https://jihlavsky.denik.cz/rss/podnikani.html",
       "https://jihlavsky.denik.cz/rss/server-original.html",
-      "https://jihlavsky.denik.cz/rss/sport_region.html",
       "https://jihlavsky.denik.cz/rss/z_regionu.html",
-      "https://jihlavsky.denik.cz/rss/zpravy_region.html"
+      "https://jihlavsky.denik.cz/rss/zpravy_region.html",
+      "https://jihlavsky.denik.cz/rss/sport_region.html"
     ],
     "jindrichohradecky.denik.cz": [
       "https://jindrichohradecky.denik.cz/rss/magazin.html",
@@ -981,9 +742,9 @@
       "https://jindrichohradecky.denik.cz/rss/nazory_region.html",
       "https://jindrichohradecky.denik.cz/rss/podnikani.html",
       "https://jindrichohradecky.denik.cz/rss/server-original.html",
-      "https://jindrichohradecky.denik.cz/rss/sport_region.html",
       "https://jindrichohradecky.denik.cz/rss/z_regionu.html",
-      "https://jindrichohradecky.denik.cz/rss/zpravy_region.html"
+      "https://jindrichohradecky.denik.cz/rss/zpravy_region.html",
+      "https://jindrichohradecky.denik.cz/rss/sport_region.html"
     ],
     "josefjezek.blog.respekt.cz": [
       "https://josefjezek.blog.respekt.cz/kulatiny-a-jejich-ustava/feed/"
@@ -994,9 +755,9 @@
       "https://karlovarsky.denik.cz/rss/nazory_region.html",
       "https://karlovarsky.denik.cz/rss/podnikani.html",
       "https://karlovarsky.denik.cz/rss/server-original.html",
-      "https://karlovarsky.denik.cz/rss/sport_region.html",
       "https://karlovarsky.denik.cz/rss/z_regionu.html",
-      "https://karlovarsky.denik.cz/rss/zpravy_region.html"
+      "https://karlovarsky.denik.cz/rss/zpravy_region.html",
+      "https://karlovarsky.denik.cz/rss/sport_region.html"
     ],
     "karvinsky.denik.cz": [
       "https://karvinsky.denik.cz/rss/magazin.html",
@@ -1004,7 +765,6 @@
       "https://karvinsky.denik.cz/rss/nazory_region.html",
       "https://karvinsky.denik.cz/rss/podnikani.html",
       "https://karvinsky.denik.cz/rss/server-original.html",
-      "https://karvinsky.denik.cz/rss/sport_region.html",
       "https://karvinsky.denik.cz/rss/volby-ps-2021.html",
       "https://karvinsky.denik.cz/rss/z_regionu.html",
       "https://karvinsky.denik.cz/rss/zpravy_region.html"
@@ -1018,9 +778,9 @@
       "https://kladensky.denik.cz/rss/nazory_region.html",
       "https://kladensky.denik.cz/rss/podnikani.html",
       "https://kladensky.denik.cz/rss/server-original.html",
-      "https://kladensky.denik.cz/rss/sport_region.html",
       "https://kladensky.denik.cz/rss/z_regionu.html",
-      "https://kladensky.denik.cz/rss/zpravy_region.html"
+      "https://kladensky.denik.cz/rss/zpravy_region.html",
+      "https://kladensky.denik.cz/rss/sport_region.html"
     ],
     "klatovsky.denik.cz": [
       "https://klatovsky.denik.cz/rss/magazin.html",
@@ -1028,9 +788,9 @@
       "https://klatovsky.denik.cz/rss/nazory_region.html",
       "https://klatovsky.denik.cz/rss/podnikani.html",
       "https://klatovsky.denik.cz/rss/server-original.html",
-      "https://klatovsky.denik.cz/rss/sport_region.html",
       "https://klatovsky.denik.cz/rss/z_regionu.html",
-      "https://klatovsky.denik.cz/rss/zpravy_region.html"
+      "https://klatovsky.denik.cz/rss/zpravy_region.html",
+      "https://klatovsky.denik.cz/rss/sport_region.html"
     ],
     "klaus.cz": [
       "https://www.klaus.cz/rss.xml"
@@ -1038,12 +798,12 @@
     "kolinsky.denik.cz": [
       "https://kolinsky.denik.cz/rss/magazin.html",
       "https://kolinsky.denik.cz/rss/miminka.html",
-      "https://kolinsky.denik.cz/rss/nazory_region.html",
       "https://kolinsky.denik.cz/rss/podnikani.html",
-      "https://kolinsky.denik.cz/rss/server-original.html",
-      "https://kolinsky.denik.cz/rss/sport_region.html",
       "https://kolinsky.denik.cz/rss/z_regionu.html",
-      "https://kolinsky.denik.cz/rss/zpravy_region.html"
+      "https://kolinsky.denik.cz/rss/nazory_region.html",
+      "https://kolinsky.denik.cz/rss/server-original.html",
+      "https://kolinsky.denik.cz/rss/zpravy_region.html",
+      "https://kolinsky.denik.cz/rss/sport_region.html"
     ],
     "konzolista.cz": [
       "https://www.konzolista.cz/rss"
@@ -1068,9 +828,9 @@
       "https://krkonossky.denik.cz/rss/nazory_region.html",
       "https://krkonossky.denik.cz/rss/podnikani.html",
       "https://krkonossky.denik.cz/rss/server-original.html",
-      "https://krkonossky.denik.cz/rss/sport_region.html",
       "https://krkonossky.denik.cz/rss/z_regionu.html",
-      "https://krkonossky.denik.cz/rss/zpravy_region.html"
+      "https://krkonossky.denik.cz/rss/zpravy_region.html",
+      "https://krkonossky.denik.cz/rss/sport_region.html"
     ],
     "kromerizsky.denik.cz": [
       "https://kromerizsky.denik.cz/rss/magazin.html",
@@ -1078,9 +838,9 @@
       "https://kromerizsky.denik.cz/rss/nazory_region.html",
       "https://kromerizsky.denik.cz/rss/podnikani.html",
       "https://kromerizsky.denik.cz/rss/server-original.html",
-      "https://kromerizsky.denik.cz/rss/sport_region.html",
       "https://kromerizsky.denik.cz/rss/z_regionu.html",
-      "https://kromerizsky.denik.cz/rss/zpravy_region.html"
+      "https://kromerizsky.denik.cz/rss/zpravy_region.html",
+      "https://kromerizsky.denik.cz/rss/sport_region.html"
     ],
     "kryptomagazin.cz": [
       "https://kryptomagazin.cz/feed/"
@@ -1102,9 +862,9 @@
       "https://kutnohorsky.denik.cz/rss/nazory_region.html",
       "https://kutnohorsky.denik.cz/rss/podnikani.html",
       "https://kutnohorsky.denik.cz/rss/server-original.html",
-      "https://kutnohorsky.denik.cz/rss/sport_region.html",
       "https://kutnohorsky.denik.cz/rss/z_regionu.html",
-      "https://kutnohorsky.denik.cz/rss/zpravy_region.html"
+      "https://kutnohorsky.denik.cz/rss/zpravy_region.html",
+      "https://kutnohorsky.denik.cz/rss/sport_region.html"
     ],
     "lhotska.blog.idnes.cz": [
       "https://lhotska.blog.idnes.cz/rss.aspx"
@@ -1115,9 +875,9 @@
       "https://liberecky.denik.cz/rss/nazory_region.html",
       "https://liberecky.denik.cz/rss/podnikani.html",
       "https://liberecky.denik.cz/rss/server-original.html",
-      "https://liberecky.denik.cz/rss/sport_region.html",
       "https://liberecky.denik.cz/rss/z_regionu.html",
-      "https://liberecky.denik.cz/rss/zpravy_region.html"
+      "https://liberecky.denik.cz/rss/zpravy_region.html",
+      "https://liberecky.denik.cz/rss/sport_region.html"
     ],
     "life4you.cz": [
       "https://life4you.cz/feed/"
@@ -1128,16 +888,16 @@
       "https://litomericky.denik.cz/rss/nazory_region.html",
       "https://litomericky.denik.cz/rss/podnikani.html",
       "https://litomericky.denik.cz/rss/server-original.html",
-      "https://litomericky.denik.cz/rss/sport_region.html",
       "https://litomericky.denik.cz/rss/z_regionu.html",
-      "https://litomericky.denik.cz/rss/zpravy_region.html"
+      "https://litomericky.denik.cz/rss/zpravy_region.html",
+      "https://litomericky.denik.cz/rss/sport_region.html"
     ],
     "lupa.cz": [
+      "https://www.lupa.cz/rss/clanky/n/rss/",
+      "https://www.lupa.cz/rss/n/rss/",
       "https://www.lupa.cz/rss/aktuality/",
       "https://www.lupa.cz/rss/clanky-samostatne/",
       "https://www.lupa.cz/rss/clanky/",
-      "https://www.lupa.cz/rss/clanky/n/rss/",
-      "https://www.lupa.cz/rss/n/rss/",
       "https://www.lupa.cz/rss/serialy/rozhovory/"
     ],
     "magazin.aktualne.cz": [
@@ -1158,7 +918,6 @@
       "https://www.mb-net.cz/rss/"
     ],
     "media.fsv.cuni.cz": [
-      "http://media.fsv.cuni.cz/feed/",
       "https://media.fsv.cuni.cz/feed/"
     ],
     "mediaguru.cz": [
@@ -1172,8 +931,8 @@
       "https://melnicky.denik.cz/rss/zpravy_region.html"
     ],
     "mestemnakole.cz": [
-      "https://mestemnakole.cz/category/nazory/redakcni-blog/feed/",
-      "https://mestemnakole.cz/feed/"
+      "https://mestemnakole.cz/feed/",
+      "https://mestemnakole.cz/category/nazory/redakcni-blog/feed/"
     ],
     "mestokladno.cz": [
       "https://mestokladno.cz/rss/",
@@ -1185,83 +944,20 @@
     "mfcr.cz": [
       "https://mfcr.cz/cs/rss/cenovy-vestnik",
       "https://mfcr.cz/cs/rss/chystane-seminare-rss",
-      "https://mfcr.cz/cs/rss/danove-a-celni-aktuality-rss",
       "https://mfcr.cz/cs/rss/dokumentacni-bulletin",
       "https://mfcr.cz/cs/rss/ekologicke-zakazky",
       "https://mfcr.cz/cs/rss/financni-zpravodaj",
       "https://mfcr.cz/cs/rss/hazardni-hry",
       "https://mfcr.cz/cs/rss/lide-mf-v-mediich-rss",
-      "https://mfcr.cz/cs/rss/makroekonomika",
-      "https://mfcr.cz/cs/rss/materialy-na-jednani-vlady-rss",
-      "https://mfcr.cz/cs/rss/mezinarodni-sankce-rss",
-      "https://mfcr.cz/cs/rss/ministr-v-mediich-rss",
-      "https://mfcr.cz/cs/rss/podpora-ze-zahranici",
-      "https://mfcr.cz/cs/rss/poskytnute-informace-rss",
-      "https://mfcr.cz/cs/rss/reakce-na-nepresnosti-rss",
-      "https://mfcr.cz/cs/rss/seznam-nepovolenych-internetovych-her",
-      "https://mfcr.cz/cs/rss/tiskove-zpravy-rss",
-      "https://mfcr.cz/cs/rss/vydali-jsme-rss",
-      "https://mfcr.cz/cs/rss/vyhlasene-verejne-diskuze-rss",
-      "https://mfcr.cz/cs/rss/vyhlasene-verejne-zakazky-rss",
-      "https://mfcr.cz/cs/rss/z-uredni-desky-rss",
-      "https://mfcr.cz/cs/rss/zaznamy-z-tiskovych-konferenci",
-      "https://mfcr.cz/cs/rss/zpravodaj-mf",
-      "https://www.mfcr.cz/cs/rss/cenovy-vestnik",
-      "https://www.mfcr.cz/cs/rss/chystane-seminare",
-      "https://www.mfcr.cz/cs/rss/chystane-seminare-rss",
-      "https://www.mfcr.cz/cs/rss/danove-a-celni-aktuality",
-      "https://www.mfcr.cz/cs/rss/danove-a-celni-aktuality-rss",
-      "https://www.mfcr.cz/cs/rss/dokumentacni-bulletin",
-      "https://www.mfcr.cz/cs/rss/ekologicke-zakazky",
-      "https://www.mfcr.cz/cs/rss/financni-zpravodaj",
-      "https://www.mfcr.cz/cs/rss/hazardni-hry",
-      "https://www.mfcr.cz/cs/rss/hazardni-hry-rss",
-      "https://www.mfcr.cz/cs/rss/lide-mf-v-mediich",
-      "https://www.mfcr.cz/cs/rss/lide-mf-v-mediich-rss",
-      "https://www.mfcr.cz/cs/rss/makroekonomika",
-      "https://www.mfcr.cz/cs/rss/makropre",
-      "https://www.mfcr.cz/cs/rss/materialy-jednani",
-      "https://www.mfcr.cz/cs/rss/materialy-na-jednani-vlady-rss",
-      "https://www.mfcr.cz/cs/rss/mezinarodni-sankce",
-      "https://www.mfcr.cz/cs/rss/mezinarodni-sankce-rss",
-      "https://www.mfcr.cz/cs/rss/ministr-v-mediich",
-      "https://www.mfcr.cz/cs/rss/ministr-v-mediich-rss",
-      "https://www.mfcr.cz/cs/rss/podpora-zahranici",
-      "https://www.mfcr.cz/cs/rss/podpora-ze-zahranici",
-      "https://www.mfcr.cz/cs/rss/poskytnute-informace",
-      "https://www.mfcr.cz/cs/rss/poskytnute-informace-rss",
-      "https://www.mfcr.cz/cs/rss/reakce-na-nepresnosti",
-      "https://www.mfcr.cz/cs/rss/reakce-na-nepresnosti-rss",
-      "https://www.mfcr.cz/cs/rss/seznam-nepovolenych-internetovych-her",
-      "https://www.mfcr.cz/cs/rss/tiskove-zpravy",
-      "https://www.mfcr.cz/cs/rss/tiskove-zpravy-rss",
-      "https://www.mfcr.cz/cs/rss/uredni-deska",
-      "https://www.mfcr.cz/cs/rss/verejne-diskuze",
-      "https://www.mfcr.cz/cs/rss/verejne-zakazky",
-      "https://www.mfcr.cz/cs/rss/vybrana-temata",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-k-dotacim",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-k-dotacim-rss",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-k-hospodareni-statu",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-k-hospodareni-statu-rss",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-o-financnim-trhu",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-o-financnim-trhu-rss",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-rss",
-      "https://www.mfcr.cz/cs/rss/vyhlasene-verejne-diskuze-rss",
-      "https://www.mfcr.cz/cs/rss/vyhlasene-verejne-zakazky-rss",
-      "https://www.mfcr.cz/cs/rss/z-uredni-desky-rss",
-      "https://www.mfcr.cz/cs/rss/zaznamy-z-tiskovych-konferenci",
-      "https://www.mfcr.cz/cs/rss/zaznamy-z-tk",
-      "https://www.mfcr.cz/cs/rss/zpravodaj-mf"
+      "https://mfcr.cz/cs/rss/makroekonomika"
     ],
     "mhd86.cz": [
+      "https://mhd86.cz/feed/",
+      "http://mhd86.cz/tag/dopravni-podcast/feed/",
+      "http://mhd86.cz/2016/10/07/dopravni-podcast-18/feed/",
       "http://mhd86.cz/2015/10/06/dopravni-podcast-1-patri-evo1-do-prahy-a-bude-mit-kdo-ridit-nove-autobusy-arrivy/feed/",
       "http://mhd86.cz/2015/11/15/dopravni-podcast-5-slovensky-motorak-v-praze-czechbus-a-jak-se-toci-podcast/feed/",
-      "http://mhd86.cz/2016/01/21/dopravni-podcast-10-jen-prtky-smi-fotit-v-dilnach-dp-a-kdy-se-svezeme-mercedesem-na-119/feed/",
-      "http://mhd86.cz/2016/10/07/dopravni-podcast-18/feed/",
-      "http://mhd86.cz/feed/",
-      "http://mhd86.cz/tag/dopravni-podcast/feed/",
-      "https://mhd86.cz/feed/"
+      "http://mhd86.cz/2016/01/21/dopravni-podcast-10-jen-prtky-smi-fotit-v-dilnach-dp-a-kdy-se-svezeme-mercedesem-na-119/feed/"
     ],
     "milansalek.blog.idnes.cz": [
       "https://milansalek.blog.idnes.cz/rss.aspx"
@@ -1274,30 +970,13 @@
       "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Konference",
       "https://mmr.gov.cz/cs/ostatni/web/rss?rss=MedialniReakce",
       "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Ministr",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Novinky",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Seminar",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Tiskove-zpravy",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Udalost",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=urad",
-      "https://mmr.gov.cz/en/ostatni/web/rss?rss=AllPageFefed",
-      "https://mmr.gov.cz/en/ostatni/web/rss?rss=Novinky",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=IROP",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Konference",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Ministr",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Novinky",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Seminar",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Tiskove-zpravy",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Udalost",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=urad",
-      "https://www.mmr.gov.cz/en/ostatni/web/rss?rss=AllPageFefed",
-      "https://www.mmr.gov.cz/en/ostatni/web/rss?rss=Novinky"
+      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Novinky"
     ],
     "mobilenet.cz": [
       "https://mobilenet.cz/rss"
     ],
     "mobilmania.zive.cz": [
-      "https://mobilmania.zive.cz/rss/sc-47",
-      "https://mobilmania.zive.cz/rss/sc-47/"
+      "https://mobilmania.zive.cz/rss/sc-47"
     ],
     "monstermusic.cz": [
       "https://www.monstermusic.cz/feed/"
@@ -1310,21 +989,16 @@
       "https://moravskoslezsky.denik.cz/rss/nazory_region.html",
       "https://moravskoslezsky.denik.cz/rss/podnikani.html",
       "https://moravskoslezsky.denik.cz/rss/server-original.html",
-      "https://moravskoslezsky.denik.cz/rss/sport_region.html",
-      "https://moravskoslezsky.denik.cz/rss/volby-ps-2021.html",
-      "https://moravskoslezsky.denik.cz/rss/z-regionu.html",
-      "https://moravskoslezsky.denik.cz/rss/z_regionu.html",
-      "https://moravskoslezsky.denik.cz/rss/zpravy_region.html"
+      "https://moravskoslezsky.denik.cz/rss/volby-ps-2021.html"
     ],
     "mostecky.denik.cz": [
       "https://mostecky.denik.cz/rss/magazin.html",
       "https://mostecky.denik.cz/rss/miminka.html",
-      "https://mostecky.denik.cz/rss/nazory_region.html",
       "https://mostecky.denik.cz/rss/podnikani.html",
-      "https://mostecky.denik.cz/rss/server-original.html",
-      "https://mostecky.denik.cz/rss/sport_region.html",
-      "https://mostecky.denik.cz/rss/volby-ps-2021.html",
       "https://mostecky.denik.cz/rss/z_regionu.html",
+      "https://mostecky.denik.cz/rss/nazory_region.html",
+      "https://mostecky.denik.cz/rss/server-original.html",
+      "https://mostecky.denik.cz/rss/volby-ps-2021.html",
       "https://mostecky.denik.cz/rss/zpravy_region.html"
     ],
     "motorkari.cz": [
@@ -1334,15 +1008,13 @@
     ],
     "msmt.gov.cz": [
       "https://msmt.gov.cz/rss/cs",
+      "https://msmt.gov.cz/rss/cs/2",
       "https://msmt.gov.cz/rss/cs/110405",
       "https://msmt.gov.cz/rss/cs/179260",
       "https://msmt.gov.cz/rss/cs/189710",
       "https://msmt.gov.cz/rss/cs/189711",
       "https://msmt.gov.cz/rss/cs/189775",
-      "https://msmt.gov.cz/rss/cs/189787",
-      "https://msmt.gov.cz/rss/cs/189935",
-      "https://msmt.gov.cz/rss/cs/2",
-      "https://msmt.gov.cz/rss/cs/85954"
+      "https://msmt.gov.cz/rss/cs/189787"
     ],
     "musicserver.cz": [
       "https://musicserver.cz/rss/"
@@ -1365,9 +1037,9 @@
       "https://nachodsky.denik.cz/rss/nazory_region.html",
       "https://nachodsky.denik.cz/rss/podnikani.html",
       "https://nachodsky.denik.cz/rss/server-original.html",
-      "https://nachodsky.denik.cz/rss/sport_region.html",
       "https://nachodsky.denik.cz/rss/z_regionu.html",
-      "https://nachodsky.denik.cz/rss/zpravy_region.html"
+      "https://nachodsky.denik.cz/rss/zpravy_region.html",
+      "https://nachodsky.denik.cz/rss/sport_region.html"
     ],
     "nationalgeographic.cz": [
       "https://www.nationalgeographic.cz/rss/vse.xml"
@@ -1386,19 +1058,18 @@
     ],
     "nemecek.blog.respekt.cz": [
       "https://nemecek.blog.respekt.cz/big-haiku-6/feed/",
-      "https://nemecek.blog.respekt.cz/devet-kdo-nezna-haiku-je-medved/feed/",
       "https://nemecek.blog.respekt.cz/odbila-desata-haiku/feed/",
       "https://nemecek.blog.respekt.cz/osum-haiku-kosum/feed/",
       "https://nemecek.blog.respekt.cz/posli-to-k-ledu/feed/",
-      "https://nemecek.blog.respekt.cz/sedm-smrtelnych-haiku/feed/"
+      "https://nemecek.blog.respekt.cz/sedm-smrtelnych-haiku/feed/",
+      "https://nemecek.blog.respekt.cz/devet-kdo-nezna-haiku-je-medved/feed/"
     ],
     "nerdfix.cz": [
       "https://nerdfix.cz/atom.xml"
     ],
     "netflixer.cz": [
       "https://netflixer.cz/feed/",
-      "https://netflixer.cz/rss",
-      "https://netflixer.cz/rss/"
+      "https://netflixer.cz/rss"
     ],
     "neviditelnypes.lidovky.cz": [
       "https://neviditelnypes.lidovky.cz/rss.aspx"
@@ -1418,9 +1089,9 @@
       "https://novojicinsky.denik.cz/rss/nazory_region.html",
       "https://novojicinsky.denik.cz/rss/podnikani.html",
       "https://novojicinsky.denik.cz/rss/server-original.html",
-      "https://novojicinsky.denik.cz/rss/sport_region.html",
       "https://novojicinsky.denik.cz/rss/z_regionu.html",
-      "https://novojicinsky.denik.cz/rss/zpravy_region.html"
+      "https://novojicinsky.denik.cz/rss/zpravy_region.html",
+      "https://novojicinsky.denik.cz/rss/sport_region.html"
     ],
     "ocko.tv": [
       "https://ocko.tv/rss.aspx"
@@ -1434,7 +1105,6 @@
       "https://olomoucky.denik.cz/rss/nazory_region.html",
       "https://olomoucky.denik.cz/rss/podnikani.html",
       "https://olomoucky.denik.cz/rss/server-original.html",
-      "https://olomoucky.denik.cz/rss/sport_region.html",
       "https://olomoucky.denik.cz/rss/volby-ps-2021.html",
       "https://olomoucky.denik.cz/rss/z_regionu.html",
       "https://olomoucky.denik.cz/rss/zpravy_region.html"
@@ -1453,8 +1123,7 @@
       "https://www.osz.org/index.php?format=feed&type=rss"
     ],
     "otrokovice.cz": [
-      "https://otrokovice.cz/RSS/",
-      "https://otrokovice.cz/rss/"
+      "https://otrokovice.cz/RSS/"
     ],
     "pardubice.rozhlas.cz": [
       "https://pardubice.rozhlas.cz/rss.xml"
@@ -1468,18 +1137,17 @@
       "https://pardubicky.denik.cz/rss/nazory_region.html",
       "https://pardubicky.denik.cz/rss/podnikani.html",
       "https://pardubicky.denik.cz/rss/server-original.html",
-      "https://pardubicky.denik.cz/rss/sport_region.html",
       "https://pardubicky.denik.cz/rss/z_regionu.html",
-      "https://pardubicky.denik.cz/rss/zpravy_region.html"
+      "https://pardubicky.denik.cz/rss/zpravy_region.html",
+      "https://pardubicky.denik.cz/rss/sport_region.html"
     ],
     "parlamentnilisty.cz": [
-      "http://www.parlamentnilisty.cz/export/rss.aspx",
-      "https://www.parlamentnilisty.cz/export/rss-ugc.aspx",
-      "https://www.parlamentnilisty.cz/export/rss.aspx"
+      "https://www.parlamentnilisty.cz/export/rss.aspx",
+      "https://www.parlamentnilisty.cz/export/rss-ugc.aspx"
     ],
     "patria.cz": [
-      "https://www.patria.cz/rss.html",
-      "https://www.patria.cz/rss.xml"
+      "https://www.patria.cz/rss.xml",
+      "https://www.patria.cz/rss.html"
     ],
     "pelipecky.cz": [
       "https://pelipecky.cz/feed/",
@@ -1509,60 +1177,22 @@
     "plzensky.denik.cz": [
       "https://plzensky.denik.cz/rss/magazin.html",
       "https://plzensky.denik.cz/rss/miminka.html",
-      "https://plzensky.denik.cz/rss/nazory_region.html",
       "https://plzensky.denik.cz/rss/podnikani.html",
-      "https://plzensky.denik.cz/rss/server-original.html",
-      "https://plzensky.denik.cz/rss/sport_region.html",
-      "https://plzensky.denik.cz/rss/volby-ps-2021.html",
       "https://plzensky.denik.cz/rss/z_regionu.html",
+      "https://plzensky.denik.cz/rss/nazory_region.html",
+      "https://plzensky.denik.cz/rss/server-original.html",
+      "https://plzensky.denik.cz/rss/volby-ps-2021.html",
       "https://plzensky.denik.cz/rss/zpravy_region.html"
     ],
     "polar.cz": [
+      "https://polar.cz/rss/odry.xml",
       "https://polar.cz/rss/albrechtice.xml",
       "https://polar.cz/rss/bilovec.xml",
       "https://polar.cz/rss/bruntal.xml",
       "https://polar.cz/rss/bruntalsko.xml",
       "https://polar.cz/rss/celadna.xml",
       "https://polar.cz/rss/cesky-tesin.xml",
-      "https://polar.cz/rss/dobra.xml",
-      "https://polar.cz/rss/dolni-lutyne.xml",
-      "https://polar.cz/rss/frydeckomistecko.xml",
-      "https://polar.cz/rss/frydek-mistek.xml",
-      "https://polar.cz/rss/frydlant-nad-ostravici.xml",
-      "https://polar.cz/rss/fulnek.xml",
-      "https://polar.cz/rss/global.xml",
-      "https://polar.cz/rss/havirov.xml",
-      "https://polar.cz/rss/horni-sucha.xml",
-      "https://polar.cz/rss/jablunkov.xml",
-      "https://polar.cz/rss/janovice.xml",
-      "https://polar.cz/rss/karvina.xml",
-      "https://polar.cz/rss/karvinsko.xml",
-      "https://polar.cz/rss/krnov.xml",
-      "https://polar.cz/rss/ludgerovice.xml",
-      "https://polar.cz/rss/navsi.xml",
-      "https://polar.cz/rss/nosovice.xml",
-      "https://polar.cz/rss/novojicinsko.xml",
-      "https://polar.cz/rss/novy-jicin.xml",
-      "https://polar.cz/rss/odry.xml",
-      "https://polar.cz/rss/opava.xml",
-      "https://polar.cz/rss/opavsko.xml",
-      "https://polar.cz/rss/orlova.xml",
-      "https://polar.cz/rss/ostrava-centrum.xml",
-      "https://polar.cz/rss/ostrava-jih.xml",
-      "https://polar.cz/rss/ostrava-marianske-hory.xml",
-      "https://polar.cz/rss/ostrava-mesto.xml",
-      "https://polar.cz/rss/ostrava-poruba.xml",
-      "https://polar.cz/rss/ostrava-svinov.xml",
-      "https://polar.cz/rss/ostrava-vitkovice.xml",
-      "https://polar.cz/rss/ostrava.xml",
-      "https://polar.cz/rss/ostravsko.xml",
-      "https://polar.cz/rss/palkovice.xml",
-      "https://polar.cz/rss/rychvald.xml",
-      "https://polar.cz/rss/seznam.xml",
-      "https://polar.cz/rss/slezska-ostrava.xml",
-      "https://polar.cz/rss/stonava.xml",
-      "https://polar.cz/rss/studenka.xml",
-      "https://polar.cz/rss/terlicko.xml"
+      "https://polar.cz/rss/dobra.xml"
     ],
     "positiv.cz": [
       "https://positiv.cz/feed/"
@@ -1577,9 +1207,9 @@
       "https://prachaticky.denik.cz/rss/nazory_region.html",
       "https://prachaticky.denik.cz/rss/podnikani.html",
       "https://prachaticky.denik.cz/rss/server-original.html",
-      "https://prachaticky.denik.cz/rss/sport_region.html",
       "https://prachaticky.denik.cz/rss/z_regionu.html",
-      "https://prachaticky.denik.cz/rss/zpravy_region.html"
+      "https://prachaticky.denik.cz/rss/zpravy_region.html",
+      "https://prachaticky.denik.cz/rss/sport_region.html"
     ],
     "praguemorning.cz": [
       "https://praguemorning.cz/feed/"
@@ -1594,16 +1224,16 @@
     "prazsky.denik.cz": [
       "https://prazsky.denik.cz/rss/magazin.html",
       "https://prazsky.denik.cz/rss/miminka.html",
-      "https://prazsky.denik.cz/rss/nazory_region.html",
       "https://prazsky.denik.cz/rss/podnikani.html",
-      "https://prazsky.denik.cz/rss/server-original.html",
-      "https://prazsky.denik.cz/rss/sport_region.html",
       "https://prazsky.denik.cz/rss/z_regionu.html",
-      "https://prazsky.denik.cz/rss/zpravy_region.html"
+      "https://prazsky.denik.cz/rss/nazory_region.html",
+      "https://prazsky.denik.cz/rss/server-original.html",
+      "https://prazsky.denik.cz/rss/zpravy_region.html",
+      "https://prazsky.denik.cz/rss/sport_region.html"
     ],
     "prerov.eu": [
-      "https://www.prerov.eu/rss-aktuality.xml",
-      "https://www.prerov.eu/rss.xml"
+      "https://www.prerov.eu/rss.xml",
+      "https://www.prerov.eu/rss-aktuality.xml"
     ],
     "pribramsky.denik.cz": [
       "https://pribramsky.denik.cz/rss/magazin.html",
@@ -1611,9 +1241,9 @@
       "https://pribramsky.denik.cz/rss/nazory_region.html",
       "https://pribramsky.denik.cz/rss/podnikani.html",
       "https://pribramsky.denik.cz/rss/server-original.html",
-      "https://pribramsky.denik.cz/rss/sport_region.html",
       "https://pribramsky.denik.cz/rss/z_regionu.html",
-      "https://pribramsky.denik.cz/rss/zpravy_region.html"
+      "https://pribramsky.denik.cz/rss/zpravy_region.html",
+      "https://pribramsky.denik.cz/rss/sport_region.html"
     ],
     "progressive.international": [
       "https://feeds.feedburner.com/gatsby/blog"
@@ -1624,9 +1254,9 @@
       "https://prostejovsky.denik.cz/rss/nazory_region.html",
       "https://prostejovsky.denik.cz/rss/podnikani.html",
       "https://prostejovsky.denik.cz/rss/server-original.html",
-      "https://prostejovsky.denik.cz/rss/sport_region.html",
       "https://prostejovsky.denik.cz/rss/z_regionu.html",
-      "https://prostejovsky.denik.cz/rss/zpravy_region.html"
+      "https://prostejovsky.denik.cz/rss/zpravy_region.html",
+      "https://prostejovsky.denik.cz/rss/sport_region.html"
     ],
     "protisedi.cz": [
       "https://protisedi.cz/feed/"
@@ -1639,7 +1269,6 @@
     ],
     "reflex.cz": [
       "https://www.reflex.cz/rss",
-      "https://www.reflex.cz/rss/",
       "https://www.reflex.cz/rss/1444",
       "https://www.reflex.cz/rss/3025",
       "https://www.reflex.cz/rss/3959",
@@ -1680,8 +1309,6 @@
       "https://roklen24.cz/feed/"
     ],
     "romea.cz": [
-      "http://www.romea.cz/rss.php",
-      "https://feeds.soundcloud.com/users/soundcloud:users:98016888/sounds.rss",
       "https://romea.cz/cz/feed/",
       "https://www.romea.cz/rss.php"
     ],
@@ -1692,8 +1319,8 @@
       "https://www.root.cz/rss/clanky/",
       "https://www.root.cz/rss/clanky/r/bezpecnost/",
       "https://www.root.cz/rss/knihy/",
-      "https://www.root.cz/rss/serialy/postrehy-z-bezpecnosti/",
-      "https://www.root.cz/rss/zpravicky/"
+      "https://www.root.cz/rss/zpravicky/",
+      "https://www.root.cz/rss/serialy/postrehy-z-bezpecnosti/"
     ],
     "rss.eurozpravy.cz": [
       "https://rss.eurozpravy.cz/all/"
@@ -1710,9 +1337,9 @@
       "https://rychnovsky.denik.cz/rss/nazory_region.html",
       "https://rychnovsky.denik.cz/rss/podnikani.html",
       "https://rychnovsky.denik.cz/rss/server-original.html",
-      "https://rychnovsky.denik.cz/rss/sport_region.html",
       "https://rychnovsky.denik.cz/rss/z_regionu.html",
-      "https://rychnovsky.denik.cz/rss/zpravy_region.html"
+      "https://rychnovsky.denik.cz/rss/zpravy_region.html",
+      "https://rychnovsky.denik.cz/rss/sport_region.html"
     ],
     "sciencemag.cz": [
       "https://sciencemag.cz/feed/"
@@ -1779,7 +1406,6 @@
       "https://www.srspol.sk/feed/"
     ],
     "stoplusjednicka.cz": [
-      "http://www.stoplusjednicka.cz/rss.xml",
       "https://www.stoplusjednicka.cz/rss.xml"
     ],
     "strakonicky.denik.cz": [
@@ -1788,9 +1414,9 @@
       "https://strakonicky.denik.cz/rss/nazory_region.html",
       "https://strakonicky.denik.cz/rss/podnikani.html",
       "https://strakonicky.denik.cz/rss/server-original.html",
-      "https://strakonicky.denik.cz/rss/sport_region.html",
       "https://strakonicky.denik.cz/rss/z_regionu.html",
-      "https://strakonicky.denik.cz/rss/zpravy_region.html"
+      "https://strakonicky.denik.cz/rss/zpravy_region.html",
+      "https://strakonicky.denik.cz/rss/sport_region.html"
     ],
     "super.cz": [
       "https://www.super.cz/rss",
@@ -1800,8 +1426,8 @@
       "https://www.svetandroida.cz/feed/"
     ],
     "svethardware.cz": [
-      "https://www.svethardware.cz/export.jsp?format=rss2",
-      "https://www.svethardware.cz/rss"
+      "https://www.svethardware.cz/rss",
+      "https://www.svethardware.cz/export.jsp?format=rss2"
     ],
     "svscr.cz": [
       "https://www.svscr.cz/feed/"
@@ -1821,12 +1447,12 @@
     "teplicky.denik.cz": [
       "https://teplicky.denik.cz/rss/magazin.html",
       "https://teplicky.denik.cz/rss/miminka.html",
-      "https://teplicky.denik.cz/rss/nazory_region.html",
       "https://teplicky.denik.cz/rss/podnikani.html",
-      "https://teplicky.denik.cz/rss/server-original.html",
-      "https://teplicky.denik.cz/rss/sport_region.html",
       "https://teplicky.denik.cz/rss/z_regionu.html",
-      "https://teplicky.denik.cz/rss/zpravy_region.html"
+      "https://teplicky.denik.cz/rss/nazory_region.html",
+      "https://teplicky.denik.cz/rss/server-original.html",
+      "https://teplicky.denik.cz/rss/zpravy_region.html",
+      "https://teplicky.denik.cz/rss/sport_region.html"
     ],
     "tn.nova.cz": [
       "https://tn.nova.cz/feed/atom/tnnova-2"
@@ -1851,19 +1477,15 @@
       "https://www.tvarchitect.com/rss/"
     ],
     "tvkompas.cz": [
-      "http://www.tvkompas.cz/feed/",
       "https://www.tvkompas.cz/feed/"
     ],
     "tzb-info.cz": [
+      "https://www.tzb-info.cz/rss/index.xml",
       "https://www.tzb-info.cz/rss/clanky-17.xml",
       "https://www.tzb-info.cz/rss/clanky-2.xml",
-      "https://www.tzb-info.cz/rss/clanky-stavba.xml",
       "https://www.tzb-info.cz/rss/clanky-tzb.xml",
-      "https://www.tzb-info.cz/rss/index.xml",
       "https://www.tzb-info.cz/rss/kalendar.xml",
-      "https://www.tzb-info.cz/rss/nabidky_prace.xml",
       "https://www.tzb-info.cz/rss/normy.xml",
-      "https://www.tzb-info.cz/rss/zpravy-stavba.xml",
       "https://www.tzb-info.cz/rss/zpravy-tzb.xml",
       "https://www.tzb-info.cz/rss/zpravy.xml"
     ],
@@ -1874,12 +1496,11 @@
     "ustecky.denik.cz": [
       "https://ustecky.denik.cz/rss/magazin.html",
       "https://ustecky.denik.cz/rss/miminka.html",
-      "https://ustecky.denik.cz/rss/nazory_region.html",
       "https://ustecky.denik.cz/rss/podnikani.html",
-      "https://ustecky.denik.cz/rss/server-original.html",
-      "https://ustecky.denik.cz/rss/sport_region.html",
-      "https://ustecky.denik.cz/rss/volby-ps-2021.html",
       "https://ustecky.denik.cz/rss/z_regionu.html",
+      "https://ustecky.denik.cz/rss/nazory_region.html",
+      "https://ustecky.denik.cz/rss/server-original.html",
+      "https://ustecky.denik.cz/rss/volby-ps-2021.html",
       "https://ustecky.denik.cz/rss/zpravy_region.html"
     ],
     "vary.rozhlas.cz": [
@@ -1923,20 +1544,18 @@
       "https://www.vseoprumyslu.cz/component/obrss/tema-tydne.feed"
     ],
     "vtm.zive.cz": [
-      "https://feeds.buzzsprout.com/1866889.rss",
       "https://vtm.zive.cz/rss",
-      "https://vtm.zive.cz/rss.ashx",
       "https://www.zive.cz/rss",
-      "https://www.zive.cz/rss/sc-47",
-      "https://www.zive.cz/rss/sc-47/"
+      "https://vtm.zive.cz/rss.ashx",
+      "https://www.zive.cz/rss/sc-47"
     ],
     "vut.cz": [
       "https://www.vut.cz/rss/aktuality-f19528",
       "https://www.vut.cz/rss/kalendar-akci-f71225",
       "https://www.vut.cz/rss/lide-f38102",
-      "https://www.vut.cz/rss/napady-a-objevy-f38103",
       "https://www.vut.cz/rss/tema-f38144",
-      "https://www.vut.cz/rss/vut/aktuality-f19528"
+      "https://www.vut.cz/rss/vut/aktuality-f19528",
+      "https://www.vut.cz/rss/napady-a-objevy-f38103"
     ],
     "vyskovsky.denik.cz": [
       "https://vyskovsky.denik.cz/rss/magazin.html",
@@ -1944,9 +1563,9 @@
       "https://vyskovsky.denik.cz/rss/nazory_region.html",
       "https://vyskovsky.denik.cz/rss/podnikani.html",
       "https://vyskovsky.denik.cz/rss/server-original.html",
-      "https://vyskovsky.denik.cz/rss/sport_region.html",
       "https://vyskovsky.denik.cz/rss/z_regionu.html",
-      "https://vyskovsky.denik.cz/rss/zpravy_region.html"
+      "https://vyskovsky.denik.cz/rss/zpravy_region.html",
+      "https://vyskovsky.denik.cz/rss/sport_region.html"
     ],
     "vysocina.rozhlas.cz": [
       "https://vysocina.rozhlas.cz/rss.xml"
@@ -1968,8 +1587,7 @@
       "https://www.abicko.cz/rss/547"
     ],
     "www.aeroweb.cz": [
-      "https://www.aeroweb.cz/rss",
-      "https://www.aeroweb.cz/rss/"
+      "https://www.aeroweb.cz/rss"
     ],
     "www.airways.cz": [
       "https://www.airways.cz/rss/"
@@ -1981,8 +1599,8 @@
       "https://www.armyweb.cz/rss"
     ],
     "www.atletika.cz": [
-      "https://www.atletika.cz/_sys_/RSS/atom/aktuality/cs/",
-      "https://www.atletika.cz/rss/"
+      "https://www.atletika.cz/rss/",
+      "https://www.atletika.cz/_sys_/RSS/atom/aktuality/cs/"
     ],
     "www.auto.cz": [
       "https://www.auto.cz/rss",
@@ -2006,23 +1624,20 @@
       "https://www.avcr.cz/rss/feed-news-cs-veda-a-vyzkum.rss"
     ],
     "www.biatlon.cz": [
-      "https://www.biatlon.cz/feed/",
-      "https://www.biatlon.cz:443/feed/"
+      "https://www.biatlon.cz/feed/"
     ],
     "www.bilybalet.cz": [
       "https://www.bilybalet.cz/feed/"
     ],
     "www.blesk.cz": [
-      "https://isport.blesk.cz/rss",
-      "https://isport.blesk.cz/rss/8627",
       "https://www.blesk.cz/rss",
+      "https://isport.blesk.cz/rss",
       "https://www.blesk.cz/rss/1",
       "https://www.blesk.cz/rss/2820",
       "https://www.blesk.cz/rss/32",
       "https://www.blesk.cz/rss/45",
       "https://www.blesk.cz/rss/5",
-      "https://www.blesk.cz/rss/5435",
-      "https://www.blesk.cz/rss/7"
+      "https://www.blesk.cz/rss/5435"
     ],
     "www.businessinfo.cz": [
       "https://www.businessinfo.cz/rss/novinky-z-portalu-businessinfo-cz/"
@@ -2051,18 +1666,14 @@
       "https://www.ceske-novinky.cz/feed/"
     ],
     "www.ceskenoviny.cz": [
-      "https://www.ceskenoviny.cz/sluzby/rss/autonaelektrinu.php",
+      "https://www.ceskenoviny.cz/sluzby/rss/index.php",
       "https://www.ceskenoviny.cz/sluzby/rss/cr.php",
+      "https://www.ceskenoviny.cz/sluzby/rss/autonaelektrinu.php",
       "https://www.ceskenoviny.cz/sluzby/rss/ekonomika.php",
       "https://www.ceskenoviny.cz/sluzby/rss/fotbal.php",
       "https://www.ceskenoviny.cz/sluzby/rss/hokej.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/index.php",
       "https://www.ceskenoviny.cz/sluzby/rss/kultura.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/magazin.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/sport.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/svet.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/tenis.php",
-      "https://www.ceskenoviny.cz/sluzby/rss/zpravy.php"
+      "https://www.ceskenoviny.cz/sluzby/rss/magazin.php"
     ],
     "www.ceskestavby.cz": [
       "https://www.ceskestavby.cz/clanky/rss/"
@@ -2090,16 +1701,14 @@
       "https://www.czdefence.cz/rss2"
     ],
     "www.denik.cz": [
-      "https://moravskoslezsky.denik.cz/rss/server-original.html",
       "https://www.denik.cz/rss/magazin.html",
       "https://www.denik.cz/rss/nazory.html",
       "https://www.denik.cz/rss/podnikani.html",
-      "https://www.denik.cz/rss/server-original.html",
       "https://www.denik.cz/rss/souteze.html",
-      "https://www.denik.cz/rss/sport.html",
       "https://www.denik.cz/rss/volby-ps-2021.html",
       "https://www.denik.cz/rss/z_domova.html",
-      "https://www.denik.cz/rss/zpravy.html"
+      "https://www.denik.cz/rss/zpravy.html",
+      "https://moravskoslezsky.denik.cz/rss/server-original.html"
     ],
     "www.designmag.cz": [
       "https://www.designmag.cz/feed"
@@ -2108,39 +1717,17 @@
       "https://www.designportal.cz/feed/"
     ],
     "www.dnoviny.cz": [
-      "http://www.dnoviny.cz/rss/nove-clanky",
       "https://www.dnoviny.cz/rss/nove-clanky"
     ],
     "www.dtest.cz": [
-      "https://spotrebitele.dtest.cz/spotrebitele.xml",
+      "https://www.dtest.cz/rss.xml",
       "https://www.dtest.cz/aktualni-vydani.xml",
       "https://www.dtest.cz/casopisy-dtest.xml",
-      "https://www.dtest.cz/clanky-auto-a-doprava.xml",
       "https://www.dtest.cz/clanky-deti.xml",
       "https://www.dtest.cz/clanky-finance.xml",
       "https://www.dtest.cz/clanky-jidlo-a-piti.xml",
       "https://www.dtest.cz/clanky-obraz-a-zvuk.xml",
-      "https://www.dtest.cz/clanky-odevy-a-obuv.xml",
-      "https://www.dtest.cz/clanky-pravo.xml",
-      "https://www.dtest.cz/clanky-sport-a-turistika.xml",
-      "https://www.dtest.cz/clanky-telefony-a-pocitace.xml",
-      "https://www.dtest.cz/clanky-zahrada-dilna-hobby.xml",
-      "https://www.dtest.cz/clanky-zdravi-a-kosmetika.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-chemicke-vyrobky.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-dekorativni-predmety-sperky.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-deti-vybaveni.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-elektricka-zarizeni-ostatni.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-elektricka-zarizeni-svetla.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-hracky-a-zabav-predmety.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-motorova-vozidla-a-prislusenstvi.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-obleceni-textil-a-modni-doplnky.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-ochranne-pomucky.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-ostatni.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky-vybaveni-pro-sport-a-volny-cas.xml",
-      "https://www.dtest.cz/nebezpecne-vyrobky.xml",
-      "https://www.dtest.cz/press.xml",
-      "https://www.dtest.cz/rss.xml",
-      "https://www.dtest.cz/spotrebitele.xml"
+      "https://www.dtest.cz/clanky-odevy-a-obuv.xml"
     ],
     "www.dumazahrada.cz": [
       "https://www.dumazahrada.cz/rss/vse.xml"
@@ -2155,56 +1742,24 @@
       "https://www.e15.cz/rss/vse"
     ],
     "www.echo24.cz": [
-      "https://echo24.cz/rss/author/lenka-zlamalova",
-      "https://echo24.cz/rss/author/vaclav-cilek",
+      "https://echo24.cz/rss/s/homepage",
+      "https://www.echo24.cz/rss/s/homepage",
       "https://echo24.cz/rss/s",
       "https://echo24.cz/rss/s/blogy",
       "https://echo24.cz/rss/s/domov",
-      "https://echo24.cz/rss/s/echo-pavla-strunce",
-      "https://echo24.cz/rss/s/echoporada",
-      "https://echo24.cz/rss/s/echosalon",
-      "https://echo24.cz/rss/s/homepage",
-      "https://echo24.cz/rss/s/hrot-pavla-strunce",
-      "https://echo24.cz/rss/s/kratke-zpravy",
-      "https://echo24.cz/rss/s/matrix-lenky-zlamalove",
-      "https://echo24.cz/rss/s/muzi-za-pultem",
-      "https://echo24.cz/rss/s/panorama",
-      "https://echo24.cz/rss/s/pravda-neexistuje-tm",
       "https://echo24.cz/rss/s/svet",
-      "https://echo24.cz/rss/s/tydenik",
-      "https://echo24.cz/rss/s/vypravy-jiriho-penase",
-      "https://www.echo24.cz/rss/author/lenka-zlamalova",
-      "https://www.echo24.cz/rss/author/vaclav-cilek",
       "https://www.echo24.cz/rss/s",
-      "https://www.echo24.cz/rss/s/blogy",
-      "https://www.echo24.cz/rss/s/domov",
-      "https://www.echo24.cz/rss/s/echo-pavla-strunce",
-      "https://www.echo24.cz/rss/s/echo-prime-time",
-      "https://www.echo24.cz/rss/s/echoporada",
-      "https://www.echo24.cz/rss/s/echosalon",
-      "https://www.echo24.cz/rss/s/hej-slovane",
-      "https://www.echo24.cz/rss/s/homepage",
-      "https://www.echo24.cz/rss/s/hrot-pavla-strunce",
-      "https://www.echo24.cz/rss/s/kratke-zpravy",
-      "https://www.echo24.cz/rss/s/matrix-lenky-zlamalove",
-      "https://www.echo24.cz/rss/s/mens-factor",
-      "https://www.echo24.cz/rss/s/minulost-neni-historie",
-      "https://www.echo24.cz/rss/s/muzi-za-pultem",
-      "https://www.echo24.cz/rss/s/panorama",
-      "https://www.echo24.cz/rss/s/pravda-neexistuje-tm",
-      "https://www.echo24.cz/rss/s/svet",
-      "https://www.echo24.cz/rss/s/tydenik",
-      "https://www.echo24.cz/rss/s/vypravy-jiriho-penase"
+      "https://echo24.cz/rss/author/lenka-zlamalova"
     ],
     "www.edna.cz": [
+      "https://www.edna.cz/rss/",
       "https://www.edna.cz/avengers/rss/",
       "https://www.edna.cz/big-bang-theory/rss/",
       "https://www.edna.cz/dexter/rss/",
       "https://www.edna.cz/doctor-who/rss/",
       "https://www.edna.cz/game-of-thrones/rss/",
-      "https://www.edna.cz/rss/",
-      "https://www.edna.cz/vysilani/rss-aired/",
-      "https://www.edna.cz/walking-dead/rss/"
+      "https://www.edna.cz/walking-dead/rss/",
+      "https://www.edna.cz/vysilani/rss-aired/"
     ],
     "www.ekonews.cz": [
       "https://www.ekonews.cz/feed/"
@@ -2214,20 +1769,13 @@
     ],
     "www.enviweb.cz": [
       "https://www.enviweb.cz/rss",
-      "https://www.enviweb.cz/rss/agriculture/articleall",
-      "https://www.enviweb.cz/rss/air/articleall",
       "https://www.enviweb.cz/rss/business/articleall",
-      "https://www.enviweb.cz/rss/education/articleall",
-      "https://www.enviweb.cz/rss/ekostyle/articleall",
+      "https://www.enviweb.cz/rss/air/articleall",
       "https://www.enviweb.cz/rss/energy/articleall",
       "https://www.enviweb.cz/rss/event",
       "https://www.enviweb.cz/rss/global/articleall",
       "https://www.enviweb.cz/rss/misc/articleall",
-      "https://www.enviweb.cz/rss/mobility/articleall",
-      "https://www.enviweb.cz/rss/municipality/articleall",
-      "https://www.enviweb.cz/rss/nature/articleall",
-      "https://www.enviweb.cz/rss/waste/articleall",
-      "https://www.enviweb.cz/rss/water/articleall"
+      "https://www.enviweb.cz/rss/nature/articleall"
     ],
     "www.epochtimes.cz": [
       "https://www.epochtimes.cz/feed/"
@@ -2262,8 +1810,7 @@
       "https://www.finance.cz/aktuality/pojisteni/rss/",
       "https://www.finance.cz/aktuality/spotrebitel/rss/",
       "https://www.finance.cz/aktuality/ucty-a-sporeni/rss/",
-      "https://www.finance.cz/aktuality/uvery-a-pujcky/rss/",
-      "https://www.finance.cz/rss/newsfeed/"
+      "https://www.finance.cz/aktuality/uvery-a-pujcky/rss/"
     ],
     "www.flowee.cz": [
       "https://www.flowee.cz/?format=feed&type=atom",
@@ -2292,36 +1839,7 @@
       "https://www.goethe.de/de/feed/des.rss",
       "https://www.goethe.de/de/feed/flm.rss",
       "https://www.goethe.de/de/feed/fut.rss",
-      "https://www.goethe.de/de/feed/kul.rss",
-      "https://www.goethe.de/de/feed/lit.rss",
-      "https://www.goethe.de/de/feed/med.rss",
-      "https://www.goethe.de/de/feed/mol.rss",
-      "https://www.goethe.de/de/feed/mus.rss",
-      "https://www.goethe.de/de/feed/pok.rss",
-      "https://www.goethe.de/de/feed/prs.rss",
-      "https://www.goethe.de/de/feed/rop.rss",
-      "https://www.goethe.de/de/feed/spr.rss",
-      "https://www.goethe.de/de/feed/tut.rss",
-      "https://www.goethe.de/en/feed/arc.rss",
-      "https://www.goethe.de/en/feed/bdu.rss",
-      "https://www.goethe.de/en/feed/bib.rss",
-      "https://www.goethe.de/en/feed/bku.rss",
-      "https://www.goethe.de/en/feed/des.rss",
-      "https://www.goethe.de/en/feed/flm.rss",
-      "https://www.goethe.de/en/feed/fut.rss",
-      "https://www.goethe.de/en/feed/kul.rss",
-      "https://www.goethe.de/en/feed/lit.rss",
-      "https://www.goethe.de/en/feed/med.rss",
-      "https://www.goethe.de/en/feed/mol.rss",
-      "https://www.goethe.de/en/feed/mus.rss",
-      "https://www.goethe.de/en/feed/pok.rss",
-      "https://www.goethe.de/en/feed/rop.rss",
-      "https://www.goethe.de/en/feed/spr.rss",
-      "https://www.goethe.de/en/feed/tut.rss",
-      "https://www.goethe.de/ins/fr/fr/rss/mag.rss",
-      "https://www.goethe.de/ins/tr/tr/rss/ank/ver.rss",
-      "https://www.goethe.de/prj/ger/de/rss/rop.rss",
-      "https://www.goethe.de/prj/ger/en/rss/rop.rss"
+      "https://www.goethe.de/de/feed/kul.rss"
     ],
     "www.golfdigest.cz": [
       "https://www.golfdigest.cz/rss.xml"
@@ -2329,8 +1847,8 @@
     "www.hedvabnastezka.cz": [
       "https://www.hedvabnastezka.cz/clanky/feed/",
       "https://www.hedvabnastezka.cz/diskuse/feed/",
-      "https://www.hedvabnastezka.cz/kalendar-akci/feed/",
-      "https://www.hedvabnastezka.cz/zeme/feed/"
+      "https://www.hedvabnastezka.cz/zeme/feed/",
+      "https://www.hedvabnastezka.cz/kalendar-akci/feed/"
     ],
     "www.heroine.cz": [
       "https://www.heroine.cz/rss"
@@ -2355,15 +1873,13 @@
     ],
     "www.info.cz": [
       "https://www.info.cz/rss",
+      "https://www.info.cz/rss/categories/topol-show-podcast",
+      "https://www.info.cz/rss/rubriky/topol-show-podcast",
       "https://www.info.cz/rss/autori/martin-maly",
       "https://www.info.cz/rss/categories/cerna-historie-podcast",
       "https://www.info.cz/rss/categories/insider-podcast",
       "https://www.info.cz/rss/categories/kapitola-podcast",
-      "https://www.info.cz/rss/categories/topol-show-podcast",
-      "https://www.info.cz/rss/rubriky/cerna-historie-podcast",
-      "https://www.info.cz/rss/rubriky/insider-podcast",
-      "https://www.info.cz/rss/rubriky/kapitola-podcast",
-      "https://www.info.cz/rss/rubriky/topol-show-podcast"
+      "https://www.info.cz/rss/rubriky/cerna-historie-podcast"
     ],
     "www.investicniweb.cz": [
       "https://www.investicniweb.cz/rss.xml"
@@ -2382,35 +1898,15 @@
       "https://www.irozhlas.cz/rss/irozhlas/section/ekonomika",
       "https://www.irozhlas.cz/rss/irozhlas/section/komentare",
       "https://www.irozhlas.cz/rss/irozhlas/section/kultura",
-      "https://www.irozhlas.cz/rss/irozhlas/section/sport",
-      "https://www.irozhlas.cz/rss/irozhlas/section/veda-technologie",
       "https://www.irozhlas.cz/rss/irozhlas/section/zivotni-styl",
       "https://www.irozhlas.cz/rss/irozhlas/section/zpravy-domov",
       "https://www.irozhlas.cz/rss/irozhlas/section/zpravy-svet%20",
-      "https://www.irozhlas.cz/rss/irozhlas/sportovni-zpravy",
       "https://www.irozhlas.cz/rss/irozhlas/tag/7708693"
     ],
     "www.itbiz.cz": [
-      "https://sciencemag.cz/feed/",
-      "https://www.abclinuxu.cz/auto/ankety.rss",
-      "https://www.abclinuxu.cz/auto/bazar.rss",
-      "https://www.abclinuxu.cz/auto/blog.rss",
-      "https://www.abclinuxu.cz/auto/blog/Ctvrta_cenova.rss",
-      "https://www.abclinuxu.cz/auto/blog/Na_dvorku.rss",
-      "https://www.abclinuxu.cz/auto/diskuse.rss",
-      "https://www.abclinuxu.cz/auto/faq.rss",
-      "https://www.abclinuxu.cz/auto/poradny/databaze.rss",
-      "https://www.abclinuxu.cz/auto/poradny/hardware.rss",
-      "https://www.abclinuxu.cz/auto/poradny/linux.rss",
-      "https://www.abclinuxu.cz/auto/poradny/programovani.rss",
-      "https://www.abclinuxu.cz/auto/poradny/unix.rss",
-      "https://www.abclinuxu.cz/auto/software.rss",
-      "https://www.abclinuxu.cz/auto/zpravicky.rss",
       "https://www.itbiz.cz/feed/"
     ],
     "www.itrevue.cz": [
-      "http://www.itbiz.cz/feed/",
-      "https://www.itbiz.cz/feed/",
       "https://www.itrevue.cz/feed/"
     ],
     "www.jcted.cz": [
@@ -2426,35 +1922,31 @@
       "https://www.konzolista.cz/rss"
     ],
     "www.kr-ustecky.cz": [
-      "https://www.kr-ustecky.cz/rss",
-      "https://www.kr-ustecky.cz/rss/"
+      "https://www.kr-ustecky.cz/rss"
     ],
     "www.krestandnes.cz": [
       "https://www.krestandnes.cz/feed/"
     ],
     "www.kurzy.cz": [
-      "http://feeds.feedburner.com/Kurzycz/Nazory",
-      "http://feeds.feedburner.com/Kurzycz/Zpravy",
-      "https://nazory.kurzy.cz/nazory/rss.dat",
       "https://prace.kurzy.cz/feed/",
       "https://prace.kurzy.cz/rss",
-      "https://rejstrik-firem.kurzy.cz/nejnovejsi-firmy-cr.rss",
+      "https://nazory.kurzy.cz/nazory/rss.dat",
       "https://www.kurzy.cz/nazory/rss.dat",
+      "https://rejstrik-firem.kurzy.cz/nejnovejsi-firmy-cr.rss",
       "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss",
       "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=ptEkonomika",
       "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=wzAkcieCR"
     ],
     "www.lidovky.cz": [
       "https://neviditelnypes.lidovky.cz/rss.aspx",
-      "https://servis.idnes.cz/rss.aspx",
       "https://servis.lidovky.cz/rss.aspx"
     ],
     "www.lupa.cz": [
+      "https://www.lupa.cz/rss/clanky/n/rss/",
+      "https://www.lupa.cz/rss/n/rss/",
       "https://www.lupa.cz/rss/aktuality/",
       "https://www.lupa.cz/rss/clanky-samostatne/",
       "https://www.lupa.cz/rss/clanky/",
-      "https://www.lupa.cz/rss/clanky/n/rss/",
-      "https://www.lupa.cz/rss/n/rss/",
       "https://www.lupa.cz/rss/serialy/rozhovory/"
     ],
     "www.mam.cz": [
@@ -2484,74 +1976,12 @@
     "www.mfcr.cz": [
       "https://mfcr.cz/cs/rss/cenovy-vestnik",
       "https://mfcr.cz/cs/rss/chystane-seminare-rss",
-      "https://mfcr.cz/cs/rss/danove-a-celni-aktuality-rss",
       "https://mfcr.cz/cs/rss/dokumentacni-bulletin",
       "https://mfcr.cz/cs/rss/ekologicke-zakazky",
       "https://mfcr.cz/cs/rss/financni-zpravodaj",
       "https://mfcr.cz/cs/rss/hazardni-hry",
       "https://mfcr.cz/cs/rss/lide-mf-v-mediich-rss",
-      "https://mfcr.cz/cs/rss/makroekonomika",
-      "https://mfcr.cz/cs/rss/materialy-na-jednani-vlady-rss",
-      "https://mfcr.cz/cs/rss/mezinarodni-sankce-rss",
-      "https://mfcr.cz/cs/rss/ministr-v-mediich-rss",
-      "https://mfcr.cz/cs/rss/podpora-ze-zahranici",
-      "https://mfcr.cz/cs/rss/poskytnute-informace-rss",
-      "https://mfcr.cz/cs/rss/reakce-na-nepresnosti-rss",
-      "https://mfcr.cz/cs/rss/seznam-nepovolenych-internetovych-her",
-      "https://mfcr.cz/cs/rss/tiskove-zpravy-rss",
-      "https://mfcr.cz/cs/rss/vydali-jsme-rss",
-      "https://mfcr.cz/cs/rss/vyhlasene-verejne-diskuze-rss",
-      "https://mfcr.cz/cs/rss/vyhlasene-verejne-zakazky-rss",
-      "https://mfcr.cz/cs/rss/z-uredni-desky-rss",
-      "https://mfcr.cz/cs/rss/zaznamy-z-tiskovych-konferenci",
-      "https://mfcr.cz/cs/rss/zpravodaj-mf",
-      "https://www.mfcr.cz/cs/rss/cenovy-vestnik",
-      "https://www.mfcr.cz/cs/rss/chystane-seminare",
-      "https://www.mfcr.cz/cs/rss/chystane-seminare-rss",
-      "https://www.mfcr.cz/cs/rss/danove-a-celni-aktuality",
-      "https://www.mfcr.cz/cs/rss/danove-a-celni-aktuality-rss",
-      "https://www.mfcr.cz/cs/rss/dokumentacni-bulletin",
-      "https://www.mfcr.cz/cs/rss/ekologicke-zakazky",
-      "https://www.mfcr.cz/cs/rss/financni-zpravodaj",
-      "https://www.mfcr.cz/cs/rss/hazardni-hry",
-      "https://www.mfcr.cz/cs/rss/hazardni-hry-rss",
-      "https://www.mfcr.cz/cs/rss/lide-mf-v-mediich",
-      "https://www.mfcr.cz/cs/rss/lide-mf-v-mediich-rss",
-      "https://www.mfcr.cz/cs/rss/makroekonomika",
-      "https://www.mfcr.cz/cs/rss/makropre",
-      "https://www.mfcr.cz/cs/rss/materialy-jednani",
-      "https://www.mfcr.cz/cs/rss/materialy-na-jednani-vlady-rss",
-      "https://www.mfcr.cz/cs/rss/mezinarodni-sankce",
-      "https://www.mfcr.cz/cs/rss/mezinarodni-sankce-rss",
-      "https://www.mfcr.cz/cs/rss/ministr-v-mediich",
-      "https://www.mfcr.cz/cs/rss/ministr-v-mediich-rss",
-      "https://www.mfcr.cz/cs/rss/podpora-zahranici",
-      "https://www.mfcr.cz/cs/rss/podpora-ze-zahranici",
-      "https://www.mfcr.cz/cs/rss/poskytnute-informace",
-      "https://www.mfcr.cz/cs/rss/poskytnute-informace-rss",
-      "https://www.mfcr.cz/cs/rss/reakce-na-nepresnosti",
-      "https://www.mfcr.cz/cs/rss/reakce-na-nepresnosti-rss",
-      "https://www.mfcr.cz/cs/rss/seznam-nepovolenych-internetovych-her",
-      "https://www.mfcr.cz/cs/rss/tiskove-zpravy",
-      "https://www.mfcr.cz/cs/rss/tiskove-zpravy-rss",
-      "https://www.mfcr.cz/cs/rss/uredni-deska",
-      "https://www.mfcr.cz/cs/rss/verejne-diskuze",
-      "https://www.mfcr.cz/cs/rss/verejne-zakazky",
-      "https://www.mfcr.cz/cs/rss/vybrana-temata",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-k-dotacim",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-k-dotacim-rss",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-k-hospodareni-statu",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-k-hospodareni-statu-rss",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-o-financnim-trhu",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-o-financnim-trhu-rss",
-      "https://www.mfcr.cz/cs/rss/vydali-jsme-rss",
-      "https://www.mfcr.cz/cs/rss/vyhlasene-verejne-diskuze-rss",
-      "https://www.mfcr.cz/cs/rss/vyhlasene-verejne-zakazky-rss",
-      "https://www.mfcr.cz/cs/rss/z-uredni-desky-rss",
-      "https://www.mfcr.cz/cs/rss/zaznamy-z-tiskovych-konferenci",
-      "https://www.mfcr.cz/cs/rss/zaznamy-z-tk",
-      "https://www.mfcr.cz/cs/rss/zpravodaj-mf"
+      "https://mfcr.cz/cs/rss/makroekonomika"
     ],
     "www.mmr.gov.cz": [
       "https://mmr.gov.cz/cs/ostatni/web/rss?rss=AllPageFefed",
@@ -2561,23 +1991,7 @@
       "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Konference",
       "https://mmr.gov.cz/cs/ostatni/web/rss?rss=MedialniReakce",
       "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Ministr",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Novinky",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Seminar",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Tiskove-zpravy",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Udalost",
-      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=urad",
-      "https://mmr.gov.cz/en/ostatni/web/rss?rss=AllPageFefed",
-      "https://mmr.gov.cz/en/ostatni/web/rss?rss=Novinky",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=IROP",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Konference",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Ministr",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Novinky",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Seminar",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Tiskove-zpravy",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=Udalost",
-      "https://www.mmr.gov.cz/cs/ostatni/web/rss?rss=urad",
-      "https://www.mmr.gov.cz/en/ostatni/web/rss?rss=AllPageFefed",
-      "https://www.mmr.gov.cz/en/ostatni/web/rss?rss=Novinky"
+      "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Novinky"
     ],
     "www.monstermusic.cz": [
       "https://www.monstermusic.cz/feed/"
@@ -2591,7 +2005,6 @@
       "https://www.nationalgeographic.cz/rss/vse.xml"
     ],
     "www.natoaktual.cz": [
-      "https://servis.idnes.cz/rss.aspx",
       "https://servis.natoaktual.cz/rss.aspx"
     ],
     "www.novinky.cz": [
@@ -2614,19 +2027,18 @@
       "https://www.pardubicezive.eu/feed/"
     ],
     "www.parlamentnilisty.cz": [
-      "http://www.parlamentnilisty.cz/export/rss.aspx",
-      "https://www.parlamentnilisty.cz/export/rss-ugc.aspx",
-      "https://www.parlamentnilisty.cz/export/rss.aspx"
+      "https://www.parlamentnilisty.cz/export/rss.aspx",
+      "https://www.parlamentnilisty.cz/export/rss-ugc.aspx"
     ],
     "www.patria.cz": [
-      "https://www.patria.cz/rss.html",
-      "https://www.patria.cz/rss.xml"
+      "https://www.patria.cz/rss.xml",
+      "https://www.patria.cz/rss.html"
     ],
     "www.penize.cz": [
+      "https://www.penize.cz/rss",
       "https://feeds.feedburner.com/finmag",
       "https://feeds.feedburner.com/penize",
-      "https://feeds.feedburner.com/penize?format=xml",
-      "https://www.penize.cz/rss"
+      "https://feeds.feedburner.com/penize?format=xml"
     ],
     "www.play.cz": [
       "https://www.play.cz/feed/"
@@ -2641,49 +2053,31 @@
       "https://www.prahain.cz/rss.xml"
     ],
     "www.prerov.eu": [
-      "https://www.prerov.eu/rss-aktuality.xml",
-      "https://www.prerov.eu/rss.xml"
+      "https://www.prerov.eu/rss.xml",
+      "https://www.prerov.eu/rss-aktuality.xml"
     ],
     "www.reflex.cz": [
-      "https://www.reflex.cz/kategorie/7790/reflex-podcast",
       "https://www.reflex.cz/rss",
-      "https://www.reflex.cz/rss/",
       "https://www.reflex.cz/rss/1444",
       "https://www.reflex.cz/rss/3025",
       "https://www.reflex.cz/rss/3959",
       "https://www.reflex.cz/rss/4394",
       "https://www.reflex.cz/rss/6539",
       "https://www.reflex.cz/rss/7220",
-      "https://www.reflex.cz/rss/7790",
-      "https://www.reflex.cz/rss/7807",
-      "https://www.reflex.cz/rss/9308"
+      "https://www.reflex.cz/rss/7790"
     ],
     "www.remspace.cz": [
       "https://www.remspace.cz/feed/"
     ],
     "www.respekt.cz": [
-      "http://feeds.feedburner.com/odemcene-clanky",
-      "http://feeds.feedburner.com/respekt-clanky",
-      "http://feeds.feedburner.com/respekt-obsahvydani",
-      "http://feeds.feedburner.com/respekt-vydani",
+      "https://blog.respekt.cz/category/homepage/feed/",
+      "https://www.respekt.cz/api/rss",
       "https://adamovic.blog.respekt.cz/kde-je-suvis/feed/",
       "https://adamovic.blog.respekt.cz/prekvapi-nas-neco/feed/",
-      "https://blog.respekt.cz/category/homepage/feed/",
-      "https://blog.respekt.cz/category/homepage/feed/index.html",
       "https://blog.respekt.cz/category/vyber-respektu/feed/",
       "https://herda.blog.respekt.cz/mel-by-viset/feed/",
-      "https://herda.blog.respekt.cz/proc-mohl-vaclav-klaus-vnimat-volebni-kampan-jako-jednostrannou/feed/",
-      "https://josefjezek.blog.respekt.cz/kulatiny-a-jejich-ustava/feed/",
-      "https://kubes.blog.respekt.cz/duchovni-instrukce-potrebne-pri-smrti-i-umirani/feed/",
       "https://nemecek.blog.respekt.cz/big-haiku-6/feed/",
-      "https://nemecek.blog.respekt.cz/devet-kdo-nezna-haiku-je-medved/feed/",
-      "https://nemecek.blog.respekt.cz/odbila-desata-haiku/feed/",
-      "https://nemecek.blog.respekt.cz/osum-haiku-kosum/feed/",
-      "https://nemecek.blog.respekt.cz/posli-to-k-ledu/feed/",
-      "https://nemecek.blog.respekt.cz/sedm-smrtelnych-haiku/feed/",
-      "https://richter.blog.respekt.cz/nad-hradem-se-zacina-rozednivat/feed/",
-      "https://www.respekt.cz/api/rss",
-      "https://zarska.blog.respekt.cz/tesla-planuje-dalsi-expanzi/feed/"
+      "https://nemecek.blog.respekt.cz/odbila-desata-haiku/feed/"
     ],
     "www.rockandpop.eu": [
       "https://www.rockandpop.eu/feed/"
@@ -2698,16 +2092,6 @@
     "www.seznam.cz": [
       "https://blog.seznam.cz/sluzby-a-obsah/feed/",
       "https://blog.seznam.cz/sluzby/feed/"
-    ],
-    "www.seznamzpravy.cz": [
-      "https://feeds.transistor.fm/galerie-osobnosti",
-      "https://feeds.transistor.fm/kulturak",
-      "https://feeds.transistor.fm/medialnicirkus",
-      "https://feeds.transistor.fm/mvp",
-      "https://feeds.transistor.fm/nosici-vody",
-      "https://feeds.transistor.fm/odkryto",
-      "https://feeds.transistor.fm/procento-milose-cermaka",
-      "https://feeds.transistor.fm/stopaz"
     ],
     "www.spark-rockmagazine.cz": [
       "https://www.spark-rockmagazine.cz/rss"
@@ -2726,7 +2110,6 @@
       "https://www.srspol.sk/feed/"
     ],
     "www.stoplusjednicka.cz": [
-      "http://www.stoplusjednicka.cz/rss.xml",
       "https://www.stoplusjednicka.cz/rss.xml"
     ],
     "www.super.cz": [
@@ -2737,8 +2120,8 @@
       "https://www.svetandroida.cz/feed/"
     ],
     "www.svethardware.cz": [
-      "https://www.svethardware.cz/export.jsp?format=rss2",
-      "https://www.svethardware.cz/rss"
+      "https://www.svethardware.cz/rss",
+      "https://www.svethardware.cz/export.jsp?format=rss2"
     ],
     "www.systemonline.cz": [
       "https://www.systemonline.cz/rss/rss.xml"
@@ -2750,7 +2133,6 @@
       "https://www.tanecnizona.cz/feed/"
     ],
     "www.totalfilm.cz": [
-      "http://www.totalfilm.cz/feed/",
       "https://www.totalfilm.cz/feed/"
     ],
     "www.ttg.cz": [
@@ -2760,19 +2142,15 @@
       "https://www.tvarchitect.com/rss/"
     ],
     "www.tvkompas.cz": [
-      "http://www.tvkompas.cz/feed/",
       "https://www.tvkompas.cz/feed/"
     ],
     "www.tzb-info.cz": [
+      "https://www.tzb-info.cz/rss/index.xml",
       "https://www.tzb-info.cz/rss/clanky-17.xml",
       "https://www.tzb-info.cz/rss/clanky-2.xml",
-      "https://www.tzb-info.cz/rss/clanky-stavba.xml",
       "https://www.tzb-info.cz/rss/clanky-tzb.xml",
-      "https://www.tzb-info.cz/rss/index.xml",
       "https://www.tzb-info.cz/rss/kalendar.xml",
-      "https://www.tzb-info.cz/rss/nabidky_prace.xml",
       "https://www.tzb-info.cz/rss/normy.xml",
-      "https://www.tzb-info.cz/rss/zpravy-stavba.xml",
       "https://www.tzb-info.cz/rss/zpravy-tzb.xml",
       "https://www.tzb-info.cz/rss/zpravy.xml"
     ],
@@ -2788,9 +2166,6 @@
       "https://vedavyzkum.cz/?format=feed&type=rss",
       "https://www.vedavyzkum.cz/?format=feed&type=atom",
       "https://www.vedavyzkum.cz/?format=feed&type=rss"
-    ],
-    "www.vogue.cz": [
-      "https://vogue-live.cz/rss/vogue-rss.xml"
     ],
     "www.vortex.cz": [
       "https://www.vortex.cz/feed/"
@@ -2808,13 +2183,13 @@
       "https://www.vseoprumyslu.cz/component/obrss/tema-tydne.feed"
     ],
     "www.vut.cz": [
-      "https://www.vut.cz/rss/aktuality-f19528",
       "https://www.vut.cz/rss/en/but/news-f19528",
+      "https://www.vut.cz/rss/aktuality-f19528",
       "https://www.vut.cz/rss/kalendar-akci-f71225",
       "https://www.vut.cz/rss/lide-f38102",
-      "https://www.vut.cz/rss/napady-a-objevy-f38103",
       "https://www.vut.cz/rss/tema-f38144",
-      "https://www.vut.cz/rss/vut/aktuality-f19528"
+      "https://www.vut.cz/rss/vut/aktuality-f19528",
+      "https://www.vut.cz/rss/napady-a-objevy-f38103"
     ],
     "www.welovecycling.com": [
       "https://www.welovecycling.com/wide/feed/"
@@ -2829,62 +2204,28 @@
       "https://www.zdravotnickydenik.cz/feed/"
     ],
     "www.zitteplice.cz": [
-      "http://www.zitteplice.cz/feed/",
-      "http://www.zitusti.cz/feed/",
-      "https://www.zitkraj.cz/feed/",
-      "https://www.zitteplice.cz/feed/",
-      "https://www.zitusti.cz/feed/"
+      "https://www.zitteplice.cz/feed/"
     ],
     "www.zive.cz": [
-      "https://feeds.buzzsprout.com/1866889.rss",
       "https://www.zive.cz/rss",
       "https://www.zive.cz/rss/sc-47",
-      "https://www.zive.cz/rss/sc-47/",
       "https://www.zive.cz/rss/sc-47/default.aspx"
     ],
     "www.znojemsko.cz": [
       "http://www.znojemsko.cz/feed/"
     ],
     "www.zurnal.upol.cz": [
-      "http://www.zurnal.upol.cz/rss.xml",
       "https://www.zurnal.upol.cz/rss.xml"
     ],
     "xm.cz": [
-      "https://xm.cz/blog/android-16-udela-z-mobilu-nedobytnou-pevnost-zlodeji-budou-mit-smulu/feed/",
+      "https://xm.cz/blog/feed/",
       "https://xm.cz/blog/author/kilian-karel/feed/",
-      "https://xm.cz/blog/category/hyperos-tipy-a-triky/feed/",
       "https://xm.cz/blog/category/novinky/feed/",
       "https://xm.cz/blog/category/recenze/feed/",
-      "https://xm.cz/blog/dotaz/category/dotaz/feed/",
-      "https://xm.cz/blog/dotaz/category/telefony/redmi-note/feed/",
-      "https://xm.cz/blog/feed/",
-      "https://xm.cz/blog/instagram-vybiji-baterii-vic-nez-obvykle-google-radi-co-delat/feed/",
-      "https://xm.cz/blog/kdo-dostal-aktualizace-hyperos-miui-ci-androidu-ve-21-tydnu-2/feed/",
-      "https://xm.cz/blog/nova-aplikace-fotoaparat-miri-na-desitky-telefonu-xiaomi/feed/",
-      "https://xm.cz/blog/nova-chytra-bezpecnostni-kamera-xiaomi-c100-bude-stat-pakatel/feed/",
-      "https://xm.cz/blog/novy-desetijadrovy-procesor-xiaomi-xring-o1-je-trhac-rekordu/feed/",
-      "https://xm.cz/blog/novy-ventilator-xiaomi-bez-problemu-ochladi-i-velke-mistnosti/feed/",
-      "https://xm.cz/blog/poloautomaticky-pakovy-kavovar-xiaomi-umi-kavu-jako-od-baristy/feed/",
-      "https://xm.cz/blog/predstavujeme-oficialni-reminky-a-lunety-ke-xiaomi-watch-s4/feed/",
-      "https://xm.cz/blog/redmi-note-14s-prichazi-na-cesky-trh-200mpx-fotak-za-5999-kc/feed/",
       "https://xm.cz/blog/tag/baterie/feed/",
       "https://xm.cz/blog/tag/baterka/feed/",
       "https://xm.cz/blog/tag/cip/feed/",
-      "https://xm.cz/blog/tag/hyperos/feed/",
-      "https://xm.cz/blog/tag/kavovar/feed/",
-      "https://xm.cz/blog/tag/luneta/feed/",
-      "https://xm.cz/blog/tag/pakovy-kavovar/feed/",
-      "https://xm.cz/blog/tag/poloautomaticky-pakovy-kavovar/feed/",
-      "https://xm.cz/blog/tag/problemy/feed/",
-      "https://xm.cz/blog/tag/procesor/feed/",
-      "https://xm.cz/blog/tag/semi-automatic-espresso-machine/feed/",
-      "https://xm.cz/blog/tag/watch-s4/feed/",
-      "https://xm.cz/blog/tag/xiaomi-15-ultra-photography-kit/feed/",
-      "https://xm.cz/blog/tag/xiaomi-semi-automatic-espresso-machine/feed/",
-      "https://xm.cz/blog/tag/xiaomi-watch-s4/feed/",
-      "https://xm.cz/blog/tag/xiaomi/feed/",
-      "https://xm.cz/blog/telefon-se-nabiji-pomalu-co-zkusit-nez-se-vydate-do-servisu/feed/",
-      "https://xm.cz/blog/xiaomi-box-5-a-box-5-max-udelaji-z-televize-chytre-domaci-kino/feed/"
+      "https://xm.cz/blog/tag/hyperos/feed/"
     ],
     "zarska.blog.respekt.cz": [
       "https://zarska.blog.respekt.cz/tesla-planuje-dalsi-expanzi/feed/"
@@ -2892,12 +2233,12 @@
     "zdarsky.denik.cz": [
       "https://zdarsky.denik.cz/rss/magazin.html",
       "https://zdarsky.denik.cz/rss/miminka.html",
-      "https://zdarsky.denik.cz/rss/nazory_region.html",
       "https://zdarsky.denik.cz/rss/podnikani.html",
-      "https://zdarsky.denik.cz/rss/server-original.html",
-      "https://zdarsky.denik.cz/rss/sport_region.html",
       "https://zdarsky.denik.cz/rss/z_regionu.html",
-      "https://zdarsky.denik.cz/rss/zpravy_region.html"
+      "https://zdarsky.denik.cz/rss/nazory_region.html",
+      "https://zdarsky.denik.cz/rss/server-original.html",
+      "https://zdarsky.denik.cz/rss/zpravy_region.html",
+      "https://zdarsky.denik.cz/rss/sport_region.html"
     ],
     "zdechovsky.blog.idnes.cz": [
       "https://zdechovsky.blog.idnes.cz/rss.aspx"
@@ -2906,10 +2247,10 @@
       "https://zdenkaortova.blog.idnes.cz/rss.aspx"
     ],
     "zdopravy.cz": [
+      "https://zdopravy.cz/feed/",
       "https://zdopravy.cz/category/letectvi/feed/",
       "https://zdopravy.cz/category/zeleznice/feed/",
-      "https://zdopravy.cz/diskuse-o-osudu-lokalek-trendy-zdopravy-cz-si-lze-pustit-take-jen-k-poslechu-jako-podcast-151592/feed/",
-      "https://zdopravy.cz/feed/"
+      "https://zdopravy.cz/diskuse-o-osudu-lokalek-trendy-zdopravy-cz-si-lze-pustit-take-jen-k-poslechu-jako-podcast-151592/feed/"
     ],
     "zdravotnickydenik.cz": [
       "https://www.zdravotnickydenik.cz/feed/"
@@ -2919,26 +2260,13 @@
     ],
     "zena.aktualne.cz": [
       "https://zena.aktualne.cz/rss",
-      "https://zena.aktualne.cz/rss/",
       "https://zena.aktualne.cz/rss/bydleni",
-      "https://zena.aktualne.cz/rss/bydleni/",
       "https://zena.aktualne.cz/rss/kariera",
-      "https://zena.aktualne.cz/rss/kariera/",
       "https://zena.aktualne.cz/rss/krasa/",
       "https://zena.aktualne.cz/rss/moda-a-krasa",
       "https://zena.aktualne.cz/rss/moda/",
       "https://zena.aktualne.cz/rss/rodina",
-      "https://zena.aktualne.cz/rss/rodina/",
-      "https://zena.aktualne.cz/rss/sex-a-vztahy",
-      "https://zena.aktualne.cz/rss/volny-cas",
-      "https://zena.aktualne.cz/rss/volny-cas/",
-      "https://zena.aktualne.cz/rss/vztahy/",
-      "https://zena.aktualne.cz/rss/wiki-celebrity",
-      "https://zena.aktualne.cz/rss/wiki-zdravi",
-      "https://zena.aktualne.cz/rss/zdravi",
-      "https://zena.aktualne.cz/rss/zdravi/",
-      "https://zena.aktualne.cz/rss/zena-komercni-clanek",
-      "https://zena.aktualne.cz/rss/zena-reality-show"
+      "https://zena.aktualne.cz/rss/sex-a-vztahy"
     ],
     "zing.cz": [
       "https://www.zing.cz/feed/",
@@ -2951,7 +2279,6 @@
       "https://www.zitkraj.cz/feed/"
     ],
     "zitteplice.cz": [
-      "http://www.zitteplice.cz/feed/",
       "https://www.zitteplice.cz/feed/"
     ],
     "zitusti.cz": [
@@ -2960,7 +2287,6 @@
     "zive.cz": [
       "https://www.zive.cz/rss",
       "https://www.zive.cz/rss/sc-47",
-      "https://www.zive.cz/rss/sc-47/",
       "https://www.zive.cz/rss/sc-47/default.aspx"
     ],
     "zlin.rozhlas.cz": [
@@ -2969,12 +2295,11 @@
     "zlinsky.denik.cz": [
       "https://zlinsky.denik.cz/rss/magazin.html",
       "https://zlinsky.denik.cz/rss/miminka.html",
-      "https://zlinsky.denik.cz/rss/nazory_region.html",
       "https://zlinsky.denik.cz/rss/podnikani.html",
-      "https://zlinsky.denik.cz/rss/server-original.html",
-      "https://zlinsky.denik.cz/rss/sport_region.html",
-      "https://zlinsky.denik.cz/rss/volby-ps-2021.html",
       "https://zlinsky.denik.cz/rss/z_regionu.html",
+      "https://zlinsky.denik.cz/rss/nazory_region.html",
+      "https://zlinsky.denik.cz/rss/server-original.html",
+      "https://zlinsky.denik.cz/rss/volby-ps-2021.html",
       "https://zlinsky.denik.cz/rss/zpravy_region.html"
     ],
     "znojemsko.cz": [
@@ -2986,9 +2311,9 @@
       "https://znojemsky.denik.cz/rss/nazory_region.html",
       "https://znojemsky.denik.cz/rss/podnikani.html",
       "https://znojemsky.denik.cz/rss/server-original.html",
-      "https://znojemsky.denik.cz/rss/sport_region.html",
       "https://znojemsky.denik.cz/rss/z_regionu.html",
-      "https://znojemsky.denik.cz/rss/zpravy_region.html"
+      "https://znojemsky.denik.cz/rss/zpravy_region.html",
+      "https://znojemsky.denik.cz/rss/sport_region.html"
     ],
     "zoom.iprima.cz": [
       "https://zoom.iprima.cz/rss"
@@ -2998,14 +2323,13 @@
       "https://zpravy.aktualne.cz/rss/export_seznam/"
     ],
     "zpravy.kurzy.cz": [
-      "http://feeds.feedburner.com/Kurzycz/Nazory",
-      "http://feeds.feedburner.com/Kurzycz/Zpravy",
       "https://nazory.kurzy.cz/nazory/rss.dat",
       "https://rejstrik-firem.kurzy.cz/nejnovejsi-firmy-cr.rss",
-      "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss"
+      "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss",
+      "http://feeds.feedburner.com/Kurzycz/Nazory",
+      "http://feeds.feedburner.com/Kurzycz/Zpravy"
     ],
     "zurnal.upol.cz": [
-      "http://www.zurnal.upol.cz/rss.xml",
       "https://www.zurnal.upol.cz/rss.xml"
     ]
   }

@@ -2,14 +2,13 @@
   "country_code": "GD",
   "language_code": "EN",
   "total_domains": 9,
-  "total_feeds": 12,
+  "total_feeds": 11,
   "feeds": {
     "grenadabroadcast.com": [
       "https://www.grenadabroadcast.com/feed/"
     ],
     "grenadachronicle.com": [
-      "https://grenadachronicle.com/feed/",
-      "http://grenadachronicle.com/feed/"
+      "https://grenadachronicle.com/feed/"
     ],
     "nowgrenada.com": [
       "https://nowgrenada.com/feed/"
@@ -31,8 +30,8 @@
       "https://www.thenewtodaygrenada.com/feed/"
     ],
     "weefmgrenada.com": [
-      "https://weefmgrenada.com/feed/",
-      "https://weefmgrenada.com/home/feed/"
+      "https://weefmgrenada.com/home/feed/",
+      "https://weefmgrenada.com/feed/"
     ]
   }
 }

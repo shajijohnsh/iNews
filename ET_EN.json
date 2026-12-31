@@ -1,13 +1,13 @@
 {
   "country_code": "ET",
   "language_code": "EN",
-  "total_domains": 171,
-  "total_feeds": 848,
+  "total_domains": 170,
+  "total_feeds": 463,
   "feeds": {
     "2merkato.com": [
+      "https://www.2merkato.com/news/feed/rss",
       "https://www.2merkato.com/feed/atom",
-      "https://www.2merkato.com/feed/rss",
-      "https://www.2merkato.com/news/feed/rss"
+      "https://www.2merkato.com/feed/rss"
     ],
     "6abc.com": [
       "https://6abc.com/feed/"
@@ -20,8 +20,8 @@
     "abcactionnews.com": [
       "https://www.abcactionnews.com/index.rss",
       "https://www.abcactionnews.com/news/local-news.rss",
-      "https://www.abcactionnews.com/news/region-north-pinellas/clearwater.rss",
       "https://www.abcactionnews.com/news/region-polk/lakeland.rss",
+      "https://www.abcactionnews.com/news/region-north-pinellas/clearwater.rss",
       "https://www.abcactionnews.com/news/region-south-pinellas/st-petersburg.rss"
     ],
     "addisadmassnews.com": [
@@ -47,8 +47,8 @@
       "https://www.afro.who.int/rss/speeches-messages.xml"
     ],
     "alabamawx.com": [
-      "https://www.alabamawx.com/?feed=comments-rss2",
-      "https://www.alabamawx.com/?feed=rss2"
+      "https://www.alabamawx.com/?feed=rss2",
+      "https://www.alabamawx.com/?feed=comments-rss2"
     ],
     "alternativecreditinvestor.com": [
       "https://alternativecreditinvestor.com/feed/"
@@ -78,8 +78,8 @@
       "https://www.automotivepowertraintechnologyinternational.com/feed"
     ],
     "automotivetestingtechnologyinternational.com": [
-      "https://www.automotivetestingtechnologyinternational.com/feed",
-      "https://www.automotivetestingtechnologyinternational.com/main-home/feed"
+      "https://www.automotivetestingtechnologyinternational.com/main-home/feed",
+      "https://www.automotivetestingtechnologyinternational.com/feed"
     ],
     "bmcpregnancychildbirth.biomedcentral.com": [
       "https://bmcpregnancychildbirth.biomedcentral.com/articles/most-accessed/rss.xml",
@@ -98,9 +98,9 @@
       "https://www.cbo.gov/publications/all/rss.xml"
     ],
     "cepr.org": [
-      "https://cepr.org/rss/discussion-paper",
-      "https://cepr.org/rss/events",
       "https://cepr.org/rss/news",
+      "https://cepr.org/rss/events",
+      "https://cepr.org/rss/discussion-paper",
       "https://cepr.org/rss/recently-added-events",
       "https://cepr.org/rss/vox-content"
     ],
@@ -108,22 +108,18 @@
       "https://www.cgiar.org/feed/"
     ],
     "cobbcountycourier.com": [
-      "https://cobbcountycourier.com/2021/11/avenue-east-cobb-announces-holiday-events-from-menorah-lighting-to-pet-photos-with-santa/feed/",
-      "https://cobbcountycourier.com/feed/"
+      "https://cobbcountycourier.com/feed/",
+      "https://cobbcountycourier.com/2021/11/avenue-east-cobb-announces-holiday-events-from-menorah-lighting-to-pet-photos-with-santa/feed/"
     ],
     "contactmusic.com": [
-      "https://www.contactmusic.com/contactmusic_videos_mrss.xml",
-      "https://www.contactmusic.com/rss/celebrity_videos.xml",
-      "https://www.contactmusic.com/rss/contactmusic_film_rss.xml",
-      "https://www.contactmusic.com/rss/contactmusic_news.xml",
-      "https://www.contactmusic.com/rss/contactmusic_news_pictures.xml",
-      "https://www.contactmusic.com/rss/contactmusic_rss.xml",
-      "https://www.contactmusic.com/rss/interviews_reviews.xml",
       "https://www.contactmusic.com/rss/latest_film_trailers.xml",
       "https://www.contactmusic.com/rss/latest_games.xml",
       "https://www.contactmusic.com/rss/latest_music_streams.xml",
       "https://www.contactmusic.com/rss/latest_posts.xml",
-      "https://www.contactmusic.com/rss/latestgalleries_rss.xml"
+      "https://www.contactmusic.com/rss/latestgalleries_rss.xml",
+      "https://www.contactmusic.com/rss/contactmusic_film_rss.xml",
+      "https://www.contactmusic.com/rss/contactmusic_news.xml",
+      "https://www.contactmusic.com/rss/contactmusic_rss.xml"
     ],
     "dcnewsnow.com": [
       "https://www.dcnewsnow.com/feed/"
@@ -139,16 +135,16 @@
       "https://decrypt.co/feed"
     ],
     "designboom.com": [
-      "https://www.designboom.com/architecture/feed/",
+      "https://www.designboom.com/technology/feed/",
+      "https://www.designboom.com/newsletter-subscribe/feed/",
       "https://www.designboom.com/art/feed/",
       "https://www.designboom.com/design/feed/",
       "https://www.designboom.com/feed/",
-      "https://www.designboom.com/newsletter-subscribe/feed/",
-      "https://www.designboom.com/technology/feed/"
+      "https://www.designboom.com/architecture/feed/"
     ],
     "digitalhealth.net": [
-      "https://www.digitalhealth.net/feed/",
-      "https://www.digitalhealth.net/news/feed/"
+      "https://www.digitalhealth.net/news/feed/",
+      "https://www.digitalhealth.net/feed/"
     ],
     "directrelief.org": [
       "https://www.directrelief.org/feed/",
@@ -158,55 +154,31 @@
       "https://www.drivespark.com/rss/bike-reviews-fb.xml",
       "https://www.drivespark.com/rss/car-reviews-fb.xml",
       "https://www.drivespark.com/rss/drivespark-auto-shows-fb.xml",
-      "https://www.drivespark.com/rss/drivespark-bike-reviews-fb.xml",
-      "https://www.drivespark.com/rss/drivespark-car-reviews-fb.xml",
       "https://www.drivespark.com/rss/drivespark-fb.xml",
       "https://www.drivespark.com/rss/drivespark-off-beat-fb.xml",
       "https://www.drivespark.com/rss/features-fb.xml",
       "https://www.drivespark.com/rss/four-wheelers-fb.xml",
-      "https://www.drivespark.com/rss/off-beat-fb.xml",
-      "https://www.drivespark.com/rss/two-wheelers-fb.xml"
+      "https://www.drivespark.com/rss/off-beat-fb.xml"
     ],
     "e-ir.info": [
-      "http://www.e-ir.info/category/articles/feed/",
-      "http://www.e-ir.info/category/features/feed/",
-      "http://www.e-ir.info/feed/",
-      "https://www.e-ir.info/category/articles/feed/",
-      "https://www.e-ir.info/category/features/feed/",
       "https://www.e-ir.info/feed/",
-      "https://www.e-ir.info/rss-feeds/feed/"
+      "https://www.e-ir.info/rss-feeds/feed/",
+      "https://www.e-ir.info/category/articles/feed/",
+      "https://www.e-ir.info/category/features/feed/"
     ],
     "elpasoinc.com": [
-      "http://www.elpasoinc.com/search/?f=rss&t=article&c=news/local_news&l=50&s=start_time&sd=desc",
-      "http://www.elpasoinc.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
-      "https://www.elpasoinc.com/search/?f=rss&t=article&c=news/local_news&l=50&s=start_time&sd=desc",
+      "https://www.elpasoinc.com/search/?f=rss&t=article&c=news%2Flocal_news&l=50&s=start_time&sd=desc",
       "https://www.elpasoinc.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "emirates247.com": [
       "https://www.emirates247.com/cmlink/business-24-7-1.260938",
+      "https://www.emirates247.com/cmlink/newstand-feed-1.679820",
       "https://www.emirates247.com/cmlink/business-24-7-1.260938?localLinksEnabled=false",
-      "https://www.emirates247.com/cmlink/dubai-chamber-featured-news-1.517982",
-      "https://www.emirates247.com/cmlink/dubai-chamber-featured-news-1.517982?localLinksEnabled=false",
-      "https://www.emirates247.com/cmlink/emirates-24-7-news-1.4268",
-      "https://www.emirates247.com/cmlink/facebook-instant-articles-1.673865",
       "https://www.emirates247.com/cmlink/izooto-1.712150",
-      "https://www.emirates247.com/cmlink/mobile-arts-and-culture-1.708766",
       "https://www.emirates247.com/cmlink/mobile-business-1.512830",
       "https://www.emirates247.com/cmlink/mobile-climate-1.708778",
       "https://www.emirates247.com/cmlink/mobile-health-1.708773",
-      "https://www.emirates247.com/cmlink/mobile-law-and-order-1.635430",
-      "https://www.emirates247.com/cmlink/mobile-lifestyle-1.708770",
-      "https://www.emirates247.com/cmlink/mobile-middle-east-1.635431",
-      "https://www.emirates247.com/cmlink/mobile-sports-1.499780",
-      "https://www.emirates247.com/cmlink/mobile-technology-1.512834",
-      "https://www.emirates247.com/cmlink/mobile-uae-1.708763",
-      "https://www.emirates247.com/cmlink/mobile-varieties-1.708781",
-      "https://www.emirates247.com/cmlink/mobile-world-1.708765",
-      "https://www.emirates247.com/cmlink/newstand-feed-1.679820",
-      "https://www.emirates247.com/cmlink/rss-feed-1.4268",
-      "https://www.emirates247.com/cmlink/rss-feed-1.4268?ot=ot.AjaxPageLayout",
-      "https://www.emirates247.com/cmlink/widevision-business-1.552417",
-      "https://www.emirates247.com/cmlink/widevision-business-1.552417?ot=ot.AjaxPageLayout"
+      "https://www.emirates247.com/cmlink/mobile-uae-1.708763"
     ],
     "en.tempo.co": [
       "https://rss.tempo.co/",
@@ -223,19 +195,18 @@
     ],
     "ethiopiaforums.com": [
       "https://ethiopiaforums.com/feed/atom/",
-      "https://ethiopiaforums.com/feed/",
-      "http://ethiopiaforums.com/feed/"
+      "https://ethiopiaforums.com/feed/"
     ],
     "ethiopianege.com": [
-      "https://ethiopianege.com/feed/",
-      "https://ethiopianege.com/news/feed/"
+      "https://ethiopianege.com/news/feed/",
+      "https://ethiopianege.com/feed/"
     ],
     "ethiopianmonitor.com": [
       "https://ethiopianmonitor.com/feed/"
     ],
     "ethiopianreporter.com": [
-      "https://ethiopianreporter.com/feed/",
-      "https://ethiopianreporter.com/homepage/feed/"
+      "https://ethiopianreporter.com/homepage/feed/",
+      "https://ethiopianreporter.com/feed/"
     ],
     "ethiopiazare.com": [
       "https://ethiopiazare.com/?format=feed&type=rss",
@@ -267,20 +238,14 @@
       "https://feeds.purplemanager.com/193c804a-a673-47bd-b09b-11baf4822a17/complete-rss-feed-for-science-focus"
     ],
     "foreignpolicy.com": [
-      "https://foreignpolicy.com/author/adam-tooze/feed/",
-      "https://foreignpolicy.com/author/stephen-m-walt/feed/",
-      "https://foreignpolicy.com/category/analysis/argument/feed/",
-      "https://foreignpolicy.com/category/china-brief/feed/",
-      "https://foreignpolicy.com/category/deep-dive/feed/",
-      "https://foreignpolicy.com/category/explainer/feed/",
-      "https://foreignpolicy.com/category/its-debatable/feed/",
       "https://foreignpolicy.com/category/news/report/feed/",
-      "https://foreignpolicy.com/category/profile/feed/",
-      "https://foreignpolicy.com/category/situation-report/feed/",
       "https://foreignpolicy.com/category/world-brief/feed/",
       "https://foreignpolicy.com/feed/",
       "https://foreignpolicy.com/tag/china/feed/",
-      "https://foreignpolicy.com/tag/editors-picks/feed/"
+      "https://foreignpolicy.com/author/adam-tooze/feed/",
+      "https://foreignpolicy.com/author/stephen-m-walt/feed/",
+      "https://foreignpolicy.com/category/analysis/argument/feed/",
+      "https://foreignpolicy.com/category/china-brief/feed/"
     ],
     "fr.africanews.com": [
       "https://fr.africanews.com/feed/rss?themes=news"
@@ -293,7 +258,6 @@
       "https://www.gasworld.com/9709.rss"
     ],
     "highways-news.com": [
-      "https://feeds.captivate.fm/highways-voices/",
       "https://highways-news.com/feed/"
     ],
     "hstoday.us": [
@@ -303,30 +267,30 @@
       "https://www.hstoday.us/tag/the-doron-keidar-podcast/feed/"
     ],
     "hub.jhu.edu": [
+      "https://hub.jhu.edu/topics/science-technology/articles/feed/",
       "https://hub.jhu.edu/feed/",
-      "https://hub.jhu.edu/magazine/feed/",
-      "https://hub.jhu.edu/topics/science-technology/articles/feed/"
+      "https://hub.jhu.edu/magazine/feed/"
     ],
     "igad.int": [
       "https://igad.int/feed/"
     ],
     "in.investing.com": [
+      "https://in.investing.com/rss/news_285.rss",
       "https://in.investing.com/rss/286.rss",
-      "https://in.investing.com/rss/market_overview_Technical.rss",
-      "https://in.investing.com/rss/news_285.rss"
+      "https://in.investing.com/rss/market_overview_Technical.rss"
     ],
     "inc.com": [
-      "https://www.inc.com/rss/author/geoffrey-james.xml",
-      "https://www.inc.com/rss/homepage.xml"
+      "https://www.inc.com/rss/homepage.xml",
+      "https://www.inc.com/rss/author/geoffrey-james.xml"
     ],
     "isdb.org": [
       "https://www.isdb.org/fr/rss/news.xml",
       "https://www.isdb.org/rss/news.xml"
     ],
     "it.mashable.com": [
+      "https://it.mashable.com/feed.xml",
       "https://it.mashable.com/audible.xml",
       "https://it.mashable.com/facebook.xml",
-      "https://it.mashable.com/feed.xml",
       "https://it.mashable.com/social-media.xml",
       "https://it.mashable.com/spotify.xml"
     ],
@@ -338,8 +302,8 @@
       "https://www.jdsupra.com/resources/syndication/docsRSSfeed.aspx?ftype=WorkersCompensation&premium=1"
     ],
     "khybernews.tv": [
-      "https://khybernews.tv/category/blog/feed/",
-      "https://khybernews.tv/feed/"
+      "https://khybernews.tv/feed/",
+      "https://khybernews.tv/category/blog/feed/"
     ],
     "lbbonline.com": [
       "https://lbbonline.com/feed-full",
@@ -350,61 +314,30 @@
     ],
     "maledatimes.com": [
       "https://www.maledatimes.com/feed",
-      "https://www.maledatimes.com/feed/atom",
-      "https://www.maledatimes.com/feed"
+      "https://www.maledatimes.com/feed/atom"
     ],
     "mashable.com": [
-      "http://feeds.mashable.com/Mashable",
-      "https://in.mashable.com/apps-and-software.xml",
-      "https://in.mashable.com/culture.xml",
-      "https://in.mashable.com/entertainment.xml",
       "https://in.mashable.com/feed.xml",
-      "https://in.mashable.com/tech.xml",
-      "https://it.mashable.com/audible.xml",
-      "https://it.mashable.com/facebook.xml",
       "https://it.mashable.com/feed.xml",
-      "https://it.mashable.com/social-media.xml",
-      "https://it.mashable.com/spotify.xml",
-      "https://mashable.com/feeds/rss/all",
-      "https://mashable.com/feeds/rss/entertainment",
-      "https://mashable.com/feeds/rss/gaming",
-      "https://mashable.com/feeds/rss/social-media",
-      "https://mashable.com/feeds/rss/tech",
-      "https://me.mashable.com/culture.xml",
-      "https://me.mashable.com/digital-culture.xml",
-      "https://me.mashable.com/entertainment.xml",
       "https://me.mashable.com/feed.xml",
-      "https://me.mashable.com/science.xml",
-      "https://me.mashable.com/social-good.xml",
-      "https://me.mashable.com/tech.xml",
-      "https://nl.mashable.com/entertainment-2.xml",
-      "https://nl.mashable.com/entertainment.xml",
       "https://nl.mashable.com/feed.xml",
-      "https://nl.mashable.com/tech-2.xml",
-      "https://nl.mashable.com/tech.xml",
-      "https://pk.mashable.com/culture.xml",
-      "https://pk.mashable.com/entertainment.xml",
       "https://pk.mashable.com/feed.xml",
-      "https://pk.mashable.com/tech.xml",
-      "https://sea.mashable.com/culture.xml",
-      "https://sea.mashable.com/entertainment.xml",
       "https://sea.mashable.com/feed.xml",
-      "https://sea.mashable.com/life.xml",
-      "https://sea.mashable.com/social-good.xml",
-      "https://sea.mashable.com/tech.xml"
+      "https://mashable.com/feeds/rss/all",
+      "https://in.mashable.com/tech.xml"
     ],
     "me.mashable.com": [
+      "https://me.mashable.com/feed.xml",
+      "https://me.mashable.com/tech.xml",
       "https://me.mashable.com/culture.xml",
       "https://me.mashable.com/digital-culture.xml",
-      "https://me.mashable.com/entertainment.xml",
-      "https://me.mashable.com/feed.xml",
       "https://me.mashable.com/science.xml",
       "https://me.mashable.com/social-good.xml",
-      "https://me.mashable.com/tech.xml"
+      "https://me.mashable.com/entertainment.xml"
     ],
     "med.stanford.edu": [
-      "https://med.stanford.edu/content/sm/news/feed/_jcr_content/main/news_builder.feed",
-      "https://stanmed.stanford.edu/feed/"
+      "https://stanmed.stanford.edu/feed/",
+      "https://med.stanford.edu/content/sm/news/feed/_jcr_content/main/news_builder.feed"
     ],
     "mereja.com": [
       "https://mereja.com/index/feed"
@@ -420,30 +353,30 @@
       "https://myanmar-now.org/mm/feed/?tztc=1"
     ],
     "nationalreview.com": [
+      "https://www.nationalreview.com/corner/feed/",
+      "https://www.nationalreview.com/feed/",
+      "https://www.nationalreview.com/bench-memos/feed/",
       "https://www.nationalreview.com/author/andrew-c-mccarthy/feed/",
       "https://www.nationalreview.com/author/charles-c-w-cooke/feed/",
-      "https://www.nationalreview.com/author/kevin-d-williamson/feed/",
-      "https://www.nationalreview.com/bench-memos/feed/",
-      "https://www.nationalreview.com/corner/feed/",
-      "https://www.nationalreview.com/feed/"
+      "https://www.nationalreview.com/author/kevin-d-williamson/feed/"
     ],
     "newbusinessethiopia.com": [
       "https://newbusinessethiopia.com/feed/"
     ],
     "openculture.com": [
-      "https://www.openculture.com/2019/05/learn-philosophy-with-a-wealth-of-free-courses-podcasts-and-youtube-videos.html/feed",
+      "https://www.openculture.com/feed",
       "https://www.openculture.com/category/books/feed",
       "https://www.openculture.com/category/music/feed",
-      "https://www.openculture.com/feed"
+      "https://www.openculture.com/2019/05/learn-philosophy-with-a-wealth-of-free-courses-podcasts-and-youtube-videos.html/feed"
     ],
     "orartswatch.org": [
       "https://www.orartswatch.org/feed/"
     ],
     "pk.mashable.com": [
-      "https://pk.mashable.com/culture.xml",
-      "https://pk.mashable.com/entertainment.xml",
       "https://pk.mashable.com/feed.xml",
-      "https://pk.mashable.com/tech.xml"
+      "https://pk.mashable.com/tech.xml",
+      "https://pk.mashable.com/culture.xml",
+      "https://pk.mashable.com/entertainment.xml"
     ],
     "politicsofpoverty.oxfamamerica.org": [
       "https://politicsofpoverty.oxfamamerica.org/feed/"
@@ -455,8 +388,8 @@
       "https://resource.innovadatabase.com/rss/nhnews.xml"
     ],
     "richmondbizsense.com": [
-      "https://richmondbizsense.com/2021/11/22/electric-truck-manufacturer-rivian-rolling-into-richmond/feed/",
-      "https://richmondbizsense.com/feed/"
+      "https://richmondbizsense.com/feed/",
+      "https://richmondbizsense.com/2021/11/22/electric-truck-manufacturer-rivian-rolling-into-richmond/feed/"
     ],
     "rockefellerfoundation.org": [
       "https://www.rockefellerfoundation.org/feed/"
@@ -467,39 +400,33 @@
     "sciencefocus.com": [
       "https://www.sciencefocus.com/feed/atom/",
       "https://www.sciencefocus.com/future-technology/feed/",
+      "https://www.sciencefocus.com/the-human-body/feed/",
       "https://www.sciencefocus.com/tag/instant-genius-podcast/feed/",
-      "https://www.sciencefocus.com/tag/science-focus-podcast/feed/",
-      "https://www.sciencefocus.com/the-human-body/feed/"
+      "https://www.sciencefocus.com/tag/science-focus-podcast/feed/"
     ],
     "sea.mashable.com": [
-      "https://sea.mashable.com/culture.xml",
-      "https://sea.mashable.com/entertainment.xml",
       "https://sea.mashable.com/feed.xml",
+      "https://sea.mashable.com/tech.xml",
+      "https://sea.mashable.com/culture.xml",
       "https://sea.mashable.com/life.xml",
       "https://sea.mashable.com/social-good.xml",
-      "https://sea.mashable.com/tech.xml"
+      "https://sea.mashable.com/entertainment.xml"
     ],
     "sfstandard.com": [
-      "https://sfstandard.com/arts-entertainment/feed",
       "https://sfstandard.com/business/feed",
-      "https://sfstandard.com/culture/feed",
-      "https://sfstandard.com/feed",
-      "https://sfstandard.com/feed/",
-      "https://sfstandard.com/food-drink/feed",
-      "https://sfstandard.com/life/feed",
       "https://sfstandard.com/news/feed",
-      "https://sfstandard.com/opinion/feed",
       "https://sfstandard.com/politics-policy/feed",
       "https://sfstandard.com/politics/feed",
-      "https://sfstandard.com/sports/feed",
-      "https://sfstandard.com/video/feed"
+      "https://sfstandard.com/feed",
+      "https://sfstandard.com/culture/feed",
+      "https://sfstandard.com/food-drink/feed",
+      "https://sfstandard.com/life/feed"
     ],
     "shega.co": [
       "https://shega.co/rss"
     ],
     "simplilearn.com": [
-      "https://www.simplilearn.com/feed",
-      "https://www.simplilearn.com/feed/"
+      "https://www.simplilearn.com/feed"
     ],
     "stanmed.stanford.edu": [
       "https://stanmed.stanford.edu/feed/"
@@ -512,9 +439,8 @@
       "http://www.tadias.com/feed/atom/"
     ],
     "thedefiant.io": [
-      "https://thedefiant.io/api/feed",
       "https://thedefiant.io/feed/",
-      "https://thedefiantblog.vercel.app/api/feed"
+      "https://thedefiant.io/api/feed"
     ],
     "thedefiantblog.vercel.app": [
       "https://thedefiantblog.vercel.app/api/feed"
@@ -530,78 +456,27 @@
       "https://www.traveldailynews.com/feed/"
     ],
     "universetoday.com": [
-      "https://www.universetoday.com/feed",
-      "https://www.universetoday.com/feed/"
+      "https://www.universetoday.com/feed"
     ],
     "voaafrica.com": [
       "https://www.voaafrica.com/api/"
     ],
     "voanews.com": [
-      "https://www.voanews.com/api/",
-      "https://www.voanews.com/api/z$-jqetv-i",
-      "https://www.voanews.com/api/z$i_petj__",
-      "https://www.voanews.com/api/z-$otevtiq",
-      "https://www.voanews.com/api/z-botevtiq",
-      "https://www.voanews.com/api/z-p_oev-_o",
-      "https://www.voanews.com/api/z_-mqyerv_qv",
-      "https://www.voanews.com/api/z_p_ier-_p",
-      "https://www.voanews.com/api/zb-jqetv-i",
-      "https://www.voanews.com/api/zb__qtetryqt",
-      "https://www.voanews.com/api/zbpkqmet-kqy",
-      "https://www.voanews.com/api/zbuiqyetppqv",
-      "https://www.voanews.com/api/zgp_re_-_r",
-      "https://www.voanews.com/api/zgvmqye_o_qv",
-      "https://www.voanews.com/api/zim_yej-_v",
-      "https://www.voanews.com/api/zip_rejj_r",
-      "https://www.voanews.com/api/zjboveytit",
-      "https://www.voanews.com/api/zkp_tem-_t",
-      "https://www.voanews.com/api/zmbjqvebv-qr",
-      "https://www.voanews.com/api/zmp_oe$j_o",
-      "https://www.voanews.com/api/zobo_egviy",
-      "https://www.voanews.com/api/zom__eg-_y",
-      "https://www.voanews.com/api/zoripegtim",
-      "https://www.voanews.com/api/zp-uq_e-ykqv",
-      "https://www.voanews.com/api/zpbove-vir",
-      "https://www.voanews.com/api/zpmyqie--yqm",
-      "https://www.voanews.com/api/zpvrq_e-qqqy",
-      "https://www.voanews.com/api/zpypq_e-rmqy",
-      "https://www.voanews.com/api/zq$omekvi_",
-      "https://www.voanews.com/api/zqbomekvi_",
-      "https://www.voanews.com/api/zqm_mek-__",
-      "https://www.voanews.com/api/zqp_vekj_v",
-      "https://www.voanews.com/api/zrbopeuvim",
-      "https://www.voanews.com/api/zrimqmeugmqm",
-      "https://www.voanews.com/api/zt_rqyeirqqy",
-      "https://www.voanews.com/api/ztbopeitim",
-      "https://www.voanews.com/api/zup_vep-_v",
-      "https://www.voanews.com/api/zvgmqieo__qm",
-      "https://www.voanews.com/api/zyboqeqtii",
-      "https://www.voanews.com/api/zyritequir",
+      "https://www.voanews.com/taxonomy/term/all/feed?type=article",
       "https://www.voanews.com/rss/feed",
       "https://www.voanews.com/taxonomy/term/101/feed",
       "https://www.voanews.com/taxonomy/term/116/feed",
       "https://www.voanews.com/taxonomy/term/126/feed",
       "https://www.voanews.com/taxonomy/term/131/feed",
       "https://www.voanews.com/taxonomy/term/141/feed",
-      "https://www.voanews.com/taxonomy/term/146/feed",
-      "https://www.voanews.com/taxonomy/term/151/feed",
-      "https://www.voanews.com/taxonomy/term/166/feed",
-      "https://www.voanews.com/taxonomy/term/186/feed",
-      "https://www.voanews.com/taxonomy/term/562776/feed",
-      "https://www.voanews.com/taxonomy/term/562781/feed",
-      "https://www.voanews.com/taxonomy/term/562786/feed",
-      "https://www.voanews.com/taxonomy/term/562806/feed",
-      "https://www.voanews.com/taxonomy/term/582251/feed",
-      "https://www.voanews.com/taxonomy/term/76/feed",
-      "https://www.voanews.com/taxonomy/term/96/feed",
-      "https://www.voanews.com/taxonomy/term/all/feed?type=article"
+      "https://www.voanews.com/taxonomy/term/146/feed"
     ],
     "voguearabia.com": [
       "https://www.voguearabia.com/feed/rss"
     ],
     "warwickshireworld.com": [
-      "https://www.warwickshireworld.com/rss",
       "https://www.warwickshireworld.com/topic/leamington/rss",
+      "https://www.warwickshireworld.com/rss",
       "https://www.warwickshireworld.com/your-warwickshire/leamington-spa/rss"
     ],
     "whec.com": [
@@ -609,21 +484,21 @@
       "https://www.whec.com/rssFeeds/rss565.xml"
     ],
     "wlns.com": [
-      "https://www.wlns.com/feed/",
-      "https://www.wlns.com/news/local-news/feed/"
+      "https://www.wlns.com/news/local-news/feed/",
+      "https://www.wlns.com/feed/"
     ],
     "wmnf.org": [
       "https://www.wmnf.org/feed/"
     ],
     "wtnh.com": [
-      "https://www.wtnh.com/feed/",
-      "https://www.wtnh.com/news/connecticut/fairfield/feed/"
+      "https://www.wtnh.com/news/connecticut/fairfield/feed/",
+      "https://www.wtnh.com/feed/"
     ],
     "www.2merkato.com": [
-      "http://feeds.feedburner.com/ethiopian-business-news",
+      "https://www.2merkato.com/news/feed/rss",
       "https://www.2merkato.com/feed/atom",
       "https://www.2merkato.com/feed/rss",
-      "https://www.2merkato.com/news/feed/rss"
+      "http://feeds.feedburner.com/ethiopian-business-news"
     ],
     "www.6sqft.com": [
       "https://6sqft.com/feed/rss",
@@ -633,18 +508,13 @@
     "www.abcactionnews.com": [
       "https://www.abcactionnews.com/index.rss",
       "https://www.abcactionnews.com/news/local-news.rss",
-      "https://www.abcactionnews.com/news/region-north-pinellas/clearwater.rss",
       "https://www.abcactionnews.com/news/region-polk/lakeland.rss",
-      "https://www.abcactionnews.com/news/region-south-pinellas/st-petersburg.rss",
-      "https://www.tampabay28.com/index.rss",
-      "https://www.tampabay28.com/news/local-news.rss",
-      "https://www.tampabay28.com/news/region-north-pinellas/clearwater.rss",
-      "https://www.tampabay28.com/news/region-polk/lakeland.rss",
-      "https://www.tampabay28.com/news/region-south-pinellas/st-petersburg.rss"
+      "https://www.abcactionnews.com/news/region-north-pinellas/clearwater.rss",
+      "https://www.abcactionnews.com/news/region-south-pinellas/st-petersburg.rss"
     ],
     "www.africanews.com": [
-      "https://fr.africanews.com/feed/rss?themes=news",
       "https://www.africanews.com/feed/",
+      "https://fr.africanews.com/feed/rss?themes=news",
       "https://www.africanews.com/feed/rss?themes=culture",
       "https://www.africanews.com/feed/rss?themes=news"
     ],
@@ -657,10 +527,9 @@
       "https://www.ajc.com/news/breaking-news-headlines/?outputType=rss"
     ],
     "www.alabamawx.com": [
-      "http://feeds.feedburner.com/alabamawx",
-      "https://alabamaweathernetwork.com/feed/",
+      "https://www.alabamawx.com/?feed=rss2",
       "https://www.alabamawx.com/?feed=comments-rss2",
-      "https://www.alabamawx.com/?feed=rss2"
+      "http://feeds.feedburner.com/alabamawx"
     ],
     "www.asiaone.com": [
       "http://www.asiaone.com/rss-feed/11",
@@ -674,11 +543,11 @@
       "https://www.automotivepowertraintechnologyinternational.com/feed"
     ],
     "www.automotivetestingtechnologyinternational.com": [
-      "https://www.automotivetestingtechnologyinternational.com/feed",
-      "https://www.automotivetestingtechnologyinternational.com/main-home/feed"
+      "https://www.automotivetestingtechnologyinternational.com/main-home/feed",
+      "https://www.automotivetestingtechnologyinternational.com/feed"
     ],
     "www.beloitdailynews.com": [
-      "https://www.beloitdailynews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news,news/*&f=rss"
+      "https://www.beloitdailynews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
     "www.bostonglobe.com": [
       "https://www.bostonglobe.com/rss/feedly.xml"
@@ -687,121 +556,53 @@
       "https://www.cbo.gov/publications/all/rss.xml"
     ],
     "www.cgiar.org": [
-      "https://www.cgiar.org/feed/",
-      "https://www.cgiar.org/news-events/vacancy/feed/"
+      "https://www.cgiar.org/news-events/vacancy/feed/",
+      "https://www.cgiar.org/feed/"
     ],
     "www.chicagotribune.com": [
-      "http://feeds.chicagotribune.com/chicagotribune/business/",
-      "https://www.chicagotribune.com/arcio/rss/",
-      "https://www.chicagotribune.com/arcio/rss/category/business/",
-      "https://www.chicagotribune.com/arcio/rss/category/business/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/dining/",
-      "https://www.chicagotribune.com/arcio/rss/category/dining/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/entertainment/",
-      "https://www.chicagotribune.com/arcio/rss/category/entertainment/?query=display_date:%5Bnow-2d+TO+now%5D&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/entertainment/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/entertainment/theater/",
-      "https://www.chicagotribune.com/arcio/rss/category/entertainment/theater/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/lifestyles/",
-      "https://www.chicagotribune.com/arcio/rss/category/lifestyles/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/nation-world/",
-      "https://www.chicagotribune.com/arcio/rss/category/nation-world/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/news/",
-      "https://www.chicagotribune.com/arcio/rss/category/news/?query=display_date:%5Bnow-2d+TO+now%5D&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/news/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/news/breaking/",
-      "https://www.chicagotribune.com/arcio/rss/category/news/breaking/?query=display_date:%5Bnow-2d+TO+now%5D&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/news/breaking/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/opinion/",
-      "https://www.chicagotribune.com/arcio/rss/category/opinion/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/politics/",
-      "https://www.chicagotribune.com/arcio/rss/category/politics/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/real-estate/",
-      "https://www.chicagotribune.com/arcio/rss/category/real-estate/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/?query=display_date:%5Bnow-2d+TO+now%5D&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/bears/",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/bears/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/blackhawks/",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/blackhawks/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/bulls/",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/cubs/",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/cubs/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/white-sox/",
-      "https://www.chicagotribune.com/arcio/rss/category/sports/white-sox/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/aurora-beacon-news/",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/aurora-beacon-news/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/daily-southtown/",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/daily-southtown/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/elgin-courier-news/",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/elgin-courier-news/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/lake-county-news-sun/",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/lake-county-news-sun/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/naperville-sun/",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/naperville-sun/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/post-tribune/",
-      "https://www.chicagotribune.com/arcio/rss/category/suburbs/post-tribune/?query=display_date:%5Bnow-2d+TO+now%5D+AND+revision.published:true&sort=display_date:desc",
-      "https://www.chicagotribune.com/aurora-beacon-news/feed/",
-      "https://www.chicagotribune.com/espanol/feed/",
-      "https://www.chicagotribune.com/feed/",
       "https://www.chicagotribune.com/latest-headlines/feed/",
       "https://www.chicagotribune.com/news/feed/",
+      "https://www.chicagotribune.com/arcio/rss/",
+      "https://www.chicagotribune.com/espanol/feed/",
+      "https://www.chicagotribune.com/feed/",
       "https://www.chicagotribune.com/opinion/feed/",
-      "https://www.chicagotribune.com/sports/feed/",
-      "https://www.chicagotribune.com/sports/nhl/chicago-blackhawks/feed/"
+      "https://www.chicagotribune.com/aurora-beacon-news/feed/",
+      "https://www.chicagotribune.com/arcio/rss/category/news/breaking/"
     ],
     "www.contactmusic.com": [
-      "https://www.contactmusic.com/contactmusic_videos_mrss.xml",
-      "https://www.contactmusic.com/rss/celebrity_videos.xml",
-      "https://www.contactmusic.com/rss/contactmusic_film_rss.xml",
-      "https://www.contactmusic.com/rss/contactmusic_news.xml",
-      "https://www.contactmusic.com/rss/contactmusic_news_pictures.xml",
-      "https://www.contactmusic.com/rss/contactmusic_rss.xml",
-      "https://www.contactmusic.com/rss/interviews_reviews.xml",
       "https://www.contactmusic.com/rss/latest_film_trailers.xml",
       "https://www.contactmusic.com/rss/latest_games.xml",
       "https://www.contactmusic.com/rss/latest_music_streams.xml",
       "https://www.contactmusic.com/rss/latest_posts.xml",
-      "https://www.contactmusic.com/rss/latestgalleries_rss.xml"
+      "https://www.contactmusic.com/rss/latestgalleries_rss.xml",
+      "https://www.contactmusic.com/rss/contactmusic_film_rss.xml",
+      "https://www.contactmusic.com/rss/contactmusic_news.xml",
+      "https://www.contactmusic.com/rss/contactmusic_rss.xml"
     ],
     "www.dcnewsnow.com": [
       "https://www.dcnewsnow.com/feed/"
     ],
     "www.denverpost.com": [
-      "http://feeds.denverpost.com/dp-blogs-captured",
-      "http://feeds.denverpost.com/dp-business",
-      "http://feeds.denverpost.com/dp-news-local",
-      "http://feeds.denverpost.com/dp-news-topstories",
-      "http://feeds.denverpost.com/dp-sports-broncos",
-      "http://feeds.feedburner.com/dp-news-breaking",
-      "http://feeds.soundcloud.com/users/soundcloud:users:143759200/sounds.rss",
-      "http://feeds.soundcloud.com/users/soundcloud:users:282903274/sounds.rss",
-      "http://feeds.soundcloud.com/users/soundcloud:users:282912620/sounds.rss",
-      "http://feeds.soundcloud.com/users/soundcloud:users:287723305/sounds.rss",
-      "https://feeds.soundcloud.com/users/soundcloud:users:143759200/sounds.rss",
-      "https://feeds.soundcloud.com/users/soundcloud:users:282903274/sounds.rss",
-      "https://feeds.soundcloud.com/users/soundcloud:users:282912620/sounds.rss",
-      "https://feeds.soundcloud.com/users/soundcloud:users:287723305/sounds.rss",
-      "https://www.denverpost.com/feed/",
       "https://www.denverpost.com/news/feed/",
+      "https://www.denverpost.com/feed/",
       "https://www.denverpost.com/sports/nba/denver-nuggets/feed/",
       "https://www.denverpost.com/tag/avalanche-podcast/feed/",
-      "https://www.denverpost.com/tag/first-and-orange-podcast/feed/",
       "https://www.denverpost.com/tag/nuggets-ink-podcast/feed/",
       "https://www.denverpost.com/tag/on-the-rox-podcast/feed/",
-      "https://www.denverpost.com/tag/sports-podcasts/feed/"
+      "https://www.denverpost.com/tag/sports-podcasts/feed/",
+      "https://www.denverpost.com/tag/first-and-orange-podcast/feed/"
     ],
     "www.designboom.com": [
-      "https://www.designboom.com/architecture/feed/",
+      "https://www.designboom.com/technology/feed/",
+      "https://www.designboom.com/newsletter-subscribe/feed/",
       "https://www.designboom.com/art/feed/",
       "https://www.designboom.com/design/feed/",
       "https://www.designboom.com/feed/",
-      "https://www.designboom.com/newsletter-subscribe/feed/",
-      "https://www.designboom.com/technology/feed/"
+      "https://www.designboom.com/architecture/feed/"
     ],
     "www.digitalhealth.net": [
-      "https://www.digitalhealth.net/feed/",
-      "https://www.digitalhealth.net/news/feed/"
+      "https://www.digitalhealth.net/news/feed/",
+      "https://www.digitalhealth.net/feed/"
     ],
     "www.directrelief.org": [
       "https://www.directrelief.org/feed/",
@@ -811,23 +612,17 @@
       "https://www.drivespark.com/rss/bike-reviews-fb.xml",
       "https://www.drivespark.com/rss/car-reviews-fb.xml",
       "https://www.drivespark.com/rss/drivespark-auto-shows-fb.xml",
-      "https://www.drivespark.com/rss/drivespark-bike-reviews-fb.xml",
-      "https://www.drivespark.com/rss/drivespark-car-reviews-fb.xml",
       "https://www.drivespark.com/rss/drivespark-fb.xml",
       "https://www.drivespark.com/rss/drivespark-off-beat-fb.xml",
       "https://www.drivespark.com/rss/features-fb.xml",
       "https://www.drivespark.com/rss/four-wheelers-fb.xml",
-      "https://www.drivespark.com/rss/off-beat-fb.xml",
-      "https://www.drivespark.com/rss/two-wheelers-fb.xml"
+      "https://www.drivespark.com/rss/off-beat-fb.xml"
     ],
     "www.e-ir.info": [
-      "http://www.e-ir.info/category/articles/feed/",
-      "http://www.e-ir.info/category/features/feed/",
-      "http://www.e-ir.info/feed/",
-      "https://www.e-ir.info/category/articles/feed/",
-      "https://www.e-ir.info/category/features/feed/",
       "https://www.e-ir.info/feed/",
-      "https://www.e-ir.info/rss-feeds/feed/"
+      "https://www.e-ir.info/rss-feeds/feed/",
+      "https://www.e-ir.info/category/articles/feed/",
+      "https://www.e-ir.info/category/features/feed/"
     ],
     "www.ecb.europa.eu": [
       "https://www.ecb.europa.eu/rss/blog.html",
@@ -837,75 +632,21 @@
       "https://www.ecb.europa.eu/rss/fxref-cad.html",
       "https://www.ecb.europa.eu/rss/fxref-chf.html",
       "https://www.ecb.europa.eu/rss/fxref-cny.html",
-      "https://www.ecb.europa.eu/rss/fxref-czk.html",
-      "https://www.ecb.europa.eu/rss/fxref-dkk.html",
-      "https://www.ecb.europa.eu/rss/fxref-eek.html",
-      "https://www.ecb.europa.eu/rss/fxref-gbp.html",
-      "https://www.ecb.europa.eu/rss/fxref-hkd.html",
-      "https://www.ecb.europa.eu/rss/fxref-hrk.html",
-      "https://www.ecb.europa.eu/rss/fxref-huf.html",
-      "https://www.ecb.europa.eu/rss/fxref-idr.html",
-      "https://www.ecb.europa.eu/rss/fxref-ils.html",
-      "https://www.ecb.europa.eu/rss/fxref-inr.html",
-      "https://www.ecb.europa.eu/rss/fxref-isk.html",
-      "https://www.ecb.europa.eu/rss/fxref-jpy.html",
-      "https://www.ecb.europa.eu/rss/fxref-krw.html",
-      "https://www.ecb.europa.eu/rss/fxref-mxn.html",
-      "https://www.ecb.europa.eu/rss/fxref-myr.html",
-      "https://www.ecb.europa.eu/rss/fxref-nok.html",
-      "https://www.ecb.europa.eu/rss/fxref-nzd.html",
-      "https://www.ecb.europa.eu/rss/fxref-php.html",
-      "https://www.ecb.europa.eu/rss/fxref-pln.html",
-      "https://www.ecb.europa.eu/rss/fxref-ron.html",
-      "https://www.ecb.europa.eu/rss/fxref-rub.html",
-      "https://www.ecb.europa.eu/rss/fxref-sek.html",
-      "https://www.ecb.europa.eu/rss/fxref-sgd.html",
-      "https://www.ecb.europa.eu/rss/fxref-thb.html",
-      "https://www.ecb.europa.eu/rss/fxref-try.html",
-      "https://www.ecb.europa.eu/rss/fxref-usd.html",
-      "https://www.ecb.europa.eu/rss/fxref-zar.html",
-      "https://www.ecb.europa.eu/rss/legalacts.html",
-      "https://www.ecb.europa.eu/rss/operations.html",
-      "https://www.ecb.europa.eu/rss/press.html",
-      "https://www.ecb.europa.eu/rss/procurements.html",
-      "https://www.ecb.europa.eu/rss/pub.html",
-      "https://www.ecb.europa.eu/rss/rbu.html",
-      "https://www.ecb.europa.eu/rss/statpress.html",
-      "https://www.ecb.europa.eu/rss/tipsmeetdocs.rss",
-      "https://www.ecb.europa.eu/rss/wppub.html",
-      "https://www.ecb.europa.eu/rss/yc.html"
+      "https://www.ecb.europa.eu/rss/fxref-czk.html"
     ],
     "www.elpasoinc.com": [
-      "http://www.elpasoinc.com/search/?f=rss&t=article&c=news/local_news&l=50&s=start_time&sd=desc",
-      "http://www.elpasoinc.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
-      "https://www.elpasoinc.com/search/?f=rss&t=article&c=news/local_news&l=50&s=start_time&sd=desc",
+      "https://www.elpasoinc.com/search/?f=rss&t=article&c=news%2Flocal_news&l=50&s=start_time&sd=desc",
       "https://www.elpasoinc.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.emirates247.com": [
       "https://www.emirates247.com/cmlink/business-24-7-1.260938",
+      "https://www.emirates247.com/cmlink/newstand-feed-1.679820",
       "https://www.emirates247.com/cmlink/business-24-7-1.260938?localLinksEnabled=false",
-      "https://www.emirates247.com/cmlink/dubai-chamber-featured-news-1.517982",
-      "https://www.emirates247.com/cmlink/dubai-chamber-featured-news-1.517982?localLinksEnabled=false",
-      "https://www.emirates247.com/cmlink/emirates-24-7-news-1.4268",
-      "https://www.emirates247.com/cmlink/facebook-instant-articles-1.673865",
       "https://www.emirates247.com/cmlink/izooto-1.712150",
-      "https://www.emirates247.com/cmlink/mobile-arts-and-culture-1.708766",
       "https://www.emirates247.com/cmlink/mobile-business-1.512830",
       "https://www.emirates247.com/cmlink/mobile-climate-1.708778",
       "https://www.emirates247.com/cmlink/mobile-health-1.708773",
-      "https://www.emirates247.com/cmlink/mobile-law-and-order-1.635430",
-      "https://www.emirates247.com/cmlink/mobile-lifestyle-1.708770",
-      "https://www.emirates247.com/cmlink/mobile-middle-east-1.635431",
-      "https://www.emirates247.com/cmlink/mobile-sports-1.499780",
-      "https://www.emirates247.com/cmlink/mobile-technology-1.512834",
-      "https://www.emirates247.com/cmlink/mobile-uae-1.708763",
-      "https://www.emirates247.com/cmlink/mobile-varieties-1.708781",
-      "https://www.emirates247.com/cmlink/mobile-world-1.708765",
-      "https://www.emirates247.com/cmlink/newstand-feed-1.679820",
-      "https://www.emirates247.com/cmlink/rss-feed-1.4268",
-      "https://www.emirates247.com/cmlink/rss-feed-1.4268?ot=ot.AjaxPageLayout",
-      "https://www.emirates247.com/cmlink/widevision-business-1.552417",
-      "https://www.emirates247.com/cmlink/widevision-business-1.552417?ot=ot.AjaxPageLayout"
+      "https://www.emirates247.com/cmlink/mobile-uae-1.708763"
     ],
     "www.ena.et": [
       "https://www.ena.et/?feed=rss2"
@@ -927,8 +668,8 @@
       "https://www.hstoday.us/tag/the-doron-keidar-podcast/feed/"
     ],
     "www.inc.com": [
-      "https://www.inc.com/rss/author/geoffrey-james.xml",
-      "https://www.inc.com/rss/homepage.xml"
+      "https://www.inc.com/rss/homepage.xml",
+      "https://www.inc.com/rss/author/geoffrey-james.xml"
     ],
     "www.isdb.org": [
       "https://www.isdb.org/fr/rss/news.xml",
@@ -943,80 +684,31 @@
       "https://www.jdsupra.com/resources/syndication/docsRSSfeed.aspx?ftype=WorkersCompensation&premium=1"
     ],
     "www.mainstreetnews.com": [
-      "https://www.mainstreetnews.com/search/?f=rss&t=article&c=jackson/public_safety&l=50&s=start_time&sd=desc"
+      "https://www.mainstreetnews.com/search/?f=rss&t=article&c=jackson%2Fpublic_safety&l=50&s=start_time&sd=desc"
     ],
     "www.middleeasteye.net": [
       "https://www.middleeasteye.net/fr/rss",
       "https://www.middleeasteye.net/rss"
     ],
     "www.nationalreview.com": [
-      "https://feeds.podcastmirror.com/constitutionally-speaking",
-      "https://feeds.podcastmirror.com/editors",
-      "https://feeds.podcastmirror.com/mccarthy-report",
-      "https://feeds.podcastmirror.com/the-vdh-podcast",
-      "https://feeds.simplecast.com/0bdb1Gz0",
-      "https://feeds.simplecast.com/2V3ixohJ",
-      "https://feeds.simplecast.com/ETNmx9BY",
-      "https://feeds.simplecast.com/H1YsStlE",
-      "https://feeds.simplecast.com/XrkbJCyY",
-      "https://feeds.simplecast.com/bAMj0tiC",
-      "https://feeds.simplecast.com/l1ER8FMy",
-      "https://feeds.simplecast.com/svDu_oBH",
-      "https://feeds.simplecast.com/zxeOB9tN",
+      "https://www.nationalreview.com/corner/feed/",
+      "https://www.nationalreview.com/feed/",
+      "https://www.nationalreview.com/bench-memos/feed/",
       "https://www.nationalreview.com/author/andrew-c-mccarthy/feed/",
       "https://www.nationalreview.com/author/charles-c-w-cooke/feed/",
-      "https://www.nationalreview.com/author/kevin-d-williamson/feed/",
-      "https://www.nationalreview.com/bench-memos/feed/",
-      "https://www.nationalreview.com/corner/feed/",
-      "https://www.nationalreview.com/feed/"
+      "https://www.nationalreview.com/author/kevin-d-williamson/feed/"
     ],
     "www.nottinghampost.com": [
       "https://www.nottinghampost.com/?service=rss"
     ],
-    "www.nutritioninsight.com": [
-      "https://resource.innovadatabase.com/rss/nhnews.xml"
-    ],
     "www.openculture.com": [
-      "http://feeds.feedburner.com/SFMOMAArtcasts",
-      "http://rss.art19.com/the-daily",
-      "https://feeds.feedburner.com/OpenCulture",
-      "https://feeds.megaphone.fm/HSW7089903000",
-      "https://feeds.megaphone.fm/against-the-rules",
-      "https://feeds.npr.org/1001/feed.json",
-      "https://feeds.npr.org/1001/rss.xml",
-      "https://feeds.npr.org/1002/feed.json",
-      "https://feeds.npr.org/1002/rss.xml",
-      "https://feeds.npr.org/1032/feed.json",
-      "https://feeds.npr.org/1032/rss.xml",
-      "https://feeds.npr.org/1039/feed.json",
-      "https://feeds.npr.org/1039/rss.xml",
-      "https://feeds.npr.org/2/rss.xml",
-      "https://feeds.npr.org/2000/feed.json",
-      "https://feeds.npr.org/2007/feed.json",
-      "https://feeds.npr.org/2013/feed.json",
-      "https://feeds.npr.org/2014/feed.json",
-      "https://feeds.npr.org/2020/feed.json",
-      "https://feeds.npr.org/2026/feed.json",
-      "https://feeds.npr.org/2031/feed.json",
-      "https://feeds.npr.org/2036/feed.json",
-      "https://feeds.npr.org/2037/feed.json",
-      "https://feeds.npr.org/2038/feed.json",
-      "https://feeds.npr.org/2039/feed.json",
-      "https://feeds.npr.org/2047/feed.json",
-      "https://feeds.npr.org/2051/feed.json",
-      "https://feeds.npr.org/2056/feed.json",
-      "https://feeds.npr.org/2061/feed.json",
-      "https://feeds.npr.org/2066/feed.json",
-      "https://feeds.npr.org/2067/feed.json",
-      "https://feeds.npr.org/2068/feed.json",
-      "https://feeds.npr.org/2069/feed.json",
-      "https://feeds.npr.org/3/rss.xml",
-      "https://feeds.npr.org/35/rss.xml",
-      "https://www.openculture.com/2019/05/learn-philosophy-with-a-wealth-of-free-courses-podcasts-and-youtube-videos.html/feed",
+      "https://www.openculture.com/feed",
       "https://www.openculture.com/category/books/feed",
       "https://www.openculture.com/category/music/feed",
-      "https://www.openculture.com/feed",
-      "https://www.openculture.com/feed/rss2"
+      "https://www.openculture.com/2019/05/learn-philosophy-with-a-wealth-of-free-courses-podcasts-and-youtube-videos.html/feed",
+      "https://feeds.feedburner.com/OpenCulture",
+      "https://www.openculture.com/feed/rss2",
+      "http://feeds.feedburner.com/SFMOMAArtcasts"
     ],
     "www.orartswatch.org": [
       "https://www.orartswatch.org/feed/"
@@ -1025,24 +717,23 @@
       "https://www.postguam.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "www.radiotamazuj.org": [
-      "https://radiotamazuj.org/en/rss/news.xml",
-      "https://www.radiotamazuj.org/en/feed"
+      "https://www.radiotamazuj.org/en/feed",
+      "https://radiotamazuj.org/en/rss/news.xml"
     ],
     "www.rockefellerfoundation.org": [
       "https://www.rockefellerfoundation.org/feed/"
     ],
     "www.searchlight.vc": [
+      "https://www.searchlight.vc/searchlight/news/feed/",
       "https://searchlight.vc/searchlight/feed/",
       "https://www.searchlight.vc/feed/",
-      "https://www.searchlight.vc/searchlight/feed/",
-      "https://www.searchlight.vc/searchlight/news/feed/"
+      "https://www.searchlight.vc/searchlight/feed/"
     ],
     "www.silive.com": [
       "https://www.silive.com/arc/outboundfeeds/rss/?outputType=xml"
     ],
     "www.simplilearn.com": [
-      "https://www.simplilearn.com/feed",
-      "https://www.simplilearn.com/feed/"
+      "https://www.simplilearn.com/feed"
     ],
     "www.thenewsminute.com": [
       "https://www.thenewsminute.com/rss.xml",
@@ -1052,92 +743,37 @@
       "https://www.thereporterethiopia.com/feed/"
     ],
     "www.timesheraldonline.com": [
-      "https://www.timesheraldonline.com/feed/",
-      "https://www.timesheraldonline.com/local-news/feed/"
+      "https://www.timesheraldonline.com/local-news/feed/",
+      "https://www.timesheraldonline.com/feed/"
     ],
     "www.traveldailynews.com": [
-      "https://feeds.feedburner.com/TraveldailynewsLatestNews",
       "https://feeds.feedburner.com/feed/",
-      "https://www.traveldailynews.com/feed/"
+      "https://www.traveldailynews.com/feed/",
+      "https://feeds.feedburner.com/TraveldailynewsLatestNews"
     ],
     "www.universetoday.com": [
-      "https://www.patreon.com/public-rss/75186?show=1744036",
       "https://www.universetoday.com/feed",
-      "https://www.universetoday.com/feed/",
       "https://www.universetoday.com/rss.xml"
     ],
     "www.voanews.com": [
-      "https://learningenglish.voanews.com/api/",
-      "https://www.voaafrica.com/api/",
-      "https://www.voanews.com/api/",
-      "https://www.voanews.com/api/z$-jqetv-i",
-      "https://www.voanews.com/api/z$i_petj__",
-      "https://www.voanews.com/api/z-$otevtiq",
-      "https://www.voanews.com/api/z-botevtiq",
-      "https://www.voanews.com/api/z-p_oev-_o",
-      "https://www.voanews.com/api/z_-mqyerv_qv",
-      "https://www.voanews.com/api/z_p_ier-_p",
-      "https://www.voanews.com/api/zb-jqetv-i",
-      "https://www.voanews.com/api/zb__qtetryqt",
-      "https://www.voanews.com/api/zbpkqmet-kqy",
-      "https://www.voanews.com/api/zbuiqyetppqv",
-      "https://www.voanews.com/api/zgp_re_-_r",
-      "https://www.voanews.com/api/zgvmqye_o_qv",
-      "https://www.voanews.com/api/zim_yej-_v",
-      "https://www.voanews.com/api/zip_rejj_r",
-      "https://www.voanews.com/api/zjboveytit",
-      "https://www.voanews.com/api/zkp_tem-_t",
-      "https://www.voanews.com/api/zmbjqvebv-qr",
-      "https://www.voanews.com/api/zmp_oe$j_o",
-      "https://www.voanews.com/api/zobo_egviy",
-      "https://www.voanews.com/api/zom__eg-_y",
-      "https://www.voanews.com/api/zoripegtim",
-      "https://www.voanews.com/api/zp-uq_e-ykqv",
-      "https://www.voanews.com/api/zpbove-vir",
-      "https://www.voanews.com/api/zpmyqie--yqm",
-      "https://www.voanews.com/api/zpvrq_e-qqqy",
-      "https://www.voanews.com/api/zpypq_e-rmqy",
-      "https://www.voanews.com/api/zq$omekvi_",
-      "https://www.voanews.com/api/zqbomekvi_",
-      "https://www.voanews.com/api/zqm_mek-__",
-      "https://www.voanews.com/api/zqp_vekj_v",
-      "https://www.voanews.com/api/zrbopeuvim",
-      "https://www.voanews.com/api/zrimqmeugmqm",
-      "https://www.voanews.com/api/zt_rqyeirqqy",
-      "https://www.voanews.com/api/ztbopeitim",
-      "https://www.voanews.com/api/zup_vep-_v",
-      "https://www.voanews.com/api/zvgmqieo__qm",
-      "https://www.voanews.com/api/zyboqeqtii",
-      "https://www.voanews.com/api/zyritequir",
+      "https://www.voanews.com/taxonomy/term/all/feed?type=article",
       "https://www.voanews.com/rss/feed",
       "https://www.voanews.com/taxonomy/term/101/feed",
       "https://www.voanews.com/taxonomy/term/116/feed",
       "https://www.voanews.com/taxonomy/term/126/feed",
       "https://www.voanews.com/taxonomy/term/131/feed",
       "https://www.voanews.com/taxonomy/term/141/feed",
-      "https://www.voanews.com/taxonomy/term/146/feed",
-      "https://www.voanews.com/taxonomy/term/151/feed",
-      "https://www.voanews.com/taxonomy/term/166/feed",
-      "https://www.voanews.com/taxonomy/term/186/feed",
-      "https://www.voanews.com/taxonomy/term/562776/feed",
-      "https://www.voanews.com/taxonomy/term/562781/feed",
-      "https://www.voanews.com/taxonomy/term/562786/feed",
-      "https://www.voanews.com/taxonomy/term/562806/feed",
-      "https://www.voanews.com/taxonomy/term/582251/feed",
-      "https://www.voanews.com/taxonomy/term/76/feed",
-      "https://www.voanews.com/taxonomy/term/96/feed",
-      "https://www.voanews.com/taxonomy/term/all/feed?type=article"
+      "https://www.voanews.com/taxonomy/term/146/feed"
     ],
     "www.voguearabia.com": [
       "https://www.voguearabia.com/feed/rss"
     ],
     "www.warwickshireworld.com": [
-      "https://www.warwickshireworld.com/rss",
       "https://www.warwickshireworld.com/topic/leamington/rss",
+      "https://www.warwickshireworld.com/rss",
       "https://www.warwickshireworld.com/your-warwickshire/leamington-spa/rss"
     ],
     "www.wgbh.org": [
-      "https://publicfeeds.net/f/3195/american-veteran/feed-rss.xml",
       "https://www.wgbh.org/news.rss",
       "https://www.wgbh.org/radio-podcasts.rss"
     ],
@@ -1146,52 +782,29 @@
       "https://www.whec.com/rssFeeds/rss565.xml"
     ],
     "www.wlns.com": [
-      "https://www.wlns.com/feed/",
-      "https://www.wlns.com/news/local-news/feed/"
+      "https://www.wlns.com/news/local-news/feed/",
+      "https://www.wlns.com/feed/"
     ],
     "www.wmnf.org": [
+      "https://www.wmnf.org/feed/",
+      "https://feeds.feedburner.com/wmnf/allthingsgood",
       "https://feeds.feedburner.com/artinyourear",
-      "https://feeds.feedburner.com/midpointwithwmnfnews",
       "https://feeds.feedburner.com/surly_voices",
-      "https://feeds.feedburner.com/sustainable_living",
-      "https://feeds.feedburner.com/sustainable_living_alternative_health",
       "https://feeds.feedburner.com/truetalk",
       "https://feeds.feedburner.com/wmnf/",
-      "https://feeds.feedburner.com/wmnf/LiveMusicShowcase",
-      "https://feeds.feedburner.com/wmnf/allthingsgood",
-      "https://feeds.feedburner.com/wmnf/biggayradioshow",
-      "https://feeds.feedburner.com/wmnf/blacknerdsmatter",
-      "https://feeds.feedburner.com/wmnf/community_speaks",
       "https://feeds.feedburner.com/wmnf/convo",
-      "https://feeds.feedburner.com/wmnf/downndirty",
-      "https://feeds.feedburner.com/wmnf/fireandice",
-      "https://feeds.feedburner.com/wmnf/freeme",
-      "https://feeds.feedburner.com/wmnf/henry",
-      "https://feeds.feedburner.com/wmnf/life_elsewhere",
-      "https://feeds.feedburner.com/wmnf/livemusicshowcase",
-      "https://feeds.feedburner.com/wmnf/marqrich",
-      "https://feeds.feedburner.com/wmnf/mconn",
-      "https://feeds.feedburner.com/wmnf/sotd",
-      "https://feeds.feedburner.com/wmnf/thescoop",
-      "https://feeds.feedburner.com/wmnf/theskinny",
-      "https://feeds.feedburner.com/wmnf/weeklyordinance",
-      "https://feeds.feedburner.com/wmnf/wideawake",
-      "https://feeds.feedburner.com/wmnfmidpoint",
-      "https://feeds.feedburner.com/wmnfscoop",
-      "https://feeds.feedburner.com/wmnfsundayforum",
-      "https://feeds.feedburner.com/wmnfwavemakers",
-      "https://www.wmnf.org/feed/"
+      "https://feeds.feedburner.com/wmnf/downndirty"
     ],
     "www.wtnh.com": [
-      "https://www.wtnh.com/feed/",
-      "https://www.wtnh.com/news/connecticut/fairfield/feed/"
+      "https://www.wtnh.com/news/connecticut/fairfield/feed/",
+      "https://www.wtnh.com/feed/"
     ],
     "www2.fundsforngos.org": [
       "https://www2.fundsforngos.org/feed/"
     ],
     "zehabesha.com": [
-      "https://www.zehabesha.com/feed/",
       "https://zehabesha.com/feed/",
+      "https://www.zehabesha.com/feed/",
       "https://zehabesha.com/tag/blog/feed/"
     ]
   }

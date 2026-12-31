@@ -1,8 +1,8 @@
 {
   "country_code": "FI",
   "language_code": "SV",
-  "total_domains": 86,
-  "total_feeds": 326,
+  "total_domains": 71,
+  "total_feeds": 167,
   "feeds": {
     "aikfotboll.se": [
       "https://www.aikfotboll.se/rss/all"
@@ -10,37 +10,11 @@
     "alltomelbil.se": [
       "https://alltomelbil.se/feed/"
     ],
-    "almedalsveckan.info": [
-      "https://gotland.se/4.7250aafe18a25f9f4f526e0c/12.a8a533d18c431c6d9e191b7.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8",
-      "https://gotland.se/4.7250aafe18a25f9f4f526e0c/12.a8a533d18c431c6d9e1b075.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8"
-    ],
     "bbl.fi": [
       "https://www.bbl.fi/feeds/feed.xml"
     ],
-    "breakit.se:443": [
-      "https://www.breakit.se:443/feed/artiklar"
-    ],
     "brotapa.libsyn.com": [
       "https://brotapa.libsyn.com/rss"
-    ],
-    "corren.se:443": [
-      "https://www.corren.se:443/kultur-noje/rss/",
-      "https://www.corren.se:443/nyheter/atvidaberg/rss/",
-      "https://www.corren.se:443/nyheter/boxholm/rss/",
-      "https://www.corren.se:443/nyheter/kinda/rss/",
-      "https://www.corren.se:443/nyheter/linkoping/rss/",
-      "https://www.corren.se:443/nyheter/mjolby/rss/",
-      "https://www.corren.se:443/nyheter/motala/rss/",
-      "https://www.corren.se:443/nyheter/odeshog/rss/",
-      "https://www.corren.se:443/nyheter/ostergotland/rss/",
-      "https://www.corren.se:443/nyheter/rss/",
-      "https://www.corren.se:443/nyheter/sverige/rss/",
-      "https://www.corren.se:443/nyheter/vadstena/rss/",
-      "https://www.corren.se:443/nyheter/varlden/rss/",
-      "https://www.corren.se:443/rss/nyheter",
-      "https://www.corren.se:443/rss/utan/",
-      "https://www.corren.se:443/sport/lhc/rss/",
-      "https://www.corren.se:443/sport/rss/"
     ],
     "crd.org": [
       "https://crd.org/feed/"
@@ -51,18 +25,12 @@
     "da.se": [
       "https://da.se/feed/"
     ],
-    "ekuriren.se:443": [
-      "https://www.ekuriren.se:443/nyheter/rss/",
-      "https://www.ekuriren.se:443/rss/nyheter",
-      "https://www.ekuriren.se:443/sport/rss/",
-      "https://www.ekuriren.se:443/strangnas/rss/"
-    ],
     "evl.fi": [
       "https://evl.fi/feed/"
     ],
     "feeds.yle.fi": [
-      "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss",
       "https://feeds.yle.fi/uutiset/v1/mostRead/YLE_UUTISET.rss",
+      "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss",
       "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS",
       "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NOVOSTI",
       "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET",
@@ -71,27 +39,18 @@
     "feelgoodpodden.libsyn.com": [
       "https://feelgoodpodden.libsyn.com/rss"
     ],
-    "filipstadstidning.se:443": [
-      "https://www.filipstadstidning.se:443/feed/"
-    ],
     "fjardeperioden.libsyn.com": [
       "https://fjardeperioden.libsyn.com/rss"
     ],
     "fotbolltransfers.com": [
+      "https://fotbolltransfers.com/rss/nyheter/alla",
       "https://fotbolltransfers.com/rss/kategori/11",
       "https://fotbolltransfers.com/rss/kategori/12",
       "https://fotbolltransfers.com/rss/kategori/13",
       "https://fotbolltransfers.com/rss/kategori/14",
       "https://fotbolltransfers.com/rss/kategori/15",
       "https://fotbolltransfers.com/rss/kategori/16",
-      "https://fotbolltransfers.com/rss/kategori/17",
-      "https://fotbolltransfers.com/rss/kategori/18",
-      "https://fotbolltransfers.com/rss/kategori/19",
-      "https://fotbolltransfers.com/rss/kategori/22",
-      "https://fotbolltransfers.com/rss/kategori/23",
-      "https://fotbolltransfers.com/rss/kategori/26",
-      "https://fotbolltransfers.com/rss/kategori/27",
-      "https://fotbolltransfers.com/rss/nyheter/alla"
+      "https://fotbolltransfers.com/rss/kategori/17"
     ],
     "gpdokumentar.libsyn.com": [
       "https://gpdokumentar.libsyn.com/rss"
@@ -103,19 +62,12 @@
       "https://gpnyhetssvepet.libsyn.com/rss"
     ],
     "hbl.fi": [
-      "http://www.hbl.fi/rss.xml",
-      "https://www.hbl.fi/feeds/feed.xml"
-    ],
-    "helagotland.se:443": [
-      "https://www.helagotland.se:443/kultur/rss/",
-      "https://www.helagotland.se:443/lokala-nyheter/rss/",
-      "https://www.helagotland.se:443/nyheter/rss/",
-      "https://www.helagotland.se:443/rss/nyheter",
-      "https://www.helagotland.se:443/sport/rss/"
+      "https://www.hbl.fi/feeds/feed.xml",
+      "http://www.hbl.fi/rss.xml"
     ],
     "jarnvagar.nu": [
-      "https://jarnvagar.nu/?feed=minimal",
-      "https://jarnvagar.nu/feed/"
+      "https://jarnvagar.nu/feed/",
+      "https://jarnvagar.nu/?feed=minimal"
     ],
     "kamerabild.se": [
       "https://www.kamerabild.se/?lab_viewport=rss"
@@ -123,12 +75,9 @@
     "kronantillmiljonen.se": [
       "https://www.kronantillmiljonen.se/feed/"
     ],
-    "kt-kuriren.se:443": [
-      "https://www.kt-kuriren.se:443/feed/"
-    ],
     "kulturbloggen.com": [
-      "https://kulturbloggen.com/?feed=comments-rss2",
-      "https://kulturbloggen.com/?feed=rss2"
+      "https://kulturbloggen.com/?feed=rss2",
+      "https://kulturbloggen.com/?feed=comments-rss2"
     ],
     "lettera.api.ksfmedia.fi": [
       "https://lettera.api.ksfmedia.fi/v4/list/frontpage?paper=HBL"
@@ -137,34 +86,21 @@
       "https://mallorcanyheter.com/feed/"
     ],
     "markets.com": [
-      "https://www.markets.com/feeds/education-centre",
+      "https://www.markets.com/feeds/news",
       "https://www.markets.com/feeds/help-centre",
-      "https://www.markets.com/feeds/news"
+      "https://www.markets.com/feeds/education-centre"
     ],
     "mynewsdesk.com": [
       "https://www.mynewsdesk.com/rss/source/424/event",
       "https://www.mynewsdesk.com/rss/source/424/pressrelease"
     ],
-    "nt.se:443": [
-      "https://www.nt.se:443/asikter/ledare/rss/",
-      "https://www.nt.se:443/nyheter/finspang/rss/",
-      "https://www.nt.se:443/nyheter/norrkoping/rss/",
-      "https://www.nt.se:443/nyheter/rss/",
-      "https://www.nt.se:443/nyheter/soderkoping/rss/",
-      "https://www.nt.se:443/nyheter/valdemarsvik/rss/",
-      "https://www.nt.se:443/rss/nyheter",
-      "https://www.nt.se:443/sport/rss/"
-    ],
-    "nwt.se:443": [
-      "https://www.nwt.se:443/feed/"
-    ],
     "nyan.ax": [
       "https://www.nyan.ax/feed/"
     ],
     "offside.org": [
-      "https://www.offside.org/category/offsides-podcast/feed/",
+      "https://www.offside.org/feed/",
       "https://www.offside.org/category/offsidesnack/feed/",
-      "https://www.offside.org/feed/"
+      "https://www.offside.org/category/offsides-podcast/feed/"
     ],
     "on.substack.com": [
       "https://on.substack.com/feed",
@@ -191,16 +127,8 @@
       "https://rightlivelihood.org/es/feed/",
       "https://rightlivelihood.org/feed/"
     ],
-    "sla.se:443": [
-      "https://www.sla.se:443/feed/"
-    ],
     "smhi.pmembedded.com": [
       "https://smhi.pmembedded.com/rss/smhi"
-    ],
-    "sn.se:443": [
-      "https://www.sn.se:443/nyheter/rss/",
-      "https://www.sn.se:443/rss/nyheter",
-      "https://www.sn.se:443/sport/rss/"
     ],
     "sommarnovellen.libsyn.com": [
       "https://sommarnovellen.libsyn.com/rss"
@@ -212,40 +140,29 @@
       "https://www.storagereview.com/rss.xml"
     ],
     "strangnas.se": [
-      "https://www.strangnas.se/4.19d26dca174de16691f9503c/12.19d26dca174de16691f950aa.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8"
+      "https://www.strangnas.se/4.19d26dca174de16691f9503c/12.19d26dca174de16691f950aa.portlet?state=rss&sv.contenttype=text%2Fxml%3Bcharset%3DUTF-8"
     ],
     "sttinfo.fi": [
       "https://www.sttinfo.fi/pressroom/latest",
-      "https://www.sttinfo.fi/rss/announcements/latest?lang=fi",
-      "https://www.sttinfo.fi/rss/releases/latest"
+      "https://www.sttinfo.fi/rss/releases/latest",
+      "https://www.sttinfo.fi/rss/announcements/latest?lang=fi"
     ],
     "substack.com": [
       "https://on.substack.com/feed",
       "https://on.substack.com/feed?sectionId=22019",
       "https://on.substack.com/feed?sectionId=2474",
       "https://virginiasolesmith.substack.com/feed",
-      "https://virginiasolesmith.substack.com/feed?sectionId=9297",
-      "https://www.caitlinjohnst.one/feed"
+      "https://virginiasolesmith.substack.com/feed?sectionId=9297"
     ],
     "svenska.yle.fi": [
-      "https://svenska.yle.fi/nyheter/rss_aboland.rss",
-      "https://svenska.yle.fi/nyheter/rss_huvudstadsregionen.rss",
-      "https://svenska.yle.fi/nyheter/rss_osterbotten.rss",
-      "https://svenska.yle.fi/nyheter/rss_ostnyland.rss",
       "https://svenska.yle.fi/nyheter/rss_parad.rss",
-      "https://svenska.yle.fi/nyheter/rss_sport.rss",
-      "https://svenska.yle.fi/nyheter/rss_utrikes.rss",
-      "https://svenska.yle.fi/nyheter/rss_vastnyland.rss",
       "https://svenska.yle.fi/rss/aboland",
-      "https://svenska.yle.fi/rss/huvudstadsregionen",
       "https://svenska.yle.fi/rss/inrikes",
       "https://svenska.yle.fi/rss/kultur",
       "https://svenska.yle.fi/rss/osterbotten",
       "https://svenska.yle.fi/rss/ostnyland",
       "https://svenska.yle.fi/rss/senaste-nytt",
-      "https://svenska.yle.fi/rss/sport",
-      "https://svenska.yle.fi/rss/utrikes",
-      "https://svenska.yle.fi/rss/vastnyland"
+      "https://svenska.yle.fi/rss/utrikes"
     ],
     "svenskafans.com": [
       "https://www.svenskafans.com/rss/site/11",
@@ -255,20 +172,13 @@
       "https://www.svenskafans.com/rss/site/17",
       "https://www.svenskafans.com/rss/site/2",
       "https://www.svenskafans.com/rss/site/21",
-      "https://www.svenskafans.com/rss/site/3",
-      "https://www.svenskafans.com/rss/site/32",
-      "https://www.svenskafans.com/rss/site/4",
-      "https://www.svenskafans.com/rss/site/5",
-      "https://www.svenskafans.com/rss/site/6",
-      "https://www.svenskafans.com/rss/site/7",
-      "https://www.svenskafans.com/rss/site/8",
-      "https://www.svenskafans.com/rss/site/9957"
+      "https://www.svenskafans.com/rss/site/3"
     ],
     "systrar.libsyn.com": [
       "https://systrar.libsyn.com/rss"
     ],
     "teknikensvarld.expressen.se": [
-      "https://feeds.expressen.se",
+      "https://feeds.expressen.se/",
       "https://feeds.expressen.se/teknikensvarld/"
     ],
     "trk.idrelay.com": [
@@ -277,33 +187,20 @@
     "ttela.libsyn.com": [
       "https://ttela.libsyn.com/rss"
     ],
-    "tv4.se:443": [
-      "https://www.tv4.se:443/rss"
-    ],
     "uniglobalunion.org": [
       "https://uniglobalunion.org/feed/"
     ],
     "valtioneuvosto.fi": [
       "https://valtioneuvosto.fi/etusivu/-/asset_publisher/g7mRhX1nEn6S/rss",
-      "https://valtioneuvosto.fi/etusivu/-/asset_publisher/g7mRhX1nEn6S/rss?p_p_cacheability=cacheLevelPage",
-      "https://valtioneuvosto.fi/etusivu/-/asset_publisher/jjLz2Em02S5V/rss"
+      "https://valtioneuvosto.fi/etusivu/-/asset_publisher/jjLz2Em02S5V/rss",
+      "https://valtioneuvosto.fi/etusivu/-/asset_publisher/g7mRhX1nEn6S/rss?p_p_cacheability=cacheLevelPage"
     ],
     "vastranyland.fi": [
       "https://www.vastranyland.fi/feeds/feed.xml"
     ],
     "veckorevyn.com": [
-      "https://hinthint.se/author/ebba-von-sydow/feed/",
-      "https://hinthint.se/feed/",
-      "https://veckorevyn.com/author/ebba-von-sydow/feed/",
-      "https://veckorevyn.com/feed/"
-    ],
-    "vf.se:443": [
-      "https://www.vf.se:443/feed/"
-    ],
-    "vimmerbytidning.se:443": [
-      "https://www.vimmerbytidning.se:443/nyheter/rss/",
-      "https://www.vimmerbytidning.se:443/rss/nyheter",
-      "https://www.vimmerbytidning.se:443/sport/rss/"
+      "https://veckorevyn.com/feed/",
+      "https://veckorevyn.com/author/ebba-von-sydow/feed/"
     ],
     "virginiasolesmith.substack.com": [
       "https://virginiasolesmith.substack.com/feed",
@@ -316,48 +213,33 @@
       "https://www.aikfotboll.se/rss/all"
     ],
     "www.avestatidning.com": [
-      "https://www.avestatidning.com/ettan.xml",
       "https://www.avestatidning.com/feed",
-      "https://www.avestatidning.com/feeds/feed.xml"
+      "https://www.avestatidning.com/feeds/feed.xml",
+      "https://www.avestatidning.com/ettan.xml"
     ],
     "www.bbl.fi": [
       "https://www.bbl.fi/feeds/feed.xml"
     ],
     "www.canarianweekly.com": [
-      "http://www.canarianweekly.com/category/business/feed/",
-      "http://www.canarianweekly.com/category/community/feed/",
-      "http://www.canarianweekly.com/category/entertainment/feed/",
-      "http://www.canarianweekly.com/category/food/feed/",
-      "http://www.canarianweekly.com/category/health-beauty/feed/",
-      "http://www.canarianweekly.com/category/home-page-featured/feed/",
-      "http://www.canarianweekly.com/category/home-page-video/feed/",
       "http://www.canarianweekly.com/category/home/feed/",
-      "http://www.canarianweekly.com/category/legal-matters/feed/",
-      "http://www.canarianweekly.com/category/motoring/feed/",
+      "http://www.canarianweekly.com/category/home-page-featured/feed/",
+      "http://www.canarianweekly.com/category/business/feed/",
       "http://www.canarianweekly.com/category/news-alert/feed/",
       "http://www.canarianweekly.com/category/news/feed/",
-      "http://www.canarianweekly.com/category/sport/feed/",
-      "http://www.canarianweekly.com/category/travel/feed/",
       "http://www.canarianweekly.com/category/world/feed/",
-      "http://www.canarianweekly.com/feed/",
-      "http://www.canarianweekly.com/feed/atom/"
+      "http://www.canarianweekly.com/category/home-page-video/feed/",
+      "http://www.canarianweekly.com/feed/"
     ],
     "www.ekuriren.se": [
-      "https://ekuriren.se/rss/nyheter",
       "https://www.ekuriren.se/nyheter/rss/",
-      "https://www.ekuriren.se/rss/nyheter",
-      "https://www.ekuriren.se/sport/rss/",
       "https://www.ekuriren.se/strangnas/rss/",
-      "https://www.ekuriren.se:443/nyheter/rss/",
-      "https://www.ekuriren.se:443/rss/nyheter",
-      "https://www.ekuriren.se:443/sport/rss/",
-      "https://www.ekuriren.se:443/strangnas/rss/"
+      "https://www.ekuriren.se/sport/rss/",
+      "https://ekuriren.se/rss/nyheter",
+      "https://www.ekuriren.se/rss/nyheter"
     ],
     "www.hbl.fi": [
-      "http://www.hbl.fi/rss.xml",
-      "https://lettera.api.ksfmedia.fi/v4/list/frontpage?paper=HBL",
-      "https://www.hbl.fi/feeds/feed.xml",
-      "https://www.hbl.fi/rss.xml"
+      "https://www.hbl.fi/rss.xml",
+      "https://www.hbl.fi/feeds/feed.xml"
     ],
     "www.kamerabild.se": [
       "https://www.kamerabild.se/?lab_viewport=rss"
@@ -369,52 +251,44 @@
       "https://www.kuriren.nu/noje/rss/"
     ],
     "www.markets.com": [
+      "https://markets.com/feeds/news",
+      "https://markets.com/vc/feeds/news",
+      "https://www.markets.com/feeds/news",
+      "https://www.markets.com/vc/feeds/news",
       "https://markets.com/feeds/education-centre",
       "https://markets.com/feeds/help-centre",
-      "https://markets.com/feeds/news",
-      "https://markets.com/vc/feeds/education-centre",
       "https://markets.com/vc/feeds/help-centre",
-      "https://markets.com/vc/feeds/news",
-      "https://www.markets.com/feeds/education-centre",
-      "https://www.markets.com/feeds/help-centre",
-      "https://www.markets.com/feeds/news",
-      "https://www.markets.com/vc/feeds/education-centre",
-      "https://www.markets.com/vc/feeds/help-centre",
-      "https://www.markets.com/vc/feeds/news"
+      "https://www.markets.com/feeds/help-centre"
     ],
     "www.nyan.ax": [
       "https://www.nyan.ax/feed/"
     ],
     "www.offside.org": [
-      "https://www.offside.org/category/offsides-podcast/feed/",
+      "https://www.offside.org/feed/",
       "https://www.offside.org/category/offsidesnack/feed/",
-      "https://www.offside.org/feed/"
+      "https://www.offside.org/category/offsides-podcast/feed/"
     ],
     "www.orebronyheter.com": [
       "https://www.orebronyheter.com/feed/",
       "https://www.orebronyheter.com/feed/atom/"
     ],
-    "www.skidor.com": [
-      "https://www.rf.se/4.439159d31841cff75d91e8/12.439159d31841cff75d9259.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8"
-    ],
     "www.st.nu": [
-      "http://www.st.nu/feed",
-      "https://www.st.nu/ettan.xml",
       "https://www.st.nu/feed",
       "https://www.st.nu/feeds/feed.xml",
-      "https://www.st.nu/feeds/feed.xml?via=rss-autodiscovery"
+      "https://www.st.nu/feeds/feed.xml?via=rss-autodiscovery",
+      "https://www.st.nu/ettan.xml"
     ],
     "www.storagereview.com": [
       "https://www.storagereview.com/feed",
       "https://www.storagereview.com/rss.xml"
     ],
     "www.strangnas.se": [
-      "https://www.strangnas.se/4.19d26dca174de16691f9503c/12.19d26dca174de16691f950aa.portlet?state=rss&sv.contenttype=text/xml;charset=UTF-8"
+      "https://www.strangnas.se/4.19d26dca174de16691f9503c/12.19d26dca174de16691f950aa.portlet?state=rss&sv.contenttype=text%2Fxml%3Bcharset%3DUTF-8"
     ],
     "www.sttinfo.fi": [
       "https://www.sttinfo.fi/pressroom/latest",
-      "https://www.sttinfo.fi/rss/announcements/latest?lang=fi",
-      "https://www.sttinfo.fi/rss/releases/latest"
+      "https://www.sttinfo.fi/rss/releases/latest",
+      "https://www.sttinfo.fi/rss/announcements/latest?lang=fi"
     ],
     "www.svenskafans.com": [
       "https://www.svenskafans.com/rss/site/11",
@@ -424,83 +298,20 @@
       "https://www.svenskafans.com/rss/site/17",
       "https://www.svenskafans.com/rss/site/2",
       "https://www.svenskafans.com/rss/site/21",
-      "https://www.svenskafans.com/rss/site/3",
-      "https://www.svenskafans.com/rss/site/32",
-      "https://www.svenskafans.com/rss/site/4",
-      "https://www.svenskafans.com/rss/site/5",
-      "https://www.svenskafans.com/rss/site/6",
-      "https://www.svenskafans.com/rss/site/7",
-      "https://www.svenskafans.com/rss/site/8",
-      "https://www.svenskafans.com/rss/site/9957"
+      "https://www.svenskafans.com/rss/site/3"
     ],
     "www.vastranyland.fi": [
       "https://www.vastranyland.fi/feeds/feed.xml"
     ],
     "yle.fi": [
-      "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss",
-      "https://feeds.yle.fi/uutiset/v1/mostRead/YLE_UUTISET.rss",
-      "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS",
-      "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NOVOSTI",
-      "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET",
-      "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET&concepts=18-34837",
-      "https://svenska.yle.fi/nyheter/rss_aboland.rss",
-      "https://svenska.yle.fi/nyheter/rss_huvudstadsregionen.rss",
-      "https://svenska.yle.fi/nyheter/rss_osterbotten.rss",
-      "https://svenska.yle.fi/nyheter/rss_ostnyland.rss",
-      "https://svenska.yle.fi/nyheter/rss_parad.rss",
-      "https://svenska.yle.fi/nyheter/rss_sport.rss",
-      "https://svenska.yle.fi/nyheter/rss_utrikes.rss",
-      "https://svenska.yle.fi/nyheter/rss_vastnyland.rss",
-      "https://svenska.yle.fi/rss/aboland",
-      "https://svenska.yle.fi/rss/huvudstadsregionen",
-      "https://svenska.yle.fi/rss/inrikes",
-      "https://svenska.yle.fi/rss/kultur",
-      "https://svenska.yle.fi/rss/osterbotten",
-      "https://svenska.yle.fi/rss/ostnyland",
-      "https://svenska.yle.fi/rss/senaste-nytt",
-      "https://svenska.yle.fi/rss/sport",
-      "https://svenska.yle.fi/rss/utrikes",
-      "https://svenska.yle.fi/rss/vastnyland",
       "https://yle.fi/rss/news",
       "https://yle.fi/rss/novosti",
       "https://yle.fi/rss/novyny",
       "https://yle.fi/rss/sapmi",
-      "https://yle.fi/rss/selkouutiset",
-      "https://yle.fi/rss/t/18-148152/fi",
-      "https://yle.fi/rss/t/18-169788/fi",
-      "https://yle.fi/rss/t/18-171883/fi",
-      "https://yle.fi/rss/t/18-173822/fi",
-      "https://yle.fi/rss/t/18-174627/fi",
-      "https://yle.fi/rss/t/18-177980/fi",
-      "https://yle.fi/rss/t/18-178011/fi",
-      "https://yle.fi/rss/t/18-180490/fi",
-      "https://yle.fi/rss/t/18-181838/fi",
-      "https://yle.fi/rss/t/18-185882/fi",
-      "https://yle.fi/rss/t/18-188752/fi",
-      "https://yle.fi/rss/t/18-189791/fi",
-      "https://yle.fi/rss/t/18-191034/fi",
-      "https://yle.fi/rss/t/18-195288/fi",
-      "https://yle.fi/rss/t/18-197394/fi",
-      "https://yle.fi/rss/t/18-198232/fi",
-      "https://yle.fi/rss/t/18-198259/fi",
-      "https://yle.fi/rss/t/18-198551/fi",
-      "https://yle.fi/rss/t/18-204933/fi",
-      "https://yle.fi/rss/t/18-205614/fi",
-      "https://yle.fi/rss/t/18-208149/fi",
-      "https://yle.fi/rss/t/18-209306/fi",
-      "https://yle.fi/rss/t/18-212923/fi",
-      "https://yle.fi/rss/t/18-215452/fi",
-      "https://yle.fi/rss/t/18-215844/fi",
-      "https://yle.fi/rss/t/18-217946/fi",
-      "https://yle.fi/rss/t/18-220306/fi",
-      "https://yle.fi/rss/t/18-34837/fi",
-      "https://yle.fi/rss/t/18-34953/fi",
-      "https://yle.fi/rss/t/18-44136/fi",
       "https://yle.fi/rss/tuoreimmat",
       "https://yle.fi/rss/urheilu",
-      "https://yle.fi/rss/uutiset/luetuimmat",
-      "https://yle.fi/rss/uutiset/paauutiset",
-      "https://yle.fi/rss/uutiset/tuoreimmat"
+      "https://svenska.yle.fi/nyheter/rss_parad.rss",
+      "https://svenska.yle.fi/rss/aboland"
     ]
   }
 }
