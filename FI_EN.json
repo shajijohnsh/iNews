@@ -1,12 +1,15 @@
 {
   "country_code": "FI",
   "language_code": "EN",
-  "total_domains": 113,
-  "total_feeds": 192,
+  "total_domains": 165,
+  "total_feeds": 244,
   "feeds": {
     "6d.fi": [
       "https://6d.fi/index.php?format=feed&type=rss",
       "https://6d.fi/index.php?format=feed&type=atom"
+    ],
+    "aamulehti.fi": [
+      "https://news.google.com/rss/search?q=site:aamulehti.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "aamuposti.fi": [
       "https://www.aamuposti.fi/feed/rss"
@@ -22,11 +25,23 @@
       "https://feed.alandstidningen.ax/rss/nyheter",
       "https://www.alandstidningen.ax/rss/nyheter"
     ],
+    "alasatakuntalehti.fi": [
+      "https://news.google.com/rss/search?q=site:alasatakuntalehti.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "arbetarbladet.fi": [
+      "https://news.google.com/rss/search?q=site:arbetarbladet.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "avl.fi": [
       "https://www.avl.fi/feed/"
     ],
+    "demari.fi": [
+      "https://news.google.com/rss/search?q=site:demari.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "demokraatti.fi": [
       "https://wp.demokraatti.fi/feed/"
+    ],
+    "epari.fi": [
+      "https://news.google.com/rss/search?q=site:epari.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "esaimaa.fi": [
       "https://www.esaimaa.fi/feed/rss",
@@ -34,6 +49,12 @@
     ],
     "ess.fi": [
       "https://www.ess.fi/feed/rss"
+    ],
+    "finland.fi": [
+      "https://finland.fi/feed/"
+    ],
+    "finlandtimes.fi": [
+      "https://news.google.com/rss/search?q=site:finlandtimes.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "forssanlehti.fi": [
       "https://www.forssanlehti.fi/feed",
@@ -45,6 +66,9 @@
       "http://www.freemagazine.fi/category/blogs/feed/",
       "http://www.freemagazine.fi/category/blogs/free-blog/feed/",
       "http://www.freemagazine.fi/category/blogs/antonios-blog/feed/"
+    ],
+    "hameenkyronsanomat.fi": [
+      "https://news.google.com/rss/search?q=site:hameenkyronsanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "hameensanomat.fi": [
       "https://www.hameensanomat.fi/feed/",
@@ -79,6 +103,9 @@
       "https://www.hs.fi/rss/maailma.xml",
       "https://www.hs.fi/rss/paakirjoitukset.xml"
     ],
+    "iijokiseutu.fi": [
+      "https://news.google.com/rss/search?q=site:iijokiseutu.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "iisalmensanomat.fi": [
       "https://www.iisalmensanomat.fi/feed/rss"
     ],
@@ -109,14 +136,32 @@
     "itahame.fi": [
       "https://www.itahame.fi/feed/rss"
     ],
+    "jamsanseutu.fi": [
+      "https://news.google.com/rss/search?q=site:jamsanseutu.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "janakkalansanomat.fi": [
+      "https://news.google.com/rss/search?q=site:janakkalansanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "jarviseudunsanomat.fi": [
       "https://www.jarviseudunsanomat.fi/feed/"
+    ],
+    "jarviseutu-lehti.fi": [
+      "https://news.google.com/rss/search?q=site:jarviseutu-lehti.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "joroistenlehti.fi": [
       "https://www.joroistenlehti.fi/feed/rss"
     ],
+    "joutsanseutu.fi": [
+      "https://news.google.com/rss/search?q=site:joutsanseutu.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "joutsenolehti.fi": [
       "https://www.joutsenolehti.fi/feed/rss"
+    ],
+    "jp-kunnallissanomat.fi": [
+      "https://news.google.com/rss/search?q=site:jp-kunnallissanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "jurvansanomat.fi": [
+      "https://news.google.com/rss/search?q=site:jurvansanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "juvanlehti.fi": [
       "https://www.juvanlehti.fi/feed/rss"
@@ -140,8 +185,17 @@
     "kangasniemenlehti.fi": [
       "https://www.kangasniemenlehti.fi/feed/rss"
     ],
+    "kankaanpaanseutu.fi": [
+      "https://news.google.com/rss/search?q=site:kankaanpaanseutu.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "kansanuutiset.fi": [
+      "https://news.google.com/rss/search?q=site:kansanuutiset.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "karjalainen.fi": [
       "https://www.karjalainen.fi/feed/rss"
+    ],
+    "kauhajoki-lehti.fi": [
+      "https://news.google.com/rss/search?q=site:kauhajoki-lehti.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "kauppalehti.fi": [
       "https://feeds.kauppalehti.fi/rss/main",
@@ -169,8 +223,17 @@
     "kiuruvesilehti.fi": [
       "https://kiuruvesilehti.fi/feed/"
     ],
+    "kmvlehti.fi": [
+      "https://news.google.com/rss/search?q=site:kmvlehti.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "koillis-savo.fi": [
       "https://www.koillis-savo.fi/feed/rss"
+    ],
+    "koillissanomat.fi": [
+      "https://news.google.com/rss/search?q=site:koillissanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "kotikarjala.fi": [
+      "https://news.google.com/rss/search?q=site:kotikarjala.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "kotimaa.fi": [
       "https://www.kotimaa.fi/feed/"
@@ -185,6 +248,9 @@
       "https://www.kouvolansanomat.fi/feed/rss",
       "https://kouvolansanomat.fi/api/articles.rss"
     ],
+    "kp24.fi": [
+      "https://news.google.com/rss/search?q=site:kp24.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "ksml.fi": [
       "https://www.ksml.fi/feed/rss"
     ],
@@ -197,9 +263,15 @@
     "kuntsari.fi": [
       "https://www.kuntsari.fi/feed/"
     ],
+    "kurikka-lehti.fi": [
+      "https://news.google.com/rss/search?q=site:kurikka-lehti.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "kymensanomat.fi": [
       "https://www.kymensanomat.fi/feed/rss",
       "https://kymensanomat.fi/api/articles.rss"
+    ],
+    "kyronmaa-lehti.fi": [
+      "https://news.google.com/rss/search?q=site:kyronmaa-lehti.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "laitilansanomat.fi": [
       "https://www.laitilansanomat.fi/feed/"
@@ -221,11 +293,17 @@
     "lappeenrannanuutiset.fi": [
       "https://www.lappeenrannanuutiset.fi/feed/rss"
     ],
+    "lapuansanomat.fi": [
+      "https://news.google.com/rss/search?q=site:lapuansanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "lieksanlehti.fi": [
       "https://www.lieksanlehti.fi/feed/rss"
     ],
     "loimaanlehti.fi": [
       "https://www.loimaanlehti.fi/feed/"
+    ],
+    "luoteisvayla.fi": [
+      "https://news.google.com/rss/search?q=site:luoteisvayla.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "luumaenlehti.fi": [
       "https://www.luumaenlehti.fi/feed/rss"
@@ -249,8 +327,17 @@
     "mattijaliisa.fi": [
       "https://www.mattijaliisa.fi/feed/rss"
     ],
+    "merikarvialehti.fi": [
+      "https://news.google.com/rss/search?q=site:merikarvialehti.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "miilu.fi": [
       "https://www.miilu.fi/feed/rss"
+    ],
+    "nelonen.fi": [
+      "https://news.google.com/rss/search?q=site:nelonen.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "nokianuutiset.fi": [
+      "https://news.google.com/rss/search?q=site:nokianuutiset.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "nyan.ax": [
       "https://www.nyan.ax/feed/"
@@ -265,6 +352,9 @@
     ],
     "osterbottenstidning.fi": [
       "https://www.osterbottenstidning.fi/feeds/feed.xml"
+    ],
+    "outokummunseutu.net": [
+      "https://news.google.com/rss/search?q=site:outokummunseutu.net&hl=en&gl=FI&ceid=FI:en"
     ],
     "padasjoensanomat.fi": [
       "https://padasjoensanomat.fi/feed/"
@@ -297,8 +387,17 @@
     "pogostansanomat.fi": [
       "https://www.pogostansanomat.fi/feed/rss"
     ],
+    "pohjankyro-lehti.fi": [
+      "https://news.google.com/rss/search?q=site:pohjankyro-lehti.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "pohjoissatakuntalehti.fi": [
+      "https://news.google.com/rss/search?q=site:pohjoissatakuntalehti.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "prsanomat.fi": [
       "https://www.prsanomat.fi/feed/rss"
+    ],
+    "punkalaitumensanomat.fi": [
+      "https://news.google.com/rss/search?q=site:punkalaitumensanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "puruvesi.net": [
       "https://www.puruvesi.net/feed/rss"
@@ -306,9 +405,30 @@
     "puumalalehti.fi": [
       "https://puumalalehti.fi/feed/"
     ],
+    "pyhajokiseutu.fi": [
+      "https://news.google.com/rss/search?q=site:pyhajokiseutu.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "raahenseutu.fi": [
+      "https://news.google.com/rss/search?q=site:raahenseutu.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "rantalakeus.fi": [
+      "https://news.google.com/rss/search?q=site:rantalakeus.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "rantapohja.fi": [
       "https://www.rantapohja.fi/feed/",
       "https://www.rantapohja.fi/etusivu/feed/"
+    ],
+    "rantasalmenlehti.fi": [
+      "https://news.google.com/rss/search?q=site:rantasalmenlehti.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "ruovesi-lehti.fi": [
+      "https://news.google.com/rss/search?q=site:ruovesi-lehti.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "satakunnankansa.fi": [
+      "https://news.google.com/rss/search?q=site:satakunnankansa.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "satakunnanviikko.fi": [
+      "https://news.google.com/rss/search?q=site:satakunnanviikko.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "savonsanomat.fi": [
       "https://www.savonsanomat.fi/feed/rss"
@@ -341,6 +461,12 @@
       "https://www.suomenmaa.fi/feed/",
       "https://www.suomenmaa.fi/neo/neoproxy.dll?tem=rss_neo&tem=rss_neo"
     ],
+    "suupohjansanomat.fi": [
+      "https://news.google.com/rss/search?q=site:suupohjansanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "suurkeuruu.fi": [
+      "https://news.google.com/rss/search?q=site:suurkeuruu.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "svenska.yle.fi": [
       "https://svenska.yle.fi/nyheter/rss_parad.rss",
       "https://svenska.yle.fi/rss/aboland",
@@ -351,8 +477,14 @@
       "https://svenska.yle.fi/rss/senaste-nytt",
       "https://svenska.yle.fi/rss/utrikes"
     ],
+    "sydansatakunta.fi": [
+      "https://news.google.com/rss/search?q=site:sydansatakunta.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "sydin.fi": [
       "https://www.sydin.fi/feeds/feed.xml"
+    ],
+    "tejuka-lehti.fi": [
+      "https://news.google.com/rss/search?q=site:tejuka-lehti.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "tervareitti.fi": [
       "https://www.tervareitti.fi/feed/"
@@ -368,6 +500,9 @@
     ],
     "ts.fi": [
       "https://www.ts.fi/rss.xml"
+    ],
+    "tyrvaansanomat.fi": [
+      "https://news.google.com/rss/search?q=site:tyrvaansanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "ulvilanseutu.fi": [
       "https://www.ulvilanseutu.fi/feed/"
@@ -391,6 +526,12 @@
       "https://www.uutisvuoksi.fi/feed/rss",
       "https://uutisvuoksi.fi/api/articles.rss"
     ],
+    "vakka.fi": [
+      "https://news.google.com/rss/search?q=site:vakka.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "valkeakoskensanomat.fi": [
+      "https://news.google.com/rss/search?q=site:valkeakoskensanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "vantaansanomat.fi": [
       "https://www.vantaansanomat.fi/feed/rss"
     ],
@@ -403,14 +544,29 @@
     "verkkouutiset.fi": [
       "https://www.verkkouutiset.fi/feed/"
     ],
+    "viikkopk.fi": [
+      "https://news.google.com/rss/search?q=site:viikkopk.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "viikkosavo.fi": [
       "https://www.viikkosavo.fi/feed/rss"
+    ],
+    "viikkoset.fi": [
+      "https://news.google.com/rss/search?q=site:viikkoset.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
+    "viiskunta.fi": [
+      "https://news.google.com/rss/search?q=site:viiskunta.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "viitasaarenseutu.fi": [
       "https://www.viitasaarenseutu.fi/feed/rss"
     ],
+    "ykkossanomat.fi": [
+      "https://news.google.com/rss/search?q=site:ykkossanomat.fi&hl=fi&gl=FI&ceid=FI:fi"
+    ],
     "ylakarjala.fi": [
       "https://www.ylakarjala.fi/feed/rss"
+    ],
+    "ylasatakunta.fi": [
+      "https://news.google.com/rss/search?q=site:ylasatakunta.fi&hl=fi&gl=FI&ceid=FI:fi"
     ],
     "yle.fi": [
       "https://yle.fi/rss/news",

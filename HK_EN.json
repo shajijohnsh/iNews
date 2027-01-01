@@ -1,14 +1,20 @@
 {
   "country_code": "HK",
   "language_code": "EN",
-  "total_domains": 7,
-  "total_feeds": 15,
+  "total_domains": 21,
+  "total_feeds": 29,
   "feeds": {
+    "am730.com.hk": [
+      "https://news.google.com/rss/search?q=site:am730.com.hk&hl=zh&gl=HK&ceid=HK:zh"
+    ],
     "asiancha.com": [
       "https://www.asiancha.com/wp/feed/"
     ],
     "bcmagazine.net": [
       "https://www.bcmagazine.net/feed/"
+    ],
+    "chinanews.com": [
+      "https://news.google.com/rss/search?q=site:chinanews.com&hl=zh&gl=HK&ceid=HK:zh"
     ],
     "eastweek.stheadline.com": [
       "https://eastweek.stheadline.com/rss"
@@ -26,12 +32,48 @@
       "https://www.financeasia.com/rss/category/debt-research",
       "https://www.financeasia.com/rss/category/disruption"
     ],
+    "hket.com": [
+      "https://news.google.com/rss/search?q=site:hket.com&hl=zh&gl=HK&ceid=HK:zh"
+    ],
+    "hongkongfp.com": [
+      "https://hongkongfp.com/feed/"
+    ],
+    "hongkongnews.net": [
+      "https://news.google.com/rss/search?q=site:hongkongnews.net&hl=en&gl=HK&ceid=HK:en"
+    ],
+    "mingpao.com": [
+      "https://news.google.com/rss/search?q=site:mingpao.com&hl=zh&gl=HK&ceid=HK:zh"
+    ],
+    "orientaldaily.on.cc": [
+      "https://news.google.com/rss/search?q=site:orientaldaily.on.cc&hl=zh&gl=HK&ceid=HK:zh"
+    ],
     "orientalsunday.hk": [
       "https://www.orientalsunday.hk/homepage-test/feed/",
       "https://www.orientalsunday.hk/feed/"
     ],
+    "rthk.org.hk": [
+      "https://news.google.com/rss/search?q=site:rthk.org.hk&hl=zh&gl=HK&ceid=HK:zh"
+    ],
+    "scmp.com": [
+      "https://www.scmp.com/rss/feed/"
+    ],
+    "the-sun.on.cc": [
+      "https://news.google.com/rss/search?q=site:the-sun.on.cc&hl=zh&gl=HK&ceid=HK:zh"
+    ],
+    "thestandard.com.hk": [
+      "https://news.google.com/rss/search?q=site:thestandard.com.hk&hl=zh&gl=HK&ceid=HK:zh"
+    ],
+    "tvb.com": [
+      "https://news.google.com/rss/search?q=site:tvb.com&hl=zh&gl=HK&ceid=HK:zh"
+    ],
+    "wenweipo.com": [
+      "https://news.google.com/rss/search?q=site:wenweipo.com&hl=zh&gl=HK&ceid=HK:zh"
+    ],
     "yes.com.hk": [
       "https://www.yes.com.hk/blog-feed.xml"
+    ],
+    "yzzk.com": [
+      "https://news.google.com/rss/search?q=site:yzzk.com&hl=zh&gl=HK&ceid=HK:zh"
     ]
   }
 }

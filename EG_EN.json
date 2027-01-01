@@ -1,11 +1,14 @@
 {
   "country_code": "EG",
   "language_code": "EN",
-  "total_domains": 50,
-  "total_feeds": 152,
+  "total_domains": 74,
+  "total_feeds": 176,
   "feeds": {
     "ahlmasrnews.com": [
       "https://ahlmasrnews.com/sitemap.xml"
+    ],
+    "akhbar.akhbarelyom.com": [
+      "https://news.google.com/rss/search?q=site:akhbar.akhbarelyom.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "akhbarak.net": [
       "https://akhbarak.net/api/top_news.rss",
@@ -63,6 +66,12 @@
       "https://amwalalghad.com/feed/",
       "https://amwalalghad.com/feed/atom/"
     ],
+    "apatop.com": [
+      "https://news.google.com/rss/search?q=site:apatop.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "arabi.ahram.org.eg": [
+      "https://news.google.com/rss/search?q=site:arabi.ahram.org.eg&hl=ar&gl=EG&ceid=EG:ar"
+    ],
     "arabnet5.com": [
       "https://www.arabnet5.com/rss-classifieds.asp",
       "https://www.arabnet5.com/rss-news-all.asp",
@@ -83,11 +92,20 @@
     "cairo24.com": [
       "https://www.cairo24.com/rss.aspx"
     ],
+    "daily.rosaelyoussef.com": [
+      "https://news.google.com/rss/search?q=site:daily.rosaelyoussef.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
     "dailynewsegypt.com": [
       "https://www.dailynewsegypt.com/feed/"
     ],
+    "darelhilal.com": [
+      "https://news.google.com/rss/search?q=site:darelhilal.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
     "dostor.org": [
       "https://www.dostor.org/rss.aspx"
+    ],
+    "dotmsr.com": [
+      "https://news.google.com/rss/search?q=site:dotmsr.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "egypt-today.com": [
       "https://www.egypt-today.com/business/rss.xml",
@@ -99,6 +117,9 @@
       "https://www.egypt-today.com/egyptian/rss.xml",
       "https://www.egypt-today.com/ismaili/rss.xml"
     ],
+    "egyptdailynews.com": [
+      "https://egyptdailynews.com/feed/"
+    ],
     "egyptianstreets.com": [
       "https://egyptianstreets.com/home/feed/",
       "https://egyptianstreets.com/feed/"
@@ -107,6 +128,15 @@
       "https://egyptindependent.com/feed/",
       "https://www.egyptindependent.com/feed/",
       "https://www.egyptindependent.com/category/egypt/feed/"
+    ],
+    "egyptnews.net": [
+      "https://news.google.com/rss/search?q=site:egyptnews.net&hl=en&gl=EG&ceid=EG:en"
+    ],
+    "egypttoday.com": [
+      "https://news.google.com/rss/search?q=site:egypttoday.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "egyptwindow.net": [
+      "https://news.google.com/rss/search?q=site:egyptwindow.net&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "elaosboa.com": [
       "https://www.elaosboa.com/feed/",
@@ -133,6 +163,12 @@
       "https://www.elmogaz.com/rss/rss23.xml",
       "https://www.elmogaz.com/rss/rss4.xml"
     ],
+    "elmostaqbal.com": [
+      "https://news.google.com/rss/search?q=site:elmostaqbal.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "elnabaa.net": [
+      "https://news.google.com/rss/search?q=site:elnabaa.net&hl=ar&gl=EG&ceid=EG:ar"
+    ],
     "elwatannews.com": [
       "https://www.elwatannews.com/home/rssfeeds"
     ],
@@ -145,6 +181,12 @@
       "https://www.elzmannews.com/rss/rss8.xml",
       "https://www.elzmannews.com/rss/rss6.xml",
       "https://www.elzmannews.com/rss/rss7.xml"
+    ],
+    "en.wataninet.com": [
+      "https://news.google.com/rss/search?q=site:en.wataninet.com&hl=en&gl=EG&ceid=EG:en"
+    ],
+    "english.ahram.org.eg": [
+      "https://news.google.com/rss/search?q=site:english.ahram.org.eg&hl=en&gl=EG&ceid=EG:en"
     ],
     "fath-news.com": [
       "https://fath-news.com/ar/news/feed"
@@ -160,6 +202,12 @@
     "fj-p.com": [
       "https://fj-p.com/feed/"
     ],
+    "french.ahram.org.eg": [
+      "https://news.google.com/rss/search?q=site:french.ahram.org.eg&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "heritage.bnf.fr": [
+      "https://news.google.com/rss/search?q=site:heritage.bnf.fr&hl=ar&gl=EG&ceid=EG:ar"
+    ],
     "ikhwanonline.com": [
       "https://ikhwanonline.com/rss",
       "http://www.ikhwanonline.com/rss/rss.xml"
@@ -167,13 +215,31 @@
     "ismailyonline.com": [
       "https://www.ismailyonline.com/feed/?v=0df8da7d28fb"
     ],
+    "jstor.org": [
+      "https://news.google.com/rss/search?q=site:jstor.org&hl=en&gl=EG&ceid=EG:en"
+    ],
     "kingfut.com": [
       "https://www.kingfut.com/feed/"
+    ],
+    "kooora.com": [
+      "https://news.google.com/rss/search?q=site:kooora.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "korabia.net": [
+      "https://news.google.com/rss/search?q=site:korabia.net&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "library.columbia.edu": [
+      "https://news.google.com/rss/search?q=site:library.columbia.edu&hl=en&gl=EG&ceid=EG:en"
+    ],
+    "livenewspapertv.com": [
+      "https://livenewspapertv.com/feed/"
     ],
     "madamasr.com": [
       "https://madamasr.com/ar/feed/",
       "https://www.madamasr.com/feed/",
       "https://www.madamasr.com/en/feed/"
+    ],
+    "maspero.eg": [
+      "https://news.google.com/rss/search?q=site:maspero.eg&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "masralyoum.net": [
       "https://masralyoum.net/rss.html",
@@ -192,6 +258,9 @@
     "masress.com": [
       "https://www.masress.com/rss",
       "https://www.masress.com/en/rss"
+    ],
+    "mena.org.eg": [
+      "https://news.google.com/rss/search?q=site:mena.org.eg&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "misr5.com": [
       "https://misr5.com/feed/"
@@ -248,6 +317,9 @@
     ],
     "wataninet.com": [
       "https://www.wataninet.com/feed/"
+    ],
+    "yallakora.com": [
+      "https://news.google.com/rss/search?q=site:yallakora.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "youm7.com": [
       "https://www.youm7.com/rss/SectionRss?SectionID=286",

@@ -1,8 +1,8 @@
 {
   "country_code": "HU",
   "language_code": "HU",
-  "total_domains": 389,
-  "total_feeds": 842,
+  "total_domains": 395,
+  "total_feeds": 850,
   "feeds": {
     "10perc.hu": [
       "https://10perc.hu/rss",
@@ -172,6 +172,9 @@
     ],
     "bringasport.hu": [
       "https://bringasport.hu/feed/"
+    ],
+    "budapester.hu": [
+      "https://www.budapester.hu/feed/"
     ],
     "budapesttimes.hu": [
       "https://www.budapesttimes.hu/feed/"
@@ -356,6 +359,9 @@
     "glamour.hu": [
       "https://www.glamour.hu/rss"
     ],
+    "gondola.hu": [
+      "https://gondola.hu/gondola.rss"
+    ],
     "greendex.hu": [
       "https://greendex.hu/feed/"
     ],
@@ -437,6 +443,10 @@
     "hiros.hu": [
       "https://hiros.hu/feed/",
       "https://hiros.hu/cimke/hiros-podcast/feed/"
+    ],
+    "hirstart.hu": [
+      "https://www.hirstart.hu/site/publicrss.php?pos=balrovat&pid=1",
+      "https://www.hirstart.hu/site/publicrss.php?pos=nyitoplista&pid=1"
     ],
     "hirtv.hu": [
       "https://hirtv.hu/rss",
@@ -559,6 +569,9 @@
     "jewlicious.com": [
       "http://jewlicious.com/feed/"
     ],
+    "jfb.hu": [
+      "https://jfb.hu/rss.xml"
+    ],
     "jogaszvilag.hu": [
       "https://jogaszvilag.hu/feed/"
     ],
@@ -649,6 +662,9 @@
       "https://langolo.hu/category/robotok/feed/",
       "https://langolo.hu/tag/mcdonalds-budapest-open-mic-podcast/feed/"
     ],
+    "lepetitjournal.com": [
+      "https://news.google.com/rss/search?q=site:lepetitjournal.com&hl=hu&gl=HU&ceid=HU:hu"
+    ],
     "letoltes.blog.hu": [
       "https://letoltes.blog.hu/rss2"
     ],
@@ -671,6 +687,10 @@
       "https://hirek.prim.hu/rss",
       "https://letoltes.prim.hu/rss",
       "https://hirek.prim.hu/rss-legfontosabb"
+    ],
+    "ma.hu": [
+      "https://www.ma.hu/mahurss/rssa.xml",
+      "https://www.ma.hu/mahurss/rssb.xml"
     ],
     "ma7.sk": [
       "https://ma7.sk/rss/ma7_hirek.xml"

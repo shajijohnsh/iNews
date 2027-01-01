@@ -1,8 +1,8 @@
 {
   "country_code": "ID",
   "language_code": "ID",
-  "total_domains": 415,
-  "total_feeds": 920,
+  "total_domains": 500,
+  "total_feeds": 1009,
   "feeds": {
     "a.bola.net": [
       "https://a.bola.net/newsfeed/discover_italia/",
@@ -29,8 +29,14 @@
     "akmil.ac.id": [
       "https://www.akmil.ac.id/feed"
     ],
+    "aktual.com": [
+      "https://aktual.com/feed/"
+    ],
     "alinea.id": [
       "https://www.alinea.id/rss"
+    ],
+    "analisadaily.com": [
+      "https://news.google.com/rss/search?q=site:analisadaily.com&hl=id&gl=ID&ceid=ID:id"
     ],
     "analisnews.co.id": [
       "https://analisnews.co.id/feed/"
@@ -56,6 +62,9 @@
     ],
     "apeksi.id": [
       "https://apeksi.id/feed/"
+    ],
+    "astaga.com": [
+      "https://news.google.com/rss/search?q=site:astaga.com&hl=en&gl=ID&ceid=ID:en"
     ],
     "autonetmagz.com": [
       "https://autonetmagz.com/feed/"
@@ -83,11 +92,17 @@
       "https://baliportalnews.com/feed/",
       "https://baliportalnews.com/feed/gn"
     ],
+    "balipost.co.id": [
+      "https://balipost.co.id/feed/"
+    ],
     "balisharing.com": [
       "https://www.balisharing.com/feed/"
     ],
     "bangka.tribunnews.com": [
       "https://bangka.tribunnews.com/rss"
+    ],
+    "banjarmasin.tribunnews.com": [
+      "https://banjarmasin.tribunnews.com/rss"
     ],
     "banten.antaranews.com": [
       "https://banten.antaranews.com/rss/top-news.xml",
@@ -99,17 +114,32 @@
       "https://banten.antaranews.com/rss/polhukam.xml",
       "https://banten.antaranews.com/rss/seputar-banten.xml"
     ],
+    "banten.tribunnews.com": [
+      "https://banten.tribunnews.com/rss"
+    ],
     "bantennews.co.id": [
       "https://www.bantennews.co.id/feed/"
     ],
     "batam.tribunnews.com": [
       "https://batam.tribunnews.com/rss"
     ],
+    "batampos.co.id": [
+      "https://news.google.com/rss/search?q=site:batampos.co.id&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "bekasi.tribunnews.com": [
+      "https://bekasi.tribunnews.com/rss"
+    ],
+    "bengkuluekspress.disway.id": [
+      "https://news.google.com/rss/search?q=site:bengkuluekspress.disway.id&hl=id&gl=ID&ceid=ID:id"
+    ],
     "berita.gorontaloprov.go.id": [
       "https://berita.gorontaloprov.go.id/feed/"
     ],
     "beritabali.com": [
       "https://beritabali.com/rss"
+    ],
+    "beritajakarta.id": [
+      "https://news.google.com/rss/search?q=site:beritajakarta.id&hl=en&gl=ID&ceid=ID:en"
     ],
     "beritajatim.com": [
       "https://beritajatim.com/feed"
@@ -126,8 +156,17 @@
     "beritasatu.com": [
       "https://www.beritasatu.com/rss/beritasatu.xml"
     ],
+    "beritasore.com": [
+      "https://news.google.com/rss/search?q=site:beritasore.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "bertuahpos.com": [
       "https://bertuahpos.com/feed"
+    ],
+    "bisnis.com": [
+      "https://news.google.com/rss/search?q=site:bisnis.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "bldaily.id": [
+      "https://bldaily.id/feed/"
     ],
     "blog.goodnewsfromindonesia.id": [
       "https://blog.goodnewsfromindonesia.id/rss/"
@@ -166,6 +205,10 @@
     "bogor-today.com": [
       "https://bogor-today.com/feed/"
     ],
+    "bola.com": [
+      "https://feed.bola.com/rss/indonesia",
+      "https://feed.bola.com/rss/inggris"
+    ],
     "bola.net": [
       "https://www.bola.net/feed/"
     ],
@@ -179,8 +222,18 @@
       "https://sindikasi.okezone.com/index.php/rss/16/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0"
     ],
+    "bolasport.com": [
+      "https://news.google.com/rss/search?q=site:bolasport.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "bpbatam.go.id": [
       "https://bpbatam.go.id/feed/"
+    ],
+    "bukamatanews.id": [
+      "https://bukamatanews.id/feed/",
+      "https://bukamatanews.id/feed"
+    ],
+    "bumntrack.co.id": [
+      "https://bumntrack.co.id/feed/"
     ],
     "celebrity.okezone.com": [
       "https://sindikasi.okezone.com/index.php/rss/0/RSS2.0",
@@ -221,6 +274,9 @@
     "cultura.id": [
       "https://www.cultura.id/feed"
     ],
+    "cyrustimes.com": [
+      "https://cyrustimes.com/feed/"
+    ],
     "daerah.sindonews.com": [
       "https://daerah.sindonews.com/rss"
     ],
@@ -229,6 +285,15 @@
     ],
     "datapost.id": [
       "https://datapost.id/feed/"
+    ],
+    "daulat.co": [
+      "https://news.google.com/rss/search?q=site:daulat.co&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "deduktif.id": [
+      "https://news.google.com/rss/search?q=site:deduktif.id&hl=en&gl=ID&ceid=ID:en"
+    ],
+    "depok.tribunnews.com": [
+      "https://depok.tribunnews.com/rss"
     ],
     "detiksultra.com": [
       "https://detiksultra.com/feed/"
@@ -265,11 +330,17 @@
     "ekbis.sindonews.com": [
       "https://ekbis.sindonews.com/rss"
     ],
+    "emitennews.com": [
+      "https://news.google.com/rss/search?q=site:emitennews.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "event.tempo.co": [
       "https://rss.tempo.co/"
     ],
     "exposetimur.com": [
       "https://exposetimur.com/feed/"
+    ],
+    "fajar.co.id": [
+      "https://news.google.com/rss/search?q=site:fajar.co.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "fajarbali.com": [
       "https://fajarbali.com/feed/"
@@ -309,8 +380,14 @@
     "garduoto.com": [
       "https://www.garduoto.com/feed/"
     ],
+    "gatra.com": [
+      "https://news.google.com/rss/search?q=site:gatra.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "gelora.co": [
       "https://www.gelora.co/feeds/posts/default?alt=rss"
+    ],
+    "gilabola.com": [
+      "https://gilabola.com/feed/"
     ],
     "gokepri.com": [
       "https://gokepri.com/feed/"
@@ -346,6 +423,9 @@
     "harianaceh.co.id": [
       "https://www.harianaceh.co.id/feed/"
     ],
+    "harianandalas.com": [
+      "https://news.google.com/rss/search?q=site:harianandalas.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "harianbangsa.net": [
       "http://harianbangsa.net/rss/category/live-streaming",
       "http://harianbangsa.net/rss/category/nasional",
@@ -354,6 +434,15 @@
     "harianbhirawa.co.id": [
       "https://harianbhirawa.co.id/feed/",
       "https://www.harianbhirawa.co.id/feed/"
+    ],
+    "harianjogja.com": [
+      "https://www.harianjogja.com/rss"
+    ],
+    "hariansib.com": [
+      "https://news.google.com/rss/search?q=site:hariansib.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "hariansinggalang.co.id": [
+      "https://www.hariansinggalang.co.id/rss.xml"
     ],
     "health.okezone.com": [
       "https://sindikasi.okezone.com/index.php/rss/0/RSS2.0",
@@ -364,6 +453,12 @@
       "https://sindikasi.okezone.com/index.php/rss/14/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/16/RSS2.0",
       "https://sindikasi.okezone.com/index.php/rss/2/RSS2.0"
+    ],
+    "holopis.com": [
+      "https://holopis.com/feed/"
+    ],
+    "hulondalo.id": [
+      "https://news.google.com/rss/search?q=site:hulondalo.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "hybrid.co.id": [
       "https://hybrid.co.id/feed/"
@@ -412,8 +507,14 @@
     "id.techinasia.com": [
       "https://id.techinasia.com/feed"
     ],
+    "idntimes.com": [
+      "https://news.google.com/rss/search?q=site:idntimes.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "iesr.or.id": [
       "https://iesr.or.id/feed"
+    ],
+    "ikobengkulu.com": [
+      "https://ikobengkulu.com/feed/"
     ],
     "indepthnews.id": [
       "https://indepthnews.id/feed/"
@@ -436,9 +537,18 @@
       "https://indonesiaexpat.id/feed/",
       "https://indonesiaexpat.id/tag/indonesia-in-depth-podcast/feed/"
     ],
+    "indosiar.com": [
+      "https://news.google.com/rss/search?q=site:indosiar.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "indosport.com": [
+      "https://www.indosport.com/rss"
+    ],
     "indotelko.com": [
       "https://www.indotelko.com/rss.php",
       "https://www.indotelko.com/rss/terkini.xml"
+    ],
+    "industry.co.id": [
+      "https://www.industry.co.id/rss"
     ],
     "inet.detik.com": [
       "https://inet.detik.com/rss"
@@ -449,6 +559,9 @@
     "infobanknews.com": [
       "https://infobanknews.com/feed/",
       "https://infobanknews.com/rsslatest.xml"
+    ],
+    "inilah.com": [
+      "https://news.google.com/rss/search?q=site:inilah.com&hl=id&gl=ID&ceid=ID:id"
     ],
     "inilahkuningan.com": [
       "https://inilahkuningan.com/feed/"
@@ -461,6 +574,12 @@
     ],
     "international.sindonews.com": [
       "https://international.sindonews.com/rss"
+    ],
+    "investor.id": [
+      "https://news.google.com/rss/search?q=site:investor.id&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "investortrust.id": [
+      "https://news.google.com/rss/search?q=site:investortrust.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "isafetymagazine.com": [
       "https://isafetymagazine.com/feed/"
@@ -484,6 +603,9 @@
     ],
     "jakarta.tribunnews.com": [
       "https://jakarta.tribunnews.com/rss"
+    ],
+    "jakartaglobe.id": [
+      "https://news.google.com/rss/search?q=site:jakartaglobe.id&hl=en&gl=ID&ceid=ID:en"
     ],
     "jakartasatu.com": [
       "https://jakartasatu.com/feed/"
@@ -548,6 +670,9 @@
     "jurnalpost.com": [
       "https://jurnalpost.com/feed/"
     ],
+    "jurnas.com": [
+      "https://jurnas.com/rss/"
+    ],
     "kabar.sanggau.go.id": [
       "https://kabar.sanggau.go.id/feed/"
     ],
@@ -559,6 +684,9 @@
     ],
     "kabarbireuen.com": [
       "https://kabarbireuen.com/feed/"
+    ],
+    "kabarbursa.com": [
+      "https://news.google.com/rss/search?q=site:kabarbursa.com&hl=id&gl=ID&ceid=ID:id"
     ],
     "kabaroto.com": [
       "https://kabaroto.com/feed.xml"
@@ -608,6 +736,12 @@
       "https://kaltim.antaranews.com/rss/dprd-kaltim.xml",
       "https://kaltim.antaranews.com/rss/kutai-kartanegara.xml"
     ],
+    "kaltim.tribunnews.com": [
+      "https://kaltim.tribunnews.com/rss"
+    ],
+    "kaltimpost.co.id": [
+      "https://news.google.com/rss/search?q=site:kaltimpost.co.id&hl=id&gl=ID&ceid=ID:id"
+    ],
     "kanalinspirasi.com": [
       "https://www.kanalinspirasi.com/feed?ticket=turveu1este"
     ],
@@ -624,6 +758,9 @@
     "katakabar.com": [
       "https://www.katakabar.com/rss.xml"
     ],
+    "katakaltim.com": [
+      "https://news.google.com/rss/search?q=site:katakaltim.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "kawattimur.id": [
       "https://kawattimur.id/feed/"
     ],
@@ -632,6 +769,9 @@
     ],
     "kbbaceh.news": [
       "https://kbbaceh.news/feed/"
+    ],
+    "kediripedia.com": [
+      "https://kediripedia.com/feed/"
     ],
     "kemenag.go.id": [
       "https://kemenag.go.id/rss"
@@ -650,8 +790,20 @@
       "https://kemkes.go.id/eng/rss/media/pedoman",
       "https://kemkes.go.id/id/rss/media/bingkai"
     ],
+    "kendarinews.com": [
+      "https://kendarinews.com/feed/"
+    ],
+    "kendaripos.fajar.co.id": [
+      "https://news.google.com/rss/search?q=site:kendaripos.fajar.co.id&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "kepripedia.com": [
+      "https://kepripedia.com/feed/"
+    ],
     "klasika.kompas.id": [
       "https://klasika.kompas.id/feed/"
+    ],
+    "klik-galamedia.com": [
+      "https://news.google.com/rss/search?q=site:klik-galamedia.com&hl=id&gl=ID&ceid=ID:id"
     ],
     "klikjatim.com": [
       "https://klikjatim.com/feed"
@@ -659,8 +811,17 @@
     "klikmu.co": [
       "https://klikmu.co/feed/"
     ],
+    "kompas.id": [
+      "https://news.google.com/rss/search?q=site:kompas.id&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "kompasiana.com": [
+      "https://news.google.com/rss/search?q=site:kompasiana.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "konde.co": [
       "https://www.konde.co/feed/"
+    ],
+    "kontan.co.id": [
+      "https://news.google.com/rss/search?q=site:kontan.co.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "koran-jakarta.com": [
       "https://koran-jakarta.com/rss"
@@ -673,6 +834,9 @@
     ],
     "koranpagionline.com": [
       "https://koranpagionline.com/feed/"
+    ],
+    "koransatu.id": [
+      "https://news.google.com/rss/search?q=site:koransatu.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "koreanindo.net": [
       "https://koreanindo.net/feed/"
@@ -709,6 +873,15 @@
     ],
     "lombok.tribunnews.com": [
       "https://lombok.tribunnews.com/rss"
+    ],
+    "lombokpost.jawapos.com": [
+      "https://lombokpost.jawapos.com/rss.xml"
+    ],
+    "magdalene.co": [
+      "https://news.google.com/rss/search?q=site:magdalene.co&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "magz.tempo.co": [
+      "https://news.google.com/rss/search?q=site:magz.tempo.co&hl=id&gl=ID&ceid=ID:id"
     ],
     "makassar.tribunnews.com": [
       "https://makassar.tribunnews.com/rss"
@@ -779,6 +952,10 @@
       "https://megapolitan.antaranews.com/rss/internasional.xml",
       "https://megapolitan.antaranews.com/rss/iptek.xml"
     ],
+    "men.industry.co.id": [
+      "https://men.industry.co.id/feed",
+      "https://men.industry.co.id/rss"
+    ],
     "menaraindonesia.com": [
       "https://menaraindonesia.com/feed/"
     ],
@@ -794,6 +971,9 @@
       "https://www.merdeka.com/rss/histori",
       "https://www.merdeka.com/rss/jabar",
       "https://www.merdeka.com/rss/jakarta"
+    ],
+    "metroindonesia.co.id": [
+      "https://metroindonesia.co.id/feed/"
     ],
     "mojok.co": [
       "https://mojok.co/terminal/feed/"
@@ -860,6 +1040,9 @@
     "ntbsatu.com": [
       "https://ntbsatu.com/feed"
     ],
+    "ntvnews.id": [
+      "https://news.google.com/rss/search?q=site:ntvnews.id&hl=id&gl=ID&ceid=ID:id"
+    ],
     "nu.or.id": [
       "https://nu.or.id/rss",
       "https://nu.or.id/rss.xml",
@@ -868,6 +1051,9 @@
     ],
     "nusantarapos.co.id": [
       "https://nusantarapos.co.id/feed/"
+    ],
+    "okezone.com": [
+      "https://sindikasi.okezone.com/index.php/rss/0/RSS2.0"
     ],
     "otodriver.com": [
       "https://otodriver.com/rss/news",
@@ -882,12 +1068,21 @@
     "otojatim.com": [
       "https://www.otojatim.com/feeds/posts/default"
     ],
+    "padang.tribunnews.com": [
+      "https://padang.tribunnews.com/rss"
+    ],
+    "palembang.tribunnews.com": [
+      "https://palembang.tribunnews.com/rss"
+    ],
     "paltv.disway.id": [
       "https://paltv.disway.id/rss/ekonomi",
       "https://paltv.disway.id/rss/khazanah",
       "https://paltv.disway.id/rss/otomotif",
       "https://paltv.disway.id/rss/sumsel",
       "https://paltv.disway.id/rss/gaya-hidup-dan-inspirasi"
+    ],
+    "panduanproperti.id": [
+      "https://panduanproperti.id/feed/"
     ],
     "parepos.fajar.co.id": [
       "https://parepos.fajar.co.id/feed/"
@@ -921,6 +1116,12 @@
     "pilar.id": [
       "https://www.pilar.id/feed/"
     ],
+    "pintoe.co": [
+      "https://pintoe.co/rss"
+    ],
+    "pontianak.tribunnews.com": [
+      "https://pontianak.tribunnews.com/rss"
+    ],
     "pontianakinformasi.co.id": [
       "https://pontianakinformasi.co.id/feed/"
     ],
@@ -930,6 +1131,9 @@
     "posmerdeka.com": [
       "https://posmerdeka.com/feed/"
     ],
+    "posmetro.co": [
+      "https://news.google.com/rss/search?q=site:posmetro.co&hl=id&gl=ID&ceid=ID:id"
+    ],
     "postkotantb.com": [
       "https://www.postkotantb.com/feeds/posts/default"
     ],
@@ -938,6 +1142,9 @@
     ],
     "priangan.tribunnews.com": [
       "https://priangan.tribunnews.com/rss"
+    ],
+    "prokal.co": [
+      "https://www.prokal.co/rss.xml"
     ],
     "propertynbank.com": [
       "https://www.propertynbank.com/feed/"
@@ -966,6 +1173,9 @@
     ],
     "radarbekasi.id": [
       "https://radarbekasi.id/feed/"
+    ],
+    "radarbogor.id": [
+      "https://news.google.com/rss/search?q=site:radarbogor.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "radarindramayu.disway.id": [
       "https://radarindramayu.disway.id/rss/gaya-hidup",
@@ -1017,6 +1227,9 @@
     "riauaktual.com": [
       "https://riauaktual.com/rss"
     ],
+    "riaupos.jawapos.com": [
+      "https://riaupos.jawapos.com/rss.xml"
+    ],
     "rm.id": [
       "https://rm.id/rss-rakyat-merdeka",
       "https://rm.id/rss-rakyat-merdeka/arus-bawah",
@@ -1027,8 +1240,20 @@
       "https://rm.id/rss-rakyat-merdeka/kemnaker",
       "https://rm.id/rss-rakyat-merdeka/kolom"
     ],
+    "rmol.id": [
+      "https://news.google.com/rss/search?q=site:rmol.id&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "rmollampung.id": [
+      "https://news.google.com/rss/search?q=site:rmollampung.id&hl=id&gl=ID&ceid=ID:id"
+    ],
     "rmolsumsel.id": [
       "https://www.rmolsumsel.id/rss/category/berita-foto"
+    ],
+    "rri-online.com": [
+      "https://news.google.com/rss/search?q=site:rri-online.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "rri.co.id": [
+      "https://news.google.com/rss/search?q=site:rri.co.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "rss.detik.com": [
       "http://rss.detik.com/"
@@ -1038,6 +1263,9 @@
     ],
     "sambar.id": [
       "https://www.sambar.id/feeds/posts/default"
+    ],
+    "sapos.co.id": [
+      "https://news.google.com/rss/search?q=site:sapos.co.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "satelitnews.com": [
       "https://www.satelitnews.com/feed/"
@@ -1076,6 +1304,12 @@
     ],
     "sindomakassar.com": [
       "https://sindomakassar.com/feed"
+    ],
+    "sindonews.com": [
+      "https://www.sindonews.com/feed"
+    ],
+    "solopos.com": [
+      "https://news.google.com/rss/search?q=site:solopos.com&hl=id&gl=ID&ceid=ID:id"
     ],
     "sorong.tribunnews.com": [
       "https://sorong.tribunnews.com/rss"
@@ -1122,6 +1356,9 @@
       "https://suarajatimpost.com/rss/category/opini",
       "https://suarajatimpost.com/rss/category/pendidikan"
     ],
+    "suarakarya-online.com": [
+      "https://news.google.com/rss/search?q=site:suarakarya-online.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "suarapemerintah.id": [
       "https://suarapemerintah.id/feed/"
     ],
@@ -1163,6 +1400,12 @@
     "sumut24.co": [
       "https://www.sumut24.co/feed/index.php"
     ],
+    "surabaya.tribunnews.com": [
+      "https://surabaya.tribunnews.com/rss"
+    ],
+    "suryamalang.tribunnews.com": [
+      "https://suryamalang.tribunnews.com/rss"
+    ],
     "sutikman.blog.unas.ac.id": [
       "http://sutikman.blog.unas.ac.id/feed/",
       "http://sutikman.blog.unas.ac.id/category/artikel/feed/",
@@ -1191,6 +1434,9 @@
     ],
     "tebuireng.online": [
       "https://tebuireng.online/feed/"
+    ],
+    "terasjakarta.id": [
+      "https://news.google.com/rss/search?q=site:terasjakarta.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "theiconomics.com": [
       "https://www.theiconomics.com/feed/"
@@ -1227,6 +1473,9 @@
     ],
     "tribunnews.com": [
       "https://www.tribunnews.com/rss"
+    ],
+    "tribunnewswiki.com": [
+      "https://news.google.com/rss/search?q=site:tribunnewswiki.com&hl=id&gl=ID&ceid=ID:id"
     ],
     "tutorial.blog.unas.ac.id": [
       "http://tutorial.blog.unas.ac.id/feed/",
@@ -1345,11 +1594,21 @@
     "warta.luwutimurkab.go.id": [
       "https://warta.luwutimurkab.go.id/feed/"
     ],
+    "wartaekonomi.co.id": [
+      "https://wartaekonomi.co.id/feed",
+      "https://wartaekonomi.co.id/rss"
+    ],
+    "wartakota.tribunnews.com": [
+      "https://wartakota.tribunnews.com/rss"
+    ],
     "wartalive.co.id": [
       "http://www.wartalive.co.id/feed/"
     ],
     "wartatasik.com": [
       "https://www.wartatasik.com/feed/"
+    ],
+    "waspada.co.id": [
+      "https://news.google.com/rss/search?q=site:waspada.co.id&hl=id&gl=ID&ceid=ID:id"
     ],
     "waspada.id": [
       "https://www.waspada.id/feed/"

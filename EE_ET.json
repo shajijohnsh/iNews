@@ -1,8 +1,8 @@
 {
   "country_code": "EE",
   "language_code": "ET",
-  "total_domains": 79,
-  "total_feeds": 109,
+  "total_domains": 86,
+  "total_feeds": 116,
   "feeds": {
     "60pluss.postimees.ee": [
       "https://60pluss.postimees.ee/rss"
@@ -96,6 +96,9 @@
     "majandus.postimees.ee": [
       "https://majandus.postimees.ee/rss"
     ],
+    "meiemaa.ee": [
+      "https://meiemaa.ee/feed/"
+    ],
     "msig.at": [
       "https://msig.at/en/feed/"
     ],
@@ -128,6 +131,9 @@
     "parnu.postimees.ee": [
       "https://parnu.postimees.ee/rss"
     ],
+    "peipsirannik.info": [
+      "https://www.peipsirannik.info/feed/"
+    ],
     "postimees.ee": [
       "https://www.postimees.ee/rss"
     ],
@@ -140,6 +146,12 @@
     "rohe.geenius.ee": [
       "https://rohe.geenius.ee/feed/"
     ],
+    "rus.err.ee": [
+      "https://rus.err.ee/rss"
+    ],
+    "rus.postimees.ee": [
+      "https://rus.postimees.ee/rss"
+    ],
     "saartehaal.postimees.ee": [
       "https://saartehaal.postimees.ee/rss"
     ],
@@ -148,6 +160,9 @@
     ],
     "sei.org": [
       "https://www.sei.org/feed/latest"
+    ],
+    "setomaa.ee": [
+      "https://setomaa.ee/feed/"
     ],
     "sirp.ee": [
       "https://www.sirp.ee/feed/"
@@ -189,6 +204,12 @@
     ],
     "tv.postimees.ee": [
       "https://tv.postimees.ee/rss"
+    ],
+    "uudised.err.ee": [
+      "https://www.err.ee/rss"
+    ],
+    "valgamaalane.ee": [
+      "https://valgamaalane.ee/feed/"
     ],
     "valitsus.ee": [
       "https://valitsus.ee/rss-feeds/rss.xml",

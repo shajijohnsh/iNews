@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "BR",
-  "total_domains": 34,
-  "total_feeds": 48,
+  "total_domains": 35,
+  "total_feeds": 49,
   "feeds": {
     "agrasamachar.com": [
       "https://www.agrasamachar.com/feeds/posts/default",
@@ -14,6 +14,9 @@
     ],
     "bhopalsamachar.com": [
       "https://www.bhopalsamachar.com/feeds/posts/default"
+    ],
+    "bihartimes.com": [
+      "https://news.google.com/rss/search?q=site:bihartimes.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "dailyhindinews.com": [
       "https://dailyhindinews.com/feed/"

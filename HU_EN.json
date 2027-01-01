@@ -1,9 +1,12 @@
 {
   "country_code": "HU",
   "language_code": "EN",
-  "total_domains": 20,
-  "total_feeds": 40,
+  "total_domains": 29,
+  "total_feeds": 49,
   "feeds": {
+    "atv.hu": [
+      "https://news.google.com/rss/search?q=site:atv.hu&hl=hu&gl=HU&ceid=HU:hu"
+    ],
     "automotor.hu": [
       "https://www.automotor.hu/feed/"
     ],
@@ -28,6 +31,9 @@
     "fidelio.hu": [
       "https://fidelio.hu/rss/cikkek"
     ],
+    "figyelo.hu": [
+      "https://news.google.com/rss/search?q=site:figyelo.hu&hl=hu&gl=HU&ceid=HU:hu"
+    ],
     "fotomagazin.hu": [
       "https://fotomagazin.hu/feed/"
     ],
@@ -36,6 +42,12 @@
     ],
     "hammerworld.hu": [
       "https://hammerworld.hu/feed/"
+    ],
+    "hatc.hu": [
+      "https://news.google.com/rss/search?q=site:hatc.hu&hl=hu&gl=HU&ceid=HU:hu"
+    ],
+    "hirkereso.hu": [
+      "https://news.google.com/rss/search?q=site:hirkereso.hu&hl=hu&gl=HU&ceid=HU:hu"
     ],
     "honvedelem.hu": [
       "https://honvedelem.hu/rss",
@@ -54,12 +66,21 @@
     "impressmagazin.hu": [
       "https://impressmagazin.hu/feed/"
     ],
+    "infomiskolc.hu": [
+      "https://news.google.com/rss/search?q=site:infomiskolc.hu&hl=hu&gl=HU&ceid=HU:hu"
+    ],
     "magyarepitok.hu": [
       "https://magyarepitok.hu/rss"
     ],
     "magyarnarancs.hu": [
       "https://magyarnarancs.hu/rss",
       "https://magyarnarancs.hu/rss/narancs_c_mlap"
+    ],
+    "mno.hu": [
+      "https://news.google.com/rss/search?q=site:mno.hu&hl=hu&gl=HU&ceid=HU:hu"
+    ],
+    "mti.hu": [
+      "https://news.google.com/rss/search?q=site:mti.hu&hl=en&gl=HU&ceid=HU:en"
     ],
     "mult-kor.hu": [
       "https://mult-kor.hu/.scripts/rss.php",
@@ -75,6 +96,9 @@
       "https://nlc.hu/csalad/20250417/egyenlito-podcast-varga-judit/feed/",
       "https://nlc.hu/csalad/20250516/pasztor-anna-szuloszerviz-podcast/feed/"
     ],
+    "pesterlloyd.net": [
+      "https://news.google.com/rss/search?q=site:pesterlloyd.net&hl=hu&gl=HU&ceid=HU:hu"
+    ],
     "player.hu": [
       "https://player.hu/feed/"
     ],
@@ -83,6 +107,9 @@
     ],
     "travelo.hu": [
       "https://www.travelo.hu/contentpartner/rss/travelomagazin.rss"
+    ],
+    "tv2.hu": [
+      "https://news.google.com/rss/search?q=site:tv2.hu&hl=hu&gl=HU&ceid=HU:hu"
     ]
   }
 }

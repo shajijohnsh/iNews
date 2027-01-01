@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "JK",
-  "total_domains": 26,
-  "total_feeds": 31,
+  "total_domains": 28,
+  "total_feeds": 33,
   "feeds": {
     "aalmiakhbar.com": [
       "https://aalmiakhbar.com/feed",
@@ -18,6 +18,9 @@
     ],
     "dailyhindustanexpress.com": [
       "https://dailyhindustanexpress.com/feed/"
+    ],
+    "dailyroshni.com": [
+      "https://news.google.com/rss/search?q=site:dailyroshni.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "dailysalar.com": [
       "https://www.dailysalar.com/feed/"
@@ -37,6 +40,9 @@
     ],
     "kashmirdespatch.com": [
       "https://kashmirdespatch.com/feed/"
+    ],
+    "kashmirherald.com": [
+      "https://news.google.com/rss/search?q=site:kashmirherald.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "kashmirlife.net": [
       "https://kashmirlife.net/home/feed/",

@@ -2,19 +2,31 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "MH",
-  "total_domains": 15,
-  "total_feeds": 35,
+  "total_domains": 23,
+  "total_feeds": 43,
   "feeds": {
     "afternoonvoice.com": [
       "https://www.afternoonvoice.com/feed",
       "https://www.afternoonvoice.com/web-stories/feed/"
     ],
+    "aurangabadtimes.net": [
+      "https://news.google.com/rss/search?q=site:aurangabadtimes.net&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "bombaynews.net": [
+      "https://news.google.com/rss/search?q=site:bombaynews.net&hl=en&gl=IN&ceid=IN:en"
+    ],
     "chaprak.com": [
       "https://www.chaprak.com/blog-feed.xml"
+    ],
+    "dailykesari.com": [
+      "https://news.google.com/rss/search?q=site:dailykesari.com&hl=mr&gl=IN&ceid=IN:mr"
     ],
     "deshdoot.com": [
       "https://deshdoot.com/feed/",
       "https://deshdoot.com/web-stories/feed/"
+    ],
+    "deshonnati.com": [
+      "https://news.google.com/rss/search?q=site:deshonnati.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "dnaindia.com": [
       "https://www.dnaindia.com/feeds/latest.xml",
@@ -38,8 +50,14 @@
     "freepressjournal.in": [
       "https://www.freepressjournal.in/stories.rss"
     ],
+    "gujarati.economictimes.indiatimes.com": [
+      "https://news.google.com/rss/search?q=site:gujarati.economictimes.indiatimes.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "hellomaharashtra.in": [
       "https://hellomaharashtra.in/feed/"
+    ],
+    "jamejamshedonline.com": [
+      "https://news.google.com/rss/search?q=site:jamejamshedonline.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "maharashtradesha.com": [
       "https://maharashtradesha.com/feed/"
@@ -60,11 +78,17 @@
       "https://www.mid-day.com/Resources/midday/rss/culture.xml",
       "https://www.mid-day.com/Resources/midday/rss/food.xml"
     ],
+    "mumbaimirror.com": [
+      "https://news.google.com/rss/search?q=site:mumbaimirror.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "parshvbhumi.com": [
       "https://www.parshvbhumi.com/rss"
     ],
     "prahaar.in": [
       "https://prahaar.in/feed/"
+    ],
+    "sahafat.in": [
+      "https://news.google.com/rss/search?q=site:sahafat.in&hl=en&gl=IN&ceid=IN:en"
     ],
     "tarunbharat.com": [
       "https://www.tarunbharat.com/feed/",

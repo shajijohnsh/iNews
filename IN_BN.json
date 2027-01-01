@@ -1,8 +1,8 @@
 {
   "country_code": "IN",
   "language_code": "BN",
-  "total_domains": 31,
-  "total_feeds": 67,
+  "total_domains": 34,
+  "total_feeds": 70,
   "feeds": {
     "aajkaal.in": [
       "https://www.aajkaal.in/rss.xml"
@@ -42,6 +42,9 @@
       "https://www.dainandinbartagroup.in/homepage/feed/",
       "https://www.dainandinbartagroup.in/feed/",
       "https://www.dainandinbartagroup.in/web-stories/feed/"
+    ],
+    "dainikstatesmannews.com": [
+      "https://www.dainikstatesmannews.com/feed"
     ],
     "drishtibhongi.in": [
       "https://drishtibhongi.in/feed/"
@@ -92,6 +95,12 @@
     ],
     "sangbadpratidin.in": [
       "https://www.sangbadpratidin.in/feed/"
+    ],
+    "syandanpatrika.com": [
+      "https://news.google.com/rss/search?q=site:syandanpatrika.com&hl=bn&gl=IN&ceid=IN:bn"
+    ],
+    "syandanpatrika.in": [
+      "https://syandanpatrika.in/rss.xml"
     ],
     "tv9bangla.com": [
       "https://tv9bangla.com/feed"

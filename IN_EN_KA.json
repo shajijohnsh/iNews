@@ -2,9 +2,12 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "KA",
-  "total_domains": 18,
-  "total_feeds": 29,
+  "total_domains": 21,
+  "total_feeds": 32,
   "feeds": {
+    "deccanherald.com": [
+      "https://www.deccanherald.com/stories.rss"
+    ],
     "eesanje.com": [
       "https://eesanje.com/home/feed/",
       "https://eesanje.com/feed/"
@@ -41,6 +44,12 @@
     ],
     "sahilonline.in": [
       "https://sahilonline.in/feed/posts"
+    ],
+    "sahilonline.org": [
+      "https://sahilonline.org/feed/posts"
+    ],
+    "samyukthakarnataka.com": [
+      "https://news.google.com/rss/search?q=site:samyukthakarnataka.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "sanjevani.com": [
       "https://sanjevani.com/feed/"

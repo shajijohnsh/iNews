@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "CH",
-  "total_domains": 53,
-  "total_feeds": 72,
+  "total_domains": 55,
+  "total_feeds": 74,
   "feeds": {
     "agrasamachar.com": [
       "https://www.agrasamachar.com/feeds/posts/default",
@@ -132,6 +132,9 @@
       "https://punjabinewsonline.com/?feed=rss2",
       "https://punjabinewsonline.com/?feed=rss2&page_id=38"
     ],
+    "punjabnewsline.com": [
+      "https://news.google.com/rss/search?q=site:punjabnewsline.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "punjabpost.in": [
       "https://punjabpost.in/welcome/feed"
     ],
@@ -166,6 +169,9 @@
     ],
     "teznews.com": [
       "https://teznews.com/feed/"
+    ],
+    "tribuneindia.com": [
+      "https://news.google.com/rss/search?q=site:tribuneindia.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "trthindi.com": [
       "https://www.trthindi.com/feed/rss.xml"

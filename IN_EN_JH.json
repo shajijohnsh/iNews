@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "JH",
-  "total_domains": 34,
-  "total_feeds": 48,
+  "total_domains": 35,
+  "total_feeds": 49,
   "feeds": {
     "agrasamachar.com": [
       "https://www.agrasamachar.com/feeds/posts/default",
@@ -87,6 +87,9 @@
     "pravakta.com": [
       "https://www.pravakta.com/homepage-fast-news/feed/",
       "https://www.pravakta.com/feed/"
+    ],
+    "ranchiexpress.com": [
+      "https://news.google.com/rss/search?q=site:ranchiexpress.com&hl=hi&gl=IN&ceid=IN:hi"
     ],
     "royalbulletin.in": [
       "https://royalbulletin.in/rss"

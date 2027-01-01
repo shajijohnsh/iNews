@@ -1,0 +1,30 @@
+{
+  "country_code": "GE",
+  "language_code": "KA",
+  "total_domains": 7,
+  "total_feeds": 8,
+  "feeds": {
+    "abkhazeti.info": [
+      "https://www.abkhazeti.info/feed/"
+    ],
+    "amerikiskhma.com": [
+      "https://www.amerikiskhma.com/api/"
+    ],
+    "maestro.ge": [
+      "https://www.maestro.ge/feed/"
+    ],
+    "megatv.ge": [
+      "https://megatv.ge/feed/"
+    ],
+    "obieqtivi.net": [
+      "https://www.obieqtivi.net/feed/"
+    ],
+    "rionitv.com": [
+      "https://rionitv.com/engine/rss.php"
+    ],
+    "trialeti.ge": [
+      "https://trialeti.ge/rss.xml",
+      "https://trialeti.ge/rss"
+    ]
+  }
+}

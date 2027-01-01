@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "AS",
   "state_code": "AS",
-  "total_domains": 12,
-  "total_feeds": 14,
+  "total_domains": 13,
+  "total_feeds": 17,
   "feeds": {
     "asomiyapratidin.in": [
       "https://www.asomiyapratidin.in/rss"
@@ -26,6 +26,11 @@
     ],
     "ganaadhikar.com": [
       "https://ganaadhikar.com/feed/"
+    ],
+    "newznow.in": [
+      "https://newznow.in/feed",
+      "https://newznow.in/en/feed/",
+      "https://newznow.in/hi/feed"
     ],
     "niyomiyabarta.com": [
       "https://niyomiyabarta.com/feed/"

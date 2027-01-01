@@ -1,0 +1,15 @@
+{
+  "country_code": "ET",
+  "language_code": "AM",
+  "total_domains": 2,
+  "total_feeds": 3,
+  "feeds": {
+    "ethiopia24news.com": [
+      "https://ethiopia24news.com/feed/rss",
+      "https://ethiopia24news.com/feed/atom"
+    ],
+    "ethiopians.com": [
+      "https://news.google.com/rss/search?q=site:ethiopians.com&hl=am&gl=ET&ceid=ET:am"
+    ]
+  }
+}

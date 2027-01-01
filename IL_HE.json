@@ -1,11 +1,14 @@
 {
   "country_code": "IL",
   "language_code": "HE",
-  "total_domains": 125,
-  "total_feeds": 331,
+  "total_domains": 133,
+  "total_feeds": 339,
   "feeds": {
     "1075.fm": [
       "https://1075.fm/feed/"
+    ],
+    "7kanal.co.il": [
+      "https://www.7kanal.co.il/Rss.aspx?act=.1"
     ],
     "a.kikar.co.il": [
       "https://a.kikar.co.il/v1/rss/articles/latest/rss2",
@@ -167,6 +170,9 @@
     "jewishagency.org": [
       "https://www.jewishagency.org/feed/"
     ],
+    "juif.org": [
+      "https://www.juif.org/rss/infos.rss"
+    ],
     "kipa.co.il": [
       "https://www.kipa.co.il/rss.xml",
       "http://www.kipa.co.il/feed/",
@@ -216,6 +222,9 @@
       "https://www.nadlancenter.co.il/rss/category/1766",
       "https://www.nadlancenter.co.il/rss/category/1768"
     ],
+    "nana10.co.il": [
+      "https://news.google.com/rss/search?q=site:nana10.co.il&hl=he&gl=IL&ceid=IL:he"
+    ],
     "new-techonline.com": [
       "https://www.new-techonline.com/category/latest-news/feed/",
       "https://www.new-techonline.com/feed/",
@@ -223,6 +232,9 @@
       "https://www.new-techonline.com/category/start-up/feed/",
       "https://www.new-techonline.com/category/new-tech-magazine/feed/",
       "https://www.new-techonline.com/category/new-tech-military-magazine/feed/"
+    ],
+    "news-israel.net": [
+      "https://www.news-israel.net/feed/"
     ],
     "news08.net": [
       "https://www.news08.net/feed/"
@@ -258,6 +270,9 @@
     "phr.org.il": [
       "https://www.phr.org.il/feed/"
     ],
+    "protocol.co.il": [
+      "https://protocol.co.il/feed/"
+    ],
     "prtfl.co.il": [
       "https://www.prtfl.co.il/feed"
     ],
@@ -285,11 +300,17 @@
     "rehovot.news": [
       "https://rehovot.news/feed/"
     ],
+    "semana.co.il": [
+      "https://semana.co.il/feed/"
+    ],
     "shakuf.co.il": [
       "https://shakuf.co.il/feed"
     ],
     "shavvim.co.il": [
       "https://shavvim.co.il/feed/"
+    ],
+    "sikurmemukad.com": [
+      "https://news.google.com/rss/search?q=site:sikurmemukad.com&hl=he&gl=IL&ceid=IL:he"
     ],
     "sponser.co.il": [
       "https://www.sponser.co.il/Content_rss_articles.aspx?CatId=7",
@@ -334,6 +355,9 @@
     "vgames.co.il": [
       "https://vgames.co.il/rss",
       "https://www.vgames.co.il/rss"
+    ],
+    "walla.co.il": [
+      "https://news.google.com/rss/search?q=site:walla.co.il&hl=he&gl=IL&ceid=IL:he"
     ],
     "www.aurora-israel.co.il": [
       "https://aurora-israel.co.il/feed/",

@@ -1,9 +1,12 @@
 {
   "country_code": "EC",
   "language_code": "EN",
-  "total_domains": 26,
-  "total_feeds": 52,
+  "total_domains": 31,
+  "total_feeds": 57,
   "feeds": {
+    "alainet.org": [
+      "https://news.google.com/rss/search?q=site:alainet.org&hl=es-419&gl=EC&ceid=EC:es"
+    ],
     "cronica.com.ec": [
       "https://cronica.com.ec/feed/"
     ],
@@ -65,11 +68,17 @@
       "https://www.eluniverso.com/rss/comunidad",
       "https://www.eluniverso.com/rss/cultura.xml"
     ],
+    "espectadorazogues.com": [
+      "https://news.google.com/rss/search?q=site:espectadorazogues.com&hl=en&gl=EC&ceid=EC:en"
+    ],
     "expreso.ec": [
       "https://www.expreso.ec/rss/home.xml"
     ],
     "extra.ec": [
       "https://www.extra.ec/rss/portada.xml"
+    ],
+    "fbradiobahia.com": [
+      "https://news.google.com/rss/search?q=site:fbradiobahia.com&hl=en&gl=EC&ceid=EC:en"
     ],
     "futbolecuador.com": [
       "https://www.futbolecuador.com/stories/rss"
@@ -101,6 +110,12 @@
     "ppelverdadero.com.ec": [
       "https://www.ppelverdadero.com.ec/feeds/posts/default",
       "https://www.ppelverdadero.com.ec/feeds/posts/default?alt=rss"
+    ],
+    "pressenza.com": [
+      "https://www.pressenza.com/feed/"
+    ],
+    "readmetro.com": [
+      "https://news.google.com/rss/search?q=site:readmetro.com&hl=es-419&gl=EC&ceid=EC:es"
     ],
     "teleamazonas.com": [
       "https://www.teleamazonas.com/rss/home.xml"

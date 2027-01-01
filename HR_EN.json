@@ -1,8 +1,8 @@
 {
   "country_code": "HR",
   "language_code": "EN",
-  "total_domains": 50,
-  "total_feeds": 143,
+  "total_domains": 53,
+  "total_feeds": 146,
   "feeds": {
     "034portal.hr": [
       "https://034portal.hr/rss.xml"
@@ -95,6 +95,9 @@
     "gloria.hr": [
       "https://www.gloria.hr/gl/feed"
     ],
+    "hina.hr": [
+      "https://news.google.com/rss/search?q=site:hina.hr&hl=hr&gl=HR&ceid=HR:hr"
+    ],
     "hrt.hr": [
       "https://feed.hrt.hr/rijeka/latest.xml",
       "https://feed.hrt.hr/sljeme/latest.xml",
@@ -120,6 +123,9 @@
     ],
     "krizevci.info": [
       "https://www.krizevci.info/feed/"
+    ],
+    "kronika.hr": [
+      "https://kronika.hr/feed/"
     ],
     "lidermedia.hr": [
       "https://lidermedia.hr/feed/"
@@ -160,6 +166,9 @@
     ],
     "novilist.hr": [
       "https://www.novilist.hr/feed/"
+    ],
+    "noviplamen.org": [
+      "https://noviplamen.org/feed/"
     ],
     "osijek031.com": [
       "https://www.osijek031.com/feed/",

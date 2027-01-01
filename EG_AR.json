@@ -1,8 +1,8 @@
 {
   "country_code": "EG",
   "language_code": "AR",
-  "total_domains": 34,
-  "total_feeds": 79,
+  "total_domains": 52,
+  "total_feeds": 99,
   "feeds": {
     "ahram.org.eg": [
       "https://news.google.com/rss/search?q=site:ahram.org.eg&hl=ar&gl=EG&ceid=EG:ar"
@@ -14,11 +14,20 @@
     "akhbarelyom.com": [
       "https://akhbarelyom.com/RSS/GetSectionNewsRSS/1?SectionID=37"
     ],
+    "alamelarab.com": [
+      "https://alamelarab.com/rss.xml"
+    ],
     "albawabhnews.com": [
       "https://news.google.com/rss/search?q=site:albawabhnews.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "alborsaanews.com": [
       "https://alborsaanews.com/feed"
+    ],
+    "algomhuria.gomhuriaonline.com": [
+      "https://algomhuria.gomhuriaonline.com/feed/"
+    ],
+    "alhwsabir.com": [
+      "https://alhwsabir.com/feed/"
     ],
     "almalnews.com": [
       "https://almalnews.com/feed/"
@@ -37,12 +46,23 @@
       "https://www.almasryalyoum.com/rss/rssfeeds?sectionId=57",
       "https://www.almasryalyoum.com/rss/rssfeeds?sectionId=9"
     ],
+    "alnaharegypt.com": [
+      "https://www.alnaharegypt.com/feed/",
+      "https://www.alnaharegypt.com/feed"
+    ],
     "alwafd.news": [
       "https://news.google.com/rss/search?q=site:alwafd.news&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "alwatanalarabi.com": [
+      "https://alwatanalarabi.com/feed/"
     ],
     "amwalalghad.com": [
       "https://amwalalghad.com/feed/",
       "https://amwalalghad.com/feed/atom/"
+    ],
+    "arabi21.com": [
+      "https://arabi21.com/feed/",
+      "https://arabi21.com/feed"
     ],
     "bbc.com": [
       "https://news.google.com/rss/search?q=site:bbc.com&hl=ar&gl=EG&ceid=EG:ar"
@@ -66,6 +86,9 @@
     "egyptindependent.com": [
       "https://news.google.com/rss/search?q=site:egyptindependent.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
+    "el-tareeq.net": [
+      "https://www.el-tareeq.net/feed/"
+    ],
     "elaosboa.com": [
       "https://www.elaosboa.com/feed/",
       "https://www.elaosboa.com/rss.asp"
@@ -73,6 +96,12 @@
     "elbalad.news": [
       "https://elbalad.news/rss.aspx",
       "https://www.elbalad.news/rss.aspx"
+    ],
+    "elkalimanews.com": [
+      "https://www.elkalimanews.com/rss.xml"
+    ],
+    "elmwatin.com": [
+      "https://news.google.com/rss/search?q=site:elmwatin.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "elwatannews.com": [
       "https://www.elwatannews.com/home/rssfeeds"
@@ -88,6 +117,15 @@
     "gate.ahram.org.eg": [
       "https://news.google.com/rss/search?q=site:gate.ahram.org.eg&hl=ar&gl=EG&ceid=EG:ar"
     ],
+    "gomhuriaonline.com": [
+      "https://news.google.com/rss/search?q=site:gomhuriaonline.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "koraplus.com": [
+      "https://news.google.com/rss/search?q=site:koraplus.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "lepetitjournal.com": [
+      "https://news.google.com/rss/search?q=site:lepetitjournal.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
     "madamasr.com": [
       "https://news.google.com/rss/search?q=site:madamasr.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
@@ -101,8 +139,20 @@
       "https://www.masrawy.com/rss/feed/211/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA",
       "https://www.masrawy.com/rss/feed/223/%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA"
     ],
+    "misrday.com": [
+      "https://news.google.com/rss/search?q=site:misrday.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
     "mubasher.info": [
       "https://news.google.com/rss/search?q=site:mubasher.info&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "niletc.tv": [
+      "https://news.google.com/rss/search?q=site:niletc.tv&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "progres.net.eg": [
+      "https://www.progres.net.eg/feed/"
+    ],
+    "qaliubiya.com": [
+      "https://news.google.com/rss/search?q=site:qaliubiya.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "rosaelyoussef.com": [
       "https://news.google.com/rss/search?q=site:rosaelyoussef.com&hl=ar&gl=EG&ceid=EG:ar"
@@ -126,6 +176,12 @@
     ],
     "slashweb.net.eg": [
       "https://slashweb.net.eg/feed/"
+    ],
+    "soutalmalaien.com": [
+      "https://news.google.com/rss/search?q=site:soutalmalaien.com&hl=ar&gl=EG&ceid=EG:ar"
+    ],
+    "suez-online.com": [
+      "https://news.google.com/rss/search?q=site:suez-online.com&hl=ar&gl=EG&ceid=EG:ar"
     ],
     "telexpresse.com": [
       "https://telexpresse.com/feed"

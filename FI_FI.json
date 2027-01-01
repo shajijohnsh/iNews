@@ -1,8 +1,8 @@
 {
   "country_code": "FI",
   "language_code": "FI",
-  "total_domains": 276,
-  "total_feeds": 605,
+  "total_domains": 287,
+  "total_feeds": 616,
   "feeds": {
     "aamuposti.fi": [
       "https://www.aamuposti.fi/feed/rss"
@@ -240,6 +240,9 @@
       "https://www.hs.fi/rss/maailma.xml",
       "https://www.hs.fi/rss/paakirjoitukset.xml"
     ],
+    "ilmajoki-lehti.fi": [
+      "https://www.ilmajoki-lehti.fi/feed/"
+    ],
     "ilmatieteenlaitos.fi": [
       "https://www.ilmatieteenlaitos.fi/api/news/tiedote/rss",
       "https://www.ilmatieteenlaitos.fi/api/news/uutinen/rss"
@@ -390,6 +393,9 @@
       "https://www.lapinkansa.fi/feedit/rss/managed-listing/lappi/",
       "https://www.lapinkansa.fi/feedit/rss/newest-free/"
     ],
+    "laukaa-konnevesi.fi": [
+      "https://www.laukaa-konnevesi.fi/feed/rss"
+    ],
     "lentoposti.fi": [
       "https://www.lentoposti.fi/lentoposti_rss.xml"
     ],
@@ -475,8 +481,14 @@
       "https://www.pelaaja.fi/feed/",
       "https://pelaaja.fi/rss/uusimmat.xml"
     ],
+    "pieksamaenlehti.fi": [
+      "https://www.pieksamaenlehti.fi/feed/rss"
+    ],
     "presidentti.fi": [
       "https://www.presidentti.fi/feed/"
+    ],
+    "pyhajarvensanomat.fi": [
+      "https://pyhajarvensanomat.fi/feed/"
     ],
     "radiohelsinki.fi": [
       "https://www.radiohelsinki.fi/feed/"
@@ -491,6 +503,9 @@
       "https://www.rakennuslehti.fi/feed/",
       "https://www.rakennuslehti.fi/feed/?area_id="
     ],
+    "rannikkoseudunsanomat.fi": [
+      "https://rannikkoseudunsanomat.fi/feed.xml"
+    ],
     "respawn.fi": [
       "https://respawn.fi/feed/"
     ],
@@ -499,6 +514,9 @@
     ],
     "salkunrakentaja.fi": [
       "https://www.salkunrakentaja.fi/feed/"
+    ],
+    "sampolehti.fi": [
+      "https://www.sampolehti.fi/feed/rss"
     ],
     "savonsanomat.fi": [
       "https://www.savonsanomat.fi/feed/rss"
@@ -509,6 +527,9 @@
     ],
     "seurakuntalainen.fi": [
       "https://www.seurakuntalainen.fi/feed/"
+    ],
+    "shl.fi": [
+      "https://shl.fi/feed/"
     ],
     "sijoittaja.fi": [
       "https://www.sijoittaja.fi/feed/",
@@ -607,6 +628,9 @@
     "turunseutusanomat.fi": [
       "https://turunseutusanomat.fi/feed/"
     ],
+    "turuntienoo.fi": [
+      "https://www.turuntienoo.fi/feed/rss"
+    ],
     "uimaliitto.fi": [
       "https://www.uimaliitto.fi/rss/?feed=1",
       "https://www.uimaliitto.fi/rss/?feed=2",
@@ -618,6 +642,9 @@
     ],
     "uudenkaupunginsanomat.fi": [
       "https://www.uudenkaupunginsanomat.fi/feed/"
+    ],
+    "uusiaika-lehti.fi": [
+      "https://www.uusiaika-lehti.fi/rss.xml"
     ],
     "uusimaa.fi": [
       "https://www.uusimaa.fi/feed/rss"
@@ -650,6 +677,9 @@
     "vihdinuutiset.fi": [
       "https://www.vihdinuutiset.fi/feed/rss"
     ],
+    "viispiikkinen.fi": [
+      "https://www.viispiikkinen.fi/feed/rss"
+    ],
     "viitasaarenseutu.fi": [
       "https://www.viitasaarenseutu.fi/feed/rss"
     ],
@@ -661,6 +691,9 @@
     ],
     "vuosaarilehti.fi": [
       "https://vuosaarilehti.fi/feed/"
+    ],
+    "warkaudenlehti.fi": [
+      "https://www.warkaudenlehti.fi/feed/rss"
     ],
     "wired.com": [
       "https://www.wired.com/feed/category/business/latest/rss",

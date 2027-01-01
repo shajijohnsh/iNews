@@ -2,9 +2,15 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "GJ",
-  "total_domains": 14,
-  "total_feeds": 24,
+  "total_domains": 22,
+  "total_feeds": 32,
   "feeds": {
+    "aajkaaldaily.com": [
+      "https://news.google.com/rss/search?q=site:aajkaaldaily.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "aankhodekhinews.com": [
+      "https://news.google.com/rss/search?q=site:aankhodekhinews.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "aaspassepaper.com": [
       "https://aaspassepaper.com/feed/"
     ],
@@ -22,6 +28,9 @@
       "https://gujaratmitra.in/feed/",
       "https://gujaratmitra.in/feed/atom/"
     ],
+    "gujaratplus.com": [
+      "https://gujaratplus.com/feed/"
+    ],
     "gujarattoday.in": [
       "https://gujarattoday.in/feed/"
     ],
@@ -30,6 +39,12 @@
     ],
     "iamgujarat.com": [
       "https://www.iamgujarat.com/langapi/sitemap/gstandrssfeed.xml"
+    ],
+    "janmabhoominewspapers.com": [
+      "https://news.google.com/rss/search?q=site:janmabhoominewspapers.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "kutchhuday.in": [
+      "https://news.google.com/rss/search?q=site:kutchhuday.in&hl=gu&gl=IN&ceid=IN:gu"
     ],
     "loksansar.in": [
       "https://www.loksansar.in/feed/"
@@ -47,8 +62,14 @@
       "https://www.news18.com/rss/politics.xml",
       "https://www.news18.com/rss/tech.xml"
     ],
+    "nobat.com": [
+      "https://news.google.com/rss/search?q=site:nobat.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "rakhewaldaily.com": [
       "https://rakhewaldaily.com/feed.xml"
+    ],
+    "sambhaav.com": [
+      "https://www.sambhaav.com/feed/"
     ],
     "sunvillasamachar.com": [
       "https://sunvillasamachar.com/home-2/feed/",
@@ -56,6 +77,9 @@
     ],
     "tv9gujarati.com": [
       "https://tv9gujarati.com/feed"
+    ],
+    "westerntimes.co.in": [
+      "https://news.google.com/rss/search?q=site:westerntimes.co.in&hl=en&gl=IN&ceid=IN:en"
     ]
   }
 }

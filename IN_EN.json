@@ -1,9 +1,25 @@
 {
   "country_code": "IN",
   "language_code": "EN",
-  "total_domains": 207,
-  "total_feeds": 688,
+  "total_domains": 396,
+  "total_feeds": 889,
   "feeds": {
+    "aajkaaldaily.com": [
+      "https://news.google.com/rss/search?q=site:aajkaaldaily.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "aajsamaaj.com": [
+      "https://www.aajsamaaj.com/feed/",
+      "https://www.aajsamaaj.com/web-stories/feed/"
+    ],
+    "aajtak.intoday.in": [
+      "https://news.google.com/rss/search?q=site:aajtak.intoday.in&hl=hi&gl=IN&ceid=IN:hi"
+    ],
+    "aankhodekhinews.com": [
+      "https://news.google.com/rss/search?q=site:aankhodekhinews.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "abclive.in": [
+      "https://abclive.in/api/rss"
+    ],
     "ad-hoc-news.de": [
       "https://www.ad-hoc-news.de/rss/ausland.xml",
       "https://www.ad-hoc-news.de/rss/corporate-news.xml",
@@ -11,8 +27,29 @@
       "https://www.ad-hoc-news.de/rss/unterhaltung.xml",
       "https://www.ad-hoc-news.de/rss/wirtschaft.xml"
     ],
+    "adinorsombad.in": [
+      "https://news.google.com/rss/search?q=site:adinorsombad.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "adyartimes.in": [
+      "https://adyartimes.in/feed/"
+    ],
     "afaqs.com": [
       "https://www.afaqs.com/rss"
+    ],
+    "agranews.com": [
+      "https://www.agranews.com/feed/"
+    ],
+    "agriwatch.com": [
+      "https://news.google.com/rss/search?q=site:agriwatch.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "ajirdainikbatori.com": [
+      "https://news.google.com/rss/search?q=site:ajirdainikbatori.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "ajitweekly.com": [
+      "https://news.google.com/rss/search?q=site:ajitweekly.com&hl=pa&gl=IN&ceid=IN:pa"
+    ],
+    "alldaymusic.club": [
+      "https://www.alldaymusic.club/feed.xml"
     ],
     "altnews.in": [
       "https://www.altnews.in/feed/"
@@ -27,12 +64,27 @@
       "https://aninews.in/rss/feed/category/tech/computers.xml",
       "https://aninews.in/rss/feed/category/tech/internet.xml"
     ],
+    "apnlive.com": [
+      "https://news.google.com/rss/search?q=site:apnlive.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "arunachal24.in": [
       "https://arunachal24.in/feed/",
       "https://arunachal24.in/web-stories/feed/"
     ],
+    "arunachalfront.info": [
+      "https://news.google.com/rss/search?q=site:arunachalfront.info&hl=en&gl=IN&ceid=IN:en"
+    ],
     "arunachaltimes.in": [
       "https://arunachaltimes.in/index.php/feed/"
+    ],
+    "athleticsindia.com": [
+      "https://athleticsindia.com/feed/"
+    ],
+    "auditbureau.org": [
+      "https://news.google.com/rss/search?q=site:auditbureau.org&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "aurangabadtimes.net": [
+      "https://news.google.com/rss/search?q=site:aurangabadtimes.net&hl=en&gl=IN&ceid=IN:en"
     ],
     "auto.economictimes.indiatimes.com": [
       "https://auto.economictimes.indiatimes.com/rss/topnews",
@@ -53,14 +105,39 @@
     "avenuemail.in": [
       "https://avenuemail.in/feed/"
     ],
+    "awazeuttarpradesh.com": [
+      "https://awazeuttarpradesh.com/feed/"
+    ],
+    "backily.com": [
+      "https://backily.com/rss.xml",
+      "https://backily.com/news/rss.xml"
+    ],
+    "bangaloremirror.indiatimes.com": [
+      "https://news.google.com/rss/search?q=site:bangaloremirror.indiatimes.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "bangla.ganashakti.co.in": [
+      "https://news.google.com/rss/search?q=site:bangla.ganashakti.co.in&hl=en&gl=IN&ceid=IN:en"
+    ],
     "bbc.com": [
       "https://www.bbc.com/culture/feed.rss",
       "https://www.bbc.com/future/feed.rss",
       "https://www.bbc.com/travel/feed.rss",
       "https://www.bbc.com/worklife/feed.rss"
     ],
+    "behindwoods.com": [
+      "https://news.google.com/rss/search?q=site:behindwoods.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "bestmediainfo.com": [
       "https://bestmediainfo.com/rss"
+    ],
+    "bestmediainfo.in": [
+      "https://news.google.com/rss/search?q=site:bestmediainfo.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "bhasha.ptinews.com": [
+      "https://news.google.com/rss/search?q=site:bhasha.ptinews.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "bihartimes.com": [
+      "https://news.google.com/rss/search?q=site:bihartimes.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "blog.epa.gov": [
       "https://blog.epa.gov/feed/",
@@ -81,6 +158,9 @@
       "https://blogs.nvidia.com/blog/tag/riva/feed/",
       "https://blogs.nvidia.com/blog/tag/sc25/feed/",
       "https://blogs.nvidia.com/feed/"
+    ],
+    "bombaynews.net": [
+      "https://news.google.com/rss/search?q=site:bombaynews.net&hl=en&gl=IN&ceid=IN:en"
     ],
     "booktrib.com": [
       "https://booktrib.com/feed/"
@@ -105,12 +185,18 @@
       "https://www.business-standard.com/rss/news-ians-150.rss",
       "https://www.business-standard.com/rss/politics-155.rss"
     ],
+    "businessandeconomy.org": [
+      "https://news.google.com/rss/search?q=site:businessandeconomy.org&hl=en&gl=IN&ceid=IN:en"
+    ],
     "businessnewsweek.in": [
       "https://businessnewsweek.in/feed/"
     ],
     "businesstoday.in": [
       "https://www.businesstoday.in/rssfeeds/?id=home",
       "https://www.businesstoday.in/rssfeeds?id=home"
+    ],
+    "businesswireindia.com": [
+      "https://news.google.com/rss/search?q=site:businesswireindia.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "businessworld.in": [
       "https://www.businessworld.in/rss/news-article.xml",
@@ -124,10 +210,17 @@
     "campusrecmag.com": [
       "https://campusrecmag.com/feed/"
     ],
+    "centralchronicle.com": [
+      "https://news.google.com/rss/search?q=site:centralchronicle.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "chess.com": [
       "https://www.chess.com/rss/news",
       "https://www.chess.com/es/rss/articles",
       "https://www.chess.com/rss/articles"
+    ],
+    "cityvillagenews.com": [
+      "https://cityvillagenews.com/feed/",
+      "https://cityvillagenews.com/web-stories/feed/"
     ],
     "clarionindia.net": [
       "https://clarionindia.net/feed/"
@@ -149,6 +242,9 @@
     "cosmeticsandtoiletries.com": [
       "https://www.cosmeticsandtoiletries.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D"
     ],
+    "counterview.net": [
+      "https://www.counterview.net/feeds/posts/default"
+    ],
     "covaimail.com": [
       "https://covaimail.com/feed/"
     ],
@@ -159,6 +255,9 @@
       "https://www.crictracker.com/feed",
       "https://www.crictracker.com/cricket-live-feeds/feed/"
     ],
+    "cryptotimes.io": [
+      "https://news.google.com/rss/search?q=site:cryptotimes.io&hl=en&gl=IN&ceid=IN:en"
+    ],
     "currentaffairs.adda247.com": [
       "https://currentaffairs.adda247.com/feed/",
       "https://currentaffairs.adda247.com/web-stories/feed/"
@@ -166,8 +265,44 @@
     "dailyexcelsior.com": [
       "https://www.dailyexcelsior.com/feed/"
     ],
+    "dailyindia.com": [
+      "https://news.google.com/rss/search?q=site:dailyindia.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "dailykesari.com": [
+      "https://news.google.com/rss/search?q=site:dailykesari.com&hl=mr&gl=IN&ceid=IN:mr"
+    ],
+    "dailyroshni.com": [
+      "https://news.google.com/rss/search?q=site:dailyroshni.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "dainikgomantak.com": [
+      "https://news.google.com/rss/search?q=site:dainikgomantak.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "dainiksandhyaprakash.com": [
+      "https://news.google.com/rss/search?q=site:dainiksandhyaprakash.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "dainiksaveratimes.org": [
+      "https://news.google.com/rss/search?q=site:dainiksaveratimes.org&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "dayafterindia.com": [
+      "https://dayafterindia.com/feed/"
+    ],
     "ddnews.gov.in": [
       "https://ddnews.gov.in/rss-feeds"
+    ],
+    "deccanchronicle.com": [
+      "https://news.google.com/rss/search?q=site:deccanchronicle.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "deccanherald.com": [
+      "https://www.deccanherald.com/stories.rss"
+    ],
+    "dehradunclassified.com": [
+      "https://news.google.com/rss/search?q=site:dehradunclassified.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "delvewire.com": [
+      "https://delvewire.com/feed.xml"
+    ],
+    "deshonnati.com": [
+      "https://news.google.com/rss/search?q=site:deshonnati.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "digit.in": [
       "https://www.digit.in/web-stories/feed/"
@@ -184,6 +319,9 @@
       "https://www.dnaindia.com/feeds/mumbai.xml",
       "https://www.dnaindia.com/feeds/scitech.xml"
     ],
+    "dottimes.in": [
+      "https://dottimes.in/feed"
+    ],
     "downtoearth.org.in": [
       "https://www.downtoearth.org.in/rss/all",
       "https://www.downtoearth.org.in/rss/india",
@@ -197,6 +335,18 @@
     "dtnext.in": [
       "https://www.dtnext.in/google_feeds.xml"
     ],
+    "e-pao.net": [
+      "https://news.google.com/rss/search?q=site:e-pao.net&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "easternmirrornagaland.com": [
+      "https://news.google.com/rss/search?q=site:easternmirrornagaland.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "echoofarunachal.in": [
+      "https://news.google.com/rss/search?q=site:echoofarunachal.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "echoofindia.com": [
+      "https://news.google.com/rss/search?q=site:echoofindia.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "economictimes.indiatimes.com": [
       "https://economictimes.indiatimes.com/news/morning-brief-podcast/rssfeeds/79263773.cms",
       "https://economictimes.indiatimes.com/rssfeeds/2146842.cms",
@@ -208,6 +358,15 @@
       "https://ehealth.eletsonline.com/category/news/blog/feed/",
       "https://ehealth.eletsonline.com/feed/",
       "https://ehealth.eletsonline.com/category/guest-blog/feed/"
+    ],
+    "elokasha.com": [
+      "https://news.google.com/rss/search?q=site:elokasha.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "elokprabha.com": [
+      "https://news.google.com/rss/search?q=site:elokprabha.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "emitpost.com": [
+      "https://emitpost.com/feed/"
     ],
     "en.krishakjagat.org": [
       "https://www.en.krishakjagat.org/feed/"
@@ -221,6 +380,9 @@
       "https://energy.economictimes.indiatimes.com/rss/topnews/oil-and-gas",
       "https://energy.economictimes.indiatimes.com/rss/topnews/power",
       "https://energy.economictimes.indiatimes.com/rss/news-in-brief"
+    ],
+    "enewsinsight.com": [
+      "https://news.google.com/rss/search?q=site:enewsinsight.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "enewstime.in": [
       "https://enewstime.in/feed"
@@ -251,6 +413,12 @@
       "https://www.epa.gov/feed/19429/rss.xml",
       "https://www.epa.gov/newsreleases/search/rss/field_press_office/headquarters"
     ],
+    "epaperhimalayadarpan.com": [
+      "https://news.google.com/rss/search?q=site:epaperhimalayadarpan.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "epw.in": [
+      "https://news.google.com/rss/search?q=site:epw.in&hl=en&gl=IN&ceid=IN:en"
+    ],
     "eurasiantimes.com": [
       "https://www.eurasiantimes.com/feed/"
     ],
@@ -269,6 +437,14 @@
       "https://factly.in/home-blog-style/feed/",
       "https://factly.in/feed/"
     ],
+    "feeds.bbci.co.uk": [
+      "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml"
+    ],
+    "feeds.feedburner.com": [
+      "https://feeds.feedburner.com/ndtvnews-top-stories",
+      "http://feeds.feedburner.com/ScrollinArticles.rss",
+      "http://feeds.feedburner.com/techgenyz"
+    ],
     "filmfare.com": [
       "https://www.filmfare.com/feeds/feeds.xml"
     ],
@@ -282,17 +458,42 @@
       "https://www.filmibeat.com/rss/english-ott-fb.xml",
       "https://www.filmibeat.com/rss/english-promotions-fb.xml"
     ],
+    "financialexpress.com": [
+      "https://news.google.com/rss/search?q=site:financialexpress.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "firstpost.com": [
+      "https://news.google.com/rss/search?q=site:firstpost.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "flauntweekly.com": [
+      "https://www.flauntweekly.com/feed/"
+    ],
     "fmiblog.com": [
       "https://www.fmiblog.com/feed/"
     ],
     "food.ndtv.com": [
       "https://feeds.feedburner.com/ndtvcooks-latest"
     ],
+    "forbesindia.com": [
+      "https://www.forbesindia.com/commonfeeds/v1/frb/rss/text.xml",
+      "https://www.forbesindia.com/commonfeeds/v1/frb/rss/audio.xml"
+    ],
     "freepressjournal.in": [
       "https://www.freepressjournal.in/stories.rss"
     ],
+    "freepresskashmir.news": [
+      "https://news.google.com/rss/search?q=site:freepresskashmir.news&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "ganashakti.com": [
+      "https://news.google.com/rss/search?q=site:ganashakti.com&hl=bn&gl=IN&ceid=IN:bn"
+    ],
+    "garhwalpost.in": [
+      "https://garhwalpost.in/feed/"
+    ],
     "gqindia.com": [
       "https://www.gqindia.com/feed/rss"
+    ],
+    "greatandhra.com": [
+      "https://www.greatandhra.com/feed/"
     ],
     "greaterkashmir.com": [
       "https://www.greaterkashmir.com/feed/",
@@ -303,6 +504,15 @@
       "https://groundreport.in/rss",
       "https://www.groundreport.in/feed/"
     ],
+    "gujarati.economictimes.indiatimes.com": [
+      "https://news.google.com/rss/search?q=site:gujarati.economictimes.indiatimes.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
+    "gujaratimidday.com": [
+      "https://news.google.com/rss/search?q=site:gujaratimidday.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "gujaratplus.com": [
+      "https://gujaratplus.com/feed/"
+    ],
     "gulistannewstv.com": [
       "https://gulistannewstv.com/feed/"
     ],
@@ -310,9 +520,15 @@
       "https://www.gulte.com/feed",
       "https://www.gulte.com/web-stories/feed"
     ],
+    "hamroprajashakti.com": [
+      "https://www.hamroprajashakti.com/feed/"
+    ],
     "hauterrfly.com": [
       "https://hauterrfly.com/feed/",
       "https://hauterrfly.com/web-stories/feed/"
+    ],
+    "headlinesindia.mapsofindia.com": [
+      "https://headlinesindia.mapsofindia.com/feed/"
     ],
     "health.economictimes.indiatimes.com": [
       "https://health.economictimes.indiatimes.com/rss/topnews",
@@ -323,6 +539,15 @@
       "https://health.economictimes.indiatimes.com/rss/topnews/finance",
       "https://health.economictimes.indiatimes.com/rss/topnews/health-it",
       "https://health.economictimes.indiatimes.com/rss/topnews/hospitals"
+    ],
+    "hindi.newslaundry.com": [
+      "https://news.google.com/rss/search?q=site:hindi.newslaundry.com&hl=hi&gl=IN&ceid=IN:hi"
+    ],
+    "hindi.sportskeeda.com": [
+      "https://api.sportskeeda.com/v3/feeds_v2/1414?limit=1000&response_type=w3c"
+    ],
+    "hindudesk.com": [
+      "https://hindudesk.com/feed/"
     ],
     "hindustantimes.com": [
       "https://www.hindustantimes.com/feeds/rss/latest/rssfeed.xml",
@@ -344,11 +569,30 @@
       "https://hospitality.economictimes.indiatimes.com/rss/operations/av",
       "https://hospitality.economictimes.indiatimes.com/rss/operations/hvac"
     ],
+    "ians.in": [
+      "https://news.google.com/rss/search?q=site:ians.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "ibtimes.co.in": [
+      "https://www.ibtimes.co.in/rss/feed"
+    ],
+    "ifp.co.in": [
+      "https://news.google.com/rss/search?q=site:ifp.co.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "impressivetimes.com": [
+      "https://impressivetimes.com/feed/"
+    ],
+    "inc42.com": [
+      "https://inc42.com/feed/",
+      "https://inc42.com/web-stories/feed/"
+    ],
     "india.mongabay.com": [
       "https://india.mongabay.com/feed/"
     ],
     "indianacapitalchronicle.com": [
       "https://indianacapitalchronicle.com/feed/"
+    ],
+    "indianewsgrid.com": [
+      "https://www.indianewsgrid.com/rss.xml"
     ],
     "indianexpress.com": [
       "https://indianexpress.com/section/entertainment/bollywood/top-10/feed/",
@@ -360,8 +604,14 @@
       "https://indianexpress.com/section/cities/ahmedabad/feed/",
       "https://indianexpress.com/section/cities/bangalore/feed/"
     ],
+    "indianotes.com": [
+      "https://indianotes.com/feed/"
+    ],
     "indiaretailing.com": [
       "https://www.indiaretailing.com/feed/"
+    ],
+    "indiasnews.net": [
+      "https://news.google.com/rss/search?q=site:indiasnews.net&hl=en&gl=IN&ceid=IN:en"
     ],
     "indiatimes.com": [
       "https://www.indiatimes.com/feeds/feeds.xml"
@@ -376,6 +626,12 @@
       "https://www.indiatoday.in/rss/1206551",
       "https://www.indiatoday.in/rss/1206577"
     ],
+    "indiatvnews.com": [
+      "https://api.indiatvnews.com/v3/en/gp7naGtJSQrs9oi/rss/topstory"
+    ],
+    "inextlive.com": [
+      "https://news.google.com/rss/search?q=site:inextlive.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "infra.economictimes.indiatimes.com": [
       "https://infra.economictimes.indiatimes.com/rss/topstories",
       "https://infra.economictimes.indiatimes.com/rss/lateststories",
@@ -386,28 +642,71 @@
       "https://infra.economictimes.indiatimes.com/rss/energy",
       "https://infra.economictimes.indiatimes.com/rss/logistics"
     ],
+    "ipanewspack.com": [
+      "https://ipanewspack.com/feed/"
+    ],
+    "jagatkranti.in": [
+      "https://www.jagatkranti.in/feed/"
+    ],
+    "jamejamshedonline.com": [
+      "https://news.google.com/rss/search?q=site:jamejamshedonline.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "janmabhoominewspapers.com": [
+      "https://news.google.com/rss/search?q=site:janmabhoominewspapers.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "jantakareporter.com": [
+      "https://www.jantakareporter.com/feed/"
+    ],
     "jknewstoday.com": [
       "https://jknewstoday.com/feed/"
+    ],
+    "jstor.org": [
+      "https://news.google.com/rss/search?q=site:jstor.org&hl=en&gl=IN&ceid=IN:en"
     ],
     "kalingatv.com": [
       "https://kalingatv.com/feed/",
       "https://kalingatv.com/webstories/feed/"
     ],
+    "kashmirherald.com": [
+      "https://news.google.com/rss/search?q=site:kashmirherald.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "keralakaumudi.com": [
       "https://keralakaumudi.com/rss/topstories"
+    ],
+    "khabarnonstop.com": [
+      "https://khabarnonstop.com/?feed=rss2",
+      "https://khabarnonstop.com/?feed=comments-rss2"
     ],
     "krishijagran.com": [
       "https://krishijagran.com/feeds/rss",
       "https://feeds.feedburner.com/krishijagran/latest"
     ],
+    "kutchhuday.in": [
+      "https://news.google.com/rss/search?q=site:kutchhuday.in&hl=gu&gl=IN&ceid=IN:gu"
+    ],
+    "kutchuday.in": [
+      "https://news.google.com/rss/search?q=site:kutchuday.in&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "livelaw.in": [
       "https://www.livelaw.in/google_feeds.xml"
+    ],
+    "livemint.com": [
+      "https://news.google.com/rss/search?q=site:livemint.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "localsamosa.com": [
       "https://www.localsamosa.com/rss"
     ],
+    "lokmat.news18.com": [
+      "https://news.google.com/rss/search?q=site:lokmat.news18.com&hl=mr&gl=IN&ceid=IN:mr"
+    ],
+    "lokprashna.com": [
+      "https://news.google.com/rss/search?q=site:lokprashna.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "lpu.in": [
       "https://www.lpu.in/blog/feed/"
+    ],
+    "makkalkural.net": [
+      "https://news.google.com/rss/search?q=site:makkalkural.net&hl=ta&gl=IN&ceid=IN:ta"
     ],
     "manufacturing.economictimes.indiatimes.com": [
       "https://manufacturing.economictimes.indiatimes.com/rss/topstories",
@@ -419,9 +718,18 @@
       "https://manufacturing.economictimes.indiatimes.com/rss/food-beverages",
       "https://manufacturing.economictimes.indiatimes.com/rss/hi-tech"
     ],
+    "mapmytimes.com": [
+      "https://mapmytimes.com/feed.xml"
+    ],
+    "marathi.thebetterindia.com": [
+      "https://marathi.thebetterindia.com/rss"
+    ],
     "maritime-executive.com": [
       "https://maritime-executive.com/articles.rss",
       "https://www.maritime-executive.com/articles.rss"
+    ],
+    "meaww.com": [
+      "https://meaww.com/home.rss"
     ],
     "mediabrief.com": [
       "https://mediabrief.com/feed/",
@@ -442,6 +750,12 @@
       "https://mercomindia.com/feed/",
       "https://www.mercomindia.com/feed"
     ],
+    "merinews.com": [
+      "https://news.google.com/rss/search?q=site:merinews.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "metrorailnews.in": [
+      "https://metrorailnews.in/feed/"
+    ],
     "mid-day.com": [
       "https://www.mid-day.com/Resources/midday/rss/news.xml",
       "https://www.mid-day.com/Resources/midday/rss/india-news.xml",
@@ -452,11 +766,29 @@
       "https://www.mid-day.com/Resources/midday/rss/culture.xml",
       "https://www.mid-day.com/Resources/midday/rss/food.xml"
     ],
+    "milap.com": [
+      "https://news.google.com/rss/search?q=site:milap.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "millenniumpost.in": [
       "https://www.millenniumpost.in/feed"
     ],
+    "mokokchungtimes.com": [
+      "https://mokokchungtimes.com/sitemap.rss"
+    ],
+    "moneycontrol.com": [
+      "https://news.google.com/rss/search?q=site:moneycontrol.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "morungexpress.com": [
       "https://www.morungexpress.com/feed"
+    ],
+    "mruc.net": [
+      "https://news.google.com/rss/search?q=site:mruc.net&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "mumbaimirror.com": [
+      "https://news.google.com/rss/search?q=site:mumbaimirror.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "mumbaimirror.indiatimes.com": [
+      "https://news.google.com/rss/search?q=site:mumbaimirror.indiatimes.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "mypunepulse.com": [
       "https://www.mypunepulse.com/feed/",
@@ -475,6 +807,9 @@
       "https://www.ncronline.org/taxonomy/term/1536/feed",
       "https://www.ncronline.org/taxonomy/term/98391/*/feed"
     ],
+    "neindia.com": [
+      "https://neindia.com/feed/"
+    ],
     "newindianexpress.com": [
       "https://www.newindianexpress.com/api/v1/collections/world.rss?id=171&getXmlFeed=true",
       "https://www.newindianexpress.com/Nation/rssfeed/?id=170&getXmlFeed=true",
@@ -485,6 +820,9 @@
       "https://www.newindianexpress.com/States/Kerala/rssfeed/?id=178&getXmlFeed=true",
       "https://www.newindianexpress.com/States/Tamil-Nadu/rssfeed/?id=177&getXmlFeed=true"
     ],
+    "newkerala.com": [
+      "https://www.newkerala.com/rss.xml"
+    ],
     "news.un.org": [
       "https://news.un.org/feed/subscribe/ar/news/all/rss.xml",
       "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
@@ -494,6 +832,10 @@
       "https://news.un.org/feed/subscribe/ar/news/topic/human-rights/feed/rss.xml",
       "https://news.un.org/feed/subscribe/ar/news/topic/sdgs/feed/rss.xml",
       "https://news.un.org/feed/subscribe/ar/news/topic/un-affairs/feed/rss.xml"
+    ],
+    "news.worldsnap.com": [
+      "https://news.worldsnap.com/feed",
+      "https://news.worldsnap.com/sitemap.rss"
     ],
     "news18.com": [
       "https://www.news18.com/rss/breaking-news.xml",
@@ -528,15 +870,33 @@
       "http://newsroom.accenture.com/news/rss.xml",
       "http://newsroom.accenture.com/rss.cfm?show_feed=true&section_id=0"
     ],
+    "newsx.com": [
+      "https://www.newsx.com/feed/"
+    ],
+    "newsy.in": [
+      "https://newsy.in/feed/"
+    ],
+    "nobat.com": [
+      "https://news.google.com/rss/search?q=site:nobat.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "northeasttoday.in": [
       "https://northeasttoday.in/feed/"
     ],
     "odishabytes.com": [
       "https://odishabytes.com/feed/"
     ],
+    "odishasamaya.com": [
+      "https://news.google.com/rss/search?q=site:odishasamaya.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "odishatv.in": [
       "https://odishatv.in/feed",
       "https://odishatv.in/rss"
+    ],
+    "oneindia.com": [
+      "https://www.oneindia.com/rss/news-fb.xml"
+    ],
+    "onlineindiannews.com": [
+      "https://www.onlineindiannews.com/feed/"
     ],
     "onmanorama.com": [
       "https://www.onmanorama.com/business/autos.rss.html",
@@ -548,10 +908,16 @@
       "https://www.onmanorama.com/news/world.feeds.onmrss.xml",
       "https://www.onmanorama.com/news/world.feeds.rss.xml"
     ],
+    "opindia.com": [
+      "https://news.google.com/rss/search?q=site:opindia.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "organiser.org": [
       "https://organiser.org/feed/",
       "https://organiser.org/rss-news/feed/",
       "https://organiser.org/international/intl-rss-news/feed/"
+    ],
+    "orissabarta.com": [
+      "https://news.google.com/rss/search?q=site:orissabarta.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "orissapost.com": [
       "https://www.orissapost.com/feed/"
@@ -570,26 +936,73 @@
       "https://pandaily.com/ne/feed/",
       "https://pandaily.com/pa/feed/"
     ],
+    "paperdna.ai": [
+      "https://paperdna.ai/rss.xml"
+    ],
     "peoplematters.in": [
       "https://www.peoplematters.in/feed.atom",
       "https://www.peoplematters.in/feed.rss"
     ],
+    "peoplesdemocracy.in": [
+      "https://peoplesdemocracy.in/rss.xml"
+    ],
     "playstationlifestyle.net": [
       "https://www.playstationlifestyle.net/feed/"
+    ],
+    "poknapham.in": [
+      "https://news.google.com/rss/search?q=site:poknapham.in&hl=en&gl=IN&ceid=IN:en"
     ],
     "pragativadi.com": [
       "https://pragativadi.com/feed/",
       "https://pragativadi.com/category/blog/feed/",
       "https://pragativadi.com/web-stories/feed/"
     ],
+    "prameyanews.com": [
+      "https://www.prameyanews.com/feed/",
+      "https://www.prameyanews.com/feed"
+    ],
+    "pratidinassam.com": [
+      "https://news.google.com/rss/search?q=site:pratidinassam.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "printweek.in": [
+      "https://news.google.com/rss/search?q=site:printweek.in&hl=en&gl=IN&ceid=IN:en"
+    ],
     "prittleprattlenews.com": [
       "https://www.prittleprattlenews.com/feed/"
+    ],
+    "prod-qt-images.s3.amazonaws.com": [
+      "https://prod-qt-images.s3.amazonaws.com/production/swarajya/feed.xml"
+    ],
+    "prokerala.com": [
+      "https://feeds.feedburner.com/PK/Horoscope",
+      "https://feeds.feedburner.com/TodaysAriesHoroscope"
+    ],
+    "ptinews.com": [
+      "https://news.google.com/rss/search?q=site:ptinews.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "punekarnews.in": [
       "https://www.punekarnews.in/feed/"
     ],
     "punemirror.com": [
       "https://punemirror.com/feed/"
+    ],
+    "punjab.news18.com": [
+      "https://news.google.com/rss/search?q=site:punjab.news18.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "punjabinfoline.com": [
+      "https://news.google.com/rss/search?q=site:punjabinfoline.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "punjabnewsexpress.com": [
+      "https://punjabnewsexpress.com/rss/latest-posts"
+    ],
+    "punjabnewsline.com": [
+      "https://news.google.com/rss/search?q=site:punjabnewsline.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "punjabnewstimes.com": [
+      "https://www.punjabnewstimes.com/rss"
+    ],
+    "ranchiexpress.com": [
+      "https://news.google.com/rss/search?q=site:ranchiexpress.com&hl=hi&gl=IN&ceid=IN:hi"
     ],
     "realty.economictimes.indiatimes.com": [
       "https://realty.economictimes.indiatimes.com/rss/topnews/technology",
@@ -600,6 +1013,12 @@
       "https://realty.economictimes.indiatimes.com/rss/topnews/commercial",
       "https://realty.economictimes.indiatimes.com/rss/topnews/hospitality",
       "https://realty.economictimes.indiatimes.com/rss/topnews/industry"
+    ],
+    "rediff.com": [
+      "https://www.rediff.com/rss.xml"
+    ],
+    "republicworld.com": [
+      "https://news.google.com/rss/search?q=site:republicworld.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "retail.economictimes.indiatimes.com": [
       "https://retail.economictimes.indiatimes.com/rss/topnews",
@@ -614,8 +1033,38 @@
     "risingkashmir.com": [
       "https://risingkashmir.com/feed/"
     ],
+    "rnews1.com": [
+      "https://www.rnews1.com/rss.xml"
+    ],
+    "sahafat.in": [
+      "https://news.google.com/rss/search?q=site:sahafat.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "sahilonline.org": [
+      "https://sahilonline.org/feed/posts"
+    ],
+    "sambhaav.com": [
+      "https://www.sambhaav.com/feed/"
+    ],
+    "samyukthakarnataka.com": [
+      "https://news.google.com/rss/search?q=site:samyukthakarnataka.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "sanmarg.in": [
+      "https://news.google.com/rss/search?q=site:sanmarg.in&hl=en&gl=IN&ceid=IN:en"
+    ],
     "sarkariexam.com": [
       "https://www.sarkariexam.com/feed"
+    ],
+    "science.thewire.in": [
+      "https://science.thewire.in/feed/"
+    ],
+    "sebi.gov.in": [
+      "https://news.google.com/rss/search?q=site:sebi.gov.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "sentinelassam.com": [
+      "https://www.sentinelassam.com/stories.rss"
+    ],
+    "sikkimexpress.com": [
+      "https://news.google.com/rss/search?q=site:sikkimexpress.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "sitemap.mpp.atexcloud.io": [
       "https://sitemap.mpp.atexcloud.io/sitemaps/mathrubhumien/rss"
@@ -627,12 +1076,33 @@
     "socialsamosa.com": [
       "https://www.socialsamosa.com/rss"
     ],
+    "sportskeeda.com": [
+      "https://api.sportskeeda.com/v3/feeds_v2/1414?limit=1000&response_type=w3c"
+    ],
     "sportstar.thehindu.com": [
       "https://sportstar.thehindu.com/feeder/default.rss"
+    ],
+    "sumanasa.com": [
+      "https://news.google.com/rss/search?q=site:sumanasa.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "sundayguardianlive.com": [
       "https://sundayguardianlive.com/feed",
       "https://sundayguardianlive.com/feed/atom/"
+    ],
+    "suprovat.com": [
+      "https://news.google.com/rss/search?q=site:suprovat.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "suryaa.com": [
+      "https://news.google.com/rss/search?q=site:suryaa.com&hl=te&gl=IN&ceid=IN:te"
+    ],
+    "swarajyamag.com": [
+      "https://news.google.com/rss/search?q=site:swarajyamag.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "tamilmurasu.org": [
+      "https://news.google.com/rss/search?q=site:tamilmurasu.org&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "targetit.com.bd": [
+      "https://news.google.com/rss/search?q=site:targetit.com.bd&hl=en&gl=IN&ceid=IN:en"
     ],
     "taxscan.in": [
       "https://www.taxscan.in/feed/",
@@ -648,13 +1118,28 @@
       "https://tech.hindustantimes.com/rss/tv/news",
       "https://tech.hindustantimes.com/rss/laptops-pc"
     ],
+    "techverma.com": [
+      "https://www.techverma.com/feed/"
+    ],
+    "tehelka.com": [
+      "https://tehelka.com/feed/"
+    ],
     "telanganatoday.com": [
       "https://telanganatoday.com/blog/feed",
       "https://telanganatoday.com/feed"
     ],
+    "telanganatribune.com": [
+      "https://www.telanganatribune.com/feed/"
+    ],
     "telecomtalk.info": [
       "https://telecomtalk.info/feed/",
       "https://telecomtalk.info/web-stories/feed/"
+    ],
+    "telegraphindia.com": [
+      "https://news.google.com/rss/search?q=site:telegraphindia.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "telugupeople.com": [
+      "https://news.google.com/rss/search?q=site:telugupeople.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "thebetterindia.com": [
       "https://thebetterindia.com/topics/inspirational/feed/",
@@ -666,6 +1151,18 @@
       "https://thebetterindia.com/tags/feed-the-souls/feed/",
       "https://thebetterindia.com/visual-stories/feed/"
     ],
+    "thecomicstoday.com": [
+      "https://www.thecomicstoday.com/rss.xml"
+    ],
+    "thediplomatindia.com": [
+      "https://thediplomatindia.com/feed/"
+    ],
+    "thehansindia.com": [
+      "https://news.google.com/rss/search?q=site:thehansindia.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "thehawk.in": [
+      "https://news.google.com/rss/search?q=site:thehawk.in&hl=en&gl=IN&ceid=IN:en"
+    ],
     "thehindu.com": [
       "https://www.thehindu.com/business/Economy/?service=rss",
       "https://www.thehindu.com/business/feeder/default.rss",
@@ -676,12 +1173,25 @@
       "https://www.thehindu.com/news/international/feeder/default.rss",
       "https://www.thehindu.com/?service=rss"
     ],
+    "thehindubusinessline.com": [
+      "https://www.thehindubusinessline.com/feeder/default.rss"
+    ],
+    "thehitavada.com": [
+      "https://news.google.com/rss/search?q=site:thehitavada.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "thehourbrief.com": [
+      "https://news.google.com/rss/search?q=site:thehourbrief.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "thejharkhandstory.co.in": [
       "https://thejharkhandstory.co.in/feed/",
       "https://thejharkhandstory.co.in/category/blog/feed/"
     ],
     "thekashmirhorizon.com": [
       "https://thekashmirhorizon.com/feed/"
+    ],
+    "thekextimes.com": [
+      "https://thekextimes.com/feed.xml",
+      "https://thekextimes.com/atom.xml"
     ],
     "thelivenagpur.com": [
       "https://thelivenagpur.com/feed/",
@@ -693,6 +1203,9 @@
       "https://thenewsmill.com/web-stories/feed/",
       "https://feeds.feedburner.com/thenewsmill"
     ],
+    "thenewsminute.com": [
+      "https://www.thenewsminute.com/stories.rss"
+    ],
     "theprint.in": [
       "https://theprint.in/feed/",
       "https://theprint.in/category/defence/feed/",
@@ -700,8 +1213,29 @@
       "https://theprint.in/tag/mental-health/feed/",
       "https://theprint.in/web-stories/feed/"
     ],
+    "thesamaja.com": [
+      "https://news.google.com/rss/search?q=site:thesamaja.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "thesamata.in": [
+      "https://news.google.com/rss/search?q=site:thesamata.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "thesangaiexpress.com": [
+      "https://news.google.com/rss/search?q=site:thesangaiexpress.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "theshillongtimes.com": [
       "https://theshillongtimes.com/feed/"
+    ],
+    "thesouthfirst.com": [
+      "https://thesouthfirst.com/feed/"
+    ],
+    "thesportsmirror.com": [
+      "https://www.thesportsmirror.com/feed/"
+    ],
+    "thestatesman.com": [
+      "https://news.google.com/rss/search?q=site:thestatesman.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "theveritas.in": [
+      "https://news.google.com/rss/search?q=site:theveritas.in&hl=en&gl=IN&ceid=IN:en"
     ],
     "theweek.in": [
       "https://www.theweek.in/news/health.rss.html",
@@ -713,9 +1247,24 @@
       "https://www.theweek.in/news/sports.rss.html",
       "https://www.theweek.in/news/entertainment.rss.html"
     ],
+    "thewire.in": [
+      "https://news.google.com/rss/search?q=site:thewire.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "thisismyindia.com": [
+      "https://news.google.com/rss/search?q=site:thisismyindia.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "tibettimes.net": [
+      "https://tibettimes.net/feed/"
+    ],
     "timesbull.com": [
       "https://www.timesbull.com/feed",
       "https://www.timesbull.com/web-stories/feed"
+    ],
+    "timesnow.tv": [
+      "https://news.google.com/rss/search?q=site:timesnow.tv&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "timesnownews.com": [
+      "https://news.google.com/rss/search?q=site:timesnownews.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "timesofindia.indiatimes.com": [
       "https://timesofindia.indiatimes.com/blogs/feed/defaultrss",
@@ -741,6 +1290,15 @@
       "https://www.travelandleisureasia.com/global/feed/",
       "https://www.travelandleisureasia.com/in/feed/"
     ],
+    "tribuneindia.com": [
+      "https://news.google.com/rss/search?q=site:tribuneindia.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "tripurainfo.com": [
+      "https://news.google.com/rss/search?q=site:tripurainfo.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "tripuratimes.com": [
+      "https://tripuratimes.com/rss.xml"
+    ],
     "uccricket.live": [
       "https://uccricket.live/feed/",
       "https://uccricket.live/web-stories/feed/"
@@ -748,9 +1306,15 @@
     "udayavani.com": [
       "https://www.udayavani.com/feed"
     ],
+    "uniindia.com": [
+      "https://www.uniindia.com/rss"
+    ],
     "urbanacres.in": [
       "https://urbanacres.in/feed/",
       "https://urbanacres.in/web-stories/feed/"
+    ],
+    "vanglaini.org": [
+      "https://news.google.com/rss/search?q=site:vanglaini.org&hl=en&gl=IN&ceid=IN:en"
     ],
     "vantagecircle.com": [
       "https://www.vantagecircle.com/de/blog/rss/",
@@ -761,9 +1325,24 @@
       "https://www.vogue.in/feed/rss",
       "https://www.vogue.in/feed/articles/rss"
     ],
+    "voiceofassam.com": [
+      "https://voiceofassam.com/feed/"
+    ],
+    "voiceofsikkim.com": [
+      "https://www.voiceofsikkim.com/feed/"
+    ],
+    "w3newspapers.com": [
+      "https://news.google.com/rss/search?q=site:w3newspapers.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "webdunia.com": [
+      "https://news.google.com/rss/search?q=site:webdunia.com&hl=hi&gl=IN&ceid=IN:hi"
+    ],
     "weeklyvoice.com": [
       "https://weeklyvoice.com/feed/",
       "https://weeklyvoice.com/web-stories/feed/"
+    ],
+    "westerntimes.co.in": [
+      "https://news.google.com/rss/search?q=site:westerntimes.co.in&hl=en&gl=IN&ceid=IN:en"
     ],
     "wrex.com": [
       "https://www.wrex.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",

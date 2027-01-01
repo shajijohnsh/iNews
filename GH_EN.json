@@ -1,8 +1,8 @@
 {
   "country_code": "GH",
   "language_code": "EN",
-  "total_domains": 109,
-  "total_feeds": 285,
+  "total_domains": 127,
+  "total_feeds": 303,
   "feeds": {
     "3news.com": [
       "https://3news.com/feed.xml",
@@ -83,6 +83,12 @@
       "https://businessden.com/feed/",
       "https://businessden.com/blog/feed/"
     ],
+    "businessghana.com": [
+      "https://news.google.com/rss/search?q=site:businessghana.com&hl=en&gl=GH&ceid=GH:en"
+    ],
+    "buzzghana.com": [
+      "https://news.google.com/rss/search?q=site:buzzghana.com&hl=en&gl=GH&ceid=GH:en"
+    ],
     "cdn.ghanaweb.com": [
       "https://cdn.ghanaweb.com/feed/newsfeed.xml"
     ],
@@ -120,6 +126,9 @@
       "https://www.fox2detroit.com/rss/tags/news,the-interview",
       "https://www.fox2detroit.com/rss/tags/politics"
     ],
+    "gbcghana.com": [
+      "https://www.gbcghana.com/rss.xml"
+    ],
     "gbcghanaonline.com": [
       "https://www.gbcghanaonline.com/feed/"
     ],
@@ -133,9 +142,18 @@
     "ghanabusinessnews.com": [
       "https://www.ghanabusinessnews.com/feed/"
     ],
+    "ghanadistricts.com": [
+      "https://news.google.com/rss/search?q=site:ghanadistricts.com&hl=en&gl=GH&ceid=GH:en"
+    ],
+    "ghanaguardian.com": [
+      "https://news.google.com/rss/search?q=site:ghanaguardian.com&hl=en&gl=GH&ceid=GH:en"
+    ],
     "ghanaiantimes.com.gh": [
       "https://ghanaiantimes.com.gh/feed/",
       "https://www.ghanaiantimes.com.gh/feed/"
+    ],
+    "ghanamma.com": [
+      "https://www.ghanamma.com/feed/"
     ],
     "ghananewspage.com": [
       "https://ghananewspage.com/home/feed/",
@@ -161,6 +179,9 @@
     "ghpage.com": [
       "https://www.ghpage.com/feed/"
     ],
+    "ghstandard.com": [
+      "https://ghstandard.com/feed/"
+    ],
     "glitzafrica.com": [
       "https://www.glitzafrica.com/feed"
     ],
@@ -172,6 +193,9 @@
     ],
     "graphic.com.gh": [
       "https://www.graphic.com.gh/news.feed?type=rss"
+    ],
+    "graphicnewsplus.com": [
+      "https://news.google.com/rss/search?q=site:graphicnewsplus.com&hl=en&gl=GH&ceid=GH:en"
     ],
     "harlemworldmagazine.com": [
       "https://www.harlemworldmagazine.com/feed/"
@@ -186,11 +210,17 @@
       "https://blog.inshorts.com/category/announcements/feed/",
       "https://blog.inshorts.com/category/careers/feed/"
     ],
+    "kessbenfm.com": [
+      "https://news.google.com/rss/search?q=site:kessbenfm.com&hl=en&gl=GH&ceid=GH:en"
+    ],
     "lonelyplanet.com": [
       "https://www.lonelyplanet.com/articles/feature/feed"
     ],
     "medicalnewstoday.com": [
       "https://www.medicalnewstoday.com/news/feed.rss"
+    ],
+    "metrotvonline.com": [
+      "https://news.google.com/rss/search?q=site:metrotvonline.com&hl=en&gl=GH&ceid=GH:en"
     ],
     "mint.gov.gh": [
       "https://www.mint.gov.gh/feed/"
@@ -283,6 +313,9 @@
       "http://opiniojuris.org/2013/11/08/opinio-juris-podcast-arguments-bond-v-united-states/feed/",
       "http://feeds2.feedburner.com/opiniojurisfeed"
     ],
+    "otecfmghana.com": [
+      "https://otecfmghana.com/feed/"
+    ],
     "peacefmonline.com": [
       "https://peacefmonline.com/pages/news.xml",
       "https://www.peacefmonline.com/pages/news.xml"
@@ -295,6 +328,9 @@
       "https://www.pulse.com.gh/rss",
       "https://www.pulse.com.gh/rss-articles.xml"
     ],
+    "radiogold905.com": [
+      "https://www.radiogold905.com/feed/"
+    ],
     "rss.modernghana.com": [
       "https://rss.modernghana.com/"
     ],
@@ -304,6 +340,9 @@
     "stupiddope.com": [
       "https://stupiddope.com/feed/"
     ],
+    "theaccradailymail.com": [
+      "https://theaccradailymail.com/feed/"
+    ],
     "thebftonline.com": [
       "https://thebftonline.com/feed/",
       "https://thebftonline.com/tag/time-is-running-out-to-help-africa-feed-itself/feed/"
@@ -311,6 +350,15 @@
     "thechronicle.com.gh": [
       "https://thechronicle.com.gh/home-16/feed/",
       "https://thechronicle.com.gh/feed/"
+    ],
+    "thefindernews.com": [
+      "https://thefindernews.com/feed/"
+    ],
+    "theheraldghana.com": [
+      "https://news.google.com/rss/search?q=site:theheraldghana.com&hl=en&gl=GH&ceid=GH:en"
+    ],
+    "thestatesmanonline.com": [
+      "https://thestatesmanonline.com/feed/"
     ],
     "thisdaylive.com": [
       "https://www.thisdaylive.com/index.php/feed/",
@@ -329,8 +377,14 @@
     "todaygh.com": [
       "https://www.todaygh.com/feed/"
     ],
+    "ultimatefmonline.com": [
+      "https://ultimatefmonline.com/rss.xml"
+    ],
     "unionrayo.com": [
       "https://unionrayo.com/feed/"
+    ],
+    "universnewsroom.com": [
+      "https://www.universnewsroom.com/feed/"
     ],
     "wbls.com": [
       "https://www.wbls.com/feed/"

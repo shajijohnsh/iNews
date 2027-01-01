@@ -1,12 +1,15 @@
 {
   "country_code": "IL",
   "language_code": "AR",
-  "total_domains": 1,
-  "total_feeds": 2,
+  "total_domains": 2,
+  "total_feeds": 3,
   "feeds": {
     "mofa.gov.iq": [
       "https://www.mofa.gov.iq/feed",
       "https://mofa.gov.iq/ar/feed/"
+    ],
+    "sonara.net": [
+      "https://sonara.net/feed/"
     ]
   }
 }

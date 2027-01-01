@@ -1,8 +1,8 @@
 {
   "country_code": "FR",
   "language_code": "FR",
-  "total_domains": 523,
-  "total_feeds": 1664,
+  "total_domains": 614,
+  "total_feeds": 1759,
   "feeds": {
     "20minutes.fr": [
       "https://www.20minutes.fr/feeds/rss-une.xml",
@@ -32,8 +32,14 @@
     "actuelmoyenage.blogs.liberation.fr": [
       "http://actuelmoyenage.blogs.liberation.fr/feeds/"
     ],
+    "adcf.org": [
+      "https://www.adcf.org/feed/"
+    ],
     "afd.fr": [
       "https://www.afd.fr/fr/rss.xml"
+    ],
+    "affiches.fr": [
+      "https://www.affiches.fr/feed/"
     ],
     "afp.com": [
       "https://www.afp.com/en/actus/afp_communique/all/feed",
@@ -82,10 +88,19 @@
     "annette.blogs.liberation.fr": [
       "http://annette.blogs.liberation.fr/feeds/"
     ],
+    "antilla-martinique.com": [
+      "https://antilla-martinique.com/feed/"
+    ],
+    "aoc.media": [
+      "https://aoc.media/feed/"
+    ],
     "api.blast-info.fr": [
       "https://api.blast-info.fr/rss.xml",
       "https://api.blast-info.fr/rss_articles.xml",
       "https://api.blast-info.fr/rss_emissions.xml"
+    ],
+    "ariase.com": [
+      "https://www.ariase.com/blog/rss.xml"
     ],
     "artcena.fr": [
       "https://www.artcena.fr/rss.xml"
@@ -114,6 +129,12 @@
       "https://www.bagneux92.fr/79/flux-rss-de-l-agenda.xml",
       "https://www.bagneux92.fr/?format=feed&type=atom",
       "https://www.bagneux92.fr/?format=feed&type=rss"
+    ],
+    "barnanews.com": [
+      "https://news.google.com/rss/search?q=site:barnanews.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
+    "basketusa.com": [
+      "https://www.basketusa.com/feed/"
     ],
     "bfmtv.com": [
       "https://www.bfmtv.com/rss/news-24-7/",
@@ -180,6 +201,9 @@
     ],
     "bobines.blogs.liberation.fr": [
       "http://bobines.blogs.liberation.fr/feeds/"
+    ],
+    "booska-p.com": [
+      "https://www.booska-p.com/feed/"
     ],
     "bourgogne.sgen-cfdt.fr": [
       "http://bourgogne.sgen-cfdt.fr/feed/"
@@ -343,6 +367,9 @@
     "courrier-du-caire.blogs.liberation.fr": [
       "http://courrier-du-caire.blogs.liberation.fr/feeds/"
     ],
+    "courrierdeuropecentrale.fr": [
+      "https://courrierdeuropecentrale.fr/feed/"
+    ],
     "courrierinternational.com": [
       "https://www.courrierinternational.com/feed/all/rss.xml",
       "https://www.courrierinternational.com/feed/category/6260/rss.xml",
@@ -352,6 +379,9 @@
       "https://www.courrierinternational.com/feed/rubrique/expat/rss.xml",
       "https://www.courrierinternational.com/feed/rubrique/france/rss.xml",
       "https://www.courrierinternational.com/feed/rubrique/geopolitique/rss.xml"
+    ],
+    "cqfd-journal.org": [
+      "https://cqfd-journal.org/spip.php?page=backend"
     ],
     "cryptonaute.fr": [
       "https://cryptonaute.fr/feed/"
@@ -367,12 +397,18 @@
       "https://www.decideo.fr/index.php?preaction=rss",
       "https://www.decideo.fr/xml/syndication.rss"
     ],
+    "democrate-aisne.fr": [
+      "https://democrate-aisne.fr/feed/"
+    ],
     "demotivateur.fr": [
       "https://www.demotivateur.fr/news.rss",
       "https://www.demotivateur.fr/food.rss"
     ],
     "dijon-actualites.fr": [
       "https://dijon-actualites.fr/feed/"
+    ],
+    "direct-montpellier-plus.com": [
+      "https://news.google.com/rss/search?q=site:direct-montpellier-plus.com&hl=fr&gl=FR&ceid=FR:fr"
     ],
     "dna.fr": [
       "https://www.dna.fr/rss"
@@ -394,6 +430,12 @@
     "e.sport.fr": [
       "https://e.sport.fr/feed"
     ],
+    "echosplus.com": [
+      "https://echosplus.com/feed/"
+    ],
+    "eclaireurdugatinais.com": [
+      "https://news.google.com/rss/search?q=site:eclaireurdugatinais.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
     "ecologie.gouv.fr": [
       "https://www.ecologie.gouv.fr/rss.xml",
       "https://www.ecologie.gouv.fr/rss-presse.xml",
@@ -411,6 +453,9 @@
       "https://www.ecommercemag.fr/rss/marketing-1221.xml",
       "https://www.ecommercemag.fr/rss/methodologie-1247.xml"
     ],
+    "econostrum.info": [
+      "https://econostrum.info/feed/"
+    ],
     "ecoreseau.fr": [
       "https://www.ecoreseau.fr/feed"
     ],
@@ -420,6 +465,12 @@
     ],
     "egalites.blogs.liberation.fr": [
       "http://egalites.blogs.liberation.fr/feeds/"
+    ],
+    "eklecty-city.fr": [
+      "https://www.eklecty-city.fr/feed/"
+    ],
+    "elucid.media": [
+      "https://elucid.media/feed"
     ],
     "elysee.fr": [
       "https://www.elysee.fr/feed"
@@ -478,6 +529,9 @@
       "https://f1only.fr/gp-f1-italie/feed/gn",
       "https://f1only.fr/gp-f1-las-vegas/feed/gn"
     ],
+    "fakirpresse.info": [
+      "https://fakirpresse.info/feed/"
+    ],
     "famillechretienne.fr": [
       "https://www.famillechretienne.fr/rss/1/cible_principale",
       "https://www.famillechretienne.fr/rss/18/cible_principale",
@@ -516,6 +570,9 @@
       "https://feeds.leparisien.fr/leparisien/rss/faits-divers",
       "https://feeds.leparisien.fr/leparisien/rss/futurs"
     ],
+    "fflose.com": [
+      "https://fflose.com/feed/"
+    ],
     "filiere-3e.fr": [
       "https://www.filiere-3e.fr/feed/"
     ],
@@ -530,6 +587,12 @@
     ],
     "forbes.fr": [
       "https://www.forbes.fr/feed/"
+    ],
+    "fr.lebriefpatrimonial.fr": [
+      "https://fr.lebriefpatrimonial.fr/rss.xml"
+    ],
+    "francaisaletranger.fr": [
+      "https://www.francaisaletranger.fr/feed/"
     ],
     "france24.com": [
       "https://www.france24.com/en/business-tech/rss",
@@ -548,6 +611,9 @@
       "https://france3-regions.blog.francetvinfo.fr/cote-chateaux/feed",
       "https://france3-regions.blog.francetvinfo.fr/numerique-midi-pyrenees/feed",
       "https://france3-regions.blog.francetvinfo.fr/midi-pyrenees-politiques-france3/feed"
+    ],
+    "france3-regions.franceinfo.fr": [
+      "https://news.google.com/rss/search?q=site:france3-regions.franceinfo.fr&hl=fr&gl=FR&ceid=FR:fr"
     ],
     "francebleu.fr": [
       "https://www.francebleu.fr/rss/maine/a-la-une.xml",
@@ -588,6 +654,9 @@
       "https://www.francetvinfo.fr/internet.rss",
       "https://www.francetvinfo.fr/monde.rss",
       "https://www.francetvinfo.fr/monde/asie.rss"
+    ],
+    "frandroid.com": [
+      "https://www.frandroid.com/feed"
     ],
     "frenchweb.fr": [
       "https://www.frenchweb.fr/feed",
@@ -635,6 +704,12 @@
     "handicap.gouv.fr": [
       "https://handicap.gouv.fr/spip.php?page=backend"
     ],
+    "hanslucas.com": [
+      "https://hanslucas.com/rss"
+    ],
+    "hautanjou.fr": [
+      "https://news.google.com/rss/search?q=site:hautanjou.fr&hl=fr&gl=FR&ceid=FR:fr"
+    ],
     "hbrfrance.fr": [
       "https://www.hbrfrance.fr/accueil/feed/",
       "http://www.hbrfrance.fr/category/digital-2/feed/",
@@ -678,6 +753,9 @@
     "humeursnoires.blogs.liberation.fr": [
       "http://humeursnoires.blogs.liberation.fr/feeds/"
     ],
+    "hypernewsletter.fr": [
+      "https://news.google.com/rss/search?q=site:hypernewsletter.fr&hl=fr&gl=FR&ceid=FR:fr"
+    ],
     "i-fle.univ-nantes.fr": [
       "https://i-fle.univ-nantes.fr/adminsite/webservices/export_rss.jsp?NOMBRE=10&CODE_RUBRIQUE=IRFFLE&LANGUE=0"
     ],
@@ -696,11 +774,23 @@
     "ineris.fr": [
       "https://www.ineris.fr/fr/flux-rss"
     ],
+    "influenth.com": [
+      "https://www.influenth.com/feed/"
+    ],
     "info-tours.fr": [
       "https://info-tours.fr/feed/"
     ],
+    "info.fr": [
+      "https://info.fr/feed/"
+    ],
     "infoccitanie.fr": [
       "https://infoccitanie.fr/feed/"
+    ],
+    "infoceane.com": [
+      "https://www.infoceane.com/feed/"
+    ],
+    "informatiquenews.fr": [
+      "https://www.informatiquenews.fr/feed"
     ],
     "infotravel.fr": [
       "https://www.infotravel.fr/feed/"
@@ -745,6 +835,9 @@
     "itforbusiness.fr": [
       "https://www.itforbusiness.fr/feed"
     ],
+    "jai-un-pote-dans-la.com": [
+      "https://jai-un-pote-dans-la.com/feed/"
+    ],
     "jaimelesstartups.fr": [
       "https://www.jaimelesstartups.fr/feedstartups"
     ],
@@ -758,6 +851,12 @@
     "journal-du-palais.fr": [
       "https://journal-du-palais.fr/spip.php?page=backend"
     ],
+    "journal-la-mee.info": [
+      "http://www.journal-la-mee.info/rss.xml"
+    ],
+    "journal.re": [
+      "https://www.journal.re/feed"
+    ],
     "journaldeleconomie.fr": [
       "https://www.journaldeleconomie.fr/feed/",
       "https://www.journaldeleconomie.fr/xml/atom.xml",
@@ -766,6 +865,9 @@
       "https://www.journaldeleconomie.fr/index.php?preaction=rss",
       "https://www.journaldeleconomie.fr/xml/syndication.rss"
     ],
+    "journaldemillau.fr": [
+      "https://www.journaldemillau.fr/rss.xml"
+    ],
     "journaldesfemmes.fr": [
       "https://www.journaldesfemmes.fr/rss/",
       "https://www.journaldesfemmes.fr/actualites/rss/"
@@ -773,8 +875,17 @@
     "journalduluxe.fr": [
       "https://www.journalduluxe.fr/feed"
     ],
+    "journaldunet.com": [
+      "https://www.journaldunet.com/rss/"
+    ],
+    "juragricole.com": [
+      "https://news.google.com/rss/search?q=site:juragricole.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
     "k-gen.fr": [
       "https://k-gen.fr/feed/"
+    ],
+    "komitid.fr": [
+      "https://www.komitid.fr/feed/"
     ],
     "la-croix.com": [
       "https://www.la-croix.com/RSS/Culture/Cinema",
@@ -797,6 +908,15 @@
     ],
     "lagathois.fr": [
       "https://www.lagathois.fr/rssfeed.php"
+    ],
+    "lagazettedescommunes.com": [
+      "https://news.google.com/rss/search?q=site:lagazettedescommunes.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
+    "lagazetteia.fr": [
+      "https://lagazetteia.fr/feed/"
+    ],
+    "lalozerenouvelle.com": [
+      "https://news.google.com/rss/search?q=site:lalozerenouvelle.com&hl=fr&gl=FR&ceid=FR:fr"
     ],
     "lamontagne.fr": [
       "https://www.lamontagne.fr/MT-tempsforts-tous.xml"
@@ -852,6 +972,9 @@
     "lasemainedespyrenees.fr": [
       "https://www.lasemainedespyrenees.fr/feed/"
     ],
+    "laterredecheznous.com": [
+      "https://www.laterredecheznous.com/rss.xml"
+    ],
     "latribune.fr": [
       "https://www.latribune.fr/feed.xml"
     ],
@@ -884,11 +1007,24 @@
       "https://www.lcp.fr/rss-site",
       "https://lcp.fr/rss-actualites.xml"
     ],
+    "le-crestois.fr": [
+      "https://le-crestois.fr/index.php?format=feed&type=rss",
+      "https://le-crestois.fr/index.php?format=feed&type=atom"
+    ],
+    "le-republicain.fr": [
+      "https://www.le-republicain.fr/feed/"
+    ],
     "leberry.fr": [
       "https://www.leberry.fr/BR-tempsforts-tous.xml"
     ],
     "lechorepublicain.fr": [
       "https://www.lechorepublicain.fr/ER-tempsforts-tous.xml"
+    ],
+    "lecourriercauchois.fr": [
+      "https://news.google.com/rss/search?q=site:lecourriercauchois.fr&hl=fr&gl=FR&ceid=FR:fr"
+    ],
+    "lecourrierdelamayenne.fr": [
+      "https://news.google.com/rss/search?q=site:lecourrierdelamayenne.fr&hl=fr&gl=FR&ceid=FR:fr"
     ],
     "ledauphine.com": [
       "https://www.ledauphine.com/drome/rss",
@@ -913,6 +1049,9 @@
     ],
     "lejdd.fr": [
       "https://www.lejdd.fr/rss.xml"
+    ],
+    "lejdf.fr": [
+      "https://lejdf.fr/feed/"
     ],
     "lejournal.cnrs.fr": [
       "https://lejournal.cnrs.fr/rss",
@@ -972,12 +1111,18 @@
       "https://www.lemondeinformatique.fr/flux-rss/thematique/hardware/rss.xml",
       "https://www.lemondeinformatique.fr/flux-rss/thematique/internet/rss.xml"
     ],
+    "lenouveaujournal.fr": [
+      "https://lenouveaujournal.fr/feed/"
+    ],
     "leparisien.fr": [
       "https://www.leparisien.fr/economie/rss.xml",
       "https://www.leparisien.fr/paris-75/rss.xml",
       "https://www.leparisien.fr/politique/rss.xml",
       "https://www.leparisien.fr/faits-divers/rss.xml",
       "https://www.leparisien.fr/international/rss.xml"
+    ],
+    "lepelerin.com": [
+      "https://www.lepelerin.com/rss"
     ],
     "lepoint.fr": [
       "https://www.lepoint.fr/24h-infos/rss.xml",
@@ -1008,8 +1153,23 @@
     "lerugbynistere.fr": [
       "https://www.lerugbynistere.fr/rss.php"
     ],
+    "les-enovateurs.com": [
+      "https://les-enovateurs.com/rss/posts.rss"
+    ],
+    "lesbonscomptes.org": [
+      "https://lesbonscomptes.org/rss.xml"
+    ],
     "lesecologistes.fr": [
       "https://lesecologistes.fr/rss.xml"
+    ],
+    "lesinrocks.com": [
+      "https://news.google.com/rss/search?q=site:lesinrocks.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
+    "lesjours.fr": [
+      "https://lesjours.fr/rss.xml"
+    ],
+    "lesnouvellesdanjou.fr": [
+      "https://news.google.com/rss/search?q=site:lesnouvellesdanjou.fr&hl=fr&gl=FR&ceid=FR:fr"
     ],
     "letelegramme.fr": [
       "https://www.letelegramme.fr//rss.xml",
@@ -1020,6 +1180,9 @@
       "https://www.letelegramme.fr/france/rss.xml",
       "https://www.letelegramme.fr/monde/rss.xml",
       "https://www.letelegramme.fr/rss.xml"
+    ],
+    "leveil.fr": [
+      "https://news.google.com/rss/search?q=site:leveil.fr&hl=fr&gl=FR&ceid=FR:fr"
     ],
     "lexpress.fr": [
       "https://www.lexpress.fr/rss/alaune.xml",
@@ -1047,6 +1210,9 @@
       "https://www.liberation.fr/arc/outboundfeeds/rss-all/category/lifestyle/",
       "https://www.liberation.fr/arc/outboundfeeds/rss-all/category/politique/"
     ],
+    "libertehebdo.com": [
+      "https://www.libertehebdo.com/feed/"
+    ],
     "lignesdedefense.blogs.ouest-france.fr": [
       "https://lignesdedefense.blogs.ouest-france.fr/atom.xml",
       "https://lignesdedefense.blogs.ouest-france.fr/index.rss",
@@ -1059,6 +1225,9 @@
     ],
     "lignesdedefense.ouest-france.fr": [
       "https://lignesdedefense.ouest-france.fr/feed/"
+    ],
+    "limpartial.fr": [
+      "https://limpartial.fr/feed/"
     ],
     "lindependant.fr": [
       "https://www.lindependant.fr/rss.xml",
@@ -1082,6 +1251,9 @@
     "lobservateur.fr": [
       "https://www.lobservateur.fr/feed/"
     ],
+    "loopsider.com": [
+      "https://news.google.com/rss/search?q=site:loopsider.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
     "lopinion.fr": [
       "https://www.lopinion.fr/blog/226410/rss.xml",
       "https://www.lopinion.fr/blog/751/rss.xml",
@@ -1101,6 +1273,12 @@
       "https://www.lunion.fr/rss/118/cible_principale",
       "https://www.lunion.fr/rss/118647/cible_principale"
     ],
+    "luxeplease.fr": [
+      "https://www.luxeplease.fr/feed/"
+    ],
+    "lyon-passionnement.com": [
+      "https://news.google.com/rss/search?q=site:lyon-passionnement.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
     "lyoncapitale.fr": [
       "https://www.lyoncapitale.fr/feed"
     ],
@@ -1110,8 +1288,14 @@
     "ma.lumiere.rouge.blogs.liberation.fr": [
       "http://ma.lumiere.rouge.blogs.liberation.fr/feeds/"
     ],
+    "maddyness.com": [
+      "https://www.maddyness.com/feed/"
+    ],
     "mairie-chateaubriant.fr": [
       "https://www.mairie-chateaubriant.fr/feed/?post_type=post"
+    ],
+    "manifesto-21.com": [
+      "https://www.manifesto-21.com/feed/"
     ],
     "maplanete.blogs.sudouest.fr": [
       "http://maplanete.blogs.sudouest.fr/atom.xml",
@@ -1126,14 +1310,24 @@
       "https://www.marieclaire.fr/rss/article/20010",
       "https://www.marieclaire.fr/rss/article/20012"
     ],
+    "marsactu.fr": [
+      "https://marsactu.fr/feed/"
+    ],
     "mcetv.ouest-france.fr": [
       "https://mcetv.ouest-france.fr/feed/"
+    ],
+    "mediacites.fr": [
+      "https://www.mediacites.fr/feed/"
     ],
     "medialot.fr": [
       "https://medialot.fr/feed/"
     ],
     "mediapart.fr": [
       "https://www.mediapart.fr/articles/feed"
+    ],
+    "medias-presse.info": [
+      "https://www.medias-presse.info/feed/",
+      "https://www.medias-presse.info/feed"
     ],
     "melty.fr": [
       "https://www.melty.fr/feed",
@@ -1174,6 +1368,9 @@
       "http://monsudouestacroquer.blogs.sudouest.fr/atom.xml",
       "http://monsudouestacroquer.blogs.sudouest.fr/index.rss"
     ],
+    "motorsactu.com": [
+      "https://motorsactu.com/feed/"
+    ],
     "musique.rfi.fr": [
       "https://musique.rfi.fr/actu-musique/rss"
     ],
@@ -1185,6 +1382,12 @@
     ],
     "news.cnrs.fr": [
       "https://news.cnrs.fr/rss"
+    ],
+    "newsia.fr": [
+      "https://newsia.fr/rss.xml"
+    ],
+    "newsweed.fr": [
+      "https://www.newsweed.fr/feed/"
     ],
     "newyorkcity.blogs.sudouest.fr": [
       "http://newyorkcity.blogs.sudouest.fr/atom.xml",
@@ -1208,6 +1411,10 @@
     ],
     "normandinamik.cci.fr": [
       "https://www.normandinamik.cci.fr/feed/?post_type=post"
+    ],
+    "notretemps.com": [
+      "https://www.notretemps.com/rss",
+      "https://www.notretemps.com/rss-comments"
     ],
     "nouvelobs.com": [
       "https://www.nouvelobs.com/allemagne/rss.xml",
@@ -1235,6 +1442,15 @@
     "nrpyrenees.fr": [
       "https://www.nrpyrenees.fr/rss.xml"
     ],
+    "numerama.com": [
+      "https://www.numerama.com/feed/"
+    ],
+    "nvo.fr": [
+      "https://nvo.fr/feed/"
+    ],
+    "occidentis.fr": [
+      "https://www.occidentis.fr/feed/"
+    ],
     "occitan.blogs.sudouest.fr": [
       "http://occitan.blogs.sudouest.fr/atom.xml",
       "http://occitan.blogs.sudouest.fr/index.rss"
@@ -1242,12 +1458,28 @@
     "oldpodcasts.ouest-france.fr": [
       "https://oldpodcasts.ouest-france.fr/ws/saooti/services/rss/channel/1/15/fr_FR"
     ],
+    "olyrix.com": [
+      "https://news.google.com/rss/search?q=site:olyrix.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
+    "opinion-internationale.com": [
+      "https://www.opinion-internationale.com/feed"
+    ],
     "ouest-france.fr": [
       "https://www.ouest-france.fr/rss/une",
       "https://www.ouest-france.fr/rss-en-continu.xml"
     ],
+    "ourscom.fr": [
+      "https://news.google.com/rss/search?q=site:ourscom.fr&hl=fr&gl=FR&ceid=FR:fr"
+    ],
     "parisfans.fr": [
       "https://www.parisfans.fr/feed"
+    ],
+    "parismatch.com": [
+      "https://www.parismatch.com/rss/a-la-une.xml",
+      "https://www.parismatch.com/rss.xml"
+    ],
+    "pharedere.com": [
+      "https://news.google.com/rss/search?q=site:pharedere.com&hl=fr&gl=FR&ceid=FR:fr"
     ],
     "pokaa.fr": [
       "https://pokaa.fr/feed/"
@@ -1271,6 +1503,9 @@
     ],
     "presseagence.fr": [
       "https://presseagence.fr/feed/"
+    ],
+    "programme-television.org": [
+      "https://www.programme-television.org/feed"
     ],
     "psg.fr": [
       "https://www.psg.fr/syndication-feed/news"
@@ -1322,6 +1557,9 @@
       "https://religions.blogs.ouest-france.fr/actualite/index.rss",
       "https://religions.blogs.ouest-france.fr/spiritualites/index.rss"
     ],
+    "reporterre.net": [
+      "https://reporterre.net/spip.php?page=backend-simple"
+    ],
     "republicain-lorrain.fr": [
       "https://www.republicain-lorrain.fr/rss"
     ],
@@ -1330,6 +1568,9 @@
     ],
     "revolutionpermanente.fr": [
       "https://www.revolutionpermanente.fr/spip.php?page=backend"
+    ],
+    "revue21.fr": [
+      "https://revue21.fr/feed/"
     ],
     "rfi.fr": [
       "https://www.rfi.fr/fr/rss",
@@ -1341,6 +1582,9 @@
       "https://www.rfi.fr/fr/europe/rss",
       "https://www.rfi.fr/fr/france/rss"
     ],
+    "riviera-reporter.com": [
+      "https://news.google.com/rss/search?q=site:riviera-reporter.com&hl=fr&gl=FR&ceid=FR:fr"
+    ],
     "rmcsport.bfmtv.com": [
       "https://rmcsport.bfmtv.com/rss/athletisme/",
       "https://rmcsport.bfmtv.com/rss/auto-moto/",
@@ -1350,6 +1594,9 @@
       "https://rmcsport.bfmtv.com/rss/cyclisme/",
       "https://rmcsport.bfmtv.com/rss/equitation/",
       "https://rmcsport.bfmtv.com/rss/escrime/"
+    ],
+    "rose-up.fr": [
+      "https://www.rose-up.fr/feed/"
     ],
     "rss.allocine.fr": [
       "http://rss.allocine.fr/ac/actualites",
@@ -1366,6 +1613,9 @@
       "https://www.rtl.fr/index.rss",
       "https://www.rtl.fr/flux/une.rss"
     ],
+    "rue89strasbourg.com": [
+      "https://www.rue89strasbourg.com/feed"
+    ],
     "rugbyrama.fr": [
       "https://www.rugbyrama.fr/rss.xml"
     ],
@@ -1375,6 +1625,9 @@
     "santementale.fr": [
       "https://www.santementale.fr/feed/",
       "https://www.santementale.fr/feed/actualites"
+    ],
+    "saphirnews.com": [
+      "http://feeds.feedburner.com/SaphirnewscomQuotidienDactualitSurLeFaitMusulmanEnFrance"
     ],
     "scaldis.fr": [
       "https://www.scaldis.fr/feed/"
@@ -1413,6 +1666,9 @@
       "https://www.senat.fr/rss/textes.xml",
       "https://www.senat.fr/themes/rss/therss1.rss",
       "https://www.senat.fr/themes/rss/therss17.rss"
+    ],
+    "seriesphere.com": [
+      "https://news.google.com/rss/search?q=site:seriesphere.com&hl=fr&gl=FR&ceid=FR:fr"
     ],
     "service-public.fr": [
       "https://www.service-public.fr/abonnements/rss/actu-actu-pro.rss",
@@ -1461,6 +1717,12 @@
       "https://services.lesechos.fr/rss/start-travailler-mieux.xml",
       "https://services.lesechos.fr/rss/start-innovations-start-up.xml"
     ],
+    "stmartinweek.fr": [
+      "https://www.stmartinweek.fr/feed/"
+    ],
+    "streetpress.com": [
+      "https://www.streetpress.com/rss.xml"
+    ],
     "sudouest.fr": [
       "https://www.sudouest.fr/sport/top14/rss.xml",
       "https://www.sudouest.fr/sport/rugby/top14/rss.xml",
@@ -1475,6 +1737,12 @@
       "http://surf.blogs.sudouest.fr/atom.xml",
       "http://surf.blogs.sudouest.fr/index.rss"
     ],
+    "tameteo.com": [
+      "https://www.tameteo.com/feed/"
+    ],
+    "telepoche.fr": [
+      "https://www.telepoche.fr/feed"
+    ],
     "telerama.fr": [
       "https://www.telerama.fr/rss/adolescents.xml",
       "https://www.telerama.fr/rss/arte-radio.xml",
@@ -1484,6 +1752,9 @@
       "https://www.telerama.fr/rss/cinema.xml",
       "https://www.telerama.fr/rss/ecologie.xml",
       "https://www.telerama.fr/rss/education.xml"
+    ],
+    "telestar.fr": [
+      "https://www.telestar.fr/feed"
     ],
     "tendancehotellerie.fr": [
       "https://www.tendancehotellerie.fr/spip.php?page=backend"
@@ -1563,6 +1834,9 @@
       "https://www.vaucluse.fr/actualites-109/flux-rss.xml",
       "https://www.vaucluse.fr/publications-131/flux-rss.xml"
     ],
+    "vert.eco": [
+      "https://vert.eco/feed/"
+    ],
     "videos.senat.fr": [
       "https://videos.senat.fr/rss"
     ],
@@ -1599,6 +1873,9 @@
       "https://vsd.fr/societe/feed/",
       "https://vsd.fr/tele/feed/",
       "https://vsd.fr/actu-people/feed/"
+    ],
+    "webtimemedias.com": [
+      "https://www.webtimemedias.com/api/rss"
     ],
     "wedemain.fr": [
       "https://www.wedemain.fr/feed/"

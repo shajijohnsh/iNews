@@ -1,14 +1,20 @@
 {
   "country_code": "GE",
   "language_code": "EN",
-  "total_domains": 8,
-  "total_feeds": 8,
+  "total_domains": 27,
+  "total_feeds": 27,
   "feeds": {
     "1tv.ge": [
       "https://news.google.com/rss/search?q=site:1tv.ge&hl=en&gl=GE&ceid=GE:en"
     ],
+    "abaza.tv": [
+      "https://news.google.com/rss/search?q=site:abaza.tv&hl=ka&gl=GE&ceid=GE:ka"
+    ],
     "apsny.ge": [
       "https://www.apsny.ge/feed/"
+    ],
+    "batumelebi.netgazeti.ge": [
+      "https://news.google.com/rss/search?q=site:batumelebi.netgazeti.ge&hl=ka&gl=GE&ceid=GE:ka"
     ],
     "bm.ge": [
       "https://news.google.com/rss/search?q=site:bm.ge&hl=en&gl=GE&ceid=GE:en"
@@ -16,8 +22,29 @@
     "civil.ge": [
       "https://civil.ge/feed"
     ],
+    "commersant.ge": [
+      "https://news.google.com/rss/search?q=site:commersant.ge&hl=ka&gl=GE&ceid=GE:ka"
+    ],
+    "eng.ghn.ge": [
+      "https://eng.ghn.ge/rss"
+    ],
+    "euronewsgeorgia.com": [
+      "https://news.google.com/rss/search?q=site:euronewsgeorgia.com&hl=ka&gl=GE&ceid=GE:ka"
+    ],
+    "finchannel.com": [
+      "https://finchannel.com/feed/"
+    ],
+    "gbc.ge": [
+      "https://news.google.com/rss/search?q=site:gbc.ge&hl=ka&gl=GE&ceid=GE:ka"
+    ],
     "georgiatoday.ge": [
       "https://news.google.com/rss/search?q=site:georgiatoday.ge&hl=en&gl=GE&ceid=GE:en"
+    ],
+    "ghn.ge": [
+      "https://ghn.ge/rss"
+    ],
+    "imedi.ge": [
+      "https://news.google.com/rss/search?q=site:imedi.ge&hl=ka&gl=GE&ceid=GE:ka"
     ],
     "interpressnews.ge": [
       "https://news.google.com/rss/search?q=site:interpressnews.ge&hl=en&gl=GE&ceid=GE:en"
@@ -25,8 +52,38 @@
     "jam-news.net": [
       "https://jam-news.net/feed/"
     ],
+    "kvirispalitra.ge": [
+      "https://news.google.com/rss/search?q=site:kvirispalitra.ge&hl=ka&gl=GE&ceid=GE:ka"
+    ],
+    "medianews.ge": [
+      "https://news.google.com/rss/search?q=site:medianews.ge&hl=ka&gl=GE&ceid=GE:ka"
+    ],
+    "netgazeti.ge": [
+      "https://news.google.com/rss/search?q=site:netgazeti.ge&hl=ka&gl=GE&ceid=GE:ka"
+    ],
+    "news.ge": [
+      "https://news.ge/feed"
+    ],
     "oc-media.org": [
       "https://oc-media.org/feed/"
+    ],
+    "odishi.ge": [
+      "https://odishi.ge/?format=feed&type=rss"
+    ],
+    "rferl.org": [
+      "https://www.rferl.org/api/"
+    ],
+    "rus.ghn.ge": [
+      "https://rus.ghn.ge/rss"
+    ],
+    "sakartvelo.info": [
+      "https://news.google.com/rss/search?q=site:sakartvelo.info&hl=en&gl=GE&ceid=GE:en"
+    ],
+    "tabula.ge": [
+      "https://news.google.com/rss/search?q=site:tabula.ge&hl=ka&gl=GE&ceid=GE:ka"
+    ],
+    "tv25.ge": [
+      "https://news.google.com/rss/search?q=site:tv25.ge&hl=ka&gl=GE&ceid=GE:ka"
     ]
   }
 }

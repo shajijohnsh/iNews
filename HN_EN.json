@@ -1,9 +1,12 @@
 {
   "country_code": "HN",
   "language_code": "EN",
-  "total_domains": 26,
-  "total_feeds": 34,
+  "total_domains": 32,
+  "total_feeds": 40,
   "feeds": {
+    "canal6.com.hn": [
+      "https://news.google.com/rss/search?q=site:canal6.com.hn&hl=es-419&gl=HN&ceid=HN:es"
+    ],
     "contracorriente.red": [
       "https://contracorriente.red/feed/"
     ],
@@ -36,6 +39,9 @@
     "elperiodico.hn": [
       "https://elperiodico.hn/feed/"
     ],
+    "elperroamarillo.news": [
+      "https://news.google.com/rss/search?q=site:elperroamarillo.news&hl=es-419&gl=HN&ceid=HN:es"
+    ],
     "enaltavoz.com": [
       "https://enaltavoz.com/news/feed/",
       "https://enaltavoz.com/feed/"
@@ -59,6 +65,9 @@
     "noticiashondurashn.com": [
       "https://www.noticiashondurashn.com/?feed=rss2"
     ],
+    "oncenoticias.hn": [
+      "https://news.google.com/rss/search?q=site:oncenoticias.hn&hl=es-419&gl=HN&ceid=HN:es"
+    ],
     "payamag.com": [
       "https://payamag.com/feed/"
     ],
@@ -68,12 +77,21 @@
     "proceso.hn": [
       "https://proceso.hn/feed/"
     ],
+    "radioamerica.hn": [
+      "https://news.google.com/rss/search?q=site:radioamerica.hn&hl=es-419&gl=HN&ceid=HN:es"
+    ],
+    "rcv.hn": [
+      "https://news.google.com/rss/search?q=site:rcv.hn&hl=es-419&gl=HN&ceid=HN:es"
+    ],
     "revistaestilo.net": [
       "https://www.revistaestilo.net/rss/portada.xml"
     ],
     "roatanet.com": [
       "https://roatanet.com/feed/",
       "https://roatanet.com/sample-page/feed/"
+    ],
+    "teleceiba.com": [
+      "https://news.google.com/rss/search?q=site:teleceiba.com&hl=es-419&gl=HN&ceid=HN:es"
     ],
     "televicentro.com": [
       "https://www.televicentro.com/rss/gente.xml",

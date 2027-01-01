@@ -1,9 +1,12 @@
 {
   "country_code": "GB",
   "language_code": "EN",
-  "total_domains": 704,
-  "total_feeds": 2075,
+  "total_domains": 1001,
+  "total_feeds": 2374,
   "feeds": {
+    "90min.com": [
+      "https://www.90min.com/feed"
+    ],
     "959watd.com": [
       "https://959watd.com/blog/category/news/feed/",
       "https://959watd.com/feed/",
@@ -17,6 +20,9 @@
     "accessibility.blog.gov.uk": [
       "https://accessibility.blog.gov.uk/feed/",
       "https://accessibility.blog.gov.uk/author/alice-dryden-senior-content-designer-home-office/feed/"
+    ],
+    "accringtonobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:accringtonobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "advertiserandtimes.co.uk": [
       "https://www.advertiserandtimes.co.uk/_api/rss/advertiser_times_news_feed.xml",
@@ -42,6 +48,18 @@
     "airport-technology.com": [
       "https://www.airport-technology.com/feed/"
     ],
+    "alarab.co.uk": [
+      "https://alarab.co.uk/rss.xml"
+    ],
+    "alloaadvertiser.com": [
+      "https://news.google.com/rss/search?q=site:alloaadvertiser.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "alquds.co.uk": [
+      "https://news.google.com/rss/search?q=site:alquds.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "altonherald.com": [
+      "https://www.altonherald.com/rss"
+    ],
     "andoveradvertiser.co.uk": [
       "https://www.andoveradvertiser.co.uk/cars/news/rss/",
       "https://www.andoveradvertiser.co.uk/leisure/national/rss/",
@@ -55,17 +73,38 @@
     "anothermag.com": [
       "https://www.anothermag.com/Feed"
     ],
+    "anphoblacht.com": [
+      "https://news.google.com/rss/search?q=site:anphoblacht.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "antrimguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:antrimguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "apccs.police.uk": [
       "https://www.apccs.police.uk/feed/"
     ],
     "aphascience.blog.gov.uk": [
       "https://aphascience.blog.gov.uk/feed/"
     ],
+    "ardrossanherald.com": [
+      "https://news.google.com/rss/search?q=site:ardrossanherald.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "artlyst.com": [
       "https://artlyst.com/feed/"
     ],
     "autovista24.autovistagroup.com": [
       "https://autovista24.autovistagroup.com/feed/"
+    ],
+    "ayradvertiser.com": [
+      "https://news.google.com/rss/search?q=site:ayradvertiser.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "banburycake.co.uk": [
+      "https://news.google.com/rss/search?q=site:banburycake.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "banburyguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:banburyguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "banglamirrornews.com": [
+      "https://banglamirrornews.com/feed/"
     ],
     "bankofengland.co.uk": [
       "https://www.bankofengland.co.uk/rss/news",
@@ -77,8 +116,29 @@
       "https://www.bankofengland.co.uk/rss/statistics",
       "https://www.bankofengland.co.uk/rss/prudential-regulation-publications"
     ],
+    "barrheadnews.com": [
+      "https://news.google.com/rss/search?q=site:barrheadnews.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "barryanddistrictnews.co.uk": [
+      "https://news.google.com/rss/search?q=site:barryanddistrictnews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "basildonrecorder.co.uk": [
+      "https://news.google.com/rss/search?q=site:basildonrecorder.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "basingstokegazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:basingstokegazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "basingstokeobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:basingstokeobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "bayfair.co.uk": [
+      "https://news.google.com/rss/search?q=site:bayfair.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "bbc.co.uk": [
       "https://www.bbc.co.uk/blogs/theeditors/rss.xml"
+    ],
+    "bbc.com": [
+      "https://news.google.com/rss/search?q=site:bbc.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "bedfordtoday.co.uk": [
       "https://www.bedfordtoday.co.uk/topic/dunstable/rss",
@@ -98,13 +158,34 @@
       "https://www.belfasttelegraph.co.uk/rss/section/999FB868-4494-4C84-BE83-AF0400EA71B0",
       "https://www.belfasttelegraph.co.uk/rss/section/AF452A2A-98E8-4B36-8C56-AF0400EAC64C"
     ],
+    "berwick-advertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:berwick-advertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "bicesteradvertiser.net": [
+      "https://news.google.com/rss/search?q=site:bicesteradvertiser.net&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "biggleswadetoday.co.uk": [
+      "https://news.google.com/rss/search?q=site:biggleswadetoday.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "birminghamdispatch.co.uk": [
+      "https://www.birminghamdispatch.co.uk/rss/"
+    ],
     "birminghammail.co.uk": [
       "https://www.birminghammail.co.uk/news/?service=rss",
       "https://www.birminghammail.co.uk/?service=rss",
       "https://www.birminghammail.co.uk/sport/?service=rss"
     ],
+    "birminghampost.co.uk": [
+      "https://news.google.com/rss/search?q=site:birminghampost.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "birminghamworld.uk": [
       "https://www.birminghamworld.uk/rss"
+    ],
+    "blackburncitizen.co.uk": [
+      "https://news.google.com/rss/search?q=site:blackburncitizen.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "blackpoolcitizen.co.uk": [
+      "https://news.google.com/rss/search?q=site:blackpoolcitizen.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "blackpoolgazette.co.uk": [
       "https://www.blackpoolgazette.co.uk/news/rss",
@@ -184,9 +265,24 @@
       "https://bmcpublichealth.biomedcentral.com/articles/most-accessed/rss.xml",
       "https://bmcpublichealth.biomedcentral.com/articles/most-recent/rss.xml"
     ],
+    "bognor.news": [
+      "https://www.bognor.news/feed/"
+    ],
     "bollywoodshaadis.com": [
       "https://www.bollywoodshaadis.com/jio-rss",
       "https://www.bollywoodshaadis.com/story-feed"
+    ],
+    "bordercountiesadvertizer.co.uk": [
+      "https://news.google.com/rss/search?q=site:bordercountiesadvertizer.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "bordertelegraph.com": [
+      "https://news.google.com/rss/search?q=site:bordertelegraph.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "bordonherald.com": [
+      "https://www.bordonherald.com/rss"
+    ],
+    "borehamwoodtimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:borehamwoodtimes.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "bournemouthecho.co.uk": [
       "https://www.bournemouthecho.co.uk/homes/property_news_config/local_property_news/rss/",
@@ -198,11 +294,32 @@
       "https://www.bournemouthecho.co.uk/leisure/technology/rss/",
       "https://www.bournemouthecho.co.uk/news/coronavirus/rss/"
     ],
+    "bracknellnews.co.uk": [
+      "https://news.google.com/rss/search?q=site:bracknellnews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "breitbart.com": [
+      "https://feeds.feedburner.com/breitbart"
+    ],
     "brexitfacts.blog.gov.uk": [
       "https://brexitfacts.blog.gov.uk/feed/"
     ],
+    "bridlingtonfreepress.co.uk": [
+      "https://news.google.com/rss/search?q=site:bridlingtonfreepress.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "bristolpost.co.uk": [
       "https://www.bristolpost.co.uk/?service=rss"
+    ],
+    "britishnewspaperarchive.co.uk": [
+      "https://news.google.com/rss/search?q=site:britishnewspaperarchive.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "britishpathe.com": [
+      "https://news.google.com/rss/search?q=site:britishpathe.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "bromsgroveadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:bromsgroveadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "bromsgrovestandard.co.uk": [
+      "https://news.google.com/rss/search?q=site:bromsgrovestandard.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "bucksfreepress.co.uk": [
       "https://www.bucksfreepress.co.uk/news/rss/",
@@ -218,8 +335,20 @@
       "https://www.bucksherald.co.uk/news/rss",
       "https://www.bucksherald.co.uk/rss"
     ],
+    "bude-today.co.uk": [
+      "https://www.bude-today.co.uk/rss"
+    ],
     "burnham-on-sea.com": [
       "https://www.burnham-on-sea.com/feed/"
+    ],
+    "burnhamandhighbridgeweeklynews.co.uk": [
+      "https://news.google.com/rss/search?q=site:burnhamandhighbridgeweeklynews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "burnleyexpress.net": [
+      "https://news.google.com/rss/search?q=site:burnleyexpress.net&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "burytimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:burytimes.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "business-live.co.uk": [
       "https://www.business-live.co.uk/?service=rss"
@@ -243,6 +372,9 @@
     "businessdurham.co.uk": [
       "https://www.businessdurham.co.uk/blog-feed.xml"
     ],
+    "buxtonadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:buxtonadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "buyingforschools.blog.gov.uk": [
       "https://buyingforschools.blog.gov.uk/feed/",
       "https://buyingforschools.blog.gov.uk/tag/recruiment/feed/",
@@ -254,10 +386,22 @@
     "caerphilly.observer": [
       "https://caerphilly.observer/feed/"
     ],
+    "cambrian-news.co.uk": [
+      "https://www.cambrian-news.co.uk/rss"
+    ],
+    "cambridge-news.co.uk": [
+      "https://www.cambridge-news.co.uk/?service=rss"
+    ],
+    "cambstimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:cambstimes.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "campaignlive.co.uk": [
       "https://www.campaignlive.co.uk/rss/latest",
       "https://www.campaignlive.co.uk/rss/news",
       "https://www.campaignlive.co.uk/rss/brand/tech"
+    ],
+    "campaignlive.com": [
+      "https://news.google.com/rss/search?q=site:campaignlive.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "cardealermagazine.co.uk": [
       "https://cardealermagazine.co.uk/category/latest-news/feed",
@@ -278,12 +422,18 @@
       "https://cdei.blog.gov.uk/tag/algorithms/feed/",
       "https://cdei.blog.gov.uk/tag/transparency/feed/"
     ],
+    "centralfifetimes.com": [
+      "https://news.google.com/rss/search?q=site:centralfifetimes.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "cepa.org": [
       "https://cepa.org/feed/",
       "https://cepa.org/collection/cepa-podcast/feed/"
     ],
     "chad.co.uk": [
       "https://www.chad.co.uk/rss"
+    ],
+    "channel4.com": [
+      "https://news.google.com/rss/search?q=site:channel4.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "chardandilminsternews.co.uk": [
       "https://www.chardandilminsternews.co.uk/news/rss/"
@@ -314,12 +464,24 @@
       "https://www.chesterfield.co.uk/feed/",
       "https://www.chesterfield.co.uk/category/blog/feed/"
     ],
+    "chesterfirst.co.uk": [
+      "https://news.google.com/rss/search?q=site:chesterfirst.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "chichester.co.uk": [
       "https://www.chichester.co.uk/rss"
+    ],
+    "chichester.news": [
+      "https://www.chichester.news/feed/"
     ],
     "childrenscommissioner.gov.uk": [
       "https://www.childrenscommissioner.gov.uk/category/news-and-blogs/feed/",
       "https://www.childrenscommissioner.gov.uk/category/blog/feed/"
+    ],
+    "chorleycitizen.co.uk": [
+      "https://news.google.com/rss/search?q=site:chorleycitizen.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "christiantoday.com": [
+      "https://www.christiantoday.com/rss.xml"
     ],
     "chroniclelive.co.uk": [
       "https://www.chroniclelive.co.uk/all-about/newcastle-united-fc?service=rss",
@@ -359,8 +521,14 @@
       "https://cls.ucl.ac.uk/feed/",
       "https://cls.ucl.ac.uk/feed/atom/"
     ],
+    "clydebankpost.co.uk": [
+      "https://news.google.com/rss/search?q=site:clydebankpost.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "clydeco.com": [
       "https://www.clydeco.com/en/feeds/updates"
+    ],
+    "colerainetimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:colerainetimes.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "commonslibrary.parliament.uk": [
       "https://commonslibrary.parliament.uk/feed/"
@@ -413,11 +581,23 @@
       "https://www.countrylife.co.uk/feeds/tag/country-life",
       "https://www.countrylife.co.uk/feeds/tag/people"
     ],
+    "countytimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:countytimes.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "coventryadvertiser.co.uk": [
       "https://www.coventryadvertiser.co.uk/feed/"
     ],
+    "coventryobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:coventryobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "coventrytelegraph.net": [
+      "https://news.google.com/rss/search?q=site:coventrytelegraph.net&hl=en&gl=GB&ceid=GB:en"
+    ],
     "covermagazine.co.uk": [
       "https://www.covermagazine.co.uk/feeds/rss/type/news"
+    ],
+    "crainsmanchesterbusiness.co.uk": [
+      "https://news.google.com/rss/search?q=site:crainsmanchesterbusiness.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "crash.net": [
       "https://www.crash.net/rss",
@@ -429,14 +609,29 @@
       "https://www.crash.net/rss/fe",
       "https://www.crash.net/rss/rr"
     ],
+    "cravenherald.co.uk": [
+      "https://news.google.com/rss/search?q=site:cravenherald.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "creativeboom.com": [
       "https://www.creativeboom.com/feed/"
     ],
     "credit-connect.co.uk": [
       "https://www.credit-connect.co.uk/feed/"
     ],
+    "crewechronicle.co.uk": [
+      "https://news.google.com/rss/search?q=site:crewechronicle.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "croydonadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:croydonadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "cumnockchronicle.com": [
+      "https://news.google.com/rss/search?q=site:cumnockchronicle.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "cwherald.com": [
       "https://cwherald.com/feed/"
+    ],
+    "cwn.org.uk": [
+      "https://news.google.com/rss/search?q=site:cwn.org.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "cyclist.co.uk": [
       "https://www.cyclist.co.uk/feed",
@@ -467,12 +662,18 @@
       "https://www.dailymail.co.uk/femail/index.rss",
       "https://www.dailymail.co.uk/health/index.rss"
     ],
+    "dailypost.co.uk": [
+      "https://www.dailypost.co.uk/?service=rss"
+    ],
     "dailyrecord.co.uk": [
       "https://www.dailyrecord.co.uk/news/?service=rss",
       "https://www.dailyrecord.co.uk/news/weird-news/?service=rss",
       "https://www.dailyrecord.co.uk/news/scottish-news/?service=rss",
       "https://www.dailyrecord.co.uk/?service=rss",
       "https://www.dailyrecord.co.uk/sport/football/?service=rss"
+    ],
+    "dailystar.co.uk": [
+      "https://www.dailystar.co.uk/?service=rss"
     ],
     "darlingtonandstocktontimes.co.uk": [
       "https://www.darlingtonandstocktontimes.co.uk/business/rss/",
@@ -483,6 +684,12 @@
       "https://www.darlingtonandstocktontimes.co.uk/opinion/rss/",
       "https://www.darlingtonandstocktontimes.co.uk/lookingback/rss/",
       "https://www.darlingtonandstocktontimes.co.uk/opinion/columnists/rss/"
+    ],
+    "dartmouth-today.co.uk": [
+      "https://www.dartmouth-today.co.uk/rss"
+    ],
+    "dave.sport": [
+      "https://dave.sport/feed/"
     ],
     "daventryexpress.co.uk": [
       "https://www.daventryexpress.co.uk/rss"
@@ -523,14 +730,23 @@
       "https://deframedia.blog.gov.uk/tag/flood-defences/feed/",
       "https://deframedia.blog.gov.uk/tag/coastal-communities/feed/"
     ],
+    "denbighshirefreepress.co.uk": [
+      "https://news.google.com/rss/search?q=site:denbighshirefreepress.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "derbyshiretimes.co.uk": [
       "https://www.derbyshiretimes.co.uk/rss"
     ],
     "derbytelegraph.co.uk": [
       "https://www.derbytelegraph.co.uk/?service=rss"
     ],
+    "derryjournal.com": [
+      "https://news.google.com/rss/search?q=site:derryjournal.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "derrynow.com": [
       "https://www.derrynow.com/rss.jsp?sezione=972"
+    ],
+    "descrier.co.uk": [
+      "http://feeds.feedburner.com/descrier/"
     ],
     "designnotes.blog.gov.uk": [
       "https://designnotes.blog.gov.uk/feed/",
@@ -546,6 +762,9 @@
     ],
     "devonlive.com": [
       "https://www.devonlive.com/?service=rss"
+    ],
+    "dewsburyreporter.co.uk": [
+      "https://news.google.com/rss/search?q=site:dewsburyreporter.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "dfedigital.blog.gov.uk": [
       "https://dfedigital.blog.gov.uk/feed/",
@@ -580,6 +799,9 @@
       "https://dluhcdigital.blog.gov.uk/category/funding-service-design/feed/",
       "https://dluhcdigital.blog.gov.uk/tag/digital-planning-software/feed/"
     ],
+    "dng24.co.uk": [
+      "https://news.google.com/rss/search?q=site:dng24.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "doctorwhotv.co.uk": [
       "https://www.doctorwhotv.co.uk/feed"
     ],
@@ -599,15 +821,42 @@
     "drugtopics.com": [
       "https://www.drugtopics.com/rss"
     ],
+    "dudleynews.co.uk": [
+      "https://news.google.com/rss/search?q=site:dudleynews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "dumbartonreporter.co.uk": [
+      "https://news.google.com/rss/search?q=site:dumbartonreporter.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "dundeemessenger.co.uk": [
       "https://dundeemessenger.co.uk/feed/"
+    ],
+    "dunfermlinepress.com": [
+      "https://news.google.com/rss/search?q=site:dunfermlinepress.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "dunmowbroadcast.co.uk": [
+      "https://news.google.com/rss/search?q=site:dunmowbroadcast.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "dunstabletoday.co.uk": [
+      "https://news.google.com/rss/search?q=site:dunstabletoday.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "dvladigital.blog.gov.uk": [
       "https://dvladigital.blog.gov.uk/feed/",
       "https://dvladigital.blog.gov.uk/author/tom-collins/feed/"
     ],
+    "e-n.org.uk": [
+      "https://news.google.com/rss/search?q=site:e-n.org.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "eadt.co.uk": [
+      "https://news.google.com/rss/search?q=site:eadt.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "eastangliabylines.co.uk": [
       "https://eastangliabylines.co.uk/feed/"
+    ],
+    "eastlondonadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:eastlondonadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "eastlothiancourier.com": [
+      "https://news.google.com/rss/search?q=site:eastlothiancourier.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "echo-news.co.uk": [
       "https://www.echo-news.co.uk/news/general-election/rss/",
@@ -619,6 +868,9 @@
       "https://www.echo-news.co.uk/news/local_news/rss/",
       "https://www.echo-news.co.uk/news/local_news/southend/rss/"
     ],
+    "economist.com": [
+      "https://news.google.com/rss/search?q=site:economist.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "edinburgh.gov.uk": [
       "https://www.edinburgh.gov.uk/rss/news"
     ],
@@ -628,6 +880,9 @@
     "edinburghnews.scotsman.com": [
       "https://www.edinburghnews.scotsman.com/news/rss",
       "https://www.edinburghnews.scotsman.com/rss"
+    ],
+    "edp24.co.uk": [
+      "https://news.google.com/rss/search?q=site:edp24.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "educationhub.blog.gov.uk": [
       "https://educationhub.blog.gov.uk/feed/",
@@ -640,9 +895,18 @@
     "eejournal.com": [
       "https://www.eejournal.com/feed/"
     ],
+    "eladvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:eladvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "elaph.com": [
+      "https://news.google.com/rss/search?q=site:elaph.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "electoral-reform.org.uk": [
       "https://electoral-reform.org.uk/feed/",
       "https://www.electoral-reform.org.uk/feed/"
+    ],
+    "elystandard.co.uk": [
+      "https://news.google.com/rss/search?q=site:elystandard.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "employeebenefits.co.uk": [
       "https://employeebenefits.co.uk/feed/",
@@ -688,6 +952,12 @@
       "https://www.espncricinfo.com/rss/content/story/feeds/5.xml",
       "https://www.espncricinfo.com/rss/content/story/feeds/6.xml"
     ],
+    "essexcountystandard.co.uk": [
+      "https://news.google.com/rss/search?q=site:essexcountystandard.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "essexlive.news": [
+      "https://www.essexlive.news/?service=rss"
+    ],
     "eu-startups.com": [
       "https://www.eu-startups.com/feed/",
       "https://www.eu-startups.com/category/startup-podcast/feed/",
@@ -707,11 +977,32 @@
       "https://www.eurogamer.net/feed/face-offs",
       "https://www.eurogamer.net/feed/features"
     ],
+    "eveningexpress.co.uk": [
+      "https://news.google.com/rss/search?q=site:eveningexpress.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "eveningnews24.co.uk": [
+      "https://news.google.com/rss/search?q=site:eveningnews24.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "eveningtimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:eveningtimes.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "eveshamjournal.co.uk": [
+      "https://news.google.com/rss/search?q=site:eveshamjournal.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "eveshamobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:eveshamobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "ewtn.co.uk": [
       "https://ewtn.co.uk/feed/"
     ],
+    "examiner.co.uk": [
+      "https://news.google.com/rss/search?q=site:examiner.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "examinerlive.co.uk": [
       "https://www.examinerlive.co.uk/?service=rss"
+    ],
+    "exmouthjournal.co.uk": [
+      "https://news.google.com/rss/search?q=site:exmouthjournal.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "express.co.uk": [
       "https://www.express.co.uk/latest/india/rss",
@@ -732,6 +1023,9 @@
       "https://extremismcommission.blog.gov.uk/category/reactive-statements/feed/",
       "https://extremismcommission.blog.gov.uk/category/speeches/feed/"
     ],
+    "falkirkherald.co.uk": [
+      "https://news.google.com/rss/search?q=site:falkirkherald.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "falmouthpacket.co.uk": [
       "https://www.falmouthpacket.co.uk/news/rss/",
       "https://www.falmouthpacket.co.uk/news/truro/rss/",
@@ -739,6 +1033,9 @@
     ],
     "farminglife.com": [
       "https://www.farminglife.com/rss"
+    ],
+    "farnhamherald.com": [
+      "https://www.farnhamherald.com/rss"
     ],
     "faw.cymru": [
       "https://faw.cymru/feed/"
@@ -785,6 +1082,9 @@
     "feweek.co.uk": [
       "https://feweek.co.uk/feed/"
     ],
+    "fifetoday.co.uk": [
+      "https://news.google.com/rss/search?q=site:fifetoday.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "financialplanningtoday.co.uk": [
       "https://www.financialplanningtoday.co.uk/?format=feed&type=atom",
       "https://www.financialplanningtoday.co.uk/?format=feed&type=rss",
@@ -818,6 +1118,12 @@
       "https://www.football365.com/manchester-united/feed",
       "https://www.football365.com/winners-losers/feed"
     ],
+    "footballnews.net": [
+      "https://footballnews.net/feed/"
+    ],
+    "footmundo.co.uk": [
+      "https://footmundo.co.uk/feed/"
+    ],
     "foresightprojects.blog.gov.uk": [
       "https://foresightprojects.blog.gov.uk/feed/",
       "https://foresightprojects.blog.gov.uk/author/melissajackson/feed/",
@@ -834,8 +1140,14 @@
     "fox13now.com": [
       "https://www.fox13now.com/index.rss"
     ],
+    "ft.com": [
+      "https://news.google.com/rss/search?q=site:ft.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "gazetaexpress.com": [
       "https://www.gazetaexpress.com/feed/"
+    ],
+    "gazette-news.co.uk": [
+      "https://news.google.com/rss/search?q=site:gazette-news.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "gazetteherald.co.uk": [
       "https://www.gazetteherald.co.uk/news/rss/"
@@ -865,6 +1177,9 @@
       "https://gds.blog.gov.uk/category/digital-strategy/feed/",
       "https://gds.blog.gov.uk/author/gds-digital-engagement-team/feed/"
     ],
+    "getreading.co.uk": [
+      "https://news.google.com/rss/search?q=site:getreading.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "getsurrey.co.uk": [
       "https://www.getsurrey.co.uk/news/?service=rss",
       "https://www.getsurrey.co.uk/?service=rss"
@@ -890,6 +1205,9 @@
     ],
     "golwg.360.cymru": [
       "https://golwg.360.cymru/ffrwd"
+    ],
+    "gooletimes.info": [
+      "https://news.google.com/rss/search?q=site:gooletimes.info&hl=en&gl=GB&ceid=GB:en"
     ],
     "gott.blog.gov.uk": [
       "https://gott.blog.gov.uk/feed/"
@@ -917,6 +1235,12 @@
     "greatyarmouthmercury.co.uk": [
       "https://www.greatyarmouthmercury.co.uk/news/rss/"
     ],
+    "greenocktelegraph.co.uk": [
+      "https://news.google.com/rss/search?q=site:greenocktelegraph.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "grimsbytelegraph.co.uk": [
+      "https://www.grimsbytelegraph.co.uk/?service=rss"
+    ],
     "grocerygazette.co.uk": [
       "https://www.grocerygazette.co.uk/feed/"
     ],
@@ -926,8 +1250,17 @@
     "gtfc.co.uk": [
       "https://gtfc.co.uk/feed/"
     ],
+    "guardian-series.co.uk": [
+      "https://news.google.com/rss/search?q=site:guardian-series.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "halesowennews.co.uk": [
+      "https://news.google.com/rss/search?q=site:halesowennews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "halifaxcourier.co.uk": [
       "https://www.halifaxcourier.co.uk/rss"
+    ],
+    "hamhigh.co.uk": [
+      "https://news.google.com/rss/search?q=site:hamhigh.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "hampshirechronicle.co.uk": [
       "https://www.hampshirechronicle.co.uk/news/mainstories/rss/",
@@ -938,6 +1271,21 @@
       "https://www.hampshirechronicle.co.uk/news/alresford/rss/",
       "https://www.hampshirechronicle.co.uk/news/coronavirus/rss/",
       "https://www.hampshirechronicle.co.uk/news/crime/rss/"
+    ],
+    "harboroughmail.co.uk": [
+      "https://news.google.com/rss/search?q=site:harboroughmail.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "haringeyindependent.co.uk": [
+      "https://news.google.com/rss/search?q=site:haringeyindependent.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "harrogateadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:harrogateadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "hartlepoolmail.co.uk": [
+      "https://news.google.com/rss/search?q=site:hartlepoolmail.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "haslemereherald.com": [
+      "https://www.haslemereherald.com/rss"
     ],
     "healthmedia.blog.gov.uk": [
       "https://healthmedia.blog.gov.uk/feed/"
@@ -951,6 +1299,15 @@
     ],
     "helensburghadvertiser.co.uk": [
       "https://www.helensburghadvertiser.co.uk/opinion/blogs/rss/"
+    ],
+    "hellomagazine.com": [
+      "https://www.hellomagazine.com/feeds/rss/any/any/any/50.xml"
+    ],
+    "hemeltoday.co.uk": [
+      "https://news.google.com/rss/search?q=site:hemeltoday.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "henleystandard.co.uk": [
+      "https://news.google.com/rss/search?q=site:henleystandard.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "hepi.ac.uk": [
       "https://www.hepi.ac.uk/feed/",
@@ -970,8 +1327,20 @@
       "https://www.heraldscotland.com/business_hq/people/rss/",
       "https://www.heraldscotland.com/business_hq/rss/"
     ],
+    "heraldseries.co.uk": [
+      "https://news.google.com/rss/search?q=site:heraldseries.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "herefordtimes.com": [
+      "https://news.google.com/rss/search?q=site:herefordtimes.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "hertsad.co.uk": [
+      "https://news.google.com/rss/search?q=site:hertsad.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "highereddive.com": [
       "https://www.highereddive.com/feeds/news/"
+    ],
+    "hinckleytimes.net": [
+      "https://news.google.com/rss/search?q=site:hinckleytimes.net&hl=en&gl=GB&ceid=GB:en"
     ],
     "history.blog.gov.uk": [
       "https://history.blog.gov.uk/feed/",
@@ -1015,8 +1384,17 @@
     "htworld.co.uk": [
       "https://www.htworld.co.uk/feed/"
     ],
+    "hucknalldispatch.co.uk": [
+      "https://news.google.com/rss/search?q=site:hucknalldispatch.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "huffingtonpost.co.uk": [
       "https://www.huffingtonpost.co.uk/feeds/index.xml"
+    ],
+    "hulldailymail.co.uk": [
+      "https://www.hulldailymail.co.uk/?service=rss"
+    ],
+    "huntspost.co.uk": [
+      "https://news.google.com/rss/search?q=site:huntspost.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "ibtimes.co.uk": [
       "https://www.ibtimes.co.uk/rss/feed",
@@ -1028,11 +1406,23 @@
       "https://www.ibtimes.co.uk/rss/uk",
       "https://www.ibtimes.co.uk/rss/entertainment"
     ],
+    "idler.co.uk": [
+      "https://news.google.com/rss/search?q=site:idler.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "iigcc.org": [
       "https://www.iigcc.org/feed/"
     ],
+    "ileach.co.uk": [
+      "https://news.google.com/rss/search?q=site:ileach.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "ilfordrecorder.co.uk": [
+      "https://news.google.com/rss/search?q=site:ilfordrecorder.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "ilkleygazette.co.uk": [
       "https://www.ilkleygazette.co.uk/news/rss/"
+    ],
+    "iln.co.uk": [
+      "https://news.google.com/rss/search?q=site:iln.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "impartialreporter.com": [
       "https://www.impartialreporter.com/opinion/comment/rss/"
@@ -1083,12 +1473,18 @@
       "https://insidehmcts.blog.gov.uk/author/ester-franklin-smith/feed/",
       "https://insidehmcts.blog.gov.uk/author/olivia-jorgensen-aitchison/feed/"
     ],
+    "insidersfeed.com": [
+      "https://insidersfeed.com/feed.xml"
+    ],
     "insolvencyservice.blog.gov.uk": [
       "https://insolvencyservice.blog.gov.uk/feed/",
       "https://insolvencyservice.blog.gov.uk/category/working-for-the-insolvency-service/feed/"
     ],
     "inyourarea.co.uk": [
       "https://www.inyourarea.co.uk/news/rss/"
+    ],
+    "ipswichstar.co.uk": [
+      "https://news.google.com/rss/search?q=site:ipswichstar.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "irei.com": [
       "https://irei.com/video-and-podcast/feed/"
@@ -1099,17 +1495,41 @@
     "irishstar.com": [
       "https://www.irishstar.com/?service=rss"
     ],
+    "irn.co.uk": [
+      "https://news.google.com/rss/search?q=site:irn.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "irvinetimes.com": [
+      "https://news.google.com/rss/search?q=site:irvinetimes.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "islandecho.co.uk": [
       "https://www.islandecho.co.uk/feed/"
+    ],
+    "islingtongazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:islingtongazette.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "ispreview.co.uk": [
       "https://www.ispreview.co.uk/index.php/feed",
       "https://www.ispreview.co.uk/index.php/feed/atom",
       "https://www.ispreview.co.uk/a_rss.php"
     ],
+    "itn.co.uk": [
+      "https://news.google.com/rss/search?q=site:itn.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "ivybridge-today.co.uk": [
+      "https://www.ivybridge-today.co.uk/rss"
+    ],
+    "iwgazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:iwgazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "janomot.com": [
+      "https://news.google.com/rss/search?q=site:janomot.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "jewishnews.co.uk": [
       "https://www.jewishnews.co.uk/feed/",
       "https://www.jewishnews.co.uk/writers/francine-wolfisz/feed/"
+    ],
+    "jewishtelegraph.com": [
+      "https://news.google.com/rss/search?q=site:jewishtelegraph.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "joe.co.uk": [
       "https://www.joe.co.uk/feed"
@@ -1120,6 +1540,9 @@
     ],
     "katc.com": [
       "https://www.katc.com/index.rss"
+    ],
+    "keighleynews.co.uk": [
+      "https://news.google.com/rss/search?q=site:keighleynews.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "kentlive.news": [
       "https://www.kentlive.news/news/kent-news/?service=rss",
@@ -1138,17 +1561,29 @@
     "keswickreminder.co.uk": [
       "https://keswickreminder.co.uk/feed/"
     ],
+    "kidderminstershuttle.co.uk": [
+      "https://news.google.com/rss/search?q=site:kidderminstershuttle.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "kingsawards.blog.gov.uk": [
       "https://kingsawards.blog.gov.uk/feed/"
+    ],
+    "kingsbridge-today.co.uk": [
+      "https://www.kingsbridge-today.co.uk/rss"
     ],
     "kingsfund.org.uk": [
       "https://www.kingsfund.org.uk/feed/blog",
       "https://www.kingsfund.org.uk/feed/press/press-releases",
       "https://www.kingsfund.org.uk/feed/publications"
     ],
+    "knutsfordguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:knutsfordguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "kutkutx.studio": [
       "https://kutkutx.studio/category/sugar-land/feed",
       "https://kutkutx.studio/category/weekly-podcast/feed"
+    ],
+    "labourstart.org": [
+      "https://news.google.com/rss/search?q=site:labourstart.org&hl=en&gl=GB&ceid=GB:en"
     ],
     "lancashiretelegraph.co.uk": [
       "https://www.lancashiretelegraph.co.uk/homes/local_property_news/rss/",
@@ -1160,11 +1595,23 @@
       "https://www.lancashiretelegraph.co.uk/news/coronavirus/rss/",
       "https://www.lancashiretelegraph.co.uk/news/darwen/rss/"
     ],
+    "lancasterguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:lancasterguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "largsandmillportnews.com": [
       "https://www.largsandmillportnews.com/opinion/blogs/rss/"
     ],
+    "lawgazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:lawgazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "lboro.ac.uk": [
       "https://www.lboro.ac.uk/news-events/rss/index.xml"
+    ],
+    "leaderlive.co.uk": [
+      "https://news.google.com/rss/search?q=site:leaderlive.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "leamingtonobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:leamingtonobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "ledburyreporter.co.uk": [
       "https://www.ledburyreporter.co.uk/news/rss/"
@@ -1172,12 +1619,27 @@
     "leeds-live.co.uk": [
       "https://www.leeds-live.co.uk/?service=rss"
     ],
+    "leicester.news": [
+      "https://www.leicester.news/events/rss/"
+    ],
+    "leicestermercury.co.uk": [
+      "https://www.leicestermercury.co.uk/?service=rss"
+    ],
+    "leighjournal.co.uk": [
+      "https://news.google.com/rss/search?q=site:leighjournal.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "leightonbuzzardonline.co.uk": [
+      "https://news.google.com/rss/search?q=site:leightonbuzzardonline.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "lep.co.uk": [
       "https://www.lep.co.uk/rss"
     ],
     "libdems.org.uk": [
       "https://www.libdems.org.uk/index.rss",
       "https://www.libdems.org.uk/news.rss"
+    ],
+    "littlehamptongazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:littlehamptongazette.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "liverpoolecho.co.uk": [
       "https://www.liverpoolecho.co.uk/all-about/liverpool%20fc?service=rss",
@@ -1206,6 +1668,16 @@
       "https://www.london.gov.uk/rss-feeds/80610",
       "https://www.london.gov.uk/press-releases/rss-feed/mayoral"
     ],
+    "londonist.com": [
+      "https://news.google.com/rss/search?q=site:londonist.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "londonlovesbusiness.com": [
+      "https://londonlovesbusiness.com/feed/",
+      "https://londonlovesbusiness.com/feed/atom/"
+    ],
+    "londrasondakika.com": [
+      "https://www.londrasondakika.com/en/rss.xml"
+    ],
     "loveballymena.online": [
       "https://www.loveballymena.online/blog-feed.xml"
     ],
@@ -1224,10 +1696,19 @@
       "https://www.lynnnews.co.uk/_api/rss/lynn_news_news_feed.xml",
       "https://www.lynnnews.co.uk/_api/rss/lynn_news_sport_feed.xml"
     ],
+    "macclesfield-express.co.uk": [
+      "https://news.google.com/rss/search?q=site:macclesfield-express.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "mackinac.org": [
       "https://www.mackinac.org/rss",
       "https://www.mackinac.org/blog.rss",
       "https://www.mackinac.org/features/rss/comments_rss.aspx"
+    ],
+    "maidenhead-advertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:maidenhead-advertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "malverngazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:malverngazette.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "manchester.ac.uk": [
       "https://www.manchester.ac.uk/about/news/tagfeed/en/tags/headlines",
@@ -1271,6 +1752,12 @@
       "https://mediapub.it.ox.ac.uk/feeds/143160/audio.xml",
       "https://mediapub.it.ox.ac.uk/feeds/145546/audio.xml"
     ],
+    "meltontimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:meltontimes.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "mendiptimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:mendiptimes.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "messengernewspapers.co.uk": [
       "https://www.messengernewspapers.co.uk/homes/property_news_config/local/rss/",
       "https://www.messengernewspapers.co.uk/homes/property_news_config/rss/",
@@ -1305,6 +1792,12 @@
       "https://mhrainspectorate.blog.gov.uk/category/clinical-trials/feed/",
       "https://mhrainspectorate.blog.gov.uk/category/good-manufacturing-practice/feed/"
     ],
+    "middevonstar.co.uk": [
+      "https://news.google.com/rss/search?q=site:middevonstar.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "midweekherald.co.uk": [
+      "https://news.google.com/rss/search?q=site:midweekherald.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "miltonkeynes.co.uk": [
       "https://www.miltonkeynes.co.uk/rss"
     ],
@@ -1314,6 +1807,9 @@
     "mirror.co.uk": [
       "https://www.mirror.co.uk/?service=rss",
       "https://www.mirror.co.uk/sport/football/?service=rss"
+    ],
+    "mk-london.co.uk": [
+      "https://mk-london.co.uk/rss.xml"
     ],
     "moderncivilservice.blog.gov.uk": [
       "https://moderncivilservice.blog.gov.uk/feed/"
@@ -1326,8 +1822,14 @@
       "https://mojdigital.blog.gov.uk/category/covid-19/feed/",
       "https://mojdigital.blog.gov.uk/category/our-people/feed/"
     ],
+    "moneyweek.com": [
+      "https://moneyweek.com/feeds.xml"
+    ],
     "morningstar.co.uk": [
       "https://www.morningstar.co.uk/uk/news/rss.aspx?lang=en-GB"
+    ],
+    "morningstaronline.co.uk": [
+      "https://morningstaronline.co.uk/rss.xml"
     ],
     "mortgagesolutions.co.uk": [
       "https://www.mortgagesolutions.co.uk/feed/"
@@ -1338,6 +1840,9 @@
     ],
     "motortradenews.com": [
       "https://www.motortradenews.com/feed/"
+    ],
+    "mourneobserver.com": [
+      "https://news.google.com/rss/search?q=site:mourneobserver.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "nda.blog.gov.uk": [
       "https://nda.blog.gov.uk/feed/",
@@ -1354,6 +1859,15 @@
     ],
     "newcivilengineer.com": [
       "https://www.newcivilengineer.com/feed/"
+    ],
+    "newhamrecorder.co.uk": [
+      "https://news.google.com/rss/search?q=site:newhamrecorder.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "newrydemocrat.com": [
+      "https://news.google.com/rss/search?q=site:newrydemocrat.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "newryreporter.com": [
+      "https://news.google.com/rss/search?q=site:newryreporter.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "news.aa.com": [
       "https://news.aa.com/rss/PressRelease.aspx?languageid=1&categoryworkflowid=1cb807d2-208f-4bc3-9133-6a9ad45ac3b0"
@@ -1375,6 +1889,9 @@
     "news.npcc.police.uk": [
       "https://news.npcc.police.uk/feed/rss"
     ],
+    "news.sky.com": [
+      "https://news.google.com/rss/search?q=site:news.sky.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "news.stv.tv": [
       "https://news.stv.tv/feed"
     ],
@@ -1384,6 +1901,9 @@
     "newsandstar.co.uk": [
       "https://www.newsandstar.co.uk/news/rss/",
       "https://www.newsandstar.co.uk/sport/football/carlisle-united/rss/"
+    ],
+    "newsdump.co.uk": [
+      "https://news.google.com/rss/search?q=site:newsdump.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "newsfromwales.co.uk": [
       "https://newsfromwales.co.uk/feed/",
@@ -1408,6 +1928,12 @@
       "http://newsrss.bbc.co.uk/rss/newsonline_world_edition/in_depth/europe/2003/inside_europe/rss.xml",
       "http://newsrss.bbc.co.uk/rss/newsonline_world_edition/in_depth/uk/2001/uk_and_the_euro/rss.xml"
     ],
+    "newsshopper.co.uk": [
+      "https://news.google.com/rss/search?q=site:newsshopper.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "newstatesman.com": [
+      "https://www.newstatesman.com/feed"
+    ],
     "newtownardschronicle.co.uk": [
       "https://newtownardschronicle.co.uk/feed/"
     ],
@@ -1421,10 +1947,16 @@
       "https://niesr.ac.uk/feed",
       "https://www.niesr.ac.uk/feed"
     ],
+    "nigerianwatch.com": [
+      "https://news.google.com/rss/search?q=site:nigerianwatch.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "no10media.blog.gov.uk": [
       "https://no10media.blog.gov.uk/feed/",
       "https://no10media.blog.gov.uk/category/uncategorized/feed/",
       "https://no10media.blog.gov.uk/author/number-10-media-team/feed/"
+    ],
+    "north.wales": [
+      "https://north.wales/feed"
     ],
     "northamptonchron.co.uk": [
       "https://www.northamptonchron.co.uk/topic/northampton/rss",
@@ -1434,11 +1966,29 @@
     "northantstelegraph.co.uk": [
       "https://www.northantstelegraph.co.uk/rss"
     ],
+    "northdevongazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:northdevongazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "northumberlandgazette.co.uk": [
       "https://www.northumberlandgazette.co.uk/rss"
     ],
+    "northwaleschronicle.co.uk": [
+      "https://news.google.com/rss/search?q=site:northwaleschronicle.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "northwalespioneer.co.uk": [
+      "https://news.google.com/rss/search?q=site:northwalespioneer.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "northwichguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:northwichguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "nottinghampost.com": [
       "https://www.nottinghampost.com/?service=rss"
+    ],
+    "nrtimes.co.uk": [
+      "https://nrtimes.co.uk/feed/"
+    ],
+    "nwemail.co.uk": [
+      "https://news.google.com/rss/search?q=site:nwemail.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "nymag.com": [
       "https://nymag.com/feeds/intelligencer/flipboard.rss"
@@ -1458,6 +2008,12 @@
       "https://www.ok.co.uk/music/?service=rss",
       "https://www.ok.co.uk/celebrity-news/?service=rss"
     ],
+    "okehampton-today.co.uk": [
+      "https://www.okehampton-today.co.uk/rss"
+    ],
+    "oldham-chronicle.co.uk": [
+      "https://www.oldham-chronicle.co.uk/rss"
+    ],
     "ons.gov.uk": [
       "https://www.ons.gov.uk/releasecalendar?rss=",
       "https://www.ons.gov.uk/releasecalendar?rss=&view=upcoming"
@@ -1475,8 +2031,17 @@
     "orcadian.co.uk": [
       "https://orcadian.co.uk/feed/"
     ],
+    "order-order.com": [
+      "https://news.google.com/rss/search?q=site:order-order.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "osadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:osadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "ourculturemag.com": [
       "https://ourculturemag.com/feed/"
+    ],
+    "outlooknews.co.uk": [
+      "https://news.google.com/rss/search?q=site:outlooknews.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "ox.ac.uk": [
       "https://www.ox.ac.uk/news/arts-blog/feed",
@@ -1493,6 +2058,9 @@
       "https://www.oxfordmail.co.uk/business/news/rss/",
       "https://www.oxfordmail.co.uk/news/elections-2021/rss/",
       "https://www.oxfordmail.co.uk/news/news_bites/rss/"
+    ],
+    "oxfordtimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:oxfordtimes.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "packagingeurope.com": [
       "https://packagingeurope.com/api/rss/all.rss",
@@ -1511,6 +2079,9 @@
     ],
     "pausemag.co.uk": [
       "https://pausemag.co.uk/feed/"
+    ],
+    "peeblesshirenews.com": [
+      "https://news.google.com/rss/search?q=site:peeblesshirenews.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "penarthtimes.co.uk": [
       "https://www.penarthtimes.co.uk/news/rss/"
@@ -1532,6 +2103,9 @@
     ],
     "phocuswire.com": [
       "https://www.phocuswire.com/RSS/All-News"
+    ],
+    "plantbasednews.org": [
+      "https://plantbasednews.org/feed/"
     ],
     "plymouthherald.co.uk": [
       "https://www.plymouthherald.co.uk/news/?service=rss",
@@ -1557,11 +2131,23 @@
       "https://www.politicshome.com/health/rss",
       "https://www.politicshome.com/house/rss"
     ],
+    "polskiobserwator.uk": [
+      "https://polskiobserwator.uk/feed/"
+    ],
     "portsmouth.co.uk": [
       "https://www.portsmouth.co.uk/rss"
     ],
     "portugalresident.com": [
       "https://www.portugalresident.com/feed/"
+    ],
+    "pressandjournal.co.uk": [
+      "https://news.google.com/rss/search?q=site:pressandjournal.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "pressassociation.com": [
+      "https://pressassociation.com/feed.xml"
+    ],
+    "pressat.co.uk": [
+      "https://pressat.co.uk/rss/"
     ],
     "pressgazette.co.uk": [
       "https://pressgazette.co.uk/category/news/media_law/feed/",
@@ -1580,6 +2166,9 @@
     "prisonleaversproject.blog.gov.uk": [
       "https://prisonleaversproject.blog.gov.uk/feed/"
     ],
+    "prnewswire.co.uk": [
+      "https://www.prnewswire.co.uk/rss/news-releases-list.rss"
+    ],
     "proactiveinvestors.co.uk": [
       "https://www.proactiveinvestors.co.uk/companies/rss",
       "https://www.proactiveinvestors.co.uk/rss/newswires",
@@ -1592,13 +2181,31 @@
       "https://www.prolificnorth.co.uk/feed/",
       "https://www.prolificnorth.co.uk/rss.xml"
     ],
+    "prospectmagazine.co.uk": [
+      "https://news.google.com/rss/search?q=site:prospectmagazine.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "psychedelichealth.co.uk": [
+      "https://psychedelichealth.co.uk/feed/"
+    ],
     "pukaarnews.com": [
       "https://pukaarnews.com/feed/"
+    ],
+    "putneysw15.com": [
+      "https://www.putneysw15.com/rss.xml"
     ],
     "quarterly.blog.gov.uk": [
       "https://quarterly.blog.gov.uk/feed/",
       "https://quarterly.blog.gov.uk/author/emma-lindsell/feed/",
       "https://quarterly.blog.gov.uk/author/gemmaine-walsh/feed/"
+    ],
+    "readingchronicle.co.uk": [
+      "https://news.google.com/rss/search?q=site:readingchronicle.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "redditchadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:redditchadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "redditchstandard.co.uk": [
+      "https://redditchstandard.co.uk/feed/"
     ],
     "religionmediacentre.org.uk": [
       "https://religionmediacentre.org.uk/feed/"
@@ -1622,6 +2229,9 @@
       "https://retailtimes.co.uk/feed/",
       "https://www.retailtimes.co.uk/feed/"
     ],
+    "rhyljournal.co.uk": [
+      "https://news.google.com/rss/search?q=site:rhyljournal.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "richmondandtwickenhamtimes.co.uk": [
       "https://www.richmondandtwickenhamtimes.co.uk/news/rss/",
       "https://www.richmondandtwickenhamtimes.co.uk/news/richmondnews/rss/"
@@ -1632,15 +2242,27 @@
     "rollingstone.co.uk": [
       "https://www.rollingstone.co.uk/feed/"
     ],
+    "rossendalefreepress.co.uk": [
+      "https://news.google.com/rss/search?q=site:rossendalefreepress.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "rotherhamadvertiser.co.uk": [
       "https://www.rotherhamadvertiser.co.uk/rss",
       "https://www.rotherhamadvertiser.co.uk/_rss/news.aspx"
+    ],
+    "royston-crow.co.uk": [
+      "https://news.google.com/rss/search?q=site:royston-crow.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "runcornandwidnesweeklynews.co.uk": [
+      "https://www.runcornandwidnesweeklynews.co.uk/feed/"
     ],
     "ruralpayments.blog.gov.uk": [
       "https://ruralpayments.blog.gov.uk/feed/"
     ],
     "saddind.co.uk": [
       "https://saddind.co.uk/feed/"
+    ],
+    "saffronwaldenreporter.co.uk": [
+      "https://news.google.com/rss/search?q=site:saffronwaldenreporter.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "salisburyjournal.co.uk": [
       "https://www.salisburyjournal.co.uk/news/rss/",
@@ -1662,6 +2284,9 @@
     "scotsindependent.scot": [
       "https://scotsindependent.scot/?feed=rss2"
     ],
+    "scotsmagazine.com": [
+      "https://news.google.com/rss/search?q=site:scotsmagazine.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "scotsman.com": [
       "https://www.scotsman.com/news/rss",
       "https://www.scotsman.com/rss"
@@ -1672,11 +2297,23 @@
     "scunthorpe-united.co.uk": [
       "https://www.scunthorpe-united.co.uk/rss/news"
     ],
+    "scunthorpetelegraph.co.uk": [
+      "https://news.google.com/rss/search?q=site:scunthorpetelegraph.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "securityprofession.blog.gov.uk": [
       "https://securityprofession.blog.gov.uk/feed/"
     ],
+    "selbytimes.info": [
+      "https://news.google.com/rss/search?q=site:selbytimes.info&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "sheffieldtribune.co.uk": [
+      "https://www.sheffieldtribune.co.uk/rss/"
+    ],
     "sheridanmedia.com": [
       "https://sheridanmedia.com/feed/"
+    ],
+    "shieldsgazette.com": [
+      "https://news.google.com/rss/search?q=site:shieldsgazette.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "showhouse.co.uk": [
       "https://www.showhouse.co.uk/feed/"
@@ -1684,12 +2321,24 @@
     "shropshirestar.com": [
       "https://www.shropshirestar.com/arc/outboundfeeds/rss/category/news/?outputType=xml"
     ],
+    "sidmouthherald.co.uk": [
+      "https://news.google.com/rss/search?q=site:sidmouthherald.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "silicon.co.uk": [
       "https://www.silicon.co.uk/feed"
     ],
     "simplybusiness.co.uk": [
       "https://www.simplybusiness.co.uk/feed/",
       "https://www.simplybusiness.co.uk/web-stories/feed/"
+    ],
+    "skysports.com": [
+      "https://news.google.com/rss/search?q=site:skysports.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "sloughexpress.co.uk": [
+      "https://news.google.com/rss/search?q=site:sloughexpress.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "sloughobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:sloughobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "smmt.co.uk": [
       "https://www.smmt.co.uk/feed/"
@@ -1724,6 +2373,9 @@
       "https://socialworkwithadults.blog.gov.uk/tag/sarah-mcclinton/feed/",
       "https://socialworkwithadults.blog.gov.uk/tag/social-work/feed/"
     ],
+    "solihullobserver.co.uk": [
+      "https://solihullobserver.co.uk/feed/"
+    ],
     "somersetcountygazette.co.uk": [
       "https://www.somersetcountygazette.co.uk/homes/antiquesmarkets/rss/",
       "https://www.somersetcountygazette.co.uk/homes/interior_trends/rss/",
@@ -1736,6 +2388,15 @@
     ],
     "somersetleveller.co.uk": [
       "https://somersetleveller.co.uk/feed/"
+    ],
+    "southendstandard.co.uk": [
+      "https://news.google.com/rss/search?q=site:southendstandard.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "southportreporter.com": [
+      "https://news.google.com/rss/search?q=site:southportreporter.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "southportvisiter.co.uk": [
+      "https://news.google.com/rss/search?q=site:southportvisiter.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "southwalesargus.co.uk": [
       "https://www.southwalesargus.co.uk/homes/property_news/rss/",
@@ -1753,6 +2414,12 @@
       "https://southwarknews.co.uk/feed/",
       "https://southwarknews.co.uk/the-paper/feed/"
     ],
+    "spectator.co.uk": [
+      "https://news.google.com/rss/search?q=site:spectator.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "sportinglife.com": [
+      "https://www.sportinglife.com/feed"
+    ],
     "sportsmole.co.uk": [
       "https://www.sportsmole.co.uk/rss.xml",
       "https://www.sportsmole.co.uk/football/rss.xml",
@@ -1762,6 +2429,9 @@
     ],
     "staffnet.manchester.ac.uk": [
       "https://www.staffnet.manchester.ac.uk/rss/"
+    ],
+    "stalbansreview.co.uk": [
+      "https://news.google.com/rss/search?q=site:stalbansreview.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "standard.co.uk": [
       "https://www.standard.co.uk/topic/hackney/rss",
@@ -1774,6 +2444,9 @@
     "static.cricinfo.com": [
       "https://static.cricinfo.com/rss/livescores.xml"
     ],
+    "sthelensstar.co.uk": [
+      "https://news.google.com/rss/search?q=site:sthelensstar.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "stir.ac.uk": [
       "https://www.stir.ac.uk/news/feed.xml",
       "https://www.stir.ac.uk/media/stirling/feeds/events.json"
@@ -1782,11 +2455,35 @@
       "https://www.stokesentinel.co.uk/news/?service=rss",
       "https://www.stokesentinel.co.uk/?service=rss"
     ],
+    "stornowaygazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:stornowaygazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "stourbridgenews.co.uk": [
+      "https://news.google.com/rss/search?q=site:stourbridgenews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "stowmarketmercury.co.uk": [
+      "https://news.google.com/rss/search?q=site:stowmarketmercury.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "stroudnewsandjournal.co.uk": [
+      "https://news.google.com/rss/search?q=site:stroudnewsandjournal.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "stv.tv": [
+      "https://news.google.com/rss/search?q=site:stv.tv&hl=en&gl=GB&ceid=GB:en"
+    ],
     "stylist.co.uk": [
       "https://www.stylist.co.uk/feed"
     ],
+    "sundayherald.com": [
+      "https://news.google.com/rss/search?q=site:sundayherald.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "sundaypost.com": [
+      "https://news.google.com/rss/search?q=site:sundaypost.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "sunderlandbusinesspartnership.co.uk": [
       "https://sunderlandbusinesspartnership.co.uk/feed/"
+    ],
+    "sunderlandecho.com": [
+      "https://news.google.com/rss/search?q=site:sunderlandecho.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "supportingfamilies.blog.gov.uk": [
       "https://supportingfamilies.blog.gov.uk/feed/",
@@ -1795,6 +2492,9 @@
       "https://supportingfamilies.blog.gov.uk/category/education/feed/",
       "https://supportingfamilies.blog.gov.uk/category/evaluation/feed/",
       "https://supportingfamilies.blog.gov.uk/category/health/feed/"
+    ],
+    "surreycomet.co.uk": [
+      "https://news.google.com/rss/search?q=site:surreycomet.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "sussexexpress.co.uk": [
       "https://www.sussexexpress.co.uk/topic/eastbourne/rss",
@@ -1812,8 +2512,17 @@
     "sustainableict.blog.gov.uk": [
       "https://sustainableict.blog.gov.uk/feed/"
     ],
+    "swindonadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:swindonadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "swns.com": [
+      "https://swns.com/feed/"
+    ],
     "talk-business.co.uk": [
       "https://www.talk-business.co.uk/feed/"
+    ],
+    "tavistock-today.co.uk": [
+      "https://www.tavistock-today.co.uk/rss"
     ],
     "taxagents.blog.gov.uk": [
       "https://taxagents.blog.gov.uk/feed/",
@@ -1838,16 +2547,34 @@
       "https://www.telegraph.co.uk/cars/rss.xml",
       "https://www.telegraph.co.uk/food-and-drink/rss.xml"
     ],
+    "tenby-today.co.uk": [
+      "https://www.tenby-today.co.uk/rss"
+    ],
+    "tes.com": [
+      "https://news.google.com/rss/search?q=site:tes.com&hl=en&gl=GB&ceid=GB:en"
+    ],
     "thamesvalley-pcc.gov.uk": [
       "https://www.thamesvalley-pcc.gov.uk/feed/"
     ],
+    "the-gazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:the-gazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "the-londoner.co.uk": [
+      "https://www.the-londoner.co.uk/rss/"
+    ],
     "the-scientist.com": [
       "https://www.the-scientist.com/rss/feed-the-scientist.xml"
+    ],
+    "the5krunner.com": [
+      "https://the5krunner.com/feed/"
     ],
     "theactuary.com": [
       "https://www.theactuary.com/rss.xml",
       "https://www.theactuary.com/rss.xml/1134",
       "https://www.theactuary.com/rss.xml/1568"
+    ],
+    "thealbanian.co.uk": [
+      "https://www.thealbanian.co.uk/feed/"
     ],
     "theargus.co.uk": [
       "https://www.theargus.co.uk/News/rss/",
@@ -1865,6 +2592,9 @@
     "theartsshelf.com": [
       "https://theartsshelf.com/feed/"
     ],
+    "theboltonnews.co.uk": [
+      "https://news.google.com/rss/search?q=site:theboltonnews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "thebusinessdesk.com": [
       "https://www.thebusinessdesk.com/feed/"
     ],
@@ -1872,12 +2602,27 @@
       "https://www.thebuzzevnews.com/feed/",
       "https://www.thebuzzevnews.com/category/video/amped-ev-podcast-video/feed/"
     ],
+    "thecanary.co": [
+      "https://news.google.com/rss/search?q=site:thecanary.co&hl=en&gl=GB&ceid=GB:en"
+    ],
     "thecarexpert.co.uk": [
       "https://www.thecarexpert.co.uk/feed/",
       "https://www.thecarexpert.co.uk/rsslatest.xml"
     ],
+    "thecomet.net": [
+      "https://news.google.com/rss/search?q=site:thecomet.net&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "theconversation.com": [
+      "https://news.google.com/rss/search?q=site:theconversation.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "thecourier.co.uk": [
+      "https://news.google.com/rss/search?q=site:thecourier.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "thecritic.co.uk": [
       "https://thecritic.co.uk/feed/"
+    ],
+    "thecurrencyanalytics.com": [
+      "https://thecurrencyanalytics.com/feed"
     ],
     "thedailybeast.com": [
       "https://www.thedailybeast.com/arc/outboundfeeds/rss/articles/"
@@ -1891,6 +2636,9 @@
     "thegolfbusiness.co.uk": [
       "https://thegolfbusiness.co.uk/feed/",
       "https://www.thegolfbusiness.co.uk/feed/"
+    ],
+    "thegoodlifesurbiton.co.uk": [
+      "https://thegoodlifesurbiton.co.uk/feed/"
     ],
     "thegospelcoalition.org": [
       "https://www.thegospelcoalition.org/feed/",
@@ -1911,11 +2659,17 @@
       "https://www.thegrocer.co.uk/34383.rss",
       "https://www.thegrocer.co.uk/34388.rss"
     ],
+    "theguardian.com": [
+      "https://www.theguardian.com/world/rss"
+    ],
     "theintermediary.co.uk": [
       "https://theintermediary.co.uk/feed/"
     ],
     "theisleofthanetnews.com": [
       "https://theisleofthanetnews.com/feed/"
+    ],
+    "thelancasterandmorecambecitizen.co.uk": [
+      "https://news.google.com/rss/search?q=site:thelancasterandmorecambecitizen.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "themachinemaker.com": [
       "https://themachinemaker.com/feed/"
@@ -1924,8 +2678,14 @@
       "https://thenantwichnews.co.uk/feed/",
       "https://thenantwichnews.co.uk/subscribe/feed/"
     ],
+    "thenational.scot": [
+      "https://news.google.com/rss/search?q=site:thenational.scot&hl=en&gl=GB&ceid=GB:en"
+    ],
     "theneweuropean.co.uk": [
       "https://www.theneweuropean.co.uk/feed/"
+    ],
+    "thenews.coop": [
+      "https://www.thenews.coop/feed/"
     ],
     "thenorthernecho.co.uk": [
       "https://www.thenorthernecho.co.uk/news/rss/",
@@ -1948,8 +2708,20 @@
       "https://www.theretailbulletin.com/feed/",
       "https://www.theretailbulletin.com/rss/"
     ],
+    "thescarboroughnews.co.uk": [
+      "https://news.google.com/rss/search?q=site:thescarboroughnews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "thescottishsun.co.uk": [
+      "https://www.thescottishsun.co.uk/feed/"
+    ],
+    "thesouthernreporter.co.uk": [
+      "https://news.google.com/rss/search?q=site:thesouthernreporter.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "thespiritsbusiness.com": [
       "https://www.thespiritsbusiness.com/feed/"
+    ],
+    "thestage.co.uk": [
+      "https://news.google.com/rss/search?q=site:thestage.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "thestar.co.uk": [
       "https://www.thestar.co.uk/news/rss",
@@ -1959,6 +2731,9 @@
       "https://www.thesun.co.uk/topic/army/feed/",
       "https://www.thesun.co.uk/feed/",
       "https://www.thesun.co.uk/tvandshowbiz/feed/"
+    ],
+    "thesundaytimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:thesundaytimes.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "thetelegraphandargus.co.uk": [
       "https://www.thetelegraphandargus.co.uk/business/rss/",
@@ -1970,8 +2745,26 @@
       "https://www.thetelegraphandargus.co.uk/news/yorkshire/rss/",
       "https://www.thetelegraphandargus.co.uk/business/business_news/rss/"
     ],
+    "thetimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:thetimes.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "thetimes.com": [
+      "https://news.google.com/rss/search?q=site:thetimes.com&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "theweek.co.uk": [
+      "https://news.google.com/rss/search?q=site:theweek.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "thewestmorlandgazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:thewestmorlandgazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "thewestonmercury.co.uk": [
+      "https://news.google.com/rss/search?q=site:thewestonmercury.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "think.ing.com": [
       "https://think.ing.com/rss/"
+    ],
+    "thirskweeklynews.com": [
+      "https://www.thirskweeklynews.com/feed/"
     ],
     "thisislocallondon.co.uk": [
       "https://www.thisislocallondon.co.uk/news/rss/",
@@ -1980,6 +2773,18 @@
     "thisisthecoast.co.uk": [
       "https://www.thisisthecoast.co.uk/blogs/coast-appeal/rss",
       "https://www.thisisthecoast.co.uk/blogs/coast-appeal/json"
+    ],
+    "thurrockgazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:thurrockgazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "times-series.co.uk": [
+      "https://news.google.com/rss/search?q=site:times-series.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "timesandstar.co.uk": [
+      "https://news.google.com/rss/search?q=site:timesandstar.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "tivysideadvertiser.co.uk": [
+      "https://news.google.com/rss/search?q=site:tivysideadvertiser.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "todaysconveyancer.co.uk": [
       "https://todaysconveyancer.co.uk/feed/"
@@ -1995,6 +2800,9 @@
       "https://www.tomsguide.com/feeds/tag/ai",
       "https://www.tomsguide.com/feeds/tag/software",
       "https://www.tomsguide.com/feeds/articletype/deals"
+    ],
+    "totalpolitics.com": [
+      "https://news.google.com/rss/search?q=site:totalpolitics.com&hl=en&gl=GB&ceid=GB:en"
     ],
     "toyworldmag.co.uk": [
       "https://toyworldmag.co.uk/feed/"
@@ -2015,12 +2823,21 @@
       "https://www.ttgmedia.com/Syndication/DF.cfm?f=24&ft=10",
       "https://www.ttgmedia.com/Syndication/DF.cfm?f=27&ft=10"
     ],
+    "tyronecon.co.uk": [
+      "https://news.google.com/rss/search?q=site:tyronecon.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "ukbdnews.com": [
+      "https://ukbdnews.com/feed"
+    ],
     "ukdefencejournal.org.uk": [
       "https://ukdefencejournal.org.uk/feed/",
       "https://ukdefencejournal.org.uk/combat-aircraft-warship-bolster-baltic-security/feed/"
     ],
     "ukrinform.net": [
       "https://www.ukrinform.net/rss/block-lastnews"
+    ],
+    "ulstergazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:ulstergazette.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "unilad.com": [
       "https://www.unilad.com/index.rss"
@@ -2078,6 +2895,9 @@
     "vogue.co.uk": [
       "https://www.vogue.co.uk/feed/rss"
     ],
+    "wakefieldexpress.co.uk": [
+      "https://news.google.com/rss/search?q=site:wakefieldexpress.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "walesonline.co.uk": [
       "https://www.walesonline.co.uk/business/?service=rss",
       "https://www.walesonline.co.uk/news/?service=rss",
@@ -2088,14 +2908,26 @@
     "wandsworth.gov.uk": [
       "https://www.wandsworth.gov.uk/rss/news"
     ],
+    "wandsworthguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:wandsworthguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "warminsterjournal.co.uk": [
+      "https://warminsterjournal.co.uk/feed/"
+    ],
     "warringtonguardian.co.uk": [
       "https://www.warringtonguardian.co.uk/news/rss/"
     ],
     "watermagazine.co.uk": [
       "https://www.watermagazine.co.uk/feed/"
     ],
+    "watfordobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:watfordobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "weareterriers.com": [
       "https://www.weareterriers.com/feed"
+    ],
+    "westerntelegraph.co.uk": [
+      "https://news.google.com/rss/search?q=site:westerntelegraph.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "westyorkshire.police.uk": [
       "https://westyorkshire.police.uk/news/all/feed",
@@ -2107,8 +2939,62 @@
       "https://westyorkshire.police.uk/news/releases/feed",
       "https://www.westyorkshire.police.uk/news/appeals/feed"
     ],
+    "wharfedaleobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:wharfedaleobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
     "whfp.com": [
       "https://www.whfp.com/feed/"
+    ],
+    "whitehavennews.co.uk": [
+      "https://news.google.com/rss/search?q=site:whitehavennews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "whtimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:whtimes.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "wigantoday.net": [
+      "https://news.google.com/rss/search?q=site:wigantoday.net&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "wiltsglosstandard.co.uk": [
+      "https://news.google.com/rss/search?q=site:wiltsglosstandard.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "wiltshiretimes.co.uk": [
+      "https://news.google.com/rss/search?q=site:wiltshiretimes.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "wimbledonguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:wimbledonguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "windsorexpress.co.uk": [
+      "https://news.google.com/rss/search?q=site:windsorexpress.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "windsorobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:windsorobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "winsfordguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:winsfordguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "wireread.com": [
+      "https://wireread.com/feed.xml"
+    ],
+    "wirralglobe.co.uk": [
+      "https://news.google.com/rss/search?q=site:wirralglobe.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "wisbechstandard.co.uk": [
+      "https://news.google.com/rss/search?q=site:wisbechstandard.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "witneygazette.co.uk": [
+      "https://news.google.com/rss/search?q=site:witneygazette.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "wokingnewsandmail.co.uk": [
+      "https://www.wokingnewsandmail.co.uk/rss"
+    ],
+    "worcesternews.co.uk": [
+      "https://news.google.com/rss/search?q=site:worcesternews.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "worcesterobserver.co.uk": [
+      "https://news.google.com/rss/search?q=site:worcesterobserver.co.uk&hl=en&gl=GB&ceid=GB:en"
+    ],
+    "worksopguardian.co.uk": [
+      "https://news.google.com/rss/search?q=site:worksopguardian.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "worldofcruising.co.uk": [
       "https://www.worldofcruising.co.uk/feed",
@@ -3465,6 +4351,10 @@
     "www5.open.ac.uk": [
       "https://www5.open.ac.uk/employment/vacancies/rss.xml"
     ],
+    "yfarmx.com": [
+      "https://yfarmx.com/rss.xml",
+      "https://yfarmx.com/podcast/feed.xml"
+    ],
     "yorkpress.co.uk": [
       "https://www.yorkpress.co.uk/news/rss/",
       "https://www.yorkpress.co.uk/leisure/rss/",
@@ -3480,6 +4370,9 @@
     ],
     "yorkshirepost.co.uk": [
       "https://www.yorkshirepost.co.uk/rss"
+    ],
+    "yorkshirereporter.co.uk": [
+      "https://news.google.com/rss/search?q=site:yorkshirereporter.co.uk&hl=en&gl=GB&ceid=GB:en"
     ],
     "yougov.co.uk": [
       "https://yougov.co.uk/news/feeds/latest/"

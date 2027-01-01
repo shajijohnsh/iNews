@@ -1,9 +1,18 @@
 {
   "country_code": "ID",
   "language_code": "EN",
-  "total_domains": 9,
-  "total_feeds": 17,
+  "total_domains": 33,
+  "total_feeds": 41,
   "feeds": {
+    "90min.com": [
+      "https://www.90min.com/feed"
+    ],
+    "balipost.com": [
+      "https://news.google.com/rss/search?q=site:balipost.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "bisnisbali.com": [
+      "https://news.google.com/rss/search?q=site:bisnisbali.com&hl=id&gl=ID&ceid=ID:id"
+    ],
     "daman.co.id": [
       "https://daman.co.id/feed/",
       "https://daman.co.id/tag/fashion-blog/feed/"
@@ -11,22 +20,79 @@
     "dewimagazine.com": [
       "https://www.dewimagazine.com/feed/"
     ],
+    "en.antaranews.com": [
+      "https://en.antaranews.com/rss/news.xml"
+    ],
+    "harianhaluan.com": [
+      "https://news.google.com/rss/search?q=site:harianhaluan.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "harianterbit.com": [
+      "https://news.google.com/rss/search?q=site:harianterbit.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "heaptalk.com": [
+      "https://heaptalk.com/feed/"
+    ],
+    "idlixlk21news.com": [
+      "https://idlixlk21news.com/rss.xml"
+    ],
     "indonesiaexpat.id": [
       "https://indonesiaexpat.id/feed/",
       "https://indonesiaexpat.id/tag/indonesia-in-depth-podcast/feed/"
+    ],
+    "indonesianews.net": [
+      "https://news.google.com/rss/search?q=site:indonesianews.net&hl=en&gl=ID&ceid=ID:en"
     ],
     "insideindonesia.org": [
       "https://www.insideindonesia.org/?format=feed&type=rss",
       "https://www.insideindonesia.org/?format=feed&type=atom"
     ],
+    "kilat.com": [
+      "https://news.google.com/rss/search?q=site:kilat.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "krjogja.com": [
+      "https://news.google.com/rss/search?q=site:krjogja.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "kumparan.com": [
+      "https://news.google.com/rss/search?q=site:kumparan.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "medanbisnisdaily.com": [
+      "https://medanbisnisdaily.com/rss/"
+    ],
+    "msn.com": [
+      "https://news.google.com/rss/search?q=site:msn.com&hl=en&gl=ID&ceid=ID:en"
+    ],
     "nowjakarta.co.id": [
       "https://www.nowjakarta.co.id/feed/"
+    ],
+    "observerid.com": [
+      "https://news.google.com/rss/search?q=site:observerid.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "online24jam.com": [
+      "https://online24jam.com/feed/"
+    ],
+    "pikiran-rakyat.com": [
+      "https://news.google.com/rss/search?q=site:pikiran-rakyat.com&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "posmetropadang.com": [
+      "http://posmetropadang.com/feed/"
     ],
     "prestigeonline.com": [
       "https://www.prestigeonline.com/hk/feed/"
     ],
+    "projectmultatuli.org": [
+      "https://news.google.com/rss/search?q=site:projectmultatuli.org&hl=id&gl=ID&ceid=ID:id"
+    ],
+    "sentralnews.com": [
+      "https://sentralnews.com/feed/"
+    ],
+    "sinarperbatasan.com": [
+      "https://www.sinarperbatasan.com/feed/"
+    ],
     "sinyalmagz.com": [
       "https://www.sinyalmagz.com/feed/"
+    ],
+    "suaramerdeka.com": [
+      "https://news.google.com/rss/search?q=site:suaramerdeka.com&hl=id&gl=ID&ceid=ID:id"
     ],
     "swa.co.id": [
       "https://swa.co.id/feed"
@@ -38,6 +104,12 @@
       "https://pustaka-api.tempo.co/single-brand/rss/free/",
       "https://pustaka-api.tempo.co/single-brand/rss/vip/",
       "https://pustaka-api.tempo.co/single-brand/rss/free/digital"
+    ],
+    "thebalitimes.com": [
+      "https://thebalitimes.com/feed/"
+    ],
+    "theconversation.com": [
+      "https://news.google.com/rss/search?q=site:theconversation.com&hl=en&gl=ID&ceid=ID:en"
     ]
   }
 }

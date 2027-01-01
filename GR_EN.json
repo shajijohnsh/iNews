@@ -1,8 +1,8 @@
 {
   "country_code": "GR",
   "language_code": "EN",
-  "total_domains": 80,
-  "total_feeds": 168,
+  "total_domains": 94,
+  "total_feeds": 183,
   "feeds": {
     "agon.gr": [
       "https://www.agon.gr/feed/"
@@ -15,6 +15,9 @@
     ],
     "alithia.gr": [
       "https://www.alithia.gr/rss.xml"
+    ],
+    "alpha1.gr": [
+      "https://news.google.com/rss/search?q=site:alpha1.gr&hl=el&gl=GR&ceid=GR:el"
     ],
     "anexartitos.gr": [
       "https://www.anexartitos.gr/feed",
@@ -37,6 +40,9 @@
     ],
     "chiosnews.com": [
       "https://chiosnews.com/feed/"
+    ],
+    "cretegazette.com": [
+      "https://news.google.com/rss/search?q=site:cretegazette.com&hl=en&gl=GR&ceid=GR:en"
     ],
     "dimokratiki.gr": [
       "https://www.dimokratiki.gr/feed/"
@@ -71,6 +77,15 @@
     "emakedonia.gr": [
       "https://www.emakedonia.gr/feed"
     ],
+    "en.protothema.gr": [
+      "https://en.protothema.gr/feed/"
+    ],
+    "enet.gr": [
+      "https://news.google.com/rss/search?q=site:enet.gr&hl=el&gl=GR&ceid=GR:el"
+    ],
+    "enetenglish.gr": [
+      "https://news.google.com/rss/search?q=site:enetenglish.gr&hl=en&gl=GR&ceid=GR:en"
+    ],
     "enikos.gr": [
       "https://www.enikos.gr/feed/",
       "https://www.enikos.gr/rss/latest.xml"
@@ -93,9 +108,16 @@
     "evrytanika.gr": [
       "https://evrytanika.gr/feed/"
     ],
+    "exelixeis.gr": [
+      "https://www.exelixeis.gr/feed/",
+      "http://www.exelixeis.gr/feed/"
+    ],
     "filodimos.gr": [
       "https://filodimos.gr/?format=feed&type=rss",
       "https://filodimos.gr/?format=feed&type=atom"
+    ],
+    "gavros.gr": [
+      "https://news.google.com/rss/search?q=site:gavros.gr&hl=el&gl=GR&ceid=GR:el"
     ],
     "gazzetta.gr": [
       "https://www.gazzetta.gr/taxonomy/term/10001/all/feed",
@@ -103,11 +125,17 @@
       "https://www.gazzetta.gr/taxonomy/term/10166/all/feed",
       "https://www.gazzetta.gr/taxonomy/term/1018/all/feed"
     ],
+    "greeknewsagenda.gr": [
+      "https://www.greeknewsagenda.gr/feed/"
+    ],
     "greeknewsonline.com": [
       "https://www.greeknewsonline.com/feed/"
     ],
     "greekreporter.com": [
       "https://greekreporter.com/feed/"
+    ],
+    "hxo.gr": [
+      "https://news.google.com/rss/search?q=site:hxo.gr&hl=el&gl=GR&ceid=GR:el"
     ],
     "iefimerida.gr": [
       "https://www.iefimerida.gr/taxonomy/term/2/all/feed",
@@ -117,6 +145,9 @@
     ],
     "imeranews.gr": [
       "https://imeranews.gr/feed/"
+    ],
+    "imerisia.gr": [
+      "https://news.google.com/rss/search?q=site:imerisia.gr&hl=el&gl=GR&ceid=GR:el"
     ],
     "karfitsa.gr": [
       "https://www.karfitsa.gr/feed/"
@@ -148,6 +179,9 @@
     "koutipandoras.gr": [
       "https://www.koutipandoras.gr/feed/"
     ],
+    "laos-epea.gr": [
+      "https://news.google.com/rss/search?q=site:laos-epea.gr&hl=el&gl=GR&ceid=GR:el"
+    ],
     "laosnews.gr": [
       "https://laosnews.gr/feed/"
     ],
@@ -165,8 +199,14 @@
       "https://www.makeleio.gr/homepage-2/feed/",
       "https://www.makeleio.gr/feed/"
     ],
+    "metrogreece.gr": [
+      "https://news.google.com/rss/search?q=site:metrogreece.gr&hl=el&gl=GR&ceid=GR:el"
+    ],
     "metrosport.gr": [
       "https://www.metrosport.gr/feed"
+    ],
+    "msn.com": [
+      "https://news.google.com/rss/search?q=site:msn.com&hl=en&gl=GR&ceid=GR:en"
     ],
     "naftemporiki.gr": [
       "https://www.naftemporiki.gr/business/feed/",
@@ -297,6 +337,9 @@
     ],
     "tanea.gr": [
       "https://www.tanea.gr/feed"
+    ],
+    "taxydromos.gr": [
+      "https://news.google.com/rss/search?q=site:taxydromos.gr&hl=el&gl=GR&ceid=GR:el"
     ],
     "thenationalherald.com": [
       "https://www.thenationalherald.com/feed/"

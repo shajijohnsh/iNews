@@ -2,9 +2,15 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "AS",
-  "total_domains": 12,
-  "total_feeds": 14,
+  "total_domains": 17,
+  "total_feeds": 19,
   "feeds": {
+    "adinorsombad.in": [
+      "https://news.google.com/rss/search?q=site:adinorsombad.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "ajirdainikbatori.com": [
+      "https://news.google.com/rss/search?q=site:ajirdainikbatori.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "asomiyapratidin.in": [
       "https://www.asomiyapratidin.in/rss"
     ],
@@ -33,8 +39,14 @@
     "northeasttoday.in": [
       "https://northeasttoday.in/feed/"
     ],
+    "pratidinassam.com": [
+      "https://news.google.com/rss/search?q=site:pratidinassam.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "pratidintime.com": [
       "https://www.pratidintime.com/rss"
+    ],
+    "sentinelassam.com": [
+      "https://www.sentinelassam.com/stories.rss"
     ],
     "thehillstimes.in": [
       "https://thehillstimes.in/feed",
@@ -42,6 +54,9 @@
     ],
     "timesofassam.com": [
       "https://www.timesofassam.com/feed/"
+    ],
+    "voiceofassam.com": [
+      "https://voiceofassam.com/feed/"
     ]
   }
 }

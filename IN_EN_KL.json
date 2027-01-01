@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "KL",
-  "total_domains": 17,
-  "total_feeds": 20,
+  "total_domains": 19,
+  "total_feeds": 23,
   "feeds": {
     "anweshanam.com": [
       "https://anweshanam.com/feed/",
@@ -39,8 +39,15 @@
     "mathrubhumi.com": [
       "https://www.mathrubhumi.com/sitemaps/mathrubhumi/rss"
     ],
+    "newkerala.com": [
+      "https://www.newkerala.com/rss.xml"
+    ],
     "pravasiexpress.com": [
       "https://pravasiexpress.com/rss/"
+    ],
+    "prokerala.com": [
+      "https://feeds.feedburner.com/PK/Horoscope",
+      "https://feeds.feedburner.com/TodaysAriesHoroscope"
     ],
     "puzha.com": [
       "https://www.puzha.com/feed/"

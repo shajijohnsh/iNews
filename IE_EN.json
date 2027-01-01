@@ -1,9 +1,15 @@
 {
   "country_code": "IE",
   "language_code": "EN",
-  "total_domains": 193,
-  "total_feeds": 440,
+  "total_domains": 212,
+  "total_feeds": 459,
   "feeds": {
+    "96fm.ie": [
+      "https://news.google.com/rss/search?q=site:96fm.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
+    "advertiser.ie": [
+      "https://www.advertiser.ie/feed/"
+    ],
     "agriland.ie": [
       "https://www.agriland.ie/feed/",
       "https://www.agriland.ie/farming-podcasts/feed/",
@@ -78,6 +84,9 @@
     "clarelive.ie": [
       "https://www.clarelive.ie/rss.jsp"
     ],
+    "con-telegraph.ie": [
+      "https://news.google.com/rss/search?q=site:con-telegraph.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
     "connachttribune.ie": [
       "https://connachttribune.ie/feed/",
       "https://connachttribune.ie/tag/farming-rss-schemes/feed/"
@@ -148,9 +157,15 @@
       "https://feeds.examiner.ie/ieworld",
       "https://feeds.examiner.ie/iesport"
     ],
+    "feeds.feedburner.com": [
+      "https://feeds.feedburner.com/IrishCentral"
+    ],
     "fleetnews.co.uk": [
       "https://www.fleetnews.co.uk/news/latest-fleet-news/rss.xml",
       "https://www.fleetnews.co.uk/RSS.xml?SectionID=3&ArticleType=news"
+    ],
+    "foinse.ie": [
+      "https://news.google.com/rss/search?q=site:foinse.ie&hl=en&gl=IE&ceid=IE:en"
     ],
     "forsa.ie": [
       "https://www.forsa.ie/feed/"
@@ -246,6 +261,12 @@
       "https://ittn.ie/feed/",
       "https://ittn.ie/feed/atom/"
     ],
+    "kerryseye.com": [
+      "https://news.google.com/rss/search?q=site:kerryseye.com&hl=en&gl=IE&ceid=IE:en"
+    ],
+    "kildare-nationalist.ie": [
+      "https://news.google.com/rss/search?q=site:kildare-nationalist.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
     "kilkennypeople.ie": [
       "https://www.kilkennypeople.ie/rss.jsp",
       "https://www.kilkennypeople.ie/rss.jsp?sezione=115",
@@ -253,6 +274,9 @@
     ],
     "killarneytoday.com": [
       "https://www.killarneytoday.com/feed/"
+    ],
+    "laois-nationalist.ie": [
+      "https://news.google.com/rss/search?q=site:laois-nationalist.ie&hl=en&gl=IE&ceid=IE:en"
     ],
     "laoistoday.ie": [
       "https://www.laoistoday.ie/feed/",
@@ -287,6 +311,9 @@
       "https://www.longfordleader.ie/rss.jsp",
       "https://www.longfordleader.ie/rss.jsp?sezione=135"
     ],
+    "marinetimes.ie": [
+      "https://news.google.com/rss/search?q=site:marinetimes.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
     "maynoothuniversity.ie": [
       "https://maynoothuniversity.ie/rss.xml"
     ],
@@ -294,6 +321,9 @@
       "https://www.mayonews.ie/rss.jsp",
       "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=rss",
       "https://www.mayonews.ie/sports/listen/football-podcast?format=feed&type=atom"
+    ],
+    "meathchronicle.ie": [
+      "https://news.google.com/rss/search?q=site:meathchronicle.ie&hl=en&gl=IE&ceid=IE:en"
     ],
     "midwestradio.ie": [
       "https://www.midwestradio.ie/feed/"
@@ -307,6 +337,9 @@
     "munsterrugby.ie": [
       "https://www.munsterrugby.ie/feed",
       "https://www.munsterrugby.ie/rss"
+    ],
+    "nenaghguardian.ie": [
+      "https://news.google.com/rss/search?q=site:nenaghguardian.ie&hl=en&gl=IE&ceid=IE:en"
     ],
     "nova.ie": [
       "https://www.nova.ie/feed/"
@@ -372,6 +405,9 @@
       "https://www.rte.ie/feeds/rss/?index=%2Fnews%2Fbusiness%2F&limit=20",
       "https://www.rte.ie/feeds/rss/?index=%2Fsport%2F&limit=20"
     ],
+    "russianireland.com": [
+      "https://russianireland.com/feed/"
+    ],
     "saoirse.info": [
       "https://saoirse.info/feed/"
     ],
@@ -409,6 +445,9 @@
     ],
     "southeastradio.ie": [
       "https://www.southeastradio.ie/feed/"
+    ],
+    "southernstar.ie": [
+      "https://news.google.com/rss/search?q=site:southernstar.ie&hl=en&gl=IE&ceid=IE:en"
     ],
     "sportforbusiness.com": [
       "https://sportforbusiness.com/feed/",
@@ -465,6 +504,9 @@
       "https://traleetoday.ie/feed/",
       "http://traleetoday.ie/blog/feed/"
     ],
+    "tuamherald.ie": [
+      "https://news.google.com/rss/search?q=site:tuamherald.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
     "uniquemedia.ie": [
       "https://uniquemedia.ie/feed/"
     ],
@@ -481,11 +523,26 @@
     "waterford-news.ie": [
       "https://waterford-news.ie/feed/"
     ],
+    "waterford-today.ie": [
+      "https://news.google.com/rss/search?q=site:waterford-today.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
     "westernpeople.ie": [
       "https://westernpeople.ie/feed/"
     ],
+    "westmeathexaminer.ie": [
+      "https://news.google.com/rss/search?q=site:westmeathexaminer.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
+    "westmeathindependent.ie": [
+      "https://news.google.com/rss/search?q=site:westmeathindependent.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
+    "wexfordecho.ie": [
+      "https://news.google.com/rss/search?q=site:wexfordecho.ie&hl=en&gl=IE&ceid=IE:en"
+    ],
     "williamfry.com": [
       "https://www.williamfry.com/feed/"
+    ],
+    "wlrfm.com": [
+      "https://wlrfm.com/feed/"
     ],
     "wnycstudios.org": [
       "https://www.wnycstudios.org/feeds/shows/politics-amy-walter",

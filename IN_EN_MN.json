@@ -2,11 +2,17 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "MN",
-  "total_domains": 3,
-  "total_feeds": 4,
+  "total_domains": 7,
+  "total_feeds": 8,
   "feeds": {
+    "e-pao.net": [
+      "https://news.google.com/rss/search?q=site:e-pao.net&hl=en&gl=IN&ceid=IN:en"
+    ],
     "hueiyenlanpao.com": [
       "https://hueiyenlanpao.com/?feed=rss2"
+    ],
+    "ifp.co.in": [
+      "https://news.google.com/rss/search?q=site:ifp.co.in&hl=en&gl=IN&ceid=IN:en"
     ],
     "imphaltimes.com": [
       "https://www.imphaltimes.com/feed/",
@@ -14,6 +20,12 @@
     ],
     "manipur.gov.in": [
       "https://manipur.gov.in/?feed=rss2"
+    ],
+    "poknapham.in": [
+      "https://news.google.com/rss/search?q=site:poknapham.in&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "thesangaiexpress.com": [
+      "https://news.google.com/rss/search?q=site:thesangaiexpress.com&hl=en&gl=IN&ceid=IN:en"
     ]
   }
 }

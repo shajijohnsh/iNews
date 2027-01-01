@@ -1,9 +1,12 @@
 {
   "country_code": "HK",
   "language_code": "ZH",
-  "total_domains": 130,
-  "total_feeds": 283,
+  "total_domains": 138,
+  "total_feeds": 291,
   "feeds": {
+    "881903.com": [
+      "https://news.google.com/rss/search?q=site:881903.com&hl=zh&gl=HK&ceid=HK:zh"
+    ],
     "abmedia.io": [
       "https://abmedia.io/feed"
     ],
@@ -133,6 +136,9 @@
     "grinews.com": [
       "http://grinews.com/news/feed/"
     ],
+    "hd.stheadline.com": [
+      "https://www.stheadline.com/rss"
+    ],
     "health.ettoday.net": [
       "https://feeds.feedburner.com/ettoday/health"
     ],
@@ -146,6 +152,9 @@
       "https://hk.news.yahoo.com/rss/",
       "https://hk.news.yahoo.com/rss/hong-kong"
     ],
+    "hk.on.cc": [
+      "https://news.google.com/rss/search?q=site:hk.on.cc&hl=zh&gl=HK&ceid=HK:zh"
+    ],
     "hk.prnasia.com": [
       "https://hk.prnasia.com/blog/feed",
       "https://hk.prnasia.com/blog/archives/tag/donald-trump/feed",
@@ -158,6 +167,9 @@
     ],
     "hk.sports.yahoo.com": [
       "https://hk.sports.yahoo.com/rss/"
+    ],
+    "hkatv.com": [
+      "https://news.google.com/rss/search?q=site:hkatv.com&hl=zh&gl=HK&ceid=HK:zh"
     ],
     "hkex.com.hk": [
       "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases",
@@ -198,6 +210,12 @@
     ],
     "mashdigi.com": [
       "https://mashdigi.com/feed/"
+    ],
+    "metrohk.com.hk": [
+      "https://metrohk.com.hk/feed.xml"
+    ],
+    "metroradio.com.hk": [
+      "https://news.google.com/rss/search?q=site:metroradio.com.hk&hl=zh&gl=HK&ceid=HK:zh"
     ],
     "mings.hk": [
       "https://www.mings.hk/feed/"
@@ -296,8 +314,14 @@
     "school.mingpao.com": [
       "https://school.mingpao.com/feed/"
     ],
+    "std.stheadline.com": [
+      "https://www.stheadline.com/rss"
+    ],
     "taipeitimes.com": [
       "https://www.taipeitimes.com/xml/index.rss"
+    ],
+    "takungpao.com": [
+      "https://news.google.com/rss/search?q=site:takungpao.com&hl=zh&gl=HK&ceid=HK:zh"
     ],
     "techapple.com": [
       "https://techapple.com/feed"

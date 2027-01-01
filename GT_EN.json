@@ -1,8 +1,8 @@
 {
   "country_code": "GT",
   "language_code": "EN",
-  "total_domains": 23,
-  "total_feeds": 34,
+  "total_domains": 25,
+  "total_feeds": 36,
   "feeds": {
     "canalantigua.tv": [
       "https://canalantigua.tv/feed/",
@@ -27,6 +27,9 @@
     ],
     "elsiglo.com.gt": [
       "https://elsiglo.com.gt/feed/"
+    ],
+    "emisorasunidas.com": [
+      "https://news.google.com/rss/search?q=site:emisorasunidas.com&hl=es-419&gl=GT&ceid=GT:es"
     ],
     "guatefutbol.com": [
       "https://guatefutbol.com/feed/"
@@ -83,6 +86,9 @@
     ],
     "revuemag.com": [
       "https://www.revuemag.com/feed/"
+    ],
+    "soy502.com": [
+      "https://news.google.com/rss/search?q=site:soy502.com&hl=en&gl=GT&ceid=GT:en"
     ]
   }
 }

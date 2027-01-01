@@ -2,9 +2,12 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "GA",
-  "total_domains": 8,
-  "total_feeds": 10,
+  "total_domains": 9,
+  "total_feeds": 11,
   "feeds": {
+    "dainikgomantak.com": [
+      "https://news.google.com/rss/search?q=site:dainikgomantak.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "digitalgoa.com": [
       "https://digitalgoa.com/feed/"
     ],

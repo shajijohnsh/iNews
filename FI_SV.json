@@ -1,8 +1,8 @@
 {
   "country_code": "FI",
   "language_code": "SV",
-  "total_domains": 71,
-  "total_feeds": 167,
+  "total_domains": 74,
+  "total_feeds": 170,
   "feeds": {
     "aikfotboll.se": [
       "https://www.aikfotboll.se/rss/all"
@@ -106,6 +106,15 @@
       "https://on.substack.com/feed",
       "https://on.substack.com/feed?sectionId=22019",
       "https://on.substack.com/feed?sectionId=2474"
+    ],
+    "online.osterbottenstidning.fi": [
+      "https://www.osterbottenstidning.fi/feeds/feed.xml"
+    ],
+    "online.sydin.fi": [
+      "https://www.sydin.fi/feeds/feed.xml"
+    ],
+    "online.vasabladet.fi": [
+      "https://www.vasabladet.fi/feeds/feed.xml"
     ],
     "orebronyheter.com": [
       "https://www.orebronyheter.com/feed/",

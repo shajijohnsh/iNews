@@ -1,11 +1,20 @@
 {
   "country_code": "EE",
   "language_code": "EN",
-  "total_domains": 26,
-  "total_feeds": 36,
+  "total_domains": 38,
+  "total_feeds": 48,
   "feeds": {
     "aripaev.ee": [
       "https://www.aripaev.ee/rss"
+    ],
+    "avinurme.ee": [
+      "https://news.google.com/rss/search?q=site:avinurme.ee&hl=et&gl=EE&ceid=EE:et"
+    ],
+    "balticguide.ee": [
+      "https://news.google.com/rss/search?q=site:balticguide.ee&hl=en&gl=EE&ceid=EE:en"
+    ],
+    "baltictimes.com": [
+      "https://www.baltictimes.com/rss/"
     ],
     "baltija.eu": [
       "https://baltija.eu/feed/"
@@ -13,15 +22,24 @@
     "baltische-rundschau.eu": [
       "https://baltische-rundschau.eu/feed/"
     ],
+    "bns.ee": [
+      "https://www.bns.ee/rss.xml"
+    ],
     "dv.ee": [
       "https://www.dv.ee/rss"
     ],
     "eestikirik.ee": [
       "https://eestikirik.ee/feed"
     ],
+    "ekspress.delfi.ee": [
+      "https://news.google.com/rss/search?q=site:ekspress.delfi.ee&hl=et&gl=EE&ceid=EE:et"
+    ],
     "epl.delfi.ee": [
       "https://feeds.feedburner.com/epl/epl",
       "https://feeds.feedburner.com/epl/lp"
+    ],
+    "estonianfreepress.com": [
+      "https://estonianfreepress.com/feed/"
     ],
     "gazeta.ee": [
       "https://gazeta.ee/feed/"
@@ -38,14 +56,26 @@
     "kesknadal.ee": [
       "https://kesknadal.ee/feed/"
     ],
+    "kuldnebors.ee": [
+      "https://news.google.com/rss/search?q=site:kuldnebors.ee&hl=et&gl=EE&ceid=EE:et"
+    ],
     "kuulutaja.ee": [
       "https://www.kuulutaja.ee/feed/"
+    ],
+    "lounaleht.ee": [
+      "https://news.google.com/rss/search?q=site:lounaleht.ee&hl=en&gl=EE&ceid=EE:en"
     ],
     "mke.ee": [
       "https://www.mke.ee/feed/"
     ],
+    "moles.ee": [
+      "https://news.google.com/rss/search?q=site:moles.ee&hl=et&gl=EE&ceid=EE:et"
+    ],
     "narvaleht.ee": [
       "https://narvaleht.ee/feed/"
+    ],
+    "nelli.ee": [
+      "https://news.google.com/rss/search?q=site:nelli.ee&hl=et&gl=EE&ceid=EE:et"
     ],
     "ohtuleht.ee": [
       "https://www.ohtuleht.ee/rss",
@@ -76,6 +106,9 @@
       "https://sonumitooja.ee/feed/",
       "https://sonumitooja.ee/ida-harju-nadalaleht/feed/"
     ],
+    "soov.ee": [
+      "https://news.google.com/rss/search?q=site:soov.ee&hl=et&gl=EE&ceid=EE:et"
+    ],
     "stena.ee": [
       "https://www.stena.ee/rss.xml"
     ],
@@ -91,6 +124,9 @@
     "vooremaa.ee": [
       "https://www.vooremaa.ee/feed/",
       "https://www.vooremaa.ee/avaleht/feed/"
+    ],
+    "vorumaateataja.ee": [
+      "https://news.google.com/rss/search?q=site:vorumaateataja.ee&hl=et&gl=EE&ceid=EE:et"
     ]
   }
 }

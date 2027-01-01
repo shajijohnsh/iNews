@@ -1,12 +1,18 @@
 {
   "country_code": "IL",
   "language_code": "EN",
-  "total_domains": 22,
-  "total_feeds": 58,
+  "total_domains": 41,
+  "total_feeds": 77,
   "feeds": {
     "972mag.com": [
       "https://www.972mag.com/feed/",
       "https://www.972mag.com/writer/972blog/feed/"
+    ],
+    "ar.timesofisrael.com": [
+      "https://news.google.com/rss/search?q=site:ar.timesofisrael.com&hl=ar&gl=IL&ceid=IL:ar"
+    ],
+    "dailyalert.org": [
+      "https://news.google.com/rss/search?q=site:dailyalert.org&hl=en&gl=IL&ceid=IL:en"
     ],
     "defense-update.com": [
       "https://defense-update.com/feed",
@@ -24,6 +30,9 @@
     ],
     "fathomjournal.org": [
       "https://fathomjournal.org/feed/"
+    ],
+    "fr.timesofisrael.com": [
+      "https://news.google.com/rss/search?q=site:fr.timesofisrael.com&hl=he&gl=IL&ceid=IL:he"
     ],
     "haaretz.com": [
       "https://www.haaretz.com/srv/business-rss",
@@ -43,14 +52,29 @@
       "https://hagada.org.il/feed/",
       "https://hagada.org.il/feed/atom/"
     ],
+    "i24news.tv": [
+      "https://news.google.com/rss/search?q=site:i24news.tv&hl=en&gl=IL&ceid=IL:en"
+    ],
+    "israelam.com": [
+      "https://www.israelam.com/feed/"
+    ],
     "israelbetweenthelines.com": [
       "https://israelbetweenthelines.com/feed/"
+    ],
+    "israelenews.com": [
+      "https://news.google.com/rss/search?q=site:israelenews.com&hl=en&gl=IL&ceid=IL:en"
+    ],
+    "israelhayom.com": [
+      "https://news.google.com/rss/search?q=site:israelhayom.com&hl=he&gl=IL&ceid=IL:he"
     ],
     "israeliartmarket.com": [
       "https://www.israeliartmarket.com/shop/feed/"
     ],
     "israelmyglory.org": [
       "https://israelmyglory.org/feed/"
+    ],
+    "israelnationalnews.com": [
+      "https://www.israelnationalnews.com/Rss.aspx?act=.1"
     ],
     "israeltoday.co.il": [
       "https://www.israeltoday.co.il/tag/video-podcast/feed/",
@@ -70,8 +94,14 @@
       "https://www.jpost.com/Rss/RssFeedsJudaism",
       "https://www.jpost.com/Rss/RssFeedsOMG"
     ],
+    "jta.org": [
+      "https://www.jta.org/feed"
+    ],
     "maayanmagazine.com": [
       "https://maayanmagazine.com/rss"
+    ],
+    "mfa.gov.il": [
+      "https://news.google.com/rss/search?q=site:mfa.gov.il&hl=he&gl=IL&ceid=IL:he"
     ],
     "mida.org.il": [
       "https://mida.org.il/feed/"
@@ -86,9 +116,27 @@
       "https://mishpacha.com/podcasts/good-vibes/feed/",
       "https://mishpacha.com/podcasts/lie-of-the-land/feed/"
     ],
+    "msn.com": [
+      "https://news.google.com/rss/search?q=site:msn.com&hl=en&gl=IL&ceid=IL:en"
+    ],
+    "mynet.co.il": [
+      "https://news.google.com/rss/search?q=site:mynet.co.il&hl=he&gl=IL&ceid=IL:he"
+    ],
+    "news.startpage.co.il": [
+      "https://news.google.com/rss/search?q=site:news.startpage.co.il&hl=he&gl=IL&ceid=IL:he"
+    ],
+    "newsnow.co.il": [
+      "https://news.google.com/rss/search?q=site:newsnow.co.il&hl=he&gl=IL&ceid=IL:he"
+    ],
     "nocamels.com": [
       "https://nocamels.com/feed/",
       "https://nocamels.com/feed/atom/"
+    ],
+    "panet.co.il": [
+      "https://news.google.com/rss/search?q=site:panet.co.il&hl=ar&gl=IL&ceid=IL:ar"
+    ],
+    "rashut2.org.il": [
+      "https://news.google.com/rss/search?q=site:rashut2.org.il&hl=he&gl=IL&ceid=IL:he"
     ],
     "the7eye.org.il": [
       "https://www.the7eye.org.il/topic/the-seventh-eye-in-english/feed",
@@ -98,6 +146,12 @@
     "timeout.co.il": [
       "https://timeout.co.il/feed/"
     ],
+    "timesofisrael.com": [
+      "https://news.google.com/rss/search?q=site:timesofisrael.com&hl=he&gl=IL&ceid=IL:he"
+    ],
+    "virtualjerusalem.com": [
+      "https://virtualjerusalem.com/feed"
+    ],
     "ynet.co.il": [
       "https://www.ynet.co.il/Integration/StoryRss1854.xml",
       "https://www.ynet.co.il/Integration/StoryRss2.xml",
@@ -105,6 +159,9 @@
       "https://www.ynet.co.il/Integration/StoryRss544.xml",
       "https://www.ynet.co.il/Integration/StoryRss6.xml",
       "http://www.ynet.co.il/Integration/StoryRss3254.xml"
+    ],
+    "ynetnews.com": [
+      "https://news.google.com/rss/search?q=site:ynetnews.com&hl=en&gl=IL&ceid=IL:en"
     ]
   }
 }

@@ -1,8 +1,8 @@
 {
   "country_code": "ES",
   "language_code": "EN",
-  "total_domains": 159,
-  "total_feeds": 755,
+  "total_domains": 197,
+  "total_feeds": 793,
   "feeds": {
     "20minutos.es": [
       "https://www.20minutos.es/rss/",
@@ -13,6 +13,9 @@
       "https://www.20minutos.es/rss/salud/",
       "https://www.20minutos.es/rss/tecnologia/",
       "https://www.20minutos.es/rss/cultura/blogs/motel-margot/"
+    ],
+    "90min.com": [
+      "https://www.90min.com/feed"
     ],
     "abc.es": [
       "https://www.abc.es/rss/2.0/ciencia/",
@@ -26,6 +29,12 @@
     ],
     "ahotsa.info": [
       "https://ahotsa.info/feed/"
+    ],
+    "alboloteinformacion.com": [
+      "https://news.google.com/rss/search?q=site:alboloteinformacion.com&hl=es&gl=ES&ceid=ES:es"
+    ],
+    "almeria24h.com": [
+      "https://news.google.com/rss/search?q=site:almeria24h.com&hl=es&gl=ES&ceid=ES:es"
     ],
     "andaluciainformacion.es": [
       "https://www.andaluciainformacion.es/rss/"
@@ -65,11 +74,17 @@
     "avancedeportivo.es": [
       "https://www.avancedeportivo.es/feed/"
     ],
+    "barcelonanews.net": [
+      "https://news.google.com/rss/search?q=site:barcelonanews.net&hl=en&gl=ES&ceid=ES:en"
+    ],
     "bcnmes.com": [
       "https://bcnmes.com/feed/"
     ],
     "berria.eus": [
       "https://www.berria.eus/uploads/feeds/feed_berria_eu.xml"
+    ],
+    "berria.info": [
+      "https://news.google.com/rss/search?q=site:berria.info&hl=eu&gl=ES&ceid=ES:eu"
     ],
     "boe.es": [
       "https://boe.es/rss/boe.php",
@@ -111,6 +126,9 @@
       "https://catalunyadiari.com/rss/tag/a-2",
       "https://catalunyadiari.com/rss/tag/ada-colau"
     ],
+    "cincodias.com": [
+      "https://news.google.com/rss/search?q=site:cincodias.com&hl=es&gl=ES&ceid=ES:es"
+    ],
     "cincodias.elpais.com": [
       "https://cincodias.elpais.com/agr/rss/blogs/a",
       "https://cincodias.elpais.com/agr/rss/legal/a",
@@ -120,6 +138,12 @@
       "https://cincodias.elpais.com/seccion/rss/companias/",
       "https://cincodias.elpais.com/seccion/rss/fortunas/",
       "https://cincodias.elpais.com/seccion/rss/fotorrelato/"
+    ],
+    "confilegal.com": [
+      "https://news.google.com/rss/search?q=site:confilegal.com&hl=es&gl=ES&ceid=ES:es"
+    ],
+    "cuatro.com": [
+      "https://news.google.com/rss/search?q=site:cuatro.com&hl=es&gl=ES&ceid=ES:es"
     ],
     "dbalears.cat": [
       "https://www.dbalears.cat/noticia/feed",
@@ -162,6 +186,15 @@
       "https://www.diarimes.com/ca/rss/reus.xml",
       "https://www.diarimes.com/ca/rss/serveis.xml",
       "https://www.diarimes.com/es/rss/deportes.xml"
+    ],
+    "diarioaxarquia.com": [
+      "https://news.google.com/rss/search?q=site:diarioaxarquia.com&hl=es&gl=ES&ceid=ES:es"
+    ],
+    "diariobahiadecadiz.com": [
+      "https://news.google.com/rss/search?q=site:diariobahiadecadiz.com&hl=es&gl=ES&ceid=ES:es"
+    ],
+    "diariocordoba.com": [
+      "https://news.google.com/rss/search?q=site:diariocordoba.com&hl=es&gl=ES&ceid=ES:es"
     ],
     "diariocritico.com": [
       "https://www.diariocritico.com/rss/ultimasNoticias/"
@@ -353,6 +386,9 @@
       "https://rss.elconfidencial.com/cultura/",
       "https://rss.elconfidencial.com/deportes/"
     ],
+    "elconfidencialdigital.com": [
+      "https://news.google.com/rss/search?q=site:elconfidencialdigital.com&hl=es&gl=ES&ceid=ES:es"
+    ],
     "elcorreo.com": [
       "https://www.elcorreo.com/rss/atom/",
       "https://www.elcorreo.com/rss/firmas/atom/",
@@ -450,6 +486,9 @@
       "https://www.elidealgallego.com/rss/galicia",
       "https://www.elidealgallego.com/rss/deportes"
     ],
+    "elindependiente.com": [
+      "https://news.google.com/rss/search?q=site:elindependiente.com&hl=es&gl=ES&ceid=ES:es"
+    ],
     "eljurista.eu": [
       "https://www.eljurista.eu/feed/"
     ],
@@ -481,6 +520,9 @@
       "https://www.elmundofinanciero.com/rss/seccion/24/",
       "https://www.elmundofinanciero.com/rss/seccion/25/",
       "https://www.elmundofinanciero.com/rss/seccion/26/"
+    ],
+    "elmundotoday.com": [
+      "https://news.google.com/rss/search?q=site:elmundotoday.com&hl=es&gl=ES&ceid=ES:es"
     ],
     "elnortedecastilla.es": [
       "https://www.elnortedecastilla.es/rss/atom/",
@@ -576,6 +618,12 @@
     "elvallenc.cat": [
       "https://www.elvallenc.cat/feed"
     ],
+    "english.elpais.com": [
+      "https://news.google.com/rss/search?q=site:english.elpais.com&hl=es&gl=ES&ceid=ES:es"
+    ],
+    "espanol.news": [
+      "https://news.google.com/rss/search?q=site:espanol.news&hl=es&gl=ES&ceid=ES:es"
+    ],
     "estadiodeportivo.com": [
       "https://www.estadiodeportivo.com/sitemaps/rss.xml"
     ],
@@ -596,6 +644,9 @@
       "https://www.expansion.com/rss/googlenews/nauta360.xml",
       "https://www.expansion.com/rss/googlenews/portada.xml"
     ],
+    "expatica.com": [
+      "https://news.google.com/rss/search?q=site:expatica.com&hl=en&gl=ES&ceid=ES:en"
+    ],
     "farodevigo.es": [
       "https://www.farodevigo.es/rss/",
       "https://www.farodevigo.es/elementosInt/rss/1",
@@ -605,6 +656,9 @@
       "https://www.farodevigo.es/elementosInt/rss/5",
       "https://www.farodevigo.es/elementosInt/rss/6",
       "https://www.farodevigo.es/elementosInt/rss/7"
+    ],
+    "feeds.thelocal.com": [
+      "https://feeds.thelocal.com/rss/es"
     ],
     "gentedigital.es": [
       "http://www.gentedigital.es/blogs/rss/",
@@ -631,6 +685,12 @@
       "https://www.guadanews.es/rss/seccion/103/",
       "https://www.guadanews.es/rss/seccion/101/",
       "https://www.guadanews.es/rss/seccion/102/"
+    ],
+    "haciendadaily.com": [
+      "https://news.google.com/rss/search?q=site:haciendadaily.com&hl=en&gl=ES&ceid=ES:en"
+    ],
+    "hemeroketa.eus": [
+      "https://news.google.com/rss/search?q=site:hemeroketa.eus&hl=eu&gl=ES&ceid=ES:eu"
     ],
     "heraldo.es": [
       "https://www.heraldo.es/rss/"
@@ -663,6 +723,12 @@
       "https://www.informacion.es/rss/section/1143",
       "https://www.informacion.es/rss/section/1301",
       "https://www.informacion.es/rss/section/1811"
+    ],
+    "islandconnections.eu": [
+      "https://news.google.com/rss/search?q=site:islandconnections.eu&hl=es&gl=ES&ceid=ES:es"
+    ],
+    "javeanews.co.uk": [
+      "https://www.javeanews.co.uk/feed/"
     ],
     "lacerca.com": [
       "https://www.lacerca.com/noticias/rss.xml",
@@ -791,6 +857,9 @@
       "https://www.lavozdigital.es/rss/2.0/ultima-hora/",
       "https://www.lavozdigital.es/rss/feeds/lavozdigital_ultima.xml"
     ],
+    "lavozdigital.net": [
+      "https://news.google.com/rss/search?q=site:lavozdigital.net&hl=en&gl=ES&ceid=ES:en"
+    ],
     "levante-emv.com": [
       "https://www.levante-emv.com/rss/",
       "https://www.levante-emv.com/rss/section/4500",
@@ -845,6 +914,9 @@
       "https://www.mallorcazeitung.es/elementosInt/rss/36",
       "https://www.mallorcazeitung.es/elementosInt/rss/37"
     ],
+    "marbellawire.com": [
+      "https://marbellawire.com/feed.xml"
+    ],
     "marca.com": [
       "https://www.marca.com/rss/googlenews/en/technology.xml",
       "https://www.marca.com/mx/rss/googlenews/portada.xml",
@@ -864,6 +936,12 @@
       "https://www.menorca.info/opinion/blogs.rss",
       "https://www.menorca.info/autor/carles-jimenez-jorquera.rss",
       "https://www.menorca.info/autor/gemma-andreu.rss"
+    ],
+    "minidiario.com": [
+      "https://minidiario.com/feed/"
+    ],
+    "msn.com": [
+      "https://news.google.com/rss/search?q=site:msn.com&hl=es&gl=ES&ceid=ES:es"
     ],
     "mundodeportivo.com": [
       "https://www.mundodeportivo.com/alfabeta/feed",
@@ -972,6 +1050,9 @@
       "http://www.rtve.es/api/programas/23713/audios.rss",
       "http://www.rtve.es/api/programas/59010/audios.rss"
     ],
+    "russpain.com": [
+      "https://news.google.com/rss/search?q=site:russpain.com&hl=en&gl=ES&ceid=ES:en"
+    ],
     "salamanca24horas.com": [
       "https://www.salamanca24horas.com/rss.xml",
       "https://www.salamanca24horas.com/rss/",
@@ -988,6 +1069,9 @@
       "https://www.segre.com/es/rss/home.xml",
       "https://www.segre.com/rss/es",
       "https://www.segre.com/uploads/rss/continguts.xml"
+    ],
+    "spanishnewstoday.com": [
+      "https://news.google.com/rss/search?q=site:spanishnewstoday.com&hl=en&gl=ES&ceid=ES:en"
     ],
     "sport.es": [
       "https://www.sport.es/es/rss/acb/rss.xml",
@@ -1033,8 +1117,35 @@
       "https://www.telecinco.es/secret-story/rss.xml",
       "https://www.telecinco.es/supervivientes/rss.xml"
     ],
+    "tenerifenews.com": [
+      "https://www.tenerifenews.com/feed/"
+    ],
+    "tenerifeweekly.com": [
+      "https://tenerifeweekly.com/feed/"
+    ],
+    "theconversation.com": [
+      "https://news.google.com/rss/search?q=site:theconversation.com&hl=en&gl=ES&ceid=ES:en"
+    ],
+    "thecorner.eu": [
+      "https://thecorner.eu/feed/"
+    ],
+    "thecultureclique.com": [
+      "https://thecultureclique.com/feed/"
+    ],
+    "themallorca.net": [
+      "https://news.google.com/rss/search?q=site:themallorca.net&hl=ca&gl=ES&ceid=ES:ca"
+    ],
+    "theobjective.com": [
+      "https://news.google.com/rss/search?q=site:theobjective.com&hl=es&gl=ES&ceid=ES:es"
+    ],
+    "thetenerifesun.com": [
+      "https://news.google.com/rss/search?q=site:thetenerifesun.com&hl=en&gl=ES&ceid=ES:en"
+    ],
     "tribunasalamanca.com": [
       "https://www.tribunasalamanca.com/noticias/rss.rss"
+    ],
+    "ukdigitala.com": [
+      "https://news.google.com/rss/search?q=site:ukdigitala.com&hl=es&gl=ES&ceid=ES:es"
     ],
     "ultimahora.es": [
       "https://www.ultimahora.es/feed.rss",
@@ -1045,6 +1156,9 @@
       "https://www.ultimahora.es/autor/javier-jimenez.rss",
       "https://www.ultimahora.es/autor/julio-bastida.rss",
       "https://www.ultimahora.es/autor/marina-ramos.rss"
+    ],
+    "upi.com": [
+      "https://news.google.com/rss/search?q=site:upi.com&hl=es&gl=ES&ceid=ES:es"
     ],
     "valledeelda.com": [
       "https://www.valledeelda.com/blogs/calzado.html?format=feed",

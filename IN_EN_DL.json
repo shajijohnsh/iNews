@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "DL",
-  "total_domains": 56,
-  "total_feeds": 110,
+  "total_domains": 60,
+  "total_feeds": 114,
   "feeds": {
     "aalmiakhbar.com": [
       "https://aalmiakhbar.com/feed",
@@ -69,6 +69,9 @@
     "emalwa.com": [
       "https://emalwa.com/feed/"
     ],
+    "financialexpress.com": [
+      "https://news.google.com/rss/search?q=site:financialexpress.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "ghamasan.com": [
       "https://ghamasan.com/feed",
       "https://ghamasan.com/web-stories/feed/"
@@ -118,9 +121,15 @@
     "krishakjagat.org": [
       "https://www.krishakjagat.org/feed/"
     ],
+    "livemint.com": [
+      "https://news.google.com/rss/search?q=site:livemint.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "loktej.com": [
       "https://www.loktej.com/feed",
       "https://www.loktej.com/rss"
+    ],
+    "milap.com": [
+      "https://news.google.com/rss/search?q=site:milap.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "millattimes.com": [
       "https://millattimes.com/feed/"
@@ -170,6 +179,9 @@
     ],
     "sabguru.com": [
       "https://www.sabguru.com/feed"
+    ],
+    "sahafat.in": [
+      "https://news.google.com/rss/search?q=site:sahafat.in&hl=en&gl=IN&ceid=IN:en"
     ],
     "sahilonline.net": [
       "https://sahilonline.net/feed/posts"
