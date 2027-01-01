@@ -1,9 +1,15 @@
 {
   "country_code": "UZ",
   "language_code": "EN",
-  "total_domains": 13,
-  "total_feeds": 21,
+  "total_domains": 22,
+  "total_feeds": 31,
   "feeds": {
+    "1news.uz": [
+      "https://news.google.com/rss/search?q=site:1news.uz&hl=en&gl=UZ&ceid=UZ:en"
+    ],
+    "anons.uz": [
+      "https://news.google.com/rss/search?q=site:anons.uz&hl=uz&gl=UZ&ceid=UZ:uz"
+    ],
     "daryo.uz": [
       "https://daryo.uz/uz/feed/",
       "https://daryo.uz/rss"
@@ -20,14 +26,30 @@
     "kursiv.media": [
       "https://kz.kursiv.media/feed/"
     ],
+    "mtrk.uz": [
+      "https://news.google.com/rss/search?q=site:mtrk.uz&hl=uz&gl=UZ&ceid=UZ:uz"
+    ],
+    "nuz.uz": [
+      "https://nuz.uz/feed/",
+      "https://nuz.uz/index/feed/"
+    ],
     "podrobno.uz": [
       "https://podrobno.uz/rss/"
+    ],
+    "qalampir.uz": [
+      "https://news.google.com/rss/search?q=site:qalampir.uz&hl=uz&gl=UZ&ceid=UZ:uz"
+    ],
+    "samarkandnews.uz": [
+      "https://news.google.com/rss/search?q=site:samarkandnews.uz&hl=uz&gl=UZ&ceid=UZ:uz"
     ],
     "spot.uz": [
       "https://www.spot.uz/ru/rss/"
     ],
     "sputniknews.uz": [
       "https://sputniknews.uz/export/rss2/archive/index.xml"
+    ],
+    "stv.uz": [
+      "https://news.google.com/rss/search?q=site:stv.uz&hl=uz&gl=UZ&ceid=UZ:uz"
     ],
     "tashkenttimes.uz": [
       "https://tashkenttimes.uz/?format=feed&amp;type=rss",
@@ -45,11 +67,17 @@
     "uzhurriyat.uz": [
       "https://uzhurriyat.uz/feed/"
     ],
+    "uznews.uz": [
+      "https://uznews.uz/ru/rss"
+    ],
     "uzreport.news": [
       "https://uzreport.news/feed/rss/oz",
       "https://www.uzreport.news/feed/rss/oz",
       "https://uzreport.news/feed/rss/ru",
       "https://www.uzreport.news/feed/rss/ru"
+    ],
+    "xs.uz": [
+      "https://news.google.com/rss/search?q=site:xs.uz&hl=uz&gl=UZ&ceid=UZ:uz"
     ]
   }
 }

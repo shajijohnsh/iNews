@@ -2,9 +2,99 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "WA",
-  "total_domains": 11,
-  "total_feeds": 14,
+  "total_domains": 161,
+  "total_feeds": 174,
   "feeds": {
+    "590kqnt.iheart.com": [
+      "https://news.google.com/rss/search?q=site:590kqnt.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "610kona.com": [
+      "https://610kona.com/feed/"
+    ],
+    "allpointbulletin.com": [
+      "https://news.google.com/rss/search?q=site:allpointbulletin.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "anacortesnow.com": [
+      "https://www.anacortesnow.com/?format=feed&type=rss",
+      "https://www.anacortesnow.com/?format=feed&type=atom"
+    ],
+    "aswwu.com": [
+      "https://aswwu.com/feed/"
+    ],
+    "auburn-reporter.com": [
+      "https://www.auburn-reporter.com/feed/"
+    ],
+    "bainbridgereview.com": [
+      "https://www.bainbridgereview.com/feed/"
+    ],
+    "bellevuebusinessjournal.com": [
+      "https://bellevuebusinessjournal.com/feed/"
+    ],
+    "bellevuereporter.com": [
+      "https://www.bellevuereporter.com/feed/"
+    ],
+    "bellinghammetronews.com": [
+      "https://bellinghammetronews.com/feed/"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "bothell-reporter.com": [
+      "https://www.bothell-reporter.com/feed/"
+    ],
+    "businesspulse.com": [
+      "https://businesspulse.com/feed/"
+    ],
+    "camaspostrecord.com": [
+      "https://news.google.com/rss/search?q=site:camaspostrecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "capitolhilltimes.com": [
+      "https://capitolhilltimes.com/feed/"
+    ],
+    "cashmerevalleyrecord.com": [
+      "https://news.google.com/rss/search?q=site:cashmerevalleyrecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cheneyfreepress.com": [
+      "https://news.google.com/rss/search?q=site:cheneyfreepress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "chewelahindependent.com": [
+      "https://news.google.com/rss/search?q=site:chewelahindependent.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "chinookobserver.com": [
+      "https://chinookobserver.com/feed/"
+    ],
+    "chronline.com": [
+      "https://news.google.com/rss/search?q=site:chronline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "citizenreviewonline.org": [
+      "https://citizenreviewonline.org/feed/"
+    ],
+    "citylivingseattle.com": [
+      "https://citylivingseattle.com/feed/"
+    ],
+    "columbiabasinherald.com": [
+      "https://news.google.com/rss/search?q=site:columbiabasinherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "columbian.com": [
+      "https://news.google.com/rss/search?q=site:columbian.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "concrete-herald.com": [
+      "https://concrete-herald.com/feed/",
+      "https://concrete-herald.com/feed/atom/"
+    ],
+    "cooperpointjournal.com": [
+      "https://news.google.com/rss/search?q=site:cooperpointjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "courierherald.com": [
+      "https://www.courierherald.com/feed/"
+    ],
+    "crreader.com": [
+      "https://news.google.com/rss/search?q=site:crreader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cwuobserver.com": [
+      "https://cwuobserver.com/feed/",
+      "https://cwuobserver.com/feed/atom/"
+    ],
     "dailyevergreen.com": [
       "https://dailyevergreen.com/feed/",
       "https://dailyevergreen.com/feed/atom/"
@@ -12,34 +102,404 @@
     "dailyrecordnews.com": [
       "http://www.dailyrecordnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "dispatchnews.com": [
+      "https://news.google.com/rss/search?q=site:dispatchnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dnews.com": [
+      "https://www.dnews.com/rss.xml"
+    ],
+    "easterneronline.com": [
+      "https://easterneronline.com/feed/"
+    ],
+    "eastwashingtonian.com": [
+      "https://news.google.com/rss/search?q=site:eastwashingtonian.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "eatthestate.org": [
+      "https://news.google.com/rss/search?q=site:eatthestate.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "everettclipper.com": [
+      "https://everettclipper.com/feed/",
+      "https://everettclipper.com/feed/atom/"
+    ],
+    "federalwaymirror.com": [
+      "https://www.federalwaymirror.com/feed/"
+    ],
+    "federalwaynews.net": [
+      "https://www.federalwaynews.net/feed/"
+    ],
+    "fifefreepress.com": [
+      "https://fifefreepress.com/feed/"
+    ],
+    "flannerypubs.com": [
+      "https://news.google.com/rss/search?q=site:flannerypubs.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "forksforum.com": [
+      "https://www.forksforum.com/feed/"
+    ],
+    "fremontuniverse.com": [
+      "https://news.google.com/rss/search?q=site:fremontuniverse.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "giantnickel.com": [
+      "https://news.google.com/rss/search?q=site:giantnickel.com&hl=en&gl=US&ceid=US:en"
+    ],
     "gonzagabulletin.com": [
       "http://www.gonzagabulletin.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "gorgenewscenter.com": [
+      "https://gorgenewscenter.com/feed/"
     ],
     "goskagit.com": [
       "https://www.goskagit.com/search/?f=rss&t=article&c=&l=50&s=start_time&sd=desc",
       "https://www.goskagit.com/search/?f=rss&t=article&c=news%2Flocal_news&l=50&s=start_time&sd=desc",
       "https://www.goskagit.com/search/?q=&t=article&l=25&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news%2Flocal_news*&f=rss"
     ],
+    "grandcoulee.com": [
+      "https://www.grandcoulee.com/rss"
+    ],
+    "heraldnet.com": [
+      "https://www.heraldnet.com/feed/"
+    ],
+    "highwayshopper.com": [
+      "https://news.google.com/rss/search?q=site:highwayshopper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "iexaminer.org": [
+      "https://iexaminer.org/feed/"
+    ],
+    "islandssounder.com": [
+      "https://www.islandssounder.com/feed/"
+    ],
+    "islandsweekly.com": [
+      "https://news.google.com/rss/search?q=site:islandsweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "issaquahreporter.com": [
+      "https://www.issaquahreporter.com/feed/"
+    ],
+    "jewishinseattle.org": [
+      "https://www.jewishinseattle.org/feed/",
+      "https://www.jewishinseattle.org/sitemap.rss"
+    ],
+    "kentreporter.com": [
+      "https://www.kentreporter.com/feed/"
+    ],
+    "kimatv.com": [
+      "https://news.google.com/rss/search?q=site:kimatv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "king5.com": [
+      "https://www.king5.com/feeds/syndication/rss/news"
+    ],
+    "kirklandreporter.com": [
+      "https://www.kirklandreporter.com/feed/"
+    ],
+    "kiro7.com": [
+      "https://news.google.com/rss/search?q=site:kiro7.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kitsapdailynews.com": [
+      "https://www.kitsapdailynews.com/feed/"
+    ],
+    "kitsapsun.com": [
+      "https://news.google.com/rss/search?q=site:kitsapsun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "klog.com": [
+      "https://www.klog.com/feed/"
+    ],
+    "komonews.com": [
+      "https://news.google.com/rss/search?q=site:komonews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kozi.com": [
+      "https://www.kozi.com/blog-feed.xml"
+    ],
+    "kpq.com": [
+      "https://kpq.com/feed/"
+    ],
+    "krem.com": [
+      "https://www.krem.com/feeds/syndication/rss/news"
+    ],
+    "kuow.org": [
+      "https://news.google.com/rss/search?q=site:kuow.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kvi.com": [
+      "https://www.kvi.com/feed/"
+    ],
+    "kxly920.com": [
+      "https://news.google.com/rss/search?q=site:kxly920.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kxro.com": [
+      "https://news.google.com/rss/search?q=site:kxro.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "laconnerweeklynews.com": [
+      "https://news.google.com/rss/search?q=site:laconnerweeklynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lakechelanmirror.com": [
+      "https://news.google.com/rss/search?q=site:lakechelanmirror.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "leavenworthecho.com": [
+      "https://news.google.com/rss/search?q=site:leavenworthecho.com&hl=en&gl=US&ceid=US:en"
+    ],
     "lyndentribune.com": [
       "http://www.lyndentribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "madisonparktimes.com": [
+      "https://news.google.com/rss/search?q=site:madisonparktimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "masoncounty.com": [
+      "https://news.google.com/rss/search?q=site:masoncounty.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mastmedia.plu.edu": [
+      "https://mastmedia.plu.edu/feed/"
+    ],
+    "methowvalleynews.com": [
+      "https://news.google.com/rss/search?q=site:methowvalleynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mi-reporter.com": [
+      "https://www.mi-reporter.com/feed/"
+    ],
+    "monroemonitor.com": [
+      "https://www.monroemonitor.com/feed/"
+    ],
+    "mountbakerexperience.com": [
+      "https://news.google.com/rss/search?q=site:mountbakerexperience.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "myballard.com": [
+      "https://www.myballard.com/feed/"
+    ],
+    "myedmondsnews.com": [
+      "https://news.google.com/rss/search?q=site:myedmondsnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mynorthwest.com": [
+      "https://news.google.com/rss/search?q=site:mynorthwest.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "napost.com": [
+      "https://napost.com/feed/"
+    ],
+    "ncwbusiness.com": [
+      "https://news.google.com/rss/search?q=site:ncwbusiness.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ncwlife.com": [
+      "https://news.google.com/rss/search?q=site:ncwlife.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newstalk870.am": [
+      "https://newstalk870.am/feed/"
+    ],
+    "newstalkkit.com": [
+      "https://newstalkkit.com/feed/"
+    ],
+    "nkctribune.com": [
+      "https://news.google.com/rss/search?q=site:nkctribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "northcoastnews.com": [
+      "https://www.northcoastnews.com/feed/"
+    ],
+    "northwestprimetime.com": [
+      "https://northwestprimetime.com/feed/"
+    ],
+    "nvnorthwest.com": [
+      "https://nvnorthwest.com/feed/"
+    ],
+    "nwasianweekly.com": [
+      "https://news.google.com/rss/search?q=site:nwasianweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nwcatholic.org": [
+      "https://nwcatholic.org/content/feed"
+    ],
+    "odessarecord.com": [
+      "https://www.odessarecord.com/rss"
     ],
     "omakchronicle.com": [
       "http://www.omakchronicle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "pendoreillerivervalley.com": [
+      "https://www.pendoreillerivervalley.com/rss/articles"
+    ],
+    "phinneywood.com": [
+      "https://news.google.com/rss/search?q=site:phinneywood.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pullmanradio.com": [
+      "https://pullmanradio.com/feed/"
+    ],
+    "qcherald.com": [
+      "https://news.google.com/rss/search?q=site:qcherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "queenannenews.com": [
+      "https://news.google.com/rss/search?q=site:queenannenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "recordbulletin.com": [
+      "https://news.google.com/rss/search?q=site:recordbulletin.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "recycler.com": [
+      "https://news.google.com/rss/search?q=site:recycler.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "redmond-reporter.com": [
+      "https://www.redmond-reporter.com/feed/"
+    ],
+    "rentonreporter.com": [
+      "https://www.rentonreporter.com/feed/"
+    ],
+    "ritzvillejournal.com": [
+      "https://news.google.com/rss/search?q=site:ritzvillejournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sanjuanislander.com": [
+      "https://news.google.com/rss/search?q=site:sanjuanislander.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "seattlebusinessmag.com": [
+      "https://seattlebusinessmag.com/feed/"
+    ],
+    "seattlemag.com": [
+      "https://seattlemag.com/feed/"
+    ],
+    "seattlepi.com": [
+      "https://news.google.com/rss/search?q=site:seattlepi.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "seattlespectator.com": [
+      "https://seattlespectator.com/feed/",
+      "https://seattlespectator.com/feed/atom/"
+    ],
+    "seattletimes.com": [
+      "https://www.seattletimes.com/feed/"
+    ],
+    "seattleweekly.com": [
+      "https://www.seattleweekly.com/feed/"
+    ],
+    "selkirksun.com": [
+      "https://news.google.com/rss/search?q=site:selkirksun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sequimgazette.com": [
+      "https://www.sequimgazette.com/feed/"
+    ],
+    "sgn.org": [
+      "https://news.google.com/rss/search?q=site:sgn.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "shoppersweekly.com": [
+      "https://news.google.com/rss/search?q=site:shoppersweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "shorelineareanews.com": [
+      "https://www.shorelineareanews.com/feeds/posts/default",
+      "https://www.shorelineareanews.com/feeds/posts/default?alt=rss"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "snoho.com": [
+      "https://news.google.com/rss/search?q=site:snoho.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "southsoundmag.com": [
+      "https://news.google.com/rss/search?q=site:southsoundmag.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "southwhidbeyrecord.com": [
+      "https://www.southwhidbeyrecord.com/feed/"
+    ],
+    "soysource.net": [
+      "https://soysource.net/feed/"
+    ],
+    "spokane-news.com": [
+      "https://news.google.com/rss/search?q=site:spokane-news.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "spokanejournal.com": [
+      "https://news.google.com/rss/search?q=site:spokanejournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "spokanepublicradio.org": [
+      "https://news.google.com/rss/search?q=site:spokanepublicradio.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "spokanevalleyonline.com": [
+      "https://news.google.com/rss/search?q=site:spokanevalleyonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "statesmanexaminer.com": [
+      "https://news.google.com/rss/search?q=site:statesmanexaminer.com&hl=en&gl=US&ceid=US:en"
+    ],
     "sunnysidesun.com": [
       "http://www.sunnysidesun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "tacomadailyindex.com": [
+      "https://www.tacomadailyindex.com/feed/"
     ],
     "tdn.com": [
       "http://tdn.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "thedailyworld.com": [
+      "https://www.thedailyworld.com/feed/"
+    ],
+    "theeastside.news": [
+      "https://theeastside.news/feed"
+    ],
+    "thefalcononline.com": [
+      "https://news.google.com/rss/search?q=site:thefalcononline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thegrandviewherald.com": [
+      "https://news.google.com/rss/search?q=site:thegrandviewherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thegrcurrent.com": [
+      "https://www.thegrcurrent.com/feed/"
+    ],
+    "thenorthernlight.com": [
+      "https://news.google.com/rss/search?q=site:thenorthernlight.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thereflector.com": [
+      "https://news.google.com/rss/search?q=site:thereflector.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thesubtimes.com": [
+      "https://news.google.com/rss/search?q=site:thesubtimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thetacomaledger.com": [
+      "https://thetacomaledger.com/feed/"
+    ],
+    "thewatchdogonline.com": [
+      "https://thewatchdogonline.com/feed"
+    ],
+    "thewhitworthian.news": [
+      "https://news.google.com/rss/search?q=site:thewhitworthian.news&hl=en&gl=US&ceid=US:en"
+    ],
+    "trail.pugetsound.edu": [
+      "https://trail.pugetsound.edu/?feed=rss2",
+      "https://trail.pugetsound.edu/?feed=comments-rss2"
+    ],
+    "tricitiesbusinessnews.com": [
+      "https://news.google.com/rss/search?q=site:tricitiesbusinessnews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "union-bulletin.com": [
       "http://www.union-bulletin.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "valleyrecord.com": [
+      "https://www.valleyrecord.com/feed/"
+    ],
+    "vashonnews.com": [
+      "https://news.google.com/rss/search?q=site:vashonnews.com&hl=en&gl=US&ceid=US:en"
     ],
     "vbjusa.com": [
       "https://www.vbjusa.com/feed/"
     ],
+    "voiceofthevalley.com": [
+      "https://news.google.com/rss/search?q=site:voiceofthevalley.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wcgazette.com": [
+      "https://news.google.com/rss/search?q=site:wcgazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "westernfrontonline.com": [
+      "https://westernfrontonline.com/xml/feed/firehose.xml"
+    ],
+    "westseattleblog.com": [
+      "https://news.google.com/rss/search?q=site:westseattleblog.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "whatcomwatch.org": [
+      "https://news.google.com/rss/search?q=site:whatcomwatch.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "whidbeynewstimes.com": [
+      "https://www.whidbeynewstimes.com/feed/"
+    ],
+    "whitmanwire.com": [
+      "https://whitmanwire.com/feed/",
+      "https://whitmanwire.com/feed/atom/"
+    ],
     "yakimaherald.com": [
       "http://www.yakimaherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "yelmonline.com": [
+      "https://news.google.com/rss/search?q=site:yelmonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "youmaga.com": [
+      "https://www.youmaga.com/feed/",
+      "https://www.youmaga.com/sitemap.rss"
+    ],
+    "yvbj.com": [
+      "https://news.google.com/rss/search?q=site:yvbj.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

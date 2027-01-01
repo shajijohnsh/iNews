@@ -2,9 +2,12 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "VT",
-  "total_domains": 22,
-  "total_feeds": 26,
+  "total_domains": 47,
+  "total_feeds": 51,
   "feeds": {
+    "addisonindependent.com": [
+      "https://news.google.com/rss/search?q=site:addisonindependent.com&hl=en&gl=US&ceid=US:en"
+    ],
     "bartonchronicle.com": [
       "https://bartonchronicle.com/feed/"
     ],
@@ -14,8 +17,17 @@
     "brandonreporter.com": [
       "https://brandonreporter.com/feed/"
     ],
+    "burlingtonfreepress.com": [
+      "https://news.google.com/rss/search?q=site:burlingtonfreepress.com&hl=en&gl=US&ceid=US:en"
+    ],
     "caledonianrecord.com": [
       "http://www.caledonianrecord.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "castletonspartan.com": [
+      "https://news.google.com/rss/search?q=site:castletonspartan.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "charlottenewsvt.org": [
+      "https://www.charlottenewsvt.org/feed/"
     ],
     "chestertelegraph.org": [
       "https://www.chestertelegraph.org/feed/"
@@ -23,20 +35,53 @@
     "colchestersun.com": [
       "http://www.colchestersun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "commonsnews.org": [
+      "https://news.google.com/rss/search?q=site:commonsnews.org&hl=en&gl=US&ceid=US:en"
+    ],
     "countycourier.net": [
       "https://countycourier.net/feed/"
+    ],
+    "defender.smcvt.edu": [
+      "https://defender.smcvt.edu/?feed=rss2"
     ],
     "essexreporter.com": [
       "http://www.essexreporter.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "essexretorter.com": [
+      "https://news.google.com/rss/search?q=site:essexretorter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hinesburgrecord.org": [
+      "https://www.hinesburgrecord.org/feed"
+    ],
     "jonews.com": [
       "https://jonews.com/feed/"
+    ],
+    "jop.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:jop.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lakesidenews.org": [
+      "https://news.google.com/rss/search?q=site:lakesidenews.org&hl=en&gl=US&ceid=US:en"
     ],
     "manchesterjournal.com": [
       "http://www.manchesterjournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "middleburycampus.com": [
+      "https://news.google.com/rss/search?q=site:middleburycampus.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "miltonindependent.com": [
+      "https://news.google.com/rss/search?q=site:miltonindependent.com&hl=en&gl=US&ceid=US:en"
+    ],
     "mountaintimes.info": [
       "https://mountaintimes.info/feed/"
+    ],
+    "mychamplainvalley.com": [
+      "https://news.google.com/rss/search?q=site:mychamplainvalley.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newportvermontdailyexpress.com": [
+      "https://news.google.com/rss/search?q=site:newportvermontdailyexpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nyvtmedia.com": [
+      "https://news.google.com/rss/search?q=site:nyvtmedia.com&hl=en&gl=US&ceid=US:en"
     ],
     "reformer.com": [
       "https://www.reformer.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
@@ -51,14 +96,32 @@
     "sevendaysvt.com": [
       "https://www.sevendaysvt.com/vermont/Rss.xml"
     ],
+    "strattonmagazine.com": [
+      "https://strattonmagazine.com/feed/"
+    ],
+    "suncommunitynews.com": [
+      "https://news.google.com/rss/search?q=site:suncommunitynews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "thevermontstandard.com": [
       "https://thevermontstandard.com/feed/"
     ],
     "timesargus.com": [
       "http://www.timesargus.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "timesinkvt.org": [
+      "https://timesinkvt.org/feed/"
+    ],
+    "vermontbiz.com": [
+      "https://vermontbiz.com/rss.xml"
+    ],
+    "vermontjournal.com": [
+      "https://vermontjournal.com/feed/"
+    ],
     "vnews.com": [
       "https://vnews.com/feed/"
+    ],
+    "vpr.org": [
+      "https://news.google.com/rss/search?q=site:vpr.org&hl=en&gl=US&ceid=US:en"
     ],
     "vtcng.com": [
       "http://www.vtcng.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -72,8 +135,20 @@
       "https://vtdigger.org/category/releases/feed/",
       "https://vtdigger.org/feed/?cat=-23"
     ],
+    "vtmag.com": [
+      "https://www.vtmag.com/blog-feed.xml"
+    ],
+    "wcax.com": [
+      "https://news.google.com/rss/search?q=site:wcax.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wdevradio.com": [
+      "https://news.google.com/rss/search?q=site:wdevradio.com&hl=en&gl=US&ceid=US:en"
+    ],
     "willistonobserver.com": [
       "http://www.willistonobserver.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "ycnnow.com": [
+      "https://ycnnow.com/feed/"
     ]
   }
 }

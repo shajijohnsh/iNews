@@ -1,8 +1,8 @@
 {
   "country_code": "VN",
   "language_code": "VI",
-  "total_domains": 143,
-  "total_feeds": 582,
+  "total_domains": 175,
+  "total_feeds": 614,
   "feeds": {
     "1thegioi.vn": [
       "https://1thegioi.vn/rss/xe",
@@ -75,6 +75,12 @@
       "https://baobariavungtau.com.vn/phap-luat/index.rss",
       "https://baobariavungtau.com.vn/the-gioi/index.rss"
     ],
+    "baocantho.com.vn": [
+      "https://news.google.com/rss/search?q=site:baocantho.com.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
+    "baocaobang.vn": [
+      "https://news.google.com/rss/search?q=site:baocaobang.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "baochinhphu.vn": [
       "https://baochinhphu.vn/home.rss"
     ],
@@ -94,6 +100,9 @@
       "https://baodautu.vn/khong-gian-khoi-nghiep.rss",
       "https://baodautu.vn/tai-chinh-chung-khoan.rss"
     ],
+    "baogialai.com.vn": [
+      "https://baogialai.com.vn/rss/home.rss"
+    ],
     "baohagiang.vn": [
       "http://baohagiang.vn/index.rss"
     ],
@@ -111,8 +120,17 @@
       "http://baohoabinh.com.vn/rss/220.rss",
       "http://baohoabinh.com.vn/rss/246.rss"
     ],
+    "baohungyen.vn": [
+      "https://news.google.com/rss/search?q=site:baohungyen.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
+    "baokhanhhoa.vn": [
+      "https://news.google.com/rss/search?q=site:baokhanhhoa.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "baolamdong.vn": [
       "http://baolamdong.vn/index.rss"
+    ],
+    "baolangson.vn": [
+      "https://news.google.com/rss/search?q=site:baolangson.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "baolaocai.vn": [
       "https://baolaocai.vn/rss/home.rss"
@@ -123,12 +141,18 @@
       "https://baolongan.vn/rss/subcate/ban-tin-phat-thanh/",
       "https://baolongan.vn/rss/subcate/ten-dat-ten-duong/"
     ],
+    "baomoi.com": [
+      "https://news.google.com/rss/search?q=site:baomoi.com&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "baonghean.vn": [
       "https://baonghean.vn/rss/home.rss"
     ],
     "baophapluat.vn": [
       "https://baophapluat.vn/rss/home.rss",
       "https://baophapluat.vn/rss/phap-luat-27.rss"
+    ],
+    "baophutho.vn": [
+      "https://baophutho.vn/feed"
     ],
     "baoquangninh.vn": [
       "https://baoquangninh.vn/rss/news/ban-doc.rss",
@@ -182,6 +206,9 @@
       "https://www.bongda.com.vn/bong-da-duc.rss",
       "https://www.bongda.com.vn/bong-da-nam.rss"
     ],
+    "bongda24h.vn": [
+      "https://news.google.com/rss/search?q=site:bongda24h.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "bongdaplus.vn": [
       "https://bongdaplus.vn/rss/home.rss",
       "https://bongdaplus.vn/rss/bong-da-anh.rss",
@@ -207,10 +234,16 @@
     "cand.com.vn": [
       "https://cand.com.vn/rssfeed/"
     ],
+    "canthotv.vn": [
+      "https://canthotv.vn/feed/"
+    ],
     "carpassion.vn": [
       "https://carpassion.vn/feed/",
       "https://carpassion.vn/ewr-porta/index.rss",
       "https://carpassion.vn/forums/-/index.rss"
+    ],
+    "cn.qdnd.vn": [
+      "https://news.google.com/rss/search?q=site:cn.qdnd.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "coin68.com": [
       "https://coin68.com/rss/68-trading.rss",
@@ -231,8 +264,14 @@
     "congthuong.vn": [
       "https://congthuong.vn/rss_feed/"
     ],
+    "cuoi.tuoitre.vn": [
+      "https://cuoi.tuoitre.vn/home.rss"
+    ],
     "daibieunhandan.vn": [
       "https://daibieunhandan.vn/rssfeed/"
+    ],
+    "daklak24h.com.vn": [
+      "https://news.google.com/rss/search?q=site:daklak24h.com.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "danangfantasticity.com": [
       "https://danangfantasticity.com/feed"
@@ -249,6 +288,9 @@
     ],
     "dep.com.vn": [
       "https://dep.com.vn/feed/"
+    ],
+    "dkn.tv": [
+      "https://www.dkn.tv/feed"
     ],
     "doanhnghiepkinhtexanh.vn": [
       "https://doanhnghiepkinhtexanh.vn/rss/ban-doc-phap-ly.rss",
@@ -269,6 +311,12 @@
       "https://doanhnhan.baophapluat.vn/tai-chinh.rss",
       "https://doanhnhan.baophapluat.vn/wiki-doanh-nhan.rss"
     ],
+    "docnhanh.vn": [
+      "https://news.google.com/rss/search?q=site:docnhanh.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
+    "drt.danang.vn": [
+      "https://news.google.com/rss/search?q=site:drt.danang.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "dubaotiente.pro": [
       "https://dubaotiente.pro/rss/chi-so.rss",
       "https://dubaotiente.pro/rss/ngoai-te.rss",
@@ -281,6 +329,12 @@
     ],
     "elle.vn": [
       "https://www.elle.vn/feed/"
+    ],
+    "en.baodanang.vn": [
+      "https://news.google.com/rss/search?q=site:en.baodanang.vn&hl=en&gl=VN&ceid=VN:en"
+    ],
+    "en.qdnd.vn": [
+      "https://news.google.com/rss/search?q=site:en.qdnd.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "en.vietnamplus.vn": [
       "https://en.vietnamplus.vn/rss/home.rss",
@@ -308,6 +362,9 @@
     "genz.com.vn": [
       "https://genz.com.vn/feed/"
     ],
+    "gialaitv.vn": [
+      "https://news.google.com/rss/search?q=site:gialaitv.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "giaoducthoidai.vn": [
       "https://giaoducthoidai.vn/rss/home.rss"
     ],
@@ -333,6 +390,9 @@
       "https://kenh14.vn/xa-hoi.rss",
       "https://kenh14.vn/doi-song.rss",
       "https://kenh14.vn/kham-pha.rss"
+    ],
+    "kh.qdnd.vn": [
+      "https://news.google.com/rss/search?q=site:kh.qdnd.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "khoahocdoisong.vn": [
       "https://khoahocdoisong.vn/rss/khoa-hoc-doi-song-374.rss"
@@ -360,6 +420,15 @@
     "kinhtevadubao.vn": [
       "https://kinhtevadubao.vn/rss_feed/"
     ],
+    "laichautv.vn": [
+      "https://news.google.com/rss/search?q=site:laichautv.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
+    "langsontv.vn": [
+      "https://news.google.com/rss/search?q=site:langsontv.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
+    "laocaitv.vn": [
+      "https://news.google.com/rss/search?q=site:laocaitv.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "laodong.vn": [
       "https://laodong.vn/rss/home.rss",
       "https://laodong.vn/rss/xe.rss",
@@ -372,6 +441,9 @@
     ],
     "laodongthudo.vn": [
       "https://laodongthudo.vn/rss_feed/"
+    ],
+    "lecourrier.vn": [
+      "https://news.google.com/rss/search?q=site:lecourrier.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "lofficielvietnam.com": [
       "https://www.lofficielvietnam.com/feed.rss"
@@ -505,6 +577,9 @@
     "thanhnienviet.vn": [
       "https://thanhnienviet.vn/rss/home.rss"
     ],
+    "thdt.vn": [
+      "https://news.google.com/rss/search?q=site:thdt.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "theleader.vn": [
       "https://theleader.vn/index.rss"
     ],
@@ -535,6 +610,9 @@
     ],
     "thuonggiaonline.vn": [
       "https://thuonggiaonline.vn/rss/home.rss"
+    ],
+    "thvl.vn": [
+      "https://news.google.com/rss/search?q=site:thvl.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "tiasang.com.vn": [
       "https://tiasang.com.vn/feed/"
@@ -569,6 +647,9 @@
       "https://tuoitre.vn/rss/giai-tri.rss",
       "https://tuoitre.vn/rss/giao-duc.rss"
     ],
+    "tuoitrenews.vn": [
+      "https://news.google.com/rss/search?q=site:tuoitrenews.vn&hl=en&gl=VN&ceid=VN:en"
+    ],
     "ulis.vnu.edu.vn": [
       "https://ulis.vnu.edu.vn/feed/"
     ],
@@ -588,12 +669,18 @@
     "video.thanhnien.vn": [
       "https://video.thanhnien.vn/rss/home.rss"
     ],
+    "vietbao.vn": [
+      "https://news.google.com/rss/search?q=site:vietbao.vn&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "vietcetera.com": [
       "https://vietcetera.com/rss-en.xml",
       "https://vietcetera.com/rss-vn.xml"
     ],
     "vietgame.asia": [
       "https://vietgame.asia/feed/"
+    ],
+    "vietnam-aujourdhui.info": [
+      "https://vietnam-aujourdhui.info/feed/"
     ],
     "vietnam.vnanet.vn": [
       "https://vietnam.vnanet.vn/english/rss/local-flavor-c-57.rss",
@@ -642,6 +729,9 @@
       "https://www.vietnamplus.vn/rss/congnghe.rss",
       "https://www.vietnamplus.vn/rss/kinhte.rss",
       "https://www.vietnamplus.vn/rss/thegioi.rss"
+    ],
+    "vietq.vn": [
+      "https://news.google.com/rss/search?q=site:vietq.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "vietstock.vn": [
       "https://vietstock.vn/144/chung-khoan.rss",
@@ -723,6 +813,9 @@
       "https://voh.com.vn/rss/331",
       "https://voh.com.vn/rss/332",
       "https://voh.com.vn/rss/484"
+    ],
+    "vov.gov.vn": [
+      "https://news.google.com/rss/search?q=site:vov.gov.vn&hl=vi&gl=VN&ceid=VN:vi"
     ],
     "vov.vn": [
       "https://vov.vn/rss/chinh-tri-209.rss",
@@ -871,6 +964,9 @@
     ],
     "yuanta.com.vn": [
       "https://yuanta.com.vn/feed"
+    ],
+    "znews.vn": [
+      "https://news.google.com/rss/search?q=site:znews.vn&hl=vi&gl=VN&ceid=VN:vi"
     ]
   }
 }

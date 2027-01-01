@@ -1,8 +1,8 @@
 {
   "country_code": "VE",
   "language_code": "ES",
-  "total_domains": 49,
-  "total_feeds": 74,
+  "total_domains": 133,
+  "total_feeds": 164,
   "feeds": {
     "2001online.com": [
       "https://2001online.com/feed"
@@ -18,8 +18,17 @@
       "https://aba.org.do/feed/",
       "https://aba.org.do/articulos-perspectivas/feed"
     ],
+    "acn.com.ve": [
+      "https://news.google.com/rss/search?q=site:acn.com.ve&hl=es-419&gl=VE&ceid=VE:es"
+    ],
     "albat.com": [
       "https://www.albat.com/rss/feed.xml"
+    ],
+    "asiesmargarita.com": [
+      "https://news.google.com/rss/search?q=site:asiesmargarita.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "avn.info.ve": [
+      "https://news.google.com/rss/search?q=site:avn.info.ve&hl=es-419&gl=VE&ceid=VE:es"
     ],
     "aztecajalisco.com": [
       "https://www.aztecajalisco.com/rss-gsc.rss"
@@ -27,8 +36,32 @@
     "bancaynegocios.com": [
       "https://www.bancaynegocios.com/feed/"
     ],
+    "cactus24.com.ve": [
+      "https://news.google.com/rss/search?q=site:cactus24.com.ve&hl=es-419&gl=VE&ceid=VE:es"
+    ],
     "campodegibraltarsigloxxi.com": [
       "https://www.campodegibraltarsigloxxi.com/feed/"
+    ],
+    "caraboboesnoticia.com": [
+      "https://news.google.com/rss/search?q=site:caraboboesnoticia.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "caraotadigital.net": [
+      "https://caraotadigital.net/feed/"
+    ],
+    "ciudadvalencia.com.ve": [
+      "https://news.google.com/rss/search?q=site:ciudadvalencia.com.ve&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "contrapunto.com": [
+      "https://contrapunto.com/feed/"
+    ],
+    "correiodevenezuela.com": [
+      "https://news.google.com/rss/search?q=site:correiodevenezuela.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "correiodevenezuela.org": [
+      "https://news.google.com/rss/search?q=site:correiodevenezuela.org&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "correodelcaroni.com": [
+      "https://correodelcaroni.com/feed/"
     ],
     "correodelorinoco.gob.ve": [
       "http://www.correodelorinoco.gob.ve/feed/"
@@ -39,8 +72,21 @@
     "dataclave.com.ar": [
       "https://www.dataclave.com.ar/rss.xml"
     ],
+    "descifrado.com": [
+      "https://www.descifrado.com/feed/"
+    ],
     "diariocambio.com.mx": [
       "https://www.diariocambio.com.mx/feed/"
+    ],
+    "diariocontraste.com": [
+      "https://news.google.com/rss/search?q=site:diariocontraste.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "diariodelosandes.com": [
+      "https://news.google.com/rss/search?q=site:diariodelosandes.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "diarioelexpreso.com.ve": [
+      "https://diarioelexpreso.com.ve/?format=feed&type=rss",
+      "https://diarioelexpreso.com.ve/?format=feed&type=atom"
     ],
     "diarioellibertador.com.ar": [
       "https://www.diarioellibertador.com.ar/feed/",
@@ -49,15 +95,52 @@
     "diarioelregionaldelzulia.com": [
       "https://diarioelregionaldelzulia.com/feed/"
     ],
+    "diarioeltiempo.com.ve": [
+      "https://diarioeltiempo.com.ve/feed/"
+    ],
+    "diarioelvistazo.com": [
+      "https://diarioelvistazo.com/feed/"
+    ],
+    "diariolaregion.net": [
+      "https://diariolaregion.net/feed/"
+    ],
+    "diariolavoz.net": [
+      "https://diariolavoz.net/feed/"
+    ],
+    "diarioregion.com": [
+      "https://www.diarioregion.com/feed/"
+    ],
+    "diariorepublica.com": [
+      "https://diariorepublica.com/rss"
+    ],
+    "digital58.com.ve": [
+      "https://digital58.com.ve/site/feed/"
+    ],
     "donbalon.com": [
       "https://www.donbalon.com/feed"
     ],
     "economipedia.com": [
       "https://economipedia.com/feed"
     ],
+    "efectococuyo.com": [
+      "https://efectococuyo.com/feed/"
+    ],
+    "el-carabobeno.com": [
+      "https://news.google.com/rss/search?q=site:el-carabobeno.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
     "elaragueno.com.ve": [
       "https://elaragueno.com.ve/feed/",
       "https://elaragueno.com.ve/feed/atom/"
+    ],
+    "elclarinweb.com": [
+      "https://elclarinweb.com/feed/"
+    ],
+    "eldiario.com": [
+      "https://eldiario.com/categoria/viral/feed/",
+      "https://eldiario.com/categoria/bienestar/feed/"
+    ],
+    "eldiariodeguayana.com.ve": [
+      "https://news.google.com/rss/search?q=site:eldiariodeguayana.com.ve&hl=es-419&gl=VE&ceid=VE:es"
     ],
     "eldinero.com.do": [
       "https://eldinero.com.do/feed/"
@@ -66,8 +149,50 @@
       "https://elemergente.com/feed",
       "https://elemergente.com/2023/03/ases-podcast-clasico-mundial-reflexiones-venezuela.html/feed"
     ],
+    "elestimulo.com": [
+      "https://elestimulo.com/feed/"
+    ],
+    "elimpulso.com": [
+      "https://news.google.com/rss/search?q=site:elimpulso.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "elinformadorve.com": [
+      "https://elinformadorve.com/feed/"
+    ],
+    "elmercurioweb.com": [
+      "https://news.google.com/rss/search?q=site:elmercurioweb.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "elnacional.com": [
+      "https://www.elnacional.com/feed/"
+    ],
+    "elorientaldemonagas.com": [
+      "https://news.google.com/rss/search?q=site:elorientaldemonagas.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "elperiodicodemonagas.com.ve": [
+      "https://elperiodicodemonagas.com.ve/feed/"
+    ],
+    "elperiodicodeoccidente.com": [
+      "https://news.google.com/rss/search?q=site:elperiodicodeoccidente.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "elperiodicovenezolano.com": [
+      "https://elperiodicovenezolano.com/feed/"
+    ],
+    "elperiodiquito.com": [
+      "https://news.google.com/rss/search?q=site:elperiodiquito.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
     "elsiglo.com.ve": [
       "https://elsiglo.com.ve/feed/"
+    ],
+    "elsoldemargarita.com.ve": [
+      "https://news.google.com/rss/search?q=site:elsoldemargarita.com.ve&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "eltiempo.com.ve": [
+      "https://news.google.com/rss/search?q=site:eltiempo.com.ve&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "eltiempove.com": [
+      "https://eltiempove.com/feed/"
+    ],
+    "entornointeligente.com": [
+      "https://www.entornointeligente.com/feed/"
     ],
     "es.zenit.org": [
       "https://es.zenit.org/feed/"
@@ -78,12 +203,57 @@
     "fm.uc.edu.ve": [
       "https://fm.uc.edu.ve/feed/"
     ],
+    "informe21.com": [
+      "https://www.informe21.com/blog-feed.xml"
+    ],
     "intrepia.io": [
       "https://www.intrepia.io/feed/",
       "https://www.intrepia.io/espacio/galaxia-food-podcast/feed/"
     ],
+    "lacalle.com.ve": [
+      "https://lacalle.com.ve/feed/"
+    ],
     "lacapital.com.ar": [
       "https://www.lacapital.com.ar/rss/home.xml"
+    ],
+    "laiguana.tv": [
+      "https://news.google.com/rss/search?q=site:laiguana.tv&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "lanacionweb.com": [
+      "https://lanacionweb.com/feed/"
+    ],
+    "lanoticiadebarinas.com": [
+      "https://lanoticiadebarinas.com/feed/"
+    ],
+    "lapatilla.com": [
+      "https://lapatilla.com/feed/"
+    ],
+    "laprensadelara.com": [
+      "https://news.google.com/rss/search?q=site:laprensadelara.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "laprensalara.com.ve": [
+      "https://www.laprensalara.com.ve/feed/"
+    ],
+    "larazon.net": [
+      "https://larazon.net/feed/"
+    ],
+    "laverdad.com": [
+      "https://laverdad.com/feed/"
+    ],
+    "laverdaddemonagas.com": [
+      "https://laverdaddemonagas.com/feed/"
+    ],
+    "laverdaddevargas.com": [
+      "https://laverdaddevargas.com/feed/"
+    ],
+    "lavoceditalia.com": [
+      "https://lavoceditalia.com/feed/"
+    ],
+    "liderendeportes.com": [
+      "https://www.liderendeportes.com/feed/"
+    ],
+    "maduradas.com": [
+      "https://news.google.com/rss/search?q=site:maduradas.com&hl=es-419&gl=VE&ceid=VE:es"
     ],
     "meridiano.net": [
       "https://meridiano.net/rss.xml",
@@ -92,24 +262,112 @@
     "mincyt.gob.ve": [
       "https://mincyt.gob.ve/feed/"
     ],
+    "mundo-oriental.com.ve": [
+      "https://news.google.com/rss/search?q=site:mundo-oriental.com.ve&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "nmidigital.com": [
+      "https://nmidigital.com/feed/"
+    ],
+    "notiactual.com": [
+      "https://notiactual.com/feed/",
+      "https://notiactual.com/feed/atom/"
+    ],
+    "noticiaaldia.com": [
+      "https://news.google.com/rss/search?q=site:noticiaaldia.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "noticias.com.ve": [
+      "https://noticias.com.ve/feed/",
+      "https://noticias.com.ve/inicio/feed/"
+    ],
+    "noticias24carabobo.com": [
+      "https://news.google.com/rss/search?q=site:noticias24carabobo.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "noticiasaldespertar.com": [
+      "https://noticiasaldespertar.com/feed.xml"
+    ],
+    "noticiasaldiayalahora.co": [
+      "https://noticiasaldiayalahora.co/feed/"
+    ],
+    "noticiasbarquisimeto.com": [
+      "https://www.noticiasbarquisimeto.com/feed/"
+    ],
+    "noticiavenezuela.com": [
+      "https://noticiavenezuela.com/feed/"
+    ],
     "noticierodigital.com": [
       "https://noticierodigital.com/feed/",
       "https://www.noticierodigital.com/feed/"
+    ],
+    "notiespartano.com": [
+      "https://notiespartano.com/feed/"
+    ],
+    "notifalcon.com": [
+      "https://notifalcon.com/feed/"
+    ],
+    "notivargas.com": [
+      "https://notivargas.com/feed/"
+    ],
+    "notizulia.net": [
+      "https://notizulia.net/feed/"
+    ],
+    "nuevaprensa.web.ve": [
+      "https://nuevaprensa.web.ve/feed/",
+      "https://nuevaprensa.web.ve/home/feed/"
+    ],
+    "nuevodia.com.ve": [
+      "https://nuevodia.com.ve/feed/"
+    ],
+    "primeraemision.com": [
+      "https://news.google.com/rss/search?q=site:primeraemision.com&hl=es-419&gl=VE&ceid=VE:es"
     ],
     "primicia.com.ve": [
       "https://primicia.com.ve/feed/",
       "https://primicia.com.ve/categoria/placeres/feed/"
     ],
+    "promar.tv": [
+      "https://www.promar.tv/feed/"
+    ],
+    "quepasa.com.ve": [
+      "https://news.google.com/rss/search?q=site:quepasa.com.ve&hl=es-419&gl=VE&ceid=VE:es"
+    ],
     "radio.unr.edu.ar": [
       "https://radio.unr.edu.ar/feed/"
     ],
+    "radiomundial.com.ve": [
+      "https://radiomundial.com.ve/feed/"
+    ],
+    "redpres.com": [
+      "https://www.redpres.com/feed/?f=1",
+      "https://www.redpres.com/feed/?f=2"
+    ],
+    "reporteconfidencial.info": [
+      "https://reporteconfidencial.info/feed/"
+    ],
     "roadshow.com.ar": [
       "https://www.roadshow.com.ar/feed/"
+    ],
+    "runrun.es": [
+      "https://runrun.es/feed/"
+    ],
+    "tachiranews.com": [
+      "https://www.tachiranews.com/feed/"
+    ],
+    "talcualdigital.com": [
+      "https://talcualdigital.com/feed/"
+    ],
+    "televen.com": [
+      "https://televen.com/feed/"
+    ],
+    "ultimahoradigital.com": [
+      "https://www.ultimahoradigital.com/feed/"
     ],
     "ultimasnoticias.com.ve": [
       "https://ultimasnoticias.com.ve/feed/",
       "http://www.ultimasnoticias.com.ve/feed/",
       "https://ultimasnoticias.com.ve/el-podcast-de-ultimas-noticias/feed/"
+    ],
+    "vargasesnoticia.com": [
+      "https://news.google.com/rss/search?q=site:vargasesnoticia.com&hl=es-419&gl=VE&ceid=VE:es"
     ],
     "www.3blmedia.com": [
       "https://www.3blmedia.com/theCSRfeed/rss",

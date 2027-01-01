@@ -1,0 +1,20 @@
+{
+  "country_code": "US",
+  "language_code": "FR",
+  "total_domains": 4,
+  "total_feeds": 4,
+  "feeds": {
+    "fr.zenit.org": [
+      "https://fr.zenit.org/feed/"
+    ],
+    "francaisaletranger.fr": [
+      "https://www.francaisaletranger.fr/feed/"
+    ],
+    "haiti-observateur.net": [
+      "https://haiti-observateur.net/feed/"
+    ],
+    "voaafrique.com": [
+      "https://www.voaafrique.com/api/"
+    ]
+  }
+}

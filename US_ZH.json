@@ -1,0 +1,26 @@
+{
+  "country_code": "US",
+  "language_code": "ZH",
+  "total_domains": 6,
+  "total_feeds": 6,
+  "feeds": {
+    "chinadigitaltimes.net": [
+      "https://chinadigitaltimes.net/chinese/feed"
+    ],
+    "cn.nytimes.com": [
+      "https://cn.nytimes.com/rss/"
+    ],
+    "seattlechinesepost.com": [
+      "https://seattlechinesepost.com/feed/"
+    ],
+    "seattlechinesetimes.com": [
+      "https://seattlechinesetimes.com/feed/"
+    ],
+    "web.scanews.com": [
+      "https://web.scanews.com/feed/"
+    ],
+    "worldjournal.com": [
+      "https://news.google.com/rss/search?q=site:worldjournal.com&hl=zh&gl=US&ceid=US:zh"
+    ]
+  }
+}

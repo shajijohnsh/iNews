@@ -2,11 +2,33 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "WI",
-  "total_domains": 17,
-  "total_feeds": 21,
+  "total_domains": 160,
+  "total_feeds": 174,
   "feeds": {
+    "1410wizm.com": [
+      "https://news.google.com/rss/search?q=site:1410wizm.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "1490wosh.com": [
+      "https://news.google.com/rss/search?q=site:1490wosh.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "921wpcn.com": [
+      "https://www.921wpcn.com/blog-feed.xml"
+    ],
+    "advancetitan.com": [
+      "https://advancetitan.com/feed",
+      "https://advancetitan.com/feed/atom"
+    ],
+    "alvernoalpha.com": [
+      "https://alvernoalpha.com/feed.xml"
+    ],
+    "antigodailyjournal.com": [
+      "https://news.google.com/rss/search?q=site:antigodailyjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
     "antigojournal.com": [
       "http://www.antigojournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "antigotimes.com": [
+      "https://news.google.com/rss/search?q=site:antigotimes.com&hl=en&gl=US&ceid=US:en"
     ],
     "apg-wi.com": [
       "https://www.apg-wi.com/search/?f=rss&t=article&c=ashland_daily_press&l=50&s=start_time&sd=desc",
@@ -16,14 +38,106 @@
       "https://badgerherald.com/feed/",
       "https://badgerherald.com/feed/atom/"
     ],
+    "beloitcollegeroundtable.com": [
+      "https://beloitcollegeroundtable.com/feed/"
+    ],
     "beloitdailynews.com": [
       "https://www.beloitdailynews.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&c%5B%5D=news%2Cnews%2F*&f=rss"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "biztimes.com": [
+      "https://news.google.com/rss/search?q=site:biztimes.com&hl=en&gl=US&ceid=US:en"
     ],
     "bloomeradvance.com": [
       "http://www.bloomeradvance.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "burnettcountysentinel.com": [
+      "https://news.google.com/rss/search?q=site:burnettcountysentinel.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "catholicherald.org": [
+      "https://catholicherald.org/feed/"
+    ],
+    "cbs58.com": [
+      "https://cbs58.com/rss"
+    ],
+    "centralwinews.com": [
+      "https://www.centralwinews.com/feed/",
+      "https://www.centralwinews.com/rss"
+    ],
+    "channel3000.com": [
+      "https://news.google.com/rss/search?q=site:channel3000.com&hl=en&gl=US&ceid=US:en"
+    ],
     "chippewa.com": [
       "http://chippewa.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "cow97.com": [
+      "https://news.google.com/rss/search?q=site:cow97.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailycardinal.com": [
+      "https://news.google.com/rss/search?q=site:dailycardinal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailyreporter.com": [
+      "https://dailyreporter.com/feed/"
+    ],
+    "dailyunion.com": [
+      "https://news.google.com/rss/search?q=site:dailyunion.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dewittmedia.com": [
+      "https://www.dewittmedia.com/feed/"
+    ],
+    "discoverhometown.com": [
+      "https://news.google.com/rss/search?q=site:discoverhometown.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dodgecountypionier.com": [
+      "https://news.google.com/rss/search?q=site:dodgecountypionier.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "doorcountydailynews.com": [
+      "https://news.google.com/rss/search?q=site:doorcountydailynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "doorcountypulse.com": [
+      "https://doorcountypulse.com/feed/"
+    ],
+    "ehextra.com": [
+      "https://news.google.com/rss/search?q=site:ehextra.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fdlreporter.com": [
+      "https://news.google.com/rss/search?q=site:fdlreporter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "florence-forestnews.com": [
+      "https://www.florence-forestnews.com/feed/"
+    ],
+    "fox11online.com": [
+      "https://news.google.com/rss/search?q=site:fox11online.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fox47.com": [
+      "https://news.google.com/rss/search?q=site:fox47.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fox6now.com": [
+      "https://www.fox6now.com/rss.xml",
+      "https://www.fox6now.com/rss/category/news"
+    ],
+    "gopresstimes.com": [
+      "https://news.google.com/rss/search?q=site:gopresstimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "greenbaypressgazette.com": [
+      "https://news.google.com/rss/search?q=site:greenbaypressgazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hngnews.com": [
+      "https://news.google.com/rss/search?q=site:hngnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "htrnews.com": [
+      "https://news.google.com/rss/search?q=site:htrnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hudsonstarobserver.com": [
+      "https://news.google.com/rss/search?q=site:hudsonstarobserver.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ibmadison.com": [
+      "https://news.google.com/rss/search?q=site:ibmadison.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ironcountyminer.com": [
+      "https://news.google.com/rss/search?q=site:ironcountyminer.com&hl=en&gl=US&ceid=US:en"
     ],
     "iwantthenews.com": [
       "http://www.iwantthenews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -31,8 +145,14 @@
     "journaltimes.com": [
       "http://journaltimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "jsonline.com": [
+      "https://news.google.com/rss/search?q=site:jsonline.com&hl=en&gl=US&ceid=US:en"
+    ],
     "kenoshanews.com": [
       "http://kenoshanews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "kfiz.com": [
+      "https://kfiz.com/feed/"
     ],
     "lacrossetribune.com": [
       "http://lacrossetribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -40,25 +160,344 @@
     "ladysmithnews.com": [
       "http://www.ladysmithnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "lakecountrynow.com": [
+      "https://news.google.com/rss/search?q=site:lakecountrynow.com&hl=en&gl=US&ceid=US:en"
+    ],
     "lakelandmirror.com": [
       "https://lakelandmirror.com/feed/",
       "https://lakelandmirror.com/feed/atom/"
     ],
+    "lakelandtimes.com": [
+      "https://news.google.com/rss/search?q=site:lakelandtimes.com&hl=en&gl=US&ceid=US:en"
+    ],
     "leadertelegram.com": [
       "http://www.leadertelegram.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "madisoncatholicherald.org": [
+      "https://madisoncatholicherald.org/rss.xml"
+    ],
+    "marquettecountytribune.com": [
+      "https://marquettecountytribune.com/rss.xml"
     ],
     "marquettewire.org": [
       "https://marquettewire.org/feed/",
       "https://marquettewire.org/feed/atom/"
     ],
+    "marshfieldnewsherald.com": [
+      "https://news.google.com/rss/search?q=site:marshfieldnewsherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mediamilwaukee.com": [
+      "https://mediamilwaukee.com/feed/"
+    ],
+    "merrillfotonews.com": [
+      "https://news.google.com/rss/search?q=site:merrillfotonews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "middletontimes.com": [
+      "https://middletontimes.com/rss.xml"
+    ],
+    "milwaukeecourieronline.com": [
+      "https://news.google.com/rss/search?q=site:milwaukeecourieronline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "milwaukeemag.com": [
+      "https://www.milwaukeemag.com/feed/"
+    ],
+    "mmcebooks.a2hosted.com": [
+      "https://mmcebooks.a2hosted.com/feed/",
+      "https://mmcebooks.a2hosted.com/feed/atom/"
+    ],
+    "mygatewaynews.com": [
+      "https://news.google.com/rss/search?q=site:mygatewaynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nbc15.com": [
+      "https://news.google.com/rss/search?q=site:nbc15.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nbc26.com": [
+      "https://www.nbc26.com/index.rss"
+    ],
+    "newrichmond-news.com": [
+      "https://news.google.com/rss/search?q=site:newrichmond-news.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "news-shield.com": [
+      "https://news.google.com/rss/search?q=site:news-shield.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "news8000.com": [
+      "https://news.google.com/rss/search?q=site:news8000.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newstalk1130.iheart.com": [
+      "https://news.google.com/rss/search?q=site:newstalk1130.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "oneida-nsn.gov": [
+      "https://oneida-nsn.gov/feed/"
+    ],
+    "ozaukeepress.com": [
+      "https://ozaukeepress.com/rss.xml"
+    ],
+    "pc-ledger.com": [
+      "https://news.google.com/rss/search?q=site:pc-ledger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pdccourier.com": [
+      "https://news.google.com/rss/search?q=site:pdccourier.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "postcrescent.com": [
+      "https://news.google.com/rss/search?q=site:postcrescent.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "postmessengerrecorder.com": [
+      "https://postmessengerrecorder.com/rss.xml"
+    ],
+    "racinecountyeye.com": [
+      "https://racinecountyeye.com/feed/",
+      "https://racinecountyeye.com/web-stories/feed/"
+    ],
+    "riponpress.com": [
+      "https://news.google.com/rss/search?q=site:riponpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "rivernewsonline.com": [
+      "https://news.google.com/rss/search?q=site:rivernewsonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "riverwestcurrents.org": [
+      "https://riverwestcurrents.org/feed"
+    ],
+    "royalpurplenews.com": [
+      "https://royalpurplenews.com/feed/",
+      "https://royalpurplenews.com/feed/atom/"
+    ],
+    "scenenewspaper.com": [
+      "https://www.scenenewspaper.com/feed/"
+    ],
+    "shawanoleader.com": [
+      "https://shawanoleader.com/feed/"
+    ],
+    "sheboyganpress.com": [
+      "https://news.google.com/rss/search?q=site:sheboyganpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "southernlakesnewspapers.com": [
+      "https://southernlakesnewspapers.com/feed/"
+    ],
+    "spanishjournal.com": [
+      "https://www.spanishjournal.com/feed/"
+    ],
+    "spectatornews.com": [
+      "https://www.spectatornews.com/feed/",
+      "https://www.spectatornews.com/feed/atom/"
+    ],
+    "stevenspointjournal.com": [
+      "https://news.google.com/rss/search?q=site:stevenspointjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "superiorcatholicherald.org": [
+      "https://superiorcatholicherald.org/feed/"
+    ],
+    "superiortelegram.com": [
+      "https://www.superiortelegram.com/index.rss"
+    ],
+    "swnews4u.com": [
+      "https://news.google.com/rss/search?q=site:swnews4u.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tchdailynews.com": [
+      "https://www.tchdailynews.com/feed/"
+    ],
+    "theameryfreepress.com": [
+      "https://news.google.com/rss/search?q=site:theameryfreepress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thebrillionnews.com": [
+      "https://www.thebrillionnews.com/blog-feed.xml"
+    ],
+    "thecampbellsportnews.com": [
+      "https://news.google.com/rss/search?q=site:thecampbellsportnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thecountrytoday.com": [
+      "https://news.google.com/rss/search?q=site:thecountrytoday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thecountyline.net": [
+      "https://thecountyline.net/pages/feed/"
+    ],
+    "thedenmarknews.com": [
+      "https://thedenmarknews.com/rss.xml"
+    ],
+    "thedigitalnp.com": [
+      "https://thedigitalnp.com/rss.xml"
+    ],
+    "thedodgevillechronicle.com": [
+      "https://thedodgevillechronicle.com/feed/"
+    ],
+    "themonroetimes.com": [
+      "https://news.google.com/rss/search?q=site:themonroetimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thenorthwestern.com": [
+      "https://news.google.com/rss/search?q=site:thenorthwestern.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theonlineclarion.com": [
+      "https://www.theonlineclarion.com/feed/",
+      "https://www.theonlineclarion.com/feed/atom/"
+    ],
+    "thepointeruwsp.com": [
+      "https://thepointeruwsp.com/feed/"
+    ],
+    "theracquet.org": [
+      "https://theracquet.org/feed/",
+      "https://theracquet.org/feed/atom/"
+    ],
+    "thesounder.com": [
+      "https://news.google.com/rss/search?q=site:thesounder.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tmj4.com": [
+      "https://www.tmj4.com/index.rss"
+    ],
+    "trnonline.org": [
+      "https://trnonline.org/feed/"
+    ],
+    "urbanmilwaukee.com": [
+      "http://feeds.feedburner.com/UrbanMilwaukee"
+    ],
+    "uwmpost.com": [
+      "https://uwmpost.com/feed"
+    ],
+    "uwpexponent.com": [
+      "https://uwpexponent.com/feed/",
+      "https://uwpexponent.com/feed/atom/"
+    ],
+    "uwrfvoice.com": [
+      "https://uwrfvoice.com/feed/"
+    ],
+    "vcnewsreview.com": [
+      "https://news.google.com/rss/search?q=site:vcnewsreview.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "waow.com": [
+      "https://news.google.com/rss/search?q=site:waow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "washingtonislandobserver.com": [
+      "https://washingtonislandobserver.com/feed/"
+    ],
+    "waukeshanow.com": [
+      "https://news.google.com/rss/search?q=site:waukeshanow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "waupacanow.com": [
+      "https://news.google.com/rss/search?q=site:waupacanow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wauwatosanow.com": [
+      "https://news.google.com/rss/search?q=site:wauwatosanow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wbay.com": [
+      "https://news.google.com/rss/search?q=site:wbay.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wclo.com": [
+      "https://www.wclo.com/feed/"
+    ],
+    "wdor.com": [
+      "https://www.wdor.com/feed/"
+    ],
     "wdtimes.com": [
       "http://www.wdtimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "weau.com": [
+      "https://news.google.com/rss/search?q=site:weau.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wfhr.com": [
+      "https://news.google.com/rss/search?q=site:wfhr.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wgtd.org": [
+      "https://news.google.com/rss/search?q=site:wgtd.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "whbl.com": [
+      "https://news.google.com/rss/search?q=site:whbl.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "whby.com": [
+      "https://news.google.com/rss/search?q=site:whby.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wiba.iheart.com": [
+      "https://news.google.com/rss/search?q=site:wiba.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "winneconnenews.com": [
+      "https://winneconnenews.com/feed/"
+    ],
+    "wiproud.com": [
+      "https://news.google.com/rss/search?q=site:wiproud.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wisbusiness.com": [
+      "https://news.google.com/rss/search?q=site:wisbusiness.com&hl=en&gl=US&ceid=US:en"
     ],
     "wiscnews.com": [
       "http://wiscnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "wisconsin.statenews.net": [
+      "https://news.google.com/rss/search?q=site:wisconsin.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "wisconsinagconnection.com": [
+      "https://news.google.com/rss/search?q=site:wisconsinagconnection.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wisconsinlcnews.com": [
+      "https://wisconsinlcnews.com/feed/"
+    ],
+    "wisconsinreport.com": [
+      "https://wisconsinreport.com/newsone/feed/"
+    ],
+    "wisconsinwatch.org": [
+      "https://wisconsinwatch.org/feed/"
+    ],
+    "wisfarmer.com": [
+      "https://news.google.com/rss/search?q=site:wisfarmer.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wisn.com": [
+      "https://news.google.com/rss/search?q=site:wisn.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wispolitics.com": [
+      "https://news.google.com/rss/search?q=site:wispolitics.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wjmcradio.com": [
+      "https://wjmcradio.com/feed/"
+    ],
+    "wkow.com": [
+      "https://news.google.com/rss/search?q=site:wkow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wldywjbl.co": [
+      "https://news.google.com/rss/search?q=site:wldywjbl.co&hl=en&gl=US&ceid=US:en"
+    ],
+    "wlip.com": [
+      "https://news.google.com/rss/search?q=site:wlip.com&hl=en&gl=US&ceid=US:en"
+    ],
     "wnanews.com": [
       "https://wnanews.com/feed/"
+    ],
+    "wortfm.org": [
+      "https://news.google.com/rss/search?q=site:wortfm.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "wpr.org": [
+      "https://www.wpr.org/feed"
+    ],
+    "wqow.com": [
+      "https://news.google.com/rss/search?q=site:wqow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wrjc.com": [
+      "https://www.wrjc.com/feed/"
+    ],
+    "wrjn.com": [
+      "https://news.google.com/rss/search?q=site:wrjn.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wrjo.com": [
+      "http://www.wrjo.com/feed/"
+    ],
+    "wrn.com": [
+      "https://news.google.com/rss/search?q=site:wrn.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wsau.com": [
+      "https://news.google.com/rss/search?q=site:wsau.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wsaw.com": [
+      "https://news.google.com/rss/search?q=site:wsaw.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtaq.com": [
+      "https://news.google.com/rss/search?q=site:wtaq.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wuwm.com": [
+      "https://news.google.com/rss/search?q=site:wuwm.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wxow.com": [
+      "https://news.google.com/rss/search?q=site:wxow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wxpr.org": [
+      "https://news.google.com/rss/search?q=site:wxpr.org&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

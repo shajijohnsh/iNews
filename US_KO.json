@@ -1,0 +1,26 @@
+{
+  "country_code": "US",
+  "language_code": "KO",
+  "total_domains": 6,
+  "total_feeds": 6,
+  "feeds": {
+    "dc.koreatimes.com": [
+      "https://news.google.com/rss/search?q=site:dc.koreatimes.com&hl=ko&gl=US&ceid=US:ko"
+    ],
+    "heraldk.com": [
+      "https://www.heraldk.com/rss.xml"
+    ],
+    "higoodday.com": [
+      "https://higoodday.com/feeds"
+    ],
+    "ktrenz.com": [
+      "https://news.google.com/rss/search?q=site:ktrenz.com&hl=ko&gl=US&ceid=US:ko"
+    ],
+    "la.koreatimes.com": [
+      "https://news.google.com/rss/search?q=site:la.koreatimes.com&hl=ko&gl=US&ceid=US:ko"
+    ],
+    "sf.koreatimes.com": [
+      "https://news.google.com/rss/search?q=site:sf.koreatimes.com&hl=ko&gl=US&ceid=US:ko"
+    ]
+  }
+}

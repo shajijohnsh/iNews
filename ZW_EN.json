@@ -1,17 +1,41 @@
 {
   "country_code": "ZW",
   "language_code": "EN",
-  "total_domains": 28,
-  "total_feeds": 64,
+  "total_domains": 67,
+  "total_feeds": 104,
   "feeds": {
+    "3-mob.com": [
+      "https://3-mob.com/feed/"
+    ],
+    "allinzimbabwe.com": [
+      "https://www.allinzimbabwe.com/feed/"
+    ],
+    "bulawayo24.com": [
+      "https://bulawayo24.com/rss/"
+    ],
     "cbtnews.com": [
       "https://www.cbtnews.com/feed/"
+    ],
+    "chronicle.co.zw": [
+      "https://news.google.com/rss/search?q=site:chronicle.co.zw&hl=en&gl=ZW&ceid=ZW:en"
     ],
     "dailynews.co.zw": [
       "https://dailynews.co.zw/feed/"
     ],
     "hararemagazine.co.zw": [
       "https://hararemagazine.co.zw/index.php/feed/"
+    ],
+    "hararemetronews.com": [
+      "https://hararemetronews.com/feed/"
+    ],
+    "herald.co.zw": [
+      "https://news.google.com/rss/search?q=site:herald.co.zw&hl=en&gl=ZW&ceid=ZW:en"
+    ],
+    "iharare.com": [
+      "https://iharare.com/feed/"
+    ],
+    "insiderzim.com": [
+      "https://insiderzim.com/feed/"
     ],
     "jeuneafrique.com": [
       "https://www.jeuneafrique.com/feed/",
@@ -23,14 +47,47 @@
       "https://www.jeuneafrique.com/pays/burundi/feed/",
       "https://www.jeuneafrique.com/pays/cap-vert/feed/"
     ],
+    "manicapost.co.zw": [
+      "https://news.google.com/rss/search?q=site:manicapost.co.zw&hl=en&gl=ZW&ceid=ZW:en"
+    ],
+    "masvingomirror.com": [
+      "https://www.masvingomirror.com/feed/"
+    ],
+    "mbaretimes.com": [
+      "https://mbaretimes.com/feed/"
+    ],
+    "myzimbabwe.co.zw": [
+      "https://www.myzimbabwe.co.zw/feed"
+    ],
+    "nehandaradio.com": [
+      "https://nehandaradio.com/feed/"
+    ],
+    "nehandatv.com": [
+      "https://nehandatv.com/feed/"
+    ],
     "news.pindula.co.zw": [
       "https://news.pindula.co.zw/feed/",
       "https://news.pindula.co.zw/caches/rss/techzim-smartphones_co_zw-feed.xml",
       "https://news.pindula.co.zw/caches/rss/techzim_co_zw-feed.xml",
       "http://feeds.feedburner.com/co/ugtw"
     ],
+    "newsdzezimbabwe.co.uk": [
+      "https://news.google.com/rss/search?q=site:newsdzezimbabwe.co.uk&hl=en&gl=ZW&ceid=ZW:en"
+    ],
+    "newsofthesouth.com": [
+      "https://newsofthesouth.com/feed/"
+    ],
     "newzimbabwe.com": [
       "https://www.newzimbabwe.com/feed/"
+    ],
+    "newzimbabwevision.com": [
+      "https://news.google.com/rss/search?q=site:newzimbabwevision.com&hl=en&gl=ZW&ceid=ZW:en"
+    ],
+    "pazimbabwe.com": [
+      "https://www.pazimbabwe.com/feed"
+    ],
+    "pindula.co.zw": [
+      "https://www.pindula.co.zw/api.php?hidebots=1&hideWikibase=1&urlversion=1&days=7&limit=50&action=feedrecentchanges&feedformat=atom&refcheck=1"
     ],
     "quantisnow.com": [
       "https://quantisnow.com/rss/analyst-ratings",
@@ -49,11 +106,54 @@
     "soccer24.co.zw": [
       "https://www.soccer24.co.zw/feed/"
     ],
+    "southerneye.co.zw": [
+      "https://southerneye.co.zw/feed/"
+    ],
     "starfm.co.zw": [
       "http://starfm.co.zw/feed/"
     ],
     "sundaymail.co.zw": [
       "https://www.sundaymail.co.zw/feed"
+    ],
+    "sundaynews.co.zw": [
+      "https://news.google.com/rss/search?q=site:sundaynews.co.zw&hl=en&gl=ZW&ceid=ZW:en"
+    ],
+    "technomag.co.zw": [
+      "https://technomag.co.zw/feed/"
+    ],
+    "techzim.co.zw": [
+      "https://www.techzim.co.zw/feed/"
+    ],
+    "tellzim.com": [
+      "https://tellzim.com/feed/"
+    ],
+    "theindependent.co.zw": [
+      "https://theindependent.co.zw/feed/",
+      "https://theindependent.co.zw/rss"
+    ],
+    "thepatriot.co.zw": [
+      "https://news.google.com/rss/search?q=site:thepatriot.co.zw&hl=en&gl=ZW&ceid=ZW:en"
+    ],
+    "thestandard.co.zw": [
+      "https://thestandard.co.zw/feed/"
+    ],
+    "thesunnews.co.zw": [
+      "https://thesunnews.co.zw/feed/"
+    ],
+    "thezimbabwedaily.com": [
+      "https://thezimbabwedaily.com/feed"
+    ],
+    "thezimbabwemail.com": [
+      "https://thezimbabwemail.com/feed/"
+    ],
+    "victoriafalls24.com": [
+      "https://news.google.com/rss/search?q=site:victoriafalls24.com&hl=en&gl=ZW&ceid=ZW:en"
+    ],
+    "voashona.com": [
+      "https://www.voashona.com/api/"
+    ],
+    "voazimbabwe.com": [
+      "https://www.voazimbabwe.com/api/"
     ],
     "www.263chat.com": [
       "https://www.263chat.com/feed/"
@@ -107,12 +207,27 @@
     "www.zimeye.net": [
       "https://www.zimeye.net/feed/"
     ],
+    "zbc.co.zw": [
+      "https://www.zbc.co.zw/feed/"
+    ],
     "zifmstereo.co.zw": [
       "https://zifmstereo.co.zw/feed/",
       "https://zifmstereo.co.zw/rsslatest.xml"
     ],
+    "zimbabweonlinenews.com": [
+      "https://www.zimbabweonlinenews.com/feed/"
+    ],
+    "zimbabwestar.com": [
+      "https://news.google.com/rss/search?q=site:zimbabwestar.com&hl=en&gl=ZW&ceid=ZW:en"
+    ],
     "zimbojam.com": [
       "https://www.zimbojam.com/feed/"
+    ],
+    "zimbuzz.co.zw": [
+      "https://zimbuzz.co.zw/feed/"
+    ],
+    "zimdaily.com": [
+      "https://www.zimdaily.com/rss.xml"
     ],
     "zimetro.co.zw": [
       "https://zimetro.co.zw/feed/",
@@ -120,6 +235,9 @@
     ],
     "zimeye.net": [
       "https://www.zimeye.net/feed/"
+    ],
+    "zimlive.com": [
+      "https://news.google.com/rss/search?q=site:zimlive.com&hl=en&gl=ZW&ceid=ZW:en"
     ],
     "zw.usembassy.gov": [
       "https://zw.usembassy.gov/feed/"

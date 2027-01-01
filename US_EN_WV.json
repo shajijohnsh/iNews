@@ -2,20 +2,80 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "WV",
-  "total_domains": 15,
-  "total_feeds": 18,
+  "total_domains": 79,
+  "total_feeds": 82,
   "feeds": {
+    "800wvhu.iheart.com": [
+      "https://news.google.com/rss/search?q=site:800wvhu.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bcr.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:bcr.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "bdtonline.com": [
       "http://www.bdtonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "brx.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:brx.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "calhounchronicle.com": [
+      "https://news.google.com/rss/search?q=site:calhounchronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "claycountyfreepress.com": [
+      "https://news.google.com/rss/search?q=site:claycountyfreepress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "connect-bridgeport.com": [
+      "https://news.google.com/rss/search?q=site:connect-bridgeport.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dominionpost.com": [
+      "https://news.google.com/rss/search?q=site:dominionpost.com&hl=en&gl=US&ceid=US:en"
     ],
     "fayettetribune.com": [
       "http://www.fayettetribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "glenvillenews.com": [
+      "https://www.glenvillenews.com/feed"
+    ],
+    "gnv.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:gnv.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "grafwv.com": [
+      "https://news.google.com/rss/search?q=site:grafwv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "grantcountypress.com": [
+      "https://news.google.com/rss/search?q=site:grantcountypress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gtc.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:gtc.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hashtagwv.com": [
+      "https://news.google.com/rss/search?q=site:hashtagwv.com&hl=en&gl=US&ceid=US:en"
+    ],
     "herald-dispatch.com": [
       "https://www.herald-dispatch.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "hintonnews.com": [
+      "https://hintonnews.com/feed/"
+    ],
+    "hometownnewswv.com": [
+      "https://www.hometownnewswv.com/feed/"
+    ],
+    "huntingtonquarterly.com": [
+      "https://news.google.com/rss/search?q=site:huntingtonquarterly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hurherald.com": [
+      "https://news.google.com/rss/search?q=site:hurherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hurricanebreezenews.com": [
+      "https://www.hurricanebreezenews.com/feed/"
+    ],
+    "independentherald.com": [
+      "https://independentherald.com/feed/"
+    ],
     "journal-news.net": [
       "http://www.journal-news.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "ledenews.com": [
+      "https://ledenews.com/feed/"
     ],
     "lincolnjournal.com": [
       "http://www.lincolnjournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -27,31 +87,163 @@
       "https://marshallparthenon.com/feed/",
       "https://marshallparthenon.com/feed/atom/"
     ],
+    "mgm.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:mgm.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "morganmessenger.com": [
       "https://www.morganmessenger.com/feed/"
+    ],
+    "morgantownmag.com": [
+      "https://morgantownmag.com/feed/"
+    ],
+    "mountainmessenger.com": [
+      "https://news.google.com/rss/search?q=site:mountainmessenger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mountainstatespotlight.org": [
+      "https://mountainstatespotlight.org/feed/"
+    ],
+    "mydailyregister.com": [
+      "https://news.google.com/rss/search?q=site:mydailyregister.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newsradio1170.iheart.com": [
+      "https://news.google.com/rss/search?q=site:newsradio1170.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nicholaschronicle.com": [
+      "https://news.google.com/rss/search?q=site:nicholaschronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ocentral.com": [
+      "https://news.google.com/rss/search?q=site:ocentral.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "oracleandleader.com": [
+      "https://news.google.com/rss/search?q=site:oracleandleader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "panhandlenewsnetwork.com": [
+      "https://panhandlenewsnetwork.com/feed/"
+    ],
+    "parsonsadvocate.com": [
+      "https://news.google.com/rss/search?q=site:parsonsadvocate.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pch.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:pch.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pen.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:pen.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pendletontimes.com": [
+      "https://news.google.com/rss/search?q=site:pendletontimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pocahontastimes.com": [
+      "https://pocahontastimes.com/feed/"
     ],
     "register-herald.com": [
       "https://www.register-herald.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
+    "ritchiecountynews.com": [
+      "https://www.ritchiecountynews.com/feed/"
+    ],
+    "shepherdstownchronicle.com": [
+      "https://news.google.com/rss/search?q=site:shepherdstownchronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "shinnstonnews.com": [
+      "https://news.google.com/rss/search?q=site:shinnstonnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sjf.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:sjf.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "smo.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:smo.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thedaonline.com": [
+      "https://news.google.com/rss/search?q=site:thedaonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theintelligencer.net": [
+      "https://news.google.com/rss/search?q=site:theintelligencer.net&hl=en&gl=US&ceid=US:en"
+    ],
     "timeswv.com": [
       "http://www.timeswv.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "tylerstarnews.com": [
+      "https://news.google.com/rss/search?q=site:tylerstarnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "v100.fm": [
+      "https://v100.fm/feed/"
+    ],
+    "wajr.com": [
+      "https://wajr.com/feed/"
     ],
     "waynecountynews.com": [
       "http://www.waynecountynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "wboy.com": [
+      "https://news.google.com/rss/search?q=site:wboy.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wchsnetwork.com": [
+      "https://wchsnetwork.com/feed/"
+    ],
+    "wchstv.com": [
+      "https://news.google.com/rss/search?q=site:wchstv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wdtv.com": [
+      "https://news.google.com/rss/search?q=site:wdtv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "weirtondailytimes.com": [
+      "https://news.google.com/rss/search?q=site:weirtondailytimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wetzelchronicle.com": [
+      "https://news.google.com/rss/search?q=site:wetzelchronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
     "williamsondailynews.com": [
       "http://www.williamsondailynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "wirtjournal.com": [
+      "https://news.google.com/rss/search?q=site:wirtjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wkmznews.com": [
+      "https://wkmznews.com/feed/"
+    ],
+    "woay.com": [
+      "https://woay.com/feed/"
+    ],
+    "wowktv.com": [
+      "https://news.google.com/rss/search?q=site:wowktv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wrt.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:wrt.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wsaz.com": [
+      "https://news.google.com/rss/search?q=site:wsaz.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtap.com": [
+      "https://news.google.com/rss/search?q=site:wtap.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtrf.com": [
+      "https://news.google.com/rss/search?q=site:wtrf.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wvexecutive.com": [
+      "https://wvexecutive.com/feed/"
+    ],
     "wvgazettemail.com": [
       "http://www.wvgazettemail.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "wvmetronews.com": [
+      "https://wvmetronews.com/feed/"
     ],
     "wvnews.com": [
       "https://www.wvnews.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
       "https://www.wvnews.com/search/?f=rss&t=article&c=jacksonnews&l=50&s=start_time&sd=desc",
       "https://www.wvnews.com/search/?f=rss&t=article&c=theet%2Fnews&l=50&s=start_time&sd=desc"
     ],
+    "wvnstv.com": [
+      "https://news.google.com/rss/search?q=site:wvnstv.com&hl=en&gl=US&ceid=US:en"
+    ],
     "wvpress.org": [
       "https://wvpress.org/feed/"
+    ],
+    "wvpublic.org": [
+      "https://news.google.com/rss/search?q=site:wvpublic.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "wvva.com": [
+      "https://news.google.com/rss/search?q=site:wvva.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

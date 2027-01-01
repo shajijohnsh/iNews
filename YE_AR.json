@@ -1,14 +1,30 @@
 {
   "country_code": "YE",
   "language_code": "AR",
-  "total_domains": 2,
-  "total_feeds": 2,
+  "total_domains": 7,
+  "total_feeds": 8,
   "feeds": {
+    "adenalghad.net": [
+      "https://news.google.com/rss/search?q=site:adenalghad.net&hl=ar&gl=YE&ceid=YE:ar"
+    ],
+    "al-tagheer.com": [
+      "https://al-tagheer.com/feed/"
+    ],
+    "aleshteraky.com": [
+      "https://news.google.com/rss/search?q=site:aleshteraky.com&hl=ar&gl=YE&ceid=YE:ar"
+    ],
     "jesrpress.com": [
       "https://www.jesrpress.com/feed/"
     ],
+    "sahafah24.net": [
+      "https://sahafah24.net/rss.php",
+      "https://sahafah24.net/rss.php?topic=1"
+    ],
     "www.jesrpress.com": [
       "https://www.jesrpress.com/feed/"
+    ],
+    "yemen-media.net": [
+      "https://yemen-media.net/feed"
     ]
   }
 }

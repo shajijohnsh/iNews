@@ -1,12 +1,24 @@
 {
   "country_code": "YE",
   "language_code": "EN",
-  "total_domains": 17,
-  "total_feeds": 49,
+  "total_domains": 29,
+  "total_feeds": 61,
   "feeds": {
     "26sep.net": [
       "https://26sep.net/index.php?format=feed&type=rss",
       "https://26sep.net/index.php?format=feed&type=atom"
+    ],
+    "alghad.com": [
+      "https://news.google.com/rss/search?q=site:alghad.com&hl=ar&gl=YE&ceid=YE:ar"
+    ],
+    "alhadath-yemen.com": [
+      "https://alhadath-yemen.com/feed/"
+    ],
+    "alheyad.net": [
+      "https://www.alheyad.net/feed/"
+    ],
+    "almotamar.net": [
+      "https://news.google.com/rss/search?q=site:almotamar.net&hl=ar&gl=YE&ceid=YE:ar"
     ],
     "alsahwa-yemen.net": [
       "https://www.alsahwa-yemen.net/RSS.aspx"
@@ -29,6 +41,12 @@
     ],
     "anayemeni.net": [
       "https://anayemeni.net/rss.xml"
+    ],
+    "hournews.net": [
+      "https://news.google.com/rss/search?q=site:hournews.net&hl=ar&gl=YE&ceid=YE:ar"
+    ],
+    "lahjnews.net": [
+      "https://news.google.com/rss/search?q=site:lahjnews.net&hl=ar&gl=YE&ceid=YE:ar"
     ],
     "marebpress.net": [
       "http://marebpress.net/news_rss.php",
@@ -54,9 +72,18 @@
       "https://sa24.co/rss.php?topic=7",
       "https://sa24.co/rss.php?topic=8"
     ],
+    "saadahpress.net": [
+      "https://news.google.com/rss/search?q=site:saadahpress.net&hl=ar&gl=YE&ceid=YE:ar"
+    ],
     "saba.ye": [
       "https://www.saba.ye/ar/rsscatfeed1.htm",
       "https://www.saba.ye/ar/rsscatfeed59.htm"
+    ],
+    "sahafahnet.net": [
+      "https://news.google.com/rss/search?q=site:sahafahnet.net&hl=ar&gl=YE&ceid=YE:ar"
+    ],
+    "sayunradio.info": [
+      "https://news.google.com/rss/search?q=site:sayunradio.info&hl=ar&gl=YE&ceid=YE:ar"
     ],
     "yafa-news.net": [
       "https://yafa-news.net/feed",
@@ -81,8 +108,17 @@
     "yemeneconomist.com": [
       "https://www.yemeneconomist.com/feed"
     ],
+    "yemennewsgate.net": [
+      "https://news.google.com/rss/search?q=site:yemennewsgate.net&hl=ar&gl=YE&ceid=YE:ar"
+    ],
     "yemenonline.info": [
       "https://www.yemenonline.info/feed"
+    ],
+    "yemenportal.net": [
+      "https://news.google.com/rss/search?q=site:yemenportal.net&hl=ar&gl=YE&ceid=YE:ar"
+    ],
+    "yementodaytv.net": [
+      "https://news.google.com/rss/search?q=site:yementodaytv.net&hl=ar&gl=YE&ceid=YE:ar"
     ],
     "yemeress.com": [
       "https://www.yemeress.com/rss"

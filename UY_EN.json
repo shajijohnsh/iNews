@@ -1,14 +1,17 @@
 {
   "country_code": "UY",
   "language_code": "EN",
-  "total_domains": 41,
-  "total_feeds": 100,
+  "total_domains": 42,
+  "total_feeds": 101,
   "feeds": {
     "180.com.uy": [
       "https://www.180.com.uy/feed.php"
     ],
     "20once.com.uy": [
       "https://www.20once.com.uy/feed/"
+    ],
+    "970universal.com": [
+      "https://news.google.com/rss/search?q=site:970universal.com&hl=es-419&gl=UY&ceid=UY:es"
     ],
     "actualidad.com.uy": [
       "https://www.actualidad.com.uy/index.php?format=feed&type=atom",

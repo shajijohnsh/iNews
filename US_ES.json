@@ -1,8 +1,8 @@
 {
   "country_code": "US",
   "language_code": "ES",
-  "total_domains": 355,
-  "total_feeds": 1139,
+  "total_domains": 414,
+  "total_feeds": 1198,
   "feeds": {
     "abasto.com": [
       "https://abasto.com/feed/"
@@ -150,6 +150,9 @@
     "blogtorwho.com": [
       "https://www.blogtorwho.com/feed/"
     ],
+    "bolavip.com": [
+      "https://bolavip.com/rss/feed"
+    ],
     "bondbuyer.com": [
       "https://www.bondbuyer.com/feed?rss=true",
       "https://www.bondbuyer.com/feed.rss"
@@ -157,8 +160,14 @@
     "bsky.app": [
       "https://bsky.app/profile/did:plc:q5hsxju2o76euzk2smwjttcx/rss"
     ],
+    "buenasuerte.com": [
+      "https://buenasuerte.com/feed/"
+    ],
     "burgosnoticias.com": [
       "https://www.burgosnoticias.com/rss?seccion=portada_principal"
+    ],
+    "businessinsider.es": [
+      "https://www.businessinsider.es/rss/"
     ],
     "cablenoticias.cl": [
       "https://cablenoticias.cl/feed"
@@ -181,6 +190,9 @@
     ],
     "catalyst.phrma.org": [
       "https://catalyst.phrma.org/rss.xml"
+    ],
+    "catolicoperiodico.com": [
+      "https://news.google.com/rss/search?q=site:catolicoperiodico.com&hl=es-419&gl=US&ceid=US:es"
     ],
     "cbp.gov": [
       "https://www.cbp.gov/rss/trade"
@@ -261,6 +273,9 @@
       "https://www.counton2.com/feed/",
       "https://www.counton2.com/weather-blog/feed/"
     ],
+    "cronicasnewspaper.com": [
+      "https://cronicasnewspaper.com/feed/"
+    ],
     "crue.org": [
       "https://www.crue.org/feed/"
     ],
@@ -333,6 +348,9 @@
       "https://e00-us-marca.uecdn.es/rss/ufc.xml",
       "https://e00-us-marca.uecdn.es/rss/wwe.xml"
     ],
+    "ecuadornews.com.ec": [
+      "https://ecuadornews.com.ec/feed/"
+    ],
     "eff.org": [
       "https://www.eff.org/rss.xml",
       "https://www.eff.org/about/opportunities/jobs/feed",
@@ -350,12 +368,24 @@
     "elchubut.com.ar": [
       "https://www.elchubut.com.ar/rss/"
     ],
+    "elclarin.com": [
+      "https://news.google.com/rss/search?q=site:elclarin.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "eldiariony.com": [
+      "https://eldiariony.com/feed/"
+    ],
     "elfildeo.com": [
       "https://elfildeo.com/feed/"
     ],
     "elinsular.cl": [
       "https://elinsular.cl/feed/",
       "https://elinsular.cl/web/?feed=rss2"
+    ],
+    "ellatinodehoy.com": [
+      "https://ellatinodehoy.com/feed/"
+    ],
+    "ellatinoonline.com": [
+      "https://ellatinoonline.com/feed/"
     ],
     "elle.com": [
       "https://www.elle.com/rss/all.xml",
@@ -365,6 +395,12 @@
       "https://www.elle.com/rss/default.xml",
       "https://www.elle.com/uk/rss/default.xml",
       "https://www.elle.com/rss/fashion.xml"
+    ],
+    "elliderusa.com": [
+      "https://elliderusa.com/feed/"
+    ],
+    "elmundoboston.com": [
+      "https://elmundoboston.com/feed/"
     ],
     "elnacional.com": [
       "https://www.elnacional.com/feed/"
@@ -388,8 +424,23 @@
       "https://www.elperiodic.com/feed/noticias/rss-educacion.xml",
       "https://www.elperiodic.com/feed/noticias/rss-empleo.xml"
     ],
+    "elperiodicousa.com": [
+      "https://elperiodicousa.com/feed/"
+    ],
     "elpitazo.net": [
       "https://elpitazo.net/feed/"
+    ],
+    "elpopularnews.com": [
+      "https://elpopularnews.com/feed/"
+    ],
+    "elpreg.org": [
+      "https://www.elpreg.org/all/rss"
+    ],
+    "elsietedias.com": [
+      "https://elsietedias.com/feed/"
+    ],
+    "elsoldeyakima.com": [
+      "https://news.google.com/rss/search?q=site:elsoldeyakima.com&hl=es-419&gl=US&ceid=US:es"
     ],
     "eltorotv.com": [
       "https://eltorotv.com/feed"
@@ -406,6 +457,12 @@
       "https://es.motor1.com/rss/category/clasicos/",
       "https://es.motor1.com/rss/category/diseno/",
       "https://es.motor1.com/rss/category/empresa/"
+    ],
+    "esnoticiapr.com": [
+      "https://esnoticiapr.com/feed/"
+    ],
+    "espanol.continentpost.com": [
+      "https://espanol.continentpost.com/feed/"
     ],
     "essence.com": [
       "https://www.essence.com/feed/",
@@ -619,8 +676,23 @@
       "https://www.labrujulaverde.com/en/feed/",
       "https://www.labrujulaverde.com/feed"
     ],
+    "laopinion.com": [
+      "https://laopinion.com/feed/"
+    ],
     "lapostadelnoroeste.com.ar": [
       "https://lapostadelnoroeste.com.ar/feed/"
+    ],
+    "laprensademn.com": [
+      "https://laprensademn.com/feed/"
+    ],
+    "laprensafl.com": [
+      "https://laprensafl.com/feed/"
+    ],
+    "laprensalatina.com": [
+      "https://news.google.com/rss/search?q=site:laprensalatina.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "laraza.com": [
+      "https://laraza.com/feed/"
     ],
     "lareforma.com.ar": [
       "https://www.lareforma.com.ar/rss/home.xml",
@@ -631,6 +703,9 @@
       "https://www.lareforma.com.ar/rss/nacionales.xml",
       "https://www.lareforma.com.ar/rss/policiales.xml",
       "https://www.lareforma.com.ar/rss/provinciales.xml"
+    ],
+    "lasemanadelsur.com": [
+      "https://lasemanadelsur.com/feed/"
     ],
     "latimes.com": [
       "https://www.latimes.com/espanol/index.rss",
@@ -653,12 +728,27 @@
     "latintimes.com": [
       "https://www.latintimes.com/rss/reporters/rocio-magnani"
     ],
+    "lavanguardiausa.com": [
+      "https://lavanguardiausa.com/feed/"
+    ],
+    "lavoz.us.com": [
+      "https://lavoz.us.com/feed/"
+    ],
+    "lavozdeindiana.com": [
+      "https://www.lavozdeindiana.com/blog-feed.xml"
+    ],
     "lavozdelosquesobran.cl": [
       "https://lavozdelosquesobran.cl/homepage-2/feed",
       "https://lavozdelosquesobran.cl/feed"
     ],
+    "libreonline.com": [
+      "https://libreonline.com/feed/"
+    ],
     "lifestyle.inquirer.net": [
       "https://lifestyle.inquirer.net/feed/"
+    ],
+    "losbanosenterprise.com": [
+      "https://losbanosenterprise.com/feed/"
     ],
     "manhattantimesnews.com": [
       "https://www.manhattantimesnews.com/feed/"
@@ -680,6 +770,9 @@
       "https://www.menshealth.com/rss/all.xml",
       "https://www.menshealth.com/rss/default.xml"
     ],
+    "mexiconews.com.mx": [
+      "https://mexiconews.com.mx/feed/"
+    ],
     "mexiconewsdaily.com": [
       "https://mexiconewsdaily.com/feed/",
       "https://mexiconewsdaily.com/business/mnd-deep-dive-queretaros-data-center-boom-podcast/feed/",
@@ -690,12 +783,21 @@
       "https://mexiconewsdaily.com/mexico-living/mnd-perspectives-what-i-learned-moving-to-mexico-podcast/feed/",
       "https://mexiconewsdaily.com/mexico-living/mnd-perspectives-rediscovering-inner-child-in-mexico-podcast/feed/"
     ],
+    "miamicelebrities.com": [
+      "https://miamicelebrities.com/feed/"
+    ],
+    "miamidiario.com": [
+      "https://miamidiario.com/feed/"
+    ],
     "michigansthumb.com": [
       "https://www.michigansthumb.com/news/feed/News-Feed-1398.php"
     ],
     "military.africa": [
       "https://www.military.africa/feed/",
       "https://www.military.africa/author/african-military-blog/feed/"
+    ],
+    "miniondas.com": [
+      "https://miniondas.com/feed/"
     ],
     "miradorprovincial.com": [
       "https://www.miradorprovincial.com/feed/"
@@ -832,9 +934,18 @@
     "njspotlightnews.org": [
       "https://www.njspotlightnews.org/feed/"
     ],
+    "noticel.com": [
+      "https://noticel.com/rss.xml"
+    ],
+    "noticiali.com": [
+      "https://news.google.com/rss/search?q=site:noticiali.com&hl=es-419&gl=US&ceid=US:es"
+    ],
     "noticiasdel6.com": [
       "https://noticiasdel6.com/feed/",
       "https://www.noticiasdel6.com/feed/"
+    ],
+    "novedadesnews.com": [
+      "https://novedadesnews.com/feed/"
     ],
     "nsf.gov": [
       "https://www.nsf.gov/news/mmg/rss/rss2mmg.xml",
@@ -887,6 +998,9 @@
     "periodicoelsolpr.com": [
       "https://periodicoelsolpr.com/feed/",
       "https://periodicoelsolpr.com/category/videos/pa-que-sepas-el-podcast/feed/"
+    ],
+    "periodicolaperla.com": [
+      "https://www.periodicolaperla.com/feed/"
     ],
     "periodismoinvestigativo.com": [
       "https://periodismoinvestigativo.com/feed/",
@@ -942,6 +1056,9 @@
     "primerahora.com": [
       "https://www.primerahora.com/arc/outboundfeeds/rss/category/entretenimiento/?outputType=xml"
     ],
+    "progresohispanonews.com": [
+      "https://progresohispanonews.com/feed/"
+    ],
     "psu.edu": [
       "https://www.psu.edu/news/rss/latest-news/rss.xml",
       "https://www.psu.edu/news/rss/altoona/rss.xml",
@@ -965,6 +1082,12 @@
     ],
     "rcm.cu": [
       "https://www.rcm.cu/feed/"
+    ],
+    "revistacaminos.com": [
+      "https://revistacaminos.com/feed/"
+    ],
+    "rochesterlavoz.com": [
+      "https://www.rochesterlavoz.com/blog-feed.xml"
     ],
     "rosen.senate.gov": [
       "https://www.rosen.senate.gov/feed/"
@@ -990,6 +1113,9 @@
       "https://samaritanspurse.org/feed/",
       "https://www.samaritanspurse.org/feed"
     ],
+    "sandiegored.com": [
+      "https://www.sandiegored.com/feed/"
+    ],
     "sandiegouniontribune.com": [
       "https://www.sandiegouniontribune.com/news/feed/",
       "https://www.sandiegouniontribune.com/feed/",
@@ -1002,6 +1128,9 @@
     ],
     "santacruzlocal.org": [
       "https://santacruzlocal.org/feed/"
+    ],
+    "santamariahoy.com": [
+      "https://santamariahoy.com/api/rss"
     ],
     "santamariatimes.com": [
       "https://santamariatimes.com/search/?f=rss&t=article&c=news%2Flocal&l=25&s=start_time&sd=desc",
@@ -1040,6 +1169,9 @@
     "sociedad-noticias.com": [
       "https://sociedad-noticias.com/feed/"
     ],
+    "soldemedianochenews.org": [
+      "https://soldemedianochenews.org/feed/"
+    ],
     "spaceforce.mil": [
       "https://www.spaceforce.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1060&max=20"
     ],
@@ -1071,6 +1203,12 @@
     "storystudio.mysanantonio.com": [
       "https://storystudio.mysanantonio.com/feed/"
     ],
+    "stpaulpublishing.com": [
+      "https://www.stpaulpublishing.com/feed/"
+    ],
+    "sutelemundo20.com": [
+      "https://news.google.com/rss/search?q=site:sutelemundo20.com&hl=es-419&gl=US&ceid=US:es"
+    ],
     "swingcompleto.com": [
       "https://swingcompleto.com/feed/"
     ],
@@ -1081,6 +1219,42 @@
     ],
     "tapasmagazine.es": [
       "https://www.tapasmagazine.es/feed/"
+    ],
+    "telemundo40.com": [
+      "https://news.google.com/rss/search?q=site:telemundo40.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "telemundo47.com": [
+      "https://news.google.com/rss/search?q=site:telemundo47.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "telemundoamarillo.com": [
+      "https://news.google.com/rss/search?q=site:telemundoamarillo.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "telemundoareadelabahia.com": [
+      "https://www.telemundoareadelabahia.com/?rss=y"
+    ],
+    "telemundoatlanta.com": [
+      "https://news.google.com/rss/search?q=site:telemundoatlanta.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "telemundocc.com": [
+      "https://www.telemundocc.com/index.rss"
+    ],
+    "telemundodallas.com": [
+      "https://news.google.com/rss/search?q=site:telemundodallas.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "telemundodenver.com": [
+      "https://news.google.com/rss/search?q=site:telemundodenver.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "telemundohouston.com": [
+      "https://www.telemundohouston.com/?rss=y"
+    ],
+    "telemundolubbock.com": [
+      "https://news.google.com/rss/search?q=site:telemundolubbock.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "terra.com": [
+      "https://news.google.com/rss/search?q=site:terra.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "texasenlinea.com": [
+      "https://texasenlinea.com/feed/"
     ],
     "texasstandard.org": [
       "https://www.texasstandard.org/feed/"
@@ -1112,6 +1286,9 @@
     ],
     "thehub.dallasisd.org": [
       "https://thehub.dallasisd.org/feed/"
+    ],
+    "thejournal-news.com": [
+      "https://thejournal-news.com/feed/"
     ],
     "thephuketnews.com": [
       "https://www.thephuketnews.com/rss-xml/news-phuket.xml",

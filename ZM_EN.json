@@ -1,17 +1,26 @@
 {
   "country_code": "ZM",
   "language_code": "EN",
-  "total_domains": 17,
-  "total_feeds": 21,
+  "total_domains": 32,
+  "total_feeds": 36,
   "feeds": {
+    "breezefmchipata.com": [
+      "https://breezefmchipata.com/feed/"
+    ],
     "daily-mail.co.zm": [
       "https://www.daily-mail.co.zm/feed/"
+    ],
+    "dailynation.info": [
+      "https://dailynation.info/feed/"
     ],
     "dailynationzambia.com": [
       "https://dailynationzambia.com/feed/"
     ],
     "diggers.news": [
       "https://diggers.news/feed/"
+    ],
+    "kitweonline.com": [
+      "https://kitweonline.com/feed"
     ],
     "lusakastar.com": [
       "https://lusakastar.com/home/feed",
@@ -23,8 +32,29 @@
     "lusakavoice.com": [
       "https://lusakavoice.com/feed/"
     ],
+    "miningnewszambia.com": [
+      "https://www.miningnewszambia.com/feed/"
+    ],
+    "muvitv.com": [
+      "https://news.google.com/rss/search?q=site:muvitv.com&hl=en&gl=ZM&ceid=ZM:en"
+    ],
     "mwebantu.com": [
       "https://www.mwebantu.com/feed/"
+    ],
+    "mwebantu.news": [
+      "https://mwebantu.news/feed/"
+    ],
+    "newsdayzambia.com": [
+      "https://newsdayzambia.com/?feed=comments-rss2"
+    ],
+    "openzambia.com": [
+      "https://news.google.com/rss/search?q=site:openzambia.com&hl=en&gl=ZM&ceid=ZM:en"
+    ],
+    "phoenixfm.co.zm": [
+      "https://news.google.com/rss/search?q=site:phoenixfm.co.zm&hl=en&gl=ZM&ceid=ZM:en"
+    ],
+    "techtrends.co.zm": [
+      "https://www.techtrends.co.zm/feed/"
     ],
     "theglobeonline.news": [
       "http://theglobeonline.news/feed/"
@@ -32,14 +62,29 @@
     "times.co.zm": [
       "https://times.co.zm/feed/"
     ],
+    "tiozambia.com": [
+      "https://news.google.com/rss/search?q=site:tiozambia.com&hl=en&gl=ZM&ceid=ZM:en"
+    ],
+    "tumfweko.com": [
+      "https://tumfweko.com/feed/"
+    ],
     "zambia.co.zm": [
       "https://zambia.co.zm/feed/"
+    ],
+    "zambia24.com": [
+      "https://zambia24.com/feed/"
     ],
     "zambiainvest.com": [
       "https://www.zambiainvest.com/feed/"
     ],
+    "zambianews24.com": [
+      "https://zambianews24.com/feed/"
+    ],
     "zambianews365.com": [
       "https://zambianews365.com/feed/"
+    ],
+    "zambianewsnetwork.com": [
+      "https://zambianewsnetwork.com/feed/"
     ],
     "zambianeye.com": [
       "https://zambianeye.com/feed/"

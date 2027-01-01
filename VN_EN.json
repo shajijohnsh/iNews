@@ -1,9 +1,21 @@
 {
   "country_code": "VN",
   "language_code": "EN",
-  "total_domains": 4,
-  "total_feeds": 10,
+  "total_domains": 10,
+  "total_feeds": 16,
   "feeds": {
+    "90min.com": [
+      "https://www.90min.com/feed"
+    ],
+    "e.vnexpress.net": [
+      "https://news.google.com/rss/search?q=site:e.vnexpress.net&hl=en&gl=VN&ceid=VN:en"
+    ],
+    "english.vtv.vn": [
+      "https://english.vtv.vn/home.rss"
+    ],
+    "gialai24h.net": [
+      "https://news.google.com/rss/search?q=site:gialai24h.net&hl=vi&gl=VN&ceid=VN:vi"
+    ],
     "oivietnam.com": [
       "https://oivietnam.com/feed/",
       "https://oivietnam.com/category/wine-dine/feed/"
@@ -14,6 +26,12 @@
     ],
     "vietnamheritage.com.vn": [
       "https://vietnamheritage.com.vn/feed/"
+    ],
+    "vietnamtribune.com": [
+      "https://news.google.com/rss/search?q=site:vietnamtribune.com&hl=en&gl=VN&ceid=VN:en"
+    ],
+    "vifcinsight.com": [
+      "https://vifcinsight.com/feed.xml"
     ],
     "vir.com.vn": [
       "https://vir.com.vn/rss_feed/",

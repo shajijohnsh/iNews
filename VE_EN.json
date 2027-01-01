@@ -1,22 +1,64 @@
 {
   "country_code": "VE",
   "language_code": "EN",
-  "total_domains": 4,
-  "total_feeds": 6,
+  "total_domains": 18,
+  "total_feeds": 20,
   "feeds": {
     "analitica.com": [
       "https://www.analitica.com/feed/"
+    ],
+    "aporrea.org": [
+      "https://news.google.com/rss/search?q=site:aporrea.org&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "caracaschronicles.com": [
+      "https://www.caracaschronicles.com/feed/"
+    ],
+    "ciudadccs.info": [
+      "https://news.google.com/rss/search?q=site:ciudadccs.info&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "diarioelprogreso.net": [
+      "https://diarioelprogreso.net/feed/"
     ],
     "diversomagazine.com": [
       "https://www.diversomagazine.com/feeds/posts/default",
       "https://www.diversomagazine.com/feeds/posts/default?alt=rss"
     ],
+    "eltubazodigital.com": [
+      "https://news.google.com/rss/search?q=site:eltubazodigital.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "eluniversal.com": [
+      "https://news.google.com/rss/search?q=site:eluniversal.com&hl=en&gl=VE&ceid=VE:en"
+    ],
+    "elvigia.net": [
+      "https://news.google.com/rss/search?q=site:elvigia.net&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "entodonoticias.com": [
+      "https://news.google.com/rss/search?q=site:entodonoticias.com&hl=en&gl=VE&ceid=VE:en"
+    ],
+    "globovision.com": [
+      "https://news.google.com/rss/search?q=site:globovision.com&hl=en&gl=VE&ceid=VE:en"
+    ],
+    "lahora.com": [
+      "https://news.google.com/rss/search?q=site:lahora.com&hl=es-419&gl=VE&ceid=VE:es"
+    ],
     "producto.com.ve": [
       "http://www.producto.com.ve/pro/rss.xml"
+    ],
+    "tanetanae.com": [
+      "https://news.google.com/rss/search?q=site:tanetanae.com&hl=es-419&gl=VE&ceid=VE:es"
     ],
     "tendencia.com": [
       "http://www.tendencia.com/feed/atom/",
       "http://www.tendencia.com/feed/"
+    ],
+    "todayvenezuela.com": [
+      "https://news.google.com/rss/search?q=site:todayvenezuela.com&hl=en&gl=VE&ceid=VE:en"
+    ],
+    "unionradio.net": [
+      "https://news.google.com/rss/search?q=site:unionradio.net&hl=es-419&gl=VE&ceid=VE:es"
+    ],
+    "venezuelanalysis.com": [
+      "https://venezuelanalysis.com/feed/"
     ]
   }
 }

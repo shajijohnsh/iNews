@@ -1,0 +1,27 @@
+{
+  "country_code": "UZ",
+  "language_code": "UZ",
+  "total_domains": 6,
+  "total_feeds": 7,
+  "feeds": {
+    "amerikaovozi.com": [
+      "https://www.amerikaovozi.com/api/"
+    ],
+    "harakat.net": [
+      "https://harakat.net/feed/"
+    ],
+    "ozodlik.org": [
+      "https://www.ozodlik.org/api/"
+    ],
+    "review.uz": [
+      "https://review.uz/rss",
+      "https://review.uz/feed"
+    ],
+    "uza.uz": [
+      "https://uza.uz/rss"
+    ],
+    "zamin.uz": [
+      "https://zamin.uz/rss.xml"
+    ]
+  }
+}

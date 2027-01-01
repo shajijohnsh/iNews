@@ -2,11 +2,26 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "WY",
-  "total_domains": 11,
-  "total_feeds": 11,
+  "total_domains": 72,
+  "total_feeds": 73,
   "feeds": {
+    "891khol.org": [
+      "https://news.google.com/rss/search?q=site:891khol.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "bar.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:bar.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "basinrepublican-rustler.com": [
       "https://basinrepublican-rustler.com/rss.xml"
+    ],
+    "basinsradio.com": [
+      "https://basinsradio.com/feed/"
+    ],
+    "bigfoot99.com": [
+      "https://bigfoot99.com/feed/"
+    ],
+    "bridgervalleypioneer.com": [
+      "https://news.google.com/rss/search?q=site:bridgervalleypioneer.com&hl=en&gl=US&ceid=US:en"
     ],
     "buckrail.com": [
       "https://buckrail.com/feed/"
@@ -14,29 +29,198 @@
     "buffalobulletin.com": [
       "http://www.buffalobulletin.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "capcity.news": [
+      "https://capcity.news/feed/"
+    ],
     "codyenterprise.com": [
       "http://www.codyenterprise.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "county10.com": [
+      "https://news.google.com/rss/search?q=site:county10.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "county17.com": [
+      "https://county17.com/feed/"
+    ],
+    "cowboystatenews.com": [
+      "https://news.google.com/rss/search?q=site:cowboystatenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "douglas-budget.com": [
+      "https://www.douglas-budget.com/rss/articles"
+    ],
+    "duboisfrontier.com": [
+      "https://news.google.com/rss/search?q=site:duboisfrontier.com&hl=en&gl=US&ceid=US:en"
     ],
     "gillettenewsrecord.com": [
       "http://www.gillettenewsrecord.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "glenrockind.com": [
+      "https://www.glenrockind.com/rss/articles"
+    ],
+    "greenriverstar.com": [
+      "https://news.google.com/rss/search?q=site:greenriverstar.com&hl=en&gl=US&ceid=US:en"
+    ],
     "greybullstandard.com": [
       "https://greybullstandard.com/rss.xml"
+    ],
+    "guernseygazette.com": [
+      "https://news.google.com/rss/search?q=site:guernseygazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gyb.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:gyb.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jacksonholemagazine.com": [
+      "https://news.google.com/rss/search?q=site:jacksonholemagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jacksonholeradio.com": [
+      "https://news.google.com/rss/search?q=site:jacksonholeradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "k2radio.com": [
+      "https://k2radio.com/feed/"
+    ],
+    "kemmerergazette.com": [
+      "https://news.google.com/rss/search?q=site:kemmerergazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kfbcradio.com": [
+      "https://news.google.com/rss/search?q=site:kfbcradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kgab.com": [
+      "https://kgab.com/feed/"
+    ],
+    "kisscasper.com": [
+      "https://kisscasper.com/feed/"
+    ],
+    "kjax.live": [
+      "https://www.kjax.live/feed/"
+    ],
+    "kktyonline.com": [
+      "https://news.google.com/rss/search?q=site:kktyonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kmtn.live": [
+      "https://www.kmtn.live/feed/"
+    ],
+    "kowb1290.com": [
+      "https://kowb1290.com/feed/"
+    ],
+    "kz95.live": [
+      "https://www.kz95.live/feed/"
+    ],
+    "laramielive.com": [
+      "https://laramielive.com/feed/"
+    ],
+    "lov.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:lov.stparchive.com&hl=en&gl=US&ceid=US:en"
     ],
     "lovellchronicle.com": [
       "https://lovellchronicle.com/rss.xml"
     ],
+    "luskherald.com": [
+      "https://news.google.com/rss/search?q=site:luskherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "moorcroftleader.com": [
+      "https://news.google.com/rss/search?q=site:moorcroftleader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mybighornbasin.com": [
+      "https://mybighornbasin.com/feed/"
+    ],
+    "mylocalradio.com": [
+      "https://mylocalradio.com/feed/"
+    ],
+    "newslj.com": [
+      "https://newslj.com/rss.xml"
+    ],
+    "nlj.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:nlj.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "oilcity.news": [
+      "https://oilcity.news/feed/"
+    ],
+    "pcrecordtimes.com": [
+      "https://news.google.com/rss/search?q=site:pcrecordtimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pinebluffspost.com": [
+      "https://www.pinebluffspost.com/rss/articles"
+    ],
+    "pinedaleonline.com": [
+      "https://news.google.com/rss/search?q=site:pinedaleonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pinedaleroundup.com": [
+      "https://news.google.com/rss/search?q=site:pinedaleroundup.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "powelltribune.com": [
+      "https://news.google.com/rss/search?q=site:powelltribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "saratogasun.com": [
+      "https://www.saratogasun.com/rss/articles"
+    ],
+    "sheridanmedia.com": [
+      "https://sheridanmedia.com/feed/"
+    ],
+    "shortgo.co": [
+      "https://shortgo.co/feed/"
+    ],
+    "sun.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:sun.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sundancetimes.com": [
+      "https://news.google.com/rss/search?q=site:sundancetimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "svinews.com": [
+      "https://svinews.com/feed/"
+    ],
+    "sweetwaternow.com": [
+      "https://news.google.com/rss/search?q=site:sweetwaternow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thermopir.com": [
+      "https://www.thermopir.com/rss"
+    ],
     "thesheridanpress.com": [
       "http://www.thesheridanpress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "torringtontelegram.com": [
+      "https://news.google.com/rss/search?q=site:torringtontelegram.com&hl=en&gl=US&ceid=US:en"
     ],
     "trib.com": [
       "http://trib.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "uintacountyherald.com": [
+      "https://news.google.com/rss/search?q=site:uintacountyherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "uwbrandingiron.com": [
+      "https://www.uwbrandingiron.com/?feed=rss2",
+      "https://www.uwbrandingiron.com/?feed=comments-rss2"
+    ],
+    "wakeupwyo.com": [
+      "https://wakeupwyo.com/feed/"
+    ],
+    "wcg.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:wcg.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "wylr.net": [
       "https://www.wylr.net/feed/"
     ],
+    "wyo4news.com": [
+      "https://news.google.com/rss/search?q=site:wyo4news.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wyodaily.com": [
+      "https://news.google.com/rss/search?q=site:wyodaily.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wyofile.com": [
+      "https://wyofile.com/feed/"
+    ],
     "wyomingnews.com": [
       "http://www.wyomingnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "wyomingnewsnow.tv": [
+      "https://news.google.com/rss/search?q=site:wyomingnewsnow.tv&hl=en&gl=US&ceid=US:en"
+    ],
+    "wyomingpbs.org": [
+      "https://news.google.com/rss/search?q=site:wyomingpbs.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "wyomingpublicmedia.org": [
+      "https://www.wyomingpublicmedia.org/latest-local-content.rss"
+    ],
+    "wyotraders.com": [
+      "https://news.google.com/rss/search?q=site:wyotraders.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }
