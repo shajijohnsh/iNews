@@ -1,9 +1,15 @@
 {
   "country_code": "TN",
   "language_code": "AR",
-  "total_domains": 15,
-  "total_feeds": 22,
+  "total_domains": 24,
+  "total_feeds": 32,
   "feeds": {
+    "ar.leaders.com.tn": [
+      "https://ar.leaders.com.tn/rss"
+    ],
+    "ar.lemaghreb.tn": [
+      "https://news.google.com/rss/search?q=site:ar.lemaghreb.tn&hl=ar&gl=TN&ceid=TN:ar"
+    ],
     "arabesque.tn": [
       "https://news.google.com/rss/search?q=site:arabesque.tn&hl=ar&gl=TN&ceid=TN:ar"
     ],
@@ -19,11 +25,27 @@
     "essahafa.tn": [
       "https://www.essahafa.tn/feed/"
     ],
+    "hakaekonline.com": [
+      "https://hakaekonline.com/feed/",
+      "https://hakaekonline.com/feed/atom/"
+    ],
     "jawharafm.net": [
       "https://news.google.com/rss/search?q=site:jawharafm.net&hl=ar&gl=TN&ceid=TN:ar"
     ],
+    "jomhouria.com": [
+      "https://news.google.com/rss/search?q=site:jomhouria.com&hl=ar&gl=TN&ceid=TN:ar"
+    ],
     "kapitalis.com": [
       "https://kapitalis.com/tunisie/feed/"
+    ],
+    "lesoir.tn": [
+      "https://lesoir.tn/rss.xml"
+    ],
+    "lexpertjournal.net": [
+      "https://lexpertjournal.net/feed/"
+    ],
+    "magarabe.com": [
+      "https://www.magarabe.com/feed/"
     ],
     "masrafeyoun.ebi.gov.eg": [
       "https://masrafeyoun.ebi.gov.eg/feed/"
@@ -50,11 +72,17 @@
     "tap.info.tn": [
       "https://news.google.com/rss/search?q=site:tap.info.tn&hl=ar&gl=TN&ceid=TN:ar"
     ],
+    "tunigate.net": [
+      "https://tunigate.net/feed/"
+    ],
     "tuniscope.com": [
       "https://www.tuniscope.com/no_cache/rss.php"
     ],
     "turess.com": [
       "https://news.google.com/rss/search?q=site:turess.com&hl=ar&gl=TN&ceid=TN:ar"
+    ],
+    "zoomtunisia.tn": [
+      "https://zoomtunisia.tn/feed/"
     ]
   }
 }

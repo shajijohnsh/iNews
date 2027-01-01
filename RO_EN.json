@@ -1,11 +1,20 @@
 {
   "country_code": "RO",
   "language_code": "EN",
-  "total_domains": 39,
-  "total_feeds": 48,
+  "total_domains": 72,
+  "total_feeds": 82,
   "feeds": {
+    "acasa.ro": [
+      "https://news.google.com/rss/search?q=site:acasa.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "agerpres.ro": [
+      "https://news.google.com/rss/search?q=site:agerpres.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
     "amsonline.ro": [
       "https://amsonline.ro/feed/"
+    ],
+    "astazi.ro": [
+      "https://news.google.com/rss/search?q=site:astazi.ro&hl=ro&gl=RO&ceid=RO:ro"
     ],
     "avantaje.ro": [
       "https://www.avantaje.ro/feed"
@@ -13,8 +22,17 @@
     "baniinostri.ro": [
       "https://www.baniinostri.ro/feed/"
     ],
+    "bucovinamedia.ro": [
+      "https://news.google.com/rss/search?q=site:bucovinamedia.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "business24.ro": [
+      "https://news.google.com/rss/search?q=site:business24.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
     "businessmagazin.ro": [
       "https://www.businessmagazin.ro/rss-feed.xml?5541="
+    ],
+    "bzb.ro": [
+      "https://news.google.com/rss/search?q=site:bzb.ro&hl=ro&gl=RO&ceid=RO:ro"
     ],
     "capital.ro": [
       "https://www.capital.ro/feed"
@@ -26,6 +44,12 @@
       "https://coolgirl.ro/home/feed/",
       "https://coolgirl.ro/feed/"
     ],
+    "crainou.ro": [
+      "https://news.google.com/rss/search?q=site:crainou.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "curieruldevalcea.ro": [
+      "https://news.google.com/rss/search?q=site:curieruldevalcea.ro&hl=en&gl=RO&ceid=RO:en"
+    ],
     "descopera.ro": [
       "https://www.descopera.ro/feed"
     ],
@@ -36,11 +60,23 @@
       "https://e-joy.ro/home/feed/",
       "https://e-joy.ro/feed/"
     ],
+    "editie.ro": [
+      "https://news.google.com/rss/search?q=site:editie.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
     "elle.ro": [
       "https://www.elle.ro/feed"
     ],
+    "europalibera.org": [
+      "https://news.google.com/rss/search?q=site:europalibera.org&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "evz.ro": [
+      "https://news.google.com/rss/search?q=site:evz.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
     "femeia.ro": [
       "https://www.femeia.ro/feed/"
+    ],
+    "focusvest.ro": [
+      "https://focusvest.ro/feed/"
     ],
     "forbes.ro": [
       "https://www.forbes.ro/feed"
@@ -49,11 +85,32 @@
       "https://www.formula-as.ro/home-desktop-mobile/feed/",
       "https://www.formula-as.ro/feed/"
     ],
+    "govnet.ro": [
+      "https://news.google.com/rss/search?q=site:govnet.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "hhrf.org": [
+      "https://hhrf.org/feed/"
+    ],
     "historia.ro": [
       "https://historia.ro/rss/index"
     ],
+    "home.ro": [
+      "https://news.google.com/rss/search?q=site:home.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "infoest.ro": [
+      "https://news.google.com/rss/search?q=site:infoest.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "jurnalulbtd.ro": [
+      "https://news.google.com/rss/search?q=site:jurnalulbtd.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
     "magazinistoric.ro": [
       "https://magazinistoric.ro/feed/"
+    ],
+    "newsarad.ro": [
+      "https://news.google.com/rss/search?q=site:newsarad.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "newstm.ro": [
+      "https://news.google.com/rss/search?q=site:newstm.ro&hl=en&gl=RO&ceid=RO:en"
     ],
     "observatorcultural.ro": [
       "https://www.observatorcultural.ro/feed/",
@@ -61,14 +118,23 @@
       "https://www.observatorcultural.ro/numar/nr-1244/feed/",
       "https://www.observatorcultural.ro/numar/nr-1257/feed/"
     ],
+    "observatordebacau.ro": [
+      "https://news.google.com/rss/search?q=site:observatordebacau.ro&hl=en&gl=RO&ceid=RO:en"
+    ],
     "okmagazine.ro": [
       "https://okmagazine.ro/rss/index"
     ],
     "opiniastudenteasca.ro": [
       "https://www.opiniastudenteasca.ro/feed"
     ],
+    "oradea-online.ro": [
+      "https://news.google.com/rss/search?q=site:oradea-online.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
     "piatafinanciara.ro": [
       "https://www.piatafinanciara.ro/feed/"
+    ],
+    "primatv.ro": [
+      "https://news.google.com/rss/search?q=site:primatv.ro&hl=ro&gl=RO&ceid=RO:ro"
     ],
     "promotor.ro": [
       "https://www.promotor.ro/feed"
@@ -76,6 +142,12 @@
     "qmagazine.ro": [
       "https://www.qmagazine.ro/feed/",
       "https://www.qmagazine.ro/feed/atom/"
+    ],
+    "radiodada.ro": [
+      "https://www.radiodada.ro/feed/"
+    ],
+    "renasterea.ro": [
+      "https://news.google.com/rss/search?q=site:renasterea.ro&hl=ro&gl=RO&ceid=RO:ro"
     ],
     "revista-apostrof.ro": [
       "https://www.revista-apostrof.ro/feed/"
@@ -101,6 +173,9 @@
     "revistavatra.org": [
       "https://revistavatra.org/feed/"
     ],
+    "romaniajournal.ro": [
+      "https://news.google.com/rss/search?q=site:romaniajournal.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
     "romanialiterara.com": [
       "https://romanialiterara.com/feed/"
     ],
@@ -110,16 +185,28 @@
     "superbebe.ro": [
       "https://superbebe.ro/feed/"
     ],
+    "svnews.ro": [
+      "http://feeds.svnews.ro/SuceavaNews"
+    ],
     "tabu.ro": [
       "https://www.tabu.ro/feed/",
       "https://tabu.ro/access/share/feeds/atom/homepage.xml",
       "https://tabu.ro/access/share/feeds/rss/homepage.xml"
+    ],
+    "telegrafonline.ro": [
+      "https://news.google.com/rss/search?q=site:telegrafonline.ro&hl=ro&gl=RO&ceid=RO:ro"
     ],
     "thediplomat.ro": [
       "https://www.thediplomat.ro/feed/"
     ],
     "tvmania.ro": [
       "https://www.tvmania.ro/feed"
+    ],
+    "valahia.news": [
+      "https://valahia.news/feed/"
+    ],
+    "viata-libera.ro": [
+      "https://news.google.com/rss/search?q=site:viata-libera.ro&hl=ro&gl=RO&ceid=RO:ro"
     ],
     "viata-medicala.ro": [
       "https://www.viata-medicala.ro/rss.xml"
@@ -129,6 +216,19 @@
     ],
     "viva.ro": [
       "https://www.viva.ro/feed"
+    ],
+    "zfenglish.com": [
+      "https://www.zfenglish.com/rss.xml",
+      "https://www.zfenglish.com/rss"
+    ],
+    "ziaruldevrancea.ro": [
+      "https://news.google.com/rss/search?q=site:ziaruldevrancea.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "ziarulevenimentul.ro": [
+      "https://news.google.com/rss/search?q=site:ziarulevenimentul.ro&hl=ro&gl=RO&ceid=RO:ro"
+    ],
+    "ziarulprahova.ro": [
+      "https://news.google.com/rss/search?q=site:ziarulprahova.ro&hl=ro&gl=RO&ceid=RO:ro"
     ]
   }
 }

@@ -1,8 +1,8 @@
 {
   "country_code": "TN",
   "language_code": "FR",
-  "total_domains": 14,
-  "total_feeds": 15,
+  "total_domains": 18,
+  "total_feeds": 20,
   "feeds": {
     "africanmanager.com": [
       "https://africanmanager.com/feed/"
@@ -16,6 +16,9 @@
     "ilboursa.com": [
       "https://news.google.com/rss/search?q=site:ilboursa.com&hl=fr&gl=TN&ceid=TN:fr"
     ],
+    "infosfoot.net": [
+      "https://www.infosfoot.net/feed/"
+    ],
     "jawharafm.net": [
       "https://news.google.com/rss/search?q=site:jawharafm.net&hl=fr&gl=TN&ceid=TN:fr"
     ],
@@ -27,6 +30,9 @@
     ],
     "leaders.com.tn": [
       "https://leaders.com.tn/rss"
+    ],
+    "lemanager.tn": [
+      "https://lemanager.tn/feed/"
     ],
     "mosaiquefm.net": [
       "https://www.mosaiquefm.net/rss"
@@ -43,6 +49,13 @@
     ],
     "tuniscope.com": [
       "https://www.tuniscope.com/no_cache/rss.php"
+    ],
+    "tunisie-foot.com": [
+      "https://tunisie-foot.com/feed/",
+      "https://tunisie-foot.com/feed"
+    ],
+    "tunisie-news.com": [
+      "https://tunisie-news.com/feed/"
     ],
     "tunisienumerique.com": [
       "https://news.google.com/rss/search?q=site:tunisienumerique.com&hl=fr&gl=TN&ceid=TN:fr"

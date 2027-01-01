@@ -1,21 +1,105 @@
 {
   "country_code": "TR",
   "language_code": "EN",
-  "total_domains": 7,
-  "total_feeds": 16,
+  "total_domains": 44,
+  "total_feeds": 53,
   "feeds": {
+    "90min.com": [
+      "https://www.90min.com/feed"
+    ],
+    "akdeniztelgraf.com": [
+      "https://news.google.com/rss/search?q=site:akdeniztelgraf.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
     "altyazi.net": [
       "https://altyazi.net/feed/"
+    ],
+    "ankahaber.net": [
+      "https://news.google.com/rss/search?q=site:ankahaber.net&hl=tr&gl=TR&ceid=TR:tr"
     ],
     "atlasdergisi.com": [
       "https://www.atlasdergisi.com/feed/atom",
       "https://www.atlasdergisi.com/feed"
     ],
+    "bianet.org": [
+      "https://news.google.com/rss/search?q=site:bianet.org&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "birgun.net": [
+      "https://news.google.com/rss/search?q=site:birgun.net&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "bolugundem.com": [
+      "https://news.google.com/rss/search?q=site:bolugundem.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "bursavar.com": [
+      "https://news.google.com/rss/search?q=site:bursavar.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "cnnturk.com": [
+      "https://news.google.com/rss/search?q=site:cnnturk.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
     "cornucopia.net": [
       "https://www.cornucopia.net/blog/feed"
     ],
+    "dailysabah.com": [
+      "https://news.google.com/rss/search?q=site:dailysabah.com&hl=en&gl=TR&ceid=TR:en"
+    ],
+    "dunya.com": [
+      "https://news.google.com/rss/search?q=site:dunya.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "elbistaninsesi.com": [
+      "https://news.google.com/rss/search?q=site:elbistaninsesi.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "ensonhaber.com": [
+      "https://news.google.com/rss/search?q=site:ensonhaber.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "evrensel.net": [
+      "https://news.google.com/rss/search?q=site:evrensel.net&hl=tr&gl=TR&ceid=TR:tr"
+    ],
     "galatasaray.org": [
       "https://www.galatasaray.org/xml/gs.rss"
+    ],
+    "gunes.com": [
+      "https://news.google.com/rss/search?q=site:gunes.com&hl=en&gl=TR&ceid=TR:en"
+    ],
+    "haber3.com": [
+      "https://news.google.com/rss/search?q=site:haber3.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "hurriyetdailynews.com": [
+      "https://news.google.com/rss/search?q=site:hurriyetdailynews.com&hl=en&gl=TR&ceid=TR:en"
+    ],
+    "istanbulpost.net": [
+      "https://news.google.com/rss/search?q=site:istanbulpost.net&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "istemersin.com": [
+      "https://news.google.com/rss/search?q=site:istemersin.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "jstor.org": [
+      "https://news.google.com/rss/search?q=site:jstor.org&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "kocaelikoz.com": [
+      "https://news.google.com/rss/search?q=site:kocaelikoz.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "litrossanat.com": [
+      "https://news.google.com/rss/search?q=site:litrossanat.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "marmarismanset.com": [
+      "https://news.google.com/rss/search?q=site:marmarismanset.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "medyabar.com": [
+      "https://news.google.com/rss/search?q=site:medyabar.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "medyayenigun.net": [
+      "https://news.google.com/rss/search?q=site:medyayenigun.net&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "merhabahaber.com": [
+      "https://news.google.com/rss/search?q=site:merhabahaber.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "mezopotamyaajansi.net": [
+      "https://news.google.com/rss/search?q=site:mezopotamyaajansi.net&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "ntvspor.net": [
+      "https://news.google.com/rss/search?q=site:ntvspor.net&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "odatv.com": [
+      "https://news.google.com/rss/search?q=site:odatv.com&hl=tr&gl=TR&ceid=TR:tr"
     ],
     "oyungezer.com.tr": [
       "https://oyungezer.com.tr/rss"
@@ -30,9 +114,36 @@
       "https://www.sabah.com.tr/rss/anasayfa.xml",
       "https://www.sabah.com.tr/rss/ankara.xml%20"
     ],
+    "sakaryasondakika.com": [
+      "https://news.google.com/rss/search?q=site:sakaryasondakika.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "samanyoluhaber.com": [
+      "https://news.google.com/rss/search?q=site:samanyoluhaber.com&hl=tr&gl=TR&ceid=TR:tr"
+    ],
+    "turkeydailynews.com": [
+      "https://turkeydailynews.com/feed/"
+    ],
+    "turkishminute.com": [
+      "https://turkishminute.com/feed/"
+    ],
+    "turkishpress.com": [
+      "https://turkishpress.com/feed/"
+    ],
+    "turkishweekly.net": [
+      "https://turkishweekly.net/feed/"
+    ],
+    "turkiyetoday.com": [
+      "https://www.turkiyetoday.com/rss"
+    ],
     "turkofamerica.com": [
       "https://turkofamerica.com/?format=feed&type=atom",
       "https://turkofamerica.com/?format=feed&type=rss"
+    ],
+    "voicesnewspaper.com": [
+      "https://www.voicesnewspaper.com/feed/"
+    ],
+    "yenisokegazetesi.com": [
+      "https://news.google.com/rss/search?q=site:yenisokegazetesi.com&hl=tr&gl=TR&ceid=TR:tr"
     ]
   }
 }

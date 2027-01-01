@@ -1,8 +1,8 @@
 {
   "country_code": "SK",
   "language_code": "EN",
-  "total_domains": 27,
-  "total_feeds": 83,
+  "total_domains": 37,
+  "total_feeds": 93,
   "feeds": {
     "24hod.sk": [
       "https://www.24hod.sk/rss/24hod.xml"
@@ -16,6 +16,9 @@
       "https://www.aktuality.sk/rss/najcitanejsie/",
       "https://www.aktuality.sk/rss/navyse/",
       "https://www.aktuality.sk/rss/zahranicne/"
+    ],
+    "bratislavskenoviny.sk": [
+      "https://news.google.com/rss/search?q=site:bratislavskenoviny.sk&hl=sk&gl=SK&ceid=SK:sk"
     ],
     "cas.sk": [
       "https://www.cas.sk/rss/",
@@ -42,6 +45,9 @@
       "https://hnonline.sk/feed",
       "https://www.hnonline.sk/feed"
     ],
+    "joj.sk": [
+      "https://news.google.com/rss/search?q=site:joj.sk&hl=sk&gl=SK&ceid=SK:sk"
+    ],
     "korzar.sme.sk": [
       "https://www.sme.sk/rss",
       "https://korzar.sme.sk/rss",
@@ -51,6 +57,12 @@
       "https://blog.sme.sk/preludskeprava/rss",
       "https://blog.sme.sk/stastnadomacnost/rss",
       "https://blog.sme.sk/symptomedica/rss"
+    ],
+    "markiza.sk": [
+      "https://news.google.com/rss/search?q=site:markiza.sk&hl=sk&gl=SK&ceid=SK:sk"
+    ],
+    "markizatext.sk": [
+      "https://news.google.com/rss/search?q=site:markizatext.sk&hl=sk&gl=SK&ceid=SK:sk"
     ],
     "news.sk": [
       "https://www.news.sk/feed/"
@@ -87,6 +99,9 @@
     "rimava.sk": [
       "https://www.rimava.sk/feed/"
     ],
+    "rtvs.sk": [
+      "https://news.google.com/rss/search?q=site:rtvs.sk&hl=sk&gl=SK&ceid=SK:sk"
+    ],
     "sita.sk": [
       "https://sita.sk/blog/feed/"
     ],
@@ -112,6 +127,9 @@
     "spravy.pozri.sk": [
       "https://rss.pozri.sk/spravy.xml"
     ],
+    "tasr.sk": [
+      "https://news.google.com/rss/search?q=site:tasr.sk&hl=sk&gl=SK&ceid=SK:sk"
+    ],
     "teraz.sk": [
       "https://www.teraz.sk/rss/ekonomika.rss",
       "https://www.teraz.sk/rss/fotodennik.rss",
@@ -132,11 +150,23 @@
       "https://www.trnavskyhlas.sk/_rss/rss-trnavsky-hlas.php",
       "https://www.trnavskyhlas.sk/_rss/rss-trnavsky-hlas-sport.php"
     ],
+    "tvba.sk": [
+      "https://news.google.com/rss/search?q=site:tvba.sk&hl=sk&gl=SK&ceid=SK:sk"
+    ],
+    "tvpoprad.sk": [
+      "https://www.tvpoprad.sk/feed/"
+    ],
+    "tvsen.sk": [
+      "https://news.google.com/rss/search?q=site:tvsen.sk&hl=sk&gl=SK&ceid=SK:sk"
+    ],
     "tyzden.sk": [
       "https://www.tyzden.sk/feed/"
     ],
     "ujszo.com": [
       "https://ujszo.com/rss.xml"
+    ],
+    "webnoviny.sk": [
+      "https://news.google.com/rss/search?q=site:webnoviny.sk&hl=sk&gl=SK&ceid=SK:sk"
     ],
     "zilinskyvecernik.sk": [
       "https://www.zilinskyvecernik.sk/rss/"

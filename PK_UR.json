@@ -1,14 +1,20 @@
 {
   "country_code": "PK",
   "language_code": "UR",
-  "total_domains": 23,
-  "total_feeds": 23,
+  "total_domains": 39,
+  "total_feeds": 41,
   "feeds": {
     "24urdu.com": [
       "https://news.google.com/rss/search?q=site:24urdu.com&hl=ur&gl=PK&ceid=PK:ur"
     ],
     "aaj.tv": [
       "https://www.aaj.tv/feeds/home"
+    ],
+    "alakhbar.com.pk": [
+      "https://news.google.com/rss/search?q=site:alakhbar.com.pk&hl=ur&gl=PK&ceid=PK:ur"
+    ],
+    "alqamar.info": [
+      "https://www.alqamar.info/news/feed"
     ],
     "bbcurdu.com": [
       "https://feeds.bbci.co.uk/urdu/rss.xml"
@@ -19,14 +25,37 @@
     "dailyausaf.com": [
       "https://news.google.com/rss/search?q=site:dailyausaf.com&hl=ur&gl=PK&ceid=PK:ur"
     ],
+    "dailybaakhabar.com": [
+      "https://dailybaakhabar.com/feed/"
+    ],
+    "dailyhilal.com": [
+      "https://news.google.com/rss/search?q=site:dailyhilal.com&hl=ur&gl=PK&ceid=PK:ur"
+    ],
+    "dailyibrat.com": [
+      "https://dailyibrat.com/news/feed/"
+    ],
+    "dailyislam.pk": [
+      "https://dailyislam.pk/feed/"
+    ],
     "dailyjinnah.com": [
       "https://news.google.com/rss/search?q=site:dailyjinnah.com&hl=ur&gl=PK&ceid=PK:ur"
+    ],
+    "dailykashmirpost.com": [
+      "https://dailykashmirpost.com/feed"
     ],
     "dailykhabrain.com.pk": [
       "https://dailykhabrain.com.pk/feed/"
     ],
     "dailypakistan.com.pk": [
       "https://news.google.com/rss/search?q=site:dailypakistan.com.pk&hl=ur&gl=PK&ceid=PK:ur"
+    ],
+    "dailysarzameen.com": [
+      "https://dailysarzameen.com/?feed=rss2",
+      "https://dailysarzameen.com/?feed=comments-rss2"
+    ],
+    "dhudialnews.com": [
+      "https://www.dhudialnews.com/feeds/posts/default",
+      "https://www.dhudialnews.com/feeds/posts/default?alt=rss"
     ],
     "dunya.com.pk": [
       "https://news.google.com/rss/search?q=site:dunya.com.pk&hl=ur&gl=PK&ceid=PK:ur"
@@ -49,11 +78,32 @@
     "jasarat.com": [
       "https://news.google.com/rss/search?q=site:jasarat.com&hl=ur&gl=PK&ceid=PK:ur"
     ],
+    "k2times.com": [
+      "https://k2times.com/feed/"
+    ],
+    "karachinews.net": [
+      "https://www.karachinews.net/feed/"
+    ],
+    "mahasib.com.pk": [
+      "https://mahasib.com.pk/feed"
+    ],
     "nawaiwaqt.com.pk": [
       "https://news.google.com/rss/search?q=site:nawaiwaqt.com.pk&hl=ur&gl=PK&ceid=PK:ur"
     ],
+    "nni-news.com.pk": [
+      "https://nni-news.com.pk/feed/"
+    ],
+    "pindipost.pk": [
+      "https://pindipost.pk/feed/"
+    ],
     "roznama92news.com": [
       "https://news.google.com/rss/search?q=site:roznama92news.com&hl=ur&gl=PK&ceid=PK:ur"
+    ],
+    "subhenoe.com": [
+      "https://subhenoe.com/feed/"
+    ],
+    "talarbrahui.com": [
+      "https://talarbrahui.com/feed/"
     ],
     "urdu.arynews.tv": [
       "https://news.google.com/rss/search?q=site:urdu.arynews.tv&hl=ur&gl=PK&ceid=PK:ur"

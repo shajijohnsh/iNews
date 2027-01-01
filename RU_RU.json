@@ -1,8 +1,8 @@
 {
   "country_code": "RU",
   "language_code": "RU",
-  "total_domains": 366,
-  "total_feeds": 876,
+  "total_domains": 525,
+  "total_feeds": 1070,
   "feeds": {
     "116.ru": [
       "https://116.ru/rss-feeds/rss.xml"
@@ -13,8 +13,14 @@
     "164.ru": [
       "https://164.ru/rss-feeds/rss.xml"
     ],
+    "168.ru": [
+      "https://168.ru/feed/"
+    ],
     "1obl.ru": [
       "https://www.1obl.ru/rss/"
+    ],
+    "1prime.ru": [
+      "https://1prime.ru/export/rss2/archive/index.xml"
     ],
     "1tulatv.ru": [
       "https://1tulatv.ru/news/rss/"
@@ -77,6 +83,9 @@
     "86.ru": [
       "https://86.ru/rss-feeds/rss.xml"
     ],
+    "abakan-gazeta.ru": [
+      "https://abakan-gazeta.ru/feed/"
+    ],
     "adindex.ru": [
       "https://adindex.ru/news/news.rss"
     ],
@@ -94,6 +103,9 @@
     "allfest.ru": [
       "https://allfest.ru/taxonomy/term/12491/feed"
     ],
+    "alt.kp.ru": [
+      "https://news.google.com/rss/search?q=site:alt.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "alta.ru": [
       "https://www.alta.ru/rss/news/",
       "https://www.alta.ru/rss/full/",
@@ -104,11 +116,17 @@
       "https://www.alta.ru/rss/article/",
       "https://www.alta.ru/rss/cfo_news/"
     ],
+    "altapress.ru": [
+      "https://altapress.ru/rss.xml"
+    ],
     "amic.ru": [
       "https://www.amic.ru/rss/"
     ],
     "ampravda.ru": [
       "https://ampravda.ru/rss.xml"
+    ],
+    "amur.kp.ru": [
+      "https://news.google.com/rss/search?q=site:amur.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "antennadaily.ru": [
       "https://antennadaily.ru/feed/"
@@ -132,6 +150,9 @@
     "asn24.ru": [
       "https://asn24.ru/news/rss.php"
     ],
+    "astra.press": [
+      "https://astra.press/feed/"
+    ],
     "atomic-energy.ru": [
       "https://www.atomic-energy.ru/news/rss.xml"
     ],
@@ -146,6 +167,9 @@
     ],
     "autostat.ru": [
       "https://www.autostat.ru/news/rss/3/"
+    ],
+    "azatliq.org": [
+      "https://www.azatliq.org/api/"
     ],
     "baikal-daily.ru": [
       "https://www.baikal-daily.ru/news/rss.xml",
@@ -162,12 +186,18 @@
       "https://www.belpressa.ru/news/feed/feed.rss",
       "https://www.belpressa.ru/feed/yandex.rss"
     ],
+    "beznen.ru": [
+      "https://news.google.com/rss/search?q=site:beznen.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "bfm.ru": [
       "https://www.bfm.ru/news.rss?type=news"
     ],
     "bg.ru": [
       "http://bg.ru/export/rss/news.xml",
       "https://bg.ru/feeds/posts.atom"
+    ],
+    "big-rostov.ru": [
+      "https://big-rostov.ru/feed/"
     ],
     "blog.pravo.ru": [
       "https://blog.pravo.ru/rss/allcomments/",
@@ -192,6 +222,13 @@
     "bnkomi.ru": [
       "https://www.bnkomi.ru/rss/news"
     ],
+    "bryansk.aif.ru": [
+      "https://bryansk.aif.ru/rss/googlearticles",
+      "https://bryansk.aif.ru/rss/googlenews"
+    ],
+    "bryansk.kp.ru": [
+      "https://news.google.com/rss/search?q=site:bryansk.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "buh.ru": [
       "https://buh.ru/rss/?chanel=articles",
       "https://buh.ru/rss/rss-2.0.jsp",
@@ -207,9 +244,21 @@
     "business-post.ru": [
       "https://business-post.ru/feed/"
     ],
+    "chita.aif.ru": [
+      "https://chita.aif.ru/rss/googlearticles",
+      "https://chita.aif.ru/rss/googlenews"
+    ],
     "chita.ru": [
       "https://www.chita.ru/rss/",
       "https://www.chita.ru/rss-feeds/rss.xml"
+    ],
+    "chr.aif.ru": [
+      "https://chr.aif.ru/rss/googlearticles",
+      "https://chr.aif.ru/rss/googlenews"
+    ],
+    "chv.aif.ru": [
+      "https://chv.aif.ru/rss/googlearticles",
+      "https://chv.aif.ru/rss/googlenews"
     ],
     "cinema.pravda.ru": [
       "https://cinema.pravda.ru/export.xml"
@@ -230,6 +279,9 @@
       "https://www.cnews.ru/inc/rss/agenda.xml",
       "https://www.cnews.ru/inc/rss/analytics.xml",
       "https://www.cnews.ru/inc/rss/banks.xml"
+    ],
+    "colta.ru": [
+      "https://www.colta.ru/feed"
     ],
     "comnews.ru": [
       "https://www.comnews.ru/rss"
@@ -255,8 +307,15 @@
     "culture19.ru": [
       "https://culture19.ru/rss"
     ],
+    "dag.aif.ru": [
+      "https://dag.aif.ru/rss/googlearticles",
+      "https://dag.aif.ru/rss/googlenews"
+    ],
     "dairynews.ru": [
       "https://dairynews.ru/rss/"
+    ],
+    "debri-dv.com": [
+      "https://debri-dv.com/rss"
     ],
     "deita.ru": [
       "https://deita.ru/export/rss.xml"
@@ -275,6 +334,9 @@
     "dp.ru": [
       "https://www.dp.ru/news.rss"
     ],
+    "dv.kp.ru": [
+      "https://news.google.com/rss/search?q=site:dv.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "dvinainform.ru": [
       "https://www.dvinainform.ru/rss.xml"
     ],
@@ -292,6 +354,13 @@
       "https://www.e1.ru/talk/forum/rss.php?f=11",
       "https://www.e1.ru/talk/forum/rss.php?f=67",
       "https://www.e1.ru/talk/forum/rss.php?f=18"
+    ],
+    "eadaily.com": [
+      "https://eadaily.com/ru/rss/index.xml"
+    ],
+    "eanews.ru": [
+      "https://eanews.ru/rss.xml",
+      "https://eanews.ru/rss"
     ],
     "egov-buryatia.ru": [
       "https://egov-buryatia.ru/press_center/rss/"
@@ -336,6 +405,9 @@
     "frankmedia.ru": [
       "https://frankmedia.ru/feed"
     ],
+    "gaude.ru": [
+      "https://gaude.ru/news/feed/all"
+    ],
     "gelpriboy.ru": [
       "https://gelpriboy.ru/feed/"
     ],
@@ -361,12 +433,25 @@
     "gorod55.ru": [
       "https://gorod55.ru/rss"
     ],
+    "gorodbryansk.info": [
+      "https://gorodbryansk.info/feed/"
+    ],
     "gorvesti.ru": [
       "https://gorvesti.ru/rss"
     ],
     "grozny-inform.ru": [
       "https://grozny-inform.ru/feeds/rss/",
       "https://www.grozny-inform.ru/feeds/rss/"
+    ],
+    "gubdaily.ru": [
+      "https://gubdaily.ru/feed/"
+    ],
+    "hab.aif.ru": [
+      "https://hab.aif.ru/rss/googlearticles",
+      "https://hab.aif.ru/rss/googlenews"
+    ],
+    "hab.kp.ru": [
+      "https://news.google.com/rss/search?q=site:hab.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "hardwareluxx.ru": [
       "https://www.hardwareluxx.ru/index.php/component/obrss/hardwareluxx-rss-feed.feed",
@@ -408,17 +493,38 @@
       "https://www.igromania.ru/rss/news/kino.xml",
       "https://www.igromania.ru/rss/news/igrovyie-novosti.xml"
     ],
+    "in-dmitrov.ru": [
+      "https://in-dmitrov.ru/feed.xml"
+    ],
     "incrussia.ru": [
       "https://incrussia.ru/news/feed/",
       "https://incrussia.ru/switch/feed/",
       "https://incrussia.ru/understand/feed/",
       "https://incrussia.ru/feed/all/"
     ],
+    "inegorievsk.ru": [
+      "https://inegorievsk.ru/feed.xml"
+    ],
+    "inklincity.ru": [
+      "https://inklincity.ru/feed.xml"
+    ],
+    "inkrasnogorsk.ru": [
+      "https://inkrasnogorsk.ru/feed.xml"
+    ],
+    "inlubertsy.ru": [
+      "https://inlubertsy.ru/feed.xml"
+    ],
     "innovanews.ru": [
       "https://innovanews.ru/rss/"
     ],
     "inoprosport.ru": [
       "https://inoprosport.ru/rss/rss.xml"
+    ],
+    "inpodolsk.ru": [
+      "https://inpodolsk.ru/feed.xml"
+    ],
+    "inruza.ru": [
+      "https://inruza.ru/feed.xml"
     ],
     "interfax-russia.ru": [
       "https://www.interfax-russia.ru/rss/public.rss"
@@ -436,6 +542,9 @@
     "ircity.ru": [
       "https://ircity.ru/rss-feeds/rss.xml"
     ],
+    "irk.kp.ru": [
+      "https://news.google.com/rss/search?q=site:irk.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "irk.ru": [
       "https://www.irk.ru/news.rss"
     ],
@@ -449,6 +558,9 @@
       "https://www.it-world.ru/tech/reviews/rss/",
       "https://www.it-world.ru/tech/rss/"
     ],
+    "itar-tass.com": [
+      "https://news.google.com/rss/search?q=site:itar-tass.com&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "its.1c.ru": [
       "https://its.1c.ru/news/news/rss.xml",
       "https://its.1c.ru/news/news/rss/1c.xml",
@@ -459,12 +571,21 @@
       "https://its.1c.ru/news/news/rss/law.xml",
       "https://its.1c.ru/news/news/rss/push.xml"
     ],
+    "izh.kp.ru": [
+      "https://news.google.com/rss/search?q=site:izh.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "izhevsk.mk.ru": [
+      "https://news.google.com/rss/search?q=site:izhevsk.mk.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "izhlife.ru": [
       "https://izhlife.ru/rss.xml",
       "https://izhlife.ru/news.rss"
     ],
     "izvestia64.ru": [
       "https://izvestia64.ru/rss.xml"
+    ],
+    "izvmor.ru": [
+      "https://izvmor.ru/feed/"
     ],
     "journal.tinkoff.ru": [
       "https://journal.tinkoff.ru/feed/",
@@ -473,8 +594,21 @@
     "justmedia.ru": [
       "https://www.justmedia.ru/rss"
     ],
+    "kaliningradfirst.ru": [
+      "https://kaliningradfirst.ru/feed"
+    ],
+    "kaliningradka.ru": [
+      "https://news.google.com/rss/search?q=site:kaliningradka.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "kaliningradtoday.ru": [
       "https://kaliningradtoday.ru/feed/"
+    ],
+    "kamchatka.aif.ru": [
+      "https://kamchatka.aif.ru/rss/googlearticles",
+      "https://kamchatka.aif.ru/rss/googlenews"
+    ],
+    "kamkrai.com": [
+      "https://kamkrai.com/feed/"
     ],
     "kanobu.ru": [
       "https://kanobu.ru/rss/news.xml"
@@ -492,8 +626,26 @@
       "https://www.kaspersky.ru/blog/tag/moshennichestvo/feed/",
       "https://www.kaspersky.ru/blog/tag/obman/feed/"
     ],
+    "kazan.kp.ru": [
+      "https://news.google.com/rss/search?q=site:kazan.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "kbpravda.ru": [
+      "https://kbpravda.ru/rss.xml"
+    ],
+    "kem.kp.ru": [
+      "https://news.google.com/rss/search?q=site:kem.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "khl.ru": [
       "https://www.khl.ru/news/?rss=y"
+    ],
+    "kirov.kp.ru": [
+      "https://news.google.com/rss/search?q=site:kirov.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "kiskeufa.ru": [
+      "https://www.kiskeufa.ru/rss.php?dn=news"
+    ],
+    "klaxonnew.ru": [
+      "https://news.google.com/rss/search?q=site:klaxonnew.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "klops.ru": [
       "https://rss.klops.ru/rss",
@@ -503,18 +655,56 @@
     "kolesa.ru": [
       "https://www.kolesa.ru/export/rss.xml"
     ],
+    "komikz.ru": [
+      "https://news.google.com/rss/search?q=site:komikz.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "kostroma.mk.ru": [
+      "https://news.google.com/rss/search?q=site:kostroma.mk.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "kp40.ru": [
       "https://www.kp40.ru/xml/news.xml",
       "https://www.kp40.ru/kp40.ru_news.rss"
     ],
+    "kpravda.ru": [
+      "https://kpravda.ru/feed/"
+    ],
+    "krasrab.com": [
+      "https://news.google.com/rss/search?q=site:krasrab.com&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "krassever.ru": [
+      "https://news.google.com/rss/search?q=site:krassever.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "krsk.aif.ru": [
+      "https://krsk.aif.ru/rss/googlearticles",
+      "https://krsk.aif.ru/rss/googlenews"
+    ],
+    "krsk.kp.ru": [
+      "https://news.google.com/rss/search?q=site:krsk.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "kuban.aif.ru": [
+      "https://kuban.aif.ru/rss/googlearticles",
+      "https://kuban.aif.ru/rss/googlenews"
+    ],
+    "kultura-portal.ru": [
+      "https://news.google.com/rss/search?q=site:kultura-portal.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "kultura55.ru": [
       "https://kultura55.ru/rss.xml"
+    ],
+    "kursk.kp.ru": [
+      "https://news.google.com/rss/search?q=site:kursk.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "life.ru": [
       "https://life.ru/rss"
     ],
+    "lipetsk.kp.ru": [
+      "https://news.google.com/rss/search?q=site:lipetsk.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "lipetsktime.ru": [
       "https://lipetsktime.ru/news/rss/"
+    ],
+    "litrossia.ru": [
+      "https://litrossia.ru/feed/"
     ],
     "live24.ru": [
       "https://live24.ru/feed"
@@ -551,6 +741,10 @@
     ],
     "media.kpfu.ru": [
       "https://media.kpfu.ru/news-rss"
+    ],
+    "mediazona.ca": [
+      "https://mediazona.ca/rss.xml",
+      "https://mediazona.ca/rss"
     ],
     "meduza.io": [
       "https://meduza.io/rss/all",
@@ -660,6 +854,9 @@
       "https://myslo.ru/rss/lenta",
       "https://myslo.ru/rss/afishaList"
     ],
+    "n-e-n.ru": [
+      "https://n-e-n.ru/rss"
+    ],
     "na-zapade-mos.ru": [
       "https://na-zapade-mos.ru/share/rss.xml"
     ],
@@ -713,6 +910,10 @@
       "https://www.newsinfo.ru/rss/all.xml",
       "https://www.newsinfo.ru/rss/preview"
     ],
+    "newsmuz.com": [
+      "https://www.newsmuz.com/rss.xml",
+      "https://www.newsmuz.com/rss"
+    ],
     "newsnn.ru": [
       "https://newsnn.ru/rss"
     ],
@@ -735,10 +936,16 @@
     "ngs55.ru": [
       "https://ngs55.ru/rss-feeds/rss.xml"
     ],
+    "niasam.ru": [
+      "https://www.niasam.ru/rss_1"
+    ],
     "nn.ru": [
       "https://www.nn.ru/news/rss/",
       "https://www.nn.ru/rss-feeds/rss.xml",
       "https://www.nn.ru/rss/news.xml"
+    ],
+    "notemedia.live": [
+      "https://notemedia.live/feed/"
     ],
     "nov-okruga.ru": [
       "https://nov-okruga.ru/feed/",
@@ -755,6 +962,9 @@
     ],
     "nplus1.ru": [
       "https://nplus1.ru/rss"
+    ],
+    "nsk.kp.ru": [
+      "https://news.google.com/rss/search?q=site:nsk.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "nta-pfo.ru": [
       "https://nta-pfo.ru/rss/"
@@ -775,8 +985,17 @@
       "https://oblgazeta.ru/tag/new-lyalya/feed/",
       "https://www.oblgazeta.ru/feed/"
     ],
+    "oka-info.ru": [
+      "https://oka-info.ru/feed/"
+    ],
     "old.vechorka.ru": [
       "https://old.vechorka.ru/firstline.rss"
+    ],
+    "om-saratov.ru": [
+      "https://om-saratov.ru/system/rss"
+    ],
+    "omsk.kp.ru": [
+      "https://news.google.com/rss/search?q=site:omsk.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "omskgazzeta.ru": [
       "https://omskgazzeta.ru/feed/"
@@ -786,6 +1005,18 @@
     ],
     "onlinetambov.ru": [
       "https://www.onlinetambov.ru/rss/"
+    ],
+    "onlinevologda.ru": [
+      "https://onlinevologda.ru/rss.xml"
+    ],
+    "opchr21.ru": [
+      "https://news.google.com/rss/search?q=site:opchr21.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "orel.kp.ru": [
+      "https://news.google.com/rss/search?q=site:orel.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "orenburzhie.ru": [
+      "https://orenburzhie.ru/feed/"
     ],
     "overclockers.ru": [
       "https://overclockers.ru/rss/all.rss",
@@ -797,9 +1028,15 @@
       "https://overclockers.ru/rss/sitenews.rss",
       "https://overclockers.ru/rss/softnews.rss"
     ],
+    "penza-post.ru": [
+      "https://penza-post.ru/exrss-2.xml"
+    ],
     "penza-press.ru": [
       "https://penza-press.ru/rss/",
       "https://www.penza-press.ru/rss"
+    ],
+    "penza.kp.ru": [
+      "https://news.google.com/rss/search?q=site:penza.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "penzanews.ru": [
       "https://penzanews.ru/rss/"
@@ -810,17 +1047,31 @@
     "peopletalk.ru": [
       "https://peopletalk.ru/feed/"
     ],
+    "perm.aif.ru": [
+      "https://perm.aif.ru/rss/googlearticles",
+      "https://perm.aif.ru/rss/googlenews"
+    ],
+    "perm.kp.ru": [
+      "https://news.google.com/rss/search?q=site:perm.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "pervo.ru": [
       "https://pervo.ru/rss.xml",
       "https://www.pervo.ru/rss.xml",
       "https://pervo.ru/rssdzen.xml",
       "https://pervo.ru/rssturbo.xml"
     ],
+    "playground.ru": [
+      "https://www.playground.ru/rss/news.xml",
+      "https://www.playground.ru/rss/articles.xml"
+    ],
     "pln-pskov.ru": [
       "https://pln-pskov.ru/rss.php"
     ],
     "poisknews.ru": [
       "https://poisknews.ru/feed/"
+    ],
+    "portal-kultura.ru": [
+      "https://portal-kultura.ru/rss/"
     ],
     "posta-magazine.ru": [
       "https://posta-magazine.ru/feed/"
@@ -849,6 +1100,9 @@
       "https://blog.pravo.ru/rss/blog/law_humor/",
       "https://blog.pravo.ru/rss/blog/letavina/"
     ],
+    "pravoslavie.ru": [
+      "https://pravoslavie.ru/xml/full.xml"
+    ],
     "printdaily.ru": [
       "https://printdaily.ru/top/feed/atom/novosti?format=feed",
       "https://printdaily.ru/top/feed/rss/novosti?format=feed"
@@ -859,11 +1113,24 @@
       "https://profibeer.ru/rss/technologies/",
       "https://profibeer.ru/rss/legal/"
     ],
+    "profile.ru": [
+      "https://profile.ru/feed/short/"
+    ],
     "progorodsamara.ru": [
       "https://progorodsamara.ru/rss.xml"
     ],
     "properm.ru": [
       "https://properm.ru/news/rss/"
+    ],
+    "prostoprosport.ru": [
+      "https://prostoprosport.ru/feed/"
+    ],
+    "pskov.aif.ru": [
+      "https://pskov.aif.ru/rss/googlearticles",
+      "https://pskov.aif.ru/rss/googlenews"
+    ],
+    "pskov.kp.ru": [
+      "https://news.google.com/rss/search?q=site:pskov.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "rb.ru": [
       "https://rb.ru/feeds/all/",
@@ -878,6 +1145,9 @@
     ],
     "regions.ru": [
       "http://regions.ru/export/main.xml"
+    ],
+    "resbash.ru": [
+      "https://resbash.ru/rss/yandex.xml"
     ],
     "retail.ru": [
       "https://www.retail.ru/rss/news/",
@@ -912,6 +1182,9 @@
     "riamoda.ru": [
       "https://riamoda.ru/rss.xml"
     ],
+    "riotpixels.com": [
+      "https://news.google.com/rss/search?q=site:riotpixels.com&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "rk.karelia.ru": [
       "https://rk.karelia.ru/feed/",
       "https://rk.karelia.ru/tag/kem/feed/",
@@ -922,11 +1195,29 @@
       "https://rk.karelia.ru/tag/suoyarvi/feed/",
       "https://rk.karelia.ru/tag/belomorskiy-rayon/feed/"
     ],
+    "rossaprimavera.ru": [
+      "https://rossaprimavera.ru/rss.xml",
+      "https://rossaprimavera.ru/rss"
+    ],
+    "rostov.aif.ru": [
+      "https://rostov.aif.ru/rss/googlearticles",
+      "https://rostov.aif.ru/rss/googlenews"
+    ],
+    "rostov.kp.ru": [
+      "https://news.google.com/rss/search?q=site:rostov.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "rostov.ru": [
+      "https://rostov.ru/rss.xml",
+      "https://rostov.ru/rssturbo.xml"
+    ],
     "rostovgazeta.ru": [
       "https://rostovgazeta.ru/rss"
     ],
     "rss.klops.ru": [
       "https://rss.klops.ru/rss"
+    ],
+    "rss.newsru.com": [
+      "https://rss.newsru.com/top/big/"
     ],
     "rss.penzainform.ru": [
       "https://rss.penzainform.ru/"
@@ -937,8 +1228,42 @@
       "https://rt-online.ru/rss/news.rss",
       "https://rt-online.ru/rss/grats.rss"
     ],
+    "rus.news": [
+      "https://rus.news/?feed=rss2"
+    ],
+    "rusbiznews.ru": [
+      "https://www.rusbiznews.ru/rss"
+    ],
     "russkiymir.ru": [
       "https://www.russkiymir.ru/russkiymir/ru/news/common/rss.html"
+    ],
+    "ryazan.kp.ru": [
+      "https://news.google.com/rss/search?q=site:ryazan.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "rzn.aif.ru": [
+      "https://rzn.aif.ru/rss/googlearticles",
+      "https://rzn.aif.ru/rss/googlenews"
+    ],
+    "samara.aif.ru": [
+      "https://samara.aif.ru/rss/googlearticles",
+      "https://samara.aif.ru/rss/googlenews"
+    ],
+    "saratov.aif.ru": [
+      "https://saratov.aif.ru/rss/googlearticles",
+      "https://saratov.aif.ru/rss/googlenews"
+    ],
+    "saratov.kp.ru": [
+      "https://news.google.com/rss/search?q=site:saratov.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "sarbc.ru": [
+      "https://www.sarbc.ru/rss/data-utf/main.rss"
+    ],
+    "sgpress.ru": [
+      "https://sgpress.ru/feed"
+    ],
+    "sgzt.com": [
+      "https://sgzt.com/feed/",
+      "https://sgzt.com/sitemap.rss"
     ],
     "shazoo.ru": [
       "https://shazoo.ru/feed/rss"
@@ -955,6 +1280,13 @@
       "https://smart-lab.ru/company/bcs/rss/",
       "https://smart-lab.ru/company/bidkogan/rss/",
       "https://smart-lab.ru/company/diasoft/rss/"
+    ],
+    "smi58.ru": [
+      "https://smi58.ru/feed/"
+    ],
+    "smol.aif.ru": [
+      "https://smol.aif.ru/rss/googlearticles",
+      "https://smol.aif.ru/rss/googlenews"
     ],
     "smolgazeta.ru": [
       "https://smolgazeta.ru/rss.xml"
@@ -982,6 +1314,12 @@
       "https://www.soyuz.ru/rss/rambler",
       "https://www.soyuz.ru/rss/yandex"
     ],
+    "spb.kp.ru": [
+      "https://news.google.com/rss/search?q=site:spb.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "spb.mk.ru": [
+      "https://news.google.com/rss/search?q=site:spb.mk.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "sport.ru": [
       "https://www.sport.ru/rssfeeds/news.rss",
       "https://www.sport.ru/rssfeeds/autosport.rss",
@@ -995,6 +1333,13 @@
     "sport24.ru": [
       "https://sport24.ru/rss"
     ],
+    "stav.aif.ru": [
+      "https://stav.aif.ru/rss/googlearticles",
+      "https://stav.aif.ru/rss/googlenews"
+    ],
+    "stribuna.ru": [
+      "https://stribuna.ru/rss/"
+    ],
     "susu.ru": [
       "https://www.susu.ru/en/news/common/feed",
       "https://www.susu.ru/en/rss.xml"
@@ -1002,15 +1347,31 @@
     "sutd.ru": [
       "https://sutd.ru/rss.php"
     ],
+    "svpressa.ru": [
+      "https://news.google.com/rss/search?q=site:svpressa.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "t-j.ru": [
       "https://t-j.ru/feed/",
       "https://t-j.ru/feed/atom/"
     ],
+    "t-l.ru": [
+      "https://t-l.ru/rss.xml"
+    ],
     "tadviser.ru": [
       "https://www.tadviser.ru/xml/tadviser.xml"
     ],
+    "tambov.kp.ru": [
+      "https://news.google.com/rss/search?q=site:tambov.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "tamlife.ru": [
       "https://tamlife.ru/feed/"
+    ],
+    "tatar-inform.tatar": [
+      "https://tatar-inform.tatar/rss"
+    ],
+    "tavan-en.ru": [
+      "https://tavan-en.ru/feed/",
+      "https://tavan-en.ru/feed"
     ],
     "techcult.ru": [
       "https://www.techcult.ru/rss",
@@ -1043,6 +1404,9 @@
     "tolyatty.ru": [
       "https://tolyatty.ru/rss-feeds/rss.xml"
     ],
+    "tomsk.kp.ru": [
+      "https://news.google.com/rss/search?q=site:tomsk.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "topcor.ru": [
       "https://topcor.ru/rss.xml",
       "https://topcor.ru/rssdzen.xml"
@@ -1062,18 +1426,44 @@
     "tourdom.ru": [
       "https://www.tourdom.ru/rss/"
     ],
+    "tourprom.ru": [
+      "https://www.tourprom.ru/feed/rss.xml"
+    ],
     "travelvesti.ru": [
       "https://travelvesti.ru/news/aziya/feed/atom/",
       "https://travelvesti.ru/news/aziya/feed/rss/"
     ],
+    "tukai-rt.ru": [
+      "https://tukai-rt.ru/rss",
+      "https://tukai-rt.ru/rss/news.rss"
+    ],
+    "tula.kp.ru": [
+      "https://news.google.com/rss/search?q=site:tula.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "tumen.kp.ru": [
+      "https://news.google.com/rss/search?q=site:tumen.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "tv-impulse.ru": [
       "https://tv-impulse.ru/feed/"
+    ],
+    "tver.kp.ru": [
+      "https://news.google.com/rss/search?q=site:tver.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "typical-moscow.ru": [
       "https://typical-moscow.ru/feed/"
     ],
+    "tyum-pravda.ru": [
+      "https://tyum-pravda.ru/rss"
+    ],
     "udm-info.ru": [
       "https://udm-info.ru/rss"
+    ],
+    "udm.aif.ru": [
+      "https://udm.aif.ru/rss/googlearticles",
+      "https://udm.aif.ru/rss/googlenews"
+    ],
+    "ufa.kp.ru": [
+      "https://news.google.com/rss/search?q=site:ufa.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "ufa1.ru": [
       "https://ufa1.ru/rss-feeds/rss.xml"
@@ -1081,14 +1471,37 @@
     "ugorizont.ru": [
       "https://www.ugorizont.ru/feed/"
     ],
+    "ugra.aif.ru": [
+      "https://ugra.aif.ru/rss/googlearticles",
+      "https://ugra.aif.ru/rss/googlenews"
+    ],
+    "ul.kp.ru": [
+      "https://news.google.com/rss/search?q=site:ul.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "ulpressa.ru": [
       "https://ulpressa.ru/feed/"
+    ],
+    "ural.kp.ru": [
+      "https://news.google.com/rss/search?q=site:ural.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "uralpress.ru": [
+      "https://uralpress.ru/rss"
+    ],
+    "v-chelny.ru": [
+      "https://v-chelny.ru/gorod/rss.xml"
     ],
     "v1.ru": [
       "https://v1.ru/rss-feeds/rss.xml"
     ],
     "vademec.ru": [
       "https://vademec.ru/news/rss/"
+    ],
+    "vatantat.ru": [
+      "https://vatantat.ru/rss",
+      "https://vatantat.ru/rss/news.rss"
+    ],
+    "vc.ru": [
+      "https://vc.ru/rss"
     ],
     "vechorka.ru": [
       "https://old.vechorka.ru/firstline.rss"
@@ -1099,6 +1512,15 @@
       "https://www.vedomosti.ru/rss/articles",
       "https://www.vedomosti.ru/rss/issue"
     ],
+    "verstka.media": [
+      "https://verstka.media/feed"
+    ],
+    "vesti95.ru": [
+      "https://news.google.com/rss/search?q=site:vesti95.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "vgoroden.ru": [
+      "https://news.google.com/rss/search?q=site:vgoroden.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "vgtimes.ru": [
       "https://vgtimes.ru/rss.xml",
       "https://vgtimes.ru/cheats/rss.xml",
@@ -1108,14 +1530,64 @@
     "virtualbrest.ru": [
       "https://virtualbrest.ru/rss/news.php"
     ],
+    "vl.aif.ru": [
+      "https://vl.aif.ru/rss/googlearticles",
+      "https://vl.aif.ru/rss/googlenews"
+    ],
+    "vlad.aif.ru": [
+      "https://vlad.aif.ru/rss/googlearticles",
+      "https://vlad.aif.ru/rss/googlenews"
+    ],
+    "vladimir.kp.ru": [
+      "https://news.google.com/rss/search?q=site:vladimir.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "vladivostok1.ru": [
       "https://vladivostok1.ru/rss-feeds/rss.xml"
+    ],
+    "vladivostoktimes.ru": [
+      "https://vladivostoktimes.ru/rss.xml"
+    ],
+    "vlg.aif.ru": [
+      "https://vlg.aif.ru/rss/googlearticles",
+      "https://vlg.aif.ru/rss/googlenews"
+    ],
+    "vn.ru": [
+      "https://news.google.com/rss/search?q=site:vn.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "vokrugsveta.ru": [
       "https://www.vokrugsveta.ru/rss-feeds/rss.xml"
     ],
+    "volgograd.kp.ru": [
+      "https://news.google.com/rss/search?q=site:volgograd.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "vologda.aif.ru": [
+      "https://vologda.aif.ru/rss/googlearticles",
+      "https://vologda.aif.ru/rss/googlenews"
+    ],
+    "vologda.kp.ru": [
+      "https://news.google.com/rss/search?q=site:vologda.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "vologda.mk.ru": [
+      "https://news.google.com/rss/search?q=site:vologda.mk.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
     "voronezh1.ru": [
       "https://voronezh1.ru/rss-feeds/rss.xml"
+    ],
+    "vostokmedia.com": [
+      "https://news.google.com/rss/search?q=site:vostokmedia.com&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "vremyan.ru": [
+      "https://news.google.com/rss/search?q=site:vremyan.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "vrn.kp.ru": [
+      "https://news.google.com/rss/search?q=site:vrn.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "vsar.ru": [
+      "https://vsar.ru/feed/",
+      "https://vsar.ru/feed"
+    ],
+    "vz.ru": [
+      "https://news.google.com/rss/search?q=site:vz.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "vzsar.ru": [
       "https://www.vzsar.ru/rss/index.php",
@@ -1573,8 +2045,20 @@
       "https://www.zr.ru/rss-news/",
       "https://www.zr.ru/rss-yandex/"
     ],
+    "xn--80aaafcmcb6evaidf6r.xn--p1ai": [
+      "https://news.google.com/rss/search?q=site:xn--80aaafcmcb6evaidf6r.xn--p1ai&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "xn--b1akda1aagn5c3eg.xn--p1ai": [
+      "https://xn--b1akda1aagn5c3eg.xn--p1ai/feed/"
+    ],
+    "yaikrb.com": [
+      "https://yaikrb.com/rss/yandex.xml"
+    ],
     "yakutia-daily.ru": [
       "https://yakutia-daily.ru/feed/"
+    ],
+    "yamal.kp.ru": [
+      "https://news.google.com/rss/search?q=site:yamal.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "yandex.ru": [
       "https://yandex.ru/adv/news/rss?tag=metrika",
@@ -1586,10 +2070,26 @@
       "https://yandex.ru/blog/fotokonkurs/rss",
       "https://yandex.ru/blog/mapsapi/rss"
     ],
+    "yar.aif.ru": [
+      "https://yar.aif.ru/rss/googlearticles",
+      "https://yar.aif.ru/rss/googlenews"
+    ],
+    "yar.kp.ru": [
+      "https://news.google.com/rss/search?q=site:yar.kp.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "yerkramas.org": [
+      "https://yerkramas.org/rss"
+    ],
     "yesasia.ru": [
       "https://www.yesasia.ru/feed",
       "https://www.yesasia.ru/article/1661847/feed",
       "https://www.yesasia.ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/feed"
+    ],
+    "zabrab75.ru": [
+      "https://news.google.com/rss/search?q=site:zabrab75.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "zaim.com": [
+      "https://zaim.com/feed/"
     ],
     "zainsk-inform.ru": [
       "https://zainsk-inform.ru/rss",
@@ -1607,6 +2107,18 @@
       "https://www.zelenograd.ru/news/rss/all/",
       "https://www.zelenograd.ru/rabota/rss/resume.xml",
       "https://www.zelenograd.ru/rabota/rss/vacancy.xml"
+    ],
+    "zhizn.ru": [
+      "https://news.google.com/rss/search?q=site:zhizn.ru&hl=ru&gl=RU&ceid=RU:ru"
+    ],
+    "znamkaluga.ru": [
+      "https://znamkaluga.ru/feed/"
+    ],
+    "zona.media": [
+      "https://zona.media/rss"
+    ],
+    "zoritabasarana.ru": [
+      "https://news.google.com/rss/search?q=site:zoritabasarana.ru&hl=ru&gl=RU&ceid=RU:ru"
     ],
     "zr.ru": [
       "https://www.zr.ru/rss-news/",

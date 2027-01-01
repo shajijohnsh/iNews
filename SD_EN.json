@@ -1,8 +1,8 @@
 {
   "country_code": "SD",
   "language_code": "EN",
-  "total_domains": 19,
-  "total_feeds": 30,
+  "total_domains": 25,
+  "total_feeds": 36,
   "feeds": {
     "albawaba.com": [
       "https://www.albawaba.com/rss/all",
@@ -13,6 +13,12 @@
       "https://www.albawaba.com/rss/ar-all",
       "https://www.albawaba.com/rss/ar-buzz",
       "https://www.albawaba.com/rss/ar-slideshows"
+    ],
+    "alhamish.com": [
+      "https://news.google.com/rss/search?q=site:alhamish.com&hl=ar&gl=SD&ceid=SD:ar"
+    ],
+    "aljareeda-sd.net": [
+      "https://news.google.com/rss/search?q=site:aljareeda-sd.net&hl=ar&gl=SD&ceid=SD:ar"
     ],
     "alnilin.com": [
       "https://www.alnilin.com/feed"
@@ -45,6 +51,9 @@
     "sudanakhbar.com": [
       "https://www.sudanakhbar.com/feed"
     ],
+    "sudaneseonline.com": [
+      "https://news.google.com/rss/search?q=site:sudaneseonline.com&hl=ar&gl=SD&ceid=SD:ar"
+    ],
     "sudanhorizon.com": [
       "https://sudanhorizon.com/feed/"
     ],
@@ -57,8 +66,17 @@
     "sudanjem.com": [
       "https://sudanjem.com/feed/"
     ],
+    "sudanmotion.com": [
+      "https://news.google.com/rss/search?q=site:sudanmotion.com&hl=en&gl=SD&ceid=SD:en"
+    ],
     "sudannewsgazette.com": [
       "https://sudannewsgazette.com/feed/"
+    ],
+    "sudanow-magazine.net": [
+      "https://news.google.com/rss/search?q=site:sudanow-magazine.net&hl=en&gl=SD&ceid=SD:en"
+    ],
+    "sudansafari24.com": [
+      "https://sudansafari24.com/feed/"
     ],
     "sudantimes.net": [
       "https://sudantimes.net/?feed=rss2",

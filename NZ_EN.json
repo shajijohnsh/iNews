@@ -1,11 +1,14 @@
 {
   "country_code": "NZ",
   "language_code": "EN",
-  "total_domains": 84,
-  "total_feeds": 198,
+  "total_domains": 111,
+  "total_feeds": 225,
   "feeds": {
     "13thfloor.co.nz": [
       "https://13thfloor.co.nz/feed/"
+    ],
+    "1xx.co.nz": [
+      "https://news.google.com/rss/search?q=site:1xx.co.nz&hl=en&gl=NZ&ceid=NZ:en"
     ],
     "ashburtoncourier.co.nz": [
       "https://www.ashburtoncourier.co.nz/feed/"
@@ -20,6 +23,9 @@
       "https://auckland.scoop.co.nz/category/auckland-business-news/feed/",
       "https://auckland.scoop.co.nz/category/auckland-education-news/feed/"
     ],
+    "aucklandnews.net": [
+      "https://news.google.com/rss/search?q=site:aucklandnews.net&hl=en&gl=NZ&ceid=NZ:en"
+    ],
     "blenheimsun.co.nz": [
       "https://blenheimsun.co.nz/feed/"
     ],
@@ -31,6 +37,12 @@
     ],
     "cambridgenews.nz": [
       "https://www.cambridgenews.nz/feed/"
+    ],
+    "chineseherald.co.nz": [
+      "https://news.google.com/rss/search?q=site:chineseherald.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
+    "critic.co.nz": [
+      "https://news.google.com/rss/search?q=site:critic.co.nz&hl=en&gl=NZ&ceid=NZ:en"
     ],
     "devonportflagstaff.co.nz": [
       "https://devonportflagstaff.co.nz/feed/"
@@ -73,6 +85,9 @@
       "https://www.hbrc.govt.nz/our-council/news/rss",
       "https://www.hbrc.govt.nz/our-council/careers/job-vacancies/rss"
     ],
+    "home.nzcity.co.nz": [
+      "https://news.google.com/rss/search?q=site:home.nzcity.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
     "indianweekender.co.nz": [
       "https://feeds2.feedburner.com/IW_TopStories?format=xml"
     ],
@@ -110,6 +125,9 @@
     "mad-daily.com": [
       "https://www.mad-daily.com/feed/"
     ],
+    "malvernnews.co.nz": [
+      "https://news.google.com/rss/search?q=site:malvernnews.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
     "mbie.govt.nz": [
       "https://www.mbie.govt.nz/about/news/rss"
     ],
@@ -119,6 +137,9 @@
     "mpi.govt.nz": [
       "https://www.mpi.govt.nz/news/media-releases/rss",
       "https://www.mpi.govt.nz/consultations/rss"
+    ],
+    "msn.com": [
+      "https://news.google.com/rss/search?q=site:msn.com&hl=en&gl=NZ&ceid=NZ:en"
     ],
     "nbcbayarea.com": [
       "https://www.nbcbayarea.com/news/local/feed/",
@@ -137,16 +158,34 @@
       "https://www.nbr.co.nz/rss.xml",
       "https://www.nbr.co.nz/law/rss"
     ],
+    "neighbourly.co.nz": [
+      "https://news.google.com/rss/search?q=site:neighbourly.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
+    "neuseeland-news.co.nz": [
+      "https://www.neuseeland-news.co.nz/feed/"
+    ],
     "newsroom.co.nz": [
       "https://newsroom.co.nz/feed/",
       "https://newsroom.co.nz/tag/sass-talk-podcast/feed/",
       "https://www.newsroom.co.nz/feed/rss"
     ],
+    "newstalkzb.co.nz": [
+      "https://www.newstalkzb.co.nz/rssfeed"
+    ],
     "niwa.co.nz": [
       "https://niwa.co.nz/news-and-publications/news/rss.xml"
     ],
+    "nzbusiness.co.nz": [
+      "https://nzbusiness.co.nz/feed"
+    ],
+    "nzcatholic.org.nz": [
+      "https://news.google.com/rss/search?q=site:nzcatholic.org.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
     "nzdoctor.co.nz": [
       "https://www.nzdoctor.co.nz/rss.xml"
+    ],
+    "nzedge.com": [
+      "https://www.nzedge.com/feed/"
     ],
     "nzherald.co.nz": [
       "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/business/?outputType=xml&_website=nzh",
@@ -181,16 +220,31 @@
     "pacificmediacentre.blogspot.com": [
       "http://pacificmediacentre.blogspot.com/feeds/posts/default"
     ],
+    "papamoapost.co.nz": [
+      "https://news.google.com/rss/search?q=site:papamoapost.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
     "parliament.nz": [
       "https://www.parliament.nz/en/submissionslisting/rss/4456",
       "https://www.parliament.nz/en/highvolumegenericlisting/rss/1667",
       "https://www.parliament.nz/en/channellisting/rss/1447/0cae94d4-4194-4266-84a4-28229a7e62a2"
     ],
+    "pctimes.co.nz": [
+      "https://news.google.com/rss/search?q=site:pctimes.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
     "ponsonbynews.co.nz": [
       "https://ponsonbynews.co.nz/blogs/news.atom"
     ],
+    "punjabiherald.co.nz": [
+      "https://www.punjabiherald.co.nz/blog-feed.xml"
+    ],
     "raglanchronicle.co.nz": [
       "https://www.raglanchronicle.co.nz/feed/"
+    ],
+    "rangitoto-observer.co.nz": [
+      "https://rangitoto-observer.co.nz/feed/"
+    ],
+    "regionalnews.kiwi": [
+      "https://news.google.com/rss/search?q=site:regionalnews.kiwi&hl=en&gl=NZ&ceid=NZ:en"
     ],
     "rnz.co.nz": [
       "https://www.rnz.co.nz/rss/national.xml",
@@ -199,6 +253,9 @@
     "rss.nzherald.co.nz": [
       "https://rss.nzherald.co.nz/rss/xml/nzhtsrsscid_000000698.xml",
       "http://rss.nzherald.co.nz/rss/xml/nzhrsscid_000000003.xml"
+    ],
+    "samoatimes.co.nz": [
+      "https://www.samoatimes.co.nz/feed/"
     ],
     "sciencemediacentre.co.nz": [
       "https://www.sciencemediacentre.co.nz/feed/",
@@ -218,12 +275,21 @@
       "https://www.stuff.co.nz/rss/national/politics",
       "https://www.stuff.co.nz/rss/sport/league"
     ],
+    "sunlive.co.nz": [
+      "https://news.google.com/rss/search?q=site:sunlive.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
+    "teawamutu.nz": [
+      "https://news.google.com/rss/search?q=site:teawamutu.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
     "theatreview.org.nz": [
       "https://www.theatreview.org.nz/feed/",
       "https://www.theatreview.org.nz/feed/reviews-region"
     ],
     "thebeacon.co.nz": [
       "https://thebeacon.co.nz/feed/"
+    ],
+    "theconversation.com": [
+      "https://news.google.com/rss/search?q=site:theconversation.com&hl=en&gl=NZ&ceid=NZ:en"
     ],
     "theinformer.co.nz": [
       "https://theinformer.co.nz/feed/"
@@ -240,8 +306,17 @@
       "https://www.times.co.nz/feed/",
       "https://www.times.co.nz/zh/feed/"
     ],
+    "tvnz.co.nz": [
+      "https://news.google.com/rss/search?q=site:tvnz.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
+    "vervemagazine.co.nz": [
+      "https://www.vervemagazine.co.nz/feed/"
+    ],
     "voxy.co.nz": [
       "http://www.voxy.co.nz/popular/feed"
+    ],
+    "waateanews.com": [
+      "https://waateanews.com/feed/"
     ],
     "waihekegulfnews.co.nz": [
       "https://waihekegulfnews.co.nz/feed/",
@@ -250,9 +325,15 @@
     "waikato.ac.nz": [
       "https://www.waikato.ac.nz/news-opinion/rss.xml"
     ],
+    "wairoastar.co.nz": [
+      "https://news.google.com/rss/search?q=site:wairoastar.co.nz&hl=en&gl=NZ&ceid=NZ:en"
+    ],
     "wellington.scoop.co.nz": [
       "https://wellington.scoop.co.nz/?feed=rss2",
       "https://wellington.scoop.co.nz/?cat=6062&feed=rss2"
+    ],
+    "wpn.co.nz": [
+      "https://news.google.com/rss/search?q=site:wpn.co.nz&hl=en&gl=NZ&ceid=NZ:en"
     ],
     "www.ejiltalk.org": [
       "https://www.ejiltalk.org/feed/"

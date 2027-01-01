@@ -1,11 +1,23 @@
 {
   "country_code": "PE",
   "language_code": "ES",
-  "total_domains": 45,
-  "total_feeds": 121,
+  "total_domains": 98,
+  "total_feeds": 176,
   "feeds": {
+    "accesoperu.com": [
+      "https://news.google.com/rss/search?q=site:accesoperu.com&hl=es-419&gl=PE&ceid=PE:es"
+    ],
     "agroperu.pe": [
       "https://www.agroperu.pe/feed/"
+    ],
+    "ahora.com.pe": [
+      "https://ahora.com.pe/feed.xml"
+    ],
+    "americatv.com.pe": [
+      "https://www.americatv.com.pe/feed"
+    ],
+    "andina.pe": [
+      "https://news.google.com/rss/search?q=site:andina.pe&hl=es-419&gl=PE&ceid=PE:es"
     ],
     "buenazo.pe": [
       "https://buenazo.pe/rss/home.xml"
@@ -13,10 +25,16 @@
     "businessempresarial.com.pe": [
       "https://www.businessempresarial.com.pe/feed/"
     ],
+    "canaln.pe": [
+      "https://canaln.pe/feed"
+    ],
     "caretas.pe": [
       "https://caretas.pe/feed/",
       "https://caretas.pe/feed/atom/",
       "https://caretas.pe/pagina-de-ejemplo/feed/"
+    ],
+    "chaski.pe": [
+      "https://news.google.com/rss/search?q=site:chaski.pe&hl=es-419&gl=PE&ceid=PE:es"
     ],
     "chequeado.com": [
       "https://chequeado.com/feed/",
@@ -43,9 +61,22 @@
     "cosas.pe": [
       "https://cosas.pe/feed/"
     ],
+    "cronicaviva.com.pe": [
+      "https://cronicaviva.com.pe/feed/",
+      "https://www.cronicaviva.com.pe/feed/"
+    ],
+    "cusconoticias.com": [
+      "https://cusconoticias.com/feed/"
+    ],
+    "denganche.com": [
+      "https://denganche.com/feed/"
+    ],
     "depor.com": [
       "https://depor.com/arcio/rss/",
       "https://depor.com/arc/outboundfeeds/rss/?outputType=xml"
+    ],
+    "diarioahora.pe": [
+      "https://diarioahora.pe/feed/"
     ],
     "diariocorreo.pe": [
       "https://diariocorreo.pe/arcio/rss/",
@@ -53,16 +84,43 @@
       "https://diariocorreo.pe/arcio/rss/category/edicion/arequipa/",
       "https://diariocorreo.pe/feeds/?outputType=fb-instant-article"
     ],
+    "diariodechimbote.com": [
+      "https://diariodechimbote.com/feed/"
+    ],
+    "diariodelcusco.pe": [
+      "https://diariodelcusco.pe/feed/"
+    ],
     "diarioelpueblo.com.pe": [
       "https://diarioelpueblo.com.pe/index.php/feed/",
       "https://diarioelpueblo.com.pe/feed/"
+    ],
+    "diariohoy.com.pe": [
+      "https://www.diariohoy.com.pe/feed/"
+    ],
+    "diariolaprensaperu.pe": [
+      "https://diariolaprensaperu.pe/feed/"
+    ],
+    "diarionoticias.pe": [
+      "https://www.diarionoticias.pe/feed/"
+    ],
+    "diariosinfronteras.com.pe": [
+      "https://diariosinfronteras.com.pe/feed/"
+    ],
+    "diariouno.pe": [
+      "https://diariouno.pe/feed/"
     ],
     "diariovoces.com.pe": [
       "https://diariovoces.com.pe/feed/",
       "https://www.diariovoces.com.pe/feed"
     ],
+    "elbocon.pe": [
+      "https://news.google.com/rss/search?q=site:elbocon.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
     "elbuho.pe": [
       "https://elbuho.pe/feed/"
+    ],
+    "elchino.pe": [
+      "https://elchino.pe/feed/"
     ],
     "elcomercio.pe": [
       "https://elcomercio.pe/arcio/rss/",
@@ -70,6 +128,18 @@
       "https://elcomercio.pe/arcio/google-news-feed/category/peru/",
       "https://elcomercio.pe/arcio/rss/category/tecnologia/actualidad/",
       "https://elcomercio.pe/arc/outboundfeeds/google-news-feed/category/peru/?outputType=xml"
+    ],
+    "elmen.pe": [
+      "https://elmen.pe/feed/"
+    ],
+    "elperfil.pe": [
+      "https://elperfil.pe/feed/"
+    ],
+    "elperuano.com.pe": [
+      "https://news.google.com/rss/search?q=site:elperuano.com.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
+    "elperuano.pe": [
+      "https://news.google.com/rss/search?q=site:elperuano.pe&hl=es-419&gl=PE&ceid=PE:es"
     ],
     "elpopular.pe": [
       "https://elpopular.pe/rss/home.xml",
@@ -81,10 +151,28 @@
       "https://elpopular.pe/rss/mundo.xml",
       "https://elpopular.pe/rss/vida.xml"
     ],
+    "elpueblo.com.pe": [
+      "https://elpueblo.com.pe/feed/"
+    ],
+    "elregionalpiura.com.pe": [
+      "https://news.google.com/rss/search?q=site:elregionalpiura.com.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
+    "enlinea.pe": [
+      "https://enlinea.pe/feed/"
+    ],
     "exitosanoticias.pe": [
       "https://exitosanoticias.pe/v1/feed/",
       "https://www.exitosanoticias.pe/feed/",
       "https://www.exitosanoticias.pe/radio-en-vivo-2020/feed/"
+    ],
+    "expreso.com.pe": [
+      "https://news.google.com/rss/search?q=site:expreso.com.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
+    "futbolperuano.com": [
+      "https://www.futbolperuano.com/rss/"
+    ],
+    "gacetaucayalina.com": [
+      "https://www.gacetaucayalina.com/feed"
     ],
     "gestion.pe": [
       "https://gestion.pe/arcio/rss/",
@@ -94,14 +182,35 @@
     "gob.pe": [
       "https://www.gob.pe/busquedas.rss"
     ],
+    "jornada.com.pe": [
+      "https://jornada.com.pe/feed/"
+    ],
+    "lahora.pe": [
+      "https://lahora.pe/feed/"
+    ],
+    "laindustriadechiclayo.pe": [
+      "https://news.google.com/rss/search?q=site:laindustriadechiclayo.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
+    "lalupa.pe": [
+      "https://lalupa.pe/rss/"
+    ],
+    "larazon.pe": [
+      "https://news.google.com/rss/search?q=site:larazon.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
     "larepublica.pe": [
       "https://larepublica.pe/rss/home.xml",
       "https://larepublica.pe/rss/home.xml?outputType=rss",
       "https://larepublica.pe/rss/tecnologia.xml",
       "https://larepublica.pe/noticiasfeed.xml?outputType=rss"
     ],
+    "latina.pe": [
+      "https://news.google.com/rss/search?q=site:latina.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
     "latinanoticias.pe": [
       "https://latinanoticias.pe/feed"
+    ],
+    "libero.pe": [
+      "https://libero.pe/rss/home.xml"
     ],
     "mdstrm.com": [
       "https://mdstrm.com/feeds/5faaeb72f92d7b07dfe10181/5fc5333947f8e307d60dd3fc",
@@ -119,11 +228,26 @@
     "noticias.laiglesiadejesucristo.org": [
       "https://noticias.laiglesiadejesucristo.org/rss"
     ],
+    "notiperu.com.pe": [
+      "https://www.notiperu.com.pe/rss/rss.aspx?ch=1318"
+    ],
     "ojo-publico.com": [
       "https://ojo-publico.com/rss.xml"
     ],
+    "ojo.pe": [
+      "https://ojo.pe/arc/outboundfeeds/rss/?outputType=xml"
+    ],
+    "ovacion.pe": [
+      "https://ovacion.pe/rss.xml"
+    ],
+    "panamericana.pe": [
+      "https://panamericana.pe/noticias.xml"
+    ],
     "pe.usembassy.gov": [
       "https://pe.usembassy.gov/feed/"
+    ],
+    "peru.com": [
+      "https://news.google.com/rss/search?q=site:peru.com&hl=es-419&gl=PE&ceid=PE:es"
     ],
     "peru21.pe": [
       "https://peru21.pe/arcio/rss/",
@@ -134,8 +258,26 @@
       "https://peru21.pe/feeds/?outputType=fb-instant-article",
       "https://peru21.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml"
     ],
+    "peruinforma.com": [
+      "https://www.peruinforma.com/feed/"
+    ],
+    "perupress.com": [
+      "https://perupress.com/feed/"
+    ],
     "portalinnova.cl": [
       "https://portalinnova.cl/feed/"
+    ],
+    "pregon.com.pe": [
+      "https://news.google.com/rss/search?q=site:pregon.com.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
+    "prensaregional.pe": [
+      "https://prensaregional.pe/feed/"
+    ],
+    "proycontra.com.pe": [
+      "https://proycontra.com.pe/rss.xml"
+    ],
+    "radionacional.com.pe": [
+      "https://radionacional.com.pe/feed/"
     ],
     "rpp.pe": [
       "https://rpp.pe/rss",
@@ -143,11 +285,24 @@
       "https://rpp.pe/feed/blog/el-cuarto-de-seiya",
       "https://rpp.pe/feed/blog/mas-consolas"
     ],
+    "surnoticias.com": [
+      "https://surnoticias.com/?format=feed&type=rss",
+      "https://surnoticias.com/?format=feed&type=atom"
+    ],
+    "terra.com.pe": [
+      "https://terra.com.pe/rss.xml"
+    ],
     "tnews.com.pe": [
       "https://tnews.com.pe/feed/"
     ],
+    "todosport.pe": [
+      "https://todosport.pe/feed/"
+    ],
     "trome.com": [
       "https://trome.com/arc/outboundfeeds/rss/?outputType=xml"
+    ],
+    "trujilloinforma.com": [
+      "https://trujilloinforma.com/feed/"
     ],
     "ulima.edu.pe": [
       "https://www.ulima.edu.pe/rss.xml",
@@ -165,6 +320,12 @@
     "viapais.com.ar": [
       "https://viapais.com.ar/arcio/rss/",
       "https://viapais.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+    ],
+    "voz.pe": [
+      "https://news.google.com/rss/search?q=site:voz.pe&hl=es-419&gl=PE&ceid=PE:es"
+    ],
+    "wayka.pe": [
+      "https://wayka.pe/feed/"
     ],
     "willax.pe": [
       "https://willax.pe/feed"

@@ -1,8 +1,8 @@
 {
   "country_code": "SK",
   "language_code": "SK",
-  "total_domains": 264,
-  "total_feeds": 589,
+  "total_domains": 267,
+  "total_feeds": 592,
   "feeds": {
     "24hod.sk": [
       "https://www.24hod.sk/rss/24hod.xml"
@@ -48,6 +48,9 @@
     "autozurnal.com": [
       "https://autozurnal.com/feed",
       "https://www.autozurnal.com/feed"
+    ],
+    "bakurier.sk": [
+      "https://news.google.com/rss/search?q=site:bakurier.sk&hl=sk&gl=SK&ceid=SK:sk"
     ],
     "bbonline.sk": [
       "https://bbonline.sk/feed/",
@@ -731,6 +734,12 @@
     ],
     "trnavak.sk": [
       "https://www.trnavak.sk/rss"
+    ],
+    "tv7.sk": [
+      "https://tv7.sk/feed/"
+    ],
+    "tvnitricka.sk": [
+      "https://tvnitricka.sk/feed/"
     ],
     "tyzden.sk": [
       "https://www.tyzden.sk/feed/"

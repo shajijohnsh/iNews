@@ -1,9 +1,12 @@
 {
   "country_code": "SN",
   "language_code": "EN",
-  "total_domains": 32,
-  "total_feeds": 56,
+  "total_domains": 41,
+  "total_feeds": 65,
   "feeds": {
+    "a221.net": [
+      "https://news.google.com/rss/search?q=site:a221.net&hl=fr&gl=SN&ceid=SN:fr"
+    ],
     "actusen.sn": [
       "https://actusen.sn/feed/"
     ],
@@ -22,11 +25,23 @@
     "dakarmidi.net": [
       "https://dakarmidi.net/feed/"
     ],
+    "digital24.tv": [
+      "https://news.google.com/rss/search?q=site:digital24.tv&hl=fr&gl=SN&ceid=SN:fr"
+    ],
     "enqueteplus.com": [
       "https://enqueteplus.com/rss.xml"
     ],
+    "foot221.com": [
+      "https://news.google.com/rss/search?q=site:foot221.com&hl=fr&gl=SN&ceid=SN:fr"
+    ],
+    "galsen221.com": [
+      "https://news.google.com/rss/search?q=site:galsen221.com&hl=fr&gl=SN&ceid=SN:fr"
+    ],
     "igfm.sn": [
       "https://www.igfm.sn/feed"
+    ],
+    "jotaay.net": [
+      "https://news.google.com/rss/search?q=site:jotaay.net&hl=fr&gl=SN&ceid=SN:fr"
     ],
     "kewoulo.info": [
       "https://kewoulo.info/feed/"
@@ -55,6 +70,9 @@
     "metrodakar.net": [
       "https://www.metrodakar.net/feed/"
     ],
+    "mourides.info": [
+      "https://news.google.com/rss/search?q=site:mourides.info&hl=en&gl=SN&ceid=SN:en"
+    ],
     "ndarinfo.com": [
       "https://www.ndarinfo.com/xml/atom.xml",
       "https://www.ndarinfo.com/xml/syndication.rss"
@@ -69,6 +87,9 @@
     ],
     "rts.sn": [
       "http://www.rts.sn/feed/"
+    ],
+    "sendigital.org": [
+      "https://news.google.com/rss/search?q=site:sendigital.org&hl=fr&gl=SN&ceid=SN:fr"
     ],
     "senegal7.com": [
       "https://senegal7.com/feed/"
@@ -103,6 +124,9 @@
     "teranganews.sn": [
       "https://teranganews.sn/feed/"
     ],
+    "timisactu.net": [
+      "https://news.google.com/rss/search?q=site:timisactu.net&hl=fr&gl=SN&ceid=SN:fr"
+    ],
     "vipeoples.net": [
       "https://www.vipeoples.net/xml/atom.xml",
       "https://www.vipeoples.net/xml/syndication.rss"
@@ -123,6 +147,9 @@
     "xalimasn.com": [
       "https://xalimasn.com/feed/",
       "https://xalimasn.com/web-stories/feed/"
+    ],
+    "xibar.net": [
+      "https://news.google.com/rss/search?q=site:xibar.net&hl=fr&gl=SN&ceid=SN:fr"
     ]
   }
 }

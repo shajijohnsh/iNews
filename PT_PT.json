@@ -1,8 +1,8 @@
 {
   "country_code": "PT",
   "language_code": "PT",
-  "total_domains": 314,
-  "total_feeds": 643,
+  "total_domains": 351,
+  "total_feeds": 680,
   "feeds": {
     "24.sapo.pt": [
       "https://24.sapo.pt/feed",
@@ -37,8 +37,14 @@
     "almadense.sapo.pt": [
       "https://almadense.sapo.pt/feed/"
     ],
+    "almeirinense.com": [
+      "https://www.almeirinense.com/feed/"
+    ],
     "altominho.tv": [
       "https://www.altominho.tv/site/feed/"
+    ],
+    "alvorada.pt": [
+      "https://news.google.com/rss/search?q=site:alvorada.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "ambientemagazine.com": [
       "https://www.ambientemagazine.com/feed/"
@@ -49,8 +55,14 @@
     "asbeiras.pt": [
       "https://www.asbeiras.pt/feed/"
     ],
+    "auniao.com": [
+      "https://news.google.com/rss/search?q=site:auniao.com&hl=pt&gl=PT&ceid=PT:pt"
+    ],
     "auto-drive.pt": [
       "https://auto-drive.pt/feed/"
+    ],
+    "autogear.pt": [
+      "https://autogear.pt/feed/"
     ],
     "autonews.pt": [
       "https://www.autonews.pt/feed/"
@@ -58,6 +70,9 @@
     "autosport.pt": [
       "https://www.autosport.pt/feed/",
       "https://www.autosport.pt/feed/atom/"
+    ],
+    "avante.pt": [
+      "https://news.google.com/rss/search?q=site:avante.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "averdade.com": [
       "https://averdade.com/feed/"
@@ -179,8 +194,17 @@
       "https://www.diariocoimbra.pt/feed/",
       "https://www.diariocoimbra.pt/rss"
     ],
+    "diariodetrasosmontes.com": [
+      "https://www.diariodetrasosmontes.com/feed/rss.xml"
+    ],
     "diariodistrito.sapo.pt": [
       "https://diariodistrito.sapo.pt/feed/"
+    ],
+    "diariodominho.pt": [
+      "https://news.google.com/rss/search?q=site:diariodominho.pt&hl=pt&gl=PT&ceid=PT:pt"
+    ],
+    "diarioviseu.pt": [
+      "https://www.diarioviseu.pt/feed/"
     ],
     "digitaldevizela.com": [
       "https://www.digitaldevizela.com/feeds/posts/default"
@@ -194,9 +218,15 @@
       "https://www.dnoticias.pt/rss/pais.xml",
       "https://www.dnoticias.pt/rss/casos-do-dia.xml"
     ],
+    "dre.pt": [
+      "https://news.google.com/rss/search?q=site:dre.pt&hl=pt&gl=PT&ceid=PT:pt"
+    ],
     "e-global.pt": [
       "https://e-global.pt/feed/",
       "https://e-global.pt/feed/atom/"
+    ],
+    "eco.sapo.pt": [
+      "https://eco.sapo.pt/feed/"
     ],
     "edepoisdos30.blogs.sapo.pt": [
       "https://edepoisdos30.blogs.sapo.pt/data/atom",
@@ -207,6 +237,9 @@
       "https://eixos.com.br/tag/industria-naval/feed/",
       "https://eixos.com.br/videos-e-podcasts/feed/",
       "https://eixos.com.br/videos-e-podcasts/ao-vivo/feed/"
+    ],
+    "emfoco.pt": [
+      "https://emfoco.pt/feed/"
     ],
     "emotionsinbeiras.blogs.sapo.pt": [
       "https://emotionsinbeiras.blogs.sapo.pt/data/atom",
@@ -246,6 +279,9 @@
     "expresso.pt": [
       "https://feeds.feedburner.com/tribuna-ultimas",
       "http://feeds.feedburner.com/expresso-geral"
+    ],
+    "expressodasnove.pt": [
+      "https://news.google.com/rss/search?q=site:expressodasnove.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "famashow.pt": [
       "https://famashow.pt/feed/"
@@ -365,6 +401,9 @@
     "ihmt.unl.pt": [
       "https://www.ihmt.unl.pt/feed/"
     ],
+    "imediato.pt": [
+      "https://www.imediato.pt/feed/"
+    ],
     "infarmed.pt": [
       "https://www.infarmed.pt/web/infarmed/rss-agenda/-/asset_publisher/p30dUPCgMZh6/rss",
       "https://www.infarmed.pt/web/infarmed/rss-alertas/-/asset_publisher/grlvtkM7UJK8/rss",
@@ -391,8 +430,14 @@
       "https://jamachadosemterra.blogs.sapo.pt/data/atom",
       "https://jamachadosemterra.blogs.sapo.pt/data/rss"
     ],
+    "jb.pt": [
+      "https://www.jb.pt/feed/"
+    ],
     "jm-madeira.pt": [
       "https://www.jm-madeira.pt/rss"
+    ],
+    "jornalaguarda.com": [
+      "https://news.google.com/rss/search?q=site:jornalaguarda.com&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "jornalc.pt": [
       "https://jornalc.pt/feed/"
@@ -411,6 +456,9 @@
     "jornaldocentro.pt": [
       "https://www.jornaldocentro.pt/feed/"
     ],
+    "jornaldofundao.pt": [
+      "https://news.google.com/rss/search?q=site:jornaldofundao.pt&hl=pt&gl=PT&ceid=PT:pt"
+    ],
     "jornaldosclassicos.com": [
       "https://www.jornaldosclassicos.com/feed/"
     ],
@@ -427,6 +475,12 @@
       "https://jornaleconomico.sapo.pt/categoria/je-podcasts/talk-the-tax/feed/",
       "https://jornaleconomico.sapo.pt/categoria/je-podcasts/a-arte-da-guerra/feed/",
       "https://jornaleconomico.sapo.pt/categoria/je-podcasts/a-quem-de-direito/feed/"
+    ],
+    "jornalnordeste.com": [
+      "https://jornalnordeste.com/rss.xml"
+    ],
+    "jornaltorrejano.pt": [
+      "https://news.google.com/rss/search?q=site:jornaltorrejano.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "k3f3w3f8.blogs.sapo.pt": [
       "https://k3f3w3f8.blogs.sapo.pt/data/atom",
@@ -475,6 +529,9 @@
     "marketeer.sapo.pt": [
       "https://marketeer.sapo.pt/feed/"
     ],
+    "mdb.pt": [
+      "https://mdb.pt/rss.xml"
+    ],
     "megahits.fm": [
       "https://megahits.fm/rssfeed"
     ],
@@ -485,6 +542,9 @@
       "https://misteriosdomundo.org/feed/",
       "https://misteriosdomundo.org/feed/atom/",
       "https://misteriosdomundo.org/web-stories/feed/"
+    ],
+    "motociclismo.pt": [
+      "https://motociclismo.pt/feed/"
     ],
     "motojornal.pt": [
       "https://motojornal.pt/feed/"
@@ -532,8 +592,14 @@
     "noticias.up.pt": [
       "https://noticias.up.pt/feed/"
     ],
+    "noticiasdeaveiro.pt": [
+      "https://news.google.com/rss/search?q=site:noticiasdeaveiro.pt&hl=pt&gl=PT&ceid=PT:pt"
+    ],
     "noticiasdecoimbra.pt": [
       "https://www.noticiasdecoimbra.pt/feed/"
+    ],
+    "noticiasdefatima.pt": [
+      "https://news.google.com/rss/search?q=site:noticiasdefatima.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "noticiasdeviseu.com": [
       "https://www.noticiasdeviseu.com/feed/"
@@ -556,6 +622,9 @@
     "ointerior.pt": [
       "https://ointerior.pt/feed/"
     ],
+    "oje.pt": [
+      "https://news.google.com/rss/search?q=site:oje.pt&hl=pt&gl=PT&ceid=PT:pt"
+    ],
     "olharesdelisboa.pt": [
       "https://olharesdelisboa.pt/feed/"
     ],
@@ -569,8 +638,14 @@
       "https://www.oliberal.com/cmlink/clube-do-remo-oliberal-com-1.420347",
       "https://www.oliberal.com/cmlink/cultura-oliberal-com-1.332278"
     ],
+    "oln.pt": [
+      "https://oln.pt/feed/"
+    ],
     "ominho.pt": [
       "https://ominho.pt/feed/"
+    ],
+    "omirante.pt": [
+      "https://news.google.com/rss/search?q=site:omirante.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "onfm.pt": [
       "https://onfm.pt/feed/"
@@ -578,9 +653,15 @@
     "oportomosense.com": [
       "https://oportomosense.com/feed/"
     ],
+    "opovofamalicense.com": [
+      "https://news.google.com/rss/search?q=site:opovofamalicense.com&hl=pt&gl=PT&ceid=PT:pt"
+    ],
     "oquevoulerhoje.blogs.sapo.pt": [
       "https://oquevoulerhoje.blogs.sapo.pt/data/atom",
       "https://oquevoulerhoje.blogs.sapo.pt/data/rss"
+    ],
+    "orio.pt": [
+      "https://news.google.com/rss/search?q=site:orio.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "osetubalense.com": [
       "https://osetubalense.com/feed/"
@@ -588,6 +669,9 @@
     "otakupt.com": [
       "https://www.otakupt.com/feed/",
       "https://www.otakupt.com/web-stories/feed/"
+    ],
+    "ovarnews.pt": [
+      "https://www.ovarnews.pt/feed/"
     ],
     "ovilaverdense.pt": [
       "https://ovilaverdense.pt/feed/"
@@ -601,6 +685,9 @@
     "phcsoftware.com": [
       "https://phcsoftware.com/feed/",
       "https://phcsoftware.com/web-stories/feed/"
+    ],
+    "pnn.pt": [
+      "https://news.google.com/rss/search?q=site:pnn.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "policiajudiciaria.pt": [
       "https://www.policiajudiciaria.pt/feed/"
@@ -666,11 +753,20 @@
       "https://www.razaoautomovel.com/feed/",
       "https://www.razaoautomovel.com/etiqueta/auto-radio-podcast/feed/"
     ],
+    "readmetro.com": [
+      "https://news.google.com/rss/search?q=site:readmetro.com&hl=pt&gl=PT&ceid=PT:pt"
+    ],
+    "reconquista.pt": [
+      "https://news.google.com/rss/search?q=site:reconquista.pt&hl=pt&gl=PT&ceid=PT:pt"
+    ],
     "record.pt": [
       "https://www.record.pt/rss"
     ],
     "regiao-sul.pt": [
       "https://regiao-sul.pt/feed"
+    ],
+    "regiaoderiomaior.pt": [
+      "https://news.google.com/rss/search?q=site:regiaoderiomaior.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "revistamonet.globo.com": [
       "https://pox.globo.com/rss/monet/",
@@ -681,6 +777,9 @@
     ],
     "rna.ao": [
       "https://rna.ao/rna.ao/feed/"
+    ],
+    "rodaviva.pt": [
+      "https://rodaviva.pt/feed/"
     ],
     "rr.pt": [
       "https://rr.pt/rssfeed-ultimas",
@@ -709,6 +808,9 @@
     "salaodejogos.net": [
       "https://salaodejogos.net/feed/"
     ],
+    "semanariotransmontano.com": [
+      "https://www.semanariotransmontano.com/feed/"
+    ],
     "setemargens.com": [
       "https://setemargens.com/feed/"
     ],
@@ -721,6 +823,9 @@
     ],
     "sic.pt": [
       "https://sic.pt/feed/"
+    ],
+    "soberaniadopovo.pt": [
+      "https://news.google.com/rss/search?q=site:soberaniadopovo.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "sol.sapo.pt": [
       "https://sol.sapo.pt/nos-e-eles-podcast/feed/"
@@ -759,6 +864,9 @@
     ],
     "terraruiva.pt": [
       "http://www.terraruiva.pt/feed/"
+    ],
+    "terrasdoave.pt": [
+      "https://news.google.com/rss/search?q=site:terrasdoave.pt&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "timeout.pt": [
       "https://www.timeout.pt/lisboa/pt/blog/feed.rss"
@@ -802,6 +910,9 @@
     ],
     "visao.pt": [
       "https://visao.pt/feed/"
+    ],
+    "vozdapovoa.com": [
+      "https://news.google.com/rss/search?q=site:vozdapovoa.com&hl=pt&gl=PT&ceid=PT:pt"
     ],
     "vozdocampo.pt": [
       "https://vozdocampo.pt/feed",

@@ -1,8 +1,8 @@
 {
   "country_code": "PL",
   "language_code": "PL",
-  "total_domains": 586,
-  "total_feeds": 1550,
+  "total_domains": 599,
+  "total_feeds": 1563,
   "feeds": {
     "24kato.pl": [
       "https://www.24kato.pl/najnowsze.xml"
@@ -13,6 +13,9 @@
     ],
     "40ton.net": [
       "https://40ton.net/feed/"
+    ],
+    "adeste.org": [
+      "https://adeste.org/feed/"
     ],
     "allaboutmusic.pl": [
       "https://allaboutmusic.pl/feed/"
@@ -282,6 +285,9 @@
       "https://blog.deon.pl/tag/bog/feed/",
       "https://blog.deon.pl/tag/codziennosc/feed/"
     ],
+    "dfkschlesien.pl": [
+      "https://dfkschlesien.pl/feed/"
+    ],
     "dietetycy.org.pl": [
       "https://dietetycy.org.pl/feed/"
     ],
@@ -443,6 +449,9 @@
       "https://www.farmer.pl/rss/energia.xml",
       "https://www.farmer.pl/rss/fakty.xml"
     ],
+    "feeds.feedburner.com": [
+      "http://feeds.feedburner.com/wPolitycepl"
+    ],
     "film.dziennik.pl": [
       "https://film.dziennik.pl/.feed"
     ],
@@ -473,8 +482,14 @@
     "fina.gov.pl": [
       "https://fina.gov.pl/feed/"
     ],
+    "finwire.pl": [
+      "https://finwire.pl/artykuly/feed.xml"
+    ],
     "focus.pl": [
       "https://www.focus.pl/feed"
+    ],
+    "fokus.media.pl": [
+      "https://fokus.media.pl/feed/"
     ],
     "forbes.pl": [
       "https://www.forbes.pl/.feed",
@@ -868,6 +883,9 @@
     "madeinwm.pl": [
       "https://madeinwm.pl/feed/"
     ],
+    "magazynkaszuby.pl": [
+      "https://magazynkaszuby.pl/feed/"
+    ],
     "magazynszum.pl": [
       "https://magazynszum.pl/feed/"
     ],
@@ -945,6 +963,9 @@
     ],
     "mojanorwegia.pl": [
       "https://www.mojanorwegia.pl/rss/index.html"
+    ],
+    "mojestrone.com": [
+      "https://news.google.com/rss/search?q=site:mojestrone.com&hl=pl&gl=PL&ceid=PL:pl"
     ],
     "money.pl": [
       "https://www.money.pl/rss/",
@@ -1513,6 +1534,9 @@
       "https://www.rp.pl/rss/671-prawo",
       "https://www.rp.pl/rss_main?unknown-old-rss="
     ],
+    "rss.dziennik.pl": [
+      "http://rss.dziennik.pl/Dziennik-PL/"
+    ],
     "rss.forsal.pl": [
       "http://rss.forsal.pl/Forsal"
     ],
@@ -1594,6 +1618,12 @@
       "https://podlasie24.pl//atom/diecezja-siedlecka.xml",
       "https://podlasie24.pl/atom/z-zycia-kosciola.xml",
       "https://podlasie24.pl/atom/sport.xml"
+    ],
+    "siemiatycze.com.pl": [
+      "https://news.google.com/rss/search?q=site:siemiatycze.com.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "slaskaopinia.pl": [
+      "https://slaskaopinia.pl/rss"
     ],
     "slawno.naszemiasto.pl": [
       "https://slawno.naszemiasto.pl/rss/artykuly/1026.xml",
@@ -1757,6 +1787,9 @@
       "https://www.telepolis.pl/rss",
       "https://www.telepolis.pl/rss/news.php"
     ],
+    "tenpoznan.pl": [
+      "https://tenpoznan.pl/feed/"
+    ],
     "teologiapolityczna.pl": [
       "https://teologiapolityczna.pl/home/rss"
     ],
@@ -1842,6 +1875,9 @@
     ],
     "tygodnik.interia.pl": [
       "https://tygodnik.interia.pl/feed"
+    ],
+    "tygodnikpowszechny.pl": [
+      "https://www.tygodnikpowszechny.pl/rss.xml"
     ],
     "umb.edu.pl": [
       "https://www.umb.edu.pl/rss/konferencje_i_zjazdy.xml",
@@ -2725,6 +2761,9 @@
     ],
     "zyciepabianic.pl": [
       "https://www.zyciepabianic.pl/feed/artykuly.html"
+    ],
+    "zyciewarszawy.pl": [
+      "https://zyciewarszawy.pl/rss_main"
     ]
   }
 }

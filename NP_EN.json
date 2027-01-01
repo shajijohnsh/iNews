@@ -1,11 +1,35 @@
 {
   "country_code": "NP",
   "language_code": "EN",
-  "total_domains": 11,
-  "total_feeds": 11,
+  "total_domains": 39,
+  "total_feeds": 40,
   "feeds": {
+    "aarthiknews.com": [
+      "https://news.google.com/rss/search?q=site:aarthiknews.com&hl=ne&gl=NP&ceid=NP:ne"
+    ],
+    "arghakhanchi.com": [
+      "https://arghakhanchi.com/feed/"
+    ],
+    "bizshala.com": [
+      "https://news.google.com/rss/search?q=site:bizshala.com&hl=ne&gl=NP&ceid=NP:ne"
+    ],
+    "chitawan.com": [
+      "https://news.google.com/rss/search?q=site:chitawan.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "cricnepal.com": [
+      "https://news.google.com/rss/search?q=site:cricnepal.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "enewsbureau.com": [
+      "https://news.google.com/rss/search?q=site:enewsbureau.com&hl=ne&gl=NP&ceid=NP:ne"
+    ],
     "english.onlinekhabar.com": [
       "https://english.onlinekhabar.com/feed"
+    ],
+    "epaperhimalayadarpan.com": [
+      "https://news.google.com/rss/search?q=site:epaperhimalayadarpan.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "himalini.com": [
+      "https://www.himalini.com/feed/"
     ],
     "himalmag.com": [
       "https://www.himalmag.com/rss/"
@@ -19,23 +43,84 @@
     "khabarhub.com": [
       "https://khabarhub.com/feed/"
     ],
+    "khojsamachar.com": [
+      "https://khojsamachar.com/feed/"
+    ],
+    "merolagani.com": [
+      "https://news.google.com/rss/search?q=site:merolagani.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "myrepublica.com": [
+      "https://myrepublica.com/feeds"
+    ],
     "myrepublica.nagariknetwork.com": [
       "https://news.google.com/rss/search?q=site:myrepublica.nagariknetwork.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "nagariknews.nagariknetwork.com": [
+      "https://news.google.com/rss/search?q=site:nagariknews.nagariknetwork.com&hl=ne&gl=NP&ceid=NP:ne"
+    ],
+    "nepal90.com": [
+      "https://news.google.com/rss/search?q=site:nepal90.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "nepalipaisa.com": [
+      "https://news.google.com/rss/search?q=site:nepalipaisa.com&hl=en&gl=NP&ceid=NP:en"
     ],
     "nepalitimes.com": [
       "https://nepalitimes.com/feed"
     ],
+    "nepalmonitor.com": [
+      "https://nepalmonitor.com/feed/"
+    ],
+    "nepalnews.net": [
+      "https://news.google.com/rss/search?q=site:nepalnews.net&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "nepalpress.com": [
+      "https://nepalpress.com/feed/"
+    ],
+    "newbusinessage.com": [
+      "https://newbusinessage.com/rss/"
+    ],
+    "news24nepal.com": [
+      "https://www.news24nepal.com/feed"
+    ],
+    "onlinemajdoor.com": [
+      "https://news.google.com/rss/search?q=site:onlinemajdoor.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "peoplesreview.com.np": [
+      "https://peoplesreview.com.np/feed/"
+    ],
+    "radiosagarmatha.org.np": [
+      "https://news.google.com/rss/search?q=site:radiosagarmatha.org.np&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "rajdhani.com.np": [
+      "https://rajdhani.com.np/feed/"
+    ],
+    "recordnepal.com": [
+      "https://news.google.com/rss/search?q=site:recordnepal.com&hl=en&gl=NP&ceid=NP:en"
+    ],
     "risingnepaldaily.com": [
       "https://risingnepaldaily.com/rss"
+    ],
+    "sajhakhel.com": [
+      "https://www.sajhakhel.com/feeds/posts/default",
+      "https://www.sajhakhel.com/feeds/posts/default?alt=rss"
     ],
     "saptahik.com.np": [
       "https://saptahik.com.np/rss"
     ],
+    "sharesansar.com": [
+      "https://news.google.com/rss/search?q=site:sharesansar.com&hl=en&gl=NP&ceid=NP:en"
+    ],
     "spotlightnepal.com": [
       "https://www.spotlightnepal.com/feed"
     ],
+    "telegraphnepal.com": [
+      "https://www.telegraphnepal.com/feed/"
+    ],
     "thehimalayantimes.com": [
       "https://news.google.com/rss/search?q=site:thehimalayantimes.com&hl=en&gl=NP&ceid=NP:en"
+    ],
+    "timeandupdate.com": [
+      "https://news.google.com/rss/search?q=site:timeandupdate.com&hl=en&gl=NP&ceid=NP:en"
     ]
   }
 }

@@ -1,9 +1,12 @@
 {
   "country_code": "PT",
   "language_code": "EN",
-  "total_domains": 13,
-  "total_feeds": 24,
+  "total_domains": 17,
+  "total_feeds": 28,
   "feeds": {
+    "algarvedailynews.com": [
+      "https://news.google.com/rss/search?q=site:algarvedailynews.com&hl=en&gl=PT&ceid=PT:en"
+    ],
     "autosport.pt": [
       "https://www.autosport.pt/feed/",
       "https://www.autosport.pt/feed/atom/"
@@ -34,6 +37,9 @@
     "pcguia.pt": [
       "https://www.pcguia.pt/feed/"
     ],
+    "portugalresident.com": [
+      "https://www.portugalresident.com/feed/"
+    ],
     "regiaodeleiria.pt": [
       "https://www.regiaodeleiria.pt/podcasts/feed/",
       "https://www.regiaodeleiria.pt/podcast/programa/antes-que-seja-tarde/feed/",
@@ -44,6 +50,12 @@
     ],
     "sabado.pt": [
       "https://www.sabado.pt/rss"
+    ],
+    "thebrit.co.uk": [
+      "https://news.google.com/rss/search?q=site:thebrit.co.uk&hl=en&gl=PT&ceid=PT:en"
+    ],
+    "theportugalnews.com": [
+      "https://www.theportugalnews.com/rss"
     ],
     "vert-mag.com": [
       "https://vert-mag.com/feed"

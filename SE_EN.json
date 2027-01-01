@@ -1,9 +1,12 @@
 {
   "country_code": "SE",
   "language_code": "EN",
-  "total_domains": 79,
-  "total_feeds": 182,
+  "total_domains": 117,
+  "total_feeds": 220,
   "feeds": {
+    "24kalmar.se": [
+      "https://24kalmar.se/atom.xml"
+    ],
     "8sidor.se": [
       "https://8sidor.se/feed/"
     ],
@@ -19,6 +22,9 @@
       "https://rss.aftonbladet.se/rss2/small/collections?tags=sweden-s-news-in-english",
       "https://rss.aftonbladet.se/rss2/small/pages/sections/sportbladet"
     ],
+    "akersbergakanalen.se": [
+      "https://www.akersbergakanalen.se/atom.xml"
+    ],
     "alekuriren.se": [
       "https://www.alekuriren.se/feed/"
     ],
@@ -27,6 +33,9 @@
       "https://www.allehanda.se/feeds/feed.xml",
       "https://www.allehanda.se/feeds/feed.xml?via=rss-autodiscovery",
       "https://www.allehanda.se/ettan.xml"
+    ],
+    "annonsmarknan.se": [
+      "https://news.google.com/rss/search?q=site:annonsmarknan.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "arbetarbladet.se": [
       "https://www.arbetarbladet.se/feeds/feed.xml"
@@ -42,6 +51,9 @@
     ],
     "barometern.se": [
       "https://www.barometern.se/feeds/feed.xml"
+    ],
+    "basblekinge.se": [
+      "https://news.google.com/rss/search?q=site:basblekinge.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "bblat.se": [
       "https://www.bblat.se/feeds/feed.xml"
@@ -89,6 +101,9 @@
     "di.se": [
       "https://www.di.se/rss"
     ],
+    "dinlt.se": [
+      "https://news.google.com/rss/search?q=site:dinlt.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "dn.se": [
       "https://www.dn.se/rss/",
       "https://www.dn.se/rss/debatt/",
@@ -96,6 +111,9 @@
       "https://www.dn.se/rss/ledare/",
       "https://www.dn.se/rss/ekonomi/",
       "https://www.dn.se/rss/om/dn-podcast/"
+    ],
+    "e-pages.dk": [
+      "https://news.google.com/rss/search?q=site:e-pages.dk&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "ekuriren.se": [
       "https://www.ekuriren.se/nyheter/rss/",
@@ -122,8 +140,17 @@
     "falkopingstidning.se": [
       "https://www.falkopingstidning.se/feeds/feed.xml?via=rss-autodiscovery"
     ],
+    "finansportalen.se": [
+      "https://news.google.com/rss/search?q=site:finansportalen.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "flamman.se": [
       "https://www.flamman.se/feed/"
+    ],
+    "folkbladet.nu": [
+      "https://news.google.com/rss/search?q=site:folkbladet.nu&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "folkbladet.se": [
+      "https://news.google.com/rss/search?q=site:folkbladet.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "friatider.se": [
       "https://www.friatider.se/rss.xml"
@@ -136,6 +163,9 @@
     ],
     "gp.se": [
       "https://www.gp.se/?rss="
+    ],
+    "haboportalen.se": [
+      "https://haboportalen.se/feed/index.rss"
     ],
     "hd.se": [
       "https://www.hd.se/feeds/feed.xml?via=rss-autodiscovery",
@@ -153,15 +183,27 @@
       "https://hoglandsnytt.se/feed/",
       "http://www.hoglandsnytt.se/feed/"
     ],
+    "jamtlandstidning.se": [
+      "https://news.google.com/rss/search?q=site:jamtlandstidning.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "jnytt.se": [
+      "https://news.google.com/rss/search?q=site:jnytt.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "jp.se": [
       "https://www.jp.se/feeds/feed.xml",
       "https://www.jp.se/feeds/feed.xml?via=rss-autodiscovery"
+    ],
+    "kalmarposten.se": [
+      "https://news.google.com/rss/search?q=site:kalmarposten.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "kkuriren.se": [
       "https://www.kkuriren.se/nyheter/rss/",
       "https://www.kkuriren.se/sport/rss/",
       "https://kkuriren.se/rss/nyheter",
       "https://www.kkuriren.se/rss/nyheter"
+    ],
+    "knallebladet.se": [
+      "https://news.google.com/rss/search?q=site:knallebladet.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "kristianstadsbladet.se": [
       "https://www.kristianstadsbladet.se/feed",
@@ -170,8 +212,17 @@
     "kt-kuriren.se": [
       "https://www.kt-kuriren.se/feeds/feed.xml"
     ],
+    "kt.se": [
+      "https://news.google.com/rss/search?q=site:kt.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "kuriren.nu": [
       "https://www.kuriren.nu/noje/rss/"
+    ],
+    "linkopingsposten.se": [
+      "https://news.google.com/rss/search?q=site:linkopingsposten.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "lokaltidningen.nu": [
+      "https://news.google.com/rss/search?q=site:lokaltidningen.nu&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "lt.se": [
       "https://www.lt.se/feed",
@@ -192,6 +243,9 @@
     "mariestadstidningen.se": [
       "https://www.mariestadstidningen.se/feeds/feed.xml"
     ],
+    "mittosteraker.se": [
+      "https://news.google.com/rss/search?q=site:mittosteraker.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "na.se": [
       "https://www.na.se/feed",
       "https://www.na.se/feeds/feed.xml",
@@ -200,6 +254,9 @@
     ],
     "nlt.se": [
       "https://www.nlt.se/feeds/feed.xml"
+    ],
+    "nordsverige.se": [
+      "https://news.google.com/rss/search?q=site:nordsverige.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "norrahalland.se": [
       "https://norrahalland.se/feed/"
@@ -210,6 +267,9 @@
       "https://www.norran.se/feed/hockeybloggen/",
       "https://www.norran.se/feed/noje-kultur/",
       "https://www.norran.se/feed/sport/"
+    ],
+    "norrkopingsmagazinet.se": [
+      "https://news.google.com/rss/search?q=site:norrkopingsmagazinet.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "nsd.se": [
       "https://nsd.se/rss",
@@ -228,6 +288,9 @@
     "nyheteridag.se": [
       "https://nyheteridag.se/feed/",
       "https://nyheteridag.se/feed/atom/"
+    ],
+    "nyhetsdatabasen.se": [
+      "https://news.google.com/rss/search?q=site:nyhetsdatabasen.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "nynashamnsposten.se": [
       "https://www.nynashamnsposten.se/feeds/feed.xml"
@@ -262,8 +325,14 @@
     "sla.se": [
       "https://www.sla.se/feed/"
     ],
+    "smalandsnaringsliv.se": [
+      "https://news.google.com/rss/search?q=site:smalandsnaringsliv.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "smalanningen.se": [
       "https://www.smalanningen.se/feeds/feed.xml?via=rss-autodiscovery"
+    ],
+    "smbt.se": [
+      "https://news.google.com/rss/search?q=site:smbt.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "smp.se": [
       "https://www.smp.se/feed",
@@ -278,20 +347,38 @@
       "https://sn.se/rss/nyheter",
       "https://www.sn.se/rss/nyheter"
     ],
+    "sportal.se": [
+      "https://news.google.com/rss/search?q=site:sportal.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "st.nu": [
       "https://www.st.nu/feed",
       "https://www.st.nu/feeds/feed.xml",
       "https://www.st.nu/feeds/feed.xml?via=rss-autodiscovery",
       "https://www.st.nu/ettan.xml"
     ],
+    "stockholmdirekt.se": [
+      "https://news.google.com/rss/search?q=site:stockholmdirekt.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "stthuset.com": [
+      "https://news.google.com/rss/search?q=site:stthuset.com&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "svd.se": [
       "https://www.svd.se/feed/articles.rss",
       "https://www.svd.se/?service=rss&type=senastenytt"
+    ],
+    "sverigesradio.se": [
+      "https://news.google.com/rss/search?q=site:sverigesradio.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "sydnarkenytt.se": [
+      "https://news.google.com/rss/search?q=site:sydnarkenytt.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "sydsvenskan.se": [
       "https://www.sydsvenskan.se/feeds/feed.xml?via=rss-autodiscovery",
       "https://www.sydsvenskan.se/feeds/section/sport/feed.xml?via=rss-autodiscovery-section",
       "https://www.sydsvenskan.se/rss/senastenytt"
+    ],
+    "thelocal.se": [
+      "https://news.google.com/rss/search?q=site:thelocal.se&hl=en&gl=SE&ceid=SE:en"
     ],
     "tidningenharjedalen.se": [
       "https://www.tidningenharjedalen.se/feeds/feed.xml"
@@ -303,10 +390,31 @@
       "https://www.trelleborgsallehanda.se/feed",
       "https://www.trelleborgsallehanda.se/feeds/feed.xml"
     ],
+    "tt.se": [
+      "https://news.google.com/rss/search?q=site:tt.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "tyresonyheter.nu": [
+      "https://news.google.com/rss/search?q=site:tyresonyheter.nu&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "ubro.se": [
+      "https://news.google.com/rss/search?q=site:ubro.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "unt.se": [
       "https://unt.se/rss/lokalt",
       "https://www.unt.se/rss/lokalt",
       "https://www.unt.se/nyheter/uppsala/rss-uppsala/"
+    ],
+    "uppsalanytt.se": [
+      "https://news.google.com/rss/search?q=site:uppsalanytt.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "varldenidag.se": [
+      "https://news.google.com/rss/search?q=site:varldenidag.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "vasterastidning.se": [
+      "https://news.google.com/rss/search?q=site:vasterastidning.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "vasterbottningen.se": [
+      "https://news.google.com/rss/search?q=site:vasterbottningen.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "vastgotabladet.se": [
       "https://www.vastgotabladet.se/feeds/feed.xml"
@@ -317,11 +425,17 @@
     "vf.se": [
       "https://www.vf.se/feed/"
     ],
+    "viityreso.se": [
+      "https://news.google.com/rss/search?q=site:viityreso.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "vimmerbytidning.se": [
       "https://www.vimmerbytidning.se/nyheter/rss/",
       "https://www.vimmerbytidning.se/sport/rss/",
       "https://vimmerbytidning.se/rss/nyheter",
       "https://www.vimmerbytidning.se/rss/nyheter"
+    ],
+    "vk.se": [
+      "https://news.google.com/rss/search?q=site:vk.se&hl=sv&gl=SE&ceid=SE:sv"
     ],
     "vlt.se": [
       "https://www.vlt.se/feed",

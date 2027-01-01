@@ -1,8 +1,8 @@
 {
   "country_code": "RS",
   "language_code": "SR",
-  "total_domains": 181,
-  "total_feeds": 458,
+  "total_domains": 205,
+  "total_feeds": 483,
   "feeds": {
     "013info.rs": [
       "https://013info.rs/feed/"
@@ -38,6 +38,9 @@
     ],
     "beforeafter.rs": [
       "https://www.beforeafter.rs/feed/"
+    ],
+    "belami.rs": [
+      "https://belami.rs/feed/"
     ],
     "benchmark.rs": [
       "https://benchmark.rs/feed/",
@@ -157,6 +160,9 @@
       "https://www.glas-javnosti.rs/rss/137",
       "https://www.glas-javnosti.rs/rss/138"
     ],
+    "glasamerike.net": [
+      "https://www.glasamerike.net/api/"
+    ],
     "glassumadije.rs": [
       "https://www.glassumadije.rs/feed/"
     ],
@@ -226,6 +232,9 @@
     "istinomer.rs": [
       "https://www.istinomer.rs/feed/"
     ],
+    "jefimija.tv": [
+      "https://jefimija.tv/feed/"
+    ],
     "jugmedia.rs": [
       "https://jugmedia.rs/feed/"
     ],
@@ -233,6 +242,9 @@
       "https://www.juznevesti.com/feed/",
       "https://www.juznevesti.com/politika/feed/",
       "https://www.juznevesti.com/Politika/index.sr.rss"
+    ],
+    "kikindske.rs": [
+      "https://kikindske.rs/feed/"
     ],
     "kragujevacke.rs": [
       "http://www.kragujevacke.rs/rss/Aktuelno/",
@@ -293,6 +305,9 @@
       "https://meridiansport.rs/tenis/natalija-stevanovic-pliskova-vimbldon-blog/feed/",
       "https://meridiansport.rs/tenis/vimbldon-blog-luka-nikolic-novak-djokovic/feed/"
     ],
+    "mfa.gov.rs": [
+      "https://mfa.gov.rs/rss.xml"
+    ],
     "mod.gov.rs": [
       "https://www.mod.gov.rs/rss.php"
     ],
@@ -340,6 +355,9 @@
     "nedeljnik.rs": [
       "https://www.nedeljnik.rs/feed/"
     ],
+    "nin.co.rs": [
+      "https://news.google.com/rss/search?q=site:nin.co.rs&hl=sr&gl=RS&ceid=RS:sr"
+    ],
     "nin.rs": [
       "https://www.nin.rs/rss/najnovije"
     ],
@@ -355,12 +373,18 @@
     "novaekonomija.rs": [
       "https://novaekonomija.rs/feed"
     ],
+    "novanasarec.org.rs": [
+      "https://novanasarec.org.rs/feed/"
+    ],
     "novimagazin.rs": [
       "https://novimagazin.rs/api/1.0/feed"
     ],
     "novisad2022.rs": [
       "https://novisad2022.rs/feed/",
       "https://novisad2022.rs/rs/feed/"
+    ],
+    "novosadska.tv": [
+      "https://novosadska.tv/feed/"
     ],
     "novosti.rs": [
       "https://www.novosti.rs/rss/3-Sve%20vesti",
@@ -375,12 +399,18 @@
     "nshronika.rs": [
       "https://www.nshronika.rs/feed/"
     ],
+    "nspm.rs": [
+      "https://www.nspm.rs/component/option,com_bca-rss-syndicator/feed_id,1/"
+    ],
     "nsuzivo.rs": [
       "https://nsuzivo.rs/feed",
       "https://nsuzivo.rs/blog/feed",
       "https://nsuzivo.rs/blog/aleksa-tojcic-brojke-ne-lazu/feed",
       "https://nsuzivo.rs/blog/aleksa-tojcic-izraelsko-palestinska-kvadratura-kruga/feed",
       "https://nsuzivo.rs/blog/aleksa-grubesic-antisrpski-sentiment-dokumentarnog-filma-ja-aleksandar-drzavni-gambit/feed"
+    ],
+    "ntv.rs": [
+      "https://ntv.rs/feed/"
     ],
     "oblakodermagazin.rs": [
       "https://www.oblakodermagazin.rs/feed/"
@@ -407,6 +437,10 @@
       "https://pancevac-online.rs/feed/",
       "https://www.pancevac-online.rs/feed/"
     ],
+    "pannonrtv.com": [
+      "https://pannonrtv.com/feed",
+      "https://pannonrtv.com/rss.xml"
+    ],
     "pcpress.rs": [
       "https://pcpress.rs/feed/"
     ],
@@ -429,6 +463,9 @@
     "radiomagnum.rs": [
       "https://radiomagnum.rs/feed/"
     ],
+    "radiostoplus.com": [
+      "https://www.radiostoplus.com/feed/"
+    ],
     "republika.rs": [
       "https://www.republika.rs/rss/biznis",
       "https://www.republika.rs/rss/elita-8-farma-8",
@@ -438,6 +475,12 @@
       "https://www.republika.rs/rss/lifestyle/zena",
       "https://www.republika.rs/rss/najnovije-vesti",
       "https://www.republika.rs/rss/putovanja"
+    ],
+    "rs.n1info.com": [
+      "https://news.google.com/rss/search?q=site:rs.n1info.com&hl=sr&gl=RS&ceid=RS:sr"
+    ],
+    "rtcaribrod.rs": [
+      "https://rtcaribrod.rs/sr/feed/"
     ],
     "rtk.co.rs": [
       "https://rtk.co.rs/feed/",
@@ -453,6 +496,9 @@
       "https://www.rts.rs/vesti/rss/681/vreme.html",
       "https://www.rts.rs/vesti/rss/8/kultura.html"
     ],
+    "rtv-vranje.rs": [
+      "https://rtv-vranje.rs/feed/"
+    ],
     "rtv.rs": [
       "https://www.rtv.rs/blog/5kazanje/feed/entries/rss",
       "https://www.rtv.rs/blog/AleksandarBrkic/feed/entries/rss",
@@ -463,8 +509,17 @@
       "https://www.rtv.rs/blog/MiroslavIlic/feed/entries/rss",
       "https://www.rtv.rs/blog/RadeMacet/feed/entries/rss"
     ],
+    "rtvbor.rs": [
+      "https://rtvbor.rs/feed/"
+    ],
+    "rtvkraljevo.com": [
+      "https://rtvkraljevo.com/feed/"
+    ],
     "rtvparacin.rs": [
       "https://rtvparacin.rs/feed/"
+    ],
+    "sabac.tv": [
+      "https://sabac.tv/feed.xml"
     ],
     "sajam.rs": [
       "https://sajam.rs/feed/"
@@ -491,6 +546,9 @@
     "sk.rs": [
       "http://www.sk.rs/forum/external.php?type=RSS2"
     ],
+    "slobodnaevropa.org": [
+      "https://www.slobodnaevropa.org/api/"
+    ],
     "sloga.org.rs": [
       "https://sloga.org.rs/feed/",
       "https://sloga.org.rs/category/blog/feed/",
@@ -502,6 +560,9 @@
     "sportklub.n1info.rs": [
       "https://sportklub.n1info.rs/feed/"
     ],
+    "sportskacentrala.com": [
+      "https://www.sportskacentrala.com/feed/"
+    ],
     "srbija.gov.rs": [
       "https://www.srbija.gov.rs/rss/",
       "https://www.srbija.gov.rs/rss/?change_lang=cr"
@@ -509,6 +570,9 @@
     "story.rs": [
       "https://www.story.rs/feed",
       "https://www.story.rs/rss"
+    ],
+    "studiob.rs": [
+      "https://studiob.rs/feed/"
     ],
     "suboticke.rs": [
       "https://suboticke.rs/feed/"
@@ -533,6 +597,15 @@
     "telegraf.rs": [
       "https://www.telegraf.rs/rss",
       "https://www.telegraf.rs/rss/vesti"
+    ],
+    "tv5.rs": [
+      "https://www.tv5.rs/sitemap.rss"
+    ],
+    "tvl.rs": [
+      "https://www.tvl.rs/feed/"
+    ],
+    "tvpirot.rs": [
+      "https://tvpirot.rs/rss.xml"
     ],
     "tvzonaplus.rs": [
       "http://tvzonaplus.rs/feed/"

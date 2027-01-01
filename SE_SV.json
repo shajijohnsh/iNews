@@ -1,20 +1,53 @@
 {
   "country_code": "SE",
   "language_code": "SV",
-  "total_domains": 345,
-  "total_feeds": 731,
+  "total_domains": 401,
+  "total_feeds": 790,
   "feeds": {
+    "24blekinge.se": [
+      "https://24blekinge.se/feed/"
+    ],
+    "24emmaboda.se": [
+      "https://www.24emmaboda.se/feed/"
+    ],
+    "24halmstad.se": [
+      "https://www.24halmstad.se/feed/"
+    ],
+    "24kristianstad.se": [
+      "https://24kristianstad.se/feed/"
+    ],
+    "24malmo.se": [
+      "https://24malmo.se/feed/"
+    ],
+    "24nybro.se": [
+      "https://24nybro.se/feed/"
+    ],
+    "24trelleborg.se": [
+      "https://24trelleborg.se/feed/"
+    ],
+    "24uppsala.se": [
+      "https://www.24uppsala.se/feed/"
+    ],
     "8sidor.se": [
       "https://8sidor.se/feed/"
     ],
+    "affarsnyttnorr.se": [
+      "https://affarsnyttnorr.se/feed/"
+    ],
     "affarsvarlden.se": [
       "https://www.affarsvarlden.se/rss.xml"
+    ],
+    "aip.nu": [
+      "https://aip.nu/feed/"
     ],
     "aktuellhallbarhet.se": [
       "https://www.aktuellhallbarhet.se/rss.xml"
     ],
     "aktuellsakerhet.se": [
       "https://www.aktuellsakerhet.se/feed/"
+    ],
+    "alingsastidning.se": [
+      "https://www.alingsastidning.se/rss"
     ],
     "allehanda.se": [
       "https://www.allehanda.se/feed",
@@ -48,6 +81,9 @@
     "blt.se": [
       "https://www.blt.se/feed",
       "https://www.blt.se/feeds/feed.xml"
+    ],
+    "bohuslaningen.se": [
+      "https://www.bohuslaningen.se/rss"
     ],
     "bon.se": [
       "https://www.bon.se/rss/"
@@ -120,6 +156,9 @@
     ],
     "dagenssamhalle.se": [
       "https://www.dagenssamhalle.se/rss.xml"
+    ],
+    "dagensvimmerby.se": [
+      "https://www.dagensvimmerby.se/RSS/RSS.aspx"
     ],
     "dagligvarunytt.se": [
       "https://www.dagligvarunytt.se/rss.xml"
@@ -233,6 +272,9 @@
     "freeride.se": [
       "https://www.freeride.se/feed/"
     ],
+    "fri-kopenskap.se": [
+      "https://www.fri-kopenskap.se/xml/rss2/articles"
+    ],
     "fz.se": [
       "https://www.fz.se/feeds/forum",
       "https://www.fz.se/feeds/nyheter"
@@ -265,8 +307,20 @@
     "gp.se": [
       "https://www.gp.se/?rss="
     ],
+    "hallandsposten.se": [
+      "https://www.hallandsposten.se/rss"
+    ],
+    "hallekis.com": [
+      "https://news.google.com/rss/search?q=site:hallekis.com&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "haninge.se": [
       "https://www.haninge.se/evenemang-master/rss/"
+    ],
+    "harrydaposten.se": [
+      "https://www.harrydaposten.se/rss"
+    ],
+    "hbwebben.se": [
+      "https://hbwebben.se/feed/"
     ],
     "hd.se": [
       "https://www.hd.se/feeds/feed.xml?via=rss-autodiscovery",
@@ -288,6 +342,12 @@
       "https://www.hemhyra.se/rss/lokalt",
       "https://www.hemhyra.se/rss/riks"
     ],
+    "hemmetsvan.se": [
+      "https://news.google.com/rss/search?q=site:hemmetsvan.se&hl=sv&gl=SE&ceid=SE:sv"
+    ],
+    "hn.se": [
+      "https://www.hn.se/rss"
+    ],
     "hockeysverige.se": [
       "https://hockeysverige.se/feed"
     ],
@@ -299,6 +359,9 @@
     ],
     "innebandymagazinet.se": [
       "https://innebandymagazinet.se/feed/"
+    ],
+    "internationalen.se": [
+      "https://internationalen.se/feed/"
     ],
     "intra.kth.se": [
       "https://intra.kth.se/?rss=navigation"
@@ -339,6 +402,9 @@
     "kingsizemag.se": [
       "https://www.kingsizemag.se/feed/"
     ],
+    "klt.nu": [
+      "https://www.klt.nu/feeds/feed.xml"
+    ],
     "kristianstad.se": [
       "https://www.kristianstad.se/4.51ff2c9318bfb1e10057133/12.51ff2c9318bfb1e10057145.portlet?state=rss&sv.contenttype=text%2Fxml%3Bcharset%3DUTF-8"
     ],
@@ -346,9 +412,18 @@
       "https://www.kristianstadsbladet.se/feed",
       "https://www.kristianstadsbladet.se/feeds/feed.xml"
     ],
+    "kristinehamnsaktuellt.se": [
+      "https://www.kristinehamnsaktuellt.se/feed/"
+    ],
     "kultmagasin.se": [
       "https://kultmagasin.se/rss",
       "https://www.kultmagasin.se/feed/"
+    ],
+    "kungalvsposten.se": [
+      "https://www.kungalvsposten.se/rss"
+    ],
+    "kungsbackaposten.se": [
+      "https://www.kungsbackaposten.se/rss"
     ],
     "kuriren.nu": [
       "https://www.kuriren.nu/noje/rss/"
@@ -356,15 +431,27 @@
     "kyrkanstidning.se": [
       "https://www.kyrkanstidning.se/rss"
     ],
+    "laholmstidning.se": [
+      "https://laholmstidning.se/feed/"
+    ],
     "lakemedelsvarlden.se": [
       "https://www.lakemedelsvarlden.se/feed/"
+    ],
+    "landskronadirekt.com": [
+      "https://www.landskronadirekt.com/feed/"
     ],
     "lantbruksnytt.se": [
       "https://lantbruksnytt.se/feed/"
     ],
+    "lerumstidning.se": [
+      "https://www.lerumstidning.se/rss"
+    ],
     "lifesciencesweden.se": [
       "https://www.lifesciencesweden.se/xml/rss2/articles",
       "https://www.lifesciencesweden.se/xml/rss2/jobs"
+    ],
+    "lindenytt.com": [
+      "https://lindenytt.com/feed/"
     ],
     "ljusdalsposten.se": [
       "https://www.ljusdalsposten.se/feeds/feed.xml"
@@ -405,6 +492,9 @@
     "marcusoscarsson.se": [
       "https://marcusoscarsson.se/feed/"
     ],
+    "markbladet.se": [
+      "https://markbladet.se/feed/"
+    ],
     "market.se": [
       "https://www.market.se/rss.xml"
     ],
@@ -413,6 +503,9 @@
     ],
     "medarbetarwebben.lu.se": [
       "https://www.medarbetarwebben.lu.se/calendar/rss"
+    ],
+    "mellerudsnyheter.se": [
+      "https://www.mellerudsnyheter.se/rss"
     ],
     "metromode.se": [
       "https://metromode.se/home/feed/",
@@ -425,6 +518,9 @@
       "https://mitti.se/feed/",
       "https://www.mitti.se/feed.xml?f=rss&c=vk",
       "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c"
+    ],
+    "molndalsposten.se": [
+      "https://www.molndalsposten.se/rss"
     ],
     "moratidning.se": [
       "https://www.moratidning.se/feeds/feed.xml"
@@ -446,6 +542,9 @@
     "musikindustrin.se": [
       "https://www.musikindustrin.se/feed/"
     ],
+    "mvt.se": [
+      "https://www.mvt.se/rss"
+    ],
     "na.se": [
       "https://www.na.se/feed",
       "https://www.na.se/feeds/feed.xml",
@@ -464,6 +563,9 @@
       "https://www.norran.se/feed/hockeybloggen/",
       "https://www.norran.se/feed/noje-kultur/",
       "https://www.norran.se/feed/sport/"
+    ],
+    "norrteljetidning.se": [
+      "https://www.norrteljetidning.se/feeds/feed.xml"
     ],
     "nsd.se": [
       "https://nsd.se/rss",
@@ -494,6 +596,9 @@
       "https://nyheter.ki.se/rss/ki-front-page-news",
       "https://nyheter.ki.se/rss/ki-front-page-events"
     ],
+    "nyheter24.se": [
+      "https://rss.nyheter24.se/"
+    ],
     "nyhetsbyranjarva.se": [
       "https://www.nyhetsbyranjarva.se/feed/"
     ],
@@ -513,6 +618,12 @@
       "https://www.op.se/feeds/feed.xml?via=rss-autodiscovery",
       "https://www.op.se/ettan.xml"
     ],
+    "osp.nu": [
+      "https://osp.nu/feed/"
+    ],
+    "partilletidning.se": [
+      "https://www.partilletidning.se/rss"
+    ],
     "pitea.se": [
       "https://www.pitea.se/rss/aktuellt/"
     ],
@@ -530,12 +641,19 @@
       "https://polisen.se/aktuellt/rss/blekinge/press-rss---blekinge/",
       "https://polisen.se/aktuellt/rss/dalarna/handelser-rss---dalarna/"
     ],
+    "pressen.se": [
+      "https://www.pressen.se/rss.php?topp=alla",
+      "https://www.pressen.se/rss.php?topp=Nyheter"
+    ],
     "privataaffarer.se": [
       "https://www.privataaffarer.se/feed/",
       "https://www.privataaffarer.se/rss.xml"
     ],
     "proletaren.se": [
       "https://proletaren.se/feed/"
+    ],
+    "pt.se": [
+      "https://www.pt.se/rss"
     ],
     "qx.se": [
       "https://www.qx.se/feed/"
@@ -576,6 +694,12 @@
       "https://rss.aftonbladet.se/rss2/small/pages/sections/nyheter",
       "https://rss.aftonbladet.se/rss2/small/pages/sections/sportbladet"
     ],
+    "ruotsinsuomalainen.com": [
+      "https://www.ruotsinsuomalainen.com/feed/"
+    ],
+    "salaallehanda.com": [
+      "https://www.salaallehanda.com/feeds/feed.xml"
+    ],
     "sbtf.se": [
       "https://sbtf.se/feed/"
     ],
@@ -585,8 +709,14 @@
     "sjofartstidningen.se": [
       "https://www.sjofartstidningen.se/feed/"
     ],
+    "skaraborgsbygden.se": [
+      "https://www.skaraborgsbygden.se/feeds/feed.xml"
+    ],
     "skaraborgsnyheter.se": [
       "https://www.skaraborgsnyheter.se/feed/"
+    ],
+    "skargarden.se": [
+      "https://skargarden.se/feed/"
     ],
     "skd.se": [
       "https://www.skd.se/feed",
@@ -651,15 +781,31 @@
     "sok.se": [
       "https://sok.se/4.1957a5a615000172419259da/12.1957a5a615000172419259e4.portlet?state=rss&sv.contenttype=text%2Fxml%3Bcharset%3DUTF-8"
     ],
+    "sormlandsbygden.se": [
+      "https://sormlandsbygden.se/feed/"
+    ],
     "st.nu": [
       "https://www.st.nu/feed",
       "https://www.st.nu/feeds/feed.xml",
       "https://www.st.nu/feeds/feed.xml?via=rss-autodiscovery",
       "https://www.st.nu/ettan.xml"
     ],
+    "stockholmsfria.se": [
+      "https://www.stockholmsfria.se/feed",
+      "https://www.stockholmsfria.se/rss.xml"
+    ],
+    "stromstadstidning.se": [
+      "https://www.stromstadstidning.se/rss"
+    ],
+    "sttidningen.se": [
+      "https://www.sttidningen.se/rss"
+    ],
     "su.se": [
       "https://www.su.se/cmlink/stockholms-universitet-evenemang-1.10464",
       "https://www.su.se/cmlink/stockholms-universitet-nyheter-1.10462"
+    ],
+    "sundbybergsnytt.se": [
+      "https://www.sundbybergsnytt.se/feed/"
     ],
     "supermiljobloggen.se": [
       "https://supermiljobloggen.se/feed/"
@@ -673,6 +819,9 @@
     ],
     "svenskgolf.se": [
       "https://www.svenskgolf.se/feed/"
+    ],
+    "sverige.nu": [
+      "https://sverige.nu/feed/"
     ],
     "sviv.se": [
       "https://www.sviv.se/feed/"
@@ -739,11 +888,20 @@
       "https://www.trelleborgsallehanda.se/feed",
       "https://www.trelleborgsallehanda.se/feeds/feed.xml"
     ],
+    "trollhattan.com": [
+      "https://news.google.com/rss/search?q=site:trollhattan.com&hl=sv&gl=SE&ceid=SE:sv"
+    ],
     "trollhattan.se": [
       "https://www.trollhattan.se/startsida/NewsRSS/"
     ],
+    "ttela.se": [
+      "https://www.ttela.se/rss"
+    ],
     "tv4.se": [
       "https://www.tv4.se/rss"
+    ],
+    "uddevallaposten.se": [
+      "https://www.uddevallaposten.se/rss.xml"
     ],
     "umu.se": [
       "https://www.umu.se/nyheter/alla-nyheter/rssnews?id=10421080"
@@ -764,6 +922,12 @@
     "vallentunanya.se": [
       "http://vallentunanya.se/feed/"
     ],
+    "vaxjobladet.se": [
+      "https://www.vaxjobladet.se/feeds/feed.xml"
+    ],
+    "vaxjonyheter.se": [
+      "https://www.vaxjonyheter.se/feed/"
+    ],
     "vf.se": [
       "https://www.vf.se/feed/"
     ],
@@ -780,6 +944,9 @@
       "https://www.vibilagare.se/taxonomy/term/1934/feed?alltom-channel-id=1798",
       "https://www.vibilagare.se/taxonomy/term/1941/feed?alltom-channel-id=1798",
       "https://www.vibilagare.se/taxonomy/term/2081/feed?alltom-channel-id=1798"
+    ],
+    "vimmerbyshopping.se": [
+      "https://vimmerbyshopping.se/feed/"
     ],
     "vimmerbytidning.se": [
       "https://www.vimmerbytidning.se/nyheter/rss/",
@@ -801,6 +968,10 @@
     ],
     "warpnews.se": [
       "https://www.warpnews.se/rss/"
+    ],
+    "wighsnews.se": [
+      "https://wighsnews.se/feed/",
+      "https://wighsnews.se/feed/atom/"
     ],
     "www.affarsvarlden.se": [
       "https://www.affarsvarlden.se/rss.xml"

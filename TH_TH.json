@@ -1,8 +1,8 @@
 {
   "country_code": "TH",
   "language_code": "TH",
-  "total_domains": 177,
-  "total_feeds": 288,
+  "total_domains": 195,
+  "total_feeds": 307,
   "feeds": {
     "adaymagazine.com": [
       "https://adaymagazine.com/feed/"
@@ -75,6 +75,9 @@
     "carvariety.com": [
       "https://carvariety.com/feed/"
     ],
+    "ch7.com": [
+      "https://news.google.com/rss/search?q=site:ch7.com&hl=th&gl=TH&ceid=TH:th"
+    ],
     "chiangmainews.co.th": [
       "https://www.chiangmainews.co.th/feed/"
     ],
@@ -136,8 +139,14 @@
     "homeday.co.th": [
       "https://homeday.co.th/feed/"
     ],
+    "hoonsmart.com": [
+      "https://hoonsmart.com/feed"
+    ],
     "infoquest.co.th": [
       "https://www.infoquest.co.th/feed"
+    ],
+    "innnews.co.th": [
+      "https://www.innnews.co.th/feed/"
     ],
     "investerest.co": [
       "https://www.investerest.co/feed/"
@@ -155,19 +164,32 @@
     "kaohoon.com": [
       "https://www.kaohoon.com/feed"
     ],
+    "kapook.com": [
+      "https://news.google.com/rss/search?q=site:kapook.com&hl=th&gl=TH&ceid=TH:th"
+    ],
     "khaosod.co.th": [
       "https://www.khaosod.co.th/feed"
+    ],
+    "khonkaenlink.info": [
+      "https://www.khonkaenlink.info/feed/"
     ],
     "kku.ac.th": [
       "https://eng.kku.ac.th/feed",
       "https://kku.ac.th/en/feed/",
       "https://www.kku.ac.th/th/feed/"
     ],
+    "komchadluek.net": [
+      "https://news.google.com/rss/search?q=site:komchadluek.net&hl=th&gl=TH&ceid=TH:th"
+    ],
     "korseries.com": [
       "https://www.korseries.com/feed/"
     ],
     "lofficielthailand.com": [
       "https://lofficielthailand.com/feed/"
+    ],
+    "lokwannee.com": [
+      "https://www.lokwannee.com/?feed=rss2",
+      "https://www.lokwannee.com/?feed=atom"
     ],
     "marketeeronline.co": [
       "https://marketeeronline.co/feed"
@@ -182,6 +204,9 @@
       "https://www.mcot.net/rss/activity",
       "https://www.mcot.net/rss/information"
     ],
+    "mgronline.com": [
+      "https://mgronline.com/store/rss/index.xml"
+    ],
     "mitihoon.com": [
       "https://www.mitihoon.com/feed/"
     ],
@@ -193,6 +218,9 @@
     ],
     "nakornchiangrainews.com": [
       "https://nakornchiangrainews.com/feed/"
+    ],
+    "nationtv.tv": [
+      "https://news.google.com/rss/search?q=site:nationtv.tv&hl=th&gl=TH&ceid=TH:th"
     ],
     "nectec.or.th": [
       "https://www.nectec.or.th/feed"
@@ -279,6 +307,9 @@
     "salika.co": [
       "https://www.salika.co/feed/"
     ],
+    "sanook.com": [
+      "https://news.google.com/rss/search?q=site:sanook.com&hl=th&gl=TH&ceid=TH:th"
+    ],
     "school.dek-d.com": [
       "https://school.dek-d.com/blog/feed/",
       "https://school.dek-d.com/blog/category/quiz/feed/",
@@ -304,6 +335,15 @@
     "siamrath.co.th": [
       "https://siamrath.co.th/web/index.php?q=rss.xml",
       "https://www.siamrath.co.th/web/index.php?q=rss.xml"
+    ],
+    "siamsport.co.th": [
+      "https://news.google.com/rss/search?q=site:siamsport.co.th&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "siamturakij.com": [
+      "https://siamturakij.com/feed/"
+    ],
+    "smmsport.com": [
+      "https://news.google.com/rss/search?q=site:smmsport.com&hl=th&gl=TH&ceid=TH:th"
     ],
     "spu.ac.th": [
       "https://www.spu.ac.th/feed/"
@@ -350,11 +390,20 @@
       "https://www.thairath.co.th/rss/oversea.xml",
       "https://www.thairath.co.th/rss/pol.xml"
     ],
+    "thanonline.com": [
+      "https://news.google.com/rss/search?q=site:thanonline.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "thansettakij.com": [
+      "https://news.google.com/rss/search?q=site:thansettakij.com&hl=th&gl=TH&ceid=TH:th"
+    ],
     "the101.world": [
       "https://www.the101.world/feed/"
     ],
     "thebuddh.com": [
       "https://thebuddh.com/?feed=rss2"
+    ],
+    "theisaanrecord.co": [
+      "https://theisaanrecord.co/feed/"
     ],
     "thematter.co": [
       "https://thematter.co/feed",
@@ -381,8 +430,14 @@
     "tna.mcot.net": [
       "https://tna.mcot.net/feed"
     ],
+    "tnews.co.th": [
+      "https://news.google.com/rss/search?q=site:tnews.co.th&hl=th&gl=TH&ceid=TH:th"
+    ],
     "transbordernews.in.th": [
       "https://transbordernews.in.th/home/?feed=rss2"
+    ],
+    "true4u.com": [
+      "https://news.google.com/rss/search?q=site:true4u.com&hl=th&gl=TH&ceid=TH:th"
     ],
     "urbancreature.co": [
       "https://urbancreature.co/feed/"

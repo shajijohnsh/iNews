@@ -1,8 +1,8 @@
 {
   "country_code": "SA",
   "language_code": "EN",
-  "total_domains": 33,
-  "total_feeds": 100,
+  "total_domains": 41,
+  "total_feeds": 108,
   "feeds": {
     "aawsat.com": [
       "https://aawsat.com/feed",
@@ -16,6 +16,9 @@
     ],
     "afifnp.com": [
       "https://www.afifnp.com/?feed=rss2"
+    ],
+    "al-bab.com": [
+      "https://al-bab.com/rss.xml"
     ],
     "al-jazirah.com": [
       "https://www.al-jazirah.com/rss/du.xml",
@@ -48,12 +51,18 @@
     "albiladdaily.com": [
       "https://albiladdaily.com/feed/"
     ],
+    "albiladpress.com": [
+      "https://news.google.com/rss/search?q=site:albiladpress.com&hl=ar&gl=SA&ceid=SA:ar"
+    ],
     "aleqt.com": [
       "https://www.aleqt.com/feed/rss_section/frontpage",
       "https://www.aleqt.com/feed/rss_section/aswaq",
       "https://www.aleqt.com/feed/rss_section/online",
       "https://www.aleqt.com/feed/rss_section/realestate",
       "https://www.aleqt.com/feed/rss_section/sport"
+    ],
+    "alhadath.net": [
+      "https://news.google.com/rss/search?q=site:alhadath.net&hl=ar&gl=SA&ceid=SA:ar"
     ],
     "aljamila.com": [
       "https://www.aljamila.com/rss.xml"
@@ -108,6 +117,9 @@
       "https://bab.com/articles/feed",
       "https://bab.com/cars/feed"
     ],
+    "elaph.com": [
+      "https://news.google.com/rss/search?q=site:elaph.com&hl=ar&gl=SA&ceid=SA:ar"
+    ],
     "english.aawsat.com": [
       "https://english.aawsat.com//feed/en-data?xmlns=1"
     ],
@@ -123,6 +135,12 @@
     "graaam.com": [
       "https://www.graaam.com/rss.xml",
       "https://www.graaam.com/atom.xml"
+    ],
+    "kooora.com": [
+      "https://news.google.com/rss/search?q=site:kooora.com&hl=ar&gl=SA&ceid=SA:ar"
+    ],
+    "madhyamam.com": [
+      "https://news.google.com/rss/search?q=site:madhyamam.com&hl=en&gl=SA&ceid=SA:en"
     ],
     "makkahnewspaper.com": [
       "https://makkahnewspaper.com/rss-feed/11",
@@ -165,6 +183,12 @@
       "https://www.spa.gov.sa/rss6.xml",
       "https://www.spa.gov.sa/rss7.xml",
       "https://www.spa.gov.sa/rss8.xml"
+    ],
+    "una-oic.org": [
+      "https://news.google.com/rss/search?q=site:una-oic.org&hl=ar&gl=SA&ceid=SA:ar"
+    ],
+    "uqn.gov.sa": [
+      "https://news.google.com/rss/search?q=site:uqn.gov.sa&hl=ar&gl=SA&ceid=SA:ar"
     ],
     "zawya.com": [
       "https://www.zawya.com/sitemaps/en/rss",

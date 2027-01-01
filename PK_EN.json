@@ -1,11 +1,18 @@
 {
   "country_code": "PK",
   "language_code": "EN",
-  "total_domains": 65,
-  "total_feeds": 234,
+  "total_domains": 98,
+  "total_feeds": 269,
   "feeds": {
     "academiamag.com": [
       "https://academiamag.com/feed/"
+    ],
+    "akhbar-e-jehan.com": [
+      "https://news.google.com/rss/search?q=site:akhbar-e-jehan.com&hl=en&gl=PK&ceid=PK:en"
+    ],
+    "alislam.org": [
+      "https://www.alislam.org/feed/",
+      "https://www.alislam.org/feed/atom/"
     ],
     "amp.scmp.com": [
       "https://www.scmp.com/rss/feed"
@@ -19,6 +26,9 @@
       "https://www.androidpolice.com/tags/community-feed/feed/",
       "https://www.androidpolice.com/applications-games/games/feed/",
       "https://www.androidpolice.com/2018/01/12/facebook-changing-news-feed-bring-closer-people-actually-know-real-life/feed/"
+    ],
+    "apns.com.pk": [
+      "https://news.google.com/rss/search?q=site:apns.com.pk&hl=ur&gl=PK&ceid=PK:ur"
     ],
     "arabnews.pk": [
       "https://www.arabnews.pk/rss.xml"
@@ -39,6 +49,9 @@
     ],
     "aurora.dawn.com": [
       "https://aurora.dawn.com/feeds/blogs/"
+    ],
+    "autoinsightreview.com": [
+      "https://www.autoinsightreview.com/feed/"
     ],
     "blogs.arynews.tv": [
       "https://blogs.arynews.tv/blog/category/latest-blogs/feed",
@@ -79,6 +92,12 @@
       "https://www.brecorder.com/feeds/latest-news",
       "https://www.brecorder.com/feeds/br-research/"
     ],
+    "businessmennews.com": [
+      "https://www.businessmennews.com/feed/"
+    ],
+    "chitralnews.com": [
+      "https://chitralnews.com/feed/"
+    ],
     "cpj.org": [
       "https://cpj.org/news/feed/atom/",
       "https://cpj.org/blog/feed/",
@@ -89,8 +108,17 @@
       "https://cpj.org/pt/feed/atom/",
       "https://cpj.org/ru/feed/atom/"
     ],
+    "dailyasas.com.pk": [
+      "https://dailyasas.com.pk/feed/"
+    ],
+    "dailymeezan.com": [
+      "https://dailymeezan.com/feed/"
+    ],
     "dailyparliamenttimes.com": [
       "https://www.dailyparliamenttimes.com/feed/"
+    ],
+    "dailythepatriot.com": [
+      "https://dailythepatriot.com/feed/"
     ],
     "dailytimes.com.pk": [
       "https://dailytimes.com.pk/blog/world-blog/feed/",
@@ -118,10 +146,22 @@
       "http://blogs.dunyanews.tv/29193/feed/",
       "http://blogs.dunyanews.tv/29862/feed/"
     ],
+    "enews.pk": [
+      "https://www.enews.pk/feed/"
+    ],
     "english.aaj.tv": [
       "https://english.aaj.tv/feeds/news/30309704",
       "https://english.aaj.tv/feeds/news/30318473",
       "https://english.aaj.tv/feeds/blog/"
+    ],
+    "express.com.pk": [
+      "https://news.google.com/rss/search?q=site:express.com.pk&hl=en&gl=PK&ceid=PK:en"
+    ],
+    "factfocus.com": [
+      "https://news.google.com/rss/search?q=site:factfocus.com&hl=en&gl=PK&ceid=PK:en"
+    ],
+    "featurepakistan.com": [
+      "https://featurepakistan.com/feed/"
     ],
     "feeds.mediapost.com": [
       "http://feeds.mediapost.com/email-insider",
@@ -145,6 +185,9 @@
     "globalgovernmentfintech.com": [
       "https://www.globalgovernmentfintech.com/feed/"
     ],
+    "googlynews.tv": [
+      "https://news.google.com/rss/search?q=site:googlynews.tv&hl=ur&gl=PK&ceid=PK:ur"
+    ],
     "islamabadpost.com.pk": [
       "https://islamabadpost.com.pk/feed/"
     ],
@@ -157,6 +200,15 @@
       "https://jang.com.pk/rss/1/105",
       "https://jang.com.pk/rss/1/106",
       "https://jang.com.pk/rss/1/107"
+    ],
+    "karachi.com": [
+      "https://news.google.com/rss/search?q=site:karachi.com&hl=en&gl=PK&ceid=PK:en"
+    ],
+    "lhrtimes.com": [
+      "https://www.lhrtimes.com/feed/"
+    ],
+    "mirpurtimes.com": [
+      "https://www.mirpurtimes.com/feed/"
     ],
     "nation.com.pk": [
       "https://nation.com.pk/feed/",
@@ -171,11 +223,42 @@
     "news.chapman.edu": [
       "https://news.chapman.edu/feed/"
     ],
+    "newsnblogs.com": [
+      "https://newsnblogs.com/feed/"
+    ],
+    "newspakistan.tv": [
+      "https://newspakistan.tv/feed/"
+    ],
+    "onepakistan.com.pk": [
+      "https://news.google.com/rss/search?q=site:onepakistan.com.pk&hl=en&gl=PK&ceid=PK:en"
+    ],
+    "pakistanchristianpost.com": [
+      "https://news.google.com/rss/search?q=site:pakistanchristianpost.com&hl=en&gl=PK&ceid=PK:en"
+    ],
+    "pakistaneconomist.com": [
+      "https://news.google.com/rss/search?q=site:pakistaneconomist.com&hl=en&gl=PK&ceid=PK:en"
+    ],
+    "pakistangulfeconomist.com": [
+      "https://www.pakistangulfeconomist.com/feed/",
+      "https://www.pakistangulfeconomist.com/rsslatest.xml"
+    ],
     "pakistantoday.com.pk": [
       "https://www.pakistantoday.com.pk/feed/"
     ],
+    "paktribune.com": [
+      "https://paktribune.com/feed/"
+    ],
+    "pashtunglobal.com": [
+      "https://pashtunglobal.com/feed"
+    ],
     "pitb.gov.pk": [
       "https://pitb.gov.pk/rss.xml"
+    ],
+    "pnp.com.pk": [
+      "https://pnp.com.pk/feed/"
+    ],
+    "ppinewsagency.com": [
+      "https://news.google.com/rss/search?q=site:ppinewsagency.com&hl=ur&gl=PK&ceid=PK:ur"
     ],
     "profit.pakistantoday.com.pk": [
       "https://profit.pakistantoday.com.pk/feed/"
@@ -200,6 +283,12 @@
       "http://feeds.searchengineland.com/link-week",
       "http://feeds.searchengineland.com/selcolumns"
     ],
+    "seharnews.pk": [
+      "https://news.google.com/rss/search?q=site:seharnews.pk&hl=en&gl=PK&ceid=PK:en"
+    ],
+    "shanakht.com": [
+      "https://news.google.com/rss/search?q=site:shanakht.com&hl=en&gl=PK&ceid=PK:en"
+    ],
     "techjuice.pk": [
       "https://www.techjuice.pk/feed/",
       "https://www.techjuice.pk/category/mobile/feed/"
@@ -212,6 +301,9 @@
       "https://www.thenews.com.pk/rss/2/20",
       "https://www.thenews.com.pk/rss/2/21"
     ],
+    "thepakistaninewspaper.com": [
+      "https://news.google.com/rss/search?q=site:thepakistaninewspaper.com&hl=ur&gl=PK&ceid=PK:ur"
+    ],
     "thepopverse.com": [
       "https://www.thepopverse.com/feed",
       "https://www.thepopverse.com/feed/news",
@@ -221,6 +313,12 @@
       "https://www.thepopverse.com/feed/guides",
       "https://www.thepopverse.com/feed/how-to",
       "https://www.thepopverse.com/feed/interviews"
+    ],
+    "theyouth.com.pk": [
+      "https://theyouth.com.pk/feed/"
+    ],
+    "timesofpakistan.com": [
+      "https://www.timesofpakistan.com/feed/"
     ],
     "travel.economictimes.indiatimes.com": [
       "https://travel.economictimes.indiatimes.com/rss/topstories",
@@ -244,6 +342,9 @@
     ],
     "urdupoint.com": [
       "https://www.urdupoint.com/en/sitemap/news.rss"
+    ],
+    "weeklycuttingedge.com": [
+      "https://weeklycuttingedge.com/feed/"
     ],
     "wst.tv": [
       "https://wst.tv/feed/"

@@ -1,9 +1,12 @@
 {
   "country_code": "OM",
   "language_code": "EN",
-  "total_domains": 8,
-  "total_feeds": 9,
+  "total_domains": 10,
+  "total_feeds": 11,
   "feeds": {
+    "almasar.co": [
+      "https://news.google.com/rss/search?q=site:almasar.co&hl=ar&gl=OM&ceid=OM:ar"
+    ],
     "blackandwhiteoman.com": [
       "https://blackandwhiteoman.com/feed/"
     ],
@@ -13,6 +16,9 @@
     ],
     "muscatdaily.com": [
       "https://news.google.com/rss/search?q=site:muscatdaily.com&hl=en&gl=OM&ceid=OM:en"
+    ],
+    "omanet.om": [
+      "https://news.google.com/rss/search?q=site:omanet.om&hl=en&gl=OM&ceid=OM:en"
     ],
     "omanmagazine.com": [
       "https://omanmagazine.com/feed/"

@@ -1,11 +1,44 @@
 {
   "country_code": "TH",
   "language_code": "EN",
-  "total_domains": 9,
-  "total_feeds": 12,
+  "total_domains": 52,
+  "total_feeds": 55,
   "feeds": {
+    "2bangkok.com": [
+      "https://news.google.com/rss/search?q=site:2bangkok.com&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "90min.com": [
+      "https://www.90min.com/feed"
+    ],
     "art4d.com": [
       "https://art4d.com/feed"
+    ],
+    "asiatimes.com": [
+      "https://asiatimes.com/feed/"
+    ],
+    "bangkokbiznews.com": [
+      "https://news.google.com/rss/search?q=site:bangkokbiznews.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "bangkoknews.net": [
+      "https://news.google.com/rss/search?q=site:bangkoknews.net&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "bangkokpost.com": [
+      "https://news.google.com/rss/search?q=site:bangkokpost.com&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "banmuang.co.th": [
+      "https://news.google.com/rss/search?q=site:banmuang.co.th&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "bday.net": [
+      "https://news.google.com/rss/search?q=site:bday.net&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "ch3plus.com": [
+      "https://news.google.com/rss/search?q=site:ch3plus.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "chiangmaicitylife.com": [
+      "https://news.google.com/rss/search?q=site:chiangmaicitylife.com&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "chiangraitimes.com": [
+      "https://www.chiangraitimes.com/feed/"
     ],
     "ellethailand.com": [
       "https://ellethailand.com/feed/",
@@ -14,25 +47,121 @@
     "fineart-magazine.com": [
       "https://fineart-magazine.com/feed/"
     ],
+    "gimyong.com": [
+      "https://news.google.com/rss/search?q=site:gimyong.com&hl=th&gl=TH&ceid=TH:th"
+    ],
     "gqthailand.com": [
       "https://www.gqthailand.com/feed/"
     ],
     "grandprix.co.th": [
       "https://www.grandprix.co.th/feed/"
     ],
+    "huahintoday.com": [
+      "https://huahintoday.com/feed/"
+    ],
+    "khaosodenglish.com": [
+      "https://news.google.com/rss/search?q=site:khaosodenglish.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "koratdaily.com": [
+      "https://news.google.com/rss/search?q=site:koratdaily.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "mainstand.co.th": [
+      "https://news.google.com/rss/search?q=site:mainstand.co.th&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "mthai.com": [
+      "https://news.google.com/rss/search?q=site:mthai.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "muslimthaipost.com": [
+      "https://news.google.com/rss/search?q=site:muslimthaipost.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "nationthailand.com": [
+      "https://news.google.com/rss/search?q=site:nationthailand.com&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "one31.net": [
+      "https://news.google.com/rss/search?q=site:one31.net&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "pattayamail.com": [
+      "https://news.google.com/rss/search?q=site:pattayamail.com&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "pattayaone.net": [
+      "https://www.pattayaone.net/feed/"
+    ],
+    "pattayapeople.com": [
+      "https://news.google.com/rss/search?q=site:pattayapeople.com&hl=en&gl=TH&ceid=TH:en"
+    ],
     "positioningmag.com": [
       "https://positioningmag.com/feed"
+    ],
+    "pptvhd36.com": [
+      "https://news.google.com/rss/search?q=site:pptvhd36.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "prachataienglish.com": [
+      "https://prachataienglish.com/rss.xml?ref=top_menu"
+    ],
+    "samuitimes.com": [
+      "https://news.google.com/rss/search?q=site:samuitimes.com&hl=en&gl=TH&ceid=TH:en"
     ],
     "sarakadee.com": [
       "https://www.sarakadee.com/video-podcast/feed/",
       "http://www.sarakadee.com/feed/"
     ],
+    "siamnews.com": [
+      "https://news.google.com/rss/search?q=site:siamnews.com&hl=th&gl=TH&ceid=TH:th"
+    ],
     "silpa-mag.com": [
       "https://www.silpa-mag.com/feed"
+    ],
+    "sport.trueid.net": [
+      "https://news.google.com/rss/search?q=site:sport.trueid.net&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "springnews.co.th": [
+      "https://news.google.com/rss/search?q=site:springnews.co.th&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "thaienquirer.com": [
+      "https://news.google.com/rss/search?q=site:thaienquirer.com&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "thaiexaminer.com": [
+      "https://www.thaiexaminer.com/feed/"
+    ],
+    "thailand4.com": [
+      "https://news.google.com/rss/search?q=site:thailand4.com&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "thailandnews.net": [
+      "https://news.google.com/rss/search?q=site:thailandnews.net&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "thaileague.co.th": [
+      "https://news.google.com/rss/search?q=site:thaileague.co.th&hl=en&gl=TH&ceid=TH:en"
+    ],
+    "thaipbs.or.th": [
+      "https://news.google.com/rss/search?q=site:thaipbs.or.th&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "thaipbsworld.com": [
+      "https://news.google.com/rss/search?q=site:thaipbsworld.com&hl=en&gl=TH&ceid=TH:en"
     ],
     "thaiwaysmagazine.com": [
       "https://thaiwaysmagazine.com/?format=feed&type=rss",
       "https://thaiwaysmagazine.com/?format=feed&type=atom"
+    ],
+    "thepattayanews.com": [
+      "https://thepattayanews.com/feed/"
+    ],
+    "thephuketexpress.com": [
+      "https://news.google.com/rss/search?q=site:thephuketexpress.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "thephuketnews.com": [
+      "https://news.google.com/rss/search?q=site:thephuketnews.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "thunhoon.com": [
+      "https://news.google.com/rss/search?q=site:thunhoon.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "tnnthailand.com": [
+      "https://news.google.com/rss/search?q=site:tnnthailand.com&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "topnews.co.th": [
+      "https://news.google.com/rss/search?q=site:topnews.co.th&hl=th&gl=TH&ceid=TH:th"
+    ],
+    "tv5.co.th": [
+      "https://news.google.com/rss/search?q=site:tv5.co.th&hl=th&gl=TH&ceid=TH:th"
     ]
   }
 }

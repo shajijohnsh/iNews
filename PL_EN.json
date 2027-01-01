@@ -1,9 +1,12 @@
 {
   "country_code": "PL",
   "language_code": "EN",
-  "total_domains": 46,
-  "total_feeds": 86,
+  "total_domains": 72,
+  "total_feeds": 112,
   "feeds": {
+    "24tp.pl": [
+      "https://news.google.com/rss/search?q=site:24tp.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
     "avanti24.pl": [
       "https://avanti24.pl/pub/rss/Avanti24.xml"
     ],
@@ -38,6 +41,15 @@
       "https://dorzeczy.pl/feed/komentarz-dnia",
       "https://dorzeczy.pl/feed/kultura"
     ],
+    "dziennikpolski24.pl": [
+      "https://news.google.com/rss/search?q=site:dziennikpolski24.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "echodnia.eu": [
+      "https://news.google.com/rss/search?q=site:echodnia.eu&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "f1wm.pl": [
+      "https://news.google.com/rss/search?q=site:f1wm.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
     "film.com.pl": [
       "https://film.com.pl/rss",
       "https://film.com.pl/rss/wywiady",
@@ -61,6 +73,9 @@
       "https://geoforum.pl/rss/",
       "https://www.geoforum.pl/rss/"
     ],
+    "gk24.pl": [
+      "https://news.google.com/rss/search?q=site:gk24.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
     "glamour.pl": [
       "https://www.glamour.pl/feed",
       "https://www.glamour.pl/feed/atom",
@@ -71,8 +86,26 @@
       "https://www.gosc.pl/rss/rtr/c7a21.Aktualnosci-z-Gosciem-Niedzielnym",
       "https://www.gosc.pl/rss/rtr/c7a2a.Liturgia-z-Gosciem-Niedzielnym"
     ],
+    "gp24.pl": [
+      "https://news.google.com/rss/search?q=site:gp24.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "gs24.pl": [
+      "https://news.google.com/rss/search?q=site:gs24.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
     "holocaustresearch.pl": [
       "https://holocaustresearch.pl/rss.php?channel=news&lang=pl"
+    ],
+    "i.pl": [
+      "https://news.google.com/rss/search?q=site:i.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "infokoszalin.pl": [
+      "https://news.google.com/rss/search?q=site:infokoszalin.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "jarocinska.pl": [
+      "https://news.google.com/rss/search?q=site:jarocinska.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "korso.pl": [
+      "https://news.google.com/rss/search?q=site:korso.pl&hl=pl&gl=PL&ceid=PL:pl"
     ],
     "krytykapolityczna.pl": [
       "https://krytykapolityczna.pl/feed/"
@@ -99,6 +132,15 @@
     "newsweek.pl": [
       "https://www.newsweek.pl/rss.xml",
       "https://www.newsweek.pl/.feed"
+    ],
+    "notesfrompoland.com": [
+      "https://notesfrompoland.com/feed/"
+    ],
+    "nto.pl": [
+      "https://news.google.com/rss/search?q=site:nto.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "ntw24.pl": [
+      "https://news.google.com/rss/search?q=site:ntw24.pl&hl=pl&gl=PL&ceid=PL:pl"
     ],
     "pcformat.pl": [
       "https://pcformat.pl/kategoria/aktualnosci/feed/",
@@ -143,8 +185,17 @@
     "replika-online.pl": [
       "https://replika-online.pl/feed/"
     ],
+    "salon24.pl": [
+      "https://news.google.com/rss/search?q=site:salon24.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
     "samochody-specjalne.pl": [
       "https://samochody-specjalne.pl/feed/"
+    ],
+    "se.pl": [
+      "https://news.google.com/rss/search?q=site:se.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "sport1.pl": [
+      "https://news.google.com/rss/search?q=site:sport1.pl&hl=pl&gl=PL&ceid=PL:pl"
     ],
     "studiaporadoznawcze.pl": [
       "https://studiaporadoznawcze.pl/ojs/index.php/sp/gateway/plugin/WebFeedGatewayPlugin/atom",
@@ -166,8 +217,23 @@
     "tygodnikprzeglad.pl": [
       "https://www.tygodnikprzeglad.pl/feed/"
     ],
+    "tygodnikzamojski.pl": [
+      "https://news.google.com/rss/search?q=site:tygodnikzamojski.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "tysol.pl": [
+      "https://news.google.com/rss/search?q=site:tysol.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
     "urania.edu.pl": [
       "https://urania.edu.pl/rss2.xml"
+    ],
+    "vot-tak.tv": [
+      "https://news.google.com/rss/search?q=site:vot-tak.tv&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "vsquare.org": [
+      "https://vsquare.org/feed/"
+    ],
+    "wbj.pl": [
+      "https://wbj.pl/feed.xml"
     ],
     "wprost.pl": [
       "https://www.wprost.pl/rss",
@@ -179,8 +245,20 @@
       "https://www.wprost.pl/rss/polityka",
       "https://www.wprost.pl/rss/premium"
     ],
+    "wroclaw.naszemiasto.pl": [
+      "https://news.google.com/rss/search?q=site:wroclaw.naszemiasto.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "wspolczesna.pl": [
+      "https://news.google.com/rss/search?q=site:wspolczesna.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
+    "zawszepomorze.pl": [
+      "https://news.google.com/rss/search?q=site:zawszepomorze.pl&hl=pl&gl=PL&ceid=PL:pl"
+    ],
     "zwierciadlo.pl": [
       "https://zwierciadlo.pl/rss/articles.xml?list=3"
+    ],
+    "zycie.pl": [
+      "https://news.google.com/rss/search?q=site:zycie.pl&hl=pl&gl=PL&ceid=PL:pl"
     ]
   }
 }

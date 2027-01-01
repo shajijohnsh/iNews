@@ -1,8 +1,8 @@
 {
   "country_code": "RS",
   "language_code": "EN",
-  "total_domains": 58,
-  "total_feeds": 169,
+  "total_domains": 76,
+  "total_feeds": 187,
   "feeds": {
     "013info.rs": [
       "https://013info.rs/feed/"
@@ -56,6 +56,12 @@
       "https://www.dnevnik.rs/atom.xml",
       "https://www.dnevnik.rs/rss.xml"
     ],
+    "ekapija.com": [
+      "https://news.google.com/rss/search?q=site:ekapija.com&hl=sr&gl=RS&ceid=RS:sr"
+    ],
+    "fonet.rs": [
+      "https://news.google.com/rss/search?q=site:fonet.rs&hl=sr&gl=RS&ceid=RS:sr"
+    ],
     "glas-javnosti.rs": [
       "https://www.glas-javnosti.rs/rss/0",
       "https://www.glas-javnosti.rs/rss/120",
@@ -65,6 +71,15 @@
       "https://www.glas-javnosti.rs/rss/136",
       "https://www.glas-javnosti.rs/rss/137",
       "https://www.glas-javnosti.rs/rss/138"
+    ],
+    "glaspodrinja.rs": [
+      "https://news.google.com/rss/search?q=site:glaspodrinja.rs&hl=sr&gl=RS&ceid=RS:sr"
+    ],
+    "hetnap.rs": [
+      "https://news.google.com/rss/search?q=site:hetnap.rs&hl=sr&gl=RS&ceid=RS:sr"
+    ],
+    "hkudvladimirnazor.com": [
+      "https://news.google.com/rss/search?q=site:hkudvladimirnazor.com&hl=sr&gl=RS&ceid=RS:sr"
     ],
     "hl.rs": [
       "https://hl.rs/feed/"
@@ -97,6 +112,9 @@
       "https://www.juznevesti.com/politika/feed/",
       "https://www.juznevesti.com/Politika/index.sr.rss"
     ],
+    "k-013.com": [
+      "https://news.google.com/rss/search?q=site:k-013.com&hl=sr&gl=RS&ceid=RS:sr"
+    ],
     "krstarica.com": [
       "https://www.krstarica.com/feed/"
     ],
@@ -120,6 +138,9 @@
     ],
     "loznickenovosti.com": [
       "https://loznickenovosti.com/feed/"
+    ],
+    "magyarszo.rs": [
+      "https://news.google.com/rss/search?q=site:magyarszo.rs&hl=en&gl=RS&ceid=RS:en"
     ],
     "mondo.rs": [
       "https://mondo.rs/rss/631/Info",
@@ -201,8 +222,14 @@
     "preshevajone.com": [
       "https://www.preshevajone.com/feed/"
     ],
+    "prva.rs": [
+      "https://news.google.com/rss/search?q=site:prva.rs&hl=sr&gl=RS&ceid=RS:sr"
+    ],
     "recnaroda.co.rs": [
       "https://recnaroda.co.rs/feed/"
+    ],
+    "rtk.rs": [
+      "https://www.rtk.rs/feed/"
     ],
     "rts.rs": [
       "https://www.rts.rs/page/home/ci/rss.html",
@@ -224,6 +251,15 @@
     "sandzakpress.net": [
       "https://www.sandzakpress.net/feed/"
     ],
+    "sattelevizija.com": [
+      "https://news.google.com/rss/search?q=site:sattelevizija.com&hl=sr&gl=RS&ceid=RS:sr"
+    ],
+    "smedia.rs": [
+      "https://news.google.com/rss/search?q=site:smedia.rs&hl=en&gl=RS&ceid=RS:en"
+    ],
+    "somborskenovine.co.rs": [
+      "https://news.google.com/rss/search?q=site:somborskenovine.co.rs&hl=sr&gl=RS&ceid=RS:sr"
+    ],
     "sportklub.n1info.rs": [
       "https://sportklub.n1info.rs/feed/"
     ],
@@ -237,11 +273,17 @@
       "https://www.sportske.net/rss/odbojka/najnovije.xml",
       "https://www.sportske.net/rss/ostali-sportovi/najnovije.xml"
     ],
+    "sremska.tv": [
+      "https://sremska.tv/feed/"
+    ],
     "sremskenovine.co.rs": [
       "https://www.sremskenovine.co.rs/naslovna-3/feed/"
     ],
     "standard.rs": [
       "https://standard.rs/feed/"
+    ],
+    "subotickenovine.rs": [
+      "https://news.google.com/rss/search?q=site:subotickenovine.rs&hl=sr&gl=RS&ceid=RS:sr"
     ],
     "svetplus.com": [
       "https://www.svetplus.com/rss/"
@@ -259,6 +301,12 @@
     "telegraf.rs": [
       "https://www.telegraf.rs/rss",
       "https://www.telegraf.rs/rss/vesti"
+    ],
+    "tvlav.rs": [
+      "https://www.tvlav.rs/feed/"
+    ],
+    "tvrubin.rs": [
+      "https://news.google.com/rss/search?q=site:tvrubin.rs&hl=sr&gl=RS&ceid=RS:sr"
     ],
     "uzickanedelja.rs": [
       "https://uzickanedelja.rs/feed/",
@@ -279,6 +327,9 @@
       "https://vreme.com/tag/blog/feed/",
       "https://www.vreme.com/rss/novosti-rss.xml"
     ],
+    "yueco.rs": [
+      "https://news.google.com/rss/search?q=site:yueco.rs&hl=sr&gl=RS&ceid=RS:sr"
+    ],
     "zajecaronline.com": [
       "https://zajecaronline.com/blog/feed/",
       "https://zajecaronline.com/feed/",
@@ -288,6 +339,9 @@
       "https://zajecaronline.com/blog/neke-sjajne-price/feed/",
       "https://zajecaronline.com/blog/tijana-fit/feed/",
       "https://zajecaronline.com/blog/vlado-madzoski/feed/"
+    ],
+    "zurnal.rs": [
+      "https://news.google.com/rss/search?q=site:zurnal.rs&hl=sr&gl=RS&ceid=RS:sr"
     ]
   }
 }

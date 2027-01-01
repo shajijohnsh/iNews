@@ -1,8 +1,8 @@
 {
   "country_code": "NI",
   "language_code": "EN",
-  "total_domains": 8,
-  "total_feeds": 9,
+  "total_domains": 12,
+  "total_feeds": 13,
   "feeds": {
     "articulo66.com": [
       "https://www.articulo66.com/feed/"
@@ -23,11 +23,23 @@
     "laverdadnica.com": [
       "https://laverdadnica.com/feed/"
     ],
+    "nicaraguahoy.info": [
+      "https://news.google.com/rss/search?q=site:nicaraguahoy.info&hl=en&gl=NI&ceid=NI:en"
+    ],
     "nicaraguainvestiga.com": [
       "https://nicaraguainvestiga.com/feed/"
     ],
     "nuevaya.com.ni": [
       "https://nuevaya.com.ni/feed/"
+    ],
+    "radioabcstereo.com": [
+      "https://news.google.com/rss/search?q=site:radioabcstereo.com&hl=es-419&gl=NI&ceid=NI:es"
+    ],
+    "tn8.tv": [
+      "https://news.google.com/rss/search?q=site:tn8.tv&hl=es-419&gl=NI&ceid=NI:es"
+    ],
+    "vostv.com.ni": [
+      "https://news.google.com/rss/search?q=site:vostv.com.ni&hl=es-419&gl=NI&ceid=NI:es"
     ]
   }
 }

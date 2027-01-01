@@ -1,8 +1,8 @@
 {
   "country_code": "SA",
   "language_code": "AR",
-  "total_domains": 51,
-  "total_feeds": 123,
+  "total_domains": 54,
+  "total_feeds": 126,
   "feeds": {
     "aawsat.com": [
       "https://aawsat.com/feed",
@@ -111,6 +111,9 @@
     "english.aawsat.com": [
       "https://english.aawsat.com//feed/en-data?xmlns=1"
     ],
+    "entarabi.com": [
+      "https://entarabi.com/feed/"
+    ],
     "fhd24.sa": [
       "https://fhd24.sa/feed"
     ],
@@ -148,6 +151,9 @@
     "okaz.com.sa": [
       "https://www.okaz.com.sa/rssFeed/0"
     ],
+    "ra2ed.com": [
+      "https://news.google.com/rss/search?q=site:ra2ed.com&hl=ar&gl=SA&ceid=SA:ar"
+    ],
     "sabq.org": [
       "https://sabq.org/rss"
     ],
@@ -180,6 +186,9 @@
       "https://www.spa.gov.sa/rss6.xml",
       "https://www.spa.gov.sa/rss7.xml",
       "https://www.spa.gov.sa/rss8.xml"
+    ],
+    "true-gaming.net": [
+      "https://www.true-gaming.net/home/feed/"
     ],
     "turkeyalaan.net": [
       "https://www.turkeyalaan.net/feed/"

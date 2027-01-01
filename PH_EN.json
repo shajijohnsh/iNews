@@ -1,11 +1,20 @@
 {
   "country_code": "PH",
   "language_code": "EN",
-  "total_domains": 140,
-  "total_feeds": 397,
+  "total_domains": 180,
+  "total_feeds": 439,
   "feeds": {
     "abante.com.ph": [
       "https://www.abante.com.ph/feed/"
+    ],
+    "abrenian.com": [
+      "https://news.google.com/rss/search?q=site:abrenian.com&hl=en&gl=PH&ceid=PH:en"
+    ],
+    "abs-cbn.com": [
+      "https://news.google.com/rss/search?q=site:abs-cbn.com&hl=en&gl=PH&ceid=PH:en"
+    ],
+    "abs-cbnnews.com": [
+      "https://news.google.com/rss/search?q=site:abs-cbnnews.com&hl=en&gl=PH&ceid=PH:en"
     ],
     "adobomagazine.com": [
       "https://www.adobomagazine.com/feed/",
@@ -14,11 +23,23 @@
     "adventistreview.org": [
       "https://www.adventistreview.org/rss.xml"
     ],
+    "agritechph.com": [
+      "https://news.google.com/rss/search?q=site:agritechph.com&hl=en&gl=PH&ceid=PH:en"
+    ],
+    "angelescityvoice.com": [
+      "https://www.angelescityvoice.com/feed/"
+    ],
+    "api.semanticscholar.org": [
+      "https://news.google.com/rss/search?q=site:api.semanticscholar.org&hl=en&gl=PH&ceid=PH:en"
+    ],
     "asianjournal.com": [
       "https://asianjournal.com/feed/"
     ],
     "bandera.inquirer.net": [
       "https://bandera.inquirer.net/feed"
+    ],
+    "bicolperyodiko.com": [
+      "https://bicolperyodiko.com/feed/"
     ],
     "bitpinas.com": [
       "https://bitpinas.com/feed/"
@@ -32,6 +53,9 @@
       "https://www.bulatlat.com/category/blog/gender-rights/feed/",
       "https://www.bulatlat.com/category/blog/land-rights/feed/",
       "https://www.bulatlat.com/subscribe-via-email/feed/"
+    ],
+    "bulgaronline.com": [
+      "https://www.bulgaronline.com/blog-feed.xml"
     ],
     "business.com": [
       "https://www.business.com/feed/latest/"
@@ -58,6 +82,9 @@
       "https://www.cbs42.com/news/local/feed/",
       "https://www.cbs42.com/feed/"
     ],
+    "cebuchronicle.com": [
+      "https://news.google.com/rss/search?q=site:cebuchronicle.com&hl=en&gl=PH&ceid=PH:en"
+    ],
     "cebudailynews.inquirer.net": [
       "https://cebudailynews.inquirer.net/category/breaking/feed",
       "https://cebudailynews.inquirer.net/feed"
@@ -66,8 +93,14 @@
       "https://centralluzon.politiko.com.ph/feed/",
       "https://centralluzon.politiko.com.ph/category/daily-feed/feed/"
     ],
+    "currentph.com": [
+      "https://currentph.com/feed/"
+    ],
     "dailyguardian.com.ph": [
       "https://dailyguardian.com.ph/feed/"
+    ],
+    "data.gmanews.tv": [
+      "https://data.gmanews.tv/gno/rss/news/feed.xml"
     ],
     "davaotoday.com": [
       "https://davaotoday.com/home/feed/",
@@ -75,6 +108,9 @@
     ],
     "dswd.gov.ph": [
       "https://www.dswd.gov.ph/feed/"
+    ],
+    "eaglenews.ph": [
+      "https://www.eaglenews.ph/feed/"
     ],
     "earthday.org": [
       "https://www.earthday.org/feed/"
@@ -142,6 +178,9 @@
     "inquirer.net": [
       "https://www.inquirer.net/feed/"
     ],
+    "interaksyon.com": [
+      "https://news.google.com/rss/search?q=site:interaksyon.com&hl=en&gl=PH&ceid=PH:en"
+    ],
     "interaksyon.philstar.com": [
       "https://interaksyon.philstar.com/breaking-news/2018/05/30/127747/atom-araullo-mike-de-leon-facebook-post/feed/",
       "https://interaksyon.philstar.com/politics-issues/feed/",
@@ -157,6 +196,9 @@
     ],
     "journal.com.ph": [
       "https://journal.com.ph/feed/"
+    ],
+    "jstor.org": [
+      "https://news.google.com/rss/search?q=site:jstor.org&hl=en&gl=PH&ceid=PH:en"
     ],
     "kagay-an.com": [
       "https://kagay-an.com/feed/"
@@ -195,6 +237,12 @@
     "latam.kaspersky.com": [
       "https://latam.kaspersky.com/blog/feed/"
     ],
+    "lbtimes.ph": [
+      "https://lbtimes.ph/feed/"
+    ],
+    "leytesamardaily.com": [
+      "https://news.google.com/rss/search?q=site:leytesamardaily.com&hl=en&gl=PH&ceid=PH:en"
+    ],
     "malaya.com.ph": [
       "https://malaya.com.ph/feed/"
     ],
@@ -229,6 +277,9 @@
     "me-en.kaspersky.com": [
       "https://me-en.kaspersky.com/blog/feed/"
     ],
+    "mindanaochronicle.com": [
+      "https://news.google.com/rss/search?q=site:mindanaochronicle.com&hl=en&gl=PH&ceid=PH:en"
+    ],
     "mindanaogoldstardaily.com": [
       "https://mindanaogoldstardaily.com/feed/"
     ],
@@ -237,12 +288,25 @@
       "https://www.mindanaotimes.com.ph/feed/",
       "http://www.mindanaotimes.com.ph/feed/atom/"
     ],
+    "mindanaotimes.net": [
+      "https://mindanaotimes.net/feed/"
+    ],
     "mindanews.com": [
       "https://mindanews.com/feed/"
+    ],
+    "myparaluman.ph": [
+      "https://www.myparaluman.ph/_functions/rss",
+      "https://www.myparaluman.ph/_functions/rss/politics"
     ],
     "ncregister.com": [
       "https://www.ncregister.com/feeds/general-news.xml",
       "https://www.ncregister.com/feeds/weekly-newsletter.xml"
+    ],
+    "ndb-online.com": [
+      "https://www.ndb-online.com/rss.xml"
+    ],
+    "news.tv5.com.ph": [
+      "https://news.google.com/rss/search?q=site:news.tv5.com.ph&hl=en&gl=PH&ceid=PH:en"
     ],
     "newsinfo.inquirer.net": [
       "https://newsinfo.inquirer.net/feed",
@@ -272,6 +336,9 @@
     "nordis.net": [
       "https://www.nordis.net/feed/"
     ],
+    "northernforum.net": [
+      "https://northernforum.net/feed/"
+    ],
     "oceanservice.noaa.gov": [
       "https://oceanservice.noaa.gov/newsroom/nosmedia.xml",
       "https://oceanservice.noaa.gov/rss/aaupdates.xml",
@@ -285,6 +352,9 @@
     "onefc.com": [
       "https://www.onefc.com/feed/"
     ],
+    "onenews.ph": [
+      "https://news.google.com/rss/search?q=site:onenews.ph&hl=en&gl=PH&ceid=PH:en"
+    ],
     "pageone.ph": [
       "https://pageone.ph/feed/"
     ],
@@ -294,8 +364,23 @@
     "pcij.org": [
       "https://pcij.org/feed/"
     ],
+    "philippinedailymirror.com": [
+      "https://news.google.com/rss/search?q=site:philippinedailymirror.com&hl=en&gl=PH&ceid=PH:en"
+    ],
+    "philippinesnews.net": [
+      "https://news.google.com/rss/search?q=site:philippinesnews.net&hl=en&gl=PH&ceid=PH:en"
+    ],
+    "philippinetimes.com": [
+      "https://news.google.com/rss/search?q=site:philippinetimes.com&hl=en&gl=PH&ceid=PH:en"
+    ],
     "philnews.ph": [
       "https://philnews.ph/feed/"
+    ],
+    "philnews.xyz": [
+      "https://www.philnews.xyz/rss.xml?alt=rss"
+    ],
+    "philpressinstitute.net": [
+      "https://news.google.com/rss/search?q=site:philpressinstitute.net&hl=en&gl=PH&ceid=PH:en"
     ],
     "philstar.com": [
       "https://www.philstar.com/rss/headlines",
@@ -350,6 +435,9 @@
     "punto.com.ph": [
       "https://punto.com.ph/feed/"
     ],
+    "radyolaverdad.com": [
+      "https://radyolaverdad.com/feed/"
+    ],
     "rappler.com": [
       "https://www.rappler.com/topic/rappler-podcasts/feed/",
       "https://www.rappler.com/topic/teach-me-senpai-podcast/feed/",
@@ -374,6 +462,13 @@
       "https://restofworld.org/feed/listen/long-reads/",
       "https://restofworld.org/feed/series/china-outside-china"
     ],
+    "sabapub.com": [
+      "https://news.google.com/rss/search?q=site:sabapub.com&hl=en&gl=PH&ceid=PH:en"
+    ],
+    "samarnews.com": [
+      "https://samarnews.com/samarnews.xml",
+      "https://samarnews.com/podcast_rss.xml"
+    ],
     "sg.news.yahoo.com": [
       "https://sg.news.yahoo.com/rss/singapore"
     ],
@@ -389,6 +484,9 @@
     "sports.inquirer.net": [
       "http://sports.inquirer.net/feed"
     ],
+    "subictimes.com": [
+      "https://news.google.com/rss/search?q=site:subictimes.com&hl=en&gl=PH&ceid=PH:en"
+    ],
     "sunstar.com.ph": [
       "https://www.sunstar.com.ph/api/v1/collections/home.rss",
       "https://www.sunstar.com.ph/rssFeed/0",
@@ -398,6 +496,9 @@
     ],
     "tempo.mb.com.ph": [
       "https://tempo.mb.com.ph/feed/"
+    ],
+    "thedailyguardian.net": [
+      "https://thedailyguardian.net/feed/"
     ],
     "thediplomat.com": [
       "https://thediplomat.com/feed/",
@@ -415,11 +516,17 @@
       "http://thenewstoday.info/opinion.rss",
       "http://www.thenewstoday.info/opinion.rss"
     ],
+    "thepinoy.net": [
+      "https://thepinoy.net/feed/"
+    ],
     "tiebreakertimes.com.ph": [
       "https://tiebreakertimes.com.ph/feed"
     ],
     "tonite.abante.com.ph": [
       "https://tonite.abante.com.ph/feed/"
+    ],
+    "topgear.com.ph": [
+      "https://www.topgear.com.ph/feed/rss1"
     ],
     "travelpulse.com": [
       "https://www.travelpulse.com/rss/news.rss",
@@ -429,8 +536,17 @@
       "https://www.travelpulse.com/rss/opinions.rss",
       "https://www.travelpulse.com/rss/videos.rss"
     ],
+    "tribune.net.ph": [
+      "https://tribune.net.ph/rss.xml"
+    ],
     "ukandeu.ac.uk": [
       "https://ukandeu.ac.uk/feed/"
+    ],
+    "unbox.ph": [
+      "https://unbox.ph/feed/"
+    ],
+    "unitednews.net.ph": [
+      "https://news.google.com/rss/search?q=site:unitednews.net.ph&hl=en&gl=PH&ceid=PH:en"
     ],
     "upd.edu.ph": [
       "https://upd.edu.ph/feed/"
@@ -459,6 +575,9 @@
     "visayas.politiko.com.ph": [
       "https://visayas.politiko.com.ph/feed/",
       "https://visayas.politiko.com.ph/category/daily-feed/feed/"
+    ],
+    "voxbikol.com": [
+      "https://voxbikol.com/rss.xml"
     ],
     "wfneurology.org": [
       "https://wfneurology.org/news_events/neurology-news?method_call=showRSS"
@@ -680,6 +799,9 @@
       "https://www.yehey.com/feeds/posts/default",
       "https://feeds.feedburner.com/gimikcom",
       "https://www.yehey.com/feeds/posts/default?alt=rss"
+    ],
+    "yomanila.com": [
+      "https://news.google.com/rss/search?q=site:yomanila.com&hl=en&gl=PH&ceid=PH:en"
     ]
   }
 }

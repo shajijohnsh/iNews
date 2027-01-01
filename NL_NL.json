@@ -1,11 +1,14 @@
 {
   "country_code": "NL",
   "language_code": "NL",
-  "total_domains": 531,
-  "total_feeds": 1472,
+  "total_domains": 559,
+  "total_feeds": 1502,
   "feeds": {
     "045online.nl": [
       "https://045online.nl/feed/"
+    ],
+    "112groningen.nl": [
+      "https://112groningen.nl/feed/"
     ],
     "3voor12.vpro.nl": [
       "https://3voor12.vpro.nl/rss/?generatorName=3voor12-lokaal-overijssel",
@@ -81,6 +84,9 @@
     ],
     "allthingsamalia.nl": [
       "https://allthingsamalia.nl/feed/"
+    ],
+    "almeredezeweek.nl": [
+      "https://www.almeredezeweek.nl/rss"
     ],
     "alphens.nl": [
       "http://www.alphens.nl/rss/nieuws.rss"
@@ -244,6 +250,12 @@
       "https://www.brabant.nl/actueel/rss/nieuws/rss-thema-nieuws/rss-handhaving",
       "https://www.brabant.nl/actueel/rss/nieuws/rss-thema-nieuws/rss-milieu"
     ],
+    "brabantscentrum.nl": [
+      "https://www.brabantscentrum.nl/rss"
+    ],
+    "bredavandaag.nl": [
+      "https://www.bredavandaag.nl/rss"
+    ],
     "bright.nl": [
       "https://www.bright.nl/rss.xml",
       "https://www.bright.nl/rss/index.xml",
@@ -305,6 +317,10 @@
       "https://cultureelpersbureau.nl/feed/",
       "https://cultureelpersbureau.nl/nl_nl/feed/"
     ],
+    "dagblad010.nl": [
+      "https://dagblad010.nl/feed/",
+      "https://dagblad010.nl/rss"
+    ],
     "dagjeweg.nl": [
       "https://www.dagjeweg.nl/rss.kalender.php",
       "https://www.dagjeweg.nl/rss.news.php",
@@ -320,6 +336,9 @@
       "https://decorrespondent.nl/feed/v1/profile/rutgerbregman",
       "https://decorrespondent.nl/feed/v1/profile/sanneblauw",
       "https://decorrespondent.nl/feed/v1/publications"
+    ],
+    "dehavenloods.nl": [
+      "https://www.dehavenloods.nl/rss"
     ],
     "delta.tudelft.nl": [
       "https://delta.tudelft.nl/feed"
@@ -344,6 +363,9 @@
       "https://www.destentor.nl/amersfoort/rss.xml",
       "https://www.destentor.nl/apeldoorn/rss.xml",
       "https://www.destentor.nl/arnhem/rss.xml"
+    ],
+    "deterschellinger.nl": [
+      "https://www.deterschellinger.nl/rss"
     ],
     "dewestkrant.nl": [
       "https://www.dewestkrant.nl/feed/"
@@ -433,6 +455,9 @@
     "elegance.nl": [
       "https://elegance.nl/feed/",
       "https://elegance.nl/feeds/recent.rss"
+    ],
+    "emea.nl": [
+      "https://www.emea.nl/feed/"
     ],
     "emerce.nl": [
       "https://www.emerce.nl/nieuws/feed",
@@ -651,8 +676,20 @@
     "handboogsport.nl": [
       "https://www.handboogsport.nl/feed/"
     ],
+    "hardenberg.nu": [
+      "https://hardenberg.nu/feed.xml"
+    ],
+    "harderwijksezaken.nl": [
+      "https://www.harderwijksezaken.nl/rss"
+    ],
     "hardloopnieuws.nl": [
       "https://www.hardloopnieuws.nl/feed/"
+    ],
+    "hetkontakt.nl": [
+      "https://www.hetkontakt.nl/rss"
+    ],
+    "heturkerland.nl": [
+      "https://www.heturkerland.nl/rss"
     ],
     "hifi.nl": [
       "https://hifi.nl/rss/laatstenieuws.rss",
@@ -672,6 +709,9 @@
     ],
     "houseofsports.nl": [
       "https://www.houseofsports.nl/feed/"
+    ],
+    "houtensnieuws.nl": [
+      "https://www.houtensnieuws.nl/rss"
     ],
     "hrpraktijk.nl": [
       "https://www.hrpraktijk.nl/nieuws/feed",
@@ -766,6 +806,9 @@
       "https://www.knvb.nl/knvb_node/rss/categorie/district-west-ii",
       "https://www.knvb.nl/knvb_node/rss/categorie/district-zuid-ii"
     ],
+    "kranten.com": [
+      "https://news.google.com/rss/search?q=site:kranten.com&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "lc.nl": [
       "https://lc.nl/api/feed/rss"
     ],
@@ -799,6 +842,9 @@
     "linkmagazine.nl": [
       "https://linkmagazine.nl/feed/?v=1a13105b7e4e",
       "https://linkmagazine.nl/feed/?v=796834e7a283"
+    ],
+    "liwwadders.nl": [
+      "https://www.liwwadders.nl/feed/"
     ],
     "looopings.nl": [
       "https://www.looopings.nl/rss/"
@@ -897,6 +943,9 @@
     "newscientist.nl": [
       "https://www.newscientist.nl/feed/"
     ],
+    "nieuw-volendam.nl": [
+      "https://www.nieuw-volendam.nl/feed/"
+    ],
     "nieuweoogst.nl": [
       "https://www.nieuweoogst.nl/regio/alle-regios/feed.xml",
       "https://www.nieuweoogst.nl/regio/regio-noord/feed.xml",
@@ -912,6 +961,9 @@
       "https://www.nieuweplaat.nl/category/b-kant/blog/feed/",
       "https://www.nieuweplaat.nl/nieuwe-platen/feed/"
     ],
+    "nieuwnieuws.nl": [
+      "https://news.google.com/rss/search?q=site:nieuwnieuws.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "nieuws.feelgoodradio.nl": [
       "https://nieuws.feelgoodradio.nl/feed/"
     ],
@@ -921,6 +973,9 @@
     ],
     "nieuws.schiphol.nl": [
       "https://nieuws.schiphol.nl/tagfeed/nl/tags/nieuws"
+    ],
+    "nieuwsgrazer.nl": [
+      "https://www.nieuwsgrazer.nl/feed/all"
     ],
     "nieuwsmotor.nl": [
       "https://nieuwsmotor.nl/feed/"
@@ -1027,11 +1082,20 @@
     "nvm.nl": [
       "https://www.nvm.nl/rss"
     ],
+    "oegstgeestercourant.nl": [
+      "https://www.oegstgeestercourant.nl/rss"
+    ],
+    "oisterwijknieuws.nl": [
+      "https://www.oisterwijknieuws.nl/feed/"
+    ],
     "omroepalmere.nl": [
       "https://omroepalmere.nl/feed/"
     ],
     "omroepbrabant.nl": [
       "https://www.omroepbrabant.nl/rss"
+    ],
+    "omroeptholen.nl": [
+      "https://www.omroeptholen.nl/feed/"
     ],
     "omroepvenlo.nl": [
       "https://omroepvenlo.nl/rss/nieuws"
@@ -1182,6 +1246,10 @@
     "roosendaal.nl": [
       "https://www.roosendaal.nl/feed/rss/nieuws"
     ],
+    "roskam.nl": [
+      "https://www.roskam.nl/?format=feed&type=rss",
+      "https://www.roskam.nl/?format=feed&type=atom"
+    ],
     "rs.vpro.nl": [
       "https://rs.vpro.nl/v3/api/feeds/3voor12/",
       "https://rs.vpro.nl/v3/api/feeds/3voor12/section/3voor12%20Landelijk"
@@ -1218,6 +1286,9 @@
     "rtvnoord.nl": [
       "https://www.rtvnoord.nl/rss",
       "https://www.rtvnoord.nl/rss/index.xml"
+    ],
+    "rtvoost.nl": [
+      "https://www.rtvoost.nl/rss/index.xml"
     ],
     "rtvutrecht.nl": [
       "https://www.rtvutrecht.nl/rss/index.xml",
@@ -1277,11 +1348,20 @@
       "https://www.stadshagennieuws.nl/feed",
       "https://www.stadshagennieuws.nl/feed/atom"
     ],
+    "stadskanaal.nl": [
+      "https://www.stadskanaal.nl/rss.xml"
+    ],
     "static.bnr.nl": [
       "https://static.bnr.nl/assets/bnr-next/rss/home.xml"
     ],
+    "stedum.com": [
+      "https://stedum.com/feed/"
+    ],
     "sthubert.nu": [
       "https://www.sthubert.nu/feed/"
+    ],
+    "streekgids.nl": [
+      "https://streekgids.nl/feed/"
     ],
     "tbmnet.nl": [
       "https://tbmnet.nl/feed/"
@@ -1305,6 +1385,9 @@
       "https://www.telegraaf.nl/vrouw/culinair/rss",
       "https://www.telegraaf.nl/vrouw/glossy/rss",
       "https://www.telegraaf.nl/vrouw/mama/rss"
+    ],
+    "texelsecourant.nl": [
+      "https://www.texelsecourant.nl/rss"
     ],
     "tilburg.com": [
       "https://tilburg.com/feed/"
@@ -1393,6 +1476,9 @@
     ],
     "uva.nl": [
       "https://www.uva.nl/en/news-events/news/uva-news.rss"
+    ],
+    "vastgoedinsider.nl": [
+      "https://vastgoedinsider.nl/feed/"
     ],
     "vastgoedjournaal.nl": [
       "https://vastgoedjournaal.nl/news/rss"

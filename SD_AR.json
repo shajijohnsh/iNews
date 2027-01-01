@@ -1,7 +1,29 @@
 {
   "country_code": "SD",
   "language_code": "AR",
-  "total_domains": 0,
-  "total_feeds": 0,
-  "feeds": {}
+  "total_domains": 7,
+  "total_feeds": 7,
+  "feeds": {
+    "akhbarelyoum.net": [
+      "https://akhbarelyoum.net/rss.xml"
+    ],
+    "akhirlahza-sd.com": [
+      "https://news.google.com/rss/search?q=site:akhirlahza-sd.com&hl=ar&gl=SD&ceid=SD:ar"
+    ],
+    "alahdathnews.com": [
+      "https://news.google.com/rss/search?q=site:alahdathnews.com&hl=ar&gl=SD&ceid=SD:ar"
+    ],
+    "alttahrer.com": [
+      "https://www.alttahrer.com/feed"
+    ],
+    "kushnews.net": [
+      "https://kushnews.net/feed"
+    ],
+    "sudantribune.net": [
+      "https://sudantribune.net/feed"
+    ],
+    "tagpress.net": [
+      "https://www.tagpress.net/feed/"
+    ]
+  }
 }

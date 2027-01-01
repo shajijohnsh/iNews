@@ -1,9 +1,15 @@
 {
   "country_code": "SN",
   "language_code": "FR",
-  "total_domains": 49,
-  "total_feeds": 107,
+  "total_domains": 77,
+  "total_feeds": 137,
   "feeds": {
+    "2stv.net": [
+      "https://news.google.com/rss/search?q=site:2stv.net&hl=fr&gl=SN&ceid=SN:fr"
+    ],
+    "actualitesenegal.com": [
+      "https://actualitesenegal.com/feed/"
+    ],
     "actusen.sn": [
       "https://actusen.sn/feed/"
     ],
@@ -17,13 +23,25 @@
       "https://aps.sn/feed/",
       "http://www.aps.sn/spip.php?page=backend"
     ],
+    "assirou.net": [
+      "https://assirou.net/feed/"
+    ],
     "au-senegal.com": [
       "https://www.au-senegal.com/spip.php?page=backend"
+    ],
+    "baoltimes.com": [
+      "https://baoltimes.com/rss.xml"
+    ],
+    "business221.com": [
+      "https://business221.com/feed/"
     ],
     "dakaractu.com": [
       "https://www.dakaractu.com/xml/atom.xml",
       "https://www.dakaractu.com/index.php?preaction=rss",
       "https://www.dakaractu.com/xml/syndication.rss"
+    ],
+    "dakarinfo.net": [
+      "https://dakarinfo.net/feed/"
     ],
     "e-marketing.fr": [
       "https://www.e-marketing.fr/rss/data-1091.xml",
@@ -57,6 +75,9 @@
       "https://www.informatiquenews.fr/news/securite/feed",
       "https://www.informatiquenews.fr/feed"
     ],
+    "infos15.com": [
+      "https://news.google.com/rss/search?q=site:infos15.com&hl=fr&gl=SN&ceid=SN:fr"
+    ],
     "kewoulo.info": [
       "https://kewoulo.info/feed/"
     ],
@@ -66,6 +87,13 @@
     ],
     "lesoleil.sn": [
       "http://lesoleil.sn/feed/"
+    ],
+    "lessentiel.sn": [
+      "https://www.lessentiel.sn/xml/syndication.rss",
+      "https://www.lessentiel.sn/xml/atom.xml"
+    ],
+    "media28.net": [
+      "https://www.media28.net/feed"
     ],
     "mediaguinee.com": [
       "https://mediaguinee.com/feed/"
@@ -87,6 +115,18 @@
     "rts.sn": [
       "http://www.rts.sn/feed/"
     ],
+    "samarew.com": [
+      "https://samarew.com/feed/"
+    ],
+    "sanslimitesn.com": [
+      "https://sanslimitesn.com/feed/"
+    ],
+    "senedirect.tv": [
+      "https://senedirect.tv/feed/"
+    ],
+    "senegalinfos.com": [
+      "https://senegalinfos.com/feed.xml"
+    ],
     "senego.com": [
       "https://senego.com/feed"
     ],
@@ -100,24 +140,67 @@
       "https://www.seneplus.com/femmes/rss.xml",
       "https://www.seneplus.com/rss.xml"
     ],
+    "senetoile.net": [
+      "https://senetoile.net/feed"
+    ],
     "seneweb.com": [
       "https://www.seneweb.com/feed/"
+    ],
+    "senorama.com": [
+      "https://www.senorama.com/feed/"
+    ],
+    "sentv.info": [
+      "https://www.sentv.info/feed/"
+    ],
+    "sentv.sn": [
+      "https://news.google.com/rss/search?q=site:sentv.sn&hl=fr&gl=SN&ceid=SN:fr"
     ],
     "socialnetlink.org": [
       "https://www.socialnetlink.org/feed/",
       "https://www.socialnetlink.org/feed/atom/"
     ],
+    "sport221.com": [
+      "https://www.sport221.com/xml/syndication.rss",
+      "https://www.sport221.com/xml/atom.xml"
+    ],
     "sportsaddik.com": [
       "https://sportsaddik.com/feed/"
     ],
+    "sudfmsenradio.com": [
+      "https://news.google.com/rss/search?q=site:sudfmsenradio.com&hl=fr&gl=SN&ceid=SN:fr"
+    ],
     "sudquotidien.sn": [
       "https://www.sudquotidien.sn/feed/"
+    ],
+    "sununews.com": [
+      "https://news.google.com/rss/search?q=site:sununews.com&hl=fr&gl=SN&ceid=SN:fr"
     ],
     "survie.org": [
       "https://survie.org/spip.php?page=backend"
     ],
     "tachad.com": [
       "https://www.tachad.com/feed"
+    ],
+    "tambaactu1.com": [
+      "https://tambaactu1.com/feed/"
+    ],
+    "tambacounda.info": [
+      "https://www.tambacounda.info/feed/"
+    ],
+    "thies24.com": [
+      "https://www.thies24.com/feed/"
+    ],
+    "thiesinfo.com": [
+      "https://www.thiesinfo.com/xml/atom.xml"
+    ],
+    "thiesvision.com": [
+      "https://www.thiesvision.com/feed/"
+    ],
+    "topnews.sn": [
+      "https://www.topnews.sn/feed/"
+    ],
+    "tukki.org": [
+      "https://tukki.org/feed/"
     ],
     "vivafrik.com": [
       "https://www.vivafrik.com/feed",
@@ -205,6 +288,9 @@
     "www.vivafrik.com": [
       "https://www.vivafrik.com/feed",
       "https://www.vivafrik.com/accueil/feed"
+    ],
+    "xibaaru.sn": [
+      "https://www.xibaaru.sn/feed/"
     ],
     "yop.l-frii.com": [
       "https://yop.l-frii.com/feed/"

@@ -1,8 +1,8 @@
 {
   "country_code": "SI",
   "language_code": "SL",
-  "total_domains": 173,
-  "total_feeds": 343,
+  "total_domains": 175,
+  "total_feeds": 345,
   "feeds": {
     "24ur.com": [
       "https://www.24ur.com/rss"
@@ -303,6 +303,9 @@
     "posavskiobzornik.si": [
       "https://www.posavskiobzornik.si/rss.php"
     ],
+    "primorske.si": [
+      "https://primorske.si/rss.xml"
+    ],
     "primorski.eu": [
       "https://www.primorski.eu/rss/goriska",
       "https://www.primorski.eu/rss/kolumne",
@@ -428,6 +431,9 @@
     ],
     "vandraj.si": [
       "https://www.vandraj.si/feed/"
+    ],
+    "vecer.com": [
+      "https://vecer.com/feed/allarticles"
     ],
     "vmax.si": [
       "https://www.vmax.si/feed/"

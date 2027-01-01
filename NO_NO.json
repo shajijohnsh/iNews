@@ -1,8 +1,8 @@
 {
   "country_code": "NO",
   "language_code": "NO",
-  "total_domains": 309,
-  "total_feeds": 536,
+  "total_domains": 336,
+  "total_feeds": 567,
   "feeds": {
     "abcnyheter-ws.abcnyheter.no": [
       "https://abcnyheter-ws.abcnyheter.no/api/article.rss",
@@ -79,6 +79,9 @@
     "bi.no": [
       "https://www.bi.no/rss/nyheter-fra-bi-business-review/"
     ],
+    "bladet.no": [
+      "https://www.bladet.no/rss"
+    ],
     "blogs.prio.org": [
       "https://blogs.prio.org/tag/technology/feed/",
       "https://blogs.prio.org/category/business-and-peace/feed/",
@@ -107,6 +110,13 @@
     ],
     "budstikka.no": [
       "https://www.budstikka.no/service/rss"
+    ],
+    "bygdanytt.no": [
+      "https://www.bygdanytt.no/rss"
+    ],
+    "bygdebladet.com": [
+      "https://bygdebladet.com/atom.xml",
+      "https://bygdebladet.com/rss.xml"
     ],
     "canariajournalen.no": [
       "https://www.canariajournalen.no/rss.xml?q=%2Frss.xml",
@@ -156,6 +166,9 @@
     "dolen.no": [
       "https://www.dolen.no/rss"
     ],
+    "driva.no": [
+      "https://www.driva.no/rss"
+    ],
     "dt.no": [
       "https://www.dt.no/service/rss"
     ],
@@ -187,6 +200,9 @@
     "fhi.no": [
       "https://www.fhi.no/rss/nyheter/"
     ],
+    "fjordingen.no": [
+      "https://www.fjordingen.no/rss"
+    ],
     "fjt.no": [
       "https://www.fjt.no/rss"
     ],
@@ -214,14 +230,23 @@
       "https://www.forskningsradet.no/en/events/arrangementer---rss/",
       "https://www.forskningsradet.no/utlysninger/rss-feed-utlysninger/"
     ],
+    "fosna-folket.no": [
+      "https://www.fosna-folket.no/rss"
+    ],
     "foto.no": [
       "https://www.foto.no/WebPages/produkt/rss.aspx"
     ],
     "framtida.no": [
       "https://framtida.no/feed"
     ],
+    "framtidinord.no": [
+      "https://www.framtidinord.no/rss"
+    ],
     "fredrikstadfk.no": [
       "https://www.fredrikstadfk.no/rss-nyheter"
+    ],
+    "fremover.no": [
+      "https://news.google.com/rss/search?q=site:fremover.no&hl=no&gl=NO&ceid=NO:no"
     ],
     "frifagbevegelse.no": [
       "https://frifagbevegelse.no/nyheter-6.295.164.0.11fb3b69c7"
@@ -240,6 +265,9 @@
       "https://www.gamereactor.no/rss/rss.php?texttype=4",
       "https://www.gamereactor.no/rss/blog.php?user=xxxbloodshooter",
       "https://www.gamereactor.no/rss/rss.php?texttype=4%2C1%2C2%2C3"
+    ],
+    "gat.no": [
+      "https://www.gat.no/rss"
     ],
     "gd.no": [
       "https://www.gd.no/service/rss"
@@ -368,6 +396,9 @@
       "https://www.liberaleren.no/emne/liberal-aften-podcast/feed/",
       "https://www.liberaleren.no/emne/liberaleren-podcast/feed/"
     ],
+    "lister24.no": [
+      "https://www.lister24.no/rss"
+    ],
     "lokal-avisa.no": [
       "https://www.lokal-avisa.no/feed/"
     ],
@@ -391,6 +422,9 @@
     ],
     "montages.no": [
       "https://montages.no/feed/"
+    ],
+    "morenytt.no": [
+      "https://www.morenytt.no/rss"
     ],
     "morgenbladet.no": [
       "https://www.morgenbladet.no/arc/outboundfeeds/rss/",
@@ -434,14 +468,30 @@
       "https://nrkbeta.no/feed/",
       "https://nrkbeta.no/feed/json/"
     ],
+    "nuorttanaste.no": [
+      "https://nuorttanaste.no/atom.xml",
+      "https://nuorttanaste.no/rss.xml"
+    ],
     "nyheter.ntnu.no": [
       "https://nyheter.ntnu.no/feed/"
     ],
     "nyss.no": [
       "https://www.nyss.no/rss"
     ],
+    "nytid.no": [
+      "https://www.nytid.no/feed/"
+    ],
+    "opp.no": [
+      "https://www.opp.no/rss"
+    ],
+    "osogfusa.no": [
+      "https://news.google.com/rss/search?q=site:osogfusa.no&hl=no&gl=NO&ceid=NO:no"
+    ],
     "ostforsk.no": [
       "https://www.ostforsk.no/feed/"
+    ],
+    "oyavis.no": [
+      "https://oyavis.no/feed.xml"
     ],
     "oyposten.no": [
       "https://www.oyposten.no/rss"
@@ -475,6 +525,9 @@
       "https://www.rbnett.no/rss",
       "https://www.rbnett.no/?widgetName=polarisFeeds&widgetId=6485383&getXmlFeed=true"
     ],
+    "regionavisa.no": [
+      "https://www.regionavisa.no/rss.xml"
+    ],
     "regjeringen.no": [
       "https://www.regjeringen.no/en/rss/Rss/2581966/",
       "https://www.regjeringen.no/nb/rss/Rss/2581966/",
@@ -506,11 +559,27 @@
     "rss.vl.no": [
       "http://rss.vl.no/vl-forsiden"
     ],
+    "ruijan-kaiku.no": [
+      "https://www.ruijan-kaiku.no/feed/"
+    ],
     "runnersworld.no": [
       "https://runnersworld.no/feed/"
     ],
     "rushprint.no": [
       "https://rushprint.no/feed/"
+    ],
+    "s-n.no": [
+      "https://www.s-n.no/rss"
+    ],
+    "sa.no": [
+      "https://news.google.com/rss/search?q=site:sa.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sagat.no": [
+      "https://www.sagat.no/atom.xml",
+      "https://www.sagat.no/rss.xml"
+    ],
+    "samningen.no": [
+      "https://samningen.no/feed/"
     ],
     "seher.no": [
       "https://www.seher.no/?lab_viewport=rss"
@@ -580,6 +649,10 @@
     "subjekt.no": [
       "https://subjekt.no/feed/"
     ],
+    "sulaposten.no": [
+      "https://sulaposten.no/atom.xml",
+      "https://sulaposten.no/rss.xml"
+    ],
     "sunnhordland.no": [
       "https://www.sunnhordland.no/feed/",
       "https://www.sunnhordland.no/rss"
@@ -611,6 +684,9 @@
     "trdby.adressa.no": [
       "https://trdby.adressa.no/rss"
     ],
+    "tronderbladet.no": [
+      "https://www.tronderbladet.no/rss"
+    ],
     "tu.no": [
       "https://www.tu.no/rss",
       "https://www.tu.no/feeds/general.xml"
@@ -633,6 +709,9 @@
       "https://www.tynsetingen.no/feed/",
       "https://www.tynsetingen.no/category/leserinnlegg/feed/",
       "https://www.tynsetingen.no/folk/leserinnlegg/feed/"
+    ],
+    "tysver-bygdeblad.no": [
+      "https://tysver-bygdeblad.no/feed/"
     ],
     "uib.no": [
       "https://www.uib.no/aktuelt/rss.xml",
@@ -663,6 +742,9 @@
     "vestlandsnytt.no": [
       "https://www.vestlandsnytt.no/rss"
     ],
+    "vestnytt.no": [
+      "https://www.vestnytt.no/rss"
+    ],
     "vetinst.no": [
       "https://www.vetinst.no/rss-nyheter"
     ],
@@ -675,6 +757,9 @@
       "https://www.vg.no/rss/feed/?categories=1072&keywords=&format=atom&limit=10",
       "https://www.vg.no/rss/feed/?categories=1072&keywords=&format=rss&limit=10",
       "https://www.vg.no/rss/feed/?categories=1073&keywords=&format=atom&limit=10"
+    ],
+    "vigga.no": [
+      "https://www.vigga.no/rss"
     ],
     "vikebladet.no": [
       "https://www.vikebladet.no/rss"

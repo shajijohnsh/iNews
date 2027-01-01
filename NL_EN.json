@@ -1,8 +1,8 @@
 {
   "country_code": "NL",
   "language_code": "EN",
-  "total_domains": 54,
-  "total_feeds": 118,
+  "total_domains": 99,
+  "total_feeds": 163,
   "feeds": {
     "aardschok.com": [
       "https://aardschok.com/feed/"
@@ -14,11 +14,20 @@
       "https://www.agconnect.nl/feeds/articles.rss?type=news",
       "https://www.agconnect.nl/rssfeeds/whitepapers.xml"
     ],
+    "amsterdamnews.net": [
+      "https://news.google.com/rss/search?q=site:amsterdamnews.net&hl=en&gl=NL&ceid=NL:en"
+    ],
     "archis.org": [
       "https://archis.org/feed/"
     ],
+    "at5.nl": [
+      "https://news.google.com/rss/search?q=site:at5.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "autoweek.nl": [
       "https://www.autoweek.nl/rss/"
+    ],
+    "baarnschecourant.nl": [
+      "https://news.google.com/rss/search?q=site:baarnschecourant.nl&hl=nl&gl=NL&ceid=NL:nl"
     ],
     "beaumonde.nl": [
       "https://beaumonde.nl/feed/",
@@ -28,8 +37,17 @@
       "https://www.beleggersbelangen.nl/feed/",
       "https://www.beleggersbelangen.nl/podcast/feed/"
     ],
+    "blikopnieuws.nl": [
+      "https://news.google.com/rss/search?q=site:blikopnieuws.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "blockmagazine.nl": [
       "https://www.blockmagazine.nl/feed/"
+    ],
+    "bnonews.com": [
+      "https://bnonews.com/index.php/feed/"
+    ],
+    "change.inc": [
+      "https://news.google.com/rss/search?q=site:change.inc&hl=nl&gl=NL&ceid=NL:nl"
     ],
     "computable.nl": [
       "https://www.computable.nl/feed/",
@@ -57,6 +75,18 @@
     "derepublikein.nl": [
       "https://derepublikein.nl/feed/"
     ],
+    "dewoudklank.nl": [
+      "https://news.google.com/rss/search?q=site:dewoudklank.nl&hl=en&gl=NL&ceid=NL:en"
+    ],
+    "dwingeloo-centraal.nl": [
+      "https://www.dwingeloo-centraal.nl/feed/"
+    ],
+    "eb.live": [
+      "https://news.google.com/rss/search?q=site:eb.live&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "edestad.nl": [
+      "https://www.edestad.nl/rss"
+    ],
     "elisabethmagazine.nl": [
       "https://www.elisabethmagazine.nl/feed/",
       "https://www.elisabethmagazine.nl/feed/atom/"
@@ -70,6 +100,12 @@
     "eppostripblad.nl": [
       "https://eppostripblad.nl/feed/"
     ],
+    "ermelosweekblad.nl": [
+      "https://news.google.com/rss/search?q=site:ermelosweekblad.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "expatica.com": [
+      "https://news.google.com/rss/search?q=site:expatica.com&hl=en&gl=NL&ceid=NL:en"
+    ],
     "flair.nl": [
       "https://www.flair.nl/news/rss.xml",
       "https://www.flair.nl/popular/rss.xml",
@@ -80,6 +116,9 @@
       "https://www.flair.nl/geld/rss.xml",
       "https://www.flair.nl/sinterklaas/rss.xml"
     ],
+    "flakkeenieuws.nl": [
+      "https://news.google.com/rss/search?q=site:flakkeenieuws.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "frameliteraryjournal.com": [
       "https://www.frameliteraryjournal.com/feed/"
     ],
@@ -87,12 +126,33 @@
       "https://freewave-nostalgie.nl/feed/",
       "https://freewave-nostalgie.nl/feed/atom/"
     ],
+    "frieschdagblad.nl": [
+      "https://news.google.com/rss/search?q=site:frieschdagblad.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "ftm.eu": [
+      "https://www.ftm.eu/feed/"
+    ],
+    "ftm.nl": [
+      "https://www.ftm.nl/feed/"
+    ],
+    "gorinchem-presenteert.nl": [
+      "https://news.google.com/rss/search?q=site:gorinchem-presenteert.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "government.nl": [
+      "https://news.google.com/rss/search?q=site:government.nl&hl=en&gl=NL&ceid=NL:en"
+    ],
     "groene.nl": [
       "https://www.groene.nl/feed.atom",
       "https://www.groene.nl/selectie-van-de-dag.atom"
     ],
+    "haarlemsdagblad.nl": [
+      "https://news.google.com/rss/search?q=site:haarlemsdagblad.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "hardgras.nl": [
       "https://www.hardgras.nl/feed/"
+    ],
+    "harenerweekblad.nl": [
+      "https://news.google.com/rss/search?q=site:harenerweekblad.nl&hl=en&gl=NL&ceid=NL:en"
     ],
     "historianet.nl": [
       "https://historianet.nl/feed/rss"
@@ -100,9 +160,18 @@
     "hixmagazine.com": [
       "https://www.hixmagazine.com/feed/"
     ],
+    "hollandcentraal.nl": [
+      "https://news.google.com/rss/search?q=site:hollandcentraal.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "hpdetijd.nl": [
       "https://www.hpdetijd.nl/rss",
       "https://www.hpdetijd.nl/feed/"
+    ],
+    "iamexpat.nl": [
+      "https://news.google.com/rss/search?q=site:iamexpat.nl&hl=en&gl=NL&ceid=NL:en"
+    ],
+    "itnijs.frl": [
+      "https://news.google.com/rss/search?q=site:itnijs.frl&hl=nl&gl=NL&ceid=NL:nl"
     ],
     "jazzenzo.nl": [
       "http://jazzenzo.nl/index.php?feed=rss",
@@ -147,20 +216,56 @@
     "marieclaire.nl": [
       "https://marieclaire.nl/feeds/recent.rss"
     ],
+    "meppelercourant.nl": [
+      "https://news.google.com/rss/search?q=site:meppelercourant.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "monu-magazine.com": [
+      "https://news.google.com/rss/search?q=site:monu-magazine.com&hl=en&gl=NL&ceid=NL:en"
+    ],
     "motor.nl": [
       "https://www.motor.nl/feed/"
+    ],
+    "mtsprout.nl": [
+      "https://news.google.com/rss/search?q=site:mtsprout.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "n1.nl": [
+      "https://news.google.com/rss/search?q=site:n1.nl&hl=en&gl=NL&ceid=NL:en"
     ],
     "natgeojunior.nl": [
       "https://www.natgeojunior.nl/web-stories/feed/"
     ],
+    "newspectives.com": [
+      "https://newspectives.com/radio-feed.xml"
+    ],
     "niw.nl": [
       "https://niw.nl/feed/"
+    ],
+    "officielebekendmakingen.nl": [
+      "https://news.google.com/rss/search?q=site:officielebekendmakingen.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "omroepflevoland.nl": [
+      "https://news.google.com/rss/search?q=site:omroepflevoland.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "omroepgelderland.nl": [
+      "https://news.google.com/rss/search?q=site:omroepgelderland.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "omropfryslan.nl": [
+      "https://news.google.com/rss/search?q=site:omropfryslan.nl&hl=nl&gl=NL&ceid=NL:nl"
     ],
     "oor.nl": [
       "https://oor.nl/feed/"
     ],
+    "opmeerleeft.nl": [
+      "https://news.google.com/rss/search?q=site:opmeerleeft.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "opzij.nl": [
       "https://www.opzij.nl/feed/"
+    ],
+    "overbetuwe.nieuws.nl": [
+      "https://news.google.com/rss/search?q=site:overbetuwe.nieuws.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "overschiesekrant.nl": [
+      "https://news.google.com/rss/search?q=site:overschiesekrant.nl&hl=nl&gl=NL&ceid=NL:nl"
     ],
     "pcactive.nl": [
       "https://www.pcactive.nl/?format=feed&type=atom",
@@ -170,6 +275,9 @@
       "https://www.plusonline.nl/plusonline.xml",
       "https://www.plusonline.nl/artikelen.xml?ref=mma.nl",
       "https://www.plusonline.nl/nieuws.xml?ref=mma.nl"
+    ],
+    "publiceyewassenaar.nl": [
+      "https://www.publiceyewassenaar.nl/feed/"
     ],
     "quest.nl": [
       "https://www.quest.nl/rss/all.xml",
@@ -192,11 +300,26 @@
     "revu.nl": [
       "https://revu.nl/feeds/recent.rss"
     ],
+    "siliconcanals.com": [
+      "https://siliconcanals.com/feed/"
+    ],
     "skepsis.nl": [
       "https://skepsis.nl/feed/"
     ],
+    "sliedrecht.net": [
+      "https://news.google.com/rss/search?q=site:sliedrecht.net&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "staatskrant.com": [
+      "https://news.google.com/rss/search?q=site:staatskrant.com&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "steenwijkercourant.nl": [
+      "https://news.google.com/rss/search?q=site:steenwijkercourant.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
     "terdege.nl": [
       "http://www.terdege.nl/rss-feed"
+    ],
+    "themoscowtimes.com": [
+      "https://www.themoscowtimes.com/rss/news"
     ],
     "topgear.nl": [
       "https://topgear.nl/feed/"
@@ -207,6 +330,9 @@
     ],
     "tw.nl": [
       "https://tw.nl/feed/"
+    ],
+    "twentefm.nl": [
+      "https://news.google.com/rss/search?q=site:twentefm.nl&hl=nl&gl=NL&ceid=NL:nl"
     ],
     "vi.nl": [
       "https://www.vi.nl/feed/news.xml",
@@ -223,6 +349,15 @@
     ],
     "vriendin.nl": [
       "https://www.vriendin.nl/feed/"
+    ],
+    "wijchensnieuws.nl": [
+      "https://news.google.com/rss/search?q=site:wijchensnieuws.nl&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "wijzijndestad.com": [
+      "https://news.google.com/rss/search?q=site:wijzijndestad.com&hl=nl&gl=NL&ceid=NL:nl"
+    ],
+    "wos.nl": [
+      "https://news.google.com/rss/search?q=site:wos.nl&hl=nl&gl=NL&ceid=NL:nl"
     ],
     "zenitonline.nl": [
       "https://zenitonline.nl/feed/"

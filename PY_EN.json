@@ -1,8 +1,8 @@
 {
   "country_code": "PY",
   "language_code": "EN",
-  "total_domains": 14,
-  "total_feeds": 17,
+  "total_domains": 18,
+  "total_feeds": 21,
   "feeds": {
     "5dias.com.py": [
       "http://www.5dias.com.py/feed/"
@@ -13,6 +13,12 @@
     ],
     "adndigital.com.py": [
       "https://www.adndigital.com.py/feed/"
+    ],
+    "amambaydigital.com": [
+      "https://news.google.com/rss/search?q=site:amambaydigital.com&hl=es-419&gl=PY&ceid=PY:es"
+    ],
+    "amambaynews.com": [
+      "https://news.google.com/rss/search?q=site:amambaynews.com&hl=es-419&gl=PY&ceid=PY:es"
     ],
     "asunciontimes.com": [
       "https://asunciontimes.com/feed/"
@@ -35,6 +41,12 @@
     ],
     "popular.com.py": [
       "https://www.popular.com.py/feed/"
+    ],
+    "radioitapiru.com": [
+      "https://news.google.com/rss/search?q=site:radioitapiru.com&hl=es-419&gl=PY&ceid=PY:es"
+    ],
+    "radiooasisfm.com": [
+      "https://news.google.com/rss/search?q=site:radiooasisfm.com&hl=es-419&gl=PY&ceid=PY:es"
     ],
     "telefuturo.com.py": [
       "https://www.telefuturo.com.py/index.atom"

@@ -1,23 +1,131 @@
 {
   "country_code": "NO",
   "language_code": "EN",
-  "total_domains": 26,
-  "total_feeds": 70,
+  "total_domains": 149,
+  "total_feeds": 196,
   "feeds": {
+    "aasanetidende.no": [
+      "https://news.google.com/rss/search?q=site:aasanetidende.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "aasavis.no": [
+      "https://news.google.com/rss/search?q=site:aasavis.no&hl=no&gl=NO&ceid=NO:no"
+    ],
     "abcnyheter.no": [
       "https://www.abcnyheter.no/api/article.rss"
     ],
     "altnett.no": [
       "https://altnett.no/feed/"
     ],
+    "amliavisa.no": [
+      "https://amliavisa.no/feed/"
+    ],
+    "amta.no": [
+      "https://news.google.com/rss/search?q=site:amta.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "arendalstidende.no": [
+      "https://arendalstidende.no/feed/"
+    ],
+    "auraavis.no": [
+      "https://news.google.com/rss/search?q=site:auraavis.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "austagderblad.no": [
+      "https://news.google.com/rss/search?q=site:austagderblad.no&hl=no&gl=NO&ceid=NO:no"
+    ],
     "av-avis.no": [
       "https://www.av-avis.no/rss"
+    ],
+    "avisa-hordaland.no": [
+      "https://news.google.com/rss/search?q=site:avisa-hordaland.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "avisa-valdres.no": [
+      "https://news.google.com/rss/search?q=site:avisa-valdres.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "avisenagder.no": [
+      "https://news.google.com/rss/search?q=site:avisenagder.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "avvir.no": [
+      "https://www.avvir.no/feed/"
     ],
     "barneblad.no": [
       "https://www.barneblad.no/blogs/news.atom"
     ],
+    "boblad.no": [
+      "https://news.google.com/rss/search?q=site:boblad.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "bodonu.no": [
+      "https://news.google.com/rss/search?q=site:bodonu.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "budstikkanett.no": [
+      "https://budstikkanett.no/feed.xml"
+    ],
+    "bygdabladet.no": [
+      "https://news.google.com/rss/search?q=site:bygdabladet.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "bygdebladet.no": [
+      "https://news.google.com/rss/search?q=site:bygdebladet.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "bygdeposten.no": [
+      "https://news.google.com/rss/search?q=site:bygdeposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
     "costume.no": [
       "https://costume.no/feed/rss"
+    ],
+    "dagen.no": [
+      "https://news.google.com/rss/search?q=site:dagen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "dalane-tidende.no": [
+      "https://news.google.com/rss/search?q=site:dalane-tidende.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "drangedalsposten.no": [
+      "https://news.google.com/rss/search?q=site:drangedalsposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "eikerbladet.no": [
+      "https://news.google.com/rss/search?q=site:eikerbladet.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "enebakkavis.no": [
+      "https://news.google.com/rss/search?q=site:enebakkavis.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "epostavisen.no": [
+      "https://news.google.com/rss/search?q=site:epostavisen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "eub.no": [
+      "https://news.google.com/rss/search?q=site:eub.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "f-b.no": [
+      "https://news.google.com/rss/search?q=site:f-b.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "fanaposten.no": [
+      "https://news.google.com/rss/search?q=site:fanaposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "finnmarkdagblad.no": [
+      "https://news.google.com/rss/search?q=site:finnmarkdagblad.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "finnmarken.no": [
+      "https://news.google.com/rss/search?q=site:finnmarken.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "finnmarksposten.no": [
+      "https://news.google.com/rss/search?q=site:finnmarksposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "firda.no": [
+      "https://news.google.com/rss/search?q=site:firda.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "firdaposten.no": [
+      "https://news.google.com/rss/search?q=site:firdaposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "firdatidend.no": [
+      "https://news.google.com/rss/search?q=site:firdatidend.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "fitjarposten.no": [
+      "https://www.fitjarposten.no/rss"
+    ],
+    "fjell-ljom.no": [
+      "https://news.google.com/rss/search?q=site:fjell-ljom.no&hl=en&gl=NO&ceid=NO:en"
+    ],
+    "fjordabladet.no": [
+      "https://www.fjordabladet.no/rss"
+    ],
+    "fjuken.no": [
+      "https://www.fjuken.no/rss"
     ],
     "friheten.no": [
       "https://friheten.no/?format=feed&type=rss",
@@ -33,14 +141,78 @@
       "https://fritanke.no/atom.xml?KatID=12",
       "https://fritanke.no/atom.xml?KatID=2"
     ],
+    "frolendingen.no": [
+      "https://frolendingen.no/atom.xml",
+      "https://frolendingen.no/rss.xml"
+    ],
     "fvn.no": [
       "https://www.fvn.no/rss"
+    ],
+    "gbnett.no": [
+      "https://news.google.com/rss/search?q=site:gbnett.no&hl=no&gl=NO&ceid=NO:no"
     ],
     "gemini.no": [
       "https://gemini.no/feed/"
     ],
     "genealogi.no": [
       "https://genealogi.no/feed/"
+    ],
+    "gjengangeren.no": [
+      "https://news.google.com/rss/search?q=site:gjengangeren.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "glomdalen.no": [
+      "https://news.google.com/rss/search?q=site:glomdalen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "grannar.no": [
+      "https://news.google.com/rss/search?q=site:grannar.no&hl=en&gl=NO&ceid=NO:en"
+    ],
+    "groruddalen.no": [
+      "https://groruddalen.no/feed/"
+    ],
+    "ha-halden.no": [
+      "https://news.google.com/rss/search?q=site:ha-halden.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "hadeland.no": [
+      "https://news.google.com/rss/search?q=site:hadeland.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "hammerfest.nu": [
+      "https://news.google.com/rss/search?q=site:hammerfest.nu&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "hardanger-folkeblad.no": [
+      "https://news.google.com/rss/search?q=site:hardanger-folkeblad.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "hblad.no": [
+      "https://www.hblad.no/feed/"
+    ],
+    "hegnar.no": [
+      "https://news.google.com/rss/search?q=site:hegnar.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "helg.no": [
+      "https://news.google.com/rss/search?q=site:helg.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "hf.no": [
+      "https://news.google.com/rss/search?q=site:hf.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "hitra-froya.no": [
+      "https://www.hitra-froya.no/rss"
+    ],
+    "hjalar.no": [
+      "https://news.google.com/rss/search?q=site:hjalar.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "inderoyningen.no": [
+      "https://news.google.com/rss/search?q=site:inderoyningen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "indre.no": [
+      "https://news.google.com/rss/search?q=site:indre.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "jarlsbergavis.no": [
+      "https://news.google.com/rss/search?q=site:jarlsbergavis.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "jbl.no": [
+      "https://news.google.com/rss/search?q=site:jbl.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "karmsundavis.no": [
+      "https://news.google.com/rss/search?q=site:karmsundavis.no&hl=no&gl=NO&ceid=NO:no"
     ],
     "klassekampen.no": [
       "https://www.klassekampen.no/section/rssfeed&template=rss&mime=xml",
@@ -60,6 +232,21 @@
       "https://www.klikk.no/teknologi?lab_viewport=rss",
       "https://www.klikk.no/produkthjemmesider/vimenn?lab_viewport=rss"
     ],
+    "kommunal-rapport.no": [
+      "https://news.google.com/rss/search?q=site:kommunal-rapport.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "kv.no": [
+      "https://news.google.com/rss/search?q=site:kv.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "kvinnheringen.no": [
+      "https://news.google.com/rss/search?q=site:kvinnheringen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "lierposten.no": [
+      "https://news.google.com/rss/search?q=site:lierposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "lofotposten.no": [
+      "https://news.google.com/rss/search?q=site:lofotposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
     "lovdata.no": [
       "https://lovdata.no/feed?data=SPHPM&type=RSS",
       "https://lovdata.no/feed?data=newJudgements&type=RSS",
@@ -71,6 +258,32 @@
     "melkoghonning.no": [
       "https://melkoghonning.no/feed"
     ],
+    "moss-avis.no": [
+      "https://news.google.com/rss/search?q=site:moss-avis.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "moss-dagblad.no": [
+      "https://moss-dagblad.no/feed/",
+      "https://moss-dagblad.no/feed/atom/"
+    ],
+    "namdalsavisa.no": [
+      "https://news.google.com/rss/search?q=site:namdalsavisa.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "nernett.no": [
+      "https://news.google.com/rss/search?q=site:nernett.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "nettavisen.no": [
+      "https://news.google.com/rss/search?q=site:nettavisen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "nordhordland.no": [
+      "https://news.google.com/rss/search?q=site:nordhordland.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "norwaynews.com": [
+      "https://norwaynews.com/feed/",
+      "https://norwaynews.com/feed/atom/"
+    ],
+    "norwaytoday.info": [
+      "https://news.google.com/rss/search?q=site:norwaytoday.info&hl=en&gl=NO&ceid=NO:en"
+    ],
     "norwegianscitechnews.com": [
       "https://norwegianscitechnews.com/archive/technology/feed/",
       "https://norwegianscitechnews.com/feed/",
@@ -80,6 +293,36 @@
       "https://norwegianscitechnews.com/archive/society/feed/",
       "https://norwegianscitechnews.com/format/blog/feed/",
       "https://norwegianscitechnews.com/archive/energy-and-environment/feed/"
+    ],
+    "ntb.no": [
+      "https://news.google.com/rss/search?q=site:ntb.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "nvnytt.no": [
+      "https://www.nvnytt.no/feed/"
+    ],
+    "oa.no": [
+      "https://news.google.com/rss/search?q=site:oa.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "oblad.no": [
+      "https://news.google.com/rss/search?q=site:oblad.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "op.no": [
+      "https://news.google.com/rss/search?q=site:op.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "ostlendingen.no": [
+      "https://news.google.com/rss/search?q=site:ostlendingen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "oyblikk.no": [
+      "https://oyblikk.no/feed/"
+    ],
+    "oyene.no": [
+      "https://news.google.com/rss/search?q=site:oyene.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "p4.no": [
+      "https://news.google.com/rss/search?q=site:p4.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "pd.no": [
+      "https://news.google.com/rss/search?q=site:pd.no&hl=no&gl=NO&ceid=NO:no"
     ],
     "prosa.no": [
       "https://prosa.no/nb/pages.rss",
@@ -93,14 +336,113 @@
     "putsj.no": [
       "https://putsj.no/feed/"
     ],
+    "r-a.no": [
+      "https://news.google.com/rss/search?q=site:r-a.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "ranablad.no": [
+      "https://news.google.com/rss/search?q=site:ranablad.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "raumnes.no": [
+      "https://news.google.com/rss/search?q=site:raumnes.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "rb.no": [
+      "https://news.google.com/rss/search?q=site:rb.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "reavisa.no": [
+      "https://www.reavisa.no/feed/"
+    ],
+    "retten.no": [
+      "https://news.google.com/rss/search?q=site:retten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "rha.no": [
+      "https://news.google.com/rss/search?q=site:rha.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "ringblad.no": [
+      "https://news.google.com/rss/search?q=site:ringblad.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "ringeriksavisa.no": [
+      "https://news.google.com/rss/search?q=site:ringeriksavisa.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "ryfylke.net": [
+      "https://news.google.com/rss/search?q=site:ryfylke.net&hl=en&gl=NO&ceid=NO:en"
+    ],
+    "saltenposten.no": [
+      "https://news.google.com/rss/search?q=site:saltenposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sandeavis.no": [
+      "https://news.google.com/rss/search?q=site:sandeavis.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sandnesavisen.no": [
+      "https://news.google.com/rss/search?q=site:sandnesavisen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sandnesposten.no": [
+      "https://news.google.com/rss/search?q=site:sandnesposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sb.no": [
+      "https://news.google.com/rss/search?q=site:sb.no&hl=no&gl=NO&ceid=NO:no"
+    ],
     "scandoil.com": [
       "http://www.scandoil.com/bm.feed.xml"
     ],
     "seher.no": [
       "https://www.seher.no/?lab_viewport=rss"
     ],
+    "selbyggen.no": [
+      "https://news.google.com/rss/search?q=site:selbyggen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "setesdolen.no": [
+      "https://www.setesdolen.no/rss"
+    ],
+    "smaalenene.no": [
+      "https://news.google.com/rss/search?q=site:smaalenene.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "snasningen.no": [
+      "https://news.google.com/rss/search?q=site:snasningen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sognavis.no": [
+      "https://news.google.com/rss/search?q=site:sognavis.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "solabladet.no": [
+      "https://news.google.com/rss/search?q=site:solabladet.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sovesten.no": [
+      "https://sovesten.no/feed/"
+    ],
+    "stangeavisa.no": [
+      "https://news.google.com/rss/search?q=site:stangeavisa.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "steinkjer-avisa.no": [
+      "https://news.google.com/rss/search?q=site:steinkjer-avisa.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "storfjordnytt.no": [
+      "https://www.storfjordnytt.no/feed/"
+    ],
+    "strandbuen.no": [
+      "https://news.google.com/rss/search?q=site:strandbuen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "suldalsposten.no": [
+      "https://news.google.com/rss/search?q=site:suldalsposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sva.no": [
+      "https://news.google.com/rss/search?q=site:sva.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "sydvesten.no": [
+      "https://news.google.com/rss/search?q=site:sydvesten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
     "synogsegn.no": [
       "https://www.synogsegn.no/feed/"
+    ],
+    "synste.no": [
+      "https://synste.no/feed/"
+    ],
+    "t-a.no": [
+      "https://news.google.com/rss/search?q=site:t-a.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "telen.no": [
+      "https://news.google.com/rss/search?q=site:telen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "thelocal.no": [
+      "https://news.google.com/rss/search?q=site:thelocal.no&hl=en&gl=NO&ceid=NO:en"
     ],
     "tnp.no": [
       "https://www.tnp.no/feed/"
@@ -112,9 +454,30 @@
     "transitmag.no": [
       "https://www.transitmag.no/feed/"
     ],
+    "trollheimsporten.no": [
+      "https://news.google.com/rss/search?q=site:trollheimsporten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
     "tu.no": [
       "https://www.tu.no/rss",
       "https://www.tu.no/feeds/general.xml"
+    ],
+    "tvedestrandsposten.no": [
+      "https://news.google.com/rss/search?q=site:tvedestrandsposten.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "tvvestfold.no": [
+      "https://tvvestfold.no/feed/"
+    ],
+    "tysnesbladet.no": [
+      "https://news.google.com/rss/search?q=site:tysnesbladet.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "varingen.no": [
+      "https://news.google.com/rss/search?q=site:varingen.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "vestbyavis.no": [
+      "https://news.google.com/rss/search?q=site:vestbyavis.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "vestnesavisa.no": [
+      "https://news.google.com/rss/search?q=site:vestnesavisa.no&hl=no&gl=NO&ceid=NO:no"
     ],
     "vg.no": [
       "https://www.vg.no/rss/feed/?format=rss",
@@ -125,6 +488,15 @@
       "https://www.vg.no/rss/feed/?categories=1072&keywords=&format=atom&limit=10",
       "https://www.vg.no/rss/feed/?categories=1072&keywords=&format=rss&limit=10",
       "https://www.vg.no/rss/feed/?categories=1073&keywords=&format=atom&limit=10"
+    ],
+    "vtb.no": [
+      "https://news.google.com/rss/search?q=site:vtb.no&hl=no&gl=NO&ceid=NO:no"
+    ],
+    "ytresogn.no": [
+      "https://ytresogn.no/feed/"
+    ],
+    "ytringen.no": [
+      "https://news.google.com/rss/search?q=site:ytringen.no&hl=no&gl=NO&ceid=NO:no"
     ]
   }
 }

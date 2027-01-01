@@ -1,14 +1,42 @@
 {
   "country_code": "QA",
   "language_code": "EN",
-  "total_domains": 2,
-  "total_feeds": 2,
+  "total_domains": 11,
+  "total_feeds": 12,
   "feeds": {
+    "bq-magazine.com": [
+      "https://bq-magazine.com/feed/"
+    ],
+    "doha-news.com": [
+      "https://doha-news.com/feed/",
+      "https://doha-news.com/web-stories/feed/"
+    ],
+    "dohainsight.com": [
+      "https://news.google.com/rss/search?q=site:dohainsight.com&hl=ar&gl=QA&ceid=QA:ar"
+    ],
+    "dohanews.co": [
+      "https://dohanews.co/feed/"
+    ],
+    "gulf-times.com": [
+      "https://news.google.com/rss/search?q=site:gulf-times.com&hl=en&gl=QA&ceid=QA:en"
+    ],
     "ohlala-magazine.com": [
       "https://ohlala-magazine.com/feed/"
     ],
+    "qatar-gulfnews.com": [
+      "https://www.qatar-gulfnews.com/feed/"
+    ],
+    "qatar-tribune.com": [
+      "https://news.google.com/rss/search?q=site:qatar-tribune.com&hl=en&gl=QA&ceid=QA:en"
+    ],
+    "qatarchronicle.com": [
+      "https://news.google.com/rss/search?q=site:qatarchronicle.com&hl=en&gl=QA&ceid=QA:en"
+    ],
     "staddoha.com": [
       "https://staddoha.com/feed/"
+    ],
+    "thepeninsulaqatar.com": [
+      "https://news.google.com/rss/search?q=site:thepeninsulaqatar.com&hl=en&gl=QA&ceid=QA:en"
     ]
   }
 }

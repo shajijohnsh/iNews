@@ -1,8 +1,8 @@
 {
   "country_code": "SG",
   "language_code": "EN",
-  "total_domains": 83,
-  "total_feeds": 194,
+  "total_domains": 87,
+  "total_feeds": 198,
   "feeds": {
     "8days.sg": [
       "https://www.8days.sg/api/v1/rss-outbound-feed?_format=xml"
@@ -180,6 +180,9 @@
       "https://mustsharenews.com/feed/",
       "https://mustsharenews.com/feed/atom/"
     ],
+    "mypaper.sg": [
+      "https://www.mypaper.sg/feed/"
+    ],
     "nea.gov.sg": [
       "https://www.nea.gov.sg/rss/news_update",
       "https://www.nea.gov.sg/rss/tender_notices_update"
@@ -197,6 +200,9 @@
     ],
     "popspoken.com": [
       "https://popspoken.com/feed"
+    ],
+    "pravasiexpress.com": [
+      "https://pravasiexpress.com/rss/"
     ],
     "pubs.acs.org": [
       "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
@@ -222,6 +228,9 @@
     "sportsry.com": [
       "https://www.sportsry.com/feed/",
       "https://www.sportsry.com/web-stories/feed/"
+    ],
+    "straitstimes.com": [
+      "https://www.straitstimes.com/rss.xml"
     ],
     "tech.gov.sg": [
       "https://www.tech.gov.sg/feed.xml"
@@ -363,6 +372,9 @@
     ],
     "youngparents.com.sg": [
       "https://www.youngparents.com.sg/feed/"
+    ],
+    "zaobao.com.sg": [
+      "https://news.google.com/rss/search?q=site:zaobao.com.sg&hl=zh&gl=SG&ceid=SG:zh"
     ]
   }
 }

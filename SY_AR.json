@@ -1,11 +1,14 @@
 {
   "country_code": "SY",
   "language_code": "AR",
-  "total_domains": 1,
-  "total_feeds": 1,
+  "total_domains": 2,
+  "total_feeds": 2,
   "feeds": {
     "alghad.tv": [
       "https://www.alghad.tv/feed/"
+    ],
+    "ouruba.alwehda.gov.sy": [
+      "https://news.google.com/rss/search?q=site:ouruba.alwehda.gov.sy&hl=ar&gl=SY&ceid=SY:ar"
     ]
   }
 }

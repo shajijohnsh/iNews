@@ -1,9 +1,15 @@
 {
   "country_code": "PE",
   "language_code": "EN",
-  "total_domains": 4,
-  "total_feeds": 7,
+  "total_domains": 9,
+  "total_feeds": 12,
   "feeds": {
+    "aclaiir.org.uk": [
+      "https://aclaiir.org.uk/feed/"
+    ],
+    "allmedialink.com": [
+      "https://allmedialink.com/feed/"
+    ],
     "caretas.pe": [
       "https://caretas.pe/feed/",
       "https://caretas.pe/feed/atom/",
@@ -15,6 +21,15 @@
     ],
     "cosas.pe": [
       "https://cosas.pe/feed/"
+    ],
+    "diariolavozdehuamanga.com": [
+      "https://news.google.com/rss/search?q=site:diariolavozdehuamanga.com&hl=en&gl=PE&ceid=PE:en"
+    ],
+    "peruprensa.org": [
+      "https://news.google.com/rss/search?q=site:peruprensa.org&hl=es-419&gl=PE&ceid=PE:es"
+    ],
+    "perureports.com": [
+      "https://perureports.com/feed/"
     ],
     "rumbosdelperu.com": [
       "https://www.rumbosdelperu.com/feed/"

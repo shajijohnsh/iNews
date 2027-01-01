@@ -1,8 +1,8 @@
 {
   "country_code": "SY",
   "language_code": "EN",
-  "total_domains": 17,
-  "total_feeds": 26,
+  "total_domains": 19,
+  "total_feeds": 28,
   "feeds": {
     "aksalser.com": [
       "https://www.aksalser.com/news/feed/",
@@ -16,6 +16,9 @@
     ],
     "alwatan.sy": [
       "https://alwatan.sy/feed/"
+    ],
+    "an-nour.com": [
+      "https://news.google.com/rss/search?q=site:an-nour.com&hl=en&gl=SY&ceid=SY:en"
     ],
     "enabbaladi.net": [
       "https://www.enabbaladi.net/feed",
@@ -34,6 +37,9 @@
     ],
     "riadi.alwehda.gov.sy": [
       "http://riadi.alwehda.gov.sy/?feed=rss2"
+    ],
+    "rtv.gov.sy": [
+      "https://news.google.com/rss/search?q=site:rtv.gov.sy&hl=ar&gl=SY&ceid=SY:ar"
     ],
     "sana.sy": [
       "https://sana.sy/?feed=rss2",

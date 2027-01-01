@@ -1,14 +1,20 @@
 {
   "country_code": "NI",
   "language_code": "ES",
-  "total_domains": 5,
-  "total_feeds": 5,
+  "total_domains": 14,
+  "total_feeds": 14,
   "feeds": {
     "100noticias.com.ni": [
       "https://news.google.com/rss/search?q=site:100noticias.com.ni&hl=es-419&gl=NI&ceid=NI:es"
     ],
     "articulo66.com": [
       "https://news.google.com/rss/search?q=site:articulo66.com&hl=es-419&gl=NI&ceid=NI:es"
+    ],
+    "canal10.com.ni": [
+      "https://www.canal10.com.ni/feed/"
+    ],
+    "canal4.com.ni": [
+      "https://www.canal4.com.ni/feed/"
     ],
     "confidencial.digital": [
       "https://news.google.com/rss/search?q=site:confidencial.digital&hl=es-419&gl=NI&ceid=NI:es"
@@ -18,6 +24,27 @@
     ],
     "laprensani.com": [
       "https://news.google.com/rss/search?q=site:laprensani.com&hl=es-419&gl=NI&ceid=NI:es"
+    ],
+    "radio-corporacion.com": [
+      "https://radio-corporacion.com/feed/"
+    ],
+    "radiocamoapa.com": [
+      "https://radiocamoapa.com/feed/"
+    ],
+    "radiolaprimerisima.com": [
+      "https://news.google.com/rss/search?q=site:radiolaprimerisima.com&hl=es-419&gl=NI&ceid=NI:es"
+    ],
+    "radionicaragua.com.ni": [
+      "https://radionicaragua.com.ni/feed/"
+    ],
+    "telenorte.info": [
+      "https://telenorte.info/feed/"
+    ],
+    "trincheraonline.com": [
+      "https://www.trincheraonline.com/feed/"
+    ],
+    "vivanicaragua.com.ni": [
+      "https://www.vivanicaragua.com.ni/rss.xml"
     ]
   }
 }
