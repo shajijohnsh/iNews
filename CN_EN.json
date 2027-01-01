@@ -1,14 +1,74 @@
 {
   "country_code": "CN",
   "language_code": "EN",
-  "total_domains": 7,
-  "total_feeds": 9,
+  "total_domains": 30,
+  "total_feeds": 32,
   "feeds": {
+    "arabic.news.cn": [
+      "https://news.google.com/rss/search?q=site:arabic.news.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "arabic.people.com.cn": [
+      "https://news.google.com/rss/search?q=site:arabic.people.com.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "bbnews.cn": [
+      "https://news.google.com/rss/search?q=site:bbnews.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "changsha.cn": [
+      "https://news.google.com/rss/search?q=site:changsha.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "china.com.cn": [
+      "https://news.google.com/rss/search?q=site:china.com.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "chinaeconomicreview.com": [
       "https://chinaeconomicreview.com/feed/"
     ],
+    "chinanews.com": [
+      "https://news.google.com/rss/search?q=site:chinanews.com&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "chinanews.net": [
+      "https://news.google.com/rss/search?q=site:chinanews.net&hl=en&gl=CN&ceid=CN:en"
+    ],
+    "cnr.cn": [
+      "https://news.google.com/rss/search?q=site:cnr.cn&hl=en&gl=CN&ceid=CN:en"
+    ],
+    "english.cctv.com": [
+      "https://news.google.com/rss/search?q=site:english.cctv.com&hl=en&gl=CN&ceid=CN:en"
+    ],
+    "english.news.cn": [
+      "https://news.google.com/rss/search?q=site:english.news.cn&hl=en&gl=CN&ceid=CN:en"
+    ],
+    "english.rednet.cn": [
+      "https://news.google.com/rss/search?q=site:english.rednet.cn&hl=en&gl=CN&ceid=CN:en"
+    ],
+    "french.news.cn": [
+      "https://news.google.com/rss/search?q=site:french.news.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "globaltimes.cn": [
+      "https://news.google.com/rss/search?q=site:globaltimes.cn&hl=en&gl=CN&ceid=CN:en"
+    ],
+    "gmw.cn": [
+      "https://news.google.com/rss/search?q=site:gmw.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "gxtv.cn": [
+      "https://news.google.com/rss/search?q=site:gxtv.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "huanqiu.com": [
+      "https://news.google.com/rss/search?q=site:huanqiu.com&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "news.cn": [
+      "https://news.google.com/rss/search?q=site:news.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "people.com.cn": [
+      "https://news.google.com/rss/search?q=site:people.com.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "qstheory.cn": [
+      "https://news.google.com/rss/search?q=site:qstheory.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "rayli.com.cn": [
       "https://www.rayli.com.cn/feed"
+    ],
+    "shanghaiist.com": [
+      "https://shanghaiist.com/feed/"
     ],
     "thatsmags.com": [
       "https://www.thatsmags.com/china/rss?channel=&module=china&cateid=",
@@ -24,8 +84,17 @@
     "vogue.com.cn": [
       "http://www.vogue.com.cn/rss.html"
     ],
+    "xizang.news.cn": [
+      "https://news.google.com/rss/search?q=site:xizang.news.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "yangtse.com": [
+      "https://news.google.com/rss/search?q=site:yangtse.com&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "yishu-online.com": [
       "https://yishu-online.com/category/homepage/feed/"
+    ],
+    "zrtg.com": [
+      "https://news.google.com/rss/search?q=site:zrtg.com&hl=zh&gl=CN&ceid=CN:zh"
     ]
   }
 }

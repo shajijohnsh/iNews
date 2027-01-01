@@ -1,11 +1,20 @@
 {
   "country_code": "BH",
   "language_code": "EN",
-  "total_domains": 6,
-  "total_feeds": 7,
+  "total_domains": 10,
+  "total_feeds": 11,
   "feeds": {
+    "alwatannews.net": [
+      "https://news.google.com/rss/search?q=site:alwatannews.net&hl=ar&gl=BH&ceid=BH:ar"
+    ],
     "bahrain-confidential.com": [
       "https://www.bahrain-confidential.com/feed/"
+    ],
+    "bahrainbiznews.com": [
+      "https://news.google.com/rss/search?q=site:bahrainbiznews.com&hl=ar&gl=BH&ceid=BH:ar"
+    ],
+    "bahrainthismonth.com": [
+      "https://news.google.com/rss/search?q=site:bahrainthismonth.com&hl=en&gl=BH&ceid=BH:en"
     ],
     "bizbahrain.com": [
       "https://www.bizbahrain.com/feed/"
@@ -15,6 +24,9 @@
     ],
     "gulf-insider.com": [
       "https://www.gulf-insider.com/feed/"
+    ],
+    "twentyfoursevennews.com": [
+      "https://twentyfoursevennews.com/feed/"
     ],
     "vob.org": [
       "https://www.vob.org/?feed=rss2"

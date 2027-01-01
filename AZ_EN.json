@@ -1,11 +1,32 @@
 {
   "country_code": "AZ",
   "language_code": "EN",
-  "total_domains": 9,
-  "total_feeds": 9,
+  "total_domains": 32,
+  "total_feeds": 32,
   "feeds": {
+    "1news.az": [
+      "https://news.google.com/rss/search?q=site:1news.az&hl=en&gl=AZ&ceid=AZ:en"
+    ],
+    "525.az": [
+      "https://news.google.com/rss/search?q=site:525.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "adalet.az": [
+      "https://news.google.com/rss/search?q=site:adalet.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "amerikaninsesi.org": [
+      "https://www.amerikaninsesi.org/api/"
+    ],
     "apa.az": [
       "https://apa.az/rss"
+    ],
+    "atv.az": [
+      "https://atv.az/news/rss"
+    ],
+    "azerbaijan-news.az": [
+      "https://news.google.com/rss/search?q=site:azerbaijan-news.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "azerbaijan.az": [
+      "https://news.google.com/rss/search?q=site:azerbaijan.az&hl=az&gl=AZ&ceid=AZ:az"
     ],
     "azerbaijantoday.az": [
       "https://azerbaijantoday.az/feed/"
@@ -19,17 +40,65 @@
     "caliber.az": [
       "https://caliber.az/rss.xml"
     ],
+    "day.az": [
+      "https://news.google.com/rss/search?q=site:day.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "en.apa.az": [
+      "https://en.apa.az/rss"
+    ],
+    "en.trend.az": [
+      "https://www.trend.az/rss/"
+    ],
+    "itv.az": [
+      "https://news.google.com/rss/search?q=site:itv.az&hl=en&gl=AZ&ceid=AZ:en"
+    ],
+    "metbuat.az": [
+      "https://metbuat.az/rss.xml"
+    ],
+    "millet.az": [
+      "https://news.google.com/rss/search?q=site:millet.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "news.az": [
+      "https://news.az/rss.xml"
+    ],
     "oc-media.org": [
       "https://oc-media.org/feed/"
     ],
+    "olaylar.az": [
+      "https://news.google.com/rss/search?q=site:olaylar.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
     "report.az": [
       "https://news.google.com/rss/search?q=site:report.az&hl=en&gl=AZ&ceid=AZ:en"
+    ],
+    "rferl.org": [
+      "https://www.rferl.org/api/"
+    ],
+    "sakartvelo.info": [
+      "https://news.google.com/rss/search?q=site:sakartvelo.info&hl=en&gl=AZ&ceid=AZ:en"
+    ],
+    "serqqapisi.az": [
+      "https://news.google.com/rss/search?q=site:serqqapisi.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "sesqazeti.az": [
+      "https://news.google.com/rss/search?q=site:sesqazeti.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "today.az": [
+      "https://www.today.az/rss/"
     ],
     "trend.az": [
       "https://www.trend.az/rss/"
     ],
     "turan.az": [
       "https://news.google.com/rss/search?q=site:turan.az&hl=en&gl=AZ&ceid=AZ:en"
+    ],
+    "xalqcebhesi.az": [
+      "https://news.google.com/rss/search?q=site:xalqcebhesi.az&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "xalqqazeti.com": [
+      "https://news.google.com/rss/search?q=site:xalqqazeti.com&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "yeniazerbaycan.com": [
+      "https://news.google.com/rss/search?q=site:yeniazerbaycan.com&hl=az&gl=AZ&ceid=AZ:az"
     ]
   }
 }

@@ -1,11 +1,14 @@
 {
   "country_code": "BO",
   "language_code": "ES",
-  "total_domains": 19,
-  "total_feeds": 21,
+  "total_domains": 35,
+  "total_feeds": 37,
   "feeds": {
     "abi.bo": [
       "https://news.google.com/rss/search?q=site:abi.bo&hl=es-419&gl=BO&ceid=BO:es"
+    ],
+    "andaluztarija.com": [
+      "https://andaluztarija.com/feed/"
     ],
     "atb.com.bo": [
       "https://news.google.com/rss/search?q=site:atb.com.bo&hl=es-419&gl=BO&ceid=BO:es"
@@ -13,11 +16,17 @@
     "bolivia.com": [
       "https://www.bolivia.com/rss/"
     ],
+    "bolpress.com": [
+      "https://bolpress.com/feed/"
+    ],
     "brujuladigital.net": [
       "https://brujuladigital.net/rss.xml"
     ],
     "correodelsur.com": [
       "https://news.google.com/rss/search?q=site:correodelsur.com&hl=es-419&gl=BO&ceid=BO:es"
+    ],
+    "deportetotal.com.bo": [
+      "https://www.deportetotal.com.bo/feed/"
     ],
     "eju.tv": [
       "https://eju.tv/feed/"
@@ -33,20 +42,38 @@
     "eldiario.net": [
       "https://news.google.com/rss/search?q=site:eldiario.net&hl=es-419&gl=BO&ceid=BO:es"
     ],
+    "elmundo.com.bo": [
+      "https://elmundo.com.bo/feed/"
+    ],
     "elpotosi.net": [
       "https://news.google.com/rss/search?q=site:elpotosi.net&hl=es-419&gl=BO&ceid=BO:es"
     ],
     "erbol.com.bo": [
       "https://erbol.com.bo/rss.xml"
     ],
+    "kawsachuncoca.com": [
+      "https://news.google.com/rss/search?q=site:kawsachuncoca.com&hl=es-419&gl=BO&ceid=BO:es"
+    ],
     "la-razon.com": [
       "https://news.google.com/rss/search?q=site:la-razon.com&hl=es-419&gl=BO&ceid=BO:es"
+    ],
+    "lapalabradelbeni.com.bo": [
+      "https://lapalabradelbeni.com.bo/feed"
     ],
     "lapatria.bo": [
       "https://lapatria.bo/feed/"
     ],
+    "laregion.bo": [
+      "https://news.google.com/rss/search?q=site:laregion.bo&hl=en&gl=BO&ceid=BO:en"
+    ],
     "lostiempos.com": [
       "https://news.google.com/rss/search?q=site:lostiempos.com&hl=es-419&gl=BO&ceid=BO:es"
+    ],
+    "notibol.com": [
+      "https://news.google.com/rss/search?q=site:notibol.com&hl=es-419&gl=BO&ceid=BO:es"
+    ],
+    "noticiasbolivia.com": [
+      "https://noticiasbolivia.com/feed/"
     ],
     "noticiasfides.com": [
       "https://news.google.com/rss/search?q=site:noticiasfides.com&hl=es-419&gl=BO&ceid=BO:es"
@@ -54,8 +81,29 @@
     "opinion.com.bo": [
       "https://news.google.com/rss/search?q=site:opinion.com.bo&hl=es-419&gl=BO&ceid=BO:es"
     ],
+    "paginasiete.bo": [
+      "https://paginasiete.bo/feed/"
+    ],
+    "panamericana.bo": [
+      "https://www.panamericana.bo/rss/"
+    ],
+    "radiofides.com": [
+      "https://news.google.com/rss/search?q=site:radiofides.com&hl=es-419&gl=BO&ceid=BO:es"
+    ],
+    "radiopachamama.com": [
+      "https://news.google.com/rss/search?q=site:radiopachamama.com&hl=es-419&gl=BO&ceid=BO:es"
+    ],
+    "radiosangabriel.org.bo": [
+      "https://news.google.com/rss/search?q=site:radiosangabriel.org.bo&hl=es-419&gl=BO&ceid=BO:es"
+    ],
+    "rcbolivia.com": [
+      "https://rcbolivia.com/feed/"
+    ],
     "reduno.com.bo": [
       "https://www.reduno.com.bo/rss"
+    ],
+    "soldepando.com": [
+      "https://www.soldepando.com/feed/"
     ],
     "unitel.bo": [
       "https://news.google.com/rss/search?q=site:unitel.bo&hl=es-419&gl=BO&ceid=BO:es"

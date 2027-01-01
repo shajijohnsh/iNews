@@ -1,9 +1,13 @@
 {
   "country_code": "CL",
   "language_code": "EN",
-  "total_domains": 4,
-  "total_feeds": 5,
+  "total_domains": 5,
+  "total_feeds": 7,
   "feeds": {
+    "archdaily.com": [
+      "https://www.archdaily.com/feed.xml",
+      "http://feeds.feedburner.com/Archdaily"
+    ],
     "ecovisiones.cl": [
       "https://www.ecovisiones.cl/econoticias/rss/Ecovisiones.xml"
     ],

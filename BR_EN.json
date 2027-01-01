@@ -1,14 +1,29 @@
 {
   "country_code": "BR",
   "language_code": "EN",
-  "total_domains": 51,
-  "total_feeds": 110,
+  "total_domains": 63,
+  "total_feeds": 122,
   "feeds": {
+    "90min.com": [
+      "https://www.90min.com/feed"
+    ],
+    "aclaiir.org.uk": [
+      "https://aclaiir.org.uk/feed/"
+    ],
     "artebrasileiros.com.br": [
       "https://artebrasileiros.com.br/feed/"
     ],
     "autoesporte.globo.com": [
       "https://autoesporte.globo.com/rss/autoesporte"
+    ],
+    "brasilwire.com": [
+      "https://www.brasilwire.com/feed/"
+    ],
+    "brazilian.report": [
+      "https://news.google.com/rss/search?q=site:brazilian.report&hl=en&gl=BR&ceid=BR:en"
+    ],
+    "brazzil.com": [
+      "https://www.brazzil.com/feed/"
     ],
     "caesegatos.com.br": [
       "https://caesegatos.com.br/feed/"
@@ -56,6 +71,9 @@
     ],
     "empreendedor.com.br": [
       "https://empreendedor.com.br/feed/"
+    ],
+    "english.elpais.com": [
+      "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
     ],
     "epocanegocios.globo.com": [
       "https://pox.globo.com/rss/epocanegocios/",
@@ -119,6 +137,12 @@
       "https://piaui.folha.uol.com.br/feed/",
       "https://piaui.folha.uol.com.br/herald/feed/"
     ],
+    "pleno.news": [
+      "https://news.google.com/rss/search?q=site:pleno.news&hl=pt-BR&gl=BR&ceid=BR:pt"
+    ],
+    "primeirapagina.to": [
+      "https://news.google.com/rss/search?q=site:primeirapagina.to&hl=pt-BR&gl=BR&ceid=BR:pt"
+    ],
     "quatrorodas.abril.com.br": [
       "https://quatrorodas.abril.com.br/ultimas-noticias/rss"
     ],
@@ -178,8 +202,14 @@
       "https://revistatrip.uol.com.br/feed",
       "https://revistatrip.uol.com.br/rss/tpm"
     ],
+    "riotimesonline.com": [
+      "https://www.riotimesonline.com/feed/"
+    ],
     "saude.abril.com.br": [
       "https://saude.abril.com.br/mente-saudavel/rss"
+    ],
+    "sobralportaldenoticias.com": [
+      "https://news.google.com/rss/search?q=site:sobralportaldenoticias.com&hl=en&gl=BR&ceid=BR:en"
     ],
     "super.abril.com.br": [
       "https://super.abril.com.br/blog/cultura/feed",
@@ -195,6 +225,9 @@
     ],
     "trivela.com.br": [
       "https://trivela.com.br/feed/"
+    ],
+    "vavel.com": [
+      "https://news.google.com/rss/search?q=site:vavel.com&hl=en&gl=BR&ceid=BR:en"
     ],
     "veja.abril.com.br": [
       "https://veja.abril.com.br/brasil/rss",
@@ -215,6 +248,9 @@
       "https://vocesa.abril.com.br/feed/",
       "https://vocesa.abril.com.br/blog/sofia-esteves/feed/",
       "https://vocesa.abril.com.br/ultimas-noticias/rss"
+    ],
+    "worldnewslist.com": [
+      "https://www.worldnewslist.com/feed"
     ]
   }
 }

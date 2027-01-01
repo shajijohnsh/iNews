@@ -1,9 +1,12 @@
 {
   "country_code": "AO",
   "language_code": "EN",
-  "total_domains": 11,
-  "total_feeds": 25,
+  "total_domains": 13,
+  "total_feeds": 27,
   "feeds": {
+    "actsa.org": [
+      "https://actsa.org/feed/"
+    ],
     "angop.ao": [
       "http://www.angop.ao/angola/pt_pt/rss/e225660d-a0cf-4e57-b9e9-090eb9eabf5b.xml",
       "http://www.angop.ao/angola/pt_pt/rss/d27b9ef0-1b7f-4b62-8763-a37e67a62b9e.xml",
@@ -50,6 +53,9 @@
     "portaldeangola.com": [
       "https://www.portaldeangola.com/feed/",
       "https://www.portaldeangola.com/feed/podcast/"
+    ],
+    "radiodespertarangola.net": [
+      "https://news.google.com/rss/search?q=site:radiodespertarangola.net&hl=en&gl=AO&ceid=AO:en"
     ]
   }
 }

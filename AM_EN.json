@@ -1,11 +1,20 @@
 {
   "country_code": "AM",
   "language_code": "EN",
-  "total_domains": 12,
-  "total_feeds": 12,
+  "total_domains": 31,
+  "total_feeds": 31,
   "feeds": {
+    "1tv.am": [
+      "https://news.google.com/rss/search?q=site:1tv.am&hl=hy&gl=AM&ceid=AM:hy"
+    ],
+    "aravot.am": [
+      "https://www.aravot.am/feed/"
+    ],
     "arka.am": [
       "https://news.google.com/rss/search?q=site:arka.am&hl=en&gl=AM&ceid=AM:en"
+    ],
+    "armenia.az": [
+      "https://news.google.com/rss/search?q=site:armenia.az&hl=hy&gl=AM&ceid=AM:hy"
     ],
     "armenpress.am": [
       "https://news.google.com/rss/search?q=site:armenpress.am&hl=en&gl=AM&ceid=AM:en"
@@ -16,8 +25,23 @@
     "azatutyun.am": [
       "https://www.azatutyun.am/api/"
     ],
+    "en.168.am": [
+      "https://en.168.am/feed"
+    ],
+    "en.a1plus.am": [
+      "https://a1plus.am/en/rss"
+    ],
+    "en.aravot.am": [
+      "https://en.aravot.am/feed/"
+    ],
+    "epress.am": [
+      "https://news.google.com/rss/search?q=site:epress.am&hl=hy&gl=AM&ceid=AM:hy"
+    ],
     "evnreport.com": [
       "https://evnreport.com/feed/"
+    ],
+    "golosarmenii.am": [
+      "https://news.google.com/rss/search?q=site:golosarmenii.am&hl=hy&gl=AM&ceid=AM:hy"
     ],
     "health.am": [
       "http://www.health.am/ab/rss_2.0/"
@@ -25,20 +49,53 @@
     "hetq.am": [
       "https://hetq.am/hy/rss"
     ],
+    "hraparak.am": [
+      "https://news.google.com/rss/search?q=site:hraparak.am&hl=hy&gl=AM&ceid=AM:hy"
+    ],
     "ianyanmag.com": [
       "http://www.ianyanmag.com/feed/"
+    ],
+    "irates.am": [
+      "https://www.irates.am/rss.php?rsslang=1"
     ],
     "massismagazine.com": [
       "https://massismagazine.com/feed"
     ],
+    "mediamax.am": [
+      "https://news.google.com/rss/search?q=site:mediamax.am&hl=hy&gl=AM&ceid=AM:hy"
+    ],
     "news.am": [
       "https://news.google.com/rss/search?q=site:news.am&hl=en&gl=AM&ceid=AM:en"
+    ],
+    "nt.am": [
+      "https://nt.am/en/rss"
     ],
     "orer.eu": [
       "https://orer.eu/feed/"
     ],
     "panarmenian.net": [
       "https://news.google.com/rss/search?q=site:panarmenian.net&hl=en&gl=AM&ceid=AM:en"
+    ],
+    "panorama.am": [
+      "https://news.google.com/rss/search?q=site:panorama.am&hl=hy&gl=AM&ceid=AM:hy"
+    ],
+    "rferl.org": [
+      "https://www.rferl.org/api/"
+    ],
+    "ru.aravot.am": [
+      "https://ru.aravot.am/feed/"
+    ],
+    "shanttv.com": [
+      "https://news.google.com/rss/search?q=site:shanttv.com&hl=hy&gl=AM&ceid=AM:hy"
+    ],
+    "syuniacyerkir.am": [
+      "https://news.google.com/rss/search?q=site:syuniacyerkir.am&hl=hy&gl=AM&ceid=AM:hy"
+    ],
+    "tert.am": [
+      "https://news.google.com/rss/search?q=site:tert.am&hl=hy&gl=AM&ceid=AM:hy"
+    ],
+    "top-news.am": [
+      "https://news.google.com/rss/search?q=site:top-news.am&hl=hy&gl=AM&ceid=AM:hy"
     ]
   }
 }

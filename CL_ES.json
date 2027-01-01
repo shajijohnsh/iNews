@@ -1,8 +1,8 @@
 {
   "country_code": "CL",
   "language_code": "ES",
-  "total_domains": 719,
-  "total_feeds": 2034,
+  "total_domains": 808,
+  "total_feeds": 2126,
   "feeds": {
     "0221.com.ar": [
       "https://www.0221.com.ar/rss/pages/home.xml",
@@ -14,8 +14,14 @@
       "https://www.0221.com.ar/rss/pages/gimnasia.xml",
       "https://www.0221.com.ar/rss/pages/la-plata.xml"
     ],
+    "13.cl": [
+      "https://news.google.com/rss/search?q=site:13.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "2020talks.libsyn.com": [
       "https://2020talks.libsyn.com/rss"
+    ],
+    "24horas.cl": [
+      "https://news.google.com/rss/search?q=site:24horas.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "25gramos.com": [
       "https://25gramos.com/feed/"
@@ -103,6 +109,12 @@
     "aqua.cl": [
       "https://www.aqua.cl/feed/"
     ],
+    "archdaily.cl": [
+      "https://www.archdaily.com/es/cl.xml"
+    ],
+    "archdaily.com.br": [
+      "https://www.archdaily.com/pt/br.xml"
+    ],
     "archivo.lapatria.com": [
       "https://archivo.lapatria.com/blog/10/feed",
       "https://archivo.lapatria.com/blog/74/feed"
@@ -113,8 +125,23 @@
     "atb.com.bo": [
       "https://www.atb.com.bo/feed/"
     ],
+    "australosorno.cl": [
+      "https://news.google.com/rss/search?q=site:australosorno.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "australtemuco.cl": [
+      "https://news.google.com/rss/search?q=site:australtemuco.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "australvaldivia.cl": [
+      "https://news.google.com/rss/search?q=site:australvaldivia.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "autonoticias.cl": [
+      "https://autonoticias.cl/feed/"
+    ],
     "aviacionnews.com": [
       "https://www.aviacionnews.com/feed/"
+    ],
+    "aysenahora.cl": [
+      "https://www.aysenahora.cl/feed/"
     ],
     "bacap.com.ar": [
       "https://bacap.com.ar/feed/"
@@ -337,6 +364,9 @@
     "cadenaser.com": [
       "https://cadenaser.com/rss/ser/portada.xml"
     ],
+    "cambio21.cl": [
+      "https://www.cambio21.cl/feed"
+    ],
     "cambridge.org": [
       "https://www.cambridge.org/elt/blog/feed/",
       "https://www.cambridge.org/core/blog/feed/",
@@ -373,6 +403,9 @@
       "https://castellonplaza.com/noticias/rss/el-matx-castellon-podcast/",
       "https://castellonplaza.com/noticias/rss/plaza-albinegra-podcast/"
     ],
+    "cavancha.cl": [
+      "https://news.google.com/rss/search?q=site:cavancha.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "cbainfo.com.ar": [
       "https://cbainfo.com.ar/feed/"
     ],
@@ -388,11 +421,17 @@
     "cepal.org": [
       "https://www.cepal.org/es/rss.xml"
     ],
+    "chanarcillo.cl": [
+      "https://www.chanarcillo.cl/feed/"
+    ],
     "chile.activasite.com": [
       "https://chile.activasite.com/category/blog/feed/"
     ],
     "chile.travel": [
       "https://www.chile.travel/feed/?post_type=blog"
+    ],
+    "chilenoticias.cl": [
+      "https://chilenoticias.cl/rss.xml"
     ],
     "chocale.cl": [
       "https://chocale.cl/feed/"
@@ -414,6 +453,9 @@
       "https://www.clacso.org/en/feed/",
       "https://www.clacso.org/categoria/blog-karina-batthyany/feed/",
       "https://www.clacso.org/en/categoria/blog-karina-batthyany/feed/"
+    ],
+    "cnnchile.com": [
+      "https://news.google.com/rss/search?q=site:cnnchile.com&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "cnnespanol.cnn.com": [
       "https://cnnespanol.cnn.com/feed/",
@@ -471,6 +513,9 @@
       "https://www.criptofacil.com/feed/",
       "https://www.criptofacil.com/feed/json/"
     ],
+    "cronicachillan.cl": [
+      "https://news.google.com/rss/search?q=site:cronicachillan.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "cronicaglobal.elespanol.com": [
       "https://cronicaglobal.elespanol.com/rss/"
     ],
@@ -495,6 +540,9 @@
     "culturaocio.com": [
       "https://www.culturaocio.com/rss/rss.aspx?ch=777"
     ],
+    "dalealbo.cl": [
+      "https://dalealbo.cl/rss/feed"
+    ],
     "desconsolados.com": [
       "https://www.desconsolados.com/feed/"
     ],
@@ -511,11 +559,20 @@
     "diario.uach.cl": [
       "https://diario.uach.cl/feed/atom/"
     ],
+    "diarioatacama.cl": [
+      "https://news.google.com/rss/search?q=site:diarioatacama.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "diarioaysen.cl": [
+      "https://www.diarioaysen.cl/feed/"
+    ],
     "diariobitcoin.com": [
       "https://www.diariobitcoin.com/feed/"
     ],
     "diariocastellanos.com.ar": [
       "https://diariocastellanos.com.ar/feed"
+    ],
+    "diarioconcepcion.cl": [
+      "https://www.diarioconcepcion.cl/rss.xml"
     ],
     "diarioconstitucional.cl": [
       "https://www.diarioconstitucional.cl/feed/"
@@ -523,11 +580,29 @@
     "diarioelcanal.com": [
       "https://www.diarioelcanal.com/feed/"
     ],
+    "diarioelcentro.cl": [
+      "https://www.diarioelcentro.cl/feed/"
+    ],
+    "diarioeldia.cl": [
+      "https://www.diarioeldia.cl/rss.xml"
+    ],
+    "diarioelheraldo.cl": [
+      "https://news.google.com/rss/search?q=site:diarioelheraldo.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "diarioelmarino.cl": [
+      "https://news.google.com/rss/search?q=site:diarioelmarino.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "diarioestrategia.cl": [
       "https://www.diarioestrategia.cl/feed/all"
     ],
     "diariofarma.com": [
       "https://diariofarma.com/feed"
+    ],
+    "diariolaregion.cl": [
+      "https://www.diariolaregion.cl/feed/"
+    ],
+    "diariolongino.cl": [
+      "https://diariolongino.cl/feed/"
     ],
     "diariomedico.com": [
       "https://www.diariomedico.com/rss.xml",
@@ -542,6 +617,10 @@
     ],
     "diarioveterinario.com": [
       "https://www.diarioveterinario.com/feed/all"
+    ],
+    "diarioviregion.cl": [
+      "https://diarioviregion.cl/?format=feed&type=rss",
+      "https://diarioviregion.cl/?format=feed&type=atom"
     ],
     "diocesisalmeria.org": [
       "https://diocesisalmeria.org/feed/",
@@ -601,6 +680,9 @@
       "https://efeverde.com/blogs/naturamil/feed/",
       "https://efeverde.com/espana/feed/"
     ],
+    "eha.cl": [
+      "https://news.google.com/rss/search?q=site:eha.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "ehu.eus": [
       "https://www.ehu.eus/es/campusa/cathedra/-/asset_publisher/MICMqglnC3fZ/rss",
       "https://www.ehu.eus/es/campusa/eventos/-/asset_publisher/R1IzQ2fpQypi/rss",
@@ -621,8 +703,17 @@
     "elagora.net": [
       "https://www.elagora.net/feed/"
     ],
+    "elamaule.cl": [
+      "https://news.google.com/rss/search?q=site:elamaule.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "elandino.cl": [
+      "https://news.google.com/rss/search?q=site:elandino.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "elciudadano.com": [
       "https://www.elciudadano.com/feed/"
+    ],
+    "elconcecuente.cl": [
+      "https://news.google.com/rss/search?q=site:elconcecuente.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "elconfidencialdigital.com": [
       "https://www.elconfidencialdigital.com/rss",
@@ -668,11 +759,29 @@
     "electrive.net": [
       "https://www.electrive.net/feed/"
     ],
+    "elfueguino.cl": [
+      "https://news.google.com/rss/search?q=site:elfueguino.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "elgong.cl": [
+      "https://elgong.cl/feed/"
+    ],
     "elheraldo.co": [
       "https://www.elheraldo.co/rss.xml"
     ],
+    "elinsular.cl": [
+      "https://elinsular.cl/feed/"
+    ],
+    "ellanquihue.cl": [
+      "https://news.google.com/rss/search?q=site:ellanquihue.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "ellibero.cl": [
       "https://ellibero.cl/feed/"
+    ],
+    "elmagallanews.cl": [
+      "https://news.google.com/rss/search?q=site:elmagallanews.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "elmorrocotudo.cl": [
+      "https://news.google.com/rss/search?q=site:elmorrocotudo.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "elmostrador.cl": [
       "https://www.elmostrador.cl/feed/",
@@ -687,23 +796,60 @@
     "elnacional.com.py": [
       "https://elnacional.com.py/feed/"
     ],
+    "elnortero.cl": [
+      "https://news.google.com/rss/search?q=site:elnortero.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "elobservatodo.cl": [
+      "https://news.google.com/rss/search?q=site:elobservatodo.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "elosceolastar.com": [
       "https://www.elosceolastar.com/feed/"
+    ],
+    "elovallino.cl": [
+      "https://www.elovallino.cl/rss.xml"
     ],
     "elperiodicodeyecla.com": [
       "http://elperiodicodeyecla.com/feed/"
     ],
+    "elpinguino.com": [
+      "https://news.google.com/rss/search?q=site:elpinguino.com&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "elproa.cl": [
+      "https://elproa.cl/feed/"
+    ],
+    "elquehaydecierto.cl": [
+      "https://news.google.com/rss/search?q=site:elquehaydecierto.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "elrancaguino.cl": [
       "https://www.elrancaguino.cl/feed/"
     ],
+    "elrancahuaso.cl": [
+      "https://news.google.com/rss/search?q=site:elrancahuaso.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "elrepuertero.cl": [
+      "https://news.google.com/rss/search?q=site:elrepuertero.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "elsancarlino.cl": [
+      "https://www.elsancarlino.cl/feeds/posts/default",
+      "https://www.elsancarlino.cl/feeds/posts/default?alt=rss"
+    ],
     "elseptimoarte.net": [
       "https://www.elseptimoarte.net/rss.php"
+    ],
+    "elsur.cl": [
+      "https://news.google.com/rss/search?q=site:elsur.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "eltrabajo.cl": [
       "https://eltrabajo.cl/web/home/feed/",
       "https://eltrabajo.cl/portal/feed/",
       "https://eltrabajo.cl/web/feed/",
       "http://www.eltrabajo.cl/portal/feed/"
+    ],
+    "elvacanudo.cl": [
+      "https://news.google.com/rss/search?q=site:elvacanudo.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "emol.com": [
+      "https://news.google.com/rss/search?q=site:emol.com&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "empresaexterior.com": [
       "https://empresaexterior.com/coverrss"
@@ -815,6 +961,15 @@
     "estrategiasdeinversion.com": [
       "https://www.estrategiasdeinversion.com/rss/rssnoticias.xml",
       "https://www.estrategiasdeinversion.com/rss/rssnoticias.xml?canal=21&perPage=10"
+    ],
+    "estrellaantofagasta.cl": [
+      "https://news.google.com/rss/search?q=site:estrellaantofagasta.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "estrellaconcepcion.cl": [
+      "https://news.google.com/rss/search?q=site:estrellaconcepcion.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "estrellaiquique.cl": [
+      "https://news.google.com/rss/search?q=site:estrellaiquique.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "europafm.com": [
       "https://www.europafm.com/rss/234881.xml",
@@ -984,6 +1139,9 @@
       "https://www.houstonchronicle.com/local/gray-matters/feed/Gray-Matters-on-HoustonChronicle-com-1092.php",
       "https://www.houstonchronicle.com/default/authorRss/alison-cook-111.php"
     ],
+    "hoyxhoy.cl": [
+      "https://news.google.com/rss/search?q=site:hoyxhoy.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "huleymantel.com": [
       "https://www.huleymantel.com/uploads/feeds/feed_hule-y-mantel_es.xml"
     ],
@@ -1041,6 +1199,9 @@
     "interempresas.net": [
       "https://www.interempresas.net/MetalMecanica/Articulos/RSS/Noticias/"
     ],
+    "interferencia.cl": [
+      "https://interferencia.cl/rss.xml"
+    ],
     "iprofesional.com": [
       "https://www.iprofesional.com/rss/home",
       "https://www.iprofesional.com/adjuntos/html/RSS/home.xml",
@@ -1081,6 +1242,9 @@
     "itseller.cl": [
       "https://www.itseller.cl/feed/",
       "https://www.itseller.cl/web-stories/feed/"
+    ],
+    "itvpatagonia.com": [
+      "https://www.itvpatagonia.com/feed/"
     ],
     "itwarelatam.com": [
       "https://www.itwarelatam.com/category/region/chile/feed/"
@@ -1127,6 +1291,9 @@
       "https://laciutat.cat/feed",
       "https://laciutat.cat/uploads/feeds/feed_laciutat_ca.xml"
     ],
+    "lacuarta.com": [
+      "https://news.google.com/rss/search?q=site:lacuarta.com&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "laderasur.com": [
       "https://laderasur.com/feed/",
       "https://laderasur.com/categorias-podcast/cuando-la-tierra-habla/feed/",
@@ -1137,17 +1304,29 @@
       "https://laderasur.com/categorias-podcast/y-despues-que/feed/",
       "https://laderasur.com/categorias-podcast/filantropos-amantes-de-la-tierra/feed/"
     ],
+    "ladiscusion.cl": [
+      "https://ladiscusion.cl/feed/"
+    ],
+    "laestrellachiloe.cl": [
+      "https://news.google.com/rss/search?q=site:laestrellachiloe.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "lagradaonline.com": [
       "https://lagradaonline.com/feed/"
     ],
     "lahora.cl": [
       "https://lahora.cl/rss/global.xml"
     ],
+    "lamejor.cl": [
+      "https://news.google.com/rss/search?q=site:lamejor.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "lanacion.cl": [
       "https://www.lanacion.cl/feed/"
     ],
     "lanotaeconomica.com.co": [
       "https://lanotaeconomica.com.co/feed/"
+    ],
+    "laopinon.cl": [
+      "https://news.google.com/rss/search?q=site:laopinon.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "lapatria.com": [
       "https://www.lapatria.com/blog/10/feed",
@@ -1171,6 +1350,9 @@
     "larepublica.co": [
       "https://www.larepublica.co/rss/"
     ],
+    "lasegunda.com": [
+      "https://news.google.com/rss/search?q=site:lasegunda.com&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "laserenaonline.cl": [
       "https://laserenaonline.cl/feed/"
     ],
@@ -1191,6 +1373,9 @@
     "lavozdemaipu.cl": [
       "https://lavozdemaipu.cl/feed/"
     ],
+    "lepetitjournal.com": [
+      "https://news.google.com/rss/search?q=site:lepetitjournal.com&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "lexlatin.com": [
       "https://lexlatin.com/taxonomy/term/3611/feed",
       "https://lexlatin.com/taxonomy/term/3612/feed"
@@ -1208,8 +1393,14 @@
       "https://www.losandes.com.ar/rss/pages/mas-deportes.xml",
       "https://www.losandes.com.ar/rss/pages/mundo.xml"
     ],
+    "losandes.com.pe": [
+      "https://losandes.com.pe/feed/"
+    ],
     "lu17.com": [
       "https://lu17.com/feed"
+    ],
+    "lun.com": [
+      "https://news.google.com/rss/search?q=site:lun.com&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "madridartprocess.com": [
       "https://www.madridartprocess.com/?format=feed&type=atom",
@@ -1217,6 +1408,9 @@
     ],
     "madridcapitaldemoda.com": [
       "https://www.madridcapitaldemoda.com/feed/"
+    ],
+    "magallanesonline.cl": [
+      "https://magallanesonline.cl/feed/"
     ],
     "malevamag.com": [
       "https://malevamag.com/feed/"
@@ -1252,6 +1446,12 @@
       "https://www.merca20.com/feed/",
       "https://www.merca20.com/category/mercadotecnia-digital-2/feed/"
     ],
+    "mercuriocalama.cl": [
+      "https://news.google.com/rss/search?q=site:mercuriocalama.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "mercuriovalpo.cl": [
+      "https://news.google.com/rss/search?q=site:mercuriovalpo.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "mestizos.cl": [
       "https://www.mestizos.cl/rss/global.xml"
     ],
@@ -1260,6 +1460,9 @@
     ],
     "metaltrip.com": [
       "https://metaltrip.com/feed/"
+    ],
+    "meteored.cl": [
+      "https://www.meteored.cl/feed/"
     ],
     "metropoliabierta.elespanol.com": [
       "https://metropoliabierta.elespanol.com/rss/",
@@ -1326,6 +1529,9 @@
       "https://mx.fashionnetwork.com/rss/feed/mx,2,15.xml",
       "https://mx.fashionnetwork.com/rss/feed/mx,2,5.xml"
     ],
+    "natalesonline.cl": [
+      "https://news.google.com/rss/search?q=site:natalesonline.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "nationalgeographicla.com": [
       "https://www.nationalgeographicla.com/api/rss/latest_contents.xml"
     ],
@@ -1368,6 +1574,9 @@
       "https://www.nexotur.com/rss/seccion/27/",
       "https://www.nexotur.com/rss/seccion/3/",
       "https://www.nexotur.com/rss/seccion/31/"
+    ],
+    "notichile.cl": [
+      "https://www.notichile.cl/rss/rss.aspx?ch=1294"
     ],
     "noticias.autocosmos.cl": [
       "https://feeds.feedburner.com/ac/rss-cl"
@@ -1422,6 +1631,9 @@
       "https://www.outono.net/elentir/miscelanea/imagenes-blog/imagenes-defensa/feed/",
       "https://www.outono.net/elentir/miscelanea/imagenes-blog/imagenes-explorando/feed/"
     ],
+    "ovejeronoticias.cl": [
+      "https://www.ovejeronoticias.cl/feed/"
+    ],
     "pagina12.com.ar": [
       "https://www.pagina12.com.ar/rss/portada",
       "https://www.pagina12.com.ar/rss/edicion-impresa",
@@ -1431,6 +1643,9 @@
       "https://www.pagina12.com.ar/rss/secciones/deportes/notas",
       "https://www.pagina12.com.ar/rss/secciones/dialogos/notas",
       "https://www.pagina12.com.ar/rss/secciones/economia/notas"
+    ],
+    "pagina7.cl": [
+      "https://news.google.com/rss/search?q=site:pagina7.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "paiscircular.cl": [
       "https://www.paiscircular.cl/feed/"
@@ -1461,6 +1676,9 @@
     "pinkermoda.com": [
       "https://pinkermoda.com/feed/"
     ],
+    "pisapapeles.net": [
+      "https://pisapapeles.net/feed/"
+    ],
     "politicaexterior.com": [
       "https://www.politicaexterior.com/feed/"
     ],
@@ -1485,6 +1703,9 @@
     "preferente.com": [
       "https://www.preferente.com/feed",
       "https://www.preferente.com/feed/atom"
+    ],
+    "prensafutbol.cl": [
+      "https://www.prensafutbol.cl/feed/"
     ],
     "prensariotila.com": [
       "https://prensariotila.com/feed/",
@@ -1511,6 +1732,9 @@
     ],
     "puntoseguido.cl": [
       "https://puntoseguido.cl/feed/"
+    ],
+    "puranoticia.pnt.cl": [
+      "https://news.google.com/rss/search?q=site:puranoticia.pnt.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "puromarketing.com": [
       "https://www.puromarketing.com/feed/rss2.xml",
@@ -1542,6 +1766,12 @@
       "https://www.radiopolar.com/rss/atom",
       "https://www.radiopolar.com/rss/feed"
     ],
+    "radioportales.cl": [
+      "https://news.google.com/rss/search?q=site:radioportales.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "radiosantamaria.cl": [
+      "https://www.radiosantamaria.cl/feed/"
+    ],
     "realinstitutoelcano.org": [
       "https://www.realinstitutoelcano.org/en/feed/",
       "https://www.realinstitutoelcano.org/feed/",
@@ -1555,8 +1785,23 @@
     "redaccionmedica.com": [
       "https://www.redaccionmedica.com/rss.xml"
     ],
+    "redarica.com": [
+      "https://news.google.com/rss/search?q=site:redarica.com&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "redaysen.com": [
+      "https://news.google.com/rss/search?q=site:redaysen.com&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "redimin.cl": [
       "https://www.redimin.cl/feed/"
+    ],
+    "redloslagos.com": [
+      "https://news.google.com/rss/search?q=site:redloslagos.com&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "redtarapaca.com": [
+      "https://news.google.com/rss/search?q=site:redtarapaca.com&hl=es-419&gl=CL&ceid=CL:es"
+    ],
+    "redvalparaiso.com": [
+      "https://news.google.com/rss/search?q=site:redvalparaiso.com&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "reforma.com": [
       "https://www.reforma.com/libre/feeds/NewsAssistant/xml/newsassistant.xml",
@@ -1614,6 +1859,12 @@
     ],
     "revistavelvet.cl": [
       "https://revistavelvet.cl/categoria/cultura-pop/celebrities/feed/"
+    ],
+    "rln.cl": [
+      "https://www.rln.cl/feed/"
+    ],
+    "roccotv.cl": [
+      "https://news.google.com/rss/search?q=site:roccotv.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "rockandpop.cl": [
       "https://www.rockandpop.cl/feed/"
@@ -1753,6 +2004,9 @@
     "somosohlala.com": [
       "https://www.somosohlala.com/feed/rss"
     ],
+    "soychile.cl": [
+      "https://news.google.com/rss/search?q=site:soychile.cl&hl=es-419&gl=CL&ceid=CL:es"
+    ],
     "sp.yna.co.kr": [
       "https://sp.yna.co.kr/RSS/news.xml"
     ],
@@ -1781,6 +2035,9 @@
       "https://storystudio.timesunion.com/feed/",
       "https://storystudio.timesunion.com/category/urovant/feed/",
       "https://storystudio.timesunion.com/category/wswhe-boces/feed/"
+    ],
+    "subela.cl": [
+      "https://news.google.com/rss/search?q=site:subela.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "t13.cl": [
       "https://www.t13.cl/taxonomy/term/33703/feed",
@@ -1821,6 +2078,12 @@
     ],
     "temenos.com": [
       "https://www.temenos.com/feed/"
+    ],
+    "temucodiario.cl": [
+      "https://temucodiario.cl/feed/"
+    ],
+    "terra.cl": [
+      "https://news.google.com/rss/search?q=site:terra.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "thediplomatinspain.com": [
       "https://thediplomatinspain.com/feed/"
@@ -1916,6 +2179,10 @@
     ],
     "venezuelablog.org": [
       "https://www.venezuelablog.org/feed/"
+    ],
+    "vi.cl": [
+      "https://vi.cl/feed/",
+      "https://vi.cl/feed/atom/"
     ],
     "viaempresa.cat": [
       "https://www.viaempresa.cat/uploads/feeds/feed_via-empresa-2024_ca.xml",
@@ -3468,6 +3735,9 @@
       "https://www.zendalibros.com/blogs/detras-palabras/feed/",
       "https://www.zendalibros.com/blogs/dias-de-galerna/feed/",
       "https://www.zendalibros.com/blogs/la-contrafaja/feed/"
+    ],
+    "zonaimpacto.cl": [
+      "https://news.google.com/rss/search?q=site:zonaimpacto.cl&hl=es-419&gl=CL&ceid=CL:es"
     ],
     "zonammorpg.com": [
       "https://www.zonammorpg.com/feed/"

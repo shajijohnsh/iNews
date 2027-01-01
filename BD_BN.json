@@ -1,11 +1,20 @@
 {
   "country_code": "BD",
   "language_code": "BN",
-  "total_domains": 100,
-  "total_feeds": 175,
+  "total_domains": 183,
+  "total_feeds": 265,
   "feeds": {
+    "71sangbad.com": [
+      "https://news.google.com/rss/search?q=site:71sangbad.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
     "aajbikel.com": [
       "https://www.aajbikel.com/feed/"
+    ],
+    "agrodristi.com": [
+      "https://agrodristi.com/feed/"
+    ],
+    "ajkerdarpon.com": [
+      "https://news.google.com/rss/search?q=site:ajkerdarpon.com&hl=bn&gl=BD&ceid=BD:bn"
     ],
     "ajkerdesh.com": [
       "https://ajkerdesh.com/feed"
@@ -13,8 +22,23 @@
     "ajkerpatrika.com": [
       "https://www.ajkerpatrika.com/feed/"
     ],
+    "ajkersottasangbad24.com": [
+      "https://ajkersottasangbad24.com/feed/"
+    ],
+    "alertnews24.com": [
+      "https://www.alertnews24.com/feed/"
+    ],
+    "alltimenews.com": [
+      "https://alltimenews.com/feed"
+    ],
     "amaderbarta.net": [
       "https://www.amaderbarta.net/rss/rss.xml"
+    ],
+    "amaderorthoneeti.com": [
+      "https://amaderorthoneeti.com/feed/"
+    ],
+    "amadershomoy.com": [
+      "https://news.google.com/rss/search?q=site:amadershomoy.com&hl=en&gl=BD&ceid=BD:en"
     ],
     "amarsangbad.com": [
       "https://www.amarsangbad.com/rss/rss.xml"
@@ -28,12 +52,22 @@
     "archive.roar.media": [
       "https://archive.roar.media/english/feed"
     ],
+    "arthoniteerkagoj.com": [
+      "https://news.google.com/rss/search?q=site:arthoniteerkagoj.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
     "arthosuchak.com": [
       "https://www.arthosuchak.com/feed/"
+    ],
+    "bajroshakti.com": [
+      "https://bajroshakti.com/feed/",
+      "https://bajroshakti.com/rss"
     ],
     "bangla.asianetnews.com": [
       "https://bangla.asianetnews.com/rss",
       "https://bangla.asianetnews.com/rss/west-bengal"
+    ],
+    "bangla.bdnews24.com": [
+      "https://news.google.com/rss/search?q=site:bangla.bdnews24.com&hl=bn&gl=BD&ceid=BD:bn"
     ],
     "bangla.hindustantimes.com": [
       "https://bangla.hindustantimes.com/rss/bengal",
@@ -48,8 +82,18 @@
     "banglabartabd.com": [
       "https://www.banglabartabd.com/rss/rss.xml"
     ],
+    "bangladeshtimes.com": [
+      "https://bangladeshtimes.com/feed/",
+      "https://bangladeshtimes.com/feed"
+    ],
+    "bangladeshtimes24.com": [
+      "https://bangladeshtimes24.com/feed/"
+    ],
     "banglanews24.com": [
       "https://www.banglanews24.com/rss/rss.xml"
+    ],
+    "banglapostbd.com": [
+      "https://www.banglapostbd.com/feed/"
     ],
     "banglatribune.com": [
       "https://www.banglatribune.com/feed/"
@@ -57,8 +101,36 @@
     "barta24.com": [
       "https://barta24.com/feed"
     ],
+    "bartabangla.com": [
+      "https://bartabangla.com/feed/"
+    ],
     "bartabazar.com": [
       "https://bartabazar.com/feed/"
+    ],
+    "bbc24news.com": [
+      "https://www.bbc24news.com/feed",
+      "https://www.bbc24news.com/feed/atom"
+    ],
+    "bd-bulletin.com": [
+      "https://news.google.com/rss/search?q=site:bd-bulletin.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "bd-pratidin.com": [
+      "https://news.google.com/rss/search?q=site:bd-pratidin.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "bdnews24us.com": [
+      "https://news.google.com/rss/search?q=site:bdnews24us.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "bdnewseveryday.com": [
+      "https://news.google.com/rss/search?q=site:bdnewseveryday.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "bdtodays.com": [
+      "https://news.google.com/rss/search?q=site:bdtodays.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "bdtype.com": [
+      "https://news.google.com/rss/search?q=site:bdtype.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "bdview24.com": [
+      "https://www.bdview24.com/feed/"
     ],
     "bengali.indianexpress.com": [
       "https://bengali.indianexpress.com/rss"
@@ -73,11 +145,21 @@
       "https://bengali.news18.com/commonfeeds/v1/ben/rss/crime.xml",
       "https://bengali.news18.com/commonfeeds/v1/ben/rss/job.xml"
     ],
+    "bn.bdcrictime.com": [
+      "https://news.google.com/rss/search?q=site:bn.bdcrictime.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "bn.mtnews24.com": [
+      "https://bn.mtnews24.com/feed/",
+      "https://bn.mtnews24.com/rss.xml"
+    ],
     "boishakhinews24.net": [
       "https://www.boishakhinews24.net/feed"
     ],
     "bssnews.net": [
       "http://www.bssnews.net/?feed=rss2"
+    ],
+    "business24bd.com": [
+      "https://www.business24bd.com/feed/"
     ],
     "businessjournal24.com": [
       "https://businessjournal24.com/feed/"
@@ -91,8 +173,14 @@
     "channelionline.com": [
       "https://www.channelionline.com/feed/"
     ],
+    "crimebarta.com": [
+      "https://crimebarta.com/feed/"
+    ],
     "crimesylhet.com": [
       "https://www.crimesylhet.com/feed/"
+    ],
+    "dailyamardesh.com": [
+      "https://www.dailyamardesh.com/feed"
     ],
     "dailyinqilab.com": [
       "https://www.dailyinqilab.com/feed/"
@@ -103,18 +191,52 @@
     "dailynayadiganta.com": [
       "https://www.dailynayadiganta.com/feed/"
     ],
+    "dailysangram.com": [
+      "https://news.google.com/rss/search?q=site:dailysangram.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
     "dailysunarbangla.com": [
       "https://dailysunarbangla.com/feed/"
     ],
     "dainikazadi.net": [
       "https://dainikazadi.net/feed/"
     ],
+    "dainikpurbokone.net": [
+      "https://dainikpurbokone.net/feed/"
+    ],
+    "dainiksylhet.com": [
+      "https://dainiksylhet.com/feed/"
+    ],
     "deeptonews.com": [
       "https://deeptonews.com/feed/",
       "https://deeptonews.com/feed/atom/"
     ],
+    "deshebideshe.com": [
+      "https://www.deshebideshe.com/feed/"
+    ],
+    "deshersangbad.com": [
+      "https://deshersangbad.com/feed/"
+    ],
+    "deshjure.com": [
+      "https://deshjure.com/feed/"
+    ],
+    "deshsangbad.com": [
+      "https://www.deshsangbad.com/rss"
+    ],
+    "dhakainfo24.com": [
+      "https://dhakainfo24.com/feed/"
+    ],
+    "dhakamonitor24.com": [
+      "https://www.dhakamonitor24.com/feed/",
+      "https://www.dhakamonitor24.com/feed/atom/"
+    ],
+    "dhakanews24.com": [
+      "https://www.dhakanews24.com/feed/"
+    ],
     "dhakapost.com": [
       "https://www.dhakapost.com/rss/rss.xml"
+    ],
+    "dhakaprotidin.com": [
+      "https://www.dhakaprotidin.com/feed/"
     ],
     "dhakatimes24.com": [
       "https://www.dhakatimes24.com/feed/latest-rss.xml"
@@ -129,17 +251,41 @@
       "https://digibanglatech.news/rss/category/%E0%A6%97%E0%A7%87%E0%A6%87%E0%A6%AE",
       "https://digibanglatech.news/rss/category/%E0%A6%9F%E0%A7%87%E0%A6%95-%E0%A6%9F%E0%A6%95"
     ],
+    "djanata.com": [
+      "https://news.google.com/rss/search?q=site:djanata.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
     "dmpnews.org": [
       "https://dmpnews.org/feed/"
+    ],
+    "durbinnews.com": [
+      "https://durbinnews.com/feed.xml"
     ],
     "eimuhurte.com": [
       "https://www.eimuhurte.com/feed/"
     ],
+    "ekalerkantho.com": [
+      "https://news.google.com/rss/search?q=site:ekalerkantho.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
     "ekushey-tv.com": [
       "https://www.ekushey-tv.com/rss/rss.xml"
     ],
+    "fns24.com": [
+      "https://www.fns24.com/rss"
+    ],
+    "gnewsbd24.com": [
+      "https://gnewsbd24.com/feed/"
+    ],
+    "hasan.live": [
+      "https://hasan.live/rss.xml"
+    ],
+    "independent-bangladesh.com": [
+      "https://independent-bangladesh.com/feed/"
+    ],
     "inews.zoombangla.com": [
       "https://inews.zoombangla.com/feed/"
+    ],
+    "inshortbd.com": [
+      "https://news.google.com/rss/search?q=site:inshortbd.com&hl=bn&gl=BD&ceid=BD:bn"
     ],
     "ispr.gov.bd": [
       "https://ispr.gov.bd/feed/",
@@ -171,8 +317,20 @@
     "kalerkantho.com": [
       "https://www.kalerkantho.com/rss.xml"
     ],
+    "keraniganjeralo.com": [
+      "https://keraniganjeralo.com/feed/"
+    ],
+    "khabor.com": [
+      "https://news.google.com/rss/search?q=site:khabor.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "kholakagojbd.com": [
+      "https://kholakagojbd.com/rss"
+    ],
     "khulnagazette.com": [
       "https://khulnagazette.com/feed/"
+    ],
+    "lakhokantho.com": [
+      "https://lakhokantho.com/feed/"
     ],
     "livenarayanganj.com": [
       "https://livenarayanganj.com/feed/"
@@ -183,11 +341,49 @@
     "mahabahu.com": [
       "https://mahabahu.com/feed/"
     ],
+    "mathabhanga.com": [
+      "https://mathabhanga.com/rss.xml"
+    ],
+    "medivoicebd.com": [
+      "https://medivoicebd.com/feed/",
+      "https://medivoicebd.com/feed"
+    ],
+    "mtnews24.com": [
+      "https://mtnews24.com/feed/",
+      "https://mtnews24.com/rss.xml"
+    ],
+    "news71online.com": [
+      "https://news71online.com/feed"
+    ],
     "newsbangla24.com": [
       "https://www.newsbangla24.com/rss.xml"
     ],
+    "newspostbd.com": [
+      "https://www.newspostbd.com/feed/"
+    ],
+    "newstv24.com": [
+      "https://newstv24.com/rss.xml"
+    ],
+    "newsworldbd.com": [
+      "http://www.newsworldbd.com/bn/feed/"
+    ],
     "parbattanews.com": [
       "https://www.parbattanews.com/feed/"
+    ],
+    "pcnews24.com": [
+      "https://news.google.com/rss/search?q=site:pcnews24.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "politicsnews24.com": [
+      "https://politicsnews24.com/feed/"
+    ],
+    "prothomalo.com": [
+      "https://www.prothomalo.com/stories.rss"
+    ],
+    "prothomkhabor.com": [
+      "https://www.prothomkhabor.com/feed"
+    ],
+    "protikhon.com": [
+      "https://www.protikhon.com/feed/"
     ],
     "radiotodaynews.com": [
       "https://www.radiotodaynews.com/rss/rss.xml"
@@ -198,8 +394,23 @@
     "risingbd.com": [
       "https://www.risingbd.com/rss/rss.xml"
     ],
+    "sangbadkonika.com": [
+      "https://www.sangbadkonika.com/feed/"
+    ],
+    "sangbadpratidin24.com": [
+      "https://sangbadpratidin24.com/rss.xml"
+    ],
     "sarabangla.net": [
       "https://sarabangla.net/feed/"
+    ],
+    "sarakhon.com": [
+      "https://sarakhon.com/feed/"
+    ],
+    "shamolbangla24.com": [
+      "https://shamolbangla24.com/feed/"
+    ],
+    "sharebarta24.com": [
+      "https://www.sharebarta24.com/feed"
     ],
     "sharebazarnews.com": [
       "https://www.sharebazarnews.com/feed",
@@ -208,10 +419,34 @@
     "sharebiz.net": [
       "https://sharebiz.net/feed/"
     ],
+    "sharemarketbd.com": [
+      "https://news.google.com/rss/search?q=site:sharemarketbd.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
     "sharenews24.com": [
       "https://www.sharenews24.com/rss/rss.xml",
       "https://sharenews24.com/rss/rss.xml",
       "https://www.sharenews24.com/feed/rss.xml"
+    ],
+    "sheershanews.com": [
+      "https://sheershanews.com/feed"
+    ],
+    "sheershasangbad.com": [
+      "https://sheershasangbad.com/feed/"
+    ],
+    "shikshabarta.com": [
+      "https://shikshabarta.com/feed/"
+    ],
+    "shomoyeralo.com": [
+      "https://www.shomoyeralo.com/rss"
+    ],
+    "shottobani.com": [
+      "https://shottobani.com/feed"
+    ],
+    "sobujsylhet.com": [
+      "https://sobujsylhet.com/feed/"
+    ],
+    "somoyerkonthosor.com": [
+      "https://somoyerkonthosor.com/feed"
     ],
     "somoynews.tv": [
       "https://www.somoynews.tv/rss.xml"
@@ -242,8 +477,26 @@
       "https://www.thedailystar.net/business/interview/rss.xml",
       "https://www.thedailystar.net/business/real-estate/rss.xml"
     ],
+    "thepeoplesnews24.com": [
+      "https://www.thepeoplesnews24.com/feed"
+    ],
+    "thereport24.com": [
+      "https://news.google.com/rss/search?q=site:thereport24.com&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "tulpar24.com": [
+      "https://tulpar24.com/feed/"
+    ],
     "tv9bangla.com": [
       "https://tv9bangla.com/feed"
+    ],
+    "unitednews24.com": [
+      "https://unitednews24.com/feed"
+    ],
+    "vnewsbd.com": [
+      "https://vnewsbd.com/feed/"
+    ],
+    "voabangla.com": [
+      "https://www.voabangla.com/api/"
     ],
     "way2barak.com": [
       "https://way2barak.com/feed/"
@@ -378,6 +631,9 @@
       "https://www.thedailystar.net/business/export/rss.xml",
       "https://www.thedailystar.net/business/interview/rss.xml",
       "https://www.thedailystar.net/business/real-estate/rss.xml"
+    ],
+    "zoombangla.com": [
+      "https://zoombangla.com/feed/"
     ]
   }
 }

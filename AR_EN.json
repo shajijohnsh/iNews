@@ -1,11 +1,44 @@
 {
   "country_code": "AR",
   "language_code": "EN",
-  "total_domains": 19,
-  "total_feeds": 44,
+  "total_domains": 96,
+  "total_feeds": 121,
   "feeds": {
+    "12noticias.tv": [
+      "https://news.google.com/rss/search?q=site:12noticias.tv&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "abcmundial.com": [
+      "https://news.google.com/rss/search?q=site:abcmundial.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "abcsur.info": [
+      "https://news.google.com/rss/search?q=site:abcsur.info&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "aclaiir.org.uk": [
+      "https://aclaiir.org.uk/feed/"
+    ],
+    "agenciafe.com": [
+      "https://news.google.com/rss/search?q=site:agenciafe.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "agencianova.com": [
+      "https://news.google.com/rss/search?q=site:agencianova.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "ahoramama.com.ar": [
       "https://ahoramama.com.ar/feed/"
+    ],
+    "aimogastanoticias.com": [
+      "https://www.aimogastanoticias.com/feed/"
+    ],
+    "argentinanews.net": [
+      "https://news.google.com/rss/search?q=site:argentinanews.net&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "argentinastar.com": [
+      "https://news.google.com/rss/search?q=site:argentinastar.com&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "arroyito.net": [
+      "https://news.google.com/rss/search?q=site:arroyito.net&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "bariloche2000.com": [
+      "https://news.google.com/rss/search?q=site:bariloche2000.com&hl=es-419&gl=AR&ceid=AR:es"
     ],
     "bigbangnews.com": [
       "https://www.bigbangnews.com/feed/",
@@ -20,6 +53,15 @@
     "billboard.ar": [
       "https://billboard.ar/feed/"
     ],
+    "buenosairesnews.net": [
+      "https://news.google.com/rss/search?q=site:buenosairesnews.net&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "c5n.com": [
+      "https://news.google.com/rss/search?q=site:c5n.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "campanainfo.com": [
+      "https://campanainfo.com/feed/"
+    ],
     "caras.perfil.com": [
       "https://caras.perfil.com/feed",
       "https://caras.perfil.com/feed/deportes",
@@ -31,32 +73,155 @@
       "https://carasycaretas.org.ar/feed/",
       "https://carasycaretas.org.ar/webstories/feed/"
     ],
+    "comercioyjusticia.info": [
+      "https://news.google.com/rss/search?q=site:comercioyjusticia.info&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "contextotucuman.com": [
+      "https://news.google.com/rss/search?q=site:contextotucuman.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "cronista.com": [
       "https://www.cronista.com/rss/feed.xml",
       "https://www.cronista.com/files/rss/news.xml",
       "https://www.cronista.com/files/rss/it.xml",
       "https://www.cronista.com/files/rss/apertura.xml"
     ],
+    "cuyonoticias.com": [
+      "https://news.google.com/rss/search?q=site:cuyonoticias.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "datachaco.com": [
+      "https://news.google.com/rss/search?q=site:datachaco.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diariochaco.com": [
+      "https://news.google.com/rss/search?q=site:diariochaco.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diarioepoca.com": [
+      "https://news.google.com/rss/search?q=site:diarioepoca.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diariojudicial.com": [
+      "https://news.google.com/rss/search?q=site:diariojudicial.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diariolaprovinciasj.com": [
+      "https://news.google.com/rss/search?q=site:diariolaprovinciasj.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diariolavozdezarate.com": [
+      "https://news.google.com/rss/search?q=site:diariolavozdezarate.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diarionorte.com": [
+      "https://news.google.com/rss/search?q=site:diarionorte.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "diarioveloz.com": [
+      "https://www.diarioveloz.com/feed/"
+    ],
     "dyd.com.ar": [
       "https://dyd.com.ar/feed/"
     ],
+    "elcomodorense.net": [
+      "https://news.google.com/rss/search?q=site:elcomodorense.net&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "eldepartamental.com": [
+      "https://news.google.com/rss/search?q=site:eldepartamental.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "elgrafico.com.ar": [
       "https://www.elgrafico.com.ar/rss"
+    ],
+    "elpatagonico.com": [
+      "https://news.google.com/rss/search?q=site:elpatagonico.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "empresasnews.com": [
+      "https://news.google.com/rss/search?q=site:empresasnews.com&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "en.mercopress.com": [
+      "https://en.mercopress.com/rss/"
+    ],
+    "fmdelmercosur.com": [
+      "https://news.google.com/rss/search?q=site:fmdelmercosur.com&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "fmsapiens.com": [
+      "https://news.google.com/rss/search?q=site:fmsapiens.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "freedomhouse.org": [
+      "https://freedomhouse.org/rss.xml"
+    ],
+    "grupolaprovincia.com": [
+      "https://news.google.com/rss/search?q=site:grupolaprovincia.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "iguazunoticias.com": [
+      "https://iguazunoticias.com/feed/"
+    ],
+    "infofueguina.com": [
+      "https://news.google.com/rss/search?q=site:infofueguina.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "intucuman.info": [
+      "https://news.google.com/rss/search?q=site:intucuman.info&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "jujuyalmomento.com": [
+      "https://news.google.com/rss/search?q=site:jujuyalmomento.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "laizquierdadiario.com": [
+      "https://news.google.com/rss/search?q=site:laizquierdadiario.com&hl=es-419&gl=AR&ceid=AR:es"
     ],
     "lanacion.com.ar": [
       "https://www.lanacion.com.ar/arcio/rss/",
       "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
       "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
     ],
+    "lared.am": [
+      "https://news.google.com/rss/search?q=site:lared.am&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "laredcorrientes.com": [
+      "https://news.google.com/rss/search?q=site:laredcorrientes.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "latribunadelsur.com": [
+      "https://latribunadelsur.com/feed"
+    ],
+    "laverdadonline.com": [
+      "https://news.google.com/rss/search?q=site:laverdadonline.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "lavoz901.com": [
+      "https://news.google.com/rss/search?q=site:lavoz901.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "lavozdeituzaingo.com": [
+      "https://news.google.com/rss/search?q=site:lavozdeituzaingo.com&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "lmcipolletti.com": [
+      "https://news.google.com/rss/search?q=site:lmcipolletti.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "loquepasa.net": [
+      "https://news.google.com/rss/search?q=site:loquepasa.net&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "madrynahora.com": [
+      "https://news.google.com/rss/search?q=site:madrynahora.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "megautos.com": [
       "https://www.megautos.com/feed/",
       "https://www.megautos.com/test-noticias-precios-autos/feed/"
     ],
+    "mendovoz.com": [
+      "https://news.google.com/rss/search?q=site:mendovoz.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "mercado.com.ar": [
       "https://mercado.com.ar/feed/"
     ],
+    "minutouno.com": [
+      "https://news.google.com/rss/search?q=site:minutouno.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "misionesonline.net": [
+      "https://news.google.com/rss/search?q=site:misionesonline.net&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "msn.com": [
+      "https://news.google.com/rss/search?q=site:msn.com&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "nortecorrientes.com": [
+      "https://news.google.com/rss/search?q=site:nortecorrientes.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "noticias.perfil.com": [
       "https://noticias.perfil.com/feed"
+    ],
+    "noticiasdeazul.com": [
+      "https://news.google.com/rss/search?q=site:noticiasdeazul.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "novargentina.com": [
+      "https://news.google.com/rss/search?q=site:novargentina.com&hl=en&gl=AR&ceid=AR:en"
     ],
     "parati.com.ar": [
       "https://www.parati.com.ar/feed/"
@@ -64,8 +229,26 @@
     "parlamentario.com": [
       "https://www.parlamentario.com/feed/"
     ],
+    "participacionsolidaria.es.tl": [
+      "https://news.google.com/rss/search?q=site:participacionsolidaria.es.tl&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "perspectivasur.com": [
+      "https://news.google.com/rss/search?q=site:perspectivasur.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "pilaradiario.com": [
+      "https://news.google.com/rss/search?q=site:pilaradiario.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "piramideinformativa.com": [
+      "https://news.google.com/rss/search?q=site:piramideinformativa.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "politicadelsur.com": [
+      "https://news.google.com/rss/search?q=site:politicadelsur.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "prensaeconomica.com.ar": [
       "https://prensaeconomica.com.ar/?feed=rss2"
+    ],
+    "prensalibreformosa.com": [
+      "https://news.google.com/rss/search?q=site:prensalibreformosa.com&hl=es-419&gl=AR&ceid=AR:es"
     ],
     "pronto.com.ar": [
       "https://www.pronto.com.ar/rss",
@@ -77,14 +260,62 @@
       "https://www.pronto.com.ar/rss/espectaculos",
       "https://www.pronto.com.ar/rss/bailando-2015"
     ],
+    "radioelvalle.com": [
+      "https://news.google.com/rss/search?q=site:radioelvalle.com&hl=en&gl=AR&ceid=AR:en"
+    ],
+    "radiofmchamical.com": [
+      "https://news.google.com/rss/search?q=site:radiofmchamical.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "regioncentro.info": [
+      "https://news.google.com/rss/search?q=site:regioncentro.info&hl=en&gl=AR&ceid=AR:en"
+    ],
     "revistagente.com": [
       "https://www.revistagente.com/feed/"
     ],
     "revistasusana.com": [
       "https://www.revistasusana.com/feed/"
     ],
+    "rojasciudad.net": [
+      "https://news.google.com/rss/search?q=site:rojasciudad.net&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "saltalibre.net": [
+      "https://news.google.com/rss/search?q=site:saltalibre.net&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "saltociudad.com": [
+      "https://news.google.com/rss/search?q=site:saltociudad.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "telediariodigital.net": [
+      "https://news.google.com/rss/search?q=site:telediariodigital.net&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "thebubble.com": [
+      "https://thebubble.com/feed.xml"
+    ],
+    "tierradelfuego.info": [
+      "https://news.google.com/rss/search?q=site:tierradelfuego.info&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "todojujuy.com": [
+      "https://news.google.com/rss/search?q=site:todojujuy.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "tumercedes.com": [
+      "https://news.google.com/rss/search?q=site:tumercedes.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "urgente24.com": [
+      "https://news.google.com/rss/search?q=site:urgente24.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "vallecalchaqui.com": [
+      "https://news.google.com/rss/search?q=site:vallecalchaqui.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
+    "vamosciclon.com": [
+      "https://news.google.com/rss/search?q=site:vamosciclon.com&hl=es-419&gl=AR&ceid=AR:es"
+    ],
     "veintitres.com.ar": [
       "https://www.veintitres.com.ar/feed/feed.xml"
+    ],
+    "worldnewslist.com": [
+      "https://www.worldnewslist.com/feed"
+    ],
+    "yamisiones.com": [
+      "https://news.google.com/rss/search?q=site:yamisiones.com&hl=es-419&gl=AR&ceid=AR:es"
     ]
   }
 }

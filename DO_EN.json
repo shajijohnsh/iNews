@@ -1,14 +1,17 @@
 {
   "country_code": "DO",
   "language_code": "EN",
-  "total_domains": 32,
-  "total_feeds": 49,
+  "total_domains": 38,
+  "total_feeds": 55,
   "feeds": {
     "acento.com.do": [
       "https://acento.com.do/inicio/feed/"
     ],
     "almomento.net": [
       "https://almomento.net/feed/"
+    ],
+    "cabaretedr.com": [
+      "https://cabaretedr.com/feed/"
     ],
     "cachicha.com": [
       "https://www.cachicha.com/feed/"
@@ -43,6 +46,12 @@
       "https://www.diariolibre.com/rss/opinion.xml",
       "https://www.diariolibre.com/rss/planeta.xml",
       "https://www.diariolibre.com/rss/politica.xml"
+    ],
+    "dominican.news": [
+      "https://news.google.com/rss/search?q=site:dominican.news&hl=en&gl=DO&ceid=DO:en"
+    ],
+    "dominicanrepublicpost.com": [
+      "https://dominicanrepublicpost.com/feed/"
     ],
     "dominicantoday.com": [
       "https://dominicantoday.com/feed/"
@@ -82,6 +91,9 @@
       "https://elnuevodiario.com.do/categoria-podcast/politica/feed/",
       "https://elnuevodiario.com.do/categoria-podcast/rd-es-bienestar/feed/"
     ],
+    "elpuentedigital.com": [
+      "https://news.google.com/rss/search?q=site:elpuentedigital.com&hl=en&gl=DO&ceid=DO:en"
+    ],
     "elsoldesantiago.com": [
       "https://elsoldesantiago.com/feed/"
     ],
@@ -101,6 +113,9 @@
     "minutoaminuto.com.do": [
       "https://minutoaminuto.com.do/feed/"
     ],
+    "noticia24h.com": [
+      "https://news.google.com/rss/search?q=site:noticia24h.com&hl=en&gl=DO&ceid=DO:en"
+    ],
     "noticiassin.com": [
       "https://noticiassin.com/feed/",
       "https://feeds.feedburner.com/noticiassin1"
@@ -116,6 +131,9 @@
     ],
     "remolacha.net": [
       "https://remolacha.net/feed/"
+    ],
+    "telenord.com.do": [
+      "https://news.google.com/rss/search?q=site:telenord.com.do&hl=es-419&gl=DO&ceid=DO:es"
     ]
   }
 }

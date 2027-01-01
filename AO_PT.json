@@ -1,14 +1,26 @@
 {
   "country_code": "AO",
   "language_code": "PT",
-  "total_domains": 7,
-  "total_feeds": 7,
+  "total_domains": 15,
+  "total_feeds": 16,
   "feeds": {
+    "africa21digital.com": [
+      "https://news.google.com/rss/search?q=site:africa21digital.com&hl=pt&gl=AO&ceid=AO:pt"
+    ],
+    "angola24horas.com": [
+      "https://news.google.com/rss/search?q=site:angola24horas.com&hl=pt&gl=AO&ceid=AO:pt"
+    ],
+    "angonoticias.com": [
+      "https://news.google.com/rss/search?q=site:angonoticias.com&hl=pt&gl=AO&ceid=AO:pt"
+    ],
     "angop.ao": [
       "https://news.google.com/rss/search?q=site:angop.ao&hl=pt-PT&gl=AO&ceid=AO:pt"
     ],
     "expansao.co.ao": [
       "https://expansao.co.ao/rss"
+    ],
+    "guardiao-ao.com": [
+      "https://guardiao-ao.com/feed/"
     ],
     "jornaldeangola.ao": [
       "https://news.google.com/rss/search?q=site:jornaldeangola.ao&hl=pt-PT&gl=AO&ceid=AO:pt"
@@ -22,8 +34,21 @@
     "opais.ao": [
       "https://opais.ao/feed/"
     ],
+    "radioecclesia.org": [
+      "https://www.radioecclesia.org/?format=feed&type=rss",
+      "https://www.radioecclesia.org/?format=feed&type=atom"
+    ],
+    "redeangola.info": [
+      "https://www.redeangola.info/feed/"
+    ],
     "valoreconomico.co.ao": [
       "https://news.google.com/rss/search?q=site:valoreconomico.co.ao&hl=pt-PT&gl=AO&ceid=AO:pt"
+    ],
+    "verangola.net": [
+      "https://news.google.com/rss/search?q=site:verangola.net&hl=pt&gl=AO&ceid=AO:pt"
+    ],
+    "vozdeangola.com": [
+      "https://news.google.com/rss/search?q=site:vozdeangola.com&hl=pt&gl=AO&ceid=AO:pt"
     ]
   }
 }

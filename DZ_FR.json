@@ -1,11 +1,23 @@
 {
   "country_code": "DZ",
   "language_code": "FR",
-  "total_domains": 14,
-  "total_feeds": 14,
+  "total_domains": 48,
+  "total_feeds": 50,
   "feeds": {
+    "alger-republicain.com": [
+      "https://alger-republicain.com/spip.php?page=backend"
+    ],
+    "algerie-eco.com": [
+      "https://algerie-eco.com/feed/"
+    ],
     "algerie-focus.com": [
       "https://www.algerie-focus.com/feed/"
+    ],
+    "algerie.football": [
+      "https://algerie.football/feed/"
+    ],
+    "algerie1.com": [
+      "https://news.google.com/rss/search?q=site:algerie1.com&hl=fr&gl=DZ&ceid=DZ:fr"
     ],
     "algerie360.com": [
       "https://www.algerie360.com/feed/"
@@ -13,23 +25,100 @@
     "algeriepatriotique.com": [
       "https://algeriepatriotique.com/feed/"
     ],
+    "algeriesolidaire.net": [
+      "https://algeriesolidaire.net/feed/"
+    ],
     "aps.dz": [
       "https://news.google.com/rss/search?q=site:aps.dz&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "bejaia06.com": [
+      "https://news.google.com/rss/search?q=site:bejaia06.com&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "bel-abbes.info": [
+      "https://bel-abbes.info/feed/"
+    ],
+    "beurfm.net": [
+      "https://news.google.com/rss/search?q=site:beurfm.net&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "canadalgerie.info": [
+      "https://www.canadalgerie.info/feed/"
+    ],
+    "carrefourdalgerie.com": [
+      "https://news.google.com/rss/search?q=site:carrefourdalgerie.com&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "cresus.dz": [
+      "https://cresus.dz/feed/"
+    ],
+    "depechedekabylie.com": [
+      "https://news.google.com/rss/search?q=site:depechedekabylie.com&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "dia-algerie.com": [
+      "https://dia-algerie.com/feed/"
+    ],
+    "diasporadz.com": [
+      "https://www.diasporadz.com/feed/"
+    ],
+    "dknews-dz.com": [
+      "https://dknews-dz.com/feed/article.html",
+      "https://dknews-dz.com/feed/flash.html"
+    ],
+    "dnalgerie.com": [
+      "https://dnalgerie.com/feed/"
     ],
     "dzairdaily.com": [
       "https://news.google.com/rss/search?q=site:dzairdaily.com&hl=fr&gl=DZ&ceid=DZ:fr"
     ],
+    "dzfoot.com": [
+      "https://www.dzfoot.com/feed"
+    ],
+    "eldjazaircom.dz": [
+      "https://www.eldjazaircom.dz/feed/"
+    ],
     "elmoudjahid.com": [
       "https://news.google.com/rss/search?q=site:elmoudjahid.com&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "francemaghreb2.fr": [
+      "https://news.google.com/rss/search?q=site:francemaghreb2.fr&hl=fr&gl=DZ&ceid=DZ:fr"
     ],
     "horizons.dz": [
       "https://news.google.com/rss/search?q=site:horizons.dz&hl=fr&gl=DZ&ceid=DZ:fr"
     ],
+    "jeune-independant.net": [
+      "https://www.jeune-independant.net/feed/"
+    ],
+    "kabyle.com": [
+      "https://kabyle.com/feed"
+    ],
     "lapatrienews.dz": [
       "https://news.google.com/rss/search?q=site:lapatrienews.dz&hl=fr&gl=DZ&ceid=DZ:fr"
     ],
+    "lautomarche.com": [
+      "https://lautomarche.com/feed/"
+    ],
+    "lebuteur.com": [
+      "https://news.google.com/rss/search?q=site:lebuteur.com&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "lecarrefourdalgerie.dz": [
+      "https://news.google.com/rss/search?q=site:lecarrefourdalgerie.dz&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "lechodalgerie.dz": [
+      "https://lechodalgerie.dz/feed/"
+    ],
+    "lecourrier-dalgerie.com": [
+      "https://lecourrier-dalgerie.com/feed/"
+    ],
     "lematindalgerie.com": [
       "https://lematindalgerie.com/feed/"
+    ],
+    "lematindz.net": [
+      "https://www.lematindz.net/feed/"
+    ],
+    "lequotidienalgerie.org": [
+      "https://www.lequotidienalgerie.org/feed/",
+      "https://www.lequotidienalgerie.org/feed/atom/"
+    ],
+    "lesechosdalger.com": [
+      "https://news.google.com/rss/search?q=site:lesechosdalger.com&hl=fr&gl=DZ&ceid=DZ:fr"
     ],
     "lesoirdalgerie.com": [
       "https://news.google.com/rss/search?q=site:lesoirdalgerie.com&hl=fr&gl=DZ&ceid=DZ:fr"
@@ -37,11 +126,26 @@
     "lexpressiondz.com": [
       "https://news.google.com/rss/search?q=site:lexpressiondz.com&hl=fr&gl=DZ&ceid=DZ:fr"
     ],
+    "liberte-algerie.com": [
+      "https://liberte-algerie.com/feed"
+    ],
     "observalgerie.com": [
       "https://observalgerie.com/feed/"
     ],
+    "planetesport.dz": [
+      "https://planetesport.dz/feed/"
+    ],
     "radioalgerie.dz": [
       "https://news.google.com/rss/search?q=site:radioalgerie.dz&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "siwel.info": [
+      "https://siwel.info/feed"
+    ],
+    "tamurt.info": [
+      "https://tamurt.info/feed/"
+    ],
+    "transactiondalgerie.com": [
+      "https://transactiondalgerie.com/feed/"
     ],
     "tsa-algerie.com": [
       "https://www.tsa-algerie.com/feed/"

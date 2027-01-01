@@ -1,8 +1,8 @@
 {
   "country_code": "CN",
   "language_code": "ZH",
-  "total_domains": 141,
-  "total_feeds": 330,
+  "total_domains": 160,
+  "total_feeds": 352,
   "feeds": {
     "199it.com": [
       "http://www.199it.com/feed",
@@ -77,6 +77,9 @@
       "https://blog.huxiu.com/tag/%E7%9B%B4%E6%92%AD/feed/",
       "https://blog.huxiu.com/tag/%E8%99%8E%E5%97%85app/feed/"
     ],
+    "cet.com.cn": [
+      "https://news.google.com/rss/search?q=site:cet.com.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "chaincatcher.com": [
       "https://www.chaincatcher.com/rss/clist"
     ],
@@ -105,6 +108,9 @@
       "https://www.climatebonds.net/feed",
       "https://www.climatebonds.net/taxonomy/term/72/feed"
     ],
+    "cn.chinadaily.com.cn": [
+      "https://news.google.com/rss/search?q=site:cn.chinadaily.com.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "cn.cointelegraph.com": [
       "https://cn.cointelegraph.com/rss"
     ],
@@ -115,6 +121,9 @@
     ],
     "cn.wsj.com": [
       "https://cn.wsj.com/zh-hans/rss"
+    ],
+    "cpd.com.cn": [
+      "https://news.google.com/rss/search?q=site:cpd.com.cn&hl=zh&gl=CN&ceid=CN:zh"
     ],
     "dedicated.wallstreetcn.com": [
       "https://dedicated.wallstreetcn.com/rss.xml"
@@ -151,6 +160,9 @@
       "https://www.epochtimes.com/gb/nsc413.xml",
       "https://www.epochtimes.com/gb/nsc418.xml"
     ],
+    "espanol.cctv.com": [
+      "https://news.google.com/rss/search?q=site:espanol.cctv.com&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "europe.chinadaily.com.cn": [
       "http://europe.chinadaily.com.cn/euweekly_rss.xml"
     ],
@@ -173,8 +185,14 @@
     "fotmob.com": [
       "https://www.fotmob.com/topnews/feed"
     ],
+    "fr.cctv.com": [
+      "https://news.google.com/rss/search?q=site:fr.cctv.com&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "freshplaza.cn": [
       "https://www.freshplaza.cn/rss.xml/"
+    ],
+    "gansudaily.com.cn": [
+      "https://news.google.com/rss/search?q=site:gansudaily.com.cn&hl=zh&gl=CN&ceid=CN:zh"
     ],
     "geekpark.net": [
       "https://www.geekpark.net/rss"
@@ -184,6 +202,9 @@
     ],
     "gov.cn": [
       "https://www.gov.cn/pushinfo/v150203/rss.xml"
+    ],
+    "gzstv.com": [
+      "https://news.google.com/rss/search?q=site:gzstv.com&hl=zh&gl=CN&ceid=CN:zh"
     ],
     "hapag-lloyd.com": [
       "https://www.hapag-lloyd.com/feeds/en/news/liner_services.rss"
@@ -203,6 +224,9 @@
     "idtechex.com": [
       "https://www.idtechex.com/research/rssfeed/?t2id=0&userid=undefined"
     ],
+    "j.people.com.cn": [
+      "https://news.google.com/rss/search?q=site:j.people.com.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "jamestown.org": [
       "https://jamestown.org/feed/",
       "https://jamestown.org/program-name/cb/feed/",
@@ -214,11 +238,20 @@
     "jcnnewswire.com": [
       "https://www.jcnnewswire.com/rss/JCNJapanese.xml"
     ],
+    "jcrb.com": [
+      "https://news.google.com/rss/search?q=site:jcrb.com&hl=zh&gl=CN&ceid=CN:zh"
+    ],
+    "jhnews.com.cn": [
+      "https://news.google.com/rss/search?q=site:jhnews.com.cn&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "jingdaily.com": [
       "https://jingdaily.com/feed/"
     ],
     "job.nweon.com": [
       "https://job.nweon.com/feed"
+    ],
+    "jwb.com.cn": [
+      "https://news.google.com/rss/search?q=site:jwb.com.cn&hl=zh&gl=CN&ceid=CN:zh"
     ],
     "kejixun.com": [
       "https://www.kejixun.com/feed"
@@ -234,6 +267,9 @@
     ],
     "luxe.co": [
       "https://luxe.co/feed"
+    ],
+    "lyd.com.cn": [
+      "https://news.google.com/rss/search?q=site:lyd.com.cn&hl=zh&gl=CN&ceid=CN:zh"
     ],
     "m.36kr.com": [
       "https://36kr.com/feed",
@@ -316,6 +352,10 @@
       "https://rss.panewslab.com/zh/gtimg/rss",
       "https://rss.panewslab.com/zh/tvsq/rss"
     ],
+    "secretchina.com": [
+      "https://www.secretchina.com/news/gb/news.xml",
+      "https://www.secretchina.com/news/gb/index.xml"
+    ],
     "senecaesg.com": [
       "https://senecaesg.com/feed/"
     ],
@@ -325,6 +365,9 @@
     ],
     "sports.online.sh.cn": [
       "https://sports.online.sh.cn/sports/gb/special/sports.xml"
+    ],
+    "syd.com.cn": [
+      "https://news.google.com/rss/search?q=site:syd.com.cn&hl=zh&gl=CN&ceid=CN:zh"
     ],
     "tangotaily.blog.sohu.com": [
       "http://tangotaily.blog.sohu.com/rss"
@@ -353,6 +396,17 @@
       "http://www.vaticannews.cn/en.rss.xml",
       "http://www.vaticannews.cn/zh.rss.xml",
       "http://www.vaticannews.cn/zht.rss.xml"
+    ],
+    "visiontimes.com": [
+      "https://www.visiontimes.com/feed"
+    ],
+    "visiontimes.fr": [
+      "https://www.visiontimes.fr/feed",
+      "https://www.visiontimes.fr/web-stories/feed"
+    ],
+    "visiontimesjp.com": [
+      "https://www.visiontimesjp.com/?feed=rss2",
+      "https://www.visiontimesjp.com/?feed=comments-rss2"
     ],
     "voachinese.com": [
       "https://www.voachinese.com/rss/?count=50&zoneid=1739",
@@ -609,12 +663,18 @@
       "http://www.xinhuanet.com/politics/news_politics.xml",
       "http://www.xinhuanet.com/world/news_world.xml"
     ],
+    "ycwb.com": [
+      "https://news.google.com/rss/search?q=site:ycwb.com&hl=zh&gl=CN&ceid=CN:zh"
+    ],
     "zh.vietnamplus.vn": [
       "https://zh.vietnamplus.vn/rss/home.rss",
       "https://zh.vietnamplus.vn/rss/news.rss"
     ],
     "zhengzheng2009.blog.sohu.com": [
       "http://zhengzheng2009.blog.sohu.com/rss"
+    ],
+    "zjrb.zjol.com.cn": [
+      "https://zjrb.zjol.com.cn/rss.xml"
     ]
   }
 }

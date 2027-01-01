@@ -1,8 +1,8 @@
 {
   "country_code": "CA",
   "language_code": "FR",
-  "total_domains": 248,
-  "total_feeds": 580,
+  "total_domains": 325,
+  "total_feeds": 659,
   "feeds": {
     "24heures.ca": [
       "https://www.24heures.ca/rss.xml"
@@ -29,6 +29,9 @@
     "api.io.canada.ca": [
       "https://api.io.canada.ca/io-server/gc/news/en/v2?topic=nationalsecurityanddefence&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=National+security+and+defence"
     ],
+    "ascot-corner.com": [
+      "https://ascot-corner.com/feed/"
+    ],
     "asiapacific.ca": [
       "https://www.asiapacific.ca/feeds/all",
       "https://www.asiapacific.ca/feeds/news-releases",
@@ -41,6 +44,10 @@
     ],
     "atlantic.ctvnews.ca": [
       "https://atlantic.ctvnews.ca/rss/ctv-news-atlantic-public-rss-1.822315"
+    ],
+    "atlasmedias.com": [
+      "https://www.atlasmedias.com/feed/",
+      "https://www.atlasmedias.com/feed/atom/"
     ],
     "auto123.com": [
       "https://www.auto123.com/en/rss/all/rss/"
@@ -61,6 +68,9 @@
     "bc.ctvnews.ca": [
       "https://bc.ctvnews.ca/rss/ctv-news-vancouver-1.822352"
     ],
+    "beaucemedia.ca": [
+      "https://www.beaucemedia.ca/feed/"
+    ],
     "blog.newsfilecorp.com": [
       "https://blog.newsfilecorp.com/author/newsfileblog/feed/",
       "https://blog.newsfilecorp.com/tag/businessstrategy/feed/",
@@ -70,6 +80,9 @@
       "https://blog.newsfilecorp.com/author/itennant/feed/",
       "https://blog.newsfilecorp.com/category/in-our-news/feed/",
       "https://blog.newsfilecorp.com/category/other-insights/feed/"
+    ],
+    "bourque.org": [
+      "https://www.bourque.org/feed/"
     ],
     "bpartsmedia.ca": [
       "https://bpartsmedia.ca/feed/"
@@ -126,11 +139,20 @@
     "ccnpps.ca": [
       "https://www.ccnpps.ca/feed/"
     ],
+    "cfai.fm": [
+      "https://cfai.fm/feed/"
+    ],
     "cfim.ca": [
       "https://cfim.ca/feed/"
     ],
     "cfnj.net": [
       "https://cfnj.net/feed/"
+    ],
+    "chamblyexpress.ca": [
+      "https://chamblyexpress.ca/rss"
+    ],
+    "chamblymatin.com": [
+      "https://news.google.com/rss/search?q=site:chamblymatin.com&hl=fr&gl=CA&ceid=CA:fr"
     ],
     "chmafm.com": [
       "https://www.chmafm.com/welcome/feed/"
@@ -151,6 +173,18 @@
     "cmatv.ca": [
       "https://cmatv.ca/feed/"
     ],
+    "coupdoeil.info": [
+      "https://www.coupdoeil.info/feed/"
+    ],
+    "courrierdeportneuf.com": [
+      "https://www.courrierdeportneuf.com/feed/"
+    ],
+    "courrierfrontenac.qc.ca": [
+      "https://www.courrierfrontenac.qc.ca/feed/"
+    ],
+    "courrierlaval.com": [
+      "https://courrierlaval.com/feed/"
+    ],
     "csn.qc.ca": [
       "https://www.csn.qc.ca/feed/"
     ],
@@ -170,6 +204,9 @@
       "https://www.ctvnews.ca/rss/bell-mobility-covid-19-widget-1.4864414",
       "https://www.ctvnews.ca/rss/ctvnews-ca-canada-public-rss-1.822284"
     ],
+    "cybersoleil.com": [
+      "https://cybersoleil.com/feed/"
+    ],
     "danslescoulisses.com": [
       "https://www.danslescoulisses.com/feed/"
     ],
@@ -181,6 +218,9 @@
     ],
     "disclose.ngo": [
       "https://disclose.ngo/feed/"
+    ],
+    "echocantley.ca": [
+      "https://echocantley.ca/feed/"
     ],
     "echodefrontenac.com": [
       "https://echodefrontenac.com/rss/billet.xml",
@@ -221,6 +261,12 @@
     "emplois.isarta.com": [
       "https://emplois.isarta.com/jobs/rss/emplois.shtml"
     ],
+    "enbeauce.com": [
+      "https://enbeauce.com/rss"
+    ],
+    "entreelibre.info": [
+      "https://www.entreelibre.info/feed/"
+    ],
     "equaltimes.org": [
       "https://www.equaltimes.org/spip.php?page=backend"
     ],
@@ -244,6 +290,9 @@
     "gazettedesfemmes.ca": [
       "http://gazettedesfemmes.ca/feed/"
     ],
+    "granbyexpress.com": [
+      "https://www.granbyexpress.com/feed/"
+    ],
     "habsetlnh.com": [
       "https://www.habsetlnh.com/rss.rss"
     ],
@@ -265,6 +314,9 @@
       "https://ici.radio-canada.ca/rss/92408",
       "https://ici.radio-canada.ca/info/rss/info/a-la-une",
       "https://ici.radio-canada.ca/info/rss/info/en-continu"
+    ],
+    "info07.com": [
+      "https://www.info07.com/feed/"
     ],
     "infodunordtremblant.ca": [
       "https://infodunordtremblant.ca/feed/"
@@ -307,20 +359,56 @@
     "jeux.ca": [
       "https://jeux.ca/feed/"
     ],
+    "journal-ensemble.org": [
+      "https://journal-ensemble.org/feed/"
+    ],
     "journalacces.ca": [
       "https://www.journalacces.ca/feed/"
+    ],
+    "journaldechambly.com": [
+      "https://www.journaldechambly.com/feed/"
+    ],
+    "journaldestmichel.com": [
+      "https://news.google.com/rss/search?q=site:journaldestmichel.com&hl=fr&gl=CA&ceid=CA:fr"
     ],
     "journalexpress.ca": [
       "https://www.journalexpress.ca/feed/"
     ],
+    "journalhsf.com": [
+      "https://journalhsf.com/feed/"
+    ],
+    "journallarevue.com": [
+      "https://journallarevue.com/feed/"
+    ],
+    "journallecourrier.com": [
+      "https://journallecourrier.com/feed/"
+    ],
+    "journalleguide.com": [
+      "https://www.journalleguide.com/feed/"
+    ],
+    "journallehavre.ca": [
+      "https://news.google.com/rss/search?q=site:journallehavre.ca&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "journallesoir.ca": [
       "https://journallesoir.ca/feed/"
+    ],
+    "journaltdn.ca": [
+      "https://news.google.com/rss/search?q=site:journaltdn.ca&hl=fr&gl=CA&ceid=CA:fr"
     ],
     "kitchener.ctvnews.ca": [
       "https://kitchener.ctvnews.ca/rss/ctv-news-kitchener-1.822359"
     ],
+    "l-express.ca": [
+      "https://l-express.ca/feed/"
+    ],
+    "laction.com": [
+      "https://news.google.com/rss/search?q=site:laction.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "lactualite.com": [
       "https://lactualite.com/feed/"
+    ],
+    "lapetitenation.com": [
+      "https://www.lapetitenation.com/feed/"
     ],
     "lapresse.ca": [
       "https://www.lapresse.ca/actualites/rss",
@@ -330,20 +418,101 @@
       "https://www.lapresse.ca/manchettes/rss",
       "https://www.lapresse.ca/actualites/politique/rss"
     ],
+    "larevue.qc.ca": [
+      "https://news.google.com/rss/search?q=site:larevue.qc.ca&hl=fr&gl=CA&ceid=CA:fr"
+    ],
+    "laveniretdesrivieres.com": [
+      "https://www.laveniretdesrivieres.com/feed/"
+    ],
+    "lavoixdusud.com": [
+      "https://www.lavoixdusud.com/feed/"
+    ],
+    "lavoixpop.com": [
+      "https://www.lavoixpop.com/feed/"
+    ],
+    "lebulletin.net": [
+      "https://news.google.com/rss/search?q=site:lebulletin.net&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "lecanalauditif.ca": [
       "https://lecanalauditif.ca/feed/"
+    ],
+    "lechodelabaie.ca": [
+      "https://news.google.com/rss/search?q=site:lechodelabaie.ca&hl=fr&gl=CA&ceid=CA:fr"
+    ],
+    "lechodelarivenord.ca": [
+      "https://lechodelarivenord.ca/rss"
+    ],
+    "lechodelatuque.com": [
+      "https://www.lechodelatuque.com/feed/"
+    ],
+    "lechodelaval.ca": [
+      "https://lechodelaval.ca/rss"
+    ],
+    "lechodemaskinonge.com": [
+      "https://www.lechodemaskinonge.com/feed/"
+    ],
+    "lechodetroisrivieres.ca": [
+      "https://lechodetroisrivieres.ca/rss"
+    ],
+    "leclaireurprogres.ca": [
+      "https://www.leclaireurprogres.ca/feed/"
+    ],
+    "lecourriersud.com": [
+      "https://www.lecourriersud.com/feed/"
+    ],
+    "ledevoir.com": [
+      "https://news.google.com/rss/search?q=site:ledevoir.com&hl=fr&gl=CA&ceid=CA:fr"
     ],
     "leger360.com": [
       "https://leger360.com/feed/"
     ],
+    "lejacquescartier.com": [
+      "https://www.lejacquescartier.com/feed"
+    ],
+    "lejournaldejoliette.ca": [
+      "https://lejournaldejoliette.ca/rss"
+    ],
+    "lejournaldespaysdenhautlavallee.ca": [
+      "https://news.google.com/rss/search?q=site:lejournaldespaysdenhautlavallee.ca&hl=fr&gl=CA&ceid=CA:fr"
+    ],
+    "lelacstjean.com": [
+      "https://news.google.com/rss/search?q=site:lelacstjean.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "lemanic.ca": [
       "https://www.lemanic.ca/feed/"
+    ],
+    "lemetropolitain.com": [
+      "https://lemetropolitain.com/feed/"
     ],
     "lenord-cotier.com": [
       "https://lenord-cotier.com/feed/"
     ],
+    "lepeuplelotbiniere.ca": [
+      "https://news.google.com/rss/search?q=site:lepeuplelotbiniere.ca&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "leplacoteux.com": [
       "https://leplacoteux.com/feed/"
+    ],
+    "leplateau.com": [
+      "https://news.google.com/rss/search?q=site:leplateau.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
+    "leprogres.net": [
+      "https://www.leprogres.net/feed/"
+    ],
+    "leprogresvilleray.com": [
+      "https://www.leprogresvilleray.com/feed/"
+    ],
+    "lequebecexpress.com": [
+      "https://www.lequebecexpress.com/feed/"
+    ],
+    "leradar.qc.ca": [
+      "https://www.leradar.qc.ca/feed/"
+    ],
+    "lereflet.qc.ca": [
+      "https://lereflet.qc.ca/feed/"
+    ],
+    "lerefletdulac.com": [
+      "https://www.lerefletdulac.com/feed/"
     ],
     "lesacdechips.com": [
       "https://www.lesacdechips.com/rss.xml",
@@ -362,6 +531,27 @@
     "lesclesdumoyenorient.com": [
       "https://www.lesclesdumoyenorient.com/spip.php?page=backend"
     ],
+    "letincelle.qc.ca": [
+      "https://news.google.com/rss/search?q=site:letincelle.qc.ca&hl=fr&gl=CA&ceid=CA:fr"
+    ],
+    "letoiledulac.com": [
+      "https://news.google.com/rss/search?q=site:letoiledulac.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
+    "leveil.com": [
+      "https://news.google.com/rss/search?q=site:leveil.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
+    "lhebdodustmaurice.com": [
+      "https://www.lhebdodustmaurice.com/feed/"
+    ],
+    "lhebdojournal.com": [
+      "https://www.lhebdojournal.com/feed/"
+    ],
+    "linformateurrdp.com": [
+      "https://news.google.com/rss/search?q=site:linformateurrdp.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
+    "linformation.ca": [
+      "https://news.google.com/rss/search?q=site:linformation.ca&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "london.ctvnews.ca": [
       "https://london.ctvnews.ca/rss/ctv-news-london-1.1073369"
     ],
@@ -379,6 +569,10 @@
       "https://marcelle.media/feed/",
       "https://www.marcelle.media/feed/"
     ],
+    "maroc-canada.ca": [
+      "https://maroc-canada.ca/?feed=rss2",
+      "https://maroc-canada.ca/?feed=comments-rss2"
+    ],
     "mcgill.ca": [
       "https://www.mcgill.ca/channels/news_feeds/all/rss?type=news",
       "https://www.mcgill.ca/channels/news_feeds/all/rss?type=announcement",
@@ -392,6 +586,9 @@
       "https://www.milkdecoration.com/categorie/evasion/feed/",
       "https://www.milkdecoration.com/categorie/inspiration/feed/"
     ],
+    "moniteuracadien.com": [
+      "https://news.google.com/rss/search?q=site:moniteuracadien.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "montreal.ctvnews.ca": [
       "https://montreal.ctvnews.ca/rss/ctv-news-montreal-1.822366"
     ],
@@ -399,11 +596,17 @@
       "http://www.montreal.tv/feed/",
       "http://www.montreal.tv/portail/blog/feed/"
     ],
+    "montrealexpress.ca": [
+      "https://www.montrealexpress.ca/feed/"
+    ],
     "montrealgazette.com": [
       "https://montrealgazette.com/feed"
     ],
     "monvicto.com": [
       "https://monvicto.com/feed/"
+    ],
+    "mrif.gouv.qc.ca": [
+      "https://news.google.com/rss/search?q=site:mrif.gouv.qc.ca&hl=fr&gl=CA&ceid=CA:fr"
     ],
     "musicalavenue.fr": [
       "https://www.musicalavenue.fr/feed/",
@@ -446,6 +649,9 @@
       "https://nouvelles.umontreal.ca/rss/",
       "https://nouvelles.umontreal.ca/recherche/rss.html"
     ],
+    "nouvelleshebdo.com": [
+      "https://news.google.com/rss/search?q=site:nouvelleshebdo.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "onfr.tfo.org": [
       "https://onfr.tfo.org/feed/"
     ],
@@ -457,6 +663,9 @@
     ],
     "playscope.com": [
       "https://www.playscope.com/feed/"
+    ],
+    "pointsud.ca": [
+      "https://pointsud.ca/feed/"
     ],
     "policyalternatives.ca": [
       "https://www.policyalternatives.ca/feed/",
@@ -496,6 +705,9 @@
     "professionvoyages.com": [
       "https://professionvoyages.com/feed/"
     ],
+    "progresstleonard.com": [
+      "https://news.google.com/rss/search?q=site:progresstleonard.com&hl=fr&gl=CA&ceid=CA:fr"
+    ],
     "quebec.ca": [
       "https://www.quebec.ca/fil-de-presse.rss",
       "https://www.quebec.ca/premier-ministre.rss"
@@ -528,6 +740,9 @@
     "rss.app": [
       "https://rss.app/feeds/808yXtBh0wWbZy8m.xml"
     ],
+    "sainttitedescaps.com": [
+      "https://sainttitedescaps.com/feed/"
+    ],
     "salutbonjour.ca": [
       "https://www.salutbonjour.ca/rss.xml"
     ],
@@ -546,6 +761,12 @@
     ],
     "sjsr.ca": [
       "https://sjsr.ca/feed/"
+    ],
+    "ski-se-dit.info": [
+      "https://ski-se-dit.info/feed/"
+    ],
+    "sorel-tracyexpress.ca": [
+      "https://sorel-tracyexpress.ca/rss"
     ],
     "tastet.ca": [
       "https://tastet.ca/feed/"
@@ -586,9 +807,18 @@
       "https://travail-emploi.gouv.fr/spip.php?page=backend",
       "https://travail-emploi.gouv.fr/spip.php?page=backend&id_rubrique=117"
     ],
+    "tremblantexpress.com": [
+      "https://tremblantexpress.com/feed/"
+    ],
     "trendlines.libsyn.com": [
       "https://trendlines.libsyn.com/rss",
       "https://trendlines.libsyn.com/"
+    ],
+    "tvaabitibi.ca": [
+      "https://tvaabitibi.ca/feed/"
+    ],
+    "tvagatineau.ca": [
+      "https://tvagatineau.ca/feed/"
     ],
     "tvanouvelles.ca": [
       "https://www.tvanouvelles.ca/rss.xml",
@@ -612,6 +842,9 @@
       "https://uwaterloo.ca/news/news/news.xml",
       "https://uwaterloo.ca/events/events/events.xml",
       "https://uwaterloo.ca/institute-for-quantum-computing/blog/blog.xml"
+    ],
+    "valleedurichelieuexpress.ca": [
+      "https://valleedurichelieuexpress.ca/rss"
     ],
     "vancouverisland.ctvnews.ca": [
       "https://vancouverisland.ctvnews.ca/rss/ctv-vancouver-island-latest-news-1.1245414"

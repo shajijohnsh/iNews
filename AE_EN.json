@@ -1,14 +1,43 @@
 {
   "country_code": "AE",
   "language_code": "EN",
-  "total_domains": 6,
-  "total_feeds": 15,
+  "total_domains": 17,
+  "total_feeds": 28,
   "feeds": {
+    "animatedtimes.com": [
+      "https://animatedtimes.com/feed/",
+      "https://animatedtimes.com/web-stories/feed/"
+    ],
     "communicateonline.me": [
       "https://communicateonline.me/feed/"
     ],
+    "emirates247.com": [
+      "https://www.emirates247.com/rss/mobile/v2/flash-news.rss",
+      "https://www.emirates247.com/rss/mobile/v2/uae.rss"
+    ],
     "emirateswoman.com": [
       "https://emirateswoman.com/feed/"
+    ],
+    "english.alarabiya.net": [
+      "https://news.google.com/rss/search?q=site:english.alarabiya.net&hl=en&gl=AE&ceid=AE:en"
+    ],
+    "erembusiness.com": [
+      "https://news.google.com/rss/search?q=site:erembusiness.com&hl=ar&gl=AE&ceid=AE:ar"
+    ],
+    "eremnews.com": [
+      "https://news.google.com/rss/search?q=site:eremnews.com&hl=ar&gl=AE&ceid=AE:ar"
+    ],
+    "fandomwire.com": [
+      "https://news.google.com/rss/search?q=site:fandomwire.com&hl=en&gl=AE&ceid=AE:en"
+    ],
+    "fandomwiremarketing.com": [
+      "https://news.google.com/rss/search?q=site:fandomwiremarketing.com&hl=en&gl=AE&ceid=AE:en"
+    ],
+    "filipinotimes.net": [
+      "https://filipinotimes.net/feed/"
+    ],
+    "gulfnews.com": [
+      "https://news.google.com/rss/search?q=site:gulfnews.com&hl=en&gl=AE&ceid=AE:en"
     ],
     "healthmagazine.ae": [
       "https://healthmagazine.ae/homepage/feed/",
@@ -26,6 +55,12 @@
       "https://www.meed.com/events/rss",
       "https://www.meed.com/sector/oil-and-gas/rss",
       "https://www.meed.com/sector/industrial/rss"
+    ],
+    "uaeinteract.com": [
+      "https://uaeinteract.com/rss.xml"
+    ],
+    "uaereview.com": [
+      "https://news.google.com/rss/search?q=site:uaereview.com&hl=ar&gl=AE&ceid=AE:ar"
     ],
     "uaestylemagazine.com": [
       "https://www.uaestylemagazine.com/feed",

@@ -1,8 +1,8 @@
 {
   "country_code": "CH",
   "language_code": "DE",
-  "total_domains": 177,
-  "total_feeds": 510,
+  "total_domains": 194,
+  "total_feeds": 528,
   "feeds": {
     "4x4schweiz.ch": [
       "https://www.4x4schweiz.ch/feed/"
@@ -26,6 +26,9 @@
       "https://abouttravel.ch/kategorie/industrie-des-voyages/feed/",
       "https://abouttravel.ch/kategorie/vacances-voyages-loisirs/feed/"
     ],
+    "agefi.com": [
+      "https://news.google.com/rss/search?q=site:agefi.com&hl=de&gl=CH&ceid=CH:de"
+    ],
     "albinfo.ch": [
       "https://www.albinfo.ch/feed/"
     ],
@@ -44,6 +47,9 @@
       "https://www.avenir-suisse.ch/fr/feed/",
       "https://www.avenir-suisse.ch/it/feed/"
     ],
+    "bauernzeitung.ch": [
+      "https://news.google.com/rss/search?q=site:bauernzeitung.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "bbl-law.com": [
       "https://www.bbl-law.com/feed/"
     ],
@@ -55,6 +61,9 @@
     "beobachter.ch": [
       "https://www.beobachter.ch/rss_feed",
       "https://www.beobachter.ch/google_publisher_center.xml"
+    ],
+    "bilanz.ch": [
+      "https://www.bilanz.ch/rss.xml"
     ],
     "blick.ch": [
       "https://www.blick.ch/news/rss.xml",
@@ -133,8 +142,17 @@
       "https://der-farang.com/de/rss",
       "https://der-farang.com/de/rss-thailand"
     ],
+    "derbrienzer.ch": [
+      "https://news.google.com/rss/search?q=site:derbrienzer.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "deroberhasler.ch": [
+      "https://news.google.com/rss/search?q=site:deroberhasler.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "dregion.ch": [
       "https://www.dregion.ch/rss.xml"
+    ],
+    "echovongrindelwald.ch": [
+      "https://news.google.com/rss/search?q=site:echovongrindelwald.ch&hl=de&gl=CH&ceid=CH:de"
     ],
     "economiesuisse.ch": [
       "https://economiesuisse.ch/de/rss",
@@ -209,6 +227,9 @@
     ],
     "gaultmillau.ch": [
       "https://www.gaultmillau.ch/rss_feed"
+    ],
+    "gdp.ch": [
+      "https://gdp.ch/feed/"
     ],
     "geschichtedergegenwart.ch": [
       "https://geschichtedergegenwart.ch/feed/",
@@ -389,11 +410,17 @@
     "reisetopia.ch": [
       "https://reisetopia.ch/feed/"
     ],
+    "rheintaler.ch": [
+      "https://rheintaler.ch/rss"
+    ],
     "schweizer-illustrierte.ch": [
       "https://www.schweizer-illustrierte.ch/rss_feed"
     ],
     "schweizeraktien.net": [
       "https://www.schweizeraktien.net/feed/"
+    ],
+    "selezione.ch": [
+      "https://selezione.ch/feed/"
     ],
     "skynews.ch": [
       "https://skynews.ch/feed/"
@@ -407,10 +434,17 @@
       "https://www.srf.ch/news/bnf/rss/1922",
       "https://www.srf.ch/news/bnf/rss/1926"
     ],
+    "stadi-online.ch": [
+      "https://stadi-online.ch/feed/"
+    ],
     "stadt-zuerich.ch": [
       "https://www.stadt-zuerich.ch/content/pd/de/index/stadtpolizei_zuerich/medien/medienmitteilungen/jcr:content/mainparsys/teaser.rss",
       "https://www.stadt-zuerich.ch/content/portal/de/index/service/medien/medienmitteilungen/jcr:content/mainparsys/medienmitteilungen.rss",
       "https://www.stadt-zuerich.ch/de/politik-und-verwaltung/stadtverwaltung/sid/stapo/_jcr_content/mainparsys/teaser_copy.rss"
+    ],
+    "stadt.winterthur.ch": [
+      "https://stadt.winterthur.ch/rss/feed?type=press_release",
+      "https://stadt.winterthur.ch/rss/feed?type=news"
     ],
     "suedostschweiz.ch": [
       "https://www.suedostschweiz.ch/region/suedostschweiz/rss",
@@ -431,6 +465,9 @@
       "https://www.swissinfo.ch/service/rus/rssxml/top-news/rss",
       "https://www.swissinfo.ch/service/ger/rssxml/wirtschaft/rss"
     ],
+    "tachles.ch": [
+      "https://www.tachles.ch/feed"
+    ],
     "tagblatt.ch": [
       "https://www.tagblatt.ch/international.rss",
       "https://www.tagblatt.ch/kultur.rss",
@@ -440,6 +477,9 @@
       "https://www.tagblatt.ch/ostschweiz/wil.rss",
       "https://www.tagblatt.ch/schweiz.rss",
       "https://www.tagblatt.ch/startseite_stg.rss"
+    ],
+    "tagblattzuerich.ch": [
+      "https://news.google.com/rss/search?q=site:tagblattzuerich.ch&hl=de&gl=CH&ceid=CH:de"
     ],
     "tagesanzeiger.ch": [
       "https://www.tagesanzeiger.ch/rss_ticker.html"
@@ -477,6 +517,9 @@
     "tvaktuell.com": [
       "https://www.tvaktuell.com/feed/"
     ],
+    "urnerwochenblatt.ch": [
+      "https://www.urnerwochenblatt.ch/artikel/rss.xml"
+    ],
     "velojournal.ch": [
       "https://www.velojournal.ch/feeds/blog/rss.xml",
       "https://www.velojournal.ch/feeds/nachrichten/rss.xml",
@@ -491,6 +534,12 @@
     ],
     "weltwoche.ch": [
       "https://weltwoche.ch/rss"
+    ],
+    "wochen-zeitung.ch": [
+      "https://news.google.com/rss/search?q=site:wochen-zeitung.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "wundo.ch": [
+      "https://www.wundo.ch/rss"
     ],
     "www.20min.ch": [
       "https://partner-feeds.beta.20min.ch/rss/20minuten",
@@ -860,6 +909,9 @@
     ],
     "wyfelder.ch": [
       "https://wyfelder.ch/feed/"
+    ],
+    "zeit-fragen.ch": [
+      "https://zeit-fragen.ch/feed/"
     ],
     "zentralplus.ch": [
       "https://www.zentralplus.ch/feed/"

@@ -1,8 +1,8 @@
 {
   "country_code": "BY",
   "language_code": "EN",
-  "total_domains": 21,
-  "total_feeds": 39,
+  "total_domains": 26,
+  "total_feeds": 44,
   "feeds": {
     "aif.by": [
       "https://aif.by/rss/all.php"
@@ -16,12 +16,21 @@
     "belmarket.by": [
       "https://belmarket.by/news.rss"
     ],
+    "belta.by": [
+      "https://news.google.com/rss/search?q=site:belta.by&hl=ru&gl=BY&ceid=BY:ru"
+    ],
     "bpc.by": [
       "https://bpc.by/ru/?format=feed&type=rss",
       "https://bpc.by/ru/?format=feed&type=atom"
     ],
+    "charter97.org": [
+      "https://news.google.com/rss/search?q=site:charter97.org&hl=ru&gl=BY&ceid=BY:ru"
+    ],
     "ecopress.by": [
       "https://www.ecopress.by/rss/news.rss"
+    ],
+    "esp.belta.by": [
+      "https://news.google.com/rss/search?q=site:esp.belta.by&hl=ru&gl=BY&ceid=BY:ru"
     ],
     "gazetaby.com": [
       "https://feeds.feedburner.com/gazetabycom"
@@ -56,6 +65,9 @@
       "https://nv-online.info/feed",
       "https://www.nv-online.info/feed"
     ],
+    "rferl.org": [
+      "https://www.rferl.org/api/"
+    ],
     "sb.by": [
       "https://www.sb.by/articles/rss/"
     ],
@@ -74,6 +86,9 @@
     ],
     "vgr.by": [
       "https://vgr.by/feed/"
+    ],
+    "vsr.mil.by": [
+      "https://news.google.com/rss/search?q=site:vsr.mil.by&hl=be&gl=BY&ceid=BY:be"
     ],
     "zviazda.by": [
       "https://zviazda.by/be/feed",

@@ -1,8 +1,8 @@
 {
   "country_code": "BE",
   "language_code": "FR",
-  "total_domains": 312,
-  "total_feeds": 950,
+  "total_domains": 314,
+  "total_feeds": 952,
   "feeds": {
     "01net.com": [
       "https://www.01net.com/actualites/technos/feed/",
@@ -1283,6 +1283,12 @@
     ],
     "rss.voyages-d-affaires.com": [
       "http://rss.voyages-d-affaires.com/voyagesdaffaires"
+    ],
+    "rtbf.be": [
+      "https://news.google.com/rss/search?q=site:rtbf.be&hl=fr&gl=BE&ceid=BE:fr"
+    ],
+    "rtl.be": [
+      "https://www.rtl.be/rss.xml"
     ],
     "science-et-vie.com": [
       "https://www.science-et-vie.com/videos-podcasts/top-videos/feed",

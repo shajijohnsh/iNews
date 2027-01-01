@@ -1,8 +1,8 @@
 {
   "country_code": "AE",
   "language_code": "AR",
-  "total_domains": 288,
-  "total_feeds": 922,
+  "total_domains": 292,
+  "total_feeds": 926,
   "feeds": {
     "24.ae": [
       "https://24.ae/rss.aspx",
@@ -25,8 +25,14 @@
     "ahdatdakhla.com": [
       "https://www.ahdatdakhla.com/feed/"
     ],
+    "aitnews.com": [
+      "https://aitnews.com/feed/"
+    ],
     "ajmannews.ae": [
       "https://www.ajmannews.ae/rss/news.php"
+    ],
+    "akhbaralaan.net": [
+      "https://akhbaralaan.net/feed/podcast/default-podcast/"
     ],
     "al-ain.com": [
       "https://al-ain.com/feed"
@@ -475,6 +481,9 @@
     ],
     "followict.news": [
       "https://followict.news/feed/"
+    ],
+    "foochia.com": [
+      "https://news.google.com/rss/search?q=site:foochia.com&hl=ar&gl=AE&ceid=AE:ar"
     ],
     "forbesmiddleeast.com": [
       "https://www.forbesmiddleeast.com/feed/"
@@ -1501,6 +1510,9 @@
       "https://www.zawya.com/sitemaps/ar/rss",
       "https://www.zawya.com/sitemaps/en/rss",
       "https://www.zawya.com/rssfeeds/regional.xml"
+    ],
+    "zahracleaning.com": [
+      "https://zahracleaning.com/feed/"
     ]
   }
 }

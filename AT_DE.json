@@ -1,8 +1,8 @@
 {
   "country_code": "AT",
   "language_code": "DE",
-  "total_domains": 427,
-  "total_feeds": 1240,
+  "total_domains": 436,
+  "total_feeds": 1250,
   "feeds": {
     "1000ps.at": [
       "https://www.1000ps.at/aspfiles/rss_gen.asp"
@@ -41,6 +41,9 @@
     "anfdeutsch.com": [
       "https://anfdeutsch.com/feed.rss"
     ],
+    "apa.at": [
+      "https://apa.at/feed/"
+    ],
     "api.krone.at": [
       "https://api.krone.at/v1/rss/rssfeed-google.xml?id=2311992"
     ],
@@ -65,6 +68,10 @@
     ],
     "augsburger-allgemeine-live.podigee.io": [
       "https://augsburger-allgemeine-live.podigee.io/feed/mp3"
+    ],
+    "austriantimes.at": [
+      "https://austriantimes.at/feed/",
+      "https://austriantimes.at/wetten/feed/"
     ],
     "austrianwings.info": [
       "https://www.austrianwings.info/feed.rss"
@@ -554,6 +561,9 @@
     "graz.at": [
       "https://www.graz.at/cms/ziel/8345527/DE"
     ],
+    "grazer.at": [
+      "https://news.google.com/rss/search?q=site:grazer.at&hl=de&gl=AT&ceid=AT:de"
+    ],
     "gt-place.com": [
       "https://gt-place.com/feed/"
     ],
@@ -582,6 +592,9 @@
       "https://www.horizont.at/news/feed/marketing/atom",
       "https://www.horizont.at/news/feed/medien/atom",
       "https://www.horizont.at/news/feed/agenturen"
+    ],
+    "hrvatskenovine.at": [
+      "https://hrvatskenovine.at/rss.xml"
     ],
     "immo.sn.at": [
       "https://immo.sn.at/blog.atom"
@@ -640,6 +653,9 @@
     ],
     "katholisch.at": [
       "https://www.katholisch.at/backend/rss/rss2?channel=kathkirche"
+    ],
+    "kitzanzeiger.at": [
+      "https://news.google.com/rss/search?q=site:kitzanzeiger.at&hl=de&gl=AT&ceid=AT:de"
     ],
     "kiupdate.podigee.io": [
       "https://kiupdate.podigee.io/feed/mp3"
@@ -884,6 +900,9 @@
       "https://www.notebookcheck.com/RSS-Feed-Alle-Artikel.89848.0.html",
       "https://www.notebookcheck.com/RSS-Feed-Notebook-Testberichte.8155.0.html"
     ],
+    "obersteirische.at": [
+      "https://news.google.com/rss/search?q=site:obersteirische.at&hl=de&gl=AT&ceid=AT:de"
+    ],
     "oe24.at": [
       "https://www.oe24.at/leute/xml/rss",
       "https://www.oe24.at/xml/rssImage"
@@ -1041,6 +1060,9 @@
       "https://rss.tugraz.at/zid.xml",
       "https://rss.tugraz.at/lehre-blog.xml",
       "http://rss.tugraz.at/events.xml"
+    ],
+    "salzburg.com": [
+      "https://news.google.com/rss/search?q=site:salzburg.com&hl=de&gl=AT&ceid=AT:de"
     ],
     "salzburg.orf.at": [
       "https://on.orf.at/feed/rss",
@@ -1254,6 +1276,9 @@
     "unr.edu.ar": [
       "https://unr.edu.ar/feed/"
     ],
+    "unterkaerntner.at": [
+      "https://news.google.com/rss/search?q=site:unterkaerntner.at&hl=de&gl=AT&ceid=AT:de"
+    ],
     "vampster.com": [
       "https://vampster.com/feed/",
       "https://vampster.com/artikel/blog/feed/"
@@ -1324,6 +1349,9 @@
       "https://webnews.pressetext.com/feed/adhoc/",
       "https://webnews.pressetext.com/feed/at",
       "https://webnews.pressetext.com/feed/ch"
+    ],
+    "weiz.com": [
+      "https://news.google.com/rss/search?q=site:weiz.com&hl=de&gl=AT&ceid=AT:de"
     ],
     "wien.orf.at": [
       "https://on.orf.at/feed/rss",

@@ -1,8 +1,8 @@
 {
   "country_code": "BY",
   "language_code": "RU",
-  "total_domains": 122,
-  "total_feeds": 370,
+  "total_domains": 123,
+  "total_feeds": 372,
   "feeds": {
     "38rus.com": [
       "https://38rus.com/yandex/news.xml",
@@ -35,6 +35,10 @@
     ],
     "baku.ws": [
       "https://baku.ws/rss.xml"
+    ],
+    "belapan.com": [
+      "https://belapan.com/feed/",
+      "https://belapan.com/rss"
     ],
     "bobr.by": [
       "https://bobr.by/service/feeds/news.xml"

@@ -1,9 +1,12 @@
 {
   "country_code": "BG",
   "language_code": "EN",
-  "total_domains": 28,
-  "total_feeds": 58,
+  "total_domains": 37,
+  "total_feeds": 67,
   "feeds": {
+    "7sport.net": [
+      "https://news.google.com/rss/search?q=site:7sport.net&hl=bg&gl=BG&ceid=BG:bg"
+    ],
     "aero-bg.com": [
       "https://aero-bg.com/feed/"
     ],
@@ -43,6 +46,12 @@
       "https://www.bgonair.bg/rss/c/5-science",
       "https://www.bgonair.bg/rss/c/199-goreshta-liniya",
       "https://www.bgonair.bg/rss/c/7-sport"
+    ],
+    "bourgas.org": [
+      "https://news.google.com/rss/search?q=site:bourgas.org&hl=bg&gl=BG&ceid=BG:bg"
+    ],
+    "bulgariagazette.com": [
+      "http://feeds.feedburner.com/bulgariagazette"
     ],
     "cherga.bg": [
       "https://cherga.bg/feed/"
@@ -87,8 +96,14 @@
     "manager.bg": [
       "https://www.manager.bg/rss.xml"
     ],
+    "mediatimesreview.com": [
+      "https://news.google.com/rss/search?q=site:mediatimesreview.com&hl=en&gl=BG&ceid=BG:en"
+    ],
     "moderendom.net": [
       "https://moderendom.net/feed/"
+    ],
+    "mont-press.com": [
+      "https://news.google.com/rss/search?q=site:mont-press.com&hl=bg&gl=BG&ceid=BG:bg"
     ],
     "nashdom-bg.com": [
       "https://www.nashdom-bg.com/feed/"
@@ -96,11 +111,20 @@
     "nationalgeographic.bg": [
       "https://www.nationalgeographic.bg/rss/articles.xml"
     ],
+    "news.bg": [
+      "https://news.google.com/rss/search?q=site:news.bg&hl=bg&gl=BG&ceid=BG:bg"
+    ],
     "newteck.bg": [
       "https://newteck.bg/feed/"
     ],
     "novovreme.com": [
       "https://novovreme.com/feed/"
+    ],
+    "pik.bg": [
+      "https://news.google.com/rss/search?q=site:pik.bg&hl=bg&gl=BG&ceid=BG:bg"
+    ],
+    "radar.bg": [
+      "https://news.google.com/rss/search?q=site:radar.bg&hl=bg&gl=BG&ceid=BG:bg"
     ],
     "regal.bg": [
       "https://www.regal.bg/rss/"
@@ -117,6 +141,9 @@
     "svatbamagazine.com": [
       "https://svatbamagazine.com/?format=feed&type=atom",
       "https://svatbamagazine.com/?format=feed&type=rss"
+    ],
+    "zapernik.com": [
+      "https://news.google.com/rss/search?q=site:zapernik.com&hl=bg&gl=BG&ceid=BG:bg"
     ]
   }
 }

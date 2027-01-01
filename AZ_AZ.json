@@ -1,0 +1,54 @@
+{
+  "country_code": "AZ",
+  "language_code": "AZ",
+  "total_domains": 15,
+  "total_feeds": 16,
+  "feeds": {
+    "anspress.com": [
+      "https://news.google.com/rss/search?q=site:anspress.com&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "az.trend.az": [
+      "https://az.trend.az/rss/"
+    ],
+    "azadliq.org": [
+      "https://www.azadliq.org/api/"
+    ],
+    "aztv.az": [
+      "https://www.aztv.az/rss/latest"
+    ],
+    "baki-xeber.com": [
+      "https://news.google.com/rss/search?q=site:baki-xeber.com&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "birja.com": [
+      "https://news.google.com/rss/search?q=site:birja.com&hl=az&gl=AZ&ceid=AZ:az"
+    ],
+    "br.az": [
+      "https://br.az/rss"
+    ],
+    "football-plus.az": [
+      "https://www.football-plus.az/rss.xml",
+      "https://www.football-plus.az/rssturbo.xml"
+    ],
+    "fr.apa.az": [
+      "https://fr.apa.az/rss"
+    ],
+    "ikisahil.az": [
+      "https://ikisahil.az/rss"
+    ],
+    "ru.apa.az": [
+      "https://ru.apa.az/rss"
+    ],
+    "sherg.az": [
+      "https://sherg.az/rss"
+    ],
+    "tezadlar.az": [
+      "https://tezadlar.az/feed/"
+    ],
+    "yenicag.az": [
+      "https://yenicag.az/feed"
+    ],
+    "zerkalo.az": [
+      "https://zerkalo.az/feed/"
+    ]
+  }
+}

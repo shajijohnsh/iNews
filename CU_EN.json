@@ -1,8 +1,8 @@
 {
   "country_code": "CU",
   "language_code": "EN",
-  "total_domains": 35,
-  "total_feeds": 109,
+  "total_domains": 42,
+  "total_feeds": 117,
   "feeds": {
     "14ymedio.com": [
       "https://www.14ymedio.com/rss/",
@@ -51,6 +51,9 @@
       "https://www.cibercuba.com/rss.xml",
       "https://www.cibercuba.com/noticias/cibercuba/rss.xml"
     ],
+    "cmkc.cu": [
+      "https://news.google.com/rss/search?q=site:cmkc.cu&hl=es-419&gl=CU&ceid=CU:es"
+    ],
     "cuba.cu": [
       "http://www.cuba.cu/feed"
     ],
@@ -63,6 +66,9 @@
       "http://www.cubadebate.cu/noticias/2020/10/28/las-3-del-dia-lo-que-mas-se-lee-y-comenta-este-28-de-octubre-podcast/feed/",
       "http://www.cubadebate.cu/noticias/2020/10/29/las-3-del-dia-lo-que-es-noticia-este-29-de-octubre-podcast/feed/",
       "http://www.cubadebate.cu/noticias/2020/11/12/las-3-del-dia-lo-que-fue-noticia-este-12-de-noviembre-podcast/feed/"
+    ],
+    "cubaencuentro.com": [
+      "https://news.google.com/rss/search?q=site:cubaencuentro.com&hl=es-419&gl=CU&ceid=CU:es"
     ],
     "cubahora.cu": [
       "https://cubahora.cu/feed",
@@ -109,6 +115,10 @@
     "ipscuba.net": [
       "http://www.ipscuba.net/feed/"
     ],
+    "it.granma.cu": [
+      "https://it.granma.cu/feed/",
+      "https://it.granma.cu/feed"
+    ],
     "juventudrebelde.cu": [
       "https://www.juventudrebelde.cu/get/rss/grupo/generales",
       "https://www.juventudrebelde.cu/get/rss/columnas/inter-nos",
@@ -154,6 +164,12 @@
     "prensa-latina.cu": [
       "https://www.prensa-latina.cu/feed"
     ],
+    "radioguaimaro.icrt.cu": [
+      "https://news.google.com/rss/search?q=site:radioguaimaro.icrt.cu&hl=es-419&gl=CU&ceid=CU:es"
+    ],
+    "radionuevitas.icrt.cu": [
+      "https://news.google.com/rss/search?q=site:radionuevitas.icrt.cu&hl=es-419&gl=CU&ceid=CU:es"
+    ],
     "sierramaestra.cu": [
       "https://sierramaestra.cu/index.php?format=feed&type=atom",
       "https://sierramaestra.cu/index.php?format=feed&type=rss",
@@ -167,11 +183,17 @@
     "trabajadores.cu": [
       "https://www.trabajadores.cu/feed/"
     ],
+    "translatingcuba.com": [
+      "https://translatingcuba.com/feed/"
+    ],
     "tribuna.cu": [
       "https://tribuna.cu/es/etiquetas/podcast?format=feed&type=atom",
       "https://tribuna.cu/es/multimedia/podcast?format=feed&type=atom",
       "https://tribuna.cu/es/etiquetas/podcast?format=feed&type=rss",
       "https://tribuna.cu/es/multimedia/podcast?format=feed&type=rss"
+    ],
+    "tvcubana.icrt.cu": [
+      "https://news.google.com/rss/search?q=site:tvcubana.icrt.cu&hl=es-419&gl=CU&ceid=CU:es"
     ],
     "vanguardia.cu": [
       "https://vanguardia.cu/?format=feed&type=rss",

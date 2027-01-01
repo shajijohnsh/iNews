@@ -1,8 +1,8 @@
 {
   "country_code": "CH",
   "language_code": "EN",
-  "total_domains": 53,
-  "total_feeds": 147,
+  "total_domains": 78,
+  "total_feeds": 172,
   "feeds": {
     "20min.ch": [
       "https://partner-feeds.beta.20min.ch/rss/20minuten",
@@ -22,8 +22,14 @@
       "https://www.aargauerzeitung.ch/kultur/rss2.xml",
       "https://www.aargauerzeitung.ch/leben-kultur.rss"
     ],
+    "andelfinger.ch": [
+      "https://news.google.com/rss/search?q=site:andelfinger.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "appenzell24.ch": [
       "https://appenzell24.ch/feed/"
+    ],
+    "appenzellerzeitung.ch": [
+      "https://news.google.com/rss/search?q=site:appenzellerzeitung.ch&hl=de&gl=CH&ceid=CH:de"
     ],
     "beobachter.ch": [
       "https://www.beobachter.ch/rss_feed",
@@ -35,6 +41,9 @@
       "https://www.bielertagblatt.ch/taxonomy/term/15/feed",
       "https://www.bielertagblatt.ch/taxonomy/term/16/feed"
     ],
+    "binningeranzeiger.ch": [
+      "https://news.google.com/rss/search?q=site:binningeranzeiger.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "blick.ch": [
       "https://www.blick.ch/news/rss.xml",
       "https://www.blick.ch/rss.xml",
@@ -42,6 +51,9 @@
       "https://www.blick.ch/sport/fussball/rss.xml",
       "https://www.blick.ch/sport/rss.xml",
       "https://www.blick.ch/video/aktuell/rss.xml"
+    ],
+    "bote.ch": [
+      "https://news.google.com/rss/search?q=site:bote.ch&hl=de&gl=CH&ceid=CH:de"
     ],
     "business-swiss.ch": [
       "https://business-swiss.ch/feed/"
@@ -62,6 +74,9 @@
     "cdt.ch": [
       "https://www.cdt.ch/rss/home"
     ],
+    "cosmopolis.ch": [
+      "https://cosmopolis.ch/feed/"
+    ],
     "derbund.ch": [
       "https://blog.derbund.ch/zumrundenleder/feed/",
       "https://blog.derbund.ch/zumrundenleder/feed/atom/",
@@ -74,6 +89,12 @@
     ],
     "engadinerpost.ch": [
       "https://www.engadinerpost.ch/rss.xml"
+    ],
+    "entlebucher-anzeiger.ch": [
+      "https://news.google.com/rss/search?q=site:entlebucher-anzeiger.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "expatica.com": [
+      "https://news.google.com/rss/search?q=site:expatica.com&hl=en&gl=CH&ceid=CH:en"
     ],
     "freiburger-nachrichten.ch": [
       "https://www.freiburger-nachrichten.ch/feed/"
@@ -88,6 +109,12 @@
     ],
     "fussball.ch": [
       "https://www.fussball.ch/rss/letztenews.xml"
+    ],
+    "genevatimes.ch": [
+      "https://news.google.com/rss/search?q=site:genevatimes.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "grenchnerstadtanzeiger.ch": [
+      "https://news.google.com/rss/search?q=site:grenchnerstadtanzeiger.ch&hl=de&gl=CH&ceid=CH:de"
     ],
     "grenchnertagblatt.ch": [
       "https://www.grenchnertagblatt.ch/solothurn/grenchen.rss"
@@ -171,6 +198,15 @@
       "https://www.nfz.ch/rss.xml",
       "https://www.nfz.ch/leseranmerkungen/rss.xml"
     ],
+    "nidwaldnerzeitung.ch": [
+      "https://news.google.com/rss/search?q=site:nidwaldnerzeitung.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "noz-oberaargau.ch": [
+      "https://news.google.com/rss/search?q=site:noz-oberaargau.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "noz.ch": [
+      "https://news.google.com/rss/search?q=site:noz.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "nzz.ch": [
       "https://www.nzz.ch/technologie.rss",
       "https://www.nzz.ch/recent.rss",
@@ -181,20 +217,35 @@
       "https://www.nzz.ch/mobilitaet/auto-mobil.rss",
       "https://www.nzz.ch/panorama.rss"
     ],
+    "obwaldnerzeitung.ch": [
+      "https://news.google.com/rss/search?q=site:obwaldnerzeitung.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "oltnertagblatt.ch": [
       "https://www.oltnertagblatt.ch/solothurn/olten.rss"
     ],
     "rro.ch": [
       "http://www.rro.ch/rss/rss_waegzeichu.xml"
     ],
+    "rtr.ch": [
+      "https://news.google.com/rss/search?q=site:rtr.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "schuerch-druck.ch": [
+      "https://news.google.com/rss/search?q=site:schuerch-druck.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "schweizerzeit.ch": [
       "https://schweizerzeit.ch/feed/"
+    ],
+    "sempacherwoche.ch": [
+      "https://news.google.com/rss/search?q=site:sempacherwoche.ch&hl=de&gl=CH&ceid=CH:de"
     ],
     "shaz.ch": [
       "https://www.shaz.ch/feed/"
     ],
     "simmentalzeitung.ch": [
       "http://www.simmentalzeitung.ch/News.rss"
+    ],
+    "sonntagszeitung.ch": [
+      "https://news.google.com/rss/search?q=site:sonntagszeitung.ch&hl=de&gl=CH&ceid=CH:de"
     ],
     "srf.ch": [
       "https://www.srf.ch/news/bnf/rss/1646",
@@ -239,6 +290,24 @@
     "terrenature.ch": [
       "https://www.terrenature.ch/rubriques/podcasts/feed/"
     ],
+    "tessinerzeitung.ch": [
+      "https://news.google.com/rss/search?q=site:tessinerzeitung.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "thalwileranzeiger.ch": [
+      "https://news.google.com/rss/search?q=site:thalwileranzeiger.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "thelocal.ch": [
+      "https://news.google.com/rss/search?q=site:thelocal.ch&hl=en&gl=CH&ceid=CH:en"
+    ],
+    "thurgauerzeitung.ch": [
+      "https://news.google.com/rss/search?q=site:thurgauerzeitung.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "toggenburgertagblatt.ch": [
+      "https://news.google.com/rss/search?q=site:toggenburgertagblatt.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
+    "urnerzeitung.ch": [
+      "https://news.google.com/rss/search?q=site:urnerzeitung.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "vorwaerts.ch": [
       "https://www.vorwaerts.ch/home/feed/",
       "https://www.vorwaerts.ch/feed/"
@@ -250,12 +319,18 @@
     "weltwoche.ch": [
       "https://weltwoche.ch/rss"
     ],
+    "winterthurer-zeitung.ch": [
+      "https://news.google.com/rss/search?q=site:winterthurer-zeitung.ch&hl=de&gl=CH&ceid=CH:de"
+    ],
     "woz.ch": [
       "https://www.woz.ch/t/startseite/feed"
     ],
     "zofingertagblatt.ch": [
       "https://www.zofingertagblatt.ch/feed/",
       "https://zofingertagblatt.ch/feed/"
+    ],
+    "zugerzeitung.ch": [
+      "https://news.google.com/rss/search?q=site:zugerzeitung.ch&hl=de&gl=CH&ceid=CH:de"
     ]
   }
 }

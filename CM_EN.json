@@ -1,8 +1,8 @@
 {
   "country_code": "CM",
   "language_code": "EN",
-  "total_domains": 21,
-  "total_feeds": 33,
+  "total_domains": 28,
+  "total_feeds": 40,
   "feeds": {
     "237actu.com": [
       "https://237actu.com/feed/"
@@ -12,6 +12,9 @@
     ],
     "actucameroun.com": [
       "https://actucameroun.com/feed/"
+    ],
+    "bamendaonline.net": [
+      "https://news.google.com/rss/search?q=site:bamendaonline.net&hl=en&gl=CM&ceid=CM:en"
     ],
     "bonaberi.com": [
       "https://www.bonaberi.com/berimedia.php",
@@ -23,6 +26,12 @@
       "https://www.camer.be/societe",
       "https://www.camer.be/politique",
       "https://www.camer.be/pointdevue"
+    ],
+    "cameroon-concord.com": [
+      "https://www.cameroon-concord.com/rss.xml"
+    ],
+    "cameroonbusinesstoday.cm": [
+      "https://news.google.com/rss/search?q=site:cameroonbusinesstoday.cm&hl=en&gl=CM&ceid=CM:en"
     ],
     "cameroonconcordnews.com": [
       "https://www.cameroonconcordnews.com/home/feed/",
@@ -42,9 +51,18 @@
     "cameroonvoice.com": [
       "https://cameroonvoice.com/feed/"
     ],
+    "cameroun24.net": [
+      "https://news.google.com/rss/search?q=site:cameroun24.net&hl=fr&gl=CM&ceid=CM:fr"
+    ],
+    "camerounweb.com": [
+      "https://news.google.com/rss/search?q=site:camerounweb.com&hl=en&gl=CM&ceid=CM:en"
+    ],
     "camfoot.com": [
       "https://www.camfoot.com/feed",
       "https://www.camfoot.com/web-stories/feed/"
+    ],
+    "canal2international.net": [
+      "https://news.google.com/rss/search?q=site:canal2international.net&hl=fr&gl=CM&ceid=CM:fr"
     ],
     "crtv.cm": [
       "https://crtv.cm/feed/"
@@ -64,6 +82,9 @@
     ],
     "lebledparle.com": [
       "https://www.lebledparle.com/feed/"
+    ],
+    "leconomie.cm": [
+      "https://news.google.com/rss/search?q=site:leconomie.cm&hl=fr&gl=CM&ceid=CM:fr"
     ],
     "lequatriemepouvoir.com": [
       "https://lequatriemepouvoir.com/feed/"

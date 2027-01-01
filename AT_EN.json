@@ -1,9 +1,15 @@
 {
   "country_code": "AT",
   "language_code": "EN",
-  "total_domains": 36,
-  "total_feeds": 116,
+  "total_domains": 46,
+  "total_feeds": 126,
   "feeds": {
+    "alpenpost.at": [
+      "https://news.google.com/rss/search?q=site:alpenpost.at&hl=de&gl=AT&ceid=AT:de"
+    ],
+    "austrianews.co.uk": [
+      "https://news.google.com/rss/search?q=site:austrianews.co.uk&hl=en&gl=AT&ceid=AT:en"
+    ],
     "badenerzeitung.at": [
       "https://badenerzeitung.at/index.php?format=feed&type=rss",
       "https://badenerzeitung.at/index.php?format=feed&type=atom"
@@ -44,6 +50,9 @@
     "furche.at": [
       "https://www.furche.at/xml/rss"
     ],
+    "heute.at": [
+      "https://news.google.com/rss/search?q=site:heute.at&hl=de&gl=AT&ceid=AT:de"
+    ],
     "kirchenzeitung.at": [
       "https://www.kirchenzeitung.at/backend/rss/rss2?channel=standard"
     ],
@@ -83,6 +92,9 @@
     ],
     "meinekirchenzeitung.at": [
       "https://www.meinekirchenzeitung.at/rss"
+    ],
+    "msn.com": [
+      "https://news.google.com/rss/search?q=site:msn.com&hl=en&gl=AT&ceid=AT:en"
     ],
     "nachrichten.at": [
       "https://www.nachrichten.at/storage/rss/rss/linz.xml",
@@ -125,6 +137,9 @@
       "https://rss.orf.at/noe.xml",
       "https://rss.orf.at/oe3.xml"
     ],
+    "osttirolerbote.at": [
+      "https://news.google.com/rss/search?q=site:osttirolerbote.at&hl=de&gl=AT&ceid=AT:de"
+    ],
     "ots.at": [
       "https://www.ots.at/rss/index",
       "https://www.ots.at/rss/topthema",
@@ -134,6 +149,9 @@
       "https://www.ots.at/rss/medien",
       "https://www.ots.at/rss/zitate",
       "https://www.ots.at/rss/chronik"
+    ],
+    "p3tv.at": [
+      "https://news.google.com/rss/search?q=site:p3tv.at&hl=de&gl=AT&ceid=AT:de"
     ],
     "profil.at": [
       "https://www.profil.at/xml/rss",
@@ -157,6 +175,15 @@
     "svh.at": [
       "https://www.svh.at/feed/"
     ],
+    "teletext.orf.at": [
+      "https://news.google.com/rss/search?q=site:teletext.orf.at&hl=de&gl=AT&ceid=AT:de"
+    ],
+    "thelocal.at": [
+      "https://news.google.com/rss/search?q=site:thelocal.at&hl=en&gl=AT&ceid=AT:en"
+    ],
+    "trend.at": [
+      "https://news.google.com/rss/search?q=site:trend.at&hl=de&gl=AT&ceid=AT:de"
+    ],
     "tt.com": [
       "https://www.tt.com/rss/news.xml",
       "https://www.tt.com/rss/arbeitsmarkt.xml",
@@ -175,6 +202,9 @@
     ],
     "volksblatt.at": [
       "https://volksblatt.at/feed/"
+    ],
+    "vorarlbergernachrichten.at": [
+      "https://news.google.com/rss/search?q=site:vorarlbergernachrichten.at&hl=de&gl=AT&ceid=AT:de"
     ],
     "wienerbezirksblatt.at": [
       "https://wienerbezirksblatt.at/feed/"

@@ -1,8 +1,8 @@
 {
   "country_code": "CH",
   "language_code": "IT",
-  "total_domains": 327,
-  "total_feeds": 612,
+  "total_domains": 328,
+  "total_feeds": 613,
   "feeds": {
     "3bmeteo.com": [
       "https://www.3bmeteo.com/html/meteogiornale_rss2.xml"
@@ -335,6 +335,9 @@
     ],
     "ilgiornaledelturismo.com": [
       "https://ilgiornaledelturismo.com/feed/"
+    ],
+    "ilgrigioneitaliano.ch": [
+      "https://news.google.com/rss/search?q=site:ilgrigioneitaliano.ch&hl=it&gl=CH&ceid=CH:it"
     ],
     "ilnapolionline.com": [
       "https://www.ilnapolionline.com/feed/"

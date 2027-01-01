@@ -1,14 +1,20 @@
 {
   "country_code": "DE",
   "language_code": "DE",
-  "total_domains": 745,
-  "total_feeds": 2731,
+  "total_domains": 868,
+  "total_feeds": 2863,
   "feeds": {
     "3sat.de": [
       "https://www.3sat.de/rss/zdf/wissen/nano",
       "https://www.3sat.de/rss/zdf/wissen/scobel",
       "https://www.3sat.de/rss/zdf/kultur/kulturzeit",
       "https://www.3sat.de/rss/zdf/wissen/wissenschaftsdoku"
+    ],
+    "4p.de": [
+      "https://www.4p.de/feed"
+    ],
+    "90min.de": [
+      "https://www.90min.de/feed"
     ],
     "aachener-zeitung.de": [
       "https://www.aachener-zeitung.de/rss",
@@ -57,6 +63,9 @@
       "https://www.aerztezeitung.de/medizin.rss",
       "https://www.aerztezeitung.de/Praxis-Wirtschaft.rss"
     ],
+    "afp.com": [
+      "https://news.google.com/rss/search?q=site:afp.com&hl=de&gl=DE&ceid=DE:de"
+    ],
     "ahgz.de": [
       "https://www.ahgz.de/news/feed/",
       "https://www.ahgz.de/service/rss/",
@@ -69,6 +78,10 @@
     ],
     "airliners.de": [
       "https://www.airliners.de/rss/nachrichten.xml"
+    ],
+    "aktiencheck.de": [
+      "https://aktiencheck.de/rss/news.rss2",
+      "https://aktiencheck.de/rss/analysen.rss2"
     ],
     "aktiv-online.de": [
       "https://www.aktiv-online.de/rss/chemie.rss",
@@ -86,6 +99,12 @@
     "alfeld.de": [
       "https://www.alfeld.de/rss/feed"
     ],
+    "alfelder-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:alfelder-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "all-in.de": [
+      "https://www.all-in.de/rss"
+    ],
     "allgemeine-zeitung.de": [
       "https://www.allgemeine-zeitung.de/rss/lokales/mainz",
       "https://www.allgemeine-zeitung.de/rss/lokales/mainz/budenheim",
@@ -99,6 +118,9 @@
     "amazona.de": [
       "https://www.amazona.de/feed/",
       "https://www.amazona.de/category/keys/feed/"
+    ],
+    "amerika21.de": [
+      "https://amerika21.de/feed"
     ],
     "amz.de": [
       "https://www.amz.de/rss/news.xml"
@@ -123,8 +145,15 @@
       "https://www.antennemuenster.de/thema/thema-1590.rss",
       "https://www.antennemuenster.de/thema/unterhaltung-338.rss"
     ],
+    "aponet.de": [
+      "https://news.google.com/rss/search?q=site:aponet.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "apotheken-umschau.de": [
       "https://www.apotheken-umschau.de/rss/topthemen.xml"
+    ],
+    "ard.de": [
+      "https://www.ard.de/index~atom.xml",
+      "https://www.ard.de/index~rss2.xml"
     ],
     "ardalpha.de": [
       "https://www.ardalpha.de/wissen/ard-alpha-wissen-rss-feed-100~rss.xml"
@@ -155,6 +184,9 @@
       "https://www.augsburger-allgemeine.de/noerdlingen/rss",
       "https://www.augsburger-allgemeine.de/sport/fc-augsburg/rss"
     ],
+    "ausnews.de": [
+      "https://ausnews.de/feed/"
+    ],
     "auto-motor-und-sport.de": [
       "https://www.auto-motor-und-sport.de/rss/alle",
       "https://www.auto-motor-und-sport.de/rss/all4wf",
@@ -179,6 +211,9 @@
       "https://www.automobil-industrie.vogel.de/atom/news.xml",
       "https://www.automobil-industrie.vogel.de/rss/news.xml"
     ],
+    "az-online.de": [
+      "https://news.google.com/rss/search?q=site:az-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "bafin.de": [
       "https://www.bafin.de/DE/Service/TopNavigation/RSS/_function/RSS_Presse.xml",
       "https://www.bafin.de/DE/Service/TopNavigation/RSS/_function/RSS_Aufsicht.xml",
@@ -193,9 +228,15 @@
     "baulinks.de": [
       "https://www.baulinks.de/xml/baulinks.xml"
     ],
+    "bbv-net.de": [
+      "https://www.bbv-net.de/feed/"
+    ],
     "behoerden-spiegel.de": [
       "https://www.behoerden-spiegel.de/feed/",
       "https://www.behoerden-spiegel.de/feed/mp3/"
+    ],
+    "berlin-live.de": [
+      "https://www.berlin-live.de/feed"
     ],
     "berlin.de": [
       "https://www.berlin.de/polizei/polizeimeldungen/index.php/rss",
@@ -203,6 +244,9 @@
       "https://www.berlin.de/en/news/rubric.rss",
       "https://www.berlin.de/aktuelles/rubric.rss",
       "https://www.berlin.de/en/events/rubric.rss"
+    ],
+    "berliner-kurier.de": [
+      "https://www.berliner-kurier.de/feed.xml"
     ],
     "berliner-zeitung.de": [
       "https://www.berliner-zeitung.de/feed.xml",
@@ -213,6 +257,12 @@
       "https://www.berliner-zeitung.de/feed.id_open-source.xml",
       "https://www.berliner-zeitung.de/feed.id_union-berlin.xml",
       "https://www.berliner-zeitung.de/feed.id_zeitenwende.xml"
+    ],
+    "berlinertageszeitung.de": [
+      "https://news.google.com/rss/search?q=site:berlinertageszeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "berlinerumschau.com": [
+      "https://berlinerumschau.com/feed/"
     ],
     "bernburg-erleben.de": [
       "https://www.bernburg-erleben.de/feed/"
@@ -352,6 +402,12 @@
       "https://bnn.de/feed",
       "https://bnn.de/karlsruhe/feed"
     ],
+    "bo.de": [
+      "https://bo.de/rss/"
+    ],
+    "boerse-online.de": [
+      "https://news.google.com/rss/search?q=site:boerse-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "boersen-zeitung.de": [
       "https://www.boersen-zeitung.de/personen/rss",
       "https://www.boersen-zeitung.de/ticker/rss",
@@ -369,6 +425,9 @@
       "https://www.bonedo.de/feed/alle/news/",
       "https://www.bonedo.de/feed/gitarre/"
     ],
+    "borkumer-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:borkumer-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "br.de": [
       "https://www.br.de/presse/index152~rss.xml",
       "https://www.br.de/unternehmen/index112~rss.xml",
@@ -378,6 +437,9 @@
       "https://www.br.de/radio/bayern-plus/bayern-plus100~rss.xml",
       "https://www.br.de/radio/bayern1/bayern-eins108~rss.xml",
       "https://www.br.de/radio/bayern2/bayern-zwei-120~rss.xml"
+    ],
+    "braunschweiger-zeitung.de": [
+      "https://www.braunschweiger-zeitung.de/rss"
     ],
     "brettspiel-news.de": [
       "https://www.brettspiel-news.de/index.php/nachrichten?format=feed&type=rss",
@@ -394,11 +456,17 @@
       "https://www.brigitte.de/rezepte/feed.rss",
       "https://www.brigitte.de/wohnen/feed.rss"
     ],
+    "brv-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:brv-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "btc-echo.de": [
       "https://www.btc-echo.de/feed/"
     ],
     "buffed.de": [
       "https://www.buffed.de/feed.cfm?product=169660"
+    ],
+    "bundestribune.de": [
+      "https://bundestribune.de/feed/"
     ],
     "bundeswehr.de": [
       "https://www.bundeswehr.de/service/rss/de/517054/feed"
@@ -473,6 +541,9 @@
       "https://www.chip.de/rss/rss_technik.xml",
       "https://www.chip.de/rss/rss_tests.xml"
     ],
+    "cicero.de": [
+      "https://www.cicero.de/rss.xml"
+    ],
     "cio.de": [
       "https://www.cio.de/feed/",
       "https://www.cio.de/feed/3921",
@@ -515,6 +586,9 @@
       "https://www.connect.de/rss/testbericht.xml",
       "https://www.connect.de/rss/vergleichstest.xml"
     ],
+    "contraste.org": [
+      "https://www.contraste.org/feed/"
+    ],
     "coolis.de": [
       "https://coolis.de/feed/"
     ],
@@ -529,8 +603,17 @@
       "https://www.cui-advanced.uni-hamburg.de/cluster/aktuelles.atom",
       "https://www.cui-advanced.uni-hamburg.de/oeffentlichkeit/kalender.atom"
     ],
+    "das-blaettchen.de": [
+      "https://das-blaettchen.de/feed"
+    ],
     "dasding.de": [
       "https://www.dasding.de/~rss/index.xml"
+    ],
+    "daswetter.com": [
+      "https://www.daswetter.com/feed/"
+    ],
+    "dattelner-morgenpost.de": [
+      "https://www.dattelner-morgenpost.de/feed/"
     ],
     "db-bauzeitung.de": [
       "https://www.db-bauzeitung.de/feed/"
@@ -539,6 +622,9 @@
       "https://www.der-bank-blog.de/feed/",
       "https://www.der-bank-blog.de/studien/feed/",
       "https://www.der-bank-blog.de/studien/digitalisierung-finanzdienstleistung/feed/"
+    ],
+    "der-reporter.de": [
+      "https://www.der-reporter.de/fileadmin/feeds/artikel.atom"
     ],
     "deraktionaer.de": [
       "https://www.deraktionaer.de/aktionaer-news.rss"
@@ -565,6 +651,9 @@
       "https://www.deutsche-startups.de/tag/pitch-podcast/feed/",
       "https://www.deutsche-startups.de/2016/01/14/15-podcasts-fuer-start-ups-die-jeder-gruender-kennen-sollte/feed/"
     ],
+    "deutsche-wirtschafts-nachrichten.de": [
+      "https://deutsche-wirtschafts-nachrichten.de/feed/"
+    ],
     "deutscher-computerspielpreis.de": [
       "https://deutscher-computerspielpreis.de/feed/"
     ],
@@ -589,6 +678,15 @@
     ],
     "deutschlandfunknova.de": [
       "https://www.deutschlandfunknova.de/feeds/index"
+    ],
+    "deutschlandkurier.de": [
+      "https://deutschlandkurier.de/feed/"
+    ],
+    "die-glocke.de": [
+      "https://news.google.com/rss/search?q=site:die-glocke.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "dieharke.de": [
+      "https://news.google.com/rss/search?q=site:dieharke.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "digitalbusiness-magazin.de": [
       "https://www.digitalbusiness-magazin.de/atom/news.xml",
@@ -629,6 +727,9 @@
     "dsb.de": [
       "https://www.dsb.de/aktuelles/rss"
     ],
+    "dw.com": [
+      "https://news.google.com/rss/search?q=site:dw.com&hl=de&gl=DE&ceid=DE:de"
+    ],
     "dwdl.de": [
       "https://www.dwdl.de/rss/allethemen.xml",
       "https://www.dwdl.de/rss/news.xml",
@@ -641,10 +742,19 @@
       "https://www.e-recht24.de/ratgeber/blogs-foren-web20.html?format=feed&type=atom",
       "https://www.e-recht24.de/ratgeber/blogs-foren-web20.html?format=feed&type=rss"
     ],
+    "eckernfoerder.news": [
+      "https://eckernfoerder.news/feed/"
+    ],
     "edoc.rki.de": [
       "https://edoc.rki.de/feed/atom_1.0/site",
       "https://edoc.rki.de/feed/rss_1.0/site",
       "https://edoc.rki.de/feed/rss_2.0/site"
+    ],
+    "einbecker-morgenpost.de": [
+      "https://news.google.com/rss/search?q=site:einbecker-morgenpost.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "ejz.de": [
+      "https://www.ejz.de/rss.xml"
     ],
     "elektroniknet.de": [
       "https://www.elektroniknet.de/rss/",
@@ -653,6 +763,13 @@
     "elektronikpraxis.de": [
       "https://www.elektronikpraxis.de/rss/news.xml",
       "https://www.elektronikpraxis.de/atom/news.xml"
+    ],
+    "epd.de": [
+      "https://www.epd.de/rss.xml"
+    ],
+    "epochtimes.de": [
+      "https://www.epochtimes.de/api/rss/etdrss2",
+      "https://www.epochtimes.de/api/rss/feed"
     ],
     "esanum.de": [
       "https://www.esanum.de/feeds/today/rss"
@@ -691,6 +808,9 @@
     "fau.de": [
       "https://www.fau.de/feed/",
       "https://www.fau.de/category/startseite/feed/"
+    ],
+    "faz.net": [
+      "https://www.faz.net/rss/aktuell/"
     ],
     "fc-union-berlin.de": [
       "https://www.fc-union-berlin.de/de/rss-feed/"
@@ -759,6 +879,9 @@
       "https://www.fitforfun.de/fff/XML/rss_fffnews_workout.xml",
       "https://www.fitforfun.de/fff/XML/rss_fffnews_beauty-wellness.xml",
       "https://www.fitforfun.de/fff/XML/rss_fffnews_sport.xml"
+    ],
+    "fla.de": [
+      "https://www.fla.de/rss"
     ],
     "floorball.de": [
       "https://floorball.de/feed/"
@@ -834,6 +957,9 @@
       "https://www.fvw.de/international/feed/",
       "https://www.fvw.de/mobilitaet/feed/"
     ],
+    "ga-online.de": [
+      "https://news.google.com/rss/search?q=site:ga-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "ga.de": [
       "https://ga.de/feed.rss",
       "https://ga.de/bonn/stadt-bonn/feed.rss",
@@ -869,8 +995,23 @@
     "gameswirtschaft.de": [
       "https://www.gameswirtschaft.de/feed/"
     ],
+    "gandersheimer-kreisblatt.de": [
+      "https://www.gandersheimer-kreisblatt.de/share/gk.xml"
+    ],
+    "gazetefutbol.de": [
+      "https://gazetefutbol.de/feed/"
+    ],
+    "gea.de": [
+      "https://www.gea.de/feed/2-gea-top-artikel.xml"
+    ],
     "gehirn-und-geist.de": [
       "http://www.gehirn-und-geist.de/alias/rss/gehirn-und-geist-rss-feed/982626"
+    ],
+    "gemeindezeitung.de": [
+      "https://news.google.com/rss/search?q=site:gemeindezeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "germannews.com": [
+      "https://news.google.com/rss/search?q=site:germannews.com&hl=de&gl=DE&ceid=DE:de"
     ],
     "giga.de": [
       "https://www.giga.de/rss/android.rss",
@@ -885,6 +1026,13 @@
       "https://www.giz.de/de/mediathek/meldungen.rss",
       "https://www.giz.de/de/mediathek/pressemitteilungen.rss",
       "https://www.giz.de/en/mediacenter/pressreleases.rss"
+    ],
+    "glut-magazin.de": [
+      "https://www.glut-magazin.de/feed.xml"
+    ],
+    "gn-online.de": [
+      "https://www.gn-online.de/Top-Stories.rss",
+      "https://www.gn-online.de/Gesamt.rss"
     ],
     "gnz.de": [
       "https://www.gnz.de/arc/outboundfeeds/rss/",
@@ -910,6 +1058,9 @@
       "https://www.gourmet-report.de/feed/",
       "https://www.gourmet-report.de/artikel/category/specials/feed/"
     ],
+    "goyax.de": [
+      "https://www.goyax.de/feed/"
+    ],
     "gq-magazin.de": [
       "https://www.gq-magazin.de/feed/rss"
     ],
@@ -921,6 +1072,9 @@
     ],
     "hamburg1.de": [
       "https://www.hamburg1.de/rss/"
+    ],
+    "hamburger-allgemeine.de": [
+      "https://www.hamburger-allgemeine.de/feed/"
     ],
     "hannover.de": [
       "https://www.hannover.de/view/rss/82"
@@ -977,6 +1131,12 @@
       "https://www.heise.de/download/feed/top",
       "https://www.heise.de/download/feed/top__nachrichten_rss"
     ],
+    "hellwegeranzeiger.de": [
+      "https://www.hellwegeranzeiger.de/feed/"
+    ],
+    "hertener-allgemeine.de": [
+      "https://www.hertener-allgemeine.de/feed/"
+    ],
     "hessenschau.de": [
       "https://www.hessenschau.de/index.rss",
       "https://www.hessenschau.de/kultur/index.rss",
@@ -986,6 +1146,12 @@
       "https://www.hessenschau.de/mittelhessen/index.rss",
       "https://www.hessenschau.de/nordhessen/index.rss",
       "https://www.hessenschau.de/osthessen/index.rss"
+    ],
+    "hilde-news.de": [
+      "https://hilde-news.de/feed.php"
+    ],
+    "hildesheimer-allgemeine.de": [
+      "https://news.google.com/rss/search?q=site:hildesheimer-allgemeine.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "hna.de": [
       "https://www.hna.de/rssfeed.rdf",
@@ -1021,6 +1187,9 @@
     ],
     "hpd.de": [
       "https://hpd.de/rss.xml"
+    ],
+    "hr.de": [
+      "https://www.hr.de/index.rss"
     ],
     "idos-research.de": [
       "https://www.idos-research.de/rss2.xml"
@@ -1126,6 +1295,10 @@
     "juedische-allgemeine.de": [
       "https://www.juedische-allgemeine.de/feed/"
     ],
+    "jungewelt.de": [
+      "https://www.jungewelt.de/feeds/newsticker.rss",
+      "https://www.jungewelt.de/feeds/abgeschrieben.xml"
+    ],
     "jurios.de": [
       "https://jurios.de/feed/"
     ],
@@ -1161,11 +1334,21 @@
       "https://www.katholisch.de/aktuelles.rss",
       "https://www.katholisch.de/standpunkt.rss"
     ],
+    "kevelaerer-blatt.de": [
+      "https://www.kevelaerer-blatt.de/feed/"
+    ],
+    "kieler.news": [
+      "https://kieler.news/feed/"
+    ],
     "kino.de": [
       "https://www.kino.de/rss/kino",
       "https://www.kino.de/rss/charts",
       "https://www.kino.de/rss/movienews",
       "https://www.kino.de/rss/neu-im-kino"
+    ],
+    "kippe-leipzig.de": [
+      "https://kippe-leipzig.de/?format=feed&type=rss",
+      "https://kippe-leipzig.de/?format=feed&type=atom"
     ],
     "kirche-und-leben.de": [
       "https://www.kirche-und-leben.de/feed.rss"
@@ -1174,13 +1357,32 @@
       "https://www.kma-online.de/dienste/feeds/aktuelles.xml",
       "https://www.kma-online.de/dienste/feeds/stellenmarkt.xml"
     ],
+    "kronshagen.news": [
+      "https://kronshagen.news/feed/"
+    ],
+    "ksta.de": [
+      "https://news.google.com/rss/search?q=site:ksta.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "kulturfreak.de": [
       "https://kulturfreak.de/feed"
+    ],
+    "kurier.de": [
+      "https://news.google.com/rss/search?q=site:kurier.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "lagazettedeberlin.com": [
+      "https://www.lagazettedeberlin.com/feed/"
+    ],
+    "lausitzecho.de": [
+      "https://www.lausitzecho.de/feed/"
     ],
     "lebensmittelpraxis.de": [
       "https://lebensmittelpraxis.de/index.php?format=feed&type=rss",
       "https://lebensmittelpraxis.de/?format=feed&type=atom",
       "https://lebensmittelpraxis.de/?format=feed&type=rss"
+    ],
+    "leineblitz.de": [
+      "https://www.leineblitz.de/feed/",
+      "https://www.leineblitz.de/sitemap.rss"
     ],
     "leipzig.de": [
       "https://www.leipzig.de/newsfeed/rss.xml",
@@ -1249,6 +1451,9 @@
       "https://www.lto.de/job-karriere-rss/rss/feed.xml",
       "https://www.lto.de/kanzleien-unternehmen-rss/rss/feed.xml"
     ],
+    "luftfahrtmagazin.de": [
+      "https://www.luftfahrtmagazin.de/feed"
+    ],
     "lvz.de": [
       "https://www.lvz.de/arc/outboundfeeds/rss/",
       "https://www.lvz.de/rss/feed/lvz_ratgeber",
@@ -1283,12 +1488,19 @@
       "https://www.magdeburg.de/media/rss/Veranstaltungshinweise.xml",
       "https://www.magdeburg.de/media/rss/Veranstaltungshinweise_MMKT.xml"
     ],
+    "main-echo.de": [
+      "https://www.main-echo.de/storage/rss/rss/blaulicht.xml",
+      "https://www.main-echo.de/storage/rss/rss/stadt_kreis_aschaffenburg.xml"
+    ],
     "mainpost.de": [
       "https://www.mainpost.de/storage/rss/rss/topnews.xml",
       "https://www.mainpost.de/storage/rss/rss/hammelburg.xml",
       "https://www.mainpost.de/storage/rss/rss/swstadt.xml",
       "https://www.mainpost.de/storage/rss/rss/wueland.xml",
       "https://www.mainpost.de/storage/rss/rss/wuestadt.xml"
+    ],
+    "makronom.de": [
+      "https://makronom.de/feed"
     ],
     "manager-magazin.de": [
       "https://www.manager-magazin.de/news/index.rss",
@@ -1305,6 +1517,12 @@
       "https://mannschaft.com/api/atom-feed",
       "https://mannschaft.com/api/json-feed",
       "https://mannschaft.com/api/rss-feed"
+    ],
+    "marktspiegel.de": [
+      "https://www.marktspiegel.de/rss"
+    ],
+    "marler-zeitung.de": [
+      "https://www.marler-zeitung.de/feed/"
     ],
     "mdr.de": [
       "https://www.mdr.de/nachrichten/index-rss.xml",
@@ -1353,8 +1571,17 @@
     "moebelmarkt.de": [
       "https://www.moebelmarkt.de/rss.xml"
     ],
+    "moin.de": [
+      "https://www.moin.de/feed"
+    ],
+    "monde-diplomatique.de": [
+      "https://news.google.com/rss/search?q=site:monde-diplomatique.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "monkeypress.de": [
       "https://monkeypress.de/feed/"
+    ],
+    "mopo.de": [
+      "https://www.mopo.de/?lab_viewport=rss"
     ],
     "morgenpost.de": [
       "https://www.morgenpost.de/rss",
@@ -1367,16 +1594,25 @@
       "https://www.moviepilot.de/rss/moviepilot-standard",
       "https://www.moviepilot.de/rss/moviepilot-standard.com"
     ],
+    "moz.de": [
+      "https://news.google.com/rss/search?q=site:moz.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "mtb-news.de": [
       "https://www.mtb-news.de/feed/",
       "https://www.mtb-news.de/forum/forums/-/index.rss",
       "https://www.mtb-news.de/feed/mp3/"
+    ],
+    "muehlacker-tagblatt.de": [
+      "https://news.google.com/rss/search?q=site:muehlacker-tagblatt.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "musikexpress.de": [
       "https://www.musikexpress.de/feed/"
     ],
     "mwk.niedersachsen.de": [
       "https://www.mwk.niedersachsen.de/rss.php"
+    ],
+    "n-land.de": [
+      "https://n-land.de/feed"
     ],
     "n-tv.de": [
       "https://www.n-tv.de/home/Das_Neueste/rss",
@@ -1397,6 +1633,9 @@
       "https://nachrichtenfeeds.br.de/rdf/boards/QXAPyRp",
       "https://nachrichtenfeeds.br.de/rdf/boards/QXAPzbu",
       "https://nachrichtenfeeds.br.de/rdf/boards/QXAQ0kx"
+    ],
+    "national-zeitung.de": [
+      "https://www.national-zeitung.de/feed/"
     ],
     "nd-aktuell.de": [
       "https://www.nd-aktuell.de/rss/aktuell.php",
@@ -1422,8 +1661,15 @@
       "https://www.ndr.de/fernsehen/sendungen/die-ernaehrungsdocs/audio-podcast/index.xml",
       "https://www.ndr.de/fernsehen/sendungen/die_reportage/video-podcast/index.xml"
     ],
+    "net-news-global.de": [
+      "https://www.net-news-global.de/rss/rssfeed.xml"
+    ],
     "netzpiloten.de": [
       "https://www.netzpiloten.de/feed/"
+    ],
+    "netzpolitik.org": [
+      "https://netzpolitik.org/feed/",
+      "https://netzpolitik.org/feed/atom/"
     ],
     "neue-duesseldorfer-online-zeitung.de": [
       "https://www.neue-duesseldorfer-online-zeitung.de/kultur.rss",
@@ -1443,6 +1689,9 @@
       "https://www.news.de/rss/364371200/medien/",
       "https://www.news.de/rss/849808445/karriere/",
       "https://www.news.de/rss/849808447/promis/"
+    ],
+    "news38.de": [
+      "https://www.news38.de/feed"
     ],
     "news4teachers.de": [
       "https://www.news4teachers.de/news4teachers-podcast/feed/",
@@ -1468,9 +1717,15 @@
     "nikos-weinwelten.de": [
       "https://www.nikos-weinwelten.de/index.php?type=100"
     ],
+    "nius.de": [
+      "https://nius.de/rss"
+    ],
     "nn.de": [
       "https://www.nn.de/?isRss=true",
       "https://www.nn.de/cmlink/15.712?cid=2.11506"
+    ],
+    "noows.de": [
+      "https://www.noows.de/feed/"
     ],
     "nord24.de": [
       "https://nord24.de/nord24.rss",
@@ -1485,6 +1740,9 @@
       "https://www.noz.de/lokales/bad-iburg/rss",
       "https://www.noz.de/lokales/bad-laer/rss",
       "https://www.noz.de/lokales/belm/rss"
+    ],
+    "np-coburg.de": [
+      "https://news.google.com/rss/search?q=site:np-coburg.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "nrz.de": [
       "https://www.nrz.de/rss"
@@ -1502,11 +1760,20 @@
     "ntz.de": [
       "https://www.ntz.de/rss/rss.xml"
     ],
+    "nureine.de": [
+      "https://news.google.com/rss/search?q=site:nureine.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "obermain.de": [
+      "https://news.google.com/rss/search?q=site:obermain.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "okerwelle.de": [
       "https://okerwelle.de/feed/"
     ],
     "omnibusrevue.de": [
       "https://www.omnibusrevue.de/feeds/nachrichten.xml"
+    ],
+    "on-online.de": [
+      "https://news.google.com/rss/search?q=site:on-online.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "op-online.de": [
       "https://www.op-online.de/rssfeed.rdf",
@@ -1517,11 +1784,20 @@
     "openpr.de": [
       "https://www.openpr.de/rss/openpr.xml"
     ],
+    "ostdeutscheallgemeine.com": [
+      "https://ostdeutscheallgemeine.com/feed.xml"
+    ],
     "osthessen-news.de": [
       "https://osthessen-news.de/rss_feed.xml"
     ],
     "otv.de": [
       "https://www.otv.de/feed/"
+    ],
+    "oxiblog.de": [
+      "https://oxiblog.de/feed/"
+    ],
+    "oz-online.de": [
+      "https://news.google.com/rss/search?q=site:oz-online.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "packaging-journal.de": [
       "https://packaging-journal.de/feed/"
@@ -1554,6 +1830,9 @@
     "play3.de": [
       "https://www.play3.de/feed/"
     ],
+    "plz24.de": [
+      "https://plz24.de/rss/deutschland.xml"
+    ],
     "pnp.de": [
       "https://www.pnp.de/_export/rss/nachrichten/landkreis_regen/regen/v2/index.rss",
       "https://www.pnp.de/feeds/lokales/deggendorf.xml",
@@ -1575,6 +1854,9 @@
       "https://www.polizei.bayern.de/rss_fahndungen.xml",
       "https://www.polizei.bayern.de/rss/polizeiprasidium-mittelfranken.xml",
       "https://www.polizei.bayern.de/rss/polizeiprasidium-munchen.xml"
+    ],
+    "polskiobserwator.de": [
+      "https://polskiobserwator.de/feed/"
     ],
     "polsoz.fu-berlin.de": [
       "https://www.polsoz.fu-berlin.de/news/index.rss",
@@ -1609,6 +1891,9 @@
       "https://www.presseportal.de/rss/auto-verkehr.rss2",
       "https://www.presseportal.de/rss/bau-immobilien.rss2"
     ],
+    "preussische-allgemeine.de": [
+      "https://news.google.com/rss/search?q=site:preussische-allgemeine.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "private-banking-magazin.de": [
       "https://www.private-banking-magazin.de/api/"
     ],
@@ -1627,6 +1912,12 @@
     "quarks.de": [
       "https://www.quarks.de/feed/"
     ],
+    "radio-plassenburg.de": [
+      "https://www.radio-plassenburg.de/feed/"
+    ],
+    "radiohamburg.de": [
+      "https://www.radiohamburg.de/rss.xml"
+    ],
     "radiomk.de": [
       "https://www.radiomk.de/thema/musik-1640.rss",
       "https://www.radiomk.de/thema/spiele-6426.rss",
@@ -1640,6 +1931,9 @@
     "radioschwaben.de": [
       "https://radioschwaben.de/feed/",
       "https://www.radioschwaben.de/feed/"
+    ],
+    "rbb-online.de": [
+      "https://news.google.com/rss/search?q=site:rbb-online.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "rbb24.de": [
       "https://www.rbb24.de/aktuell/index.xml/allitems=true/feed=rss/path=middleColumnList!teaserboxgroup_10!middleColumnList!teaserbox.xml",
@@ -1676,6 +1970,12 @@
       "https://www.reisevor9.de/view/rss/204924",
       "https://www.reisevor9.de/view/rss/206071"
     ],
+    "remszeitung.de": [
+      "https://news.google.com/rss/search?q=site:remszeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "rendsburger.news": [
+      "https://rendsburger.news/feed/"
+    ],
     "rga.de": [
       "https://www.rga.de/arc/outboundfeeds/rss/",
       "https://www.rga.de/lokales/x-ray/rssfeed.xml",
@@ -1689,6 +1989,9 @@
     "rheinmainverlag.de": [
       "https://rheinmainverlag.de/feed/",
       "https://www.rheinmainverlag.de/feed/"
+    ],
+    "rheinpfalz.de": [
+      "https://news.google.com/rss/search?q=site:rheinpfalz.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "rhoenkanal.de": [
       "https://rhoenkanal.de/feed/"
@@ -1737,6 +2040,9 @@
       "https://rp-online.de/panorama/feed.rss",
       "https://rp-online.de/politik/feed.rss"
     ],
+    "rss.dw.com": [
+      "https://news.google.com/rss/search?q=site:rss.dw.com&hl=de&gl=DE&ceid=DE:de"
+    ],
     "rss.focus.de": [
       "https://rss.focus.de/service/rss/",
       "https://rss.focus.de/finanzen/news/",
@@ -1770,6 +2076,9 @@
     "ru.muenchen.de": [
       "https://ru.muenchen.de/rss"
     ],
+    "ruhr24.de": [
+      "https://ruhr24.de/rssfeed.rdf"
+    ],
     "ruhrnachrichten.de": [
       "https://www.ruhrnachrichten.de/feed/",
       "https://www.ruhrnachrichten.de/dortmund/feed/",
@@ -1800,6 +2109,9 @@
     "sachsen-fernsehen.de": [
       "https://www.sachsen-fernsehen.de/feed/"
     ],
+    "sachsen-sonntag.de": [
+      "https://www.sachsen-sonntag.de/feed/"
+    ],
     "saechsische.de": [
       "https://www.saechsische.de/arc/outboundfeeds/rss/",
       "https://www.saechsische.de/rss/dresden",
@@ -1812,6 +2124,9 @@
     ],
     "schiffe-und-kreuzfahrten.de": [
       "https://www.schiffe-und-kreuzfahrten.de/feed/"
+    ],
+    "schlager.de": [
+      "https://www.schlager.de/feed"
     ],
     "schwaebische.de": [
       "https://www.schwaebische.de/feed/15-ulm.xml",
@@ -1831,8 +2146,17 @@
     "scinexx.de": [
       "https://www.scinexx.de/feed/"
     ],
+    "seevetal-aktuell.de": [
+      "https://seevetal-aktuell.de/feed/"
+    ],
     "serienjunkies.de": [
       "https://www.serienjunkies.de/rss/news.xml"
+    ],
+    "sid.de": [
+      "https://www.sid.de/feed/"
+    ],
+    "sn-online.de": [
+      "https://news.google.com/rss/search?q=site:sn-online.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "soester-anzeiger.de": [
       "http://www.soester-anzeiger.de/lokales/rssfeed.rdf",
@@ -1847,6 +2171,9 @@
       "https://sonneberg.de/share/stadt-sonneberg-news-atom.xml",
       "https://sonneberg.de/share/stadt-sonneberg-news.xml",
       "https://sonneberg.de/share/strassensperrungen.xml"
+    ],
+    "sonntag-sachsen.de": [
+      "https://news.google.com/rss/search?q=site:sonntag-sachsen.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "sonntagsblatt.de": [
       "https://www.sonntagsblatt.de/rss.xml",
@@ -1924,6 +2251,9 @@
     "sterne-und-weltraum.de": [
       "http://www.sterne-und-weltraum.de/alias/rss/sterne-und-weltraum-rss-feed/865248"
     ],
+    "stimberg-zeitung.de": [
+      "https://www.stimberg-zeitung.de/feed/"
+    ],
     "stimme.de": [
       "https://www.stimme.de/storage/rss/rss/polizeiticker/polizei.xml"
     ],
@@ -1949,6 +2279,9 @@
     "suedkurier.de": [
       "https://www.suedkurier.de/storage/rss/rss/news-bawue.xml"
     ],
+    "suite101.de": [
+      "https://www.suite101.de/feed"
+    ],
     "supertipp-online.de": [
       "https://supertipp-online.de/feed"
     ],
@@ -1966,6 +2299,9 @@
       "https://sz-magazin.sueddeutsche.de/rss",
       "https://sz-magazin.sueddeutsche.de/rss/tag/hebammen-podcast",
       "https://sz-magazin.sueddeutsche.de/rss/tag/freie-radikale-der-podcast"
+    ],
+    "szbz.de": [
+      "https://www.szbz.de/fileadmin/feeds/artikel.atom"
     ],
     "t-online.de": [
       "https://www.t-online.de/themen/atom/",
@@ -2017,6 +2353,9 @@
       "https://www.tagesspiegel.de/contentexport/feed/queerspiegel",
       "https://www.tagesspiegel.de/contentexport/feed/weltspiegel"
     ],
+    "tah.de": [
+      "https://news.google.com/rss/search?q=site:tah.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "taxi-heute.de": [
       "https://www.taxi-heute.de/de/rss.xml"
     ],
@@ -2029,6 +2368,9 @@
       "https://taz.de/!p4650;rss/",
       "https://taz.de/!p5171;rss/",
       "https://blogs.taz.de/app-faq/blogfeed/"
+    ],
+    "techsciencetoday.com": [
+      "https://www.techsciencetoday.com/feed"
     ],
     "telepolis.de": [
       "https://www.telepolis.de/news-atom.xml"
@@ -2056,6 +2398,12 @@
       "https://www.thueringer-allgemeine.de/blog/rss",
       "https://www.thueringer-allgemeine.de/blogs/rss"
     ],
+    "tichyseinblick.de": [
+      "https://www.tichyseinblick.de/feed/"
+    ],
+    "tlz.de": [
+      "https://www.tlz.de/rss"
+    ],
     "tonspion.de": [
       "https://www.tonspion.de/feed"
     ],
@@ -2078,6 +2426,9 @@
       "https://www.touristik-aktuell.de/rss-feed/kategorie/veranstalter/rss.xml",
       "https://www.touristik-aktuell.de/rss-feed/kategorie/verkehr/rss.xml",
       "https://www.touristik-aktuell.de/rss-feed/kategorie/geschaeftsverbindungen/rss.xml"
+    ],
+    "traunsteiner-tagblatt.de": [
+      "https://news.google.com/rss/search?q=site:traunsteiner-tagblatt.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "travel-dealz.de": [
       "https://travel-dealz.de/blog/business-class-vergleich/feed/",
@@ -2115,6 +2466,9 @@
     ],
     "umweltbundesamt.de": [
       "https://www.umweltbundesamt.de/rss/presse"
+    ],
+    "unfallgiganten.de": [
+      "https://news.google.com/rss/search?q=site:unfallgiganten.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "uni-muenster.de": [
       "https://www.uni-muenster.de/MediBib/aktuelles/feed",
@@ -2197,9 +2551,15 @@
       "https://www.wallstreet-online.de/rss/board-boardtreffen.xml",
       "https://www.wallstreet-online.de/rss/board-charttechnik.xml"
     ],
+    "waltroper-zeitung.de": [
+      "https://www.waltroper-zeitung.de/feed/"
+    ],
     "watson.de": [
       "https://www.watson.de/api/1.0/rss/index.xml",
       "https://www.watson.de/api/2.0/rss/index.xml?tag=Front"
+    ],
+    "waz-online.de": [
+      "https://news.google.com/rss/search?q=site:waz-online.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "waz.de": [
       "https://www.waz.de/rss",
@@ -2240,6 +2600,9 @@
       "https://www.westfalen-blatt.de/rss/feed/wb_owl_lokales_kreis_paderborn",
       "https://www.westfalen-blatt.de/rss/feed/wb_lokalsport"
     ],
+    "wirtschaftsspiegel-thueringen.com": [
+      "https://wirtschaftsspiegel-thueringen.com/feed/"
+    ],
     "wismar.de": [
       "https://www.wismar.de/media/rss/Pressemitteilungen.xml",
       "https://www.wismar.de/media/rss/Stadtanzeiger.xml"
@@ -2252,11 +2615,17 @@
       "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "https://www.wiwo.de/contentexport/feed/rss/themen"
     ],
+    "wochenblatt.net": [
+      "https://www.wochenblatt.net/rss"
+    ],
     "wolfenbuettel.de": [
       "https://www.wolfenbuettel.de/media/rss/Pressemitteilungen.xml"
     ],
     "worldsoffood.de": [
       "https://www.worldsoffood.de/itemlist.feed?type=rss"
+    ],
+    "wp.de": [
+      "https://www.wp.de/rss"
     ],
     "wrestling-infos.de": [
       "https://www.wrestling-infos.de/news/w-i-podcast/feed",
@@ -4209,6 +4578,9 @@
       "https://www2.uni-erfurt.de/bibliothek/blog/tag/benutzerkonto/feed/",
       "https://www2.uni-erfurt.de/bibliothek/blog/tag/endnote/feed/"
     ],
+    "wz-net.de": [
+      "https://www.wz-net.de/rss.xml"
+    ],
     "wz.de": [
       "https://www.wz.de/feed.rss",
       "https://www.wz.de/nrw/krefeld/feed.rss",
@@ -4224,6 +4596,12 @@
       "https://www.zdf.de/rss/zdf/nachrichten",
       "https://www.zdf.de/rss/zdf/verbraucher/wiso",
       "https://www.zdf.de/rss/zdf/comedy/die-anstalt"
+    ],
+    "zitty.de": [
+      "https://www.zitty.de/feed/"
+    ],
+    "zvw.de": [
+      "https://www.zvw.de/feed/1-Alle_Inhalte.xml"
     ]
   }
 }

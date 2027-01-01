@@ -1,17 +1,68 @@
 {
   "country_code": "DZ",
   "language_code": "EN",
-  "total_domains": 3,
-  "total_feeds": 3,
+  "total_domains": 20,
+  "total_feeds": 20,
   "feeds": {
     "actuel-dz.com": [
       "https://actuel-dz.com/feed/"
     ],
+    "akhersaa.net": [
+      "https://news.google.com/rss/search?q=site:akhersaa.net&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "algeriatimes.net": [
+      "https://news.google.com/rss/search?q=site:algeriatimes.net&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "djelfa.info": [
+      "https://news.google.com/rss/search?q=site:djelfa.info&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "djelfainfo.dz": [
+      "https://news.google.com/rss/search?q=site:djelfainfo.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "dz-algerie.info": [
+      "https://news.google.com/rss/search?q=site:dz-algerie.info&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "dzentreprise.net": [
+      "https://news.google.com/rss/search?q=site:dzentreprise.net&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "elahdath.net": [
+      "https://news.google.com/rss/search?q=site:elahdath.net&hl=en&gl=DZ&ceid=DZ:en"
+    ],
+    "elhayat.dz": [
+      "https://news.google.com/rss/search?q=site:elhayat.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "elwassat.dz": [
+      "https://news.google.com/rss/search?q=site:elwassat.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "joradp.dz": [
+      "https://news.google.com/rss/search?q=site:joradp.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "jstor.org": [
+      "https://news.google.com/rss/search?q=site:jstor.org&hl=en&gl=DZ&ceid=DZ:en"
+    ],
     "lesoirdalgerie.com": [
       "https://www.lesoirdalgerie.com/article/feed"
     ],
+    "library.columbia.edu": [
+      "https://news.google.com/rss/search?q=site:library.columbia.edu&hl=en&gl=DZ&ceid=DZ:en"
+    ],
     "new.anasr.org": [
       "https://www.new.anasr.org/feed/"
+    ],
+    "news.radioalgerie.dz": [
+      "https://news.google.com/rss/search?q=site:news.radioalgerie.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "north-africa.com": [
+      "https://north-africa.com/feed/"
+    ],
+    "sabqpress.net": [
+      "https://news.google.com/rss/search?q=site:sabqpress.net&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "setif.info": [
+      "https://news.google.com/rss/search?q=site:setif.info&hl=fr&gl=DZ&ceid=DZ:fr"
+    ],
+    "world-newspapers.com": [
+      "https://news.google.com/rss/search?q=site:world-newspapers.com&hl=en&gl=DZ&ceid=DZ:en"
     ]
   }
 }

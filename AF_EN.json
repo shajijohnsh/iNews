@@ -1,8 +1,8 @@
 {
   "country_code": "AF",
   "language_code": "EN",
-  "total_domains": 32,
-  "total_feeds": 57,
+  "total_domains": 45,
+  "total_feeds": 70,
   "feeds": {
     "8am.media": [
       "https://8am.media/feed/"
@@ -10,8 +10,17 @@
     "afghanislamicpress.com": [
       "https://afghanislamicpress.com/feed"
     ],
+    "afghanistan-analysts.org": [
+      "https://www.afghanistan-analysts.org/en/feed/"
+    ],
     "afghanistan.ru": [
       "http://feeds2.feedburner.com/templatic"
+    ],
+    "afghanistannews.net": [
+      "https://news.google.com/rss/search?q=site:afghanistannews.net&hl=en&gl=AF&ceid=AF:en"
+    ],
+    "afghanistansun.com": [
+      "https://news.google.com/rss/search?q=site:afghanistansun.com&hl=en&gl=AF&ceid=AF:en"
     ],
     "afghanpaper.com": [
       "http://www.afghanpaper.com/rss.php"
@@ -22,11 +31,17 @@
     "amu.tv": [
       "https://amu.tv/feed/"
     ],
+    "ansardaily.com": [
+      "https://news.google.com/rss/search?q=site:ansardaily.com&hl=en&gl=AF&ceid=AF:en"
+    ],
     "aopnews.com": [
       "https://www.aopnews.com/feed/"
     ],
     "ariananews.af": [
       "https://www.ariananews.af/feed/"
+    ],
+    "ariaye.com": [
+      "https://news.google.com/rss/search?q=site:ariaye.com&hl=en&gl=AF&ceid=AF:en"
     ],
     "armanemili.com": [
       "https://armanemili.com/feed/"
@@ -71,6 +86,12 @@
       "http://farsi.ru/rss.xhtml",
       "http://www.farsi.ru/rss.xhtml"
     ],
+    "gmic.gov.af": [
+      "https://news.google.com/rss/search?q=site:gmic.gov.af&hl=fa&gl=AF&ceid=AF:fa"
+    ],
+    "heratpaper.com": [
+      "https://www.heratpaper.com/feed/"
+    ],
     "hewaddaily.com": [
       "https://hewaddaily.com/?feed=rss2"
     ],
@@ -90,6 +111,9 @@
       "https://www.lemar.tv/node/feed",
       "http://lemar.tv/node/feed"
     ],
+    "mashal.org": [
+      "https://mashal.org/feed/"
+    ],
     "nunn.asia": [
       "https://www.nunn.asia/?feed=rss2"
     ],
@@ -101,10 +125,16 @@
       "https://www.pashtovoa.com/api/",
       "https://www.pashtovoa.com/sitemap.xml"
     ],
+    "rferl.org": [
+      "https://www.rferl.org/api/"
+    ],
     "rta.af": [
       "https://rta.af/feed/",
       "https://rta.af/fa/feed/",
       "https://rta.af/ar/feed/"
+    ],
+    "shahamat-english.com": [
+      "https://shahamat-english.com/feed/"
     ],
     "shamshadtv.tv": [
       "https://shamshadtv.tv/index.php?format=feed&type=rss",
@@ -124,6 +154,15 @@
     ],
     "tkg.af": [
       "https://tkg.af/feed/"
+    ],
+    "tolonews.com": [
+      "https://news.google.com/rss/search?q=site:tolonews.com&hl=fa&gl=AF&ceid=AF:fa"
+    ],
+    "un.org": [
+      "https://www.un.org/rss.xml"
+    ],
+    "zwaknews.com": [
+      "https://www.zwaknews.com/feed/"
     ]
   }
 }

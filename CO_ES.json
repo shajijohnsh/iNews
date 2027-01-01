@@ -1,11 +1,14 @@
 {
   "country_code": "CO",
   "language_code": "ES",
-  "total_domains": 150,
-  "total_feeds": 405,
+  "total_domains": 207,
+  "total_feeds": 467,
   "feeds": {
     "22minutoscon.com": [
       "https://22minutoscon.com/feed/"
+    ],
+    "actualidadpanamericana.com": [
+      "https://actualidadpanamericana.com/feed/"
     ],
     "adn.celam.org": [
       "https://adn.celam.org/feed/",
@@ -65,12 +68,18 @@
     "boyaca7dias.com.co": [
       "https://boyaca7dias.com.co/feed/"
     ],
+    "boyacadigital.com": [
+      "https://www.boyacadigital.com/rss.xml"
+    ],
     "bucaramanga.gov.co": [
       "https://www.bucaramanga.gov.co/feed/"
     ],
     "burgosmoderno.com": [
       "https://burgosmoderno.com/feed/",
       "https://burgosmoderno.com/noticias-viving/feed/"
+    ],
+    "cambio.com.co": [
+      "https://news.google.com/rss/search?q=site:cambio.com.co&hl=es-419&gl=CO&ceid=CO:es"
     ],
     "cambio16.com": [
       "https://www.cambio16.com/feed/"
@@ -84,6 +93,16 @@
     "caracol.com.co": [
       "https://caracol.com.co/rss/radio/portada.xml"
     ],
+    "choco7dias.com": [
+      "https://choco7dias.com/feed/"
+    ],
+    "colombia.com": [
+      "https://www.colombia.com/rss/cine/",
+      "https://www.colombia.com/rss/"
+    ],
+    "colprensa.com": [
+      "https://news.google.com/rss/search?q=site:colprensa.com&hl=es-419&gl=CO&ceid=CO:es"
+    ],
     "comecso.com": [
       "https://www.comecso.com/feed"
     ],
@@ -93,8 +112,29 @@
     "conversacionsobrehistoria.info": [
       "https://conversacionsobrehistoria.info/feed/"
     ],
+    "cronicadelquindio.com": [
+      "https://cronicadelquindio.com/feed/"
+    ],
     "desarrolloeconomico.gov.co": [
       "https://desarrolloeconomico.gov.co/feed/"
+    ],
+    "diarioadn.co": [
+      "https://news.google.com/rss/search?q=site:diarioadn.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "diariodelcauca.com.co": [
+      "https://news.google.com/rss/search?q=site:diariodelcauca.com.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "diariodelhuila.com": [
+      "https://diariodelhuila.com/feed/"
+    ],
+    "diariodelnorte.net": [
+      "https://diariodelnorte.net/feed/"
+    ],
+    "diariodelsur.com.co": [
+      "https://news.google.com/rss/search?q=site:diariodelsur.com.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "diariolalibertad.com": [
+      "https://diariolalibertad.com/feed/"
     ],
     "diarioresponsable.com": [
       "https://diarioresponsable.com/actualidad/canal-de-podcast?format=feed&type=atom",
@@ -103,6 +143,9 @@
     "dircomfidencial.com": [
       "https://dircomfidencial.com/feed/",
       "https://dircomfidencial.com/marketing-digital/feed/"
+    ],
+    "elbogotano.com.co": [
+      "https://news.google.com/rss/search?q=site:elbogotano.com.co&hl=es-419&gl=CO&ceid=CO:es"
     ],
     "elcolombiano.com": [
       "https://www.elcolombiano.com/blogs/alimentandoaisabel/feed",
@@ -114,8 +157,24 @@
       "https://www.elcolombiano.com/blogs/malala/feed",
       "https://www.elcolombiano.com/blogs/prensaescuela/feed"
     ],
+    "eldiario.com.co": [
+      "https://www.eldiario.com.co/feed/"
+    ],
+    "eldiariodelllano.com": [
+      "https://news.google.com/rss/search?q=site:eldiariodelllano.com&hl=es-419&gl=CO&ceid=CO:es"
+    ],
     "eldoradoradio.cundinamarca.gov.co": [
       "https://eldoradoradio.cundinamarca.gov.co/feed/"
+    ],
+    "elfrente.com.co": [
+      "https://elfrente.com.co/rss/"
+    ],
+    "elinformador.com.co": [
+      "https://www.elinformador.com.co/index.php?format=feed&type=rss",
+      "https://www.elinformador.com.co/index.php?format=feed&type=atom"
+    ],
+    "elmeridiano.co": [
+      "https://news.google.com/rss/search?q=site:elmeridiano.co&hl=es-419&gl=CO&ceid=CO:es"
     ],
     "elnuevodia.com.co": [
       "https://www.elnuevodia.com.co/rss.xml",
@@ -123,6 +182,15 @@
     ],
     "elnuevosiglo.com.co": [
       "https://www.elnuevosiglo.com.co/rss.xml"
+    ],
+    "elpais.com.co": [
+      "https://news.google.com/rss/search?q=site:elpais.com.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "elperiodicodeportivo.com.co": [
+      "https://news.google.com/rss/search?q=site:elperiodicodeportivo.com.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "eltabloide.com.co": [
+      "https://eltabloide.com.co/feed/"
     ],
     "eltiempo.com": [
       "https://www.eltiempo.com/rss/bogota.xml",
@@ -161,8 +229,14 @@
       "https://est.zetaestaticos.com/extremadura/rss/107_es.xml",
       "https://est.zetaestaticos.com/extremadura/rss/110_es.xml"
     ],
+    "extra.com.co": [
+      "https://news.google.com/rss/search?q=site:extra.com.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
     "facv.org": [
       "https://www.facv.org/feed"
+    ],
+    "fedesarrollo.org.co": [
+      "https://news.google.com/rss/search?q=site:fedesarrollo.org.co&hl=es-419&gl=CO&ceid=CO:es"
     ],
     "futbolred.com": [
       "https://www.futbolred.com/feeds/home",
@@ -200,14 +274,26 @@
       "https://www.hibridosyelectricos.com/rss/author/jordi-gil",
       "https://www.hibridosyelectricos.com/rss/author/redaccion"
     ],
+    "hoydiariodelmagdalena.com.co": [
+      "https://news.google.com/rss/search?q=site:hoydiariodelmagdalena.com.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "hsbnoticias.com": [
+      "https://news.google.com/rss/search?q=site:hsbnoticias.com&hl=es-419&gl=CO&ceid=CO:es"
+    ],
     "ich.unesco.org": [
       "https://ich.unesco.org/cron_rss.php?flux-rss=news&lang=en"
+    ],
+    "ifmnoticias.com": [
+      "https://ifmnoticias.com/rss.xml"
     ],
     "intranet.cali.gov.co": [
       "https://intranet.cali.gov.co/feed/"
     ],
     "juanncorpas.edu.co": [
       "https://www.juanncorpas.edu.co/feed/"
+    ],
+    "kienyke.com": [
+      "https://news.google.com/rss/search?q=site:kienyke.com&hl=es-419&gl=CO&ceid=CO:es"
     ],
     "lafm.com.co": [
       "https://www.lafm.com.co/rss/rss.xml",
@@ -223,15 +309,33 @@
       "https://lagrannoticia.com/feed/",
       "https://lagrannoticia.com/noticias/nuevo-podcast/feed/"
     ],
+    "lalibertad.com.co": [
+      "https://news.google.com/rss/search?q=site:lalibertad.com.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "laopinion.co": [
+      "https://laopinion.co/rss.xml"
+    ],
     "laplanaaldia.com": [
       "https://laplanaaldia.com/rss"
+    ],
+    "larepublica.co": [
+      "https://www.larepublica.co/rss"
+    ],
+    "las2orillas.co": [
+      "https://news.google.com/rss/search?q=site:las2orillas.co&hl=es-419&gl=CO&ceid=CO:es"
     ],
     "lasillavacia.com": [
       "https://www.lasillavacia.com/feed/",
       "https://www.lasillavacia.com/category/en-vivo/feed/"
     ],
+    "latarde.com": [
+      "https://latarde.com/feed/"
+    ],
     "latrochadigital.com.ar": [
       "https://www.latrochadigital.com.ar/feed/"
+    ],
+    "lavozdelcinaruco.com": [
+      "https://lavozdelcinaruco.com/feed/"
     ],
     "local10.com": [
       "https://www.local10.com/arcio/rss/category/news/",
@@ -257,6 +361,10 @@
       "https://www.mineducacion.gov.co/1759/rss2-propertyvalue-51461.rss",
       "https://www.mineducacion.gov.co/1759/rss2-propertyvalue-55249.rss"
     ],
+    "minuto30.com": [
+      "https://www.minuto30.com/feed/",
+      "https://www.minuto30.com/feed"
+    ],
     "motor16.com": [
       "https://www.motor16.com/feed/",
       "https://www.motor16.com/rss/feed.xml"
@@ -267,8 +375,20 @@
     "noesfm.com": [
       "https://noesfm.com/feed/"
     ],
+    "noscogiolanoche.com": [
+      "https://noscogiolanoche.com/feed/"
+    ],
     "noticias.autocosmos.com.co": [
       "https://feeds.feedburner.com/ac/rss-co"
+    ],
+    "noticiascaracol.com": [
+      "https://news.google.com/rss/search?q=site:noticiascaracol.com&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "ntn24.com": [
+      "https://news.google.com/rss/search?q=site:ntn24.com&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "occidente.co": [
+      "https://occidente.co/feed/"
     ],
     "ole.com.ar": [
       "https://www.ole.com.ar/rss/boca-juniors/",
@@ -279,6 +399,9 @@
     ],
     "online.melillahoy.es": [
       "https://online.melillahoy.es/feed/"
+    ],
+    "opanoticias.com": [
+      "https://opanoticias.com/feed"
     ],
     "orm.es": [
       "https://www.orm.es/rss/"
@@ -296,9 +419,26 @@
     "periodicoarteria.com": [
       "https://www.periodicoarteria.com/blog-feed.xml"
     ],
+    "periodicoelcrucero.com": [
+      "https://periodicoelcrucero.com/feed/"
+    ],
+    "periodicoelsatelite.com": [
+      "https://news.google.com/rss/search?q=site:periodicoelsatelite.com&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "periodicolacampana.com": [
+      "https://www.periodicolacampana.com/feed/",
+      "https://www.periodicolacampana.com/feed/atom/"
+    ],
     "plenglish.com": [
       "https://www.plenglish.com/feed/",
       "https://www.plenglish.com/feed/?rss="
+    ],
+    "prensaescrita.com": [
+      "https://news.google.com/rss/search?q=site:prensaescrita.com&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "prensalibrecasanare.com": [
+      "https://prensalibrecasanare.com/rss.xml",
+      "https://prensalibrecasanare.com/rssturbo.xml"
     ],
     "primeraedicion.com.ar": [
       "https://www.primeraedicion.com.ar/feed/"
@@ -309,6 +449,12 @@
     "primicias.ec": [
       "https://www.primicias.ec/feed/",
       "https://www.primicias.ec/rss/home.xml"
+    ],
+    "procolombia.co": [
+      "https://procolombia.co/rss.xml?q=/rss.xml"
+    ],
+    "publimetro.co": [
+      "https://news.google.com/rss/search?q=site:publimetro.co&hl=es-419&gl=CO&ceid=CO:es"
     ],
     "pv-magazine-latam.com": [
       "https://www.pv-magazine-latam.com/feed/"
@@ -329,6 +475,15 @@
       "https://razonpublica.com/feed/",
       "https://razonpublica.com/feed/atom/"
     ],
+    "rcn.com.co": [
+      "https://news.google.com/rss/search?q=site:rcn.com.co&hl=es-419&gl=CO&ceid=CO:es"
+    ],
+    "revistaclubpro.com": [
+      "https://revistaclubpro.com/feed/"
+    ],
+    "revistadiners.com.co": [
+      "https://revistadiners.com.co/feed/"
+    ],
     "revistaeconomia.com": [
       "https://www.revistaeconomia.com/feed/"
     ],
@@ -337,6 +492,9 @@
     ],
     "revistamundociclistico.com": [
       "https://www.revistamundociclistico.com/feed/"
+    ],
+    "rtvc.gov.co": [
+      "https://rtvc.gov.co/rss.xml"
     ],
     "rtvcnoticias.com": [
       "https://www.rtvcnoticias.com/feed"
@@ -380,8 +538,14 @@
       "https://www.techradar.com/rss/news/gaming",
       "https://www.techradar.com/rss/news/internet"
     ],
+    "teleantioquia.co": [
+      "https://www.teleantioquia.co/feed"
+    ],
     "telemundohouston.com": [
       "https://www.telemundohouston.com/?rss=y"
+    ],
+    "thearchipielagopress.co": [
+      "https://www.thearchipielagopress.co/feed/"
     ],
     "thelogisticsworld.com": [
       "https://thelogisticsworld.com/feed/"
@@ -405,6 +569,9 @@
     "uniandes.edu.co": [
       "https://uniandes.edu.co/es/rss.xml"
     ],
+    "universocentro.com": [
+      "https://news.google.com/rss/search?q=site:universocentro.com&hl=es-419&gl=CO&ceid=CO:es"
+    ],
     "unlp.edu.ar": [
       "https://unlp.edu.ar/feed/"
     ],
@@ -414,6 +581,9 @@
     "valoraanalitik.com": [
       "https://www.valoraanalitik.com/feed/",
       "https://www.valoraanalitik.com/noticias-economicas-importantes/feed/gn"
+    ],
+    "vanguardia.com": [
+      "https://news.google.com/rss/search?q=site:vanguardia.com&hl=es-419&gl=CO&ceid=CO:es"
     ],
     "verifica.efe.com": [
       "https://verifica.efe.com/feed/"
@@ -425,6 +595,9 @@
     ],
     "vivirenelpoblado.com": [
       "https://vivirenelpoblado.com/feed/"
+    ],
+    "voragine.co": [
+      "https://voragine.co/feed/"
     ],
     "wradio.com.co": [
       "https://www.wradio.com.co/feed.aspx?id=INICIO"
@@ -708,6 +881,9 @@
     ],
     "www3.gobiernodecanarias.org": [
       "https://www3.gobiernodecanarias.org/noticias/feed/"
+    ],
+    "zonacero.com": [
+      "https://zonacero.com/rss.xml"
     ]
   }
 }

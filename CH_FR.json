@@ -1,8 +1,8 @@
 {
   "country_code": "CH",
   "language_code": "FR",
-  "total_domains": 127,
-  "total_feeds": 370,
+  "total_domains": 133,
+  "total_feeds": 376,
   "feeds": {
     "24heures.ch": [
       "https://www.24heures.ch/rss_ticker.html"
@@ -44,6 +44,9 @@
       "https://www.allnews.ch/rss.xml",
       "https://www.allnews.ch/taxonomy/term/11245/feed",
       "https://www.allnews.ch/taxonomy/term/5073/feed"
+    ],
+    "arcinfo.ch": [
+      "https://news.google.com/rss/search?q=site:arcinfo.ch&hl=fr&gl=CH&ceid=CH:fr"
     ],
     "atom.unil.ch": [
       "https://atom.unil.ch/",
@@ -159,6 +162,18 @@
       "https://jfmabut.blog.tdg.ch/atom.xml",
       "https://jfmabut.blog.tdg.ch/index.rss"
     ],
+    "journaldefully.ch": [
+      "https://www.journaldefully.ch/feed/"
+    ],
+    "journaldemorges.ch": [
+      "https://journaldemorges.ch/feed/"
+    ],
+    "lacote.ch": [
+      "https://news.google.com/rss/search?q=site:lacote.ch&hl=fr&gl=CH&ceid=CH:fr"
+    ],
+    "lagazette.ch": [
+      "https://news.google.com/rss/search?q=site:lagazette.ch&hl=fr&gl=CH&ceid=CH:fr"
+    ],
     "lagruyere.ch": [
       "https://www.lagruyere.ch/rss.xml",
       "https://www.lagruyere.ch/commenter-le-lecteur/rss.xml",
@@ -192,6 +207,9 @@
     ],
     "lematin.ch": [
       "https://www.lematin.ch/rss_ticker.html"
+    ],
+    "lenouvelliste.ch": [
+      "https://news.google.com/rss/search?q=site:lenouvelliste.ch&hl=fr&gl=CH&ceid=CH:fr"
     ],
     "letemps.ch": [
       "https://www.letemps.ch/feed",

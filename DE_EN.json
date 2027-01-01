@@ -1,12 +1,21 @@
 {
   "country_code": "DE",
   "language_code": "EN",
-  "total_domains": 46,
-  "total_feeds": 154,
+  "total_domains": 170,
+  "total_feeds": 279,
   "feeds": {
     "11freunde.de": [
       "https://www.11freunde.de/aktuelles/index.rss",
       "https://www.11freunde.de/index.rss"
+    ],
+    "4players.de": [
+      "https://news.google.com/rss/search?q=site:4players.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "abendzeitung-muenchen.de": [
+      "https://news.google.com/rss/search?q=site:abendzeitung-muenchen.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "abo.nz.de": [
+      "https://news.google.com/rss/search?q=site:abo.nz.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "aerzteblatt.de": [
       "https://www.aerzteblatt.de/rss/news",
@@ -15,6 +24,9 @@
     "arbeitskreis-wasserpflanzen.de": [
       "https://www.arbeitskreis-wasserpflanzen.de/feed/"
     ],
+    "ard-text.de": [
+      "https://news.google.com/rss/search?q=site:ard-text.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "auto-motor-und-sport.de": [
       "https://www.auto-motor-und-sport.de/rss/alle",
       "https://www.auto-motor-und-sport.de/rss/all4wf",
@@ -22,9 +34,51 @@
       "https://www.auto-motor-und-sport.de/rss/news",
       "https://www.auto-motor-und-sport.de/rss/oldtimer"
     ],
+    "azonline.de": [
+      "https://news.google.com/rss/search?q=site:azonline.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "badische-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:badische-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "bayerische-staatszeitung.de": [
+      "https://news.google.com/rss/search?q=site:bayerische-staatszeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "beobachter-online.de": [
+      "https://news.google.com/rss/search?q=site:beobachter-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "berchtesgadener-anzeiger.de": [
+      "https://news.google.com/rss/search?q=site:berchtesgadener-anzeiger.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "bergedorfer-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:bergedorfer-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "berlin247.net": [
+      "https://news.google.com/rss/search?q=site:berlin247.net&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "berlinergazette.de": [
+      "http://feeds.feedburner.com/BerlinerGazette"
+    ],
+    "bkz-online.de": [
+      "https://news.google.com/rss/search?q=site:bkz-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "blick-aktuell.de": [
+      "https://news.google.com/rss/search?q=site:blick-aktuell.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "blickpunkt-brandenburg.de": [
+      "https://news.google.com/rss/search?q=site:blickpunkt-brandenburg.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "blinker.de": [
       "https://www.blinker.de/blog/feed/",
       "https://www.blinker.de/blog/das-perfekte-fangfoto/feed/"
+    ],
+    "borkenerzeitung.de": [
+      "https://news.google.com/rss/search?q=site:borkenerzeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "boyens-medien.de": [
+      "https://news.google.com/rss/search?q=site:boyens-medien.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "brandeins.de": [
+      "https://news.google.com/rss/search?q=site:brandeins.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "brigitte.de": [
       "https://www.brigitte.de/beauty/feed.rss",
@@ -34,9 +88,18 @@
       "https://www.brigitte.de/rezepte/feed.rss",
       "https://www.brigitte.de/wohnen/feed.rss"
     ],
+    "brilon-totallokal.de": [
+      "https://news.google.com/rss/search?q=site:brilon-totallokal.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "bundesliga.com": [
+      "https://www.bundesliga.com/rss/en/rss-news.rss"
+    ],
     "burdastyle.com": [
       "https://www.burdastyle.com/blog/rss/feed",
       "https://www.burdastyle.com/rss/feed/index/type/special_products/"
+    ],
+    "cannstatter-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:cannstatter-zeitung.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "capital.de": [
       "https://www.capital.de/feed",
@@ -54,15 +117,61 @@
       "https://www.chip.de/rss/rss_technik.xml",
       "https://www.chip.de/rss/rss_tests.xml"
     ],
+    "cleanenergywire.org": [
+      "https://www.cleanenergywire.org/rss.xml"
+    ],
+    "come-on.de": [
+      "https://news.google.com/rss/search?q=site:come-on.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "critica-online.de": [
+      "https://news.google.com/rss/search?q=site:critica-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "cz.de": [
+      "https://news.google.com/rss/search?q=site:cz.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "dasfenster.com": [
       "https://dasfenster.com/wp/feed/"
     ],
     "deraktionaer.de": [
       "https://www.deraktionaer.de/aktionaer-news.rss"
     ],
+    "derpatriot.de": [
+      "https://news.google.com/rss/search?q=site:derpatriot.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "deutschland.de": [
       "https://www.deutschland.de/en/feed",
       "https://www.deutschland.de/en/feed-news/rss.xml"
+    ],
+    "deutschlandradio.de": [
+      "https://news.google.com/rss/search?q=site:deutschlandradio.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "dewezet.de": [
+      "https://news.google.com/rss/search?q=site:dewezet.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "dnn.de": [
+      "https://news.google.com/rss/search?q=site:dnn.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "dpa-afx.de": [
+      "https://news.google.com/rss/search?q=site:dpa-afx.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "dts-nachrichtenagentur.de": [
+      "https://news.google.com/rss/search?q=site:dts-nachrichtenagentur.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "dzonline.de": [
+      "https://news.google.com/rss/search?q=site:dzonline.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "eberbacher-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:eberbacher-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "echo-nord.de": [
+      "https://news.google.com/rss/search?q=site:echo-nord.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "echo24.de": [
+      "https://news.google.com/rss/search?q=site:echo24.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "echofm.online": [
+      "https://echofm.online/feed",
+      "https://echofm.online/feed/atom"
     ],
     "elektronikpraxis.de": [
       "https://www.elektronikpraxis.de/rss/news.xml",
@@ -75,9 +184,24 @@
       "https://www.emma.de/rss.xml",
       "https://www.emma.de/rss.xml%20"
     ],
+    "esslinger-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:esslinger-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "expatica.com": [
+      "https://news.google.com/rss/search?q=site:expatica.com&hl=en&gl=DE&ceid=DE:en"
+    ],
+    "express.de": [
+      "https://news.google.com/rss/search?q=site:express.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "familie.de": [
       "https://www.familie.de/rss/familie.xml",
       "https://www.familie.de/feed/familie/"
+    ],
+    "finanzen.net": [
+      "https://news.google.com/rss/search?q=site:finanzen.net&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "fnp.de": [
+      "https://news.google.com/rss/search?q=site:fnp.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "focus.de": [
       "https://www.focus.de/auto/rss",
@@ -89,6 +213,21 @@
       "https://www.focus.de/kultur/rss",
       "https://www.focus.de/panorama/rss"
     ],
+    "fr-online.de": [
+      "https://news.google.com/rss/search?q=site:fr-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "frankenpost.de": [
+      "https://news.google.com/rss/search?q=site:frankenpost.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "fuldaerzeitung.de": [
+      "https://news.google.com/rss/search?q=site:fuldaerzeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "fussballeuropa.com": [
+      "https://news.google.com/rss/search?q=site:fussballeuropa.com&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "gaeubote.de": [
+      "https://news.google.com/rss/search?q=site:gaeubote.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "gala.de": [
       "https://www.gala.de/feed/standard-rss/"
     ],
@@ -98,14 +237,41 @@
       "https://www.gamestar.de/rss/gaming.rss",
       "https://www.gamestar.de/videos/rss/videos.rss"
     ],
+    "general-anzeiger-bonn.de": [
+      "https://news.google.com/rss/search?q=site:general-anzeiger-bonn.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "geo.de": [
       "https://www.geo.de/feed/rss/geo/"
     ],
     "germanlife.com": [
       "https://germanlife.com/feed/"
     ],
+    "giessener-allgemeine.de": [
+      "https://news.google.com/rss/search?q=site:giessener-allgemeine.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "giessener-anzeiger.de": [
+      "https://news.google.com/rss/search?q=site:giessener-anzeiger.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "glamour.de": [
       "https://www.glamour.de/feed/rss"
+    ],
+    "gmuender-tagespost.de": [
+      "https://news.google.com/rss/search?q=site:gmuender-tagespost.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "haller-kreisblatt.de": [
+      "https://news.google.com/rss/search?q=site:haller-kreisblatt.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "hallo-nachbar-online.de": [
+      "https://news.google.com/rss/search?q=site:hallo-nachbar-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "hamburg-zwei.de": [
+      "https://news.google.com/rss/search?q=site:hamburg-zwei.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "hanauer.de": [
+      "https://news.google.com/rss/search?q=site:hanauer.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "handelsblatt.com": [
+      "https://news.google.com/rss/search?q=site:handelsblatt.com&hl=de&gl=DE&ceid=DE:de"
     ],
     "heise.de": [
       "https://www.heise.de/autos/feed.xml",
@@ -117,6 +283,9 @@
       "https://www.heise.de/download/feed/top",
       "https://www.heise.de/download/feed/top__nachrichten_rss"
     ],
+    "hersfelder-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:hersfelder-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "horizont.net": [
       "https://www.horizont.net/news/feed/",
       "https://www.horizont.net/news/feed/green/",
@@ -127,8 +296,17 @@
       "https://www.horizont.net/news/feed/agenturen/",
       "https://www.horizont.net/news/feed/ma-report/"
     ],
+    "idowa.de": [
+      "https://news.google.com/rss/search?q=site:idowa.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "impulse.de": [
       "https://www.impulse.de/feed"
+    ],
+    "inka-magazin.de": [
+      "https://news.google.com/rss/search?q=site:inka-magazin.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "ivz-aktuell.de": [
+      "https://news.google.com/rss/search?q=site:ivz-aktuell.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "jolie.de": [
       "https://www.jolie.de/rss.xml",
@@ -140,6 +318,9 @@
       "https://www.jolie.de/rss/magazin/rss.xml",
       "https://www.jolie.de/rss/mode/rss.xml"
     ],
+    "jungefreiheit.de": [
+      "https://news.google.com/rss/search?q=site:jungefreiheit.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "kicker.de": [
       "https://newsfeed.kicker.de/news/aktuell",
       "https://newsfeed.kicker.de/news/fussball",
@@ -150,8 +331,26 @@
       "https://newsfeed.kicker.de/team/fc-bayern-muenchen",
       "https://newsfeed.kicker.de/media/podcast"
     ],
+    "kn-online.de": [
+      "https://news.google.com/rss/search?q=site:kn-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "krautreporter.de": [
       "https://krautreporter.de/feeds.rss"
+    ],
+    "kreis-anzeiger.de": [
+      "https://news.google.com/rss/search?q=site:kreis-anzeiger.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "kreiszeitung.de": [
+      "https://news.google.com/rss/search?q=site:kreiszeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "lauterbacher-anzeiger.de": [
+      "https://news.google.com/rss/search?q=site:lauterbacher-anzeiger.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "licher-wochenblatt.de": [
+      "https://news.google.com/rss/search?q=site:licher-wochenblatt.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "lz.de": [
+      "https://news.google.com/rss/search?q=site:lz.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "manager-magazin.de": [
       "https://www.manager-magazin.de/news/index.rss",
@@ -163,24 +362,126 @@
       "https://www.manager-magazin.de/thema/banken/index.rss",
       "https://www.manager-magazin.de/thema/bitcoin/index.rss"
     ],
+    "mannheimer-morgen.de": [
+      "https://news.google.com/rss/search?q=site:mannheimer-morgen.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "merkur-online.de": [
+      "https://news.google.com/rss/search?q=site:merkur-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "monopol-magazin.de": [
       "https://www.monopol-magazin.de/rss.xml"
     ],
     "motorradonline.de": [
       "https://www.motorradonline.de/rss/alle"
     ],
+    "mt.de": [
+      "https://news.google.com/rss/search?q=site:mt.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "mv-online.de": [
+      "https://news.google.com/rss/search?q=site:mv-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "mvpo.de": [
+      "https://news.google.com/rss/search?q=site:mvpo.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "mz-web.de": [
+      "https://news.google.com/rss/search?q=site:mz-web.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "nationalgeographic.de": [
       "https://nationalgeographic.de/feed/"
     ],
+    "ndz.de": [
+      "https://news.google.com/rss/search?q=site:ndz.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "neckarstadtblog.de": [
+      "https://news.google.com/rss/search?q=site:neckarstadtblog.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "neuepresse.de": [
+      "https://news.google.com/rss/search?q=site:neuepresse.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "neueregionale.com": [
+      "https://news.google.com/rss/search?q=site:neueregionale.com&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "new.coinsweekly.com": [
+      "https://news.google.com/rss/search?q=site:new.coinsweekly.com&hl=en&gl=DE&ceid=DE:en"
+    ],
+    "nnn.de": [
+      "https://news.google.com/rss/search?q=site:nnn.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "nordkurier.de": [
+      "https://news.google.com/rss/search?q=site:nordkurier.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "nw.de": [
+      "https://news.google.com/rss/search?q=site:nw.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "nwzonline.de": [
+      "https://news.google.com/rss/search?q=site:nwzonline.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "oberpfalzecho.de": [
+      "https://news.google.com/rss/search?q=site:oberpfalzecho.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "om-online.de": [
+      "https://news.google.com/rss/search?q=site:om-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "onefootball.com": [
+      "https://news.google.com/rss/search?q=site:onefootball.com&hl=en&gl=DE&ceid=DE:en"
+    ],
+    "ostsee-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:ostsee-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "ovb-online.de": [
+      "https://news.google.com/rss/search?q=site:ovb-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "paz-online.de": [
+      "https://news.google.com/rss/search?q=site:paz-online.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "perlentaucher.de": [
       "https://www.perlentaucher.de/index.rss"
+    ],
+    "phoenix.de": [
+      "https://news.google.com/rss/search?q=site:phoenix.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "pirmasenser-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:pirmasenser-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "radiobremen.de": [
+      "https://news.google.com/rss/search?q=site:radiobremen.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "rheiderland.de": [
+      "https://news.google.com/rss/search?q=site:rheiderland.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "rhein-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:rhein-zeitung.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "rockhard.de": [
       "https://rockhard.de/news/rss.xml",
       "https://www.rockhard.de/news/rss.xml"
     ],
+    "rotenburger-rundschau.de": [
+      "https://news.google.com/rss/search?q=site:rotenburger-rundschau.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "ruptly.tv": [
+      "https://alert.ruptly.tv/feed/rss"
+    ],
+    "salzgitter-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:salzgitter-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "sat1.de": [
+      "https://news.google.com/rss/search?q=site:sat1.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "sauerlandkurier.de": [
+      "https://news.google.com/rss/search?q=site:sauerlandkurier.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "schoener-wohnen.de": [
       "https://www.schoener-wohnen.de/feed/all/"
+    ],
+    "schwaebische-post.de": [
+      "https://news.google.com/rss/search?q=site:schwaebische-post.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "siegener-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:siegener-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "solinger-tageblatt.de": [
+      "https://news.google.com/rss/search?q=site:solinger-tageblatt.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "spiegel.de": [
       "https://www.spiegel.de/ausland/index.rss",
@@ -202,6 +503,9 @@
       "https://sportbild.bild.de/rss/vw-fussball/vw-fussball-45036878,sort=1,view=rss2.sport.xml",
       "https://sportbild.bild.de/rss/vw-alle-artikel/vw-alle-artikel-45028184,sort=1,view=rss2.sport.xml"
     ],
+    "stadtanzeiger-im-netz.de": [
+      "https://news.google.com/rss/search?q=site:stadtanzeiger-im-netz.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "stern.de": [
       "https://www.stern.de/feed/standard/all/",
       "https://www.stern.de/feed/standard/alle-nachrichten/",
@@ -212,14 +516,47 @@
       "https://www.stern.de/feed/standard/genuss/",
       "https://www.stern.de/feed/standard/kultur/"
     ],
+    "stuttgarter-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:stuttgarter-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "svz.de": [
+      "https://news.google.com/rss/search?q=site:svz.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "swp.de": [
+      "https://news.google.com/rss/search?q=site:swp.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "tagblatt.de": [
+      "https://news.google.com/rss/search?q=site:tagblatt.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "teckbote.de": [
+      "https://news.google.com/rss/search?q=site:teckbote.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "terz.org": [
+      "https://news.google.com/rss/search?q=site:terz.org&hl=de&gl=DE&ceid=DE:de"
+    ],
     "test.de": [
       "https://www.test.de/rss/shop/rss/",
       "https://www.test.de/rss/alles/",
       "https://www.test.de/rss/news/",
       "https://www.test.de/rss/presse/pressemitteilungen/"
     ],
+    "the-decoder.com": [
+      "https://the-decoder.com/feed/"
+    ],
+    "thelocal.de": [
+      "https://news.google.com/rss/search?q=site:thelocal.de&hl=en&gl=DE&ceid=DE:en"
+    ],
+    "thepioneer.de": [
+      "https://news.google.com/rss/search?q=site:thepioneer.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "tip-berlin.de": [
+      "https://news.google.com/rss/search?q=site:tip-berlin.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "tour-magazin.de": [
       "https://www.tour-magazin.de/api/rss/"
+    ],
+    "transfermarkt.de": [
+      "https://news.google.com/rss/search?q=site:transfermarkt.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "tvspielfilm.de": [
       "https://www.tvspielfilm.de/news/rss.xml",
@@ -229,10 +566,31 @@
       "https://www.tvspielfilm.de/tv-programm/rss/jetzt.xml",
       "https://www.tvspielfilm.de/tv-programm/rss/tipps.xml"
     ],
+    "tz.de": [
+      "https://news.google.com/rss/search?q=site:tz.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "usinger-anzeiger.de": [
+      "https://news.google.com/rss/search?q=site:usinger-anzeiger.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "verlagshaus-jaumann.de": [
+      "https://news.google.com/rss/search?q=site:verlagshaus-jaumann.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "volksstimme.de": [
+      "https://news.google.com/rss/search?q=site:volksstimme.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "weltderphysik.de": [
       "https://www.weltderphysik.de/rss.xml",
       "https://www.weltderphysik.de/forschung.rss",
       "https://www.weltderphysik.de/podcast"
+    ],
+    "werra-rundschau.de": [
+      "https://news.google.com/rss/search?q=site:werra-rundschau.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "westallgaeuer-zeitung.de": [
+      "https://news.google.com/rss/search?q=site:westallgaeuer-zeitung.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "wiesbadener-kurier.de": [
+      "https://news.google.com/rss/search?q=site:wiesbadener-kurier.de&hl=de&gl=DE&ceid=DE:de"
     ],
     "wildundhund.de": [
       "https://wildundhund.de/home-2-2-2-3/feed/",
@@ -247,8 +605,23 @@
       "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "https://www.wiwo.de/contentexport/feed/rss/themen"
     ],
+    "wn.de": [
+      "https://news.google.com/rss/search?q=site:wn.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "wochenanzeiger.de": [
+      "https://news.google.com/rss/search?q=site:wochenanzeiger.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "wolfsburger-nachrichten.de": [
+      "https://news.google.com/rss/search?q=site:wolfsburger-nachrichten.de&hl=de&gl=DE&ceid=DE:de"
+    ],
     "zeit.de": [
       "https://newsfeed.zeit.de/index"
+    ],
+    "zeitenspiegel.de": [
+      "https://news.google.com/rss/search?q=site:zeitenspiegel.de&hl=de&gl=DE&ceid=DE:de"
+    ],
+    "ziarulromanesc.de": [
+      "https://news.google.com/rss/search?q=site:ziarulromanesc.de&hl=de&gl=DE&ceid=DE:de"
     ]
   }
 }

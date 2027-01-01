@@ -1,8 +1,8 @@
 {
   "country_code": "CU",
   "language_code": "ES",
-  "total_domains": 160,
-  "total_feeds": 402,
+  "total_domains": 183,
+  "total_feeds": 427,
   "feeds": {
     "14ymedio.com": [
       "https://www.14ymedio.com/rss/",
@@ -21,6 +21,9 @@
       "https://adn979.com/default/rss/general.xml",
       "https://adn979.com/default/rss/noticias.xml"
     ],
+    "adncuba.com": [
+      "https://news.google.com/rss/search?q=site:adncuba.com&hl=es-419&gl=CU&ceid=CU:es"
+    ],
     "ahora.cu": [
       "https://www.ahora.cu/fr/?format=feed&type=atom",
       "https://www.ahora.cu/fr/?format=feed&type=rss",
@@ -29,9 +32,15 @@
     "ansalatina.com": [
       "https://www.ansalatina.com/americalatina/noticia/al_ind_rss.xml"
     ],
+    "artemisadiario.cu": [
+      "https://artemisadiario.cu/feed/"
+    ],
     "as-coa.org": [
       "https://www.as-coa.org/rss",
       "https://www.as-coa.org/taxonomy/term/143/feed"
+    ],
+    "asere.com": [
+      "https://www.asere.com/feed/"
     ],
     "austintexas.gov": [
       "https://austintexas.gov/site/news/rss.xml",
@@ -68,6 +77,9 @@
     "castellondiario.com": [
       "https://castellondiario.com/feed/"
     ],
+    "centrovision.icrt.cu": [
+      "https://news.google.com/rss/search?q=site:centrovision.icrt.cu&hl=es-419&gl=CU&ceid=CU:es"
+    ],
     "ceutaactualidad.com": [
       "https://www.ceutaactualidad.com/rss",
       "https://www.ceutaactualidad.com/rss/cultura/",
@@ -91,6 +103,10 @@
     ],
     "cineytele.com": [
       "https://www.cineytele.com/feed/"
+    ],
+    "cmhw.cu": [
+      "https://www.cmhw.cu/?format=feed&type=rss",
+      "https://www.cmhw.cu/?format=feed&type=atom"
     ],
     "consensodelmercado.com": [
       "https://consensodelmercado.com/feed"
@@ -117,9 +133,15 @@
       "http://www.cubadebate.cu/noticias/2020/10/29/las-3-del-dia-lo-que-es-noticia-este-29-de-octubre-podcast/feed/",
       "http://www.cubadebate.cu/noticias/2020/11/12/las-3-del-dia-lo-que-fue-noticia-este-12-de-noviembre-podcast/feed/"
     ],
+    "cubaheute.de": [
+      "https://cubaheute.de/feed/"
+    ],
     "cubahora.cu": [
       "https://cubahora.cu/feed",
       "https://www.cubahora.cu/feed"
+    ],
+    "cubanosporelmundo.com": [
+      "https://cubanosporelmundo.com/feed/"
     ],
     "cubanoticias360.com": [
       "https://www.cubanoticias360.com/feed/"
@@ -130,6 +152,9 @@
     "cubasi.cu": [
       "https://cubasi.cu/es/rss.xml",
       "https://cubasi.cu/en/rss.xml"
+    ],
+    "cubitanow.com": [
+      "https://news.google.com/rss/search?q=site:cubitanow.com&hl=es-419&gl=CU&ceid=CU:es"
     ],
     "dailyweb.com.ar": [
       "https://dailyweb.com.ar/rss/home.xml"
@@ -145,6 +170,9 @@
     ],
     "diffusionsport.com": [
       "https://www.diffusionsport.com/feed/"
+    ],
+    "directoriocubano.info": [
+      "https://www.directoriocubano.info/feed/"
     ],
     "donostitik.com": [
       "https://www.donostitik.com/feed/",
@@ -168,6 +196,9 @@
       "https://www.eldiarioalerta.com/rss/bolos",
       "https://www.eldiarioalerta.com/rss/camargo",
       "https://www.eldiarioalerta.com/rss/cantabria"
+    ],
+    "eleconomista.cu": [
+      "https://www.eleconomista.cu/feed/"
     ],
     "elordenmundial.com": [
       "https://elordenmundial.com/blog/feed/",
@@ -221,6 +252,9 @@
     "ip.gov.py": [
       "https://www.ip.gov.py/ip/feed/",
       "https://www.ip.gov.py/ip/portada/feed/"
+    ],
+    "italiano.prensa-latina.cu": [
+      "https://italiano.prensa-latina.cu/feed/"
     ],
     "izquierdaweb.com": [
       "https://izquierdaweb.com/feed/",
@@ -303,8 +337,24 @@
       "https://pulitzercenter.org/taxonomy/term/1511/feed",
       "https://pulitzercenter.org/taxonomy/term/705/feed"
     ],
+    "radioangulo.icrt.cu": [
+      "https://www.radioangulo.icrt.cu/feed/"
+    ],
+    "radiobaragua.icrt.cu": [
+      "https://www.radiobaragua.icrt.cu/?format=feed&type=rss",
+      "https://www.radiobaragua.icrt.cu/?format=feed&type=atom"
+    ],
     "radiobayamo.icrt.cu": [
       "https://www.radiobayamo.icrt.cu/feed/"
+    ],
+    "radiocaibarien.icrt.cu": [
+      "https://www.radiocaibarien.icrt.cu/feed/"
+    ],
+    "radiocoral.icrt.cu": [
+      "https://www.radiocoral.icrt.cu/feed/"
+    ],
+    "radiocumanayagua.icrt.cu": [
+      "https://www.radiocumanayagua.icrt.cu/feed/"
     ],
     "radioflorida.icrt.cu": [
       "https://www.radioflorida.icrt.cu/feed/"
@@ -316,11 +366,17 @@
       "https://www.radiojuvenil.icrt.cu/?format=feed&type=atom",
       "https://www.radiojuvenil.icrt.cu/?format=feed&type=rss"
     ],
+    "radiomayabeque.icrt.cu": [
+      "https://www.radiomayabeque.icrt.cu/sitemap.rss"
+    ],
     "radioreloj.cu": [
       "https://www.radioreloj.cu/feed/"
     ],
     "radiosurco.icrt.cu": [
       "http://www.radiosurco.icrt.cu/feed/"
+    ],
+    "radiotelevisionmarti.com": [
+      "https://news.google.com/rss/search?q=site:radiotelevisionmarti.com&hl=es-419&gl=CU&ceid=CU:es"
     ],
     "redeszone.net": [
       "https://www.redeszone.net/feed/"
@@ -364,8 +420,14 @@
       "https://sanjosespotlight.com/live-blog-voters-head-to-polls-in-santa-clara-county/feed/",
       "https://sanjosespotlight.com/coronavirus-live-blog-firefighters-test-positive-closures-and-cancellations-ramp-up/feed/"
     ],
+    "sonidosm.icrt.cu": [
+      "https://www.sonidosm.icrt.cu/feed/"
+    ],
     "speedwaydigest.com": [
       "https://speedwaydigest.com/index.php/feed/"
+    ],
+    "telecubanacan.icrt.cu": [
+      "https://www.telecubanacan.icrt.cu/feed/"
     ],
     "teleprensa.com": [
       "https://www.teleprensa.com/rss",
@@ -397,6 +459,12 @@
       "https://www.telva.com/rss/googlenews/portada.xml",
       "https://www.telva.com/rss/googlenews/salud.xml"
     ],
+    "tiempo21.cu": [
+      "https://www.tiempo21.cu/feed/"
+    ],
+    "todocuba.org": [
+      "https://www.todocuba.org/feed/"
+    ],
     "trabajadores.cu": [
       "https://www.trabajadores.cu/feed/"
     ],
@@ -412,6 +480,9 @@
       "https://www.tudelahoy.com/rss/album/cultura/",
       "https://www.tudelahoy.com/rss/album/futbol/",
       "https://www.tudelahoy.com/rss/album/ribera/"
+    ],
+    "tvyumuri.cu": [
+      "https://www.tvyumuri.cu/feed/"
     ],
     "vidaeconomica.com": [
       "https://www.vidaeconomica.com/feed/"

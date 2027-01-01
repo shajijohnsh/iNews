@@ -1,8 +1,8 @@
 {
   "country_code": "DK",
   "language_code": "EN",
-  "total_domains": 25,
-  "total_feeds": 33,
+  "total_domains": 43,
+  "total_feeds": 51,
   "feeds": {
     "andeby.dk": [
       "https://www.andeby.dk/feed/"
@@ -21,18 +21,33 @@
     "bryllupsmagasinet.dk": [
       "https://bryllupsmagasinet.dk/feed/"
     ],
+    "bt.dk": [
+      "https://news.google.com/rss/search?q=site:bt.dk&hl=da&gl=DK&ceid=DK:da"
+    ],
     "computerworld.dk": [
       "https://www.computerworld.dk/rss/all"
     ],
     "costume.dk": [
       "https://costume.dk/feed"
     ],
+    "cphpost.dk": [
+      "https://cphpost.dk/feed/"
+    ],
     "danfil.dk": [
       "https://danfil.dk/feed/"
+    ],
+    "dba.dk": [
+      "https://news.google.com/rss/search?q=site:dba.dk&hl=da&gl=DK&ceid=DK:da"
     ],
     "dendanskehistoriskeforening.dk": [
       "https://dendanskehistoriskeforening.dk/index.php?format=feed&type=rss",
       "https://dendanskehistoriskeforening.dk/index.php?format=feed&type=atom"
+    ],
+    "dr.dk": [
+      "https://news.google.com/rss/search?q=site:dr.dk&hl=en&gl=DK&ceid=DK:en"
+    ],
+    "ekstrabladet.dk": [
+      "https://news.google.com/rss/search?q=site:ekstrabladet.dk&hl=da&gl=DK&ceid=DK:da"
     ],
     "fdm.dk": [
       "https://fdm.dk/rssfeeds/1"
@@ -59,6 +74,9 @@
       "https://jvv.dk/homepage/feed/",
       "https://jvv.dk/feed/"
     ],
+    "jyllands-posten.dk": [
+      "https://news.google.com/rss/search?q=site:jyllands-posten.dk&hl=da&gl=DK&ceid=DK:da"
+    ],
     "kendte.dk": [
       "https://kendte.dk/feed/"
     ],
@@ -72,17 +90,53 @@
       "https://www.lastbilmagasinet.dk/xml/rss2/courses",
       "https://www.lastbilmagasinet.dk/xml/rss2/advertisements?typeId=1&typeId=2"
     ],
+    "mm.dk": [
+      "https://www.mm.dk/rss"
+    ],
+    "news.dk": [
+      "https://news.dk/feed/"
+    ],
+    "politiken.dk": [
+      "https://news.google.com/rss/search?q=site:politiken.dk&hl=da&gl=DK&ceid=DK:da"
+    ],
+    "ritzau.dk": [
+      "https://news.google.com/rss/search?q=site:ritzau.dk&hl=da&gl=DK&ceid=DK:da"
+    ],
+    "seoghoer.dk": [
+      "https://news.google.com/rss/search?q=site:seoghoer.dk&hl=da&gl=DK&ceid=DK:da"
+    ],
+    "taarnbybladet.dk": [
+      "https://www.taarnbybladet.dk/feed/"
+    ],
+    "thelocal.dk": [
+      "https://news.google.com/rss/search?q=site:thelocal.dk&hl=en&gl=DK&ceid=DK:en"
+    ],
     "tipsbladet.dk": [
       "https://www.tipsbladet.dk/news/feed"
     ],
     "tjeck.dk": [
       "https://tjeck.dk/feed"
     ],
+    "tv2.dk": [
+      "https://news.google.com/rss/search?q=site:tv2.dk&hl=en&gl=DK&ceid=DK:en"
+    ],
+    "tv2nord.dk": [
+      "https://news.google.com/rss/search?q=site:tv2nord.dk&hl=da&gl=DK&ceid=DK:da"
+    ],
+    "tvsyd.dk": [
+      "https://news.google.com/rss/search?q=site:tvsyd.dk&hl=da&gl=DK&ceid=DK:da"
+    ],
+    "udeoghjemme.dk": [
+      "https://news.google.com/rss/search?q=site:udeoghjemme.dk&hl=da&gl=DK&ceid=DK:da"
+    ],
     "ugebrev.dk": [
       "https://ugebrev.dk/feed/"
     ],
     "viforaeldre.dk": [
       "https://viforaeldre.dk/feed/"
+    ],
+    "weekendavisen.dk": [
+      "https://news.google.com/rss/search?q=site:weekendavisen.dk&hl=da&gl=DK&ceid=DK:da"
     ],
     "woman.dk": [
       "https://woman.dk/feed/rss"

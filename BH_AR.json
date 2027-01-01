@@ -1,14 +1,20 @@
 {
   "country_code": "BH",
   "language_code": "AR",
-  "total_domains": 71,
-  "total_feeds": 186,
+  "total_domains": 75,
+  "total_feeds": 190,
   "feeds": {
     "addameer.org": [
       "https://www.addameer.org/rss.xml"
     ],
     "ajnet.me": [
       "https://www.ajnet.me/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"
+    ],
+    "akhbar-alkhaleej.com": [
+      "https://news.google.com/rss/search?q=site:akhbar-alkhaleej.com&hl=ar&gl=BH&ceid=BH:ar"
+    ],
+    "alayam.com": [
+      "https://news.google.com/rss/search?q=site:alayam.com&hl=ar&gl=BH&ceid=BH:ar"
     ],
     "aldawlanews.com": [
       "https://www.aldawlanews.com/rss.xml",
@@ -56,6 +62,9 @@
       "https://www.almontasaf.net/rss-7.xml",
       "https://www.almontasaf.net/rss-9.xml"
     ],
+    "alwasatnews.com": [
+      "https://news.google.com/rss/search?q=site:alwasatnews.com&hl=ar&gl=BH&ceid=BH:ar"
+    ],
     "alwatan.kuwait.tt": [
       "http://alwatan.kuwait.tt/rss.ashx"
     ],
@@ -77,6 +86,9 @@
     ],
     "assayyarat.com": [
       "https://www.assayyarat.com/feed/"
+    ],
+    "bahrainmirror.com": [
+      "https://bahrainmirror.com/rss.xml"
     ],
     "bankygate.com": [
       "https://www.bankygate.com/RSS/-1",

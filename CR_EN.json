@@ -1,11 +1,17 @@
 {
   "country_code": "CR",
   "language_code": "EN",
-  "total_domains": 38,
-  "total_feeds": 58,
+  "total_domains": 45,
+  "total_feeds": 65,
   "feeds": {
     "adiariocr.com": [
       "https://adiariocr.com/feed/"
+    ],
+    "amcostarica.com": [
+      "https://news.google.com/rss/search?q=site:amcostarica.com&hl=en&gl=CR&ceid=CR:en"
+    ],
+    "ameliarueda.com": [
+      "https://news.google.com/rss/search?q=site:ameliarueda.com&hl=es-419&gl=CR&ceid=CR:es"
     ],
     "amprensa.com": [
       "https://amprensa.com/feed/"
@@ -15,6 +21,12 @@
     ],
     "cartagohoy.com": [
       "https://www.cartagohoy.com/feed/"
+    ],
+    "columbia.co.cr": [
+      "https://news.google.com/rss/search?q=site:columbia.co.cr&hl=es-419&gl=CR&ceid=CR:es"
+    ],
+    "costaricamedios.cr": [
+      "https://news.google.com/rss/search?q=site:costaricamedios.cr&hl=es-419&gl=CR&ceid=CR:es"
     ],
     "costaricantimes.com": [
       "https://www.costaricantimes.com/feed",
@@ -72,11 +84,17 @@
     "lateja.cr": [
       "https://www.lateja.cr/arc/outboundfeeds/rss/?outputType=xml"
     ],
+    "lavozdegoicoechea.info": [
+      "https://www.lavozdegoicoechea.info/feed/"
+    ],
     "limonhoy.com": [
       "https://www.limonhoy.com/blog-feed.xml"
     ],
     "miprensacr.com": [
       "https://www.miprensacr.com/feed/"
+    ],
+    "mundoguanacaste.com": [
+      "https://news.google.com/rss/search?q=site:mundoguanacaste.com&hl=es-419&gl=CR&ceid=CR:es"
     ],
     "nacion.com": [
       "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml"
@@ -107,6 +125,9 @@
     ],
     "qcostarica.com": [
       "https://qcostarica.com/feed/"
+    ],
+    "radiosantaclara.cr": [
+      "https://news.google.com/rss/search?q=site:radiosantaclara.cr&hl=es-419&gl=CR&ceid=CR:es"
     ],
     "revistasumma.com": [
       "https://revistasumma.com/feed/"

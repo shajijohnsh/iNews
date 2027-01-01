@@ -1,8 +1,8 @@
 {
   "country_code": "BE",
   "language_code": "EN",
-  "total_domains": 33,
-  "total_feeds": 137,
+  "total_domains": 41,
+  "total_feeds": 145,
   "feeds": {
     "7sur7.be": [
       "https://www.7sur7.be/home/rss.xml",
@@ -13,6 +13,9 @@
       "https://www.7sur7.be/carriere/rss.xml",
       "https://www.7sur7.be/cinema/rss.xml",
       "https://www.7sur7.be/cyclisme/rss.xml"
+    ],
+    "belga.be": [
+      "https://news.google.com/rss/search?q=site:belga.be&hl=en&gl=BE&ceid=BE:en"
     ],
     "brusselstimes.com": [
       "https://www.brusselstimes.com/feed/"
@@ -43,6 +46,9 @@
       "https://www.dhnet.be/rss/section/actu.xml",
       "https://www.dhnet.be/rss/section/buzz.xml"
     ],
+    "een.be": [
+      "https://news.google.com/rss/search?q=site:een.be&hl=nl&gl=BE&ceid=BE:nl"
+    ],
     "euractiv.com": [
       "https://www.euractiv.com/topics/tech-brief-podcast/feed",
       "https://www.euractiv.com/topics/tech-podcast/feed",
@@ -52,6 +58,9 @@
       "https://www.euractiv.com/sections/tech/feed/",
       "https://www.euractiv.com/topics/agri-podcast/feed/",
       "https://www.euractiv.com/topics/agrifood-brief-podcast/feed"
+    ],
+    "expatica.com": [
+      "https://news.google.com/rss/search?q=site:expatica.com&hl=en&gl=BE&ceid=BE:en"
     ],
     "gva.be": [
       "https://www.gva.be/rss",
@@ -129,6 +138,9 @@
     "newsmonkey.be": [
       "https://newsmonkey.be/feed/"
     ],
+    "nieuwsanker.be": [
+      "https://news.google.com/rss/search?q=site:nieuwsanker.be&hl=nl&gl=BE&ceid=BE:nl"
+    ],
     "nieuwsblad.be": [
       "https://www.nieuwsblad.be/rss/section/08d6fc9b-82e4-4263-a642-a34700ffc91f",
       "https://www.nieuwsblad.be/rss/section/0f284cc7-1854-48b9-8377-9751be6c540d",
@@ -156,6 +168,12 @@
       "https://www.politico.eu/feed/",
       "https://www.politico.eu/section/brexit/feed/"
     ],
+    "politics.be": [
+      "https://news.google.com/rss/search?q=site:politics.be&hl=nl&gl=BE&ceid=BE:nl"
+    ],
+    "radio1.be": [
+      "https://news.google.com/rss/search?q=site:radio1.be&hl=nl&gl=BE&ceid=BE:nl"
+    ],
     "spirou.com": [
       "https://spirou.com/feed/"
     ],
@@ -169,6 +187,9 @@
     "sudinfo.be": [
       "https://www.sudinfo.be/rss2/2023/cible_principale_gratuit",
       "https://www.sudinfo.be/rss2/rank/3159/cible_principale_gratuit"
+    ],
+    "telemb.be": [
+      "https://news.google.com/rss/search?q=site:telemb.be&hl=fr&gl=BE&ceid=BE:fr"
     ],
     "tijd.be": [
       "https://www.tijd.be/rss/top_stories.xml",
@@ -193,6 +214,9 @@
       "https://www.vrt.be/vrtnws/nl.rss.breaking.xml",
       "https://www.vrt.be/vrtnws/nl.rss.headlines.xml",
       "https://www.vrt.be/vrtnws/nl.rss.wetenschap.xml"
+    ],
+    "vtm.be": [
+      "https://news.google.com/rss/search?q=site:vtm.be&hl=nl&gl=BE&ceid=BE:nl"
     ],
     "vvb.vlaanderen": [
       "https://www.vvb.vlaanderen/feed/"

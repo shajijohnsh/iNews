@@ -1,14 +1,26 @@
 {
   "country_code": "CM",
   "language_code": "FR",
-  "total_domains": 4,
-  "total_feeds": 11,
+  "total_domains": 8,
+  "total_feeds": 15,
   "feeds": {
+    "agencecamerounpresse.com": [
+      "https://agencecamerounpresse.com/feed/"
+    ],
+    "camerfoot-infos.com": [
+      "https://camerfoot-infos.com/feed/"
+    ],
     "cameroon-tribune.cm": [
       "https://www.cameroon-tribune.cm/rss/flux.xml"
     ],
     "crtv.cm": [
       "https://crtv.cm/feed/"
+    ],
+    "equinoxetv.com": [
+      "https://news.google.com/rss/search?q=site:equinoxetv.com&hl=fr&gl=CM&ceid=CM:fr"
+    ],
+    "lavoixdesdecideurs.biz": [
+      "https://www.lavoixdesdecideurs.biz/feed/"
     ],
     "www.cameroon-tribune.cm": [
       "https://www.cameroon-tribune.cm/rss/flux.xml"

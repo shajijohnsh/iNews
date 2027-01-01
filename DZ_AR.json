@@ -1,14 +1,27 @@
 {
   "country_code": "DZ",
   "language_code": "AR",
-  "total_domains": 25,
-  "total_feeds": 32,
+  "total_domains": 35,
+  "total_feeds": 43,
   "feeds": {
     "24saa.com": [
       "https://24saa.com/feed/"
     ],
+    "akhbardzair.com": [
+      "https://news.google.com/rss/search?q=site:akhbardzair.com&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "akhbarelyoum.dz": [
+      "https://akhbarelyoum.dz/ar/feed/"
+    ],
     "algeria-watch.org": [
       "https://news.google.com/rss/search?q=site:algeria-watch.org&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "algeriapressonline.com": [
+      "https://algeriapressonline.com/feed/",
+      "https://algeriapressonline.com/rss"
+    ],
+    "algerie-dz.com": [
+      "https://news.google.com/rss/search?q=site:algerie-dz.com&hl=ar&gl=DZ&ceid=DZ:ar"
     ],
     "algerie360.com": [
       "https://www.algerie360.com/feed/"
@@ -26,8 +39,17 @@
     "bnokonline.com": [
       "https://www.bnokonline.com/rss.xml"
     ],
+    "cherchellnews.dz": [
+      "https://www.cherchellnews.dz/feed/"
+    ],
     "djazairess.com": [
       "https://news.google.com/rss/search?q=site:djazairess.com&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "dzayerinfo.com": [
+      "https://dzayerinfo.com/feed/"
+    ],
+    "ech-chaab.com": [
+      "https://www.ech-chaab.com/feed/"
     ],
     "echoroukonline.com": [
       "https://www.echoroukonline.com/feed"
@@ -41,8 +63,14 @@
     "eldjoumhouria.dz": [
       "https://news.google.com/rss/search?q=site:eldjoumhouria.dz&hl=ar&gl=DZ&ceid=DZ:ar"
     ],
+    "elheddaf.com": [
+      "https://news.google.com/rss/search?q=site:elheddaf.com&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
     "elhiwar.dz": [
       "https://news.google.com/rss/search?q=site:elhiwar.dz&hl=ar&gl=DZ&ceid=DZ:ar"
+    ],
+    "elhiwardz.com": [
+      "https://news.google.com/rss/search?q=site:elhiwardz.com&hl=ar&gl=DZ&ceid=DZ:ar"
     ],
     "elikhbaria.dz": [
       "https://news.google.com/rss/search?q=site:elikhbaria.dz&hl=ar&gl=DZ&ceid=DZ:ar"
@@ -61,6 +89,9 @@
     ],
     "hawarnews.com": [
       "https://hawarnews.com/ar/rss.rss"
+    ],
+    "laghouatnews.com": [
+      "https://laghouatnews.com/feed"
     ],
     "machahid24.com": [
       "https://machahid24.com/feed"
