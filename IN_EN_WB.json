@@ -2,14 +2,17 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "WB",
-  "total_domains": 12,
-  "total_feeds": 20,
+  "total_domains": 18,
+  "total_feeds": 26,
   "feeds": {
     "aajkerdeshabrati.wordpress.com": [
       "https://aajkerdeshabrati.wordpress.com/feed/"
     ],
     "aamadermalda.in": [
       "https://www.aamadermalda.in/blog-feed.xml"
+    ],
+    "bangla.ganashakti.co.in": [
+      "https://news.google.com/rss/search?q=site:bangla.ganashakti.co.in&hl=en&gl=IN&ceid=IN:en"
     ],
     "banglalive.com": [
       "https://banglalive.com/feed/"
@@ -24,6 +27,9 @@
     "ganadabi.com": [
       "https://ganadabi.com/feed/"
     ],
+    "ganashakti.com": [
+      "https://news.google.com/rss/search?q=site:ganashakti.com&hl=bn&gl=IN&ceid=IN:bn"
+    ],
     "puberkalom.com": [
       "https://www.puberkalom.com/feed/"
     ],
@@ -33,8 +39,20 @@
     "sangbadpratidin.in": [
       "https://www.sangbadpratidin.in/feed/"
     ],
+    "sanmarg.in": [
+      "https://news.google.com/rss/search?q=site:sanmarg.in&hl=en&gl=IN&ceid=IN:en"
+    ],
     "songbadmanthan.com": [
       "https://songbadmanthan.com/feed/"
+    ],
+    "suprovat.com": [
+      "https://news.google.com/rss/search?q=site:suprovat.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "telegraphindia.com": [
+      "https://news.google.com/rss/search?q=site:telegraphindia.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "thestatesman.com": [
+      "https://news.google.com/rss/search?q=site:thestatesman.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "uttarbangasambad.com": [
       "https://uttarbangasambad.com/feed/"

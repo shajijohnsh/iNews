@@ -1,8 +1,8 @@
 {
   "country_code": "MY",
   "language_code": "MS",
-  "total_domains": 77,
-  "total_feeds": 136,
+  "total_domains": 83,
+  "total_feeds": 142,
   "feeds": {
     "bebasnews.my": [
       "https://bebasnews.my/feed/"
@@ -10,6 +10,9 @@
     "berita.rtm.gov.my": [
       "http://berita.rtm.gov.my/index.php?format=feed&type=atom",
       "http://berita.rtm.gov.my/index.php?format=feed&type=rss"
+    ],
+    "beritasemasa.com.my": [
+      "https://www.beritasemasa.com.my/feed/"
     ],
     "bernama.com": [
       "https://www.bernama.com/en/rssfeed.php"
@@ -37,8 +40,14 @@
     "ecentral.my": [
       "https://ecentral.my/feed/"
     ],
+    "emedia.com.my": [
+      "https://emedia.com.my/feed/"
+    ],
     "fintechnews.my": [
       "https://fintechnews.my/feed/"
+    ],
+    "focusmalaysia.my": [
+      "https://news.google.com/rss/search?q=site:focusmalaysia.my&hl=ms&gl=MY&ceid=MY:ms"
     ],
     "harakahdaily.net": [
       "https://harakahdaily.net/index.php/feed/"
@@ -70,6 +79,9 @@
     "malaysiagazette.com": [
       "https://malaysiagazette.com/feed/"
     ],
+    "maleisie.be": [
+      "http://www.maleisie.be/rss/maleisie_nieuws.xml"
+    ],
     "mbjb.gov.my": [
       "https://www.mbjb.gov.my/ms/rss.xml",
       "https://www.mbjb.gov.my/rss.xml"
@@ -97,6 +109,9 @@
     ],
     "news.utm.my": [
       "https://news.utm.my/feed/"
+    ],
+    "nieuws.maleisie.be": [
+      "http://www.maleisie.be/rss/maleisie_nieuws.xml"
     ],
     "nst.com.my": [
       "https://www.nst.com.my/feed",
@@ -133,6 +148,9 @@
     "says.com": [
       "https://says.com/my/feed.xml",
       "https://says.com/my/rss"
+    ],
+    "seehua.com": [
+      "https://news.google.com/rss/search?q=site:seehua.com&hl=ms&gl=MY&ceid=MY:ms"
     ],
     "siakapkeli.my": [
       "https://siakapkeli.my/feed/"

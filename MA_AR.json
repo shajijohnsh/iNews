@@ -1,16 +1,121 @@
 {
   "country_code": "MA",
   "language_code": "AR",
-  "total_domains": 6,
-  "total_feeds": 11,
+  "total_domains": 65,
+  "total_feeds": 75,
   "feeds": {
     "2m.ma": [
       "https://2m.ma/ar/une.xml",
       "https://www.2m.ma/ar/une.xml/"
     ],
+    "agadir24.info": [
+      "https://agadir24.info/feed"
+    ],
+    "agora.ma": [
+      "https://agora.ma/feed/"
+    ],
+    "ahfir24.com": [
+      "https://www.ahfir24.com/feeds/posts/default",
+      "https://www.ahfir24.com/feeds/posts/default?alt=rss"
+    ],
+    "akhbar7.ma": [
+      "https://akhbar7.ma/feed"
+    ],
+    "akhbarona.com": [
+      "https://www.akhbarona.com/feed/index.rss"
+    ],
+    "al3omk.com": [
+      "https://al3omk.com/feed"
+    ],
+    "alakhbar.press.ma": [
+      "https://www.alakhbar.press.ma/feed"
+    ],
+    "alalam.ma": [
+      "https://www.alalam.ma/xml/atom.xml"
+    ],
+    "alittihad.info": [
+      "https://alittihad.info/feed/"
+    ],
+    "almassaa.com": [
+      "https://almassaa.com/feed/"
+    ],
+    "almountakhab.com": [
+      "https://www.almountakhab.com/feed"
+    ],
+    "altpresse.com": [
+      "https://altpresse.com/?feed=rss2",
+      "https://altpresse.com/?feed=comments-rss2"
+    ],
+    "alyaoum24.com": [
+      "https://news.google.com/rss/search?q=site:alyaoum24.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "anfaspress.com": [
+      "https://news.google.com/rss/search?q=site:anfaspress.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "ar.hibapress.com": [
+      "https://news.google.com/rss/search?q=site:ar.hibapress.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "ar.le360.ma": [
+      "https://news.google.com/rss/search?q=site:ar.le360.ma&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "atlasscoop.com": [
+      "https://www.atlasscoop.com/feed/"
+    ],
+    "bayanemarrakech.com": [
+      "https://www.bayanemarrakech.com/feed/"
+    ],
+    "bilwadeh.com": [
+      "https://www.bilwadeh.com/feed/"
+    ],
+    "bladionline.com": [
+      "https://bladionline.com/feed/"
+    ],
+    "blogs.aljazeera.net": [
+      "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"
+    ],
+    "canaltetouan.com": [
+      "https://canaltetouan.com/feed/"
+    ],
+    "casaoui.ma": [
+      "https://casaoui.ma/feed"
+    ],
+    "chtoukapress.com": [
+      "https://www.chtoukapress.com/feed/"
+    ],
+    "dalil-rif.com": [
+      "https://news.google.com/rss/search?q=site:dalil-rif.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "eljadida36.com": [
+      "https://www.eljadida36.com/feed/"
+    ],
+    "eljadidaexpress.ma": [
+      "https://www.eljadidaexpress.ma/feed"
+    ],
+    "febrayer.com": [
+      "https://news.google.com/rss/search?q=site:febrayer.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "fes24.com": [
+      "https://www.fes24.com/feed/"
+    ],
     "goud.ma": [
       "https://www.goud.ma/topics/%D8%A2%D8%B4-%D9%88%D8%A7%D9%82%D8%B9/feed/",
       "https://www.goud.ma/topics/%D8%AA%D8%A8%D8%B1%D9%83%D9%8A%D9%83/feed/"
+    ],
+    "halapress.com": [
+      "https://halapress.com/feed"
+    ],
+    "hespress.com": [
+      "https://www.hespress.com/feed"
+    ],
+    "hoceimacity.com": [
+      "https://hoceimacity.com/feed/"
+    ],
+    "laayoune.online": [
+      "https://www.laayoune.online/feeds/posts/default",
+      "https://www.laayoune.online/feeds/posts/default?alt=rss"
+    ],
+    "laayounenow.com": [
+      "https://laayounenow.com/feed/"
     ],
     "lallafatema.ma": [
       "https://lallafatema.ma/feed/",
@@ -20,12 +125,89 @@
     "lallafatima.ma": [
       "https://www.lallafatima.ma/feed/"
     ],
+    "larache24.net": [
+      "https://larache24.net/?feed=rss2",
+      "https://larache24.net/?feed=comments-rss2"
+    ],
+    "leconomiste.com": [
+      "https://news.google.com/rss/search?q=site:leconomiste.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "marrakech24.info": [
+      "https://www.marrakech24.info/feed"
+    ],
+    "marrakech7.com": [
+      "https://marrakech7.com/feed/"
+    ],
+    "marrakechalaan.com": [
+      "https://news.google.com/rss/search?q=site:marrakechalaan.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "medi1.com": [
+      "https://news.google.com/rss/search?q=site:medi1.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "meknespress.com": [
+      "https://news.google.com/rss/search?q=site:meknespress.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "middle-east-online.com": [
+      "https://middle-east-online.com/rss.xml"
+    ],
+    "nador24.com": [
+      "https://nador24.com/?feed=rss2"
+    ],
+    "nadorcity.com": [
+      "https://www.nadorcity.com/xml/syndication.rss",
+      "https://www.nadorcity.com/xml/atom.xml"
+    ],
+    "oujdacity.net": [
+      "https://www.oujdacity.net/feed"
+    ],
+    "presstetouan.com": [
+      "https://news.google.com/rss/search?q=site:presstetouan.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "radioaswat.ma": [
+      "https://radioaswat.ma/feed/"
+    ],
+    "riftoday.com": [
+      "https://riftoday.com/feed/"
+    ],
+    "rue20.com": [
+      "https://news.google.com/rss/search?q=site:rue20.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "safitoday.com": [
+      "https://www.safitoday.com/feed/"
+    ],
+    "soussplus.ma": [
+      "https://soussplus.ma/feed"
+    ],
+    "tanja7.com": [
+      "https://tanja7.com/feed/"
+    ],
+    "tanjanews.com": [
+      "https://tanjanews.com/feed"
+    ],
+    "tantan24.net": [
+      "https://tantan24.net/feed/"
+    ],
     "thevoice.ma": [
       "https://thevoice.ma/feed/"
+    ],
+    "usfpoujda.ma": [
+      "https://www.usfpoujda.ma/feed/"
     ],
     "www.goud.ma": [
       "https://www.goud.ma/topics/%D8%A2%D8%B4-%D9%88%D8%A7%D9%82%D8%B9/feed/",
       "https://www.goud.ma/topics/%D8%AA%D8%A8%D8%B1%D9%83%D9%8A%D9%83/feed/"
+    ],
+    "yabiladi.com": [
+      "https://news.google.com/rss/search?q=site:yabiladi.com&hl=ar&gl=MA&ceid=MA:ar"
+    ],
+    "zagoranews.com": [
+      "https://zagoranews.com/feed/"
+    ],
+    "zagorapress.com": [
+      "https://www.zagorapress.com/feed"
+    ],
+    "zoomnews.ma": [
+      "https://zoomnews.ma/feed/"
     ]
   }
 }

@@ -1,11 +1,18 @@
 {
   "country_code": "LK",
   "language_code": "EN",
-  "total_domains": 20,
-  "total_feeds": 24,
+  "total_domains": 36,
+  "total_feeds": 41,
   "feeds": {
     "adaderana.lk": [
       "https://adaderana.lk/rss.xml"
+    ],
+    "allaboutnewspapers.com": [
+      "https://allaboutnewspapers.com/feed/"
+    ],
+    "androidwedakarayo.com": [
+      "https://androidwedakarayo.com/feed.xml",
+      "https://androidwedakarayo.com/news-feed.xml"
     ],
     "brideandgroom.lk": [
       "https://brideandgroom.lk/feed/",
@@ -27,20 +34,44 @@
     "economynext.com": [
       "https://economynext.com/feed/"
     ],
+    "examiner.media": [
+      "https://www.examiner.media/rss/"
+    ],
     "exploresrilanka.lk": [
       "https://exploresrilanka.lk/feed/"
     ],
     "ft.lk": [
       "https://news.google.com/rss/search?q=site:ft.lk&hl=en&gl=LK&ceid=LK:en"
     ],
+    "himalmag.com": [
+      "https://www.himalmag.com/rss/"
+    ],
+    "ijnet.org": [
+      "https://news.google.com/rss/search?q=site:ijnet.org&hl=en&gl=LK&ceid=LK:en"
+    ],
     "island.lk": [
       "https://island.lk/feed/"
+    ],
+    "itn.lk": [
+      "https://itn.lk/sitemap.rss"
+    ],
+    "lakbimanews.lk": [
+      "https://lakbimanews.lk/feed/"
+    ],
+    "lankapuvath.lk": [
+      "https://news.google.com/rss/search?q=site:lankapuvath.lk&hl=si&gl=LK&ceid=LK:si"
+    ],
+    "lankaxpress.com": [
+      "https://news.google.com/rss/search?q=site:lankaxpress.com&hl=en&gl=LK&ceid=LK:en"
     ],
     "lmd.lk": [
       "https://lmd.lk/feed/"
     ],
     "mahamegha.lk": [
       "https://mahamegha.lk/feed/"
+    ],
+    "nation.lk": [
+      "https://news.google.com/rss/search?q=site:nation.lk&hl=en&gl=LK&ceid=LK:en"
     ],
     "navaliya.lk": [
       "https://www.navaliya.lk/feed/"
@@ -51,6 +82,9 @@
     "newswire.lk": [
       "https://www.newswire.lk/feed/"
     ],
+    "rupavahini.lk": [
+      "https://rupavahini.lk/feed/"
+    ],
     "sarasaviya.lk": [
       "https://sarasaviya.lk/feed/",
       "https://sarasaviya.lk/feed/atom/"
@@ -58,8 +92,23 @@
     "scientist.lk": [
       "https://scientist.lk/feed/"
     ],
+    "sinhala.news.lk": [
+      "https://news.google.com/rss/search?q=site:sinhala.news.lk&hl=si&gl=LK&ceid=LK:si"
+    ],
+    "slbc.lk": [
+      "https://news.google.com/rss/search?q=site:slbc.lk&hl=en&gl=LK&ceid=LK:en"
+    ],
+    "srilankamirror.com": [
+      "https://news.google.com/rss/search?q=site:srilankamirror.com&hl=en&gl=LK&ceid=LK:en"
+    ],
     "sundaytimes.lk": [
       "https://news.google.com/rss/search?q=site:sundaytimes.lk&hl=en&gl=LK&ceid=LK:en"
+    ],
+    "tamilmirror.lk": [
+      "https://news.google.com/rss/search?q=site:tamilmirror.lk&hl=ta&gl=LK&ceid=LK:ta"
+    ],
+    "theacademic.org": [
+      "https://theacademic.org/index.xml"
     ],
     "themorning.lk": [
       "https://news.google.com/rss/search?q=site:themorning.lk&hl=en&gl=LK&ceid=LK:en"

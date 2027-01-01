@@ -1,11 +1,14 @@
 {
   "country_code": "KZ",
   "language_code": "EN",
-  "total_domains": 32,
-  "total_feeds": 44,
+  "total_domains": 43,
+  "total_feeds": 55,
   "feeds": {
     "24.kz": [
       "https://24.kz/ru/news?format=feed"
+    ],
+    "31.kz": [
+      "https://news.google.com/rss/search?q=site:31.kz&hl=kk&gl=KZ&ceid=KZ:kk"
     ],
     "altainews.kz": [
       "https://altainews.kz/kz/rss.xml",
@@ -20,6 +23,9 @@
     ],
     "atr.kz": [
       "https://atr.kz/feed/"
+    ],
+    "baq.kz": [
+      "https://news.google.com/rss/search?q=site:baq.kz&hl=kk&gl=KZ&ceid=KZ:kk"
     ],
     "caravan.kz": [
       "https://www.caravan.kz/rss/rss.xml",
@@ -38,6 +44,9 @@
     "ekaraganda.kz": [
       "https://ekaraganda.kz/rss.php"
     ],
+    "inform.kz": [
+      "https://news.google.com/rss/search?q=site:inform.kz&hl=kk&gl=KZ&ceid=KZ:kk"
+    ],
     "informburo.kz": [
       "https://informburo.kz/rss/pubsubhubbub-feed.xml"
     ],
@@ -46,6 +55,15 @@
     ],
     "kapital.kz": [
       "https://kapital.kz/feed"
+    ],
+    "kaz.tengrinews.kz": [
+      "https://news.google.com/rss/search?q=site:kaz.tengrinews.kz&hl=kk&gl=KZ&ceid=KZ:kk"
+    ],
+    "kazakhstannews.net": [
+      "https://news.google.com/rss/search?q=site:kazakhstannews.net&hl=en&gl=KZ&ceid=KZ:en"
+    ],
+    "khabar.kz": [
+      "https://news.google.com/rss/search?q=site:khabar.kz&hl=kk&gl=KZ&ceid=KZ:kk"
     ],
     "kostanaytany.kz": [
       "https://kostanaytany.kz/feed/"
@@ -64,6 +82,9 @@
     ],
     "mgorod.kz": [
       "https://mgorod.kz/feed/news"
+    ],
+    "newsline.kz": [
+      "https://news.google.com/rss/search?q=site:newsline.kz&hl=en&gl=KZ&ceid=KZ:en"
     ],
     "ng.kz": [
       "https://ng.kz/api/rss",
@@ -86,12 +107,21 @@
     "otyrar.kz": [
       "https://otyrar.kz/feed/"
     ],
+    "petroleumjournal.kz": [
+      "https://news.google.com/rss/search?q=site:petroleumjournal.kz&hl=kk&gl=KZ&ceid=KZ:kk"
+    ],
+    "rferl.org": [
+      "https://www.rferl.org/api/"
+    ],
     "sports.kz": [
       "https://www.sports.kz/rss",
       "https://www.sports.kz/rss.php"
     ],
     "sputnik.kz": [
       "https://sputnik.kz/export/rss2/archive/index.xml"
+    ],
+    "stv-online.kz": [
+      "https://news.google.com/rss/search?q=site:stv-online.kz&hl=ru&gl=KZ&ceid=KZ:ru"
     ],
     "tengrinews.kz": [
       "https://tengrinews.kz/news.rss"
@@ -108,6 +138,9 @@
     "zakon.kz": [
       "https://www.zakon.kz/our/news/RSS.xml",
       "https://www.zakon.kz/rss/google_last_feed_producer.xml"
+    ],
+    "zhasalash.kz": [
+      "https://news.google.com/rss/search?q=site:zhasalash.kz&hl=kk&gl=KZ&ceid=KZ:kk"
     ],
     "zonakz.net": [
       "https://zonakz.net/feed/"

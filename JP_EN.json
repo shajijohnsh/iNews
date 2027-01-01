@@ -1,9 +1,24 @@
 {
   "country_code": "JP",
   "language_code": "EN",
-  "total_domains": 31,
-  "total_feeds": 75,
+  "total_domains": 108,
+  "total_feeds": 153,
   "feeds": {
+    "47news.jp": [
+      "https://news.google.com/rss/search?q=site:47news.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "agara.co.jp": [
+      "https://news.google.com/rss/search?q=site:agara.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "asagumo-news.com": [
+      "https://news.google.com/rss/search?q=site:asagumo-news.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "asia.nikkei.com": [
+      "https://news.google.com/rss/search?q=site:asia.nikkei.com&hl=en&gl=JP&ceid=JP:en"
+    ],
+    "bunkanews.jp": [
+      "https://news.google.com/rss/search?q=site:bunkanews.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "business.nikkei.com": [
       "https://business.nikkei.com/rss/all_nb.rdf",
       "https://business.nikkei.com/rss/sns/nb-x.rdf",
@@ -14,14 +29,29 @@
     "cho-animedia.jp": [
       "https://cho-animedia.jp/rss20/index.rdf"
     ],
+    "chugoku-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:chugoku-np.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "chukei-news.co.jp": [
+      "https://www.chukei-news.co.jp/feed/"
+    ],
     "corocoro.jp": [
       "https://corocoro.jp/feed/"
     ],
     "cure-net.com": [
       "https://cure-net.com/feed/"
     ],
+    "daily.co.jp": [
+      "https://news.google.com/rss/search?q=site:daily.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "dempa-times.co.jp": [
+      "https://news.google.com/rss/search?q=site:dempa-times.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
     "dengekibunko.jp": [
       "https://dengekibunko.jp/rss2.xml"
+    ],
+    "english.kyodonews.net": [
+      "https://news.google.com/rss/search?q=site:english.kyodonews.net&hl=en&gl=JP&ceid=JP:en"
     ],
     "facta.co.jp": [
       "https://facta.co.jp/feed/atom.xml"
@@ -31,6 +61,15 @@
       "https://www.famitsu.com/rss/category/fcom_anime.rdf",
       "https://www.famitsu.com/rss/category/fcom_game.rdf",
       "https://www.famitsu.com/rss/category/fcom_news_ps4.rdf"
+    ],
+    "gifu-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:gifu-np.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "hakodateshinbun.co.jp": [
+      "https://news.google.com/rss/search?q=site:hakodateshinbun.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "hello.hrmnx.site": [
+      "https://news.google.com/rss/search?q=site:hello.hrmnx.site&hl=en&gl=JP&ceid=JP:en"
     ],
     "hiraganatimes.com": [
       "https://hiraganatimes.com/feed"
@@ -42,6 +81,46 @@
       "https://hobby.dengeki.com/tag/gunpla-2/feed/",
       "https://hobby.dengeki.com/tag/moe_figure/feed/"
     ],
+    "hochi.co.jp": [
+      "https://news.google.com/rss/search?q=site:hochi.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "hokkaido-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:hokkaido-np.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "hokuroku.co.jp": [
+      "https://news.google.com/rss/search?q=site:hokuroku.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "hokuu.co.jp": [
+      "https://news.google.com/rss/search?q=site:hokuu.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "info.nissyoku.co.jp": [
+      "https://news.google.com/rss/search?q=site:info.nissyoku.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "iwaki-minpo.co.jp": [
+      "https://iwaki-minpo.co.jp/feed/"
+    ],
+    "iwate-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:iwate-np.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "iza.ne.jp": [
+      "https://news.google.com/rss/search?q=site:iza.ne.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "japan-forward.com": [
+      "https://japan-forward.com/feed/",
+      "https://japan-forward.com/sitemap.rss"
+    ],
+    "japan.stripes.com": [
+      "https://news.google.com/rss/search?q=site:japan.stripes.com&hl=en&gl=JP&ceid=JP:en"
+    ],
+    "japanindustrynews.com": [
+      "https://www.japanindustrynews.com/feed/"
+    ],
+    "japannews.yomiuri.co.jp": [
+      "https://news.google.com/rss/search?q=site:japannews.yomiuri.co.jp&hl=en&gl=JP&ceid=JP:en"
+    ],
+    "japanrubberweekly.com": [
+      "https://www.japanrubberweekly.com/feed/"
+    ],
     "japantimes.co.jp": [
       "https://www.japantimes.co.jp/news/feed/",
       "https://www.japantimes.co.jp/news/asia-pacific/feed/",
@@ -52,17 +131,47 @@
       "https://www.japantimes.co.jp/culture/feed/",
       "https://www.japantimes.co.jp/feed"
     ],
+    "japantoday.com": [
+      "https://japantoday.com/feed"
+    ],
+    "jiji.co.jp": [
+      "https://news.google.com/rss/search?q=site:jiji.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
     "jisin.jp": [
       "https://jisin.jp/feed/"
     ],
     "jj-jj.net": [
       "https://jj-jj.net/feed/"
     ],
+    "jomo-news.co.jp": [
+      "https://news.google.com/rss/search?q=site:jomo-news.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "jp.ibtimes.com": [
+      "https://jp.ibtimes.com/rss"
+    ],
+    "kahoku.co.jp": [
+      "https://news.google.com/rss/search?q=site:kahoku.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "kankyo-news.co.jp": [
+      "https://news.google.com/rss/search?q=site:kankyo-news.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "kochinews.co.jp": [
+      "https://news.google.com/rss/search?q=site:kochinews.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "komei.or.jp": [
+      "https://news.google.com/rss/search?q=site:komei.or.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "kyodonews.jp": [
+      "https://news.google.com/rss/search?q=site:kyodonews.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
     "kyotojournal.org": [
       "https://kyotojournal.org/feed/"
     ],
     "magazineworld.jp": [
       "https://magazineworld.jp/feed/"
+    ],
+    "media-ir.com": [
+      "https://news.google.com/rss/search?q=site:media-ir.com&hl=zh&gl=JP&ceid=JP:zh"
     ],
     "mensnonno.jp": [
       "https://www.mensnonno.jp/news/feed/",
@@ -74,8 +183,59 @@
       "https://metropolisjapan.com/dining/feed/",
       "https://metropolisjapan.com/feed/"
     ],
+    "minpo.jp": [
+      "https://news.google.com/rss/search?q=site:minpo.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "minyu-net.com": [
+      "https://news.google.com/rss/search?q=site:minyu-net.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "moderntokyotimes.com": [
+      "https://moderntokyotimes.com/feed/"
+    ],
+    "mynewsjapan.com": [
+      "https://news.google.com/rss/search?q=site:mynewsjapan.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "nagano-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:nagano-np.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "nagasaki-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:nagasaki-np.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "nara-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:nara-np.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "nca.or.jp": [
+      "https://news.google.com/rss/search?q=site:nca.or.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
     "ndw.jp": [
       "https://www.ndw.jp/feed/"
+    ],
+    "news-postseven.com": [
+      "https://news.google.com/rss/search?q=site:news-postseven.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "news.livedoor.com": [
+      "https://news.google.com/rss/search?q=site:news.livedoor.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "news.nicovideo.jp": [
+      "https://news.google.com/rss/search?q=site:news.nicovideo.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "news.ntv.co.jp": [
+      "https://news.google.com/rss/search?q=site:news.ntv.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "newsonjapan.com": [
+      "https://newsonjapan.com/html/newsdesk/rss/index.xml"
+    ],
+    "niigata-nippo.co.jp": [
+      "https://news.google.com/rss/search?q=site:niigata-nippo.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "nikkei.com": [
+      "https://news.google.com/rss/search?q=site:nikkei.com&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "nippon.com": [
+      "https://news.google.com/rss/search?q=site:nippon.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "nnn.co.jp": [
+      "https://news.google.com/rss/search?q=site:nnn.co.jp&hl=ja&gl=JP&ceid=JP:ja"
     ],
     "number.bunshun.jp": [
       "https://number.bunshun.jp/list/rsssports"
@@ -90,6 +250,15 @@
       "https://oggi.jp/author/blog/asanorie/feed",
       "https://oggi.jp/author/blog/onomiki/feed"
     ],
+    "oita-press.co.jp": [
+      "https://news.google.com/rss/search?q=site:oita-press.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "okinawa.stripes.com": [
+      "https://news.google.com/rss/search?q=site:okinawa.stripes.com&hl=en&gl=JP&ceid=JP:en"
+    ],
+    "originalnews.nico": [
+      "https://news.google.com/rss/search?q=site:originalnews.nico&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "outdoorjapan.com": [
       "https://www.outdoorjapan.com/feed/"
     ],
@@ -100,17 +269,65 @@
     "sabra.jp": [
       "https://sabra.jp/xml/top/news.xml"
     ],
+    "saga-s.co.jp": [
+      "https://news.google.com/rss/search?q=site:saga-s.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "saitama-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:saitama-np.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "sanin-chuo.co.jp": [
+      "https://news.google.com/rss/search?q=site:sanin-chuo.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "sannichi.co.jp": [
+      "https://news.google.com/rss/search?q=site:sannichi.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "sanyonews.jp": [
+      "https://news.google.com/rss/search?q=site:sanyonews.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "shift.jp.org": [
       "https://www.shift.jp.org/en/feed/"
     ],
     "shonenmagazine.com": [
       "https://shonenmagazine.com/top/feed/"
     ],
+    "sponichi.co.jp": [
+      "https://news.google.com/rss/search?q=site:sponichi.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "suikei.co.jp": [
+      "https://news.google.com/rss/search?q=site:suikei.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "suisantimes.co.jp": [
+      "https://news.google.com/rss/search?q=site:suisantimes.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "tokachi.co.jp": [
+      "https://news.google.com/rss/search?q=site:tokachi.co.jp&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "tokyo-np.co.jp": [
+      "https://news.google.com/rss/search?q=site:tokyo-np.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "tokyominpo.com": [
+      "https://news.google.com/rss/search?q=site:tokyominpo.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "tokyoweekender.com": [
       "https://www.tokyoweekender.com/feed/"
     ],
+    "tomamin.co.jp": [
+      "https://news.google.com/rss/search?q=site:tomamin.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "topics.or.jp": [
+      "https://news.google.com/rss/search?q=site:topics.or.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "toyokeizai.net": [
       "https://toyokeizai.net/list/feed/rss"
+    ],
+    "tv-tokyo.co.jp": [
+      "https://news.google.com/rss/search?q=site:tv-tokyo.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "ubenippo.co.jp": [
+      "https://news.google.com/rss/search?q=site:ubenippo.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "unseen-japan.com": [
+      "https://unseen-japan.com/feed/"
     ],
     "web-ace.jp": [
       "https://web-ace.jp/tmca/feed/rss/2000027/",
@@ -118,6 +335,12 @@
       "https://web-ace.jp/youngaceup/feed/rss/1000013/",
       "https://web-ace.jp/youngaceup/feed/rss/1000086/",
       "https://web-ace.jp/youngaceup/feed/rss/1000183/"
+    ],
+    "web-japan.org": [
+      "https://news.google.com/rss/search?q=site:web-japan.org&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "webun.jp": [
+      "https://news.google.com/rss/search?q=site:webun.jp&hl=ja&gl=JP&ceid=JP:ja"
     ],
     "wjn.jp": [
       "https://wjn.jp/feed/"
@@ -135,11 +358,20 @@
       "https://xtech.nikkei.com/rss/xtech-ene.rdf",
       "https://xtech.nikkei.com/rss/xtech-hlth.rdf"
     ],
+    "yamagata-np.jp": [
+      "https://news.google.com/rss/search?q=site:yamagata-np.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "younganimal.com": [
       "https://younganimal.com/series/f68f676b354d4/rss",
       "https://younganimal.com/series/423d7471396e9/rss",
       "https://younganimal.com/series/5194e06f961ab/rss",
       "https://younganimal.com/series/f86488b27e3f9/rss"
+    ],
+    "yukan-daily.co.jp": [
+      "https://news.google.com/rss/search?q=site:yukan-daily.co.jp&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "zakzak.co.jp": [
+      "https://news.google.com/rss/search?q=site:zakzak.co.jp&hl=ja&gl=JP&ceid=JP:ja"
     ]
   }
 }

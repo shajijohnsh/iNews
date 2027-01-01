@@ -1,9 +1,12 @@
 {
   "country_code": "JP",
   "language_code": "JA",
-  "total_domains": 537,
-  "total_feeds": 1409,
+  "total_domains": 594,
+  "total_feeds": 1475,
   "feeds": {
+    "373news.com": [
+      "https://news.google.com/rss/search?q=site:373news.com&hl=zh&gl=JP&ceid=JP:zh"
+    ],
     "3goo.co.jp": [
       "https://3goo.co.jp/feed/"
     ],
@@ -16,6 +19,9 @@
       "https://www.4gamer.net/rss/all_series.xml",
       "https://www.4gamer.net/rss/all_onlinegame.xml",
       "https://www.4gamer.net/rss/news_topics.xml"
+    ],
+    "access-journal.jp": [
+      "https://access-journal.jp/feed"
     ],
     "advertimes.com": [
       "https://www.advertimes.com/news/advertisement/feed/",
@@ -38,6 +44,9 @@
     "alterna.co.jp": [
       "https://www.alterna.co.jp/feed/"
     ],
+    "amamishimbun.co.jp": [
+      "https://amamishimbun.co.jp/feed/"
+    ],
     "ananweb.jp": [
       "https://ananweb.jp/feed",
       "https://api.ananweb.jp/feed"
@@ -50,6 +59,15 @@
     ],
     "arabnews.jp": [
       "https://www.arabnews.jp/feed/"
+    ],
+    "arctimes.com": [
+      "https://arctimes.com/feed/"
+    ],
+    "asahi.com": [
+      "https://news.google.com/rss/search?q=site:asahi.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "asahikawa-np.com": [
+      "https://www.asahikawa-np.com/feed/"
     ],
     "ascii.jp": [
       "https://ascii.jp/mac/rss.xml",
@@ -141,6 +159,15 @@
       "https://blogs.itmedia.co.jp/fujipiero/index.rdf",
       "https://blogs.itmedia.co.jp/ito_takafumi/index.rdf"
     ],
+    "bonichi.com": [
+      "https://news.google.com/rss/search?q=site:bonichi.com&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "boueinews.com": [
+      "https://news.google.com/rss/search?q=site:boueinews.com&hl=zh&gl=JP&ceid=JP:zh"
+    ],
+    "bucchake-housing.co.jp": [
+      "https://bucchake-housing.co.jp/feed/"
+    ],
     "bunshun.jp": [
       "https://bunshun.jp/list/feed/rss"
     ],
@@ -186,8 +213,14 @@
       "https://www.chainalysis.com/blog/tag/blanche-memo/feed/",
       "https://www.chainalysis.com/blog/tag/chainalysis/feed/"
     ],
+    "chosyu-journal.jp": [
+      "https://www.chosyu-journal.jp/feed"
+    ],
     "christianpress.jp": [
       "https://christianpress.jp/feed/"
+    ],
+    "christiantoday.co.jp": [
+      "https://www.christiantoday.co.jp/rss/articles/topnews/all.rss"
     ],
     "chuden.co.jp": [
       "https://www.chuden.co.jp/rss/topics.xml",
@@ -307,6 +340,12 @@
     "d5jbsor3m9rwa.cloudfront.net": [
       "https://d5jbsor3m9rwa.cloudfront.net/RSS.rdf?v=1748600643"
     ],
+    "dailysunny.com": [
+      "https://www.dailysunny.com/feed/"
+    ],
+    "dengekionline.com": [
+      "https://news.google.com/rss/search?q=site:dengekionline.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "dentsu.co.jp": [
       "https://www.dentsu.co.jp/news/index.xml",
       "https://www.dentsu.co.jp/news/release/index.xml",
@@ -393,6 +432,9 @@
       "https://www.eisai.co.jp/irupdate/index.rdf",
       "https://www.eisai.co.jp/update/index.rdf"
     ],
+    "ejapion.com": [
+      "https://news.google.com/rss/search?q=site:ejapion.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "ele-king.net": [
       "https://www.ele-king.net/atom.xml"
     ],
@@ -468,6 +510,9 @@
       "https://feeds.eiga.com/eiga_present",
       "https://feeds.eiga.com/eiga_whatsnew"
     ],
+    "feeds.feedburner.com": [
+      "http://feeds.feedburner.com/SdJapan"
+    ],
     "feeds.japan.zdnet.com": [
       "http://feeds.japan.zdnet.com/rss/zdnet/all.rdf"
     ],
@@ -495,6 +540,12 @@
     "fudge.jp": [
       "https://fudge.jp/feed/",
       "https://fudge.jp/onkul/feed/"
+    ],
+    "fukuishimbun.co.jp": [
+      "https://www.fukuishimbun.co.jp/list/feed/rss"
+    ],
+    "full-count.jp": [
+      "https://full-count.jp/feed/"
     ],
     "game.watch.impress.co.jp": [
       "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf"
@@ -571,12 +622,19 @@
     "hamakei.com": [
       "http://www.hamakei.com/rss.xml"
     ],
+    "hamusoku.com": [
+      "https://hamusoku.com/index.rdf",
+      "https://hamusoku.com/atom.xml"
+    ],
     "healthcare.konicaminolta.us": [
       "https://healthcare.konicaminolta.us/feed/"
     ],
     "hgpi.org": [
       "https://hgpi.org/feed",
       "https://hgpi.org/feed/atom"
+    ],
+    "hiphopnewscs.jp": [
+      "https://hiphopnewscs.jp/feed/"
     ],
     "hitachi.co.jp": [
       "https://www.hitachi.co.jp/IR/rss/topics.xml",
@@ -651,6 +709,10 @@
       "https://www.itochu.co.jp/ja/news/press/index.xml",
       "https://www.itochu.co.jp/ja/whats_new/index.xml"
     ],
+    "j-cast.com": [
+      "https://www.j-cast.com/atom.xml",
+      "https://www.j-cast.com/index.xml"
+    ],
     "j-wave.co.jp": [
       "https://www.j-wave.co.jp/rss/index.rdf",
       "https://www.j-wave.co.jp/blog/editorsnote/index.rdf",
@@ -676,9 +738,16 @@
       "http://feed.japan.zdnet.com/rss/blog/google/index.rdf",
       "http://feed.japan.zdnet.com/rss/blog/got/index.rdf"
     ],
+    "japanmetal.com": [
+      "https://www.japanmetal.com/feed"
+    ],
     "jbpress.ismedia.jp": [
       "https://jbpress.ismedia.jp/list/feed/rss",
       "https://jbpress.ismedia.jp/list/feed/rss4jdir"
+    ],
+    "jcp.or.jp": [
+      "https://www.jcp.or.jp/feed/",
+      "https://www.jcp.or.jp/rss/"
     ],
     "jetro.go.jp": [
       "https://www.jetro.go.jp/rss/news.xml",
@@ -703,6 +772,9 @@
     "jiji.com": [
       "https://www.jiji.com/jc/rdf?p=eqa&g=news&f=1",
       "https://www.jiji.com/rss/ranking.rdf"
+    ],
+    "jinacoin.ne.jp": [
+      "https://jinacoin.ne.jp/feed/"
     ],
     "jisin.jp": [
       "https://jisin.jp/feed/"
@@ -750,10 +822,16 @@
     "jwing.net": [
       "https://www.jwing.net/feed"
     ],
+    "jxpress.net": [
+      "https://jxpress.net/feed/"
+    ],
     "kahoku.news": [
       "https://kahoku.news/rss/general/%E5%AE%AE%E5%9F%8E",
       "https://kahoku.news/rss/general/%E5%BA%83%E5%9F%9F",
       "https://kahoku.news/rss/general/%E6%9D%B1%E5%8C%97%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%EF%BC%88%E5%9C%B0%E5%9F%9F%E5%88%A5%EF%BC%89"
+    ],
+    "kai-you.net": [
+      "https://kai-you.net/contents/feed.rss"
     ],
     "kanaloco.jp": [
       "https://www.kanaloco.jp/rss2.xml"
@@ -767,6 +845,9 @@
     ],
     "karatedo.co.jp": [
       "https://www.karatedo.co.jp/feed"
+    ],
+    "keiba-ace.jp": [
+      "https://keiba-ace.jp/rss2.xml"
     ],
     "keidanren.or.jp": [
       "http://www.keidanren.or.jp/shinchaku.rdf"
@@ -809,8 +890,14 @@
       "https://www.kumamoto-u.ac.jp/atom.xml",
       "https://www.kumamoto-u.ac.jp/rss.xml"
     ],
+    "kumanichi.com": [
+      "https://kumanichi.com/rss.xml"
+    ],
     "kurukura.jp": [
       "https://kurukura.jp/feed/"
+    ],
+    "kushironews.jp": [
+      "https://kushironews.jp/feed/"
     ],
     "kwansei.ac.jp": [
       "https://www.kwansei.ac.jp/index.html/rss2.xml"
@@ -860,6 +947,9 @@
       "https://mag.tecture.jp/product/feed/",
       "https://mag.tecture.jp/project/feed/"
     ],
+    "mag2.com": [
+      "https://news.google.com/rss/search?q=site:mag2.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
     "magazine.tunecore.co.jp": [
       "https://magazine.tunecore.co.jp/?feed=magazine&type=all"
     ],
@@ -908,6 +998,9 @@
       "https://minkabu.jp/blogs/293080/feed.xml",
       "https://minkabu.jp/blogs/352545/feed.xml"
     ],
+    "minyu.online": [
+      "https://minyu.online/feed/"
+    ],
     "mirai-ra.jp": [
       "https://www.mirai-ra.jp/feed/"
     ],
@@ -920,6 +1013,9 @@
       "https://www.mitsuifudosan.co.jp/rss/news_rss.xml",
       "https://www.mitsuifudosan.co.jp/corporate/ir/rss/irnews_rss.xml"
     ],
+    "miyakomainichi.com": [
+      "https://www.miyakomainichi.com/feed/"
+    ],
     "mlit.go.jp": [
       "https://www.mlit.go.jp/index.rdf",
       "https://www.mlit.go.jp/kankocho/topics.rdf",
@@ -928,6 +1024,10 @@
       "https://www.mlit.go.jp/kankocho/press.rdf",
       "https://www.mlit.go.jp/kankocho/whatsnew.rdf",
       "https://www.mlit.go.jp/pressrelease.rdf"
+    ],
+    "moguravr.com": [
+      "https://www.moguravr.com/feed/",
+      "https://www.moguravr.com/feed/atom/"
     ],
     "monoist.itmedia.co.jp": [
       "https://rss.itmedia.co.jp/rss/2.0/mn_fa.xml",
@@ -944,6 +1044,13 @@
     ],
     "musicman.co.jp": [
       "https://www.musicman.co.jp/feed"
+    ],
+    "naigaitimes.com": [
+      "https://news.google.com/rss/search?q=site:naigaitimes.com&hl=ja&gl=JP&ceid=JP:ja"
+    ],
+    "nankainn.com": [
+      "https://www.nankainn.com/feed/",
+      "https://www.nankainn.com/rss"
     ],
     "natalie.mu": [
       "https://natalie.mu/comic/feed/news",
@@ -1007,6 +1114,9 @@
       "https://blog.goo.ne.jp/ushizo1222/index.rdf",
       "https://blog.goo.ne.jp/macaronteaparty/index.rdf"
     ],
+    "news.gunosy.com": [
+      "https://news.gunosy.com/rss"
+    ],
     "news.j-wave.co.jp": [
       "https://news.j-wave.co.jp/atom.xml",
       "https://news.j-wave.co.jp/index.rdf"
@@ -1046,6 +1156,9 @@
     ],
     "newscast.jp": [
       "https://newscast.jp/rss"
+    ],
+    "newspicks.com": [
+      "https://news.google.com/rss/search?q=site:newspicks.com&hl=ja&gl=JP&ceid=JP:ja"
     ],
     "newsroom.kddi.com": [
       "https://newsroom.kddi.com/news/newsrelease.xml"
@@ -1107,6 +1220,9 @@
       "https://nme-jp.com/feed/",
       "https://nme-jp.com/blogs/feed/"
     ],
+    "note.tokyo-sports.co.jp": [
+      "https://note.tokyo-sports.co.jp/rss"
+    ],
     "nylon.jp": [
       "https://www.nylon.jp/feed/",
       "https://www.nylon.jp/blog/aika/?feed=rss2",
@@ -1129,6 +1245,9 @@
     ],
     "p.nikkansports.com": [
       "https://p.nikkansports.com/goku-uma/rss/atom.xml"
+    ],
+    "panora.tokyo": [
+      "https://panora.tokyo/feed"
     ],
     "paymentnavi.com": [
       "https://paymentnavi.com/feed"
@@ -1281,6 +1400,9 @@
       "https://www.roomie.jp/rkfeature/kogure-hideko/feed/",
       "https://www.roomie.jp/tags/recipe/feed/"
     ],
+    "rss.asahi.com": [
+      "http://rss.asahi.com/rss/asahi/newsheadlines.rdf"
+    ],
     "rss.itmedia.co.jp": [
       "https://rss.itmedia.co.jp/rss/2.0/topstory.xml",
       "https://rss.itmedia.co.jp/rss/1.0/plusd.xml",
@@ -1300,12 +1422,19 @@
       "https://www.ryoko-net.co.jp/?feed=rss2",
       "https://www.ryoko-net.co.jp/?feed=comments-rss2"
     ],
+    "ryoutan.co.jp": [
+      "https://www.ryoutan.co.jp/feature/feed/rss10/",
+      "https://www.ryoutan.co.jp/fishing/feed/rss10/"
+    ],
     "ryukyushimpo.jp": [
       "https://ryukyushimpo.jp/feed",
       "https://ryukyushimpo.jp/feed.xml"
     ],
     "saitama-u.ac.jp": [
       "https://www.saitama-u.ac.jp/info_archives/feed.rss"
+    ],
+    "sakigake.jp": [
+      "https://feeds.feedburner.com/akita_news"
     ],
     "scienceportal.jst.go.jp": [
       "https://scienceportal.jst.go.jp/newsflash/feed/",
@@ -1323,8 +1452,19 @@
     "shiga-u.ac.jp": [
       "https://www.shiga-u.ac.jp/feed/"
     ],
+    "shikoku-np.co.jp": [
+      "http://rss.shikoku-np.co.jp/rss/flash.aspx",
+      "http://rss.shikoku-np.co.jp/rss/national_main.aspx"
+    ],
+    "shimanenichinichi.co.jp": [
+      "https://www.shimanenichinichi.co.jp/feed/"
+    ],
     "shimotsuke.co.jp": [
       "https://www.shimotsuke.co.jp/list/feed/rss"
+    ],
+    "shonai-nippo.co.jp": [
+      "http://www.shonai-nippo.co.jp/rss/news.rdf",
+      "http://www.shonai-nippo.co.jp/rss/news.xml"
     ],
     "shonanjin.com": [
       "https://shonanjin.com/feed/"
@@ -1397,6 +1537,9 @@
     "storks.jp": [
       "https://www.storks.jp/RSS.rdf"
     ],
+    "suisan.jp": [
+      "https://suisan.jp/feed"
+    ],
     "sumida.goguynet.jp": [
       "https://sumida.goguynet.jp/feed/"
     ],
@@ -1412,6 +1555,9 @@
     ],
     "sysmex.co.jp": [
       "https://www.sysmex.co.jp/news.xml"
+    ],
+    "tanko.co.jp": [
+      "https://tanko.co.jp/feed/"
     ],
     "technologyreview.jp": [
       "https://www.technologyreview.jp/feed/"
@@ -1446,6 +1592,9 @@
     "tokyofrontline.com": [
       "https://tokyofrontline.com/feed"
     ],
+    "toonippo.co.jp": [
+      "https://www.toonippo.co.jp/list/feed/rss"
+    ],
     "topics.smt.docomo.ne.jp": [
       "https://topics.smt.docomo.ne.jp/rss/topics_all.xml",
       "https://topics.smt.docomo.ne.jp/rss/topics_business.xml",
@@ -1466,6 +1615,9 @@
     ],
     "townnews.co.jp": [
       "https://www.townnews.co.jp/index.xml"
+    ],
+    "toyama.hokkoku.co.jp": [
+      "https://www.hokkoku.co.jp/list/feed/rss"
     ],
     "toyo.ac.jp": [
       "https://www.toyo.ac.jp/ja-JP/RSSFeads/RSS/"
@@ -1495,6 +1647,9 @@
     "tsukuba.ac.jp": [
       "https://www.tsukuba.ac.jp/events/feed"
     ],
+    "tsuyamaasahi.co.jp": [
+      "https://tsuyamaasahi.co.jp/feed/"
+    ],
     "tvcnews.tv": [
       "https://www.tvcnews.tv/feed/"
     ],
@@ -1510,6 +1665,9 @@
     "uchubiz.com": [
       "http://uchubiz.com/feed/"
     ],
+    "umanity.jp": [
+      "https://umanity.jp/sitemap/rss.xml"
+    ],
     "unesco-sdgs.mext.go.jp": [
       "https://unesco-sdgs.mext.go.jp/feed"
     ],
@@ -1519,6 +1677,9 @@
     "ure.pia.co.jp": [
       "https://ure.pia.co.jp/list/rss",
       "https://ure.pia.co.jp/list/rss?category=report_12"
+    ],
+    "watch.impress.co.jp": [
+      "https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf"
     ],
     "weathernews.jp": [
       "http://weathernews.jp/ch/gunosy/article.rss"
@@ -1543,6 +1704,9 @@
       "https://www.weekend-kanazawa.com/feed",
       "https://www.weekend-kanazawa.com/rss"
     ],
+    "weeklybcn.com": [
+      "https://www.weeklybcn.com/rss/xml/"
+    ],
     "wired.jp": [
       "https://wired.jp/feed/rss",
       "https://wired.jp/rssfeeder/"
@@ -1552,6 +1716,9 @@
     ],
     "work-master.net": [
       "https://www.work-master.net/feed"
+    ],
+    "worldtimes.co.jp": [
+      "https://www.worldtimes.co.jp/feed/"
     ],
     "wwdjapan.com": [
       "https://www.wwdjapan.com/feed",
@@ -2477,11 +2644,24 @@
     "xtrend.nikkei.com": [
       "https://xtrend.nikkei.com/rss/index.rdf"
     ],
+    "y-mainichi.co.jp": [
+      "https://www.y-mainichi.co.jp/feed"
+    ],
+    "yaeyama-nippo.co.jp": [
+      "https://www.yaeyama-nippo.co.jp/feed"
+    ],
     "yamatogokoro.jp": [
       "https://yamatogokoro.jp/feed/"
     ],
     "yomiuri.co.jp": [
       "http://www.yomiuri.co.jp/adv/chuo/rss.xml"
+    ],
+    "yurinavi.com": [
+      "https://yurinavi.com/feed/"
+    ],
+    "zaikei.co.jp": [
+      "https://www.zaikei.co.jp/rss/main.xml",
+      "https://www.zaikei.co.jp/rss/latest.xml"
     ],
     "zenginkyo.or.jp": [
       "https://www.zenginkyo.or.jp/topic/rss/",

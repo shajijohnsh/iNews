@@ -2,7 +2,11 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "NL",
-  "total_domains": 0,
-  "total_feeds": 0,
-  "feeds": {}
+  "total_domains": 1,
+  "total_feeds": 1,
+  "feeds": {
+    "easternmirrornagaland.com": [
+      "https://news.google.com/rss/search?q=site:easternmirrornagaland.com&hl=en&gl=IN&ceid=IN:en"
+    ]
+  }
 }

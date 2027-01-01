@@ -1,11 +1,68 @@
 {
   "country_code": "IQ",
   "language_code": "EN",
-  "total_domains": 1,
-  "total_feeds": 1,
+  "total_domains": 20,
+  "total_feeds": 20,
   "feeds": {
+    "almadapaper.net": [
+      "https://news.google.com/rss/search?q=site:almadapaper.net&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "alsharqiya.com": [
+      "https://news.google.com/rss/search?q=site:alsharqiya.com&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "azzaman.com": [
+      "https://news.google.com/rss/search?q=site:azzaman.com&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "daraddustour.com": [
+      "https://www.daraddustour.com/feed/"
+    ],
+    "faceiraq.org": [
+      "https://news.google.com/rss/search?q=site:faceiraq.org&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "imn.iq": [
+      "https://news.google.com/rss/search?q=site:imn.iq&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "iraq-businessnews.com": [
+      "https://www.iraq-businessnews.com/feed/"
+    ],
+    "iraqdailyjournal.com": [
+      "https://news.google.com/rss/search?q=site:iraqdailyjournal.com&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "iraqdirectory.com": [
+      "https://www.iraqdirectory.com/rss/latestnews.xml"
+    ],
     "iraqoilreport.com": [
       "https://www.iraqoilreport.com/feed/"
+    ],
+    "kitabat.com": [
+      "https://news.google.com/rss/search?q=site:kitabat.com&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "kurdiu.org": [
+      "https://news.google.com/rss/search?q=site:kurdiu.org&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "mangish.net": [
+      "https://news.google.com/rss/search?q=site:mangish.net&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "mustaqila.com": [
+      "https://news.google.com/rss/search?q=site:mustaqila.com&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "nasiriyah.org": [
+      "https://news.google.com/rss/search?q=site:nasiriyah.org&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "onlinenewspapers.com": [
+      "https://news.google.com/rss/search?q=site:onlinenewspapers.com&hl=en&gl=IQ&ceid=IQ:en"
+    ],
+    "pukmedia.com": [
+      "https://news.google.com/rss/search?q=site:pukmedia.com&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "rferl.org": [
+      "https://www.rferl.org/api/"
+    ],
+    "rudaw.net": [
+      "https://news.google.com/rss/search?q=site:rudaw.net&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "wna-news.com": [
+      "https://news.google.com/rss/search?q=site:wna-news.com&hl=ar&gl=IQ&ceid=IQ:ar"
     ]
   }
 }

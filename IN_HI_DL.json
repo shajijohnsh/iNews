@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "HI",
   "state_code": "DL",
-  "total_domains": 48,
-  "total_feeds": 65,
+  "total_domains": 51,
+  "total_feeds": 68,
   "feeds": {
     "aalmiakhbar.com": [
       "https://aalmiakhbar.com/feed",
@@ -104,6 +104,9 @@
       "https://panchjanya.com/feed/",
       "https://panchjanya.com/web-stories/feed/"
     ],
+    "parichaytimes.com": [
+      "https://parichaytimes.com/feed/"
+    ],
     "peoplesupdate.com": [
       "https://peoplesupdate.com/feed.xml"
     ],
@@ -113,6 +116,9 @@
     "pravakta.com": [
       "https://www.pravakta.com/homepage-fast-news/feed/",
       "https://www.pravakta.com/feed/"
+    ],
+    "rashtriyasahara.com": [
+      "https://rashtriyasahara.com/feed/"
     ],
     "royalbulletin.in": [
       "https://royalbulletin.in/rss"
@@ -162,6 +168,9 @@
     "uttamhindu.com": [
       "https://www.uttamhindu.com/feed/",
       "https://www.uttamhindu.com/feed/atom/"
+    ],
+    "virarjun.com": [
+      "https://news.google.com/rss/search?q=site:virarjun.com&hl=hi&gl=IN&ceid=IN:hi"
     ],
     "yashbharat.com": [
       "https://www.yashbharat.com/feed/"

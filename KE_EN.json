@@ -1,8 +1,8 @@
 {
   "country_code": "KE",
   "language_code": "EN",
-  "total_domains": 74,
-  "total_feeds": 235,
+  "total_domains": 100,
+  "total_feeds": 262,
   "feeds": {
     "africanexponent.com": [
       "https://www.africanexponent.com/rss/",
@@ -16,6 +16,9 @@
     ],
     "amnestykenya.org": [
       "https://www.amnestykenya.org/feed/"
+    ],
+    "api.semanticscholar.org": [
+      "https://news.google.com/rss/search?q=site:api.semanticscholar.org&hl=en&gl=KE&ceid=KE:en"
     ],
     "biznakenya.com": [
       "https://biznakenya.com/feed/"
@@ -45,10 +48,16 @@
       "https://www.bu.edu/articles/2021/celebrate-pride-month-with-these-books-podcasts-movies-and-tv-shows/feed/",
       "https://www.bu.edu/articles/2021/solange-hackshaw-creator-of-blog-podcast-for-bipoc-students-navigating-their-20s/feed/"
     ],
+    "businessdailyafrica.com": [
+      "https://www.businessdailyafrica.com/bd/rss.xml"
+    ],
     "capitalfm.co.ke": [
       "https://www.capitalfm.co.ke/news/feed/",
       "http://www.capitalfm.co.ke/business/feed/",
       "http://www.capitalfm.co.ke/lifestyle/feed/"
+    ],
+    "citizen.digital": [
+      "https://citizen.digital/feed.xml"
     ],
     "commerceandindustry.co.ke": [
       "https://www.commerceandindustry.co.ke/index.php/feed/"
@@ -58,6 +67,9 @@
     ],
     "constructionreviewonline.com": [
       "https://constructionreviewonline.com/feed/"
+    ],
+    "crl.edu": [
+      "https://www.crl.edu/rss.xml"
     ],
     "eawildlife.org": [
       "https://eawildlife.org/feed/"
@@ -76,8 +88,17 @@
     "feeds.eonline.com": [
       "http://feeds.eonline.com/eonline/uk/topstories"
     ],
+    "freedomhouse.org": [
+      "https://freedomhouse.org/rss.xml"
+    ],
     "fundsforngos.org": [
       "https://www.fundsforngos.org/feed/"
+    ],
+    "ghafla.co.ke": [
+      "https://www.ghafla.co.ke/feed/"
+    ],
+    "ghafla.com": [
+      "https://news.google.com/rss/search?q=site:ghafla.com&hl=en&gl=KE&ceid=KE:en"
     ],
     "ilo.org": [
       "https://www.ilo.org/global/rss-feeds/news/lang--en/index.htm",
@@ -98,11 +119,33 @@
     "ke.usembassy.gov": [
       "https://ke.usembassy.gov/feed/"
     ],
+    "kenya-today.com": [
+      "https://kenya-today.com/feed/"
+    ],
+    "kenyabuzz.com": [
+      "https://news.google.com/rss/search?q=site:kenyabuzz.com&hl=en&gl=KE&ceid=KE:en"
+    ],
+    "kenyadailynews.com": [
+      "https://news.google.com/rss/search?q=site:kenyadailynews.com&hl=en&gl=KE&ceid=KE:en"
+    ],
+    "kenyamoja.com": [
+      "https://news.google.com/rss/search?q=site:kenyamoja.com&hl=en&gl=KE&ceid=KE:en"
+    ],
+    "kenyan-post.com": [
+      "https://www.kenyan-post.com/feeds/posts/default",
+      "https://www.kenyan-post.com/feeds/posts/default?alt=rss"
+    ],
     "kenyanews.go.ke": [
       "https://www.kenyanews.go.ke/feed/"
     ],
+    "kenyanews.net": [
+      "https://news.google.com/rss/search?q=site:kenyanews.net&hl=en&gl=KE&ceid=KE:en"
+    ],
     "kenyankitchen.co.ke": [
       "https://kenyankitchen.co.ke/feed/"
+    ],
+    "kenyannews.co.ke": [
+      "https://kenyannews.co.ke/feed/"
     ],
     "kenyans.co.ke": [
       "https://www.kenyans.co.ke/feeds/news/all",
@@ -111,8 +154,20 @@
     "kenyanwallstreet.com": [
       "https://kenyanwallstreet.com/feed/"
     ],
+    "kiswahili.tuko.co.ke": [
+      "https://kiswahili.tuko.co.ke/rss/all.rss"
+    ],
+    "ksnmedia.com": [
+      "https://ksnmedia.com/feed/"
+    ],
+    "library.stanford.edu": [
+      "https://news.google.com/rss/search?q=site:library.stanford.edu&hl=en&gl=KE&ceid=KE:en"
+    ],
     "management-africa.co.ke": [
       "https://management-africa.co.ke/feed/"
+    ],
+    "mediamaxnetwork.co.ke": [
+      "https://mediamaxnetwork.co.ke/feed/"
     ],
     "mod.go.ke": [
       "https://www.mod.go.ke/feed/"
@@ -127,8 +182,14 @@
       "https://www.msf.org/rss/China",
       "https://www.msf.org/rss/Cuba"
     ],
+    "mwakilishi.com": [
+      "https://mwakilishi.com/content/articles/latest/rss.xml"
+    ],
     "nairobi.go.ke": [
       "https://nairobi.go.ke/feed"
+    ],
+    "nairobigossips.com": [
+      "https://nairobigossips.com/feed/"
     ],
     "nairobilawmonthly.com": [
       "https://nairobilawmonthly.com/index.php/feed/",
@@ -144,8 +205,17 @@
       "https://www.nairobileo.co.ke/feed/features",
       "https://www.nairobileo.co.ke/feed/opinions"
     ],
+    "nairobinews.nation.africa": [
+      "https://news.google.com/rss/search?q=site:nairobinews.nation.africa&hl=en&gl=KE&ceid=KE:en"
+    ],
     "nairobiwire.com": [
       "https://nairobiwire.com/feed"
+    ],
+    "nation.africa": [
+      "https://news.google.com/rss/search?q=site:nation.africa&hl=en&gl=KE&ceid=KE:en"
+    ],
+    "nation.co.ke": [
+      "https://news.google.com/rss/search?q=site:nation.co.ke&hl=en&gl=KE&ceid=KE:en"
     ],
     "nbc26.com": [
       "https://www.nbc26.com/index.rss"
@@ -153,6 +223,9 @@
     "news.ucsc.edu": [
       "https://news.ucsc.edu/feed/",
       "https://news.ucsc.edu/feed/json/"
+    ],
+    "news24.com": [
+      "https://www.news24.com/arc/outboundfeeds/rss/?outputType=xml"
     ],
     "ntvkenya.co.ke": [
       "https://ntvkenya.co.ke/feed/",
@@ -220,6 +293,9 @@
       "https://techtrendske.co.ke/the-techtrends-podcast/feed/",
       "https://techtrendske.co.ke/category/24bit-kenya-tech-podcast/feed/"
     ],
+    "the-star.co.ke": [
+      "https://news.google.com/rss/search?q=site:the-star.co.ke&hl=en&gl=KE&ceid=KE:en"
+    ],
     "theeastafrican.co.ke": [
       "https://www.theeastafrican.co.ke/service/rss/tea/1289142/feed.rss",
       "https://www.theeastafrican.co.ke/service/rss/tea/1289146/feed.rss",
@@ -228,6 +304,9 @@
     ],
     "theexchange.africa": [
       "https://theexchange.africa/feed/"
+    ],
+    "thenewhumanitarian.org": [
+      "https://news.google.com/rss/search?q=site:thenewhumanitarian.org&hl=en&gl=KE&ceid=KE:en"
     ],
     "thursd.com": [
       "https://www.thursd.com/feed/"

@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "TS",
-  "total_domains": 35,
-  "total_feeds": 61,
+  "total_domains": 40,
+  "total_feeds": 66,
   "feeds": {
     "aalmiakhbar.com": [
       "https://aalmiakhbar.com/feed",
@@ -31,6 +31,12 @@
     ],
     "dearurban.com": [
       "https://dearurban.com/feed/"
+    ],
+    "deccanchronicle.com": [
+      "https://news.google.com/rss/search?q=site:deccanchronicle.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "greatandhra.com": [
+      "https://www.greatandhra.com/feed/"
     ],
     "kashmiruzma.news": [
       "https://kashmiruzma.news/feed/"
@@ -65,6 +71,9 @@
     ],
     "sahilonline.net": [
       "https://sahilonline.net/feed/posts"
+    ],
+    "suryaa.com": [
+      "https://news.google.com/rss/search?q=site:suryaa.com&hl=te&gl=IN&ceid=IN:te"
     ],
     "taasir.com": [
       "https://taasir.com/feed/"
@@ -114,8 +123,14 @@
       "https://www.teluguone.com/sahityam/rss.php?id=9",
       "https://www.teluguone.com/sahityam/rss.php?id=5"
     ],
+    "telugupeople.com": [
+      "https://news.google.com/rss/search?q=site:telugupeople.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "telugupost.com": [
       "https://www.telugupost.com/google_feeds.xml"
+    ],
+    "thehansindia.com": [
+      "https://news.google.com/rss/search?q=site:thehansindia.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "thewireurdu.com": [
       "https://thewireurdu.com/feed/"

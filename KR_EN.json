@@ -1,14 +1,44 @@
 {
   "country_code": "KR",
   "language_code": "EN",
-  "total_domains": 23,
-  "total_feeds": 69,
+  "total_domains": 96,
+  "total_feeds": 142,
   "feeds": {
     "10mag.com": [
       "https://10mag.com/feed/"
     ],
+    "asiailbo.co.kr": [
+      "https://news.google.com/rss/search?q=site:asiailbo.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "bonghwa.co.kr": [
+      "https://news.google.com/rss/search?q=site:bonghwa.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "busan.com": [
+      "https://news.google.com/rss/search?q=site:busan.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "cctimes.kr": [
+      "https://news.google.com/rss/search?q=site:cctimes.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "cctoday.co.kr": [
+      "https://news.google.com/rss/search?q=site:cctoday.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "chosun.com": [
+      "https://news.google.com/rss/search?q=site:chosun.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "chungnamilbo.co.kr": [
+      "https://news.google.com/rss/search?q=site:chungnamilbo.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
     "ctjournal.kr": [
       "http://www.ctjournal.kr/?feed=rss2"
+    ],
+    "daejonilbo.com": [
+      "https://news.google.com/rss/search?q=site:daejonilbo.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "dailian.co.kr": [
+      "https://news.google.com/rss/search?q=site:dailian.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "dailynk.com": [
+      "https://news.google.com/rss/search?q=site:dailynk.com&hl=ko&gl=KR&ceid=KR:ko"
     ],
     "datanet.co.kr": [
       "https://www.datanet.co.kr/rss/allArticle.xml",
@@ -21,6 +51,15 @@
     ],
     "dazedkorea.com": [
       "https://dazedkorea.com/feed/"
+    ],
+    "dema.mil.kr": [
+      "https://news.google.com/rss/search?q=site:dema.mil.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "domin.co.kr": [
+      "https://news.google.com/rss/search?q=site:domin.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "dynews.co.kr": [
+      "https://news.google.com/rss/search?q=site:dynews.co.kr&hl=ko&gl=KR&ceid=KR:ko"
     ],
     "gqkorea.co.kr": [
       "https://www.gqkorea.co.kr/feed/"
@@ -37,8 +76,26 @@
       "https://h21.hani.co.kr/rss/society",
       "https://h21.hani.co.kr/rss/special"
     ],
+    "hankooki.com": [
+      "https://news.google.com/rss/search?q=site:hankooki.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "hankookilbo.com": [
+      "https://news.google.com/rss/search?q=site:hankookilbo.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "hanteonews.com": [
+      "https://www.hanteonews.com/en/rss"
+    ],
     "hapskorea.com": [
       "https://www.hapskorea.com/feed/"
+    ],
+    "idaegu.co.kr": [
+      "https://news.google.com/rss/search?q=site:idaegu.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "idaegu.com": [
+      "https://news.google.com/rss/search?q=site:idaegu.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "idomin.com": [
+      "https://news.google.com/rss/search?q=site:idomin.com&hl=ko&gl=KR&ceid=KR:ko"
     ],
     "ilovepc.co.kr": [
       "http://www.ilovepc.co.kr/rss/allArticle.xml",
@@ -46,11 +103,62 @@
       "http://www.ilovepc.co.kr/rss/S2N18.xml",
       "http://www.ilovepc.co.kr/rss/S2N19.xml"
     ],
+    "imnews.imbc.com": [
+      "https://news.google.com/rss/search?q=site:imnews.imbc.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
     "itdaily.kr": [
       "http://www.itdaily.kr/rss/allArticle.xml"
     ],
+    "iusm.co.kr": [
+      "https://news.google.com/rss/search?q=site:iusm.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "jbnews.com": [
+      "https://news.google.com/rss/search?q=site:jbnews.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "jejumaeil.net": [
+      "https://news.google.com/rss/search?q=site:jejumaeil.net&hl=ko&gl=KR&ceid=KR:ko"
+    ],
     "jejuweekly.com": [
       "https://www.jejuweekly.com/rss/allArticle.xml"
+    ],
+    "jjan.kr": [
+      "https://news.google.com/rss/search?q=site:jjan.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "jnilbo.com": [
+      "https://news.google.com/rss/search?q=site:jnilbo.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "joongboo.com": [
+      "https://news.google.com/rss/search?q=site:joongboo.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "kado.net": [
+      "https://news.google.com/rss/search?q=site:kado.net&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "kbs.co.kr": [
+      "https://news.google.com/rss/search?q=site:kbs.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "kdpress.co.kr": [
+      "https://news.google.com/rss/search?q=site:kdpress.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "kedglobal.com": [
+      "https://news.google.com/rss/search?q=site:kedglobal.com&hl=en&gl=KR&ceid=KR:en"
+    ],
+    "kihoilbo.co.kr": [
+      "https://news.google.com/rss/search?q=site:kihoilbo.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "kookbang.dema.mil.kr": [
+      "https://news.google.com/rss/search?q=site:kookbang.dema.mil.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "korea.stripes.com": [
+      "https://news.google.com/rss/search?q=site:korea.stripes.com&hl=en&gl=KR&ceid=KR:en"
+    ],
+    "koreaherald.com": [
+      "https://www.koreaherald.com/rss/newsAll"
+    ],
+    "koreajoongangdaily.com": [
+      "https://news.google.com/rss/search?q=site:koreajoongangdaily.com&hl=en&gl=KR&ceid=KR:en"
+    ],
+    "koreajoongangdaily.joins.com": [
+      "https://news.google.com/rss/search?q=site:koreajoongangdaily.joins.com&hl=en&gl=KR&ceid=KR:en"
     ],
     "koreapost.com": [
       "https://www.koreapost.com/rss/gns_S1N2.xml",
@@ -58,6 +166,15 @@
       "https://www.koreapost.com/rss/gns_S1N12.xml",
       "https://www.koreapost.com/rss/gns_S1N14.xml",
       "https://www.koreapost.com/rss/gns_allArticle.xml"
+    ],
+    "kr.ibtimes.com": [
+      "https://kr.ibtimes.com/rss"
+    ],
+    "kwnews.co.kr": [
+      "https://news.google.com/rss/search?q=site:kwnews.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "labortoday.co.kr": [
+      "https://news.google.com/rss/search?q=site:labortoday.co.kr&hl=ko&gl=KR&ceid=KR:ko"
     ],
     "lady.khan.co.kr": [
       "https://lady.khan.co.kr/rss/rssdata/total_news.xml",
@@ -83,12 +200,72 @@
     "monthly.chosun.com": [
       "https://cdn.monthly.chosun.com/rss/gn_rss_allArticle.xml"
     ],
+    "mt.co.kr": [
+      "https://news.google.com/rss/search?q=site:mt.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "nctimes.co.kr": [
+      "https://news.google.com/rss/search?q=site:nctimes.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "newdaily.co.kr": [
+      "https://news.google.com/rss/search?q=site:newdaily.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "news.daum.net": [
+      "https://news.google.com/rss/search?q=site:news.daum.net&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "news.jtbc.co.kr": [
+      "https://news.google.com/rss/search?q=site:news.jtbc.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "news.kbs.co.kr": [
+      "https://news.google.com/rss/search?q=site:news.kbs.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "news.naver.com": [
+      "https://news.google.com/rss/search?q=site:news.naver.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "news1.kr": [
+      "https://news.google.com/rss/search?q=site:news1.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "newscj.com": [
+      "https://news.google.com/rss/search?q=site:newscj.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "newsen.com": [
+      "https://news.google.com/rss/search?q=site:newsen.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "newsis.com": [
+      "https://news.google.com/rss/search?q=site:newsis.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "nknews.org": [
+      "https://www.nknews.org/feed/"
+    ],
+    "osen.co.kr": [
+      "https://news.google.com/rss/search?q=site:osen.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
     "outdoornews.co.kr": [
       "http://www.outdoornews.co.kr/rss/allArticle.xml"
+    ],
+    "polinews.co.kr": [
+      "https://news.google.com/rss/search?q=site:polinews.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "pressian.com": [
+      "https://news.google.com/rss/search?q=site:pressian.com&hl=ko&gl=KR&ceid=KR:ko"
     ],
     "queen.co.kr": [
       "http://www.queen.co.kr/rss/allArticle.xml",
       "http://www.queen.co.kr/rss/clickTop.xml"
+    ],
+    "redian.org": [
+      "https://news.google.com/rss/search?q=site:redian.org&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "rki.kbs.co.kr": [
+      "https://news.google.com/rss/search?q=site:rki.kbs.co.kr&hl=en&gl=KR&ceid=KR:en"
+    ],
+    "sbs.co.kr": [
+      "https://news.google.com/rss/search?q=site:sbs.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "sedaily.com": [
+      "https://news.google.com/rss/search?q=site:sedaily.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "seoulilbo.com": [
+      "https://news.google.com/rss/search?q=site:seoulilbo.com&hl=ko&gl=KR&ceid=KR:ko"
     ],
     "sisajournal.com": [
       "http://www.sisajournal.com/rss/allArticle.xml",
@@ -100,14 +277,44 @@
       "http://www.sisajournal.com/rss/S1N59.xml",
       "http://www.sisajournal.com/rss/S1N64.xml"
     ],
+    "southkoreanews.net": [
+      "https://news.google.com/rss/search?q=site:southkoreanews.net&hl=en&gl=KR&ceid=KR:en"
+    ],
+    "sports.hankooki.com": [
+      "https://news.google.com/rss/search?q=site:sports.hankooki.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "sportsworldi.com": [
+      "https://news.google.com/rss/search?q=site:sportsworldi.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "starnewskorea.com": [
+      "https://news.google.com/rss/search?q=site:starnewskorea.com&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "tbc.co.kr": [
+      "https://news.google.com/rss/search?q=site:tbc.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
     "tennis.co.kr": [
       "https://cdn.tennis.co.kr/rss/gn_rss_allArticle.xml"
+    ],
+    "theneweconomy.kr": [
+      "https://news.google.com/rss/search?q=site:theneweconomy.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "thepeoplemagazine.co.kr": [
+      "https://news.google.com/rss/search?q=site:thepeoplemagazine.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "theseoultimes.com": [
+      "https://news.google.com/rss/search?q=site:theseoultimes.com&hl=ko&gl=KR&ceid=KR:ko"
     ],
     "travie.com": [
       "http://www.travie.com/rss/allArticle.xml"
     ],
+    "uljinnews.co.kr": [
+      "https://news.google.com/rss/search?q=site:uljinnews.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
     "vogue.co.kr": [
       "https://www.vogue.co.kr/feed/"
+    ],
+    "vop.co.kr": [
+      "https://news.google.com/rss/search?q=site:vop.co.kr&hl=ko&gl=KR&ceid=KR:ko"
     ],
     "weekly.khan.co.kr": [
       "https://weekly.khan.co.kr/rss/rssdata/national_news.xml",
@@ -118,6 +325,18 @@
       "https://weekly.khan.co.kr/rss/rssdata/coverstory_news.xml",
       "https://weekly.khan.co.kr/rss/rssdata/opinion_news.xml",
       "https://weekly.khan.co.kr/rss/rssdata/special_news.xml"
+    ],
+    "wikitree.co.kr": [
+      "https://news.google.com/rss/search?q=site:wikitree.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "womennews.co.kr": [
+      "https://news.google.com/rss/search?q=site:womennews.co.kr&hl=ko&gl=KR&ceid=KR:ko"
+    ],
+    "yourkorea.life": [
+      "https://www.yourkorea.life/blog/feed/"
+    ],
+    "ytn.co.kr": [
+      "https://news.google.com/rss/search?q=site:ytn.co.kr&hl=ko&gl=KR&ceid=KR:ko"
     ]
   }
 }

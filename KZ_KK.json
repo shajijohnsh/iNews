@@ -1,0 +1,17 @@
+{
+  "country_code": "KZ",
+  "language_code": "KK",
+  "total_domains": 3,
+  "total_feeds": 3,
+  "feeds": {
+    "azattyq.org": [
+      "https://www.azattyq.org/api/"
+    ],
+    "interfax.kz": [
+      "https://news.google.com/rss/search?q=site:interfax.kz&hl=kk&gl=KZ&ceid=KZ:kk"
+    ],
+    "kaz.caravan.kz": [
+      "https://kaz.caravan.kz/feed/"
+    ]
+  }
+}

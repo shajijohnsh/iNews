@@ -1,9 +1,12 @@
 {
   "country_code": "IT",
   "language_code": "EN",
-  "total_domains": 86,
-  "total_feeds": 294,
+  "total_domains": 117,
+  "total_feeds": 325,
   "feeds": {
+    "90min.com": [
+      "https://www.90min.com/feed"
+    ],
     "affaritaliani.it": [
       "https://www.affaritaliani.it/static/rss/rssGadget.aspx",
       "https://www.affaritaliani.it/static/rss/sezioniDIN.aspx",
@@ -52,8 +55,23 @@
       "https://www.ansa.it/lombardia/notizie/lombardia_rss.xml",
       "https://www.ansa.it/piemonte/notizie/piemonte_rss.xml"
     ],
+    "aostaoggi.it": [
+      "https://news.google.com/rss/search?q=site:aostaoggi.it&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "balcanicaucaso.org": [
+      "https://news.google.com/rss/search?q=site:balcanicaucaso.org&hl=it&gl=IT&ceid=IT:it"
+    ],
     "beppegrillo.it": [
       "https://beppegrillo.it/feed/"
+    ],
+    "brescia7giorni.it": [
+      "https://news.google.com/rss/search?q=site:brescia7giorni.it&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "bsnews.it": [
+      "https://news.google.com/rss/search?q=site:bsnews.it&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "capitolivm.it": [
+      "https://news.google.com/rss/search?q=site:capitolivm.it&hl=it&gl=IT&ceid=IT:it"
     ],
     "corriere.ca": [
       "https://www.corriere.ca/feed/"
@@ -75,8 +93,17 @@
       "https://www.corrieredellosport.it/rss/calcio/serie-a/roma",
       "https://www.corrieredellosport.it/rss/formula-1"
     ],
+    "corriereirpinia.it": [
+      "https://news.google.com/rss/search?q=site:corriereirpinia.it&hl=it&gl=IT&ceid=IT:it"
+    ],
     "dagospia.com": [
       "https://www.dagospia.com/rss/feeds/articoli.xml"
+    ],
+    "diredonna.it": [
+      "https://news.google.com/rss/search?q=site:diredonna.it&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "dossiermagazine.it": [
+      "https://news.google.com/rss/search?q=site:dossiermagazine.it&hl=it&gl=IT&ceid=IT:it"
     ],
     "ecodibergamo.it": [
       "https://www.ecodibergamo.it/feeds/latesthp/268/",
@@ -91,6 +118,9 @@
     "editorialedomani.it": [
       "https://www.editorialedomani.it/rss"
     ],
+    "espresso.repubblica.it": [
+      "https://news.google.com/rss/search?q=site:espresso.repubblica.it&hl=it&gl=IT&ceid=IT:it"
+    ],
     "fanpage.it": [
       "https://www.fanpage.it/feed/",
       "https://www.fanpage.it/attualita/feed/",
@@ -100,6 +130,9 @@
       "https://www.fanpage.it/spettacolo/feed/",
       "https://www.fanpage.it/spettacolo/feed/atom/",
       "https://www.fanpage.it/author/francescocancellato/feed/"
+    ],
+    "feeds.thelocal.com": [
+      "https://feeds.thelocal.com/rss"
     ],
     "finanzaonline.com": [
       "https://www.finanzaonline.com/feed",
@@ -130,11 +163,23 @@
     "gds.it": [
       "https://gds.it/upload/assets/rss/producer-sicilia-homepage.xml"
     ],
+    "gialli.it": [
+      "https://news.google.com/rss/search?q=site:gialli.it&hl=it&gl=IT&ceid=IT:it"
+    ],
     "giornaledibrescia.it": [
       "https://www.giornaledibrescia.it/giornale-di-brescia-1.3000408?ot=gdb.page.layout.AjaxPageLayout.ot"
     ],
+    "giornalia.com": [
+      "https://news.google.com/rss/search?q=site:giornalia.com&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "gpone.com": [
+      "https://news.google.com/rss/search?q=site:gpone.com&hl=en&gl=IT&ceid=IT:en"
+    ],
     "huffingtonpost.it": [
       "https://www.huffingtonpost.it/rss/"
+    ],
+    "hynerd.it": [
+      "https://news.google.com/rss/search?q=site:hynerd.it&hl=it&gl=IT&ceid=IT:it"
     ],
     "ilcentro.it": [
       "https://www.ilcentro.it/feed-rss/teramo-1.189",
@@ -147,6 +192,9 @@
       "https://www.ildenaro.it/feed/",
       "https://www.ildenaro.it/category/blog/feed/",
       "https://www.ildenaro.it/author/federica-cigala-blog/feed/"
+    ],
+    "ildomani.it": [
+      "https://news.google.com/rss/search?q=site:ildomani.it&hl=it&gl=IT&ceid=IT:it"
     ],
     "ildubbio.news": [
       "https://www.ildubbio.news/sitemaps/rss"
@@ -303,6 +351,12 @@
     "italiantribune.com": [
       "https://italiantribune.com/feed/"
     ],
+    "italiaoggi.it": [
+      "https://news.google.com/rss/search?q=site:italiaoggi.it&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "italica.sm": [
+      "http://www.italica.sm/rssfeed.php"
+    ],
     "italoamericano.org": [
       "https://italoamericano.org/feed/"
     ],
@@ -368,11 +422,20 @@
     "ligury.com": [
       "https://www.ligury.com/feed/"
     ],
+    "mantovasette.it": [
+      "https://news.google.com/rss/search?q=site:mantovasette.it&hl=it&gl=IT&ceid=IT:it"
+    ],
     "metrotoday.it": [
       "https://metrotoday.it/feed/"
     ],
     "milannews.it": [
       "https://www.milannews.it/rss"
+    ],
+    "milanofinanza.it": [
+      "https://news.google.com/rss/search?q=site:milanofinanza.it&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "money.it": [
+      "https://news.google.com/rss/search?q=site:money.it&hl=it&gl=IT&ceid=IT:it"
     ],
     "notizie.it": [
       "https://www.notizie.it/feed/"
@@ -384,11 +447,20 @@
       "https://opinione.it/rss",
       "http://www.opinione.it/rss"
     ],
+    "osservatoriobilancisostenibilita.it": [
+      "https://news.google.com/rss/search?q=site:osservatoriobilancisostenibilita.it&hl=it&gl=IT&ceid=IT:it"
+    ],
     "punto-informatico.it": [
       "https://www.punto-informatico.it/feed/"
     ],
+    "pupia.tv": [
+      "https://news.google.com/rss/search?q=site:pupia.tv&hl=it&gl=IT&ceid=IT:it"
+    ],
     "qds.it": [
       "https://qds.it/feed/"
+    ],
+    "qualenergia.it": [
+      "https://news.google.com/rss/search?q=site:qualenergia.it&hl=it&gl=IT&ceid=IT:it"
     ],
     "quotidiano.net": [
       "https://www.quotidiano.net/rss"
@@ -399,6 +471,9 @@
       "https://www.quotidianodipuglia.it/rss/brindisi.xml",
       "https://www.quotidianodipuglia.it/rss/lecce.xml",
       "https://www.quotidianodipuglia.it/rss/taranto.xml"
+    ],
+    "radio24.ilsole24ore.com": [
+      "https://news.google.com/rss/search?q=site:radio24.ilsole24ore.com&hl=it&gl=IT&ceid=IT:it"
     ],
     "rainews.it": [
       "https://www.rainews.it/rss/esteri",
@@ -418,11 +493,26 @@
       "https://www.repubblica.it/rss/cronaca/rss2.0.xml",
       "https://www.repubblica.it/rss/economia/rss2.0.xml"
     ],
+    "romereports.com": [
+      "https://www.romereports.com/feed/"
+    ],
     "sicilianews24.it": [
       "https://www.sicilianews24.it/feed"
     ],
+    "sora24.it": [
+      "https://news.google.com/rss/search?q=site:sora24.it&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "stampaitaliana.online": [
+      "https://news.google.com/rss/search?q=site:stampaitaliana.online&hl=it&gl=IT&ceid=IT:it"
+    ],
+    "televideo.rai.it": [
+      "https://news.google.com/rss/search?q=site:televideo.rai.it&hl=it&gl=IT&ceid=IT:it"
+    ],
     "theflorentine.net": [
       "https://www.theflorentine.net/feed/"
+    ],
+    "thesocialpost.it": [
+      "https://news.google.com/rss/search?q=site:thesocialpost.it&hl=it&gl=IT&ceid=IT:it"
     ],
     "tiscali.it": [
       "https://rss.tiscali.it/feed/topnews/",
@@ -469,6 +559,9 @@
       "https://www.wantedinrome.com/news?format=rss",
       "https://www.wantedinrome.com/news/blog?format=rss",
       "https://www.wantedinrome.com/?format=rss"
+    ],
+    "xiaomitoday.it": [
+      "https://news.google.com/rss/search?q=site:xiaomitoday.it&hl=it&gl=IT&ceid=IT:it"
     ]
   }
 }

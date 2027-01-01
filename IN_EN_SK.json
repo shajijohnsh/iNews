@@ -2,7 +2,17 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "SK",
-  "total_domains": 0,
-  "total_feeds": 0,
-  "feeds": {}
+  "total_domains": 3,
+  "total_feeds": 3,
+  "feeds": {
+    "hamroprajashakti.com": [
+      "https://www.hamroprajashakti.com/feed/"
+    ],
+    "sikkimexpress.com": [
+      "https://news.google.com/rss/search?q=site:sikkimexpress.com&hl=en&gl=IN&ceid=IN:en"
+    ],
+    "voiceofsikkim.com": [
+      "https://www.voiceofsikkim.com/feed/"
+    ]
+  }
 }

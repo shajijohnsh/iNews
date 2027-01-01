@@ -1,14 +1,56 @@
 {
   "country_code": "MX",
   "language_code": "ES",
-  "total_domains": 161,
-  "total_feeds": 367,
+  "total_domains": 492,
+  "total_feeds": 711,
   "feeds": {
+    "1plana.com": [
+      "https://1plana.com/feed/"
+    ],
+    "24-horas.mx": [
+      "https://news.google.com/rss/search?q=site:24-horas.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "8columnas.com.mx": [
+      "https://8columnas.com.mx/feed/"
+    ],
     "a21.com.mx": [
       "https://a21.com.mx/feed/"
     ],
+    "a7.com.mx": [
+      "https://news.google.com/rss/search?q=site:a7.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "abcnoticias.mx": [
+      "https://news.google.com/rss/search?q=site:abcnoticias.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "abctlax.com": [
       "https://abctlax.com/feed/"
+    ],
+    "acento.com.mx": [
+      "https://acento.com.mx/feed/"
+    ],
+    "adnoticias.mx": [
+      "https://adnoticias.mx/feed/"
+    ],
+    "afntijuana.info": [
+      "https://news.google.com/rss/search?q=site:afntijuana.info&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "agenciainfomania.com": [
+      "https://agenciainfomania.com/feed/"
+    ],
+    "ahoratabasco.com": [
+      "https://news.google.com/rss/search?q=site:ahoratabasco.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "akronoticias.com": [
+      "https://www.akronoticias.com/feed"
+    ],
+    "alcontacto.com.mx": [
+      "https://www.alcontacto.com.mx/feed/"
+    ],
+    "aldialogo.mx": [
+      "https://aldialogo.mx/feed/"
+    ],
+    "alertachiapas.com": [
+      "https://alertachiapas.com/feed/"
     ],
     "almomento.mx": [
       "https://almomento.mx/feed/"
@@ -50,6 +92,12 @@
       "https://www.animalpolitico.com/el-blog-de-causa-en-comun/tlaxcala-la-peor-policia-del-pais/feed/",
       "https://www.animalpolitico.com/el-blog-de-causa-en-comun/como-se-puede-reducir-el-robo-de-hidrocarburos/feed/"
     ],
+    "antenanoticias.com.mx": [
+      "https://www.antenanoticias.com.mx/feed/"
+    ],
+    "antenasanluis.mx": [
+      "https://antenasanluis.mx/feed/"
+    ],
     "aristeguinoticias.com": [
       "https://aristeguinoticias.com/feed/",
       "https://aristeguinoticias.com/category/entrevistas/feed/",
@@ -60,11 +108,29 @@
       "https://editorial.aristeguinoticias.com/feed/",
       "https://aristeguinoticias.com/category/multimedia/fotos/feed/"
     ],
+    "asiestamaulipas.com": [
+      "https://www.asiestamaulipas.com/feed/"
+    ],
+    "avcnoticias.com.mx": [
+      "https://news.google.com/rss/search?q=site:avcnoticias.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "bajatimes.com.mx": [
+      "https://www.bajatimes.com.mx/feed/"
+    ],
+    "bcsnoticias.mx": [
+      "https://www.bcsnoticias.mx/feed/"
+    ],
     "bienesraicesquintanaroo.mx": [
       "https://bienesraicesquintanaroo.mx/feed/"
     ],
     "bieninformado.mx": [
       "https://bieninformado.mx/feed/"
+    ],
+    "billieparkernoticias.com": [
+      "https://billieparkernoticias.com/feed/"
+    ],
+    "biznews.com.mx": [
+      "https://biznews.com.mx/feed/"
     ],
     "blog.cean.ibero.mx": [
       "https://blog.cean.ibero.mx/feed/",
@@ -126,12 +192,33 @@
     "boletines.guanajuato.gob.mx": [
       "https://boletines.guanajuato.gob.mx/feed/"
     ],
+    "buenosdiasbcs.com": [
+      "https://buenosdiasbcs.com/?feed=rss2"
+    ],
+    "cambiodemichoacan.com.mx": [
+      "https://news.google.com/rss/search?q=site:cambiodemichoacan.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "canal44.com": [
+      "https://canal44.com/feed/"
+    ],
+    "capitalmexico.com.mx": [
+      "https://news.google.com/rss/search?q=site:capitalmexico.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "capitalqueretaro.com.mx": [
+      "https://news.google.com/rss/search?q=site:capitalqueretaro.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "caras.com.mx": [
       "https://www.caras.com.mx/feed/",
       "https://www.caras.com.mx/index.atom"
     ],
+    "carmenminutoaminuto.com": [
+      "https://carmenminutoaminuto.com/feed/"
+    ],
     "carteleradeteatro.mx": [
       "https://carteleradeteatro.mx/feed/atom/"
+    ],
+    "cdj.com.mx": [
+      "https://cdj.com.mx/feed/"
     ],
     "celaya.gob.mx": [
       "https://www.celaya.gob.mx/feed/"
@@ -142,6 +229,9 @@
     ],
     "chivaspasion.bolavip.com": [
       "https://chivaspasion.bolavip.com/rss/feed"
+    ],
+    "cimac.org.mx": [
+      "https://news.google.com/rss/search?q=site:cimac.org.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "clusterindustrial.com.mx": [
       "https://clusterindustrial.com.mx/latest/rss/"
@@ -157,6 +247,18 @@
     ],
     "codigoqro.mx": [
       "https://www.codigoqro.mx/feed/"
+    ],
+    "colimanoticias.com": [
+      "https://www.colimanoticias.com/feed/"
+    ],
+    "contactohoy.com.mx": [
+      "https://contactohoy.com.mx/feed/"
+    ],
+    "contextodedurango.com.mx": [
+      "https://contextodedurango.com.mx/feed/"
+    ],
+    "contralinea.com.mx": [
+      "https://contralinea.com.mx/feed/"
     ],
     "contxto.com": [
       "https://contxto.com/es/feed/",
@@ -174,17 +276,137 @@
       "https://corporate.televisaunivision.com/category/blog/healthcare/feed/",
       "https://corporate.televisaunivision.com/category/blog/movies/feed/"
     ],
+    "criteriohidalgo.com": [
+      "https://news.google.com/rss/search?q=site:criteriohidalgo.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "critica.com.mx": [
+      "https://news.google.com/rss/search?q=site:critica.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "cronica.com.mx": [
       "https://www.cronica.com.mx/rss/",
       "https://www.cronica.com.mx/arc/outboundfeeds/rss/"
     ],
+    "cronicadechihuahua.com": [
+      "https://cronicadechihuahua.com/spip.php?page=backend"
+    ],
+    "cronicahidalgo.com": [
+      "https://news.google.com/rss/search?q=site:cronicahidalgo.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "cuartopoder.mx": [
+      "https://www.cuartopoder.mx/feedgooglenews/nacional",
+      "https://www.cuartopoder.mx/feedgooglenews/chiapas"
+    ],
+    "cuartopoderdetamaulipas.com.mx": [
+      "https://cuartopoderdetamaulipas.com.mx/feed/"
+    ],
     "debate.com.mx": [
       "https://www.debate.com.mx/rss/feed.xml"
+    ],
+    "defrente.com.mx": [
+      "https://defrente.com.mx/feed/"
+    ],
+    "desdelared.com.mx": [
+      "https://news.google.com/rss/search?q=site:desdelared.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "despertardelsur.com.mx": [
+      "https://news.google.com/rss/search?q=site:despertardelsur.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diario-critica.mx": [
+      "https://diario-critica.mx/feed/"
     ],
     "diario.mx": [
       "https://diario.mx/jrz/media/sitemaps/rss.xml",
       "https://diario.mx/rss/feed.xml",
       "https://diario.mx/chih/media/sitemaps/rss.xml"
+    ],
+    "diario21.com.mx": [
+      "https://diario21.com.mx/feed/"
+    ],
+    "diarioacayucan.com": [
+      "https://news.google.com/rss/search?q=site:diarioacayucan.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diarioamanecer.com.mx": [
+      "https://diarioamanecer.com.mx/feed/"
+    ],
+    "diarioavanzada.com.mx": [
+      "https://diarioavanzada.com.mx/?feed=rss2"
+    ],
+    "diariobasta.com": [
+      "https://news.google.com/rss/search?q=site:diariobasta.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diariocambio.com.mx": [
+      "https://news.google.com/rss/search?q=site:diariocambio.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diariodecampeche.com": [
+      "https://news.google.com/rss/search?q=site:diariodecampeche.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diariodechiapas.com": [
+      "https://diariodechiapas.com/feed/"
+    ],
+    "diariodeguerrero.com.mx": [
+      "https://diariodeguerrero.com.mx/feed/"
+    ],
+    "diariodelyaqui.mx": [
+      "https://news.google.com/rss/search?q=site:diariodelyaqui.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diariodemexico.com": [
+      "https://www.diariodemexico.com/uploads/feeds/feed_diario-de-mexico_es.xml"
+    ],
+    "diariodemorelos.com": [
+      "https://www.diariodemorelos.com/uploads/feeds/feed_diario-de-morelos_es.xml"
+    ],
+    "diariodequeretaro.com.mx": [
+      "https://news.google.com/rss/search?q=site:diariodequeretaro.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diariodetabasco.mx": [
+      "https://www.diariodetabasco.mx/feed/"
+    ],
+    "diariodetoluca.com.mx": [
+      "https://diariodetoluca.com.mx/feed/"
+    ],
+    "diariodexalapa.com.mx": [
+      "https://news.google.com/rss/search?q=site:diariodexalapa.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diarioelindependiente.mx": [
+      "https://www.diarioelindependiente.mx/feed"
+    ],
+    "diarioelreloj.com.mx": [
+      "https://diarioelreloj.com.mx/feed/"
+    ],
+    "diarioimagen.net": [
+      "https://www.diarioimagen.net/?feed=rss2",
+      "https://www.diarioimagen.net/?feed=atom"
+    ],
+    "diariolavozdelsureste.com": [
+      "https://diariolavozdelsureste.com/feed/"
+    ],
+    "diariomarca.com.mx": [
+      "https://www.diariomarca.com.mx/feed/"
+    ],
+    "diariomeridiano90.com": [
+      "https://news.google.com/rss/search?q=site:diariomeridiano90.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diarionoticias.info": [
+      "https://news.google.com/rss/search?q=site:diarionoticias.info&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diarionuestromundo.com": [
+      "https://news.google.com/rss/search?q=site:diarionuestromundo.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diariopresente.mx": [
+      "https://www.diariopresente.mx/feedgooglenews/sucesos",
+      "https://www.diariopresente.mx/feedgooglenews/villahermosa"
+    ],
+    "diariopuntual.com": [
+      "https://diariopuntual.com/rss.xml"
+    ],
+    "diariosinsecretos.com": [
+      "https://diariosinsecretos.com/feed/"
+    ],
+    "diariotamaulipas.com.mx": [
+      "https://news.google.com/rss/search?q=site:diariotamaulipas.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "diariovialibre.com.mx": [
+      "https://diariovialibre.com.mx/feed/"
     ],
     "dineroenimagen.com": [
       "https://www.dineroenimagen.com/rss.xml"
@@ -192,8 +414,20 @@
     "dondeir.com": [
       "https://www.dondeir.com/feed/"
     ],
+    "dossierpolitico.com": [
+      "https://dossierpolitico.com/feed/"
+    ],
     "dplnews.com": [
       "https://dplnews.com/feed/"
+    ],
+    "e-consulta.com": [
+      "https://news.google.com/rss/search?q=site:e-consulta.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "ecosdelacosta.mx": [
+      "https://ecosdelacosta.mx/feed/"
+    ],
+    "ecosperiodico.com": [
+      "https://news.google.com/rss/search?q=site:ecosperiodico.com&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "editorial.aristeguinoticias.com": [
       "https://editorial.aristeguinoticias.com/feed/",
@@ -209,6 +443,36 @@
       "https://www.ejecentral.com.mx/feed/",
       "https://www.ejecentral.com.mx/author/raymundo-riva-palacio/feed/"
     ],
+    "el-independiente.com.mx": [
+      "https://www.el-independiente.com.mx/feed/"
+    ],
+    "el-mexicano.com.mx": [
+      "https://news.google.com/rss/search?q=site:el-mexicano.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elagora.com.mx": [
+      "https://news.google.com/rss/search?q=site:elagora.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elarsenal.net": [
+      "https://www.elarsenal.net/feed/"
+    ],
+    "elautonomo.mx": [
+      "https://news.google.com/rss/search?q=site:elautonomo.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elcambiodemexico.com": [
+      "https://elcambiodemexico.com/feed/"
+    ],
+    "elcinco.mx": [
+      "https://news.google.com/rss/search?q=site:elcinco.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elclarindiario.com": [
+      "https://elclarindiario.com/feed/"
+    ],
+    "elclarinete.com.mx": [
+      "https://news.google.com/rss/search?q=site:elclarinete.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elcorreodetabasco.com.mx": [
+      "https://www.elcorreodetabasco.com.mx/feed/"
+    ],
     "eldiariodechihuahua.mx": [
       "https://eldiariodechihuahua.mx/rss/feed.xml",
       "https://www.eldiariodechihuahua.mx/rss/feed.xml"
@@ -217,16 +481,58 @@
       "https://www.eldiariodecoahuila.com.mx/rss/feed.html",
       "https://www.eldiariodecoahuila.com.mx/rss/un_foto.html"
     ],
+    "eldiariodesonora.com.mx": [
+      "https://news.google.com/rss/search?q=site:eldiariodesonora.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "eldictamen.mx": [
+      "https://news.google.com/rss/search?q=site:eldictamen.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "eldigital.com.mx": [
+      "https://www.eldigital.com.mx/feed/"
+    ],
+    "elecodelmante.com": [
+      "https://elecodelmante.com/feed/"
+    ],
     "eleconomista.com.mx": [
       "https://www.eleconomista.com.mx/rss/ultimas-noticias"
+    ],
+    "elecuanime.com": [
+      "https://elecuanime.com/feed/"
+    ],
+    "elfarodelacostachica.com.mx": [
+      "https://www.elfarodelacostachica.com.mx/feed/"
     ],
     "elfinanciero.com.mx": [
       "https://www.elfinanciero.com.mx/rss/",
       "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"
     ],
+    "elfronterizo.com.mx": [
+      "https://news.google.com/rss/search?q=site:elfronterizo.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elgrafico.mx": [
+      "https://news.google.com/rss/search?q=site:elgrafico.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elgraficotam.com.mx": [
+      "https://news.google.com/rss/search?q=site:elgraficotam.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elheraldodechihuahua.com.mx": [
+      "https://news.google.com/rss/search?q=site:elheraldodechihuahua.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "elheraldodesaltillo.mx": [
       "https://elheraldodesaltillo.mx/feed/",
       "https://www.elheraldodesaltillo.mx/feed/"
+    ],
+    "elheraldodeveracruz.com.mx": [
+      "https://news.google.com/rss/search?q=site:elheraldodeveracruz.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elheraldoslp.com.mx": [
+      "https://elheraldoslp.com.mx/new/feed/"
+    ],
+    "elheroico.mx": [
+      "https://news.google.com/rss/search?q=site:elheroico.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elhorizonte.mx": [
+      "https://news.google.com/rss/search?q=site:elhorizonte.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "elimparcial.com": [
       "https://www.elimparcial.com/rss/feed.xml",
@@ -234,6 +540,56 @@
     ],
     "elle.mx": [
       "https://elle.mx/index.rss"
+    ],
+    "elmanana.com.mx": [
+      "https://news.google.com/rss/search?q=site:elmanana.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elmercurio.com.mx": [
+      "https://news.google.com/rss/search?q=site:elmercurio.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elnorte.com": [
+      "https://www.elnorte.com/rss/portada.xml"
+    ],
+    "elnoticieroenlinea.com": [
+      "https://www.elnoticieroenlinea.com/feed/"
+    ],
+    "elobservadordiario.com": [
+      "https://elobservadordiario.com/feed/"
+    ],
+    "elobservadormexico.com": [
+      "https://www.elobservadormexico.com/feed/"
+    ],
+    "elobservadorpr.com": [
+      "https://news.google.com/rss/search?q=site:elobservadorpr.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elorbe.com": [
+      "https://elorbe.com/feed"
+    ],
+    "elperiodicodetlaxcala.com": [
+      "https://elperiodicodetlaxcala.com/feed/"
+    ],
+    "elpopular.mx": [
+      "https://news.google.com/rss/search?q=site:elpopular.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elporvenir.mx": [
+      "https://elporvenir.mx/feedgooglenews/local",
+      "https://elporvenir.mx/feedgooglenews/justicia"
+    ],
+    "elpueblo.com": [
+      "https://elpueblo.com/rss/feed.xml"
+    ],
+    "elpuntocritico.com": [
+      "https://elpuntocritico.com/?format=feed&type=rss",
+      "https://elpuntocritico.com/?format=feed&type=atom"
+    ],
+    "elregio.com": [
+      "https://elregio.com/blog/feed/"
+    ],
+    "elsemanal.mx": [
+      "https://elsemanal.mx/rss.xml"
+    ],
+    "elsiglodedurango.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsiglodedurango.com.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "elsiglodetorreon.com.mx": [
       "https://www.elsiglodetorreon.com.mx/channel/top5.xml",
@@ -245,11 +601,123 @@
       "https://www.elsiglodetorreon.com.mx/channel/bellezas.xml",
       "https://www.elsiglodetorreon.com.mx/channel/bienestar.xml"
     ],
+    "elsoldechiapas.com": [
+      "https://elsoldechiapas.com/feed/"
+    ],
+    "elsoldedurango.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldedurango.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldehidalgo.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldehidalgo.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldeirapuato.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldeirapuato.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldelbajio.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldelbajio.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldelcentro.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldelcentro.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldeleon.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldeleon.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldelsurtampico.com": [
+      "https://www.elsoldelsurtampico.com/rss/blog"
+    ],
+    "elsoldemexico.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldemexico.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldenayarit.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldenayarit.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldepuebla.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldepuebla.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldesalamanca.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldesalamanca.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldetampico.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldetampico.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldetoluca.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldetoluca.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsoldezacatecas.com.mx": [
+      "https://news.google.com/rss/search?q=site:elsoldezacatecas.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elsurdiario.com.mx": [
+      "https://elsurdiario.com.mx/feed/"
+    ],
+    "eltiempodenayarit.mx": [
+      "https://noticias.eltiempodenayarit.mx/feed/"
+    ],
+    "eltiempomx.com": [
+      "https://eltiempomx.com/index.xml",
+      "https://eltiempomx.com/noticias/monclova.xml"
+    ],
+    "eluniversal.com.mx": [
+      "https://news.google.com/rss/search?q=site:eluniversal.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "eluniversalhidalgo.com.mx": [
+      "https://news.google.com/rss/search?q=site:eluniversalhidalgo.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "eluniversalqueretaro.mx": [
+      "https://news.google.com/rss/search?q=site:eluniversalqueretaro.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "elvalle.com.mx": [
+      "https://elvalle.com.mx/feed/"
+    ],
+    "elvigia.com.mx": [
+      "https://elvigia.com.mx/feed/"
+    ],
+    "elzenit.com": [
+      "https://elzenit.com/feed/"
+    ],
+    "emsavalles.com": [
+      "https://news.google.com/rss/search?q=site:emsavalles.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "enfoqueinformativo.mx": [
+      "https://www.enfoqueinformativo.mx/feed/"
+    ],
+    "enfoquenayarit.com": [
+      "https://enfoquenayarit.com/feed/"
+    ],
+    "enfoquenoticias.com.mx": [
+      "https://news.google.com/rss/search?q=site:enfoquenoticias.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "enlaceinformativo.net": [
+      "https://news.google.com/rss/search?q=site:enlaceinformativo.net&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "entornoinformativo.com.mx": [
+      "https://entornoinformativo.com.mx/feed/"
+    ],
+    "entrelineas.com.mx": [
+      "https://entrelineas.com.mx/feed/"
+    ],
+    "equilibrioinformativo.com": [
+      "https://equilibrioinformativo.com/feed/"
+    ],
     "escudodigital.com": [
       "https://www.escudodigital.com/uploads/feeds/feed_escudo-digital_es.xml"
     ],
+    "esdiario.com.mx": [
+      "https://esdiario.com.mx/feed/"
+    ],
     "esemanal.mx": [
       "https://esemanal.mx/feed/"
+    ],
+    "estadiodeportes.mx": [
+      "https://news.google.com/rss/search?q=site:estadiodeportes.mx&hl=en&gl=MX&ceid=MX:en"
+    ],
+    "esto.com.mx": [
+      "https://news.google.com/rss/search?q=site:esto.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "estosdias.com.mx": [
+      "https://estosdias.com.mx/feed/"
+    ],
+    "etcetera.com.mx": [
+      "https://etcetera.com.mx/feed"
     ],
     "excelsior.com.mx": [
       "https://www.excelsior.com.mx/rss.xml",
@@ -263,8 +731,27 @@
       "https://expansion.mx/rss/portada.rss",
       "https://expansion.mx/ultimas-noticias.atom"
     ],
+    "expresionlibre.org": [
+      "https://news.google.com/rss/search?q=site:expresionlibre.org&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "expreso.com.mx": [
+      "https://expreso.com.mx/feed/noticias.xml",
+      "https://expreso.com.mx/feed/expresion.xml"
+    ],
+    "expresocampeche.com": [
+      "https://expresocampeche.com/feed/"
+    ],
+    "expresochiapas.com": [
+      "https://news.google.com/rss/search?q=site:expresochiapas.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "expresszacatecas.com": [
+      "https://news.google.com/rss/search?q=site:expresszacatecas.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "factchequeado.com": [
       "https://factchequeado.com/feed"
+    ],
+    "famaweb.com": [
+      "https://news.google.com/rss/search?q=site:famaweb.com&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "financialfood.es": [
       "https://financialfood.es/feed/"
@@ -275,6 +762,12 @@
       "https://www.forbes.com.mx/feed/",
       "https://www.forbes.com.mx/tecnologia/feed/"
     ],
+    "frontenet.com": [
+      "https://frontenet.com/rss/feed.xml"
+    ],
+    "fuerza.com.mx": [
+      "https://fuerza.com.mx/feed/"
+    ],
     "gaceta.facmed.unam.mx": [
       "https://gaceta.facmed.unam.mx/index.php/feed/"
     ],
@@ -283,6 +776,9 @@
     ],
     "glamour.mx": [
       "https://www.glamour.mx/feed/rss"
+    ],
+    "globalmedia.mx": [
+      "https://news.google.com/rss/search?q=site:globalmedia.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "gq.com.mx": [
       "https://www.gq.com.mx/feed/rss"
@@ -294,9 +790,39 @@
       "https://graffica.info/tipografia/feed/",
       "https://graffica.info/utilidades/feed/"
     ],
+    "grupoanimal.mx": [
+      "https://news.google.com/rss/search?q=site:grupoanimal.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "guerrero.quadratin.com.mx": [
+      "https://guerrero.quadratin.com.mx/feed/"
+    ],
+    "heraldodemexico.com.mx": [
+      "https://heraldodemexico.com.mx/feeds/rss"
+    ],
+    "heraldodepuebla.com": [
+      "https://news.google.com/rss/search?q=site:heraldodepuebla.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "hidrocalidodigital.com": [
+      "https://www.hidrocalidodigital.com/feed/"
+    ],
+    "horacero.com.mx": [
+      "https://horacero.com.mx/feed"
+    ],
+    "horaceronl.com": [
+      "https://horaceronl.com/feed/"
+    ],
+    "horacerotam.com": [
+      "https://horacerotam.com/feed/"
+    ],
     "hotbook.mx": [
       "https://hotbook.mx/feed/",
       "https://hotbook.mx/web-stories/feed/"
+    ],
+    "hoytamaulipas.net": [
+      "https://www.hoytamaulipas.net/rss.php"
+    ],
+    "huastecahoy.com.mx": [
+      "https://huastecahoy.com.mx/feed/"
     ],
     "ibero.mx": [
       "https://blog.cean.ibero.mx/feed/",
@@ -308,6 +834,18 @@
       "https://blog.narrativas.ibero.mx/feed/",
       "https://blog.posgrados.ibero.mx/feed/"
     ],
+    "imagenzac.com.mx": [
+      "https://news.google.com/rss/search?q=site:imagenzac.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "impacto.mx": [
+      "https://impacto.mx/feed/"
+    ],
+    "impactonoticias.com.mx": [
+      "https://impactonoticias.com.mx/feed/"
+    ],
+    "imparcialoaxaca.mx": [
+      "https://imparcialoaxaca.mx/feed/"
+    ],
     "industriambiente.com": [
       "https://www.industriambiente.com/rss-noticias"
     ],
@@ -315,14 +853,26 @@
       "https://infochannel.info/feed/",
       "https://infochannel.info/feed/atom/"
     ],
+    "infonorte.net": [
+      "https://www.infonorte.net/feed/"
+    ],
     "infopack.es": [
       "https://www.infopack.es/upfiles/noticias_es_rss.xml"
+    ],
+    "informador.mx": [
+      "https://www.informador.mx/rss/ultimas-noticias.xml"
     ],
     "inmobiliare.com": [
       "https://inmobiliare.com/feed/"
     ],
     "instyle.mx": [
       "https://instyle.mx/feed/"
+    ],
+    "interdiarioenlace.com.mx": [
+      "https://www.interdiarioenlace.com.mx/feed/"
+    ],
+    "intoleranciadiario.com": [
+      "https://news.google.com/rss/search?q=site:intoleranciadiario.com&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "irapuato.gob.mx": [
       "https://www.irapuato.gob.mx/feed/"
@@ -337,11 +887,105 @@
       "https://www.jornada.com.mx/rss/cultura.xml?v=1",
       "https://www.jornada.com.mx/rss/deportes.xml?v=1"
     ],
+    "jornadaveracruz.com.mx": [
+      "https://jornadaveracruz.com.mx/feed/"
+    ],
+    "juarezhoy.com.mx": [
+      "https://juarezhoy.com.mx/feed/"
+    ],
+    "juareznoticias.com": [
+      "https://juareznoticias.com/feed/",
+      "https://juareznoticias.com/feed/atom/"
+    ],
+    "la-prensa.com.mx": [
+      "https://news.google.com/rss/search?q=site:la-prensa.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "la-verdad.com.mx": [
+      "https://news.google.com/rss/search?q=site:la-verdad.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "ladobe.com.mx": [
+      "https://news.google.com/rss/search?q=site:ladobe.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "laextra.mx": [
+      "https://laextra.mx/feed/"
+    ],
+    "lagrilla.net": [
+      "http://feeds.feedburner.com/LaGrillaAguascalientes"
+    ],
+    "lajornadadeoriente.com.mx": [
+      "https://www.lajornadadeoriente.com.mx/feed/"
+    ],
+    "lajornadajalisco.com.mx": [
+      "https://lajornadajalisco.com.mx/feed/"
+    ],
+    "lajornadasanluis.com.mx": [
+      "https://lajornadasanluis.com.mx/feed/"
+    ],
+    "laopcion.com.mx": [
+      "https://laopcion.com.mx/rss/feed.xml"
+    ],
+    "laopinion.com.mx": [
+      "https://laopinion.com.mx/feed/"
+    ],
+    "laopiniondebahia.com": [
+      "https://laopiniondebahia.com/feed/"
+    ],
+    "laopiniondemichoacan.com.mx": [
+      "https://www.laopiniondemichoacan.com.mx/feed/"
+    ],
+    "laparadadigital.com": [
+      "https://laparadadigital.com/feed/"
+    ],
+    "lapolaka.com": [
+      "https://news.google.com/rss/search?q=site:lapolaka.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "lapoliticaonline.com": [
+      "https://news.google.com/rss/search?q=site:lapoliticaonline.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "larednoticias.com": [
+      "https://larednoticias.com/feed/"
+    ],
+    "laregionenlinea.com.mx": [
+      "https://laregionenlinea.com.mx/feed/"
+    ],
+    "laregiontam.com.mx": [
+      "https://laregiontam.com.mx/feed/"
+    ],
+    "larevista.com.mx": [
+      "https://larevista.com.mx/feed.xml"
+    ],
+    "lasillarota.com": [
+      "https://news.google.com/rss/search?q=site:lasillarota.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "latribuna.com.mx": [
+      "https://news.google.com/rss/search?q=site:latribuna.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "launion.com.mx": [
+      "https://news.google.com/rss/search?q=site:launion.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "laverdadnoticias.com": [
+      "https://laverdadnoticias.com/feed"
+    ],
+    "laverdadyucatan.com": [
+      "https://news.google.com/rss/search?q=site:laverdadyucatan.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "lavozdelafrontera.com.mx": [
+      "https://news.google.com/rss/search?q=site:lavozdelafrontera.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "lepetitjournal.com": [
+      "https://news.google.com/rss/search?q=site:lepetitjournal.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "liberal.com.mx": [
+      "https://liberal.com.mx/feed/"
+    ],
     "liderempresarial.com": [
       "https://www.liderempresarial.com/feed/"
     ],
     "lja.mx": [
       "https://www.lja.mx/feed/"
+    ],
+    "ljz.mx": [
+      "https://news.google.com/rss/search?q=site:ljz.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "lopezdoriga.com": [
       "https://lopezdoriga.com/feed/"
@@ -349,11 +993,34 @@
     "los40.com.mx": [
       "https://los40.com.mx/rss/los40/portada.xml"
     ],
+    "lucesdelsiglo.com": [
+      "https://lucesdelsiglo.com/feed/"
+    ],
+    "manzanillo.tv": [
+      "https://manzanillo.tv/feed/"
+    ],
+    "marcha.com.mx": [
+      "https://marcha.com.mx/rss.xml"
+    ],
     "marieclaire.com.mx": [
       "https://marieclaire.com.mx/feed/"
     ],
     "marvin.com.mx": [
       "http://marvin.com.mx/feed/"
+    ],
+    "maspormas.com": [
+      "https://www.maspormas.com/feed/",
+      "https://www.maspormas.com/rss/"
+    ],
+    "maspormas.com.mx": [
+      "https://www.maspormas.com.mx/feeds/posts/default",
+      "https://www.maspormas.com.mx/feeds/posts/default?alt=rss"
+    ],
+    "mediotiempo.com": [
+      "https://news.google.com/rss/search?q=site:mediotiempo.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "megaredlatina.com": [
+      "https://megaredlatina.com/feed/"
     ],
     "meridiano.mx": [
       "https://meridiano.mx/feed/"
@@ -367,17 +1034,74 @@
     "mexico.quadratin.com.mx": [
       "https://mexico.quadratin.com.mx/feed/"
     ],
+    "mexicodesconocido.com.mx": [
+      "https://www.mexicodesconocido.com.mx/feed"
+    ],
+    "miled.com": [
+      "https://miled.com/feed/"
+    ],
     "mimorelia.com": [
       "https://www.mimorelia.com/feed/"
+    ],
+    "monitoreconomico.org": [
+      "https://news.google.com/rss/search?q=site:monitoreconomico.org&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "multimediostv.com": [
+      "https://www.multimediostv.com/rss/home.xml"
+    ],
+    "mundodehoy.com": [
+      "https://mundodehoy.com/feed/"
+    ],
+    "mundodexalapa.com": [
+      "https://news.google.com/rss/search?q=site:mundodexalapa.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "mvt.com.mx": [
+      "https://mvt.com.mx/feed/"
+    ],
+    "mx.hola.com": [
+      "https://www.hola.com/feeds/rss/am/any/any/50.xml"
+    ],
+    "mypress.mx": [
+      "https://news.google.com/rss/search?q=site:mypress.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "nayaritpuntocom.com": [
+      "https://news.google.com/rss/search?q=site:nayaritpuntocom.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "netnoticias.mx": [
+      "https://news.google.com/rss/search?q=site:netnoticias.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "newshidalgo.com.mx": [
+      "https://www.newshidalgo.com.mx/feed/"
     ],
     "newsreportmx.com": [
       "https://newsreportmx.com/feed/"
     ],
+    "nnc.mx": [
+      "https://news.google.com/rss/search?q=site:nnc.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "noirmagazine.mx": [
       "https://noirmagazine.mx/feed/"
     ],
+    "noroeste.com.mx": [
+      "https://news.google.com/rss/search?q=site:noroeste.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "nortedigital.mx": [
+      "https://nortedigital.mx/feed/"
+    ],
+    "nosotrosdiario.mx": [
+      "https://nosotrosdiario.mx/feed/"
+    ],
+    "notiarandas.com": [
+      "https://www.notiarandas.com/feed/"
+    ],
+    "noticabos.org": [
+      "https://news.google.com/rss/search?q=site:noticabos.org&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "noticias.autocosmos.com.mx": [
       "https://feeds.feedburner.com/ac/rss-mx"
+    ],
+    "noticias.eltiempodenayarit.mx": [
+      "https://noticias.eltiempodenayarit.mx/feed/"
     ],
     "noticias.imer.mx": [
       "https://noticias.imer.mx/feed/",
@@ -389,30 +1113,158 @@
     "noticias.jaliscotv.com": [
       "https://jaliscotv.com/feed/"
     ],
+    "noticiasdechiapas.com.mx": [
+      "https://noticiasdechiapas.com.mx/feed/"
+    ],
     "noticiasdequeretaro.com.mx": [
       "https://noticiasdequeretaro.com.mx/feed/"
+    ],
+    "noticiasdetampico.mx": [
+      "https://noticiasdetampico.mx/feed/"
+    ],
+    "noticiasmanzanillo.com": [
+      "https://noticiasmanzanillo.com/feed/"
+    ],
+    "noticiastransicion.mx": [
+      "https://news.google.com/rss/search?q=site:noticiastransicion.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "noticieroelcirco.mx": [
+      "https://www.noticieroelcirco.mx/feed/"
+    ],
+    "noticierosenlinea.com": [
+      "https://noticierosenlinea.com/rss/feed.xml"
     ],
     "notiexpressdemexico.com": [
       "https://notiexpressdemexico.com/feed/"
     ],
+    "notimexico.com.mx": [
+      "https://www.notimexico.com.mx/rss/rss.aspx?ch=1306"
+    ],
+    "notimundo.com.mx": [
+      "https://notimundo.com.mx/feed/"
+    ],
+    "notipress.mx": [
+      "https://news.google.com/rss/search?q=site:notipress.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "novedadesacapulco.mx": [
+      "https://news.google.com/rss/search?q=site:novedadesacapulco.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "novedadescampeche.com.mx": [
+      "https://www.novedadescampeche.com.mx/feed/"
+    ],
+    "novedadesdetabasco.com.mx": [
+      "https://novedadesdetabasco.com.mx/feed/"
+    ],
+    "ntrguadalajara.com": [
+      "https://news.google.com/rss/search?q=site:ntrguadalajara.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "nuevodia.mx": [
+      "https://news.google.com/rss/search?q=site:nuevodia.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "nvinoticias.com": [
+      "https://www.nvinoticias.com/rss.xml"
+    ],
     "oaxaca.gob.mx": [
       "https://www.oaxaca.gob.mx/feed/"
+    ],
+    "oaxaca.quadratin.com.mx": [
+      "https://oaxaca.quadratin.com.mx/feed/"
     ],
     "observatorio.tec.mx": [
       "https://observatorio.tec.mx/feed/",
       "https://observatorio.tec.mx/edu-bits-blog?format=rss"
     ],
+    "oem.com.mx": [
+      "https://news.google.com/rss/search?q=site:oem.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "omnia.com.mx": [
+      "https://news.google.com/rss/search?q=site:omnia.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "ovaciones.com": [
+      "https://ovaciones.com/rss.xml"
+    ],
+    "pagina24jalisco.com.mx": [
+      "https://pagina24jalisco.com.mx/feed/"
+    ],
+    "palestraaguascalientes.com": [
+      "https://www.palestraaguascalientes.com/feed/"
+    ],
+    "patzcuaronoticias.com": [
+      "https://patzcuaronoticias.com/feed/"
+    ],
+    "pausa.mx": [
+      "https://pausa.mx/feed/"
+    ],
+    "penascodigital.com": [
+      "https://penascodigital.com/feed/"
+    ],
+    "pendulo.mx": [
+      "https://pendulo.mx/feed/"
+    ],
+    "pendulodechiapas.com.mx": [
+      "https://pendulodechiapas.com.mx/feed/"
+    ],
+    "periodicoavance.com": [
+      "https://www.periodicoavance.com/feed/"
+    ],
+    "periodicoc24.com": [
+      "https://periodicoc24.com/feed/"
+    ],
     "periodicocontacto.com": [
       "https://periodicocontacto.com/feed/"
+    ],
+    "periodicocorreo.com.mx": [
+      "https://periodicocorreo.com.mx/rss/feed.xml"
+    ],
+    "periodicodigital.com.mx": [
+      "https://news.google.com/rss/search?q=site:periodicodigital.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "periodicoeldia.mx": [
+      "https://periodicoeldia.mx/feed/"
+    ],
+    "periodicolapista.com.mx": [
+      "https://www.periodicolapista.com.mx/feeds/posts/default",
+      "https://www.periodicolapista.com.mx/feeds/posts/default?alt=rss"
+    ],
+    "periodicolavoz.com.mx": [
+      "https://periodicolavoz.com.mx/feed/loultimo",
+      "https://periodicolavoz.com.mx/feed/noticias"
+    ],
+    "periodiconmx.com": [
+      "https://periodiconmx.com/feed/"
+    ],
+    "periodicorealidades.com": [
+      "https://periodicorealidades.com/index.php/feed/"
+    ],
+    "piedepagina.mx": [
+      "https://piedepagina.mx/feed/"
     ],
     "playersoflife.com": [
       "https://playersoflife.com/feed/"
     ],
+    "plazadearmas.com.mx": [
+      "https://plazadearmas.com.mx/feed/"
+    ],
+    "plazajuarez.mx": [
+      "https://plazajuarez.mx/feed/"
+    ],
     "politica.expansion.mx": [
       "https://politica.expansion.mx/index.rss"
     ],
+    "politicaaldia.com": [
+      "https://news.google.com/rss/search?q=site:politicaaldia.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "poresto.com": [
+      "https://www.poresto.com/rss/portada.xml"
+    ],
     "potosinoticias.com": [
       "https://potosinoticias.com/feed/"
+    ],
+    "prensaescrita.com": [
+      "https://news.google.com/rss/search?q=site:prensaescrita.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "presencia.com.mx": [
+      "https://news.google.com/rss/search?q=site:presencia.com.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "proceso.com.mx": [
       "https://www.proceso.com.mx/feed",
@@ -420,6 +1272,12 @@
       "https://www.proceso.com.mx/rss/feed.html?r=1",
       "https://www.proceso.com.mx/rss/feed.html?r=6",
       "https://www.proceso.com.mx/rss/un_foto.html"
+    ],
+    "progresohoy.com": [
+      "https://progresohoy.com/feed/"
+    ],
+    "provincia.com.mx": [
+      "https://news.google.com/rss/search?q=site:provincia.com.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "publimetro.com.mx": [
       "https://www.publimetro.com.mx/mx/rss/entretenimiento.xml",
@@ -430,44 +1288,156 @@
       "https://www.publimetro.com.mx/arc/outboundfeeds/rss/category/noticias/mundo/?outputType=xml",
       "https://www.publimetro.com.mx/mx/rss/publisport.xml"
     ],
+    "pueblaonline.com.mx": [
+      "https://news.google.com/rss/search?q=site:pueblaonline.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "puertomorelos.gob.mx": [
       "https://puertomorelos.gob.mx/sitio/feed/"
     ],
+    "pulsoslp.com.mx": [
+      "https://news.google.com/rss/search?q=site:pulsoslp.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "pv-magazine-mexico.com": [
       "https://www.pv-magazine-mexico.com/feed/"
+    ],
+    "quadratin.com.mx": [
+      "https://www.quadratin.com.mx/feed/"
+    ],
+    "quintanaroohoy.com": [
+      "https://quintanaroohoy.com/feed/"
+    ],
+    "radioformula.com.mx": [
+      "https://news.google.com/rss/search?q=site:radioformula.com.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "razon.com.mx": [
       "https://www.razon.com.mx/feed/",
       "https://www.razon.com.mx/rss/feed.xml"
     ],
+    "redpolitica.mx": [
+      "https://redpolitica.mx/feed/"
+    ],
+    "reforma.com": [
+      "https://www.reforma.com/rss/portada.xml",
+      "https://www.reforma.com/libre/feeds/NewsAssistant/xml/newsassistant.xml"
+    ],
+    "reporteroshoy.mx": [
+      "https://news.google.com/rss/search?q=site:reporteroshoy.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "revistaperfil.com.mx": [
+      "https://revistaperfil.com.mx/index.php/feed/"
+    ],
     "rioaxaca.com": [
       "https://www.rioaxaca.com/feed/"
+    ],
+    "riodoce.mx": [
+      "https://news.google.com/rss/search?q=site:riodoce.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "roastbrief.com.mx": [
       "https://roastbrief.com.mx/feed/",
       "https://roastbrief.com.mx/series/el-brief-podcast/feed/"
     ],
+    "rotativo.com.mx": [
+      "https://rotativo.com.mx/feeds/feed.rss"
+    ],
+    "rotativooaxaca.com.mx": [
+      "https://news.google.com/rss/search?q=site:rotativooaxaca.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "sanluishoy.com.mx": [
+      "https://sanluishoy.com.mx/feed/"
+    ],
+    "sdpnoticias.com": [
+      "https://www.sdpnoticias.com/arc/outboundfeeds/rss/?outputType=xml"
+    ],
     "secihti.mx": [
       "https://secihti.mx/feed/"
+    ],
+    "segundoasegundo.com": [
+      "https://segundoasegundo.com/feed/"
+    ],
+    "sic.gob.mx": [
+      "https://news.google.com/rss/search?q=site:sic.gob.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "sie7edechiapas.com": [
+      "https://www.sie7edechiapas.com/blog-feed.xml"
+    ],
+    "siemprelibres.com": [
+      "https://www.siemprelibres.com/blog-feed.xml"
     ],
     "sinembargo.mx": [
       "https://www.sinembargo.mx/feed",
       "https://www.sinembargo.mx/opinion/feed",
       "https://www.sinembargo.mx/categoria/tiempo-real/feed"
     ],
+    "sintesis.mx": [
+      "https://sintesis.mx/feed/"
+    ],
+    "sipse.com": [
+      "https://news.google.com/rss/search?q=site:sipse.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "starmedios.com": [
+      "https://news.google.com/rss/search?q=site:starmedios.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "static.nmas.com.mx": [
       "https://static.nmas.com.mx/nmas-news/rss-news.xml"
+    ],
+    "suracapulco.mx": [
+      "https://news.google.com/rss/search?q=site:suracapulco.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "t21.com.mx": [
       "https://t21.com.mx/feed/",
       "https://t21.com.mx/web-stories/feed/"
     ],
+    "tabascoaldia.com.mx": [
+      "https://tabascoaldia.com.mx/feed/"
+    ],
+    "tabascohoy.com": [
+      "https://news.google.com/rss/search?q=site:tabascohoy.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "tabascohoy.com.mx": [
+      "https://news.google.com/rss/search?q=site:tabascohoy.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
     "tecscience.tec.mx": [
       "https://tecscience.tec.mx/en/feed/",
       "https://tecscience.tec.mx/es/feed/"
     ],
+    "telemarcampeche.com": [
+      "https://telemarcampeche.com/feed/"
+    ],
+    "telemax.com.mx": [
+      "https://telemax.com.mx/feed/"
+    ],
+    "terra.com.mx": [
+      "https://news.google.com/rss/search?q=site:terra.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "territorio.mx": [
+      "https://www.territorio.mx/feed"
+    ],
+    "tiempo.com.mx": [
+      "https://news.google.com/rss/search?q=site:tiempo.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "tiempodeveracruz.com": [
+      "https://news.google.com/rss/search?q=site:tiempodeveracruz.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "tiempodigital.mx": [
+      "https://tiempodigital.mx/feed/"
+    ],
+    "tijuanapress.com": [
+      "https://tijuanapress.com/feed/"
+    ],
     "topmanagement.com.mx": [
       "http://topmanagement.com.mx/feed/"
+    ],
+    "trespm.mx": [
+      "https://news.google.com/rss/search?q=site:trespm.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "tribuna.com.mx": [
+      "https://tribuna.com.mx/feed/"
+    ],
+    "tribunacampeche.com": [
+      "https://tribunacampeche.com/feed/"
+    ],
+    "tribunadelabahia.com.mx": [
+      "https://news.google.com/rss/search?q=site:tribunadelabahia.com.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "tvazteca.com": [
       "https://www.tvazteca.com/index.rss",
@@ -488,15 +1458,33 @@
       "https://www.udg.mx/rss/noticias",
       "https://www.udg.mx/rss/tablero"
     ],
+    "ultimasnoticiasenred.com.mx": [
+      "https://ultimasnoticiasenred.com.mx/feed/"
+    ],
     "unotv.com": [
       "https://www.unotv.com/rss/estados.xml"
+    ],
+    "valledelnorte.com.mx": [
+      "https://news.google.com/rss/search?q=site:valledelnorte.com.mx&hl=es-419&gl=MX&ceid=MX:es"
     ],
     "vanguardia.com.mx": [
       "https://vanguardia.com.mx/rss.xml",
       "https://vanguardia.com.mx/rss/coahuila.xml"
     ],
+    "vertigopolitico.com": [
+      "https://news.google.com/rss/search?q=site:vertigopolitico.com&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "vivavoz.com.mx": [
+      "https://vivavoz.com.mx/feed/"
+    ],
+    "vivirenjuarez.com": [
+      "https://vivirenjuarez.com/feed/"
+    ],
     "vogue.mx": [
       "https://www.vogue.mx/feed/rss"
+    ],
+    "vozdelnorte.com": [
+      "https://www.vozdelnorte.com/feed/"
     ],
     "www.am.com.mx": [
       "https://www.am.com.mx/feed",
@@ -692,6 +1680,24 @@
     ],
     "xeu.mx": [
       "https://xeu.mx/feeds/noticias/feed-noticias.xml"
+    ],
+    "yucatan.com.mx": [
+      "https://www.yucatan.com.mx/feed"
+    ],
+    "zetatijuana.com": [
+      "https://zetatijuana.com/feed/"
+    ],
+    "zhn.com.mx": [
+      "https://zhn.com.mx/feed/"
+    ],
+    "zocalo.com.mx": [
+      "https://news.google.com/rss/search?q=site:zocalo.com.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "zonafranca.mx": [
+      "https://news.google.com/rss/search?q=site:zonafranca.mx&hl=es-419&gl=MX&ceid=MX:es"
+    ],
+    "zonalatina.com": [
+      "https://news.google.com/rss/search?q=site:zonalatina.com&hl=en&gl=MX&ceid=MX:en"
     ]
   }
 }

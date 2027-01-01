@@ -1,11 +1,20 @@
 {
   "country_code": "LB",
   "language_code": "AR",
-  "total_domains": 24,
-  "total_feeds": 85,
+  "total_domains": 37,
+  "total_feeds": 98,
   "feeds": {
+    "akhbarlubnan.net": [
+      "https://akhbarlubnan.net/?feed=rss2"
+    ],
     "al-binaa.com": [
       "https://www.al-binaa.com/feed"
+    ],
+    "al-inshaa.com": [
+      "https://news.google.com/rss/search?q=site:al-inshaa.com&hl=en&gl=LB&ceid=LB:en"
+    ],
+    "alahednews.com.lb": [
+      "https://news.google.com/rss/search?q=site:alahednews.com.lb&hl=ar&gl=LB&ceid=LB:ar"
     ],
     "aljadeed.tv": [
       "https://www.aljadeed.tv/Rss/latest-news",
@@ -17,8 +26,17 @@
       "https://www.aljadeed.tv/Rss/News/1068/%D8%A7%D9%84%D8%AA%D9%86%D8%B3",
       "https://www.aljadeed.tv/Rss/News/1073/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA"
     ],
+    "almassira.com": [
+      "https://www.almassira.com/feed/"
+    ],
     "almodon.com": [
       "https://www.almodon.com/rss"
+    ],
+    "annabaa.org": [
+      "https://annabaa.org/feed"
+    ],
+    "annahar.com": [
+      "https://www.annahar.com/rss"
     ],
     "api.tayyar.org": [
       "http://api.tayyar.org/Rss/Category/1",
@@ -30,8 +48,23 @@
       "http://api.tayyar.org/Rss/Category/64",
       "http://api.tayyar.org/Rss/Category/66"
     ],
+    "aztagarabic.com": [
+      "https://aztagarabic.com/feed"
+    ],
+    "cedarnews.net": [
+      "https://cedarnews.net/feed/"
+    ],
+    "daraj.media": [
+      "https://daraj.media/feed/"
+    ],
     "echoroukonline.com": [
       "https://www.echoroukonline.com/feed"
+    ],
+    "executive-magazine.com": [
+      "https://news.google.com/rss/search?q=site:executive-magazine.com&hl=ar&gl=LB&ceid=LB:ar"
+    ],
+    "french.alahednews.news": [
+      "https://news.google.com/rss/search?q=site:french.alahednews.news&hl=fr&gl=LB&ceid=LB:fr"
     ],
     "lbcgroup.tv": [
       "https://www.lbcgroup.tv/Rss/latest-news/ar",
@@ -71,6 +104,9 @@
     ],
     "safiralchamal.com": [
       "https://safiralchamal.com/feed/"
+    ],
+    "spanish.alahednews.news": [
+      "https://spanish.alahednews.news/rss.xml"
     ],
     "tayyar.org": [
       "https://www.tayyar.org/Rss/Category/1",
@@ -136,6 +172,9 @@
     ],
     "yasour.org": [
       "https://www.yasour.org/rss.aspx"
+    ],
+    "zartonkdaily.com": [
+      "https://zartonkdaily.com/rss.xml"
     ]
   }
 }

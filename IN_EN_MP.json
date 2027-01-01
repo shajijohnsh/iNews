@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "MP",
-  "total_domains": 34,
-  "total_feeds": 48,
+  "total_domains": 37,
+  "total_feeds": 51,
   "feeds": {
     "agrasamachar.com": [
       "https://www.agrasamachar.com/feeds/posts/default",
@@ -15,8 +15,14 @@
     "bhopalsamachar.com": [
       "https://www.bhopalsamachar.com/feeds/posts/default"
     ],
+    "centralchronicle.com": [
+      "https://news.google.com/rss/search?q=site:centralchronicle.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "dailyhindinews.com": [
       "https://dailyhindinews.com/feed/"
+    ],
+    "dainiksandhyaprakash.com": [
+      "https://news.google.com/rss/search?q=site:dainiksandhyaprakash.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "deshbandhu.co.in": [
       "https://www.deshbandhu.co.in/google_feeds.xml"
@@ -117,6 +123,9 @@
     "uttamhindu.com": [
       "https://www.uttamhindu.com/feed/",
       "https://www.uttamhindu.com/feed/atom/"
+    ],
+    "webdunia.com": [
+      "https://news.google.com/rss/search?q=site:webdunia.com&hl=hi&gl=IN&ceid=IN:hi"
     ],
     "yashbharat.com": [
       "https://www.yashbharat.com/feed/"

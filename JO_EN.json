@@ -1,11 +1,17 @@
 {
   "country_code": "JO",
   "language_code": "EN",
-  "total_domains": 24,
-  "total_feeds": 40,
+  "total_domains": 33,
+  "total_feeds": 49,
   "feeds": {
+    "7iber.com": [
+      "https://news.google.com/rss/search?q=site:7iber.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
     "alanbatnews.net": [
       "https://alanbatnews.net/feed"
+    ],
+    "albawaba.com": [
+      "https://news.google.com/rss/search?q=site:albawaba.com&hl=en&gl=JO&ceid=JO:en"
     ],
     "alghad.com": [
       "https://alghad.com/feed/"
@@ -32,6 +38,12 @@
     "alwakeelnews.com": [
       "https://www.alwakeelnews.com/rss"
     ],
+    "ammannet.net": [
+      "https://news.google.com/rss/search?q=site:ammannet.net&hl=ar&gl=JO&ceid=JO:ar"
+    ],
+    "ammannewsdaily.com": [
+      "https://news.google.com/rss/search?q=site:ammannewsdaily.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
     "ammonnews.net": [
       "https://www.ammonnews.net/rss.php?type=news&id=50",
       "https://www.ammonnews.net/rss.php?type=news&id=73"
@@ -49,6 +61,9 @@
     "assawsana.com": [
       "https://www.assawsana.com/portal/rss/"
     ],
+    "en.ammonnews.net": [
+      "https://news.google.com/rss/search?q=site:en.ammonnews.net&hl=en&gl=JO&ceid=JO:en"
+    ],
     "factjo.com": [
       "https://factjo.com/rss.xml"
     ],
@@ -59,8 +74,14 @@
     "jbcnews.net": [
       "http://www.jbcnews.net/rss"
     ],
+    "jfa.jo": [
+      "https://news.google.com/rss/search?q=site:jfa.jo&hl=ar&gl=JO&ceid=JO:ar"
+    ],
     "jo24.net": [
       "https://jo24.net/feed/rss.php"
+    ],
+    "jordannews.jo": [
+      "https://www.jordannews.jo/rss"
     ],
     "jordantimes.com": [
       "https://jordantimes.com/rss.xml",
@@ -69,11 +90,17 @@
     "jordanzad.com": [
       "http://jordanzad.com/rss.php?type=main"
     ],
+    "jrtv.gov.jo": [
+      "https://news.google.com/rss/search?q=site:jrtv.gov.jo&hl=ar&gl=JO&ceid=JO:ar"
+    ],
     "lawjo.net": [
       "https://lawjo.net/feed/"
     ],
     "maqar.com": [
       "https://maqar.com/feed"
+    ],
+    "menafn.com": [
+      "https://news.google.com/rss/search?q=site:menafn.com&hl=en&gl=JO&ceid=JO:en"
     ],
     "petra.gov.jo": [
       "https://petra.gov.jo/library/RSS/RSS_Local.xml",

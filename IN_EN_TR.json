@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "TR",
-  "total_domains": 13,
-  "total_feeds": 22,
+  "total_domains": 16,
+  "total_feeds": 25,
   "feeds": {
     "aajkerdeshabrati.wordpress.com": [
       "https://aajkerdeshabrati.wordpress.com/feed/"
@@ -29,6 +29,9 @@
     "jagarantripura.com": [
       "https://jagarantripura.com/feed/"
     ],
+    "neindia.com": [
+      "https://neindia.com/feed/"
+    ],
     "northeasttoday.in": [
       "https://northeasttoday.in/feed/"
     ],
@@ -45,10 +48,16 @@
       "https://tripurachronicle.in/homepage/feed/",
       "https://tripurachronicle.in/feed/"
     ],
+    "tripurainfo.com": [
+      "https://news.google.com/rss/search?q=site:tripurainfo.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "tripuratime24.com": [
       "https://www.tripuratime24.com/feed/",
       "https://www.tripuratime24.com/tripura-time-24-4/feed/",
       "https://www.tripuratime24.com/web-stories/feed/"
+    ],
+    "tripuratimes.com": [
+      "https://tripuratimes.com/rss.xml"
     ],
     "uttarbangasambad.com": [
       "https://uttarbangasambad.com/feed/"

@@ -1,11 +1,20 @@
 {
   "country_code": "MY",
   "language_code": "TA",
-  "total_domains": 1,
-  "total_feeds": 1,
+  "total_domains": 4,
+  "total_feeds": 4,
   "feeds": {
+    "makkalosai.com.my": [
+      "https://makkalosai.com.my/feed/"
+    ],
+    "malaysiaindru.my": [
+      "https://malaysiaindru.my/feed"
+    ],
     "rockforttimes.in": [
       "https://rockforttimes.in/feed/"
+    ],
+    "vanakkammalaysia.com.my": [
+      "https://vanakkammalaysia.com.my/feed/"
     ]
   }
 }

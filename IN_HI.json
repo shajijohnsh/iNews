@@ -1,14 +1,17 @@
 {
   "country_code": "IN",
   "language_code": "HI",
-  "total_domains": 60,
-  "total_feeds": 203,
+  "total_domains": 74,
+  "total_feeds": 217,
   "feeds": {
     "aajtak.in": [
       "https://www.aajtak.in/rss"
     ],
     "abplive.com": [
       "https://news.google.com/rss/search?q=site:abplive.com&hl=hi&gl=IN&ceid=IN:hi"
+    ],
+    "agniban.com": [
+      "https://www.agniban.com/feed/"
     ],
     "amarujala.com": [
       "https://www.amarujala.com/rss/allahabad.xml",
@@ -19,6 +22,9 @@
       "https://www.amarujala.com/rss/aligarh.xml",
       "https://www.amarujala.com/rss/almora.xml",
       "https://www.amarujala.com/rss/alwar.xml"
+    ],
+    "ashanews.in": [
+      "https://ashanews.in/feed"
     ],
     "bbc.com": [
       "https://news.google.com/rss/search?q=site:bbc.com&hl=hi&gl=IN&ceid=IN:hi"
@@ -46,6 +52,9 @@
       "https://www.dailychhattisgarh.com/feed/rss/International",
       "https://www.dailychhattisgarh.com/feed/rss/Interview-Written"
     ],
+    "dainikpurvoday.com": [
+      "https://news.google.com/rss/search?q=site:dainikpurvoday.com&hl=hi&gl=IN&ceid=IN:hi"
+    ],
     "dainiktribuneonline.com": [
       "https://www.dainiktribuneonline.com/feed/"
     ],
@@ -71,12 +80,18 @@
     "dw.com": [
       "https://news.google.com/rss/search?q=site:dw.com&hl=hi&gl=IN&ceid=IN:hi"
     ],
+    "feed.livehindustan.com": [
+      "https://feed.livehindustan.com/rss/3127"
+    ],
     "goodreturns.in": [
       "https://news.google.com/rss/search?q=site:goodreturns.in&hl=hi&gl=IN&ceid=IN:hi"
     ],
     "haribhoomi.com": [
       "https://www.haribhoomi.com/feeds.xml",
       "https://www.haribhoomi.com/google_feeds.xml"
+    ],
+    "harigeet.com": [
+      "https://harigeet.com/feed/"
     ],
     "hindi.business-standard.com": [
       "https://hindi.business-standard.com/rss/latest-news.xml",
@@ -90,6 +105,9 @@
     ],
     "hindi.economictimes.com": [
       "https://hindi.economictimes.com/sitemap/rssfeed.xml"
+    ],
+    "hindi.mapmytimes.com": [
+      "https://hindi.mapmytimes.com/feed.xml"
     ],
     "hindi.moneycontrol.com": [
       "https://news.google.com/rss/search?q=site:hindi.moneycontrol.com&hl=hi&gl=IN&ceid=IN:hi"
@@ -107,8 +125,14 @@
       "https://hindi.oneindia.com/rss/hindi-news-fb.xml",
       "https://hindi.oneindia.com/rss/hindi-opinion-fb.xml"
     ],
+    "hindi.rnews1.com": [
+      "https://www.rnews1.com/hi/rss.xml"
+    ],
     "hindi.theprint.in": [
       "https://hindi.theprint.in/feed/"
+    ],
+    "hindimilap.com": [
+      "https://www.hindimilap.com/feed/"
     ],
     "ibc24.in": [
       "https://www.ibc24.in/topic/ibc24-blog/feed",
@@ -190,6 +214,9 @@
       "https://www.news18.com/rss/politics.xml",
       "https://www.news18.com/rss/tech.xml"
     ],
+    "parichaytimes.com": [
+      "https://parichaytimes.com/feed/"
+    ],
     "prabhasakshi.com": [
       "https://www.prabhasakshi.com/rss/business",
       "https://www.prabhasakshi.com/rss/national",
@@ -213,6 +240,9 @@
     "punjabkesari.in": [
       "https://news.google.com/rss/search?q=site:punjabkesari.in&hl=hi&gl=IN&ceid=IN:hi"
     ],
+    "rashtriyasahara.com": [
+      "https://rashtriyasahara.com/feed/"
+    ],
     "scroll.in": [
       "https://news.google.com/rss/search?q=site:scroll.in&hl=hi&gl=IN&ceid=IN:hi"
     ],
@@ -225,11 +255,17 @@
     "techlusive.in": [
       "https://www.techlusive.in/feed/"
     ],
+    "tehelkahindi.com": [
+      "https://tehelkahindi.com/feed/"
+    ],
     "thecsrjournal.in": [
       "https://thecsrjournal.in/feed/"
     ],
     "thewirehindi.com": [
       "https://thewirehindi.com/feed/"
+    ],
+    "thinq360.com": [
+      "https://thinq360.com/feed"
     ],
     "timesofmalwa.in": [
       "https://www.timesofmalwa.in/feeds/posts/default",
@@ -239,9 +275,15 @@
       "https://www.tv9hindi.com/feed/gn",
       "https://www.tv9hindi.com/feed"
     ],
+    "univarta.com": [
+      "https://univarta.com/rss"
+    ],
     "uptak.in": [
       "https://www.uptak.in/feed",
       "https://www.uptak.in/web-stories/feed"
+    ],
+    "virarjun.com": [
+      "https://news.google.com/rss/search?q=site:virarjun.com&hl=hi&gl=IN&ceid=IN:hi"
     ],
     "www.amarujala.com": [
       "https://www.amarujala.com/rss/allahabad.xml",

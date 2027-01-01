@@ -2,12 +2,15 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "UP",
-  "total_domains": 50,
-  "total_feeds": 72,
+  "total_domains": 54,
+  "total_feeds": 77,
   "feeds": {
     "aalmiakhbar.com": [
       "https://aalmiakhbar.com/feed",
       "https://aalmiakhbar.com/front-page-demo1/feed"
+    ],
+    "agranews.com": [
+      "https://www.agranews.com/feed/"
     ],
     "agrasamachar.com": [
       "https://www.agrasamachar.com/feeds/posts/default",
@@ -16,6 +19,9 @@
     "avadhnama.com": [
       "https://avadhnama.com/feed/",
       "https://avadhnama.com/best-hindi-urdu-e-news-portal/feed/"
+    ],
+    "awazeuttarpradesh.com": [
+      "https://awazeuttarpradesh.com/feed/"
     ],
     "bhadas4media.com": [
       "https://www.bhadas4media.com/feed/"
@@ -71,6 +77,10 @@
     "kashmiruzma.news": [
       "https://kashmiruzma.news/feed/"
     ],
+    "khabarnonstop.com": [
+      "https://khabarnonstop.com/?feed=rss2",
+      "https://khabarnonstop.com/?feed=comments-rss2"
+    ],
     "krishakjagat.org": [
       "https://www.krishakjagat.org/feed/"
     ],
@@ -122,6 +132,9 @@
     ],
     "sabguru.com": [
       "https://www.sabguru.com/feed"
+    ],
+    "sahafat.in": [
+      "https://news.google.com/rss/search?q=site:sahafat.in&hl=en&gl=IN&ceid=IN:en"
     ],
     "sahilonline.net": [
       "https://sahilonline.net/feed/posts"

@@ -1,8 +1,8 @@
 {
   "country_code": "IN",
   "language_code": "GU",
-  "total_domains": 39,
-  "total_feeds": 101,
+  "total_domains": 42,
+  "total_feeds": 104,
   "feeds": {
     "abtakmedia.com": [
       "https://www.abtakmedia.com/feed/",
@@ -20,6 +20,9 @@
     "bombaysamachar.com": [
       "https://bombaysamachar.com/feed/",
       "https://bombaysamachar.com/web-stories/feed/"
+    ],
+    "chitralekha.com": [
+      "https://chitralekha.com/feed/"
     ],
     "deshgujarat.com": [
       "https://deshgujarat.com/feed/"
@@ -86,6 +89,9 @@
       "https://khabargujarat.com/feed/",
       "https://khabargujarat.com/web-stories/feed/"
     ],
+    "kutchmitradaily.com": [
+      "https://news.google.com/rss/search?q=site:kutchmitradaily.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "lokpatrika.in": [
       "https://lokpatrika.in/feed/"
     ],
@@ -130,6 +136,9 @@
     ],
     "tv9gujarati.com": [
       "https://tv9gujarati.com/feed"
+    ],
+    "vishwagujarat.com": [
+      "https://www.vishwagujarat.com/feed.xml"
     ],
     "vtvgujarati.com": [
       "https://news.google.com/rss/search?q=site:vtvgujarati.com&hl=gu&gl=IN&ceid=IN:gu"

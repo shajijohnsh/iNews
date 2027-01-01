@@ -1,33 +1,144 @@
 {
   "country_code": "IR",
   "language_code": "EN",
-  "total_domains": 8,
-  "total_feeds": 9,
+  "total_domains": 45,
+  "total_feeds": 46,
   "feeds": {
     "40cheragh.org": [
       "http://40cheragh.org/feed/"
     ],
+    "abna24.com": [
+      "https://news.google.com/rss/search?q=site:abna24.com&hl=en&gl=IR&ceid=IR:en"
+    ],
+    "abrarnews.com": [
+      "https://news.google.com/rss/search?q=site:abrarnews.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "api.semanticscholar.org": [
+      "https://news.google.com/rss/search?q=site:api.semanticscholar.org&hl=en&gl=IR&ceid=IR:en"
+    ],
+    "bartarinha.ir": [
+      "https://news.google.com/rss/search?q=site:bartarinha.ir&hl=fa&gl=IR&ceid=IR:fa"
+    ],
     "bukharamag.com": [
       "https://bukharamag.com/feed"
+    ],
+    "didbaniran.ir": [
+      "https://news.google.com/rss/search?q=site:didbaniran.ir&hl=fa&gl=IR&ceid=IR:fa"
     ],
     "dtonline.ir": [
       "https://www.dtonline.ir/feed/",
       "https://www.dtonline.ir/web-stories/feed/"
     ],
+    "eftekharnews.com": [
+      "https://news.google.com/rss/search?q=site:eftekharnews.com&hl=en&gl=IR&ceid=IR:en"
+    ],
+    "einpresswire.com": [
+      "https://news.google.com/rss/search?q=site:einpresswire.com&hl=en&gl=IR&ceid=IR:en"
+    ],
+    "en.irna.ir": [
+      "https://en.irna.ir/rss"
+    ],
+    "en.isna.ir": [
+      "https://en.isna.ir/rss"
+    ],
+    "en.mehrnews.com": [
+      "https://en.mehrnews.com/rss"
+    ],
+    "en.salamatnews.com": [
+      "https://en.salamatnews.com/feed/"
+    ],
+    "fararu.com": [
+      "https://news.google.com/rss/search?q=site:fararu.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "fardanews.com": [
+      "https://news.google.com/rss/search?q=site:fardanews.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "farsnews.ir": [
+      "https://news.google.com/rss/search?q=site:farsnews.ir&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "financialtribune.com": [
+      "https://news.google.com/rss/search?q=site:financialtribune.com&hl=en&gl=IR&ceid=IR:en"
+    ],
+    "footballi.net": [
+      "https://news.google.com/rss/search?q=site:footballi.net&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "gooya.com": [
+      "https://news.google.com/rss/search?q=site:gooya.com&hl=en&gl=IR&ceid=IR:en"
+    ],
+    "hammihanonline.ir": [
+      "https://news.google.com/rss/search?q=site:hammihanonline.ir&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "ilna.ir": [
+      "https://news.google.com/rss/search?q=site:ilna.ir&hl=fa&gl=IR&ceid=IR:fa"
+    ],
     "iran-transportation.com": [
       "https://iran-transportation.com/feed/"
+    ],
+    "iranfocus.com": [
+      "https://iranfocus.com/feed/"
+    ],
+    "iranian.com": [
+      "https://iranian.com/feed/"
+    ],
+    "irannewsdaily.com": [
+      "https://news.google.com/rss/search?q=site:irannewsdaily.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "irannewspaper.ir": [
+      "https://news.google.com/rss/search?q=site:irannewspaper.ir&hl=fa&gl=IR&ceid=IR:fa"
     ],
     "javanan.com": [
       "https://javanan.com/feed/"
     ],
+    "majzooban.org": [
+      "https://news.google.com/rss/search?q=site:majzooban.org&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "mellee.ir": [
+      "https://news.google.com/rss/search?q=site:mellee.ir&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "parstimes.com": [
+      "https://news.google.com/rss/search?q=site:parstimes.com&hl=en&gl=IR&ceid=IR:en"
+    ],
+    "pbs.org": [
+      "https://news.google.com/rss/search?q=site:pbs.org&hl=en&gl=IR&ceid=IR:en"
+    ],
+    "rajanews.com": [
+      "https://news.google.com/rss/search?q=site:rajanews.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "resalat-news.com": [
+      "https://news.google.com/rss/search?q=site:resalat-news.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "rferl.org": [
+      "https://www.rferl.org/api/"
+    ],
+    "salamtoronto.ca": [
+      "https://news.google.com/rss/search?q=site:salamtoronto.ca&hl=en&gl=IR&ceid=IR:en"
+    ],
     "shabakeh-mag.com": [
       "https://www.shabakeh-mag.com/feed.xml"
+    ],
+    "shahrekhabar.com": [
+      "https://news.google.com/rss/search?q=site:shahrekhabar.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "sharghdaily.com": [
+      "https://news.google.com/rss/search?q=site:sharghdaily.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "tasnimnews.ir": [
+      "https://news.google.com/rss/search?q=site:tasnimnews.ir&hl=fa&gl=IR&ceid=IR:fa"
     ],
     "teheran.ir": [
       "http://www.teheran.ir/spip.php?page=backend"
     ],
     "tehranmagazine.com": [
       "https://www.tehranmagazine.com/feed/"
+    ],
+    "tehrantelegram.com": [
+      "https://news.google.com/rss/search?q=site:tehrantelegram.com&hl=fa&gl=IR&ceid=IR:fa"
+    ],
+    "tehrantimes.com": [
+      "https://www.tehrantimes.com/rss"
+    ],
+    "vista.ir": [
+      "https://news.google.com/rss/search?q=site:vista.ir&hl=fa&gl=IR&ceid=IR:fa"
     ]
   }
 }

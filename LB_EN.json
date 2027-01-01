@@ -1,11 +1,17 @@
 {
   "country_code": "LB",
   "language_code": "EN",
-  "total_domains": 29,
-  "total_feeds": 72,
+  "total_domains": 43,
+  "total_feeds": 86,
   "feeds": {
+    "al-akhbar.com": [
+      "https://news.google.com/rss/search?q=site:al-akhbar.com&hl=ar&gl=LB&ceid=LB:ar"
+    ],
     "al-binaa.com": [
       "https://www.al-binaa.com/feed"
+    ],
+    "alahednews.news": [
+      "https://news.google.com/rss/search?q=site:alahednews.news&hl=ar&gl=LB&ceid=LB:ar"
     ],
     "aliwaa.com.lb": [
       "https://aliwaa.com.lb/feed.xml"
@@ -20,16 +26,25 @@
       "https://www.aljadeed.tv/Rss/News/1068/%D8%A7%D9%84%D8%AA%D9%86%D8%B3",
       "https://www.aljadeed.tv/Rss/News/1073/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA"
     ],
+    "aljoumhouria.com": [
+      "https://news.google.com/rss/search?q=site:aljoumhouria.com&hl=ar&gl=LB&ceid=LB:ar"
+    ],
     "almanar.com.lb": [
       "https://almanar.com.lb/rss",
       "https://www.almanar.com.lb/rss",
       "https://french.almanar.com.lb/rss"
+    ],
+    "almarkazia.com": [
+      "https://news.google.com/rss/search?q=site:almarkazia.com&hl=ar&gl=LB&ceid=LB:ar"
     ],
     "almayadeen.net": [
       "https://www.almayadeen.net/feed.rss"
     ],
     "almodon.com": [
       "https://www.almodon.com/rss"
+    ],
+    "almustaqbal.com": [
+      "https://news.google.com/rss/search?q=site:almustaqbal.com&hl=en&gl=LB&ceid=LB:en"
     ],
     "arabweek.com.lb": [
       "https://arabweek.com.lb/feed/"
@@ -40,11 +55,17 @@
     "asasmedia.com": [
       "https://asasmedia.com/feed/"
     ],
+    "assafir.com": [
+      "https://news.google.com/rss/search?q=site:assafir.com&hl=ar&gl=LB&ceid=LB:ar"
+    ],
     "aztagdaily.com": [
       "https://www.aztagdaily.com/feed"
     ],
     "beirut-today.com": [
       "https://beirut-today.com/feed/"
+    ],
+    "beirutbizreport.com": [
+      "https://news.google.com/rss/search?q=site:beirutbizreport.com&hl=ar&gl=LB&ceid=LB:ar"
     ],
     "businessnews.com.lb": [
       "https://www.businessnews.com.lb/rss/LebanonBusinessArticles.asp"
@@ -59,11 +80,26 @@
       "https://ch23.com/feed.xml/31",
       "https://ch23.com/feed.xml/32"
     ],
+    "dailystar.com.lb": [
+      "https://news.google.com/rss/search?q=site:dailystar.com.lb&hl=ar&gl=LB&ceid=LB:ar"
+    ],
+    "elnashra.com": [
+      "https://news.google.com/rss/search?q=site:elnashra.com&hl=ar&gl=LB&ceid=LB:ar"
+    ],
     "elsharkonline.com": [
       "https://www.elsharkonline.com/feed/"
     ],
+    "english.alahednews.com.lb": [
+      "https://news.google.com/rss/search?q=site:english.alahednews.com.lb&hl=en&gl=LB&ceid=LB:en"
+    ],
+    "english.alahednews.news": [
+      "https://news.google.com/rss/search?q=site:english.alahednews.news&hl=en&gl=LB&ceid=LB:en"
+    ],
     "falebanon.com": [
       "https://www.falebanon.com/feed/"
+    ],
+    "future.com.lb": [
+      "https://news.google.com/rss/search?q=site:future.com.lb&hl=ar&gl=LB&ceid=LB:ar"
     ],
     "lbcgroup.tv": [
       "https://www.lbcgroup.tv/Rss/latest-news/ar",
@@ -108,11 +144,17 @@
       "https://nowlebanon.com/feed/",
       "https://nowlebanon.com/cultural-home/feed/"
     ],
+    "onlylebanon.net": [
+      "https://news.google.com/rss/search?q=site:onlylebanon.net&hl=ar&gl=LB&ceid=LB:ar"
+    ],
     "otv.com.lb": [
       "https://otv.com.lb/feed/"
     ],
     "saida.tv": [
       "https://saida.tv/feed/"
+    ],
+    "sobhiye.news": [
+      "https://sobhiye.news/api/feed"
     ],
     "tayyar.org": [
       "https://www.tayyar.org/Rss/Category/1",

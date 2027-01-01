@@ -1,8 +1,8 @@
 {
   "country_code": "MA",
   "language_code": "FR",
-  "total_domains": 110,
-  "total_feeds": 195,
+  "total_domains": 121,
+  "total_feeds": 206,
   "feeds": {
     "2m.ma": [
       "https://2m.ma/ar/une.xml",
@@ -24,6 +24,9 @@
     "aquitaineonline.com": [
       "https://www.aquitaineonline.com/actualites-en-aquitaine/landes/feed/rss/",
       "http://www.aquitaineonline.com/actualites-en-aquitaine/nature-et-environnement/feed/rss/"
+    ],
+    "article19.ma": [
+      "https://article19.ma/accueil/feed"
     ],
     "aujourdhui.ma": [
       "https://aujourdhui.ma/feed",
@@ -89,6 +92,9 @@
     "h24info.ma": [
       "https://www.h24info.ma/feed/"
     ],
+    "hitradio.ma": [
+      "https://news.google.com/rss/search?q=site:hitradio.ma&hl=fr&gl=MA&ceid=MA:fr"
+    ],
     "idea.int": [
       "https://www.idea.int/rss.xml"
     ],
@@ -111,6 +117,9 @@
     "lafinancepourtous.com": [
       "https://www.lafinancepourtous.com/feed/"
     ],
+    "lanouvelletribune.info": [
+      "https://lanouvelletribune.info/feed/"
+    ],
     "latribunedemarrakech.com": [
       "https://latribunedemarrakech.com/feed/",
       "https://www.latribunedemarrakech.com/feed/"
@@ -127,6 +136,9 @@
     "ledesk.ma": [
       "https://ledesk.ma/feed/"
     ],
+    "lejournaldetanger.com": [
+      "https://www.lejournaldetanger.com/feed/"
+    ],
     "lematin.ma": [
       "https://lematin.ma/rssFeed/0",
       "https://lematin.ma/rssFeed/2",
@@ -139,6 +151,9 @@
     ],
     "lepetitjournal.net": [
       "https://www.lepetitjournal.net/feed/"
+    ],
+    "lereporter.ma": [
+      "https://www.lereporter.ma/feed/"
     ],
     "leseco.ma": [
       "https://leseco.ma/feed"
@@ -181,8 +196,17 @@
     "maroc-diplomatique.net": [
       "https://maroc-diplomatique.net/feed/"
     ],
+    "maroc-hebdo.com": [
+      "https://news.google.com/rss/search?q=site:maroc-hebdo.com&hl=fr&gl=MA&ceid=MA:fr"
+    ],
     "maroc.ma": [
       "https://www.maroc.ma/ar/rss.xml"
+    ],
+    "marocnews24.com": [
+      "https://news.google.com/rss/search?q=site:marocnews24.com&hl=fr&gl=MA&ceid=MA:fr"
+    ],
+    "mazagan24.com": [
+      "https://mazagan24.com/feed/"
     ],
     "mediabask.eus": [
       "https://www.mediabask.eus/en/rss/news.rss",
@@ -235,6 +259,15 @@
     ],
     "sante-sur-le-net.com": [
       "https://www.sante-sur-le-net.com/feed/"
+    ],
+    "snrtnews.com": [
+      "https://news.google.com/rss/search?q=site:snrtnews.com&hl=fr&gl=MA&ceid=MA:fr"
+    ],
+    "souss-actualites.com": [
+      "https://souss-actualites.com/feed/"
+    ],
+    "sport.le360.ma": [
+      "https://news.google.com/rss/search?q=site:sport.le360.ma&hl=fr&gl=MA&ceid=MA:fr"
     ],
     "techno-science.net": [
       "https://www.techno-science.net/include/news.xml",

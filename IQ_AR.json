@@ -1,20 +1,38 @@
 {
   "country_code": "IQ",
   "language_code": "AR",
-  "total_domains": 14,
-  "total_feeds": 16,
+  "total_domains": 23,
+  "total_feeds": 25,
   "feeds": {
+    "albayyna-new.com": [
+      "https://albayyna-new.com/feed/"
+    ],
+    "aliraqnews.com": [
+      "https://aliraqnews.com/feed/"
+    ],
     "alliraqnews.com": [
       "https://news.google.com/rss/search?q=site:alliraqnews.com&hl=ar&gl=IQ&ceid=IQ:ar"
     ],
     "almaalomah.me": [
       "https://news.google.com/rss/search?q=site:almaalomah.me&hl=ar&gl=IQ&ceid=IQ:ar"
     ],
+    "almasalah.com": [
+      "https://almasalah.com/feed"
+    ],
+    "almutmar.com": [
+      "https://almutmar.com/feed/"
+    ],
+    "alrafidain.tv": [
+      "https://alrafidain.tv/feed/"
+    ],
     "alsabaah.iq": [
       "https://news.google.com/rss/search?q=site:alsabaah.iq&hl=ar&gl=IQ&ceid=IQ:ar"
     ],
     "alsumaria.tv": [
       "https://news.google.com/rss/search?q=site:alsumaria.tv&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "b7or.net": [
+      "https://news.google.com/rss/search?q=site:b7or.net&hl=ar&gl=IQ&ceid=IQ:ar"
     ],
     "baghdadtoday.news": [
       "https://baghdadtoday.news/rss.xml",
@@ -30,14 +48,23 @@
     "dijlah.tv": [
       "https://news.google.com/rss/search?q=site:dijlah.tv&hl=ar&gl=IQ&ceid=IQ:ar"
     ],
+    "hathalyoum.net": [
+      "https://hathalyoum.net/feed"
+    ],
     "ina.iq": [
       "https://ina.iq/rss.xml"
+    ],
+    "iraqicp.com": [
+      "https://news.google.com/rss/search?q=site:iraqicp.com&hl=ar&gl=IQ&ceid=IQ:ar"
     ],
     "kirkuknow.com": [
       "https://news.google.com/rss/search?q=site:kirkuknow.com&hl=ar&gl=IQ&ceid=IQ:ar"
     ],
     "kurdistan24.net": [
       "https://news.google.com/rss/search?q=site:kurdistan24.net&hl=ar&gl=IQ&ceid=IQ:ar"
+    ],
+    "newsabah.com": [
+      "https://newsabah.com/feed"
     ],
     "ninanews.com": [
       "https://news.google.com/rss/search?q=site:ninanews.com&hl=ar&gl=IQ&ceid=IQ:ar"

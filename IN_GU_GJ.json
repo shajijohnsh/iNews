@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "GU",
   "state_code": "GJ",
-  "total_domains": 14,
-  "total_feeds": 24,
+  "total_domains": 16,
+  "total_feeds": 26,
   "feeds": {
     "aaspassepaper.com": [
       "https://aaspassepaper.com/feed/"
@@ -31,6 +31,9 @@
     "iamgujarat.com": [
       "https://www.iamgujarat.com/langapi/sitemap/gstandrssfeed.xml"
     ],
+    "kutchmitradaily.com": [
+      "https://news.google.com/rss/search?q=site:kutchmitradaily.com&hl=gu&gl=IN&ceid=IN:gu"
+    ],
     "loksansar.in": [
       "https://www.loksansar.in/feed/"
     ],
@@ -56,6 +59,9 @@
     ],
     "tv9gujarati.com": [
       "https://tv9gujarati.com/feed"
+    ],
+    "vishwagujarat.com": [
+      "https://www.vishwagujarat.com/feed.xml"
     ]
   }
 }

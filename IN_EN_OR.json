@@ -2,8 +2,8 @@
   "country_code": "IN",
   "language_code": "EN",
   "state_code": "OR",
-  "total_domains": 27,
-  "total_feeds": 39,
+  "total_domains": 30,
+  "total_feeds": 42,
   "feeds": {
     "argusnews.in": [
       "https://argusnews.in/rss"
@@ -55,12 +55,18 @@
     "odishareporter.in": [
       "https://odishareporter.in/rss"
     ],
+    "odishasamaya.com": [
+      "https://news.google.com/rss/search?q=site:odishasamaya.com&hl=en&gl=IN&ceid=IN:en"
+    ],
     "odishatv.in": [
       "https://odishatv.in/feed",
       "https://odishatv.in/rss"
     ],
     "ommcomnews.com": [
       "https://ommcomnews.com/feed/"
+    ],
+    "orissabarta.com": [
+      "https://news.google.com/rss/search?q=site:orissabarta.com&hl=en&gl=IN&ceid=IN:en"
     ],
     "orissadiary.com": [
       "https://orissadiary.com/feed/"
@@ -97,6 +103,9 @@
       "https://suryaprava.in/rss/category/%E0%AC%AD%E0%AC%A6%E0%AD%8D%E0%AC%B0%E0%AC%95",
       "https://suryaprava.in/rss/category/%E0%AC%95%E0%AD%87%E0%AC%89%E0%AC%81%E0%AC%9D%E0%AC%B0",
       "https://suryaprava.in/rss/category/%E0%AC%A6%E0%AD%87%E0%AC%AC%E0%AC%97%E0%AC%A1"
+    ],
+    "thesamaja.com": [
+      "https://news.google.com/rss/search?q=site:thesamaja.com&hl=en&gl=IN&ceid=IN:en"
     ]
   }
 }

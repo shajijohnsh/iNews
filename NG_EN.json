@@ -1,31 +1,66 @@
 {
   "country_code": "NG",
   "language_code": "EN",
-  "total_domains": 93,
-  "total_feeds": 218,
+  "total_domains": 264,
+  "total_feeds": 398,
   "feeds": {
+    "36naija.com": [
+      "https://news.google.com/rss/search?q=site:36naija.com&hl=en&gl=NG&ceid=NG:en"
+    ],
     "36ng.ng": [
       "https://www.36ng.ng/feed/",
       "https://www.36ng.ng/feed/atom/"
     ],
+    "abacityblog.com": [
+      "https://abacityblog.com/feed/"
+    ],
     "abc10.com": [
       "https://www.abc10.com/feeds/syndication/rss/news"
+    ],
+    "aclsports.com": [
+      "https://www.aclsports.com/feed/"
+    ],
+    "africanexaminer.com": [
+      "https://www.africanexaminer.com/feed/",
+      "https://www.africanexaminer.com/feed/atom/"
     ],
     "africanfinancials.com": [
       "https://africanfinancials.com/feed/"
     ],
+    "aitonline.tv": [
+      "https://news.google.com/rss/search?q=site:aitonline.tv&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "akwaibomnewsonline.com": [
+      "https://news.google.com/rss/search?q=site:akwaibomnewsonline.com&hl=en&gl=NG&ceid=NG:en"
+    ],
     "aljazirahnews.com": [
       "https://aljazirahnews.com/feed/"
     ],
+    "aminiya.ng": [
+      "https://aminiya.ng/feed/"
+    ],
     "anambrastate.gov.ng": [
       "https://anambrastate.gov.ng/feed/"
+    ],
+    "aproko247.com": [
+      "https://www.aproko247.com/feed/"
     ],
     "arise.tv": [
       "https://www.arise.tv/politics/feed/",
       "https://www.arise.tv/feed/"
     ],
+    "asaba.com": [
+      "https://asaba.com/feed/",
+      "https://asaba.com/wp-content/plugins/nextgen-gallery/src/Legacy/xml/media-rss.php"
+    ],
+    "asabametro.com": [
+      "https://www.asabametro.com/feed/"
+    ],
     "asirimagazine.com": [
       "https://asirimagazine.com/feed/"
+    ],
+    "authorityngr.com": [
+      "https://authorityngr.com/feed/"
     ],
     "bangkokpost.com": [
       "https://www.bangkokpost.com/rss/data/topstories.xml",
@@ -49,17 +84,26 @@
     "bellanaijaweddings.com": [
       "https://www.bellanaijaweddings.com/feed/"
     ],
+    "bizwatchnigeria.ng": [
+      "https://bizwatchnigeria.ng/feed/"
+    ],
     "blueprint.ng": [
       "https://blueprint.ng/feed/"
     ],
     "brandcom.ng": [
       "https://brandcom.ng/feed/"
     ],
+    "brands.ng": [
+      "https://brands.ng/feed/"
+    ],
     "brila.net": [
       "https://www.brila.net/feed/"
     ],
     "businessday.ng": [
       "https://businessday.ng/feed/"
+    ],
+    "buzznigeria.com": [
+      "https://news.google.com/rss/search?q=site:buzznigeria.com&hl=en&gl=NG&ceid=NG:en"
     ],
     "castles.com.ng": [
       "https://castles.com.ng/feed/"
@@ -72,18 +116,54 @@
       "https://www.channelstv.com/feed/",
       "https://www.channelstv.com/category/sports/feed/"
     ],
+    "city1051fm.com": [
+      "https://news.google.com/rss/search?q=site:city1051fm.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "cknnigeria.com": [
+      "http://feeds.feedburner.com/cknnigeria/XvjS"
+    ],
+    "completesports.com": [
+      "https://www.completesports.com/feed/"
+    ],
+    "concise.ng": [
+      "https://news.google.com/rss/search?q=site:concise.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "crossriverwatch.com": [
+      "https://crossriverwatch.com/feed/"
+    ],
     "culturecustodian.com": [
       "https://culturecustodian.com/feed/",
       "https://culturecustodian.com/tag/4th-republic-podcast/feed/",
       "https://culturecustodian.com/made-in-nigeria-podcast-launches-with-trailer-episode/feed/",
       "https://culturecustodian.com/asa-asika-shares-his-story-on-the-made-in-nigeria-podcast/feed/"
     ],
+    "dailyadvent.com": [
+      "https://news.google.com/rss/search?q=site:dailyadvent.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "dailynigerian.com": [
+      "https://dailynigerian.com/feed/"
+    ],
     "dailypost.ng": [
       "https://dailypost.ng/feed/",
       "https://dailypost.ng/education/feed/"
     ],
+    "dailytimesng.com": [
+      "https://news.google.com/rss/search?q=site:dailytimesng.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "dailytrust.com": [
+      "https://dailytrust.com/feed/"
+    ],
+    "dockaysworld.com.ng": [
+      "https://www.dockaysworld.com.ng/feed/"
+    ],
     "economicconfidential.com": [
       "https://economicconfidential.com/feed/"
+    ],
+    "edoworld.net": [
+      "https://news.google.com/rss/search?q=site:edoworld.net&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "ekofm.net": [
+      "https://ekofm.net/rss.xml"
     ],
     "en.as.com": [
       "https://feeds.as.com/mrss-s/pages/as/site/en.as.com/section/latest_news/portada/",
@@ -92,6 +172,12 @@
     ],
     "encomium.ng": [
       "https://encomium.ng/feed/"
+    ],
+    "ereporternews.com": [
+      "https://news.google.com/rss/search?q=site:ereporternews.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "eyewitness101.com": [
+      "https://eyewitness101.com/feed/"
     ],
     "farmersreviewafrica.com": [
       "https://farmersreviewafrica.com/feed/",
@@ -107,6 +193,9 @@
       "https://www.fbi.gov/news/speeches/rss.xml",
       "https://www.fbi.gov/news/stories/RSS"
     ],
+    "feeds.feedburner.com": [
+      "http://feeds.feedburner.com/Nigerianeye"
+    ],
     "fmino.gov.ng": [
       "https://fmino.gov.ng/feed/"
     ],
@@ -118,8 +207,20 @@
       "https://www.fourfourtwo.com/feeds.xml",
       "https://www.fourfourtwo.com/us/feeds/articletype/blog"
     ],
+    "freedomradionig.com": [
+      "https://freedomradionig.com/feed/"
+    ],
+    "freshangleng.com": [
+      "https://news.google.com/rss/search?q=site:freshangleng.com&hl=en&gl=NG&ceid=NG:en"
+    ],
     "g20.org": [
       "https://g20.org/feed/"
+    ],
+    "galaxytvonline.com": [
+      "https://www.galaxytvonline.com/rss"
+    ],
+    "gamji.com": [
+      "https://news.google.com/rss/search?q=site:gamji.com&hl=en&gl=NG&ceid=NG:en"
     ],
     "gazettengr.com": [
       "https://gazettengr.com/feed/"
@@ -128,9 +229,18 @@
       "https://geeky.com.ng/feed/",
       "https://geeky.com.ng/feed/atom/"
     ],
+    "gistlover.com": [
+      "https://news.google.com/rss/search?q=site:gistlover.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "gistvic.com": [
+      "https://www.gistvic.com/feed/"
+    ],
     "givemesport.com": [
       "https://www.givemesport.com/feed/",
       "https://www.givemesport.com/feed/football/"
+    ],
+    "gossipmill.com": [
+      "https://gossipmill.com/feed/"
     ],
     "guardian.ng": [
       "https://guardian.ng/features/top-rated-meme-coins-of-2022-dogecoin-doge-floki-inu-floki-and-roboape-token-rba/feed/",
@@ -141,8 +251,51 @@
       "https://guardian.ng/opinion/a-harrowing-road-excursion-across-okunland-2/feed/",
       "http://guardian.ng/feed/"
     ],
+    "gyonlineng.com": [
+      "https://gyonlineng.com/feed/"
+    ],
+    "hallmarknews.com": [
+      "https://hallmarknews.com/feed/",
+      "https://hallmarknews.com/web-stories/feed/"
+    ],
+    "hausa.leadership.ng": [
+      "https://news.google.com/rss/search?q=site:hausa.leadership.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "huhuonline.com": [
+      "https://news.google.com/rss/search?q=site:huhuonline.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "hynaija.com": [
+      "https://www.hynaija.com/feed/"
+    ],
+    "icirnigeria.org": [
+      "https://news.google.com/rss/search?q=site:icirnigeria.org&hl=en&gl=NG&ceid=NG:en"
+    ],
     "icpc.gov.ng": [
       "https://icpc.gov.ng/feed/?doing_wp_cron=1702153304.7013590335845947265625"
+    ],
+    "idomavoice.com": [
+      "https://idomavoice.com/feed/"
+    ],
+    "igberetvnews.com": [
+      "https://igberetvnews.com/feed"
+    ],
+    "igettalk.com": [
+      "https://igettalk.com/feed"
+    ],
+    "ijebuloaded.com": [
+      "https://news.google.com/rss/search?q=site:ijebuloaded.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "ijebunewsxtra.com": [
+      "https://ijebunewsxtra.com/feed/"
+    ],
+    "ikaworld.com": [
+      "https://ikaworld.com/feed/"
+    ],
+    "ilorin.info": [
+      "https://news.google.com/rss/search?q=site:ilorin.info&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "imostateblog.com": [
+      "https://imostateblog.com/feed/"
     ],
     "independent.ng": [
       "https://independent.ng/feed/",
@@ -150,17 +303,96 @@
       "https://www.independent.ng/feed/",
       "https://independent.ng/category/views/blog/feed/"
     ],
+    "infohubfacts.com": [
+      "https://www.infohubfacts.com/rss.xml"
+    ],
+    "informationng.com": [
+      "https://www.informationng.com/feed"
+    ],
+    "insideoyo.com": [
+      "https://insideoyo.com/feed/"
+    ],
+    "ionigeria.com": [
+      "https://news.google.com/rss/search?q=site:ionigeria.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "issuesng.com.ng": [
+      "https://issuesng.com.ng/feed/"
+    ],
+    "jobstoday.com.ng": [
+      "https://www.jobstoday.com.ng/feeds/posts/default",
+      "https://www.jobstoday.com.ng/feeds/posts/default?alt=rss"
+    ],
+    "kanofocus.com": [
+      "https://kanofocus.com/feed/"
+    ],
+    "kanyidaily.com": [
+      "https://news.google.com/rss/search?q=site:kanyidaily.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "kemifilani.ng": [
+      "https://news.google.com/rss/search?q=site:kemifilani.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "kogiflame.com": [
+      "https://kogiflame.com/feed/"
+    ],
+    "kogireports.com": [
+      "https://kogireports.com/feed/"
+    ],
+    "kokolevel.com": [
+      "https://kokolevel.com/feed/"
+    ],
+    "lagostelevision.com": [
+      "https://lagostelevision.com/feed/"
+    ],
     "lailasnews.com": [
       "https://lailasnews.com/feed/"
+    ],
+    "latestnigeriannews.com": [
+      "https://www.latestnigeriannews.com/feed/allnews/rss.xml"
     ],
     "leadership.ng": [
       "https://leadership.ng/feed/"
     ],
+    "legit.ng": [
+      "https://www.legit.ng/rss/all.rss"
+    ],
+    "libertytvradio.com": [
+      "https://libertytvradio.com/feed/"
+    ],
+    "lindaikejisblog.com": [
+      "https://www.lindaikejisblog.com/feed"
+    ],
     "livingchurch.org": [
       "https://livingchurch.org/feed/"
     ],
+    "medianigeria.com": [
+      "https://news.google.com/rss/search?q=site:medianigeria.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "metrodailyng.com": [
+      "https://metrodailyng.com/feed/"
+    ],
+    "metrowatchonline.com": [
+      "https://metrowatchonline.com/feed/"
+    ],
+    "mydailynewswatchng.com": [
+      "https://news.google.com/rss/search?q=site:mydailynewswatchng.com&hl=en&gl=NG&ceid=NG:en"
+    ],
     "naijagists.com": [
       "https://naijagists.com/feed/"
+    ],
+    "naijaloaded.com.ng": [
+      "https://news.google.com/rss/search?q=site:naijaloaded.com.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "naijalog.com": [
+      "https://naijalog.com/feed/"
+    ],
+    "naijanews.com": [
+      "https://www.naijanews.com/feed/"
+    ],
+    "naijapals.com": [
+      "https://news.google.com/rss/search?q=site:naijapals.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "nairaland.com": [
+      "https://news.google.com/rss/search?q=site:nairaland.com&hl=en&gl=NG&ceid=NG:en"
     ],
     "nairametrics.com": [
       "https://nairametrics.com/feed/",
@@ -172,12 +404,128 @@
     "nannews.ng": [
       "https://nannews.ng/feed/"
     ],
+    "nannewsngr.com": [
+      "https://nannewsngr.com/feed/"
+    ],
+    "nationalaccordnewspaper.com": [
+      "https://nationalaccordnewspaper.com/feed/"
+    ],
+    "nationalmirroronline.net": [
+      "https://news.google.com/rss/search?q=site:nationalmirroronline.net&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "nationalnetworkonline.com": [
+      "https://nationalnetworkonline.com/feed/"
+    ],
+    "news24.com": [
+      "https://www.news24.com/arc/outboundfeeds/rss/?outputType=xml"
+    ],
+    "news360.info": [
+      "https://news.google.com/rss/search?q=site:news360.info&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "newsbreaknigeria.com": [
+      "https://newsbreaknigeria.com/feed"
+    ],
     "newsdiaryonline.com": [
       "https://newsdiaryonline.com/feed/",
       "https://newsdiaryonline.com/live-blog/feed/"
     ],
+    "newsexpressngr.com": [
+      "https://news.google.com/rss/search?q=site:newsexpressngr.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "newsfrontonline.com.ng": [
+      "https://newsfrontonline.com.ng/feed/"
+    ],
+    "newsinvestigatorsng.com": [
+      "https://newsinvestigatorsng.com/feed/"
+    ],
+    "newsjournal.com.ng": [
+      "https://newsjournal.com.ng/feed/"
+    ],
+    "newsmirrorng.com": [
+      "https://www.newsmirrorng.com/feed/"
+    ],
+    "newsonthegong.com": [
+      "https://news.google.com/rss/search?q=site:newsonthegong.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "newsrescue.com": [
+      "https://newsrescue.com/feed/"
+    ],
     "newswatchngr.com": [
       "https://newswatchngr.com/feed/"
+    ],
+    "newswirengr.com": [
+      "https://newswirengr.com/feed/"
+    ],
+    "newtelegraphng.com": [
+      "https://newtelegraphng.com/feed/"
+    ],
+    "ngex.com": [
+      "https://news.google.com/rss/search?q=site:ngex.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "nigeriacommunicationsweek.com.ng": [
+      "https://nigeriacommunicationsweek.com.ng/feed.xml"
+    ],
+    "nigeriagalleria.com": [
+      "https://www.nigeriagalleria.com/feed/"
+    ],
+    "nigeriaintel.com": [
+      "https://nigeriaintel.com/feed/"
+    ],
+    "nigerianbulletin.com": [
+      "https://www.nigerianbulletin.com/forums/-/index.rss"
+    ],
+    "nigeriancurrent.com": [
+      "https://nigeriancurrent.com/feed/"
+    ],
+    "nigerianewspaper.com.ng": [
+      "https://www.nigerianewspaper.com.ng/feeds/posts/default",
+      "https://www.nigerianewspaper.com.ng/feeds/posts/default?alt=rss"
+    ],
+    "nigerianeye.com": [
+      "https://www.nigerianeye.com/feeds/posts/default",
+      "https://www.nigerianeye.com/feeds/posts/default?alt=rss"
+    ],
+    "nigeriannewsdirect.com": [
+      "https://nigeriannewsdirect.com/feed/"
+    ],
+    "nigeriannewsportal.com": [
+      "https://nigeriannewsportal.com/feed.xml"
+    ],
+    "nigerianobservernews.com": [
+      "https://nigerianobservernews.com/feed/"
+    ],
+    "nigerianpilot.net": [
+      "https://news.google.com/rss/search?q=site:nigerianpilot.net&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "nigerianwatch.com": [
+      "https://news.google.com/rss/search?q=site:nigerianwatch.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "nigeriasun.com": [
+      "https://news.google.com/rss/search?q=site:nigeriasun.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "nigeriaworld.com": [
+      "https://news.google.com/rss/search?q=site:nigeriaworld.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "nnu.ng": [
+      "https://nnu.ng/feed/"
+    ],
+    "nta.ng": [
+      "https://news.google.com/rss/search?q=site:nta.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "odili.net": [
+      "https://news.google.com/rss/search?q=site:odili.net&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "ogtv.com.ng": [
+      "https://ogtv.com.ng/feed/"
+    ],
+    "ogunradio.ng": [
+      "https://ogunradio.ng/feed/"
+    ],
+    "okay.ng": [
+      "https://news.google.com/rss/search?q=site:okay.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "ondoevents.com": [
+      "https://news.google.com/rss/search?q=site:ondoevents.com&hl=en&gl=NG&ceid=NG:en"
     ],
     "opportunitiesforafricans.com": [
       "https://www.opportunitiesforafricans.com/feed/",
@@ -185,14 +533,49 @@
       "https://www.opportunitiesforafricans.com/category/blog/feed/",
       "https://www.opportunitiesforafricans.com/category/fellowships/feed/"
     ],
+    "orientdailynews.com": [
+      "https://orientdailynews.com/feed/",
+      "https://orientdailynews.com/feed/atom/"
+    ],
+    "osbcng.org": [
+      "https://osbcng.org/feed"
+    ],
     "osundefender.com": [
       "https://osundefender.com/feed/"
+    ],
+    "osundefender.org": [
+      "https://osundefender.org/feed"
     ],
     "ovationinternational.com": [
       "https://www.ovationinternational.com/feed/"
     ],
+    "owngoalnigeria.com": [
+      "https://news.google.com/rss/search?q=site:owngoalnigeria.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "oyoinsight.com": [
+      "https://oyoinsight.com/feed/"
+    ],
+    "paradisenews.ng": [
+      "https://paradisenews.ng/feed/"
+    ],
     "persecondnews.com": [
       "https://persecondnews.com/feed/"
+    ],
+    "phctelegraph.info": [
+      "https://phctelegraph.info/feed/"
+    ],
+    "pidgin.prime9ja.com.ng": [
+      "https://pidgin.prime9ja.com.ng/feeds/posts/default",
+      "https://pidgin.prime9ja.com.ng/feeds/posts/default?alt=rss"
+    ],
+    "pioneernewsng.com": [
+      "https://pioneernewsng.com/feed/"
+    ],
+    "pmnewsnigeria.com": [
+      "https://pmnewsnigeria.com/feed/"
+    ],
+    "politicsnigeria.com": [
+      "https://politicsnigeria.com/feed/"
     ],
     "premiumtimesng.com": [
       "https://www.premiumtimesng.com/feed"
@@ -200,8 +583,15 @@
     "pridemagazineng.com": [
       "https://pridemagazineng.com/feed/"
     ],
+    "prime9ja.com.ng": [
+      "https://www.prime9ja.com.ng/feeds/posts/default",
+      "https://www.prime9ja.com.ng/feeds/posts/default?alt=rss"
+    ],
     "prnigeria.com": [
       "https://prnigeria.com/feed/"
+    ],
+    "promptnewsonline.com": [
+      "https://promptnewsonline.com/feed/"
     ],
     "pulse.ng": [
       "https://www.pulse.ng/rss",
@@ -220,12 +610,27 @@
     "radianthealthmag.com": [
       "https://www.radianthealthmag.com/blog/feed/"
     ],
+    "radiokwara.com": [
+      "https://news.google.com/rss/search?q=site:radiokwara.com&hl=en&gl=NG&ceid=NG:en"
+    ],
     "radionigeria.gov.ng": [
       "https://radionigeria.gov.ng/feed/",
       "https://www.radionigeria.gov.ng/feed/"
     ],
+    "radionigeriaibadan.gov.ng": [
+      "https://radionigeriaibadan.gov.ng/feed/"
+    ],
     "realnewsmagazine.net": [
       "https://realnewsmagazine.net/feed/"
+    ],
+    "reformeronline.com": [
+      "https://reformeronline.com/feed/"
+    ],
+    "richeetech.com.ng": [
+      "https://news.google.com/rss/search?q=site:richeetech.com.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "ripplesnigeria.com": [
+      "https://www.ripplesnigeria.com/feed/"
     ],
     "rss.punchng.com": [
       "https://rss.punchng.com/v1/category/latest_news",
@@ -247,12 +652,39 @@
       "https://saharareporters.com/feeds/lifestyle/feed",
       "https://saharareporters.com/feeds/opinion/feed"
     ],
+    "scannewsnigeria.com": [
+      "https://scannewsnigeria.com/feed/"
+    ],
+    "sharpedgenews.com": [
+      "https://sharpedgenews.com/feed/"
+    ],
+    "silverbirdtv.com": [
+      "https://silverbirdtv.com/feed/"
+    ],
+    "sportinglife.ng": [
+      "https://news.google.com/rss/search?q=site:sportinglife.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "sportingtribune.com": [
+      "https://sportingtribune.com/feed/"
+    ],
     "sports247.ng": [
       "https://www.sports247.ng/feed/"
+    ],
+    "stears.co": [
+      "https://news.google.com/rss/search?q=site:stears.co&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "sundiatapost.com": [
+      "https://sundiatapost.com/feed/"
+    ],
+    "sunnewsonline.com": [
+      "https://news.google.com/rss/search?q=site:sunnewsonline.com&hl=en&gl=NG&ceid=NG:en"
     ],
     "supplemagazine.org": [
       "http://www.supplemagazine.org/feed/",
       "http://www.supplemagazine.org/rsslatest.xml"
+    ],
+    "talkmill.com.ng": [
+      "https://talkmill.com.ng/feed/"
     ],
     "techcabal.com": [
       "https://techcabal.com/feed/"
@@ -266,8 +698,47 @@
       "https://www.tell.ng/views-news/blog/feed/",
       "http://feeds.feedburner.com/tell/LykJ"
     ],
+    "theabujatimes.com": [
+      "https://theabujatimes.com/rss.xml"
+    ],
+    "thebreakingtimes.com": [
+      "https://www.thebreakingtimes.com/feed/"
+    ],
+    "thebridgenewsng.com": [
+      "https://news.google.com/rss/search?q=site:thebridgenewsng.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "thecable.ng": [
+      "https://news.google.com/rss/search?q=site:thecable.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "thecitizenng.com": [
+      "https://thecitizenng.com/feed/"
+    ],
+    "theeagleonline.com.ng": [
+      "https://theeagleonline.com.ng/feed/"
+    ],
+    "theheartlander.com": [
+      "https://theheartlander.com/feed/"
+    ],
+    "theheraldnews.ng": [
+      "https://www.theheraldnews.ng/feed/"
+    ],
+    "thehopenewspaper.com": [
+      "https://news.google.com/rss/search?q=site:thehopenewspaper.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "theinfostride.com": [
+      "https://www.theinfostride.com/feed/"
+    ],
+    "thenationonlineng.net": [
+      "https://news.google.com/rss/search?q=site:thenationonlineng.net&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "thenews-chronicle.com": [
+      "https://thenews-chronicle.com/feed/atom/"
+    ],
     "thenewsnigeria.com.ng": [
       "https://thenewsnigeria.com.ng/feed/"
+    ],
+    "thenewsroom.ng": [
+      "https://news.google.com/rss/search?q=site:thenewsroom.ng&hl=en&gl=NG&ceid=NG:en"
     ],
     "thenff.com": [
       "https://www.thenff.com/feed/",
@@ -275,11 +746,47 @@
       "http://thenff.com/feed/",
       "http://thenff.com/category/blog/feed/"
     ],
+    "thenigertimes.com": [
+      "https://news.google.com/rss/search?q=site:thenigertimes.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "thepointersnewsonline.com": [
+      "https://www.thepointersnewsonline.com/feed/"
+    ],
+    "thepointng.com": [
+      "https://www.thepointng.com/feed/"
+    ],
     "thesourceng.com": [
       "https://thesourceng.com/feed/"
     ],
+    "thesun.ng": [
+      "https://thesun.ng/feed/"
+    ],
+    "thetrentonline.com": [
+      "https://www.thetrentonline.com/feed/"
+    ],
+    "thewhistler.ng": [
+      "https://thewhistler.ng/feed/"
+    ],
+    "thewillnews.com": [
+      "https://thewillnews.com/feed/"
+    ],
     "thinkersnewsng.com": [
       "https://www.thinkersnewsng.com/feed/"
+    ],
+    "thisdaylive.com": [
+      "https://www.thisdaylive.com/feed/"
+    ],
+    "tori.ng": [
+      "https://www.tori.ng/feed/rss.xml"
+    ],
+    "tribuneonlineng.com": [
+      "https://tribuneonlineng.com/feed/"
+    ],
+    "tvcnews.tv": [
+      "https://www.tvcnews.tv/feed/"
+    ],
+    "urbanexpresslive.com": [
+      "https://urbanexpresslive.com/feed/"
     ],
     "uschamber.com": [
       "https://www.uschamber.com/rss/topic/13569/feed.rss",
@@ -306,6 +813,9 @@
     ],
     "wjcl.com": [
       "https://www.wjcl.com/topstories-rss"
+    ],
+    "worldstagegroup.com": [
+      "https://news.google.com/rss/search?q=site:worldstagegroup.com&hl=en&gl=NG&ceid=NG:en"
     ],
     "www.abc10.com": [
       "https://www.abc10.com/feeds/syndication/rss/news"
@@ -407,6 +917,18 @@
     ],
     "yabaleftonline.ng": [
       "https://www.yabaleftonline.ng/feed/"
+    ],
+    "ymonitor.org": [
+      "https://ymonitor.org/feed/"
+    ],
+    "ynaija.com": [
+      "https://news.google.com/rss/search?q=site:ynaija.com&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "yohaig.ng": [
+      "https://news.google.com/rss/search?q=site:yohaig.ng&hl=en&gl=NG&ceid=NG:en"
+    ],
+    "younewsng.com": [
+      "https://www.younewsng.com/feed/"
     ]
   }
 }

@@ -1,11 +1,33 @@
 {
   "country_code": "MY",
   "language_code": "EN",
-  "total_domains": 8,
-  "total_feeds": 11,
+  "total_domains": 33,
+  "total_feeds": 39,
   "feeds": {
+    "alhijrahnews.com": [
+      "https://alhijrahnews.com/feed/"
+    ],
+    "aliran.com": [
+      "https://aliran.com/feed"
+    ],
     "aswaqpress.com": [
       "https://aswaqpress.com/feed/"
+    ],
+    "buletintv3.my": [
+      "https://news.google.com/rss/search?q=site:buletintv3.my&hl=ms&gl=MY&ceid=MY:ms"
+    ],
+    "dailyexpress.com.my": [
+      "https://news.google.com/rss/search?q=site:dailyexpress.com.my&hl=ms&gl=MY&ceid=MY:ms"
+    ],
+    "eharakah.net.my": [
+      "https://eharakah.net.my/main/feed/"
+    ],
+    "enanyang.my": [
+      "https://news.google.com/rss/search?q=site:enanyang.my&hl=zh&gl=MY&ceid=MY:zh"
+    ],
+    "freemalaysiatoday.com": [
+      "https://www.freemalaysiatoday.com/feeds/rss/headlines",
+      "https://www.freemalaysiatoday.com/feeds/atom/headlines"
     ],
     "gempakstarz.com": [
       "https://gempakstarz.com/feed/"
@@ -13,23 +35,79 @@
     "glamlelaki.my": [
       "https://glamlelaki.my/feed/"
     ],
+    "god55sports.com": [
+      "https://news.google.com/rss/search?q=site:god55sports.com&hl=en&gl=MY&ceid=MY:en"
+    ],
     "juiceonline.com": [
       "https://juiceonline.com/news-blog/feed/",
       "https://juiceonline.com/news-blog/juice-heart/feed/",
       "https://juiceonline.com/feed/",
       "https://juiceonline.com/events/feed/"
     ],
+    "kinitv.com": [
+      "https://news.google.com/rss/search?q=site:kinitv.com&hl=en&gl=MY&ceid=MY:en"
+    ],
     "kl-lifestyle.com.my": [
       "https://www.kl-lifestyle.com.my/feed/"
     ],
+    "kwongwah.com.my": [
+      "https://news.google.com/rss/search?q=site:kwongwah.com.my&hl=zh&gl=MY&ceid=MY:zh"
+    ],
+    "malay.news": [
+      "https://www.malay.news/feed/"
+    ],
+    "malayakhabar.com": [
+      "https://malayakhabar.com/?feed=rss2"
+    ],
+    "malaymail.com": [
+      "https://news.google.com/rss/search?q=site:malaymail.com&hl=ms&gl=MY&ceid=MY:ms"
+    ],
+    "malaysia-today.net": [
+      "https://news.google.com/rss/search?q=site:malaysia-today.net&hl=ms&gl=MY&ceid=MY:ms"
+    ],
+    "malaysiakini.com": [
+      "https://www.malaysiakini.com/en/rss/news.rss",
+      "https://www.malaysiakini.com/en/rss/columns.rss"
+    ],
+    "malaysianow.com": [
+      "https://news.google.com/rss/search?q=site:malaysianow.com&hl=en&gl=MY&ceid=MY:en"
+    ],
     "marketingmagazine.com.my": [
       "https://marketingmagazine.com.my/feed/"
+    ],
+    "mstar.com.my": [
+      "https://news.google.com/rss/search?q=site:mstar.com.my&hl=en&gl=MY&ceid=MY:en"
+    ],
+    "news.seehua.com": [
+      "https://news.google.com/rss/search?q=site:news.seehua.com&hl=ms&gl=MY&ceid=MY:ms"
+    ],
+    "sinchew.com.my": [
+      "https://news.google.com/rss/search?q=site:sinchew.com.my&hl=ms&gl=MY&ceid=MY:ms"
+    ],
+    "theedgemalaysia.com": [
+      "https://news.google.com/rss/search?q=site:theedgemalaysia.com&hl=ms&gl=MY&ceid=MY:ms"
+    ],
+    "theedgemarkets.com": [
+      "https://news.google.com/rss/search?q=site:theedgemarkets.com&hl=en&gl=MY&ceid=MY:en"
+    ],
+    "themalaysianinsight.com": [
+      "https://www.themalaysianinsight.com/feed/",
+      "https://www.themalaysianinsight.com/feed"
+    ],
+    "themalaysianreserve.com": [
+      "https://news.google.com/rss/search?q=site:themalaysianreserve.com&hl=en&gl=MY&ceid=MY:en"
     ],
     "thepeak.com.my": [
       "https://thepeak.com.my/feed/"
     ],
     "therocket.com.my": [
       "https://www.therocket.com.my/en/feed/"
+    ],
+    "uniteddaily.my": [
+      "https://news.google.com/rss/search?q=site:uniteddaily.my&hl=ms&gl=MY&ceid=MY:ms"
+    ],
+    "utusantv.com": [
+      "https://news.google.com/rss/search?q=site:utusantv.com&hl=ms&gl=MY&ceid=MY:ms"
     ]
   }
 }

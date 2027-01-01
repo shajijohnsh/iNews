@@ -1,8 +1,8 @@
 {
   "country_code": "MM",
   "language_code": "EN",
-  "total_domains": 7,
-  "total_feeds": 10,
+  "total_domains": 8,
+  "total_feeds": 11,
   "feeds": {
     "bnionline.net": [
       "https://www.bnionline.net/en/rss.xml"
@@ -27,6 +27,9 @@
     "popularmyanmar.com": [
       "https://www.popularmyanmar.com/homepage/feed/",
       "https://www.popularmyanmar.com/feed/"
+    ],
+    "thithtoolwin.com": [
+      "https://www.thithtoolwin.com/feed/"
     ]
   }
 }

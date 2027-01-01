@@ -1,8 +1,8 @@
 {
   "country_code": "IN",
   "language_code": "PA",
-  "total_domains": 41,
-  "total_feeds": 78,
+  "total_domains": 47,
+  "total_feeds": 85,
   "feeds": {
     "ajitjalandhar.com": [
       "https://news.google.com/rss/search?q=site:ajitjalandhar.com&hl=pa&gl=IN&ceid=IN:pa"
@@ -22,6 +22,10 @@
     "dailypost.in": [
       "https://dailypost.in/feed/"
     ],
+    "dainiksawera.com": [
+      "https://www.dainiksawera.com/feeds/posts/default",
+      "https://www.dainiksawera.com/feeds/posts/default?alt=rss"
+    ],
     "deshclick.com": [
       "https://www.deshclick.com/feed/"
     ],
@@ -29,6 +33,9 @@
       "https://indianews.in/feed/",
       "https://indianews.in/web-stories/feed/",
       "https://indianews.in/webstories/feed/"
+    ],
+    "indotimes.com.au": [
+      "https://indotimes.com.au/feed/"
     ],
     "jagbani.punjabkesari.in": [
       "https://news.google.com/rss/search?q=site:jagbani.punjabkesari.in&hl=pa&gl=IN&ceid=IN:pa"
@@ -39,6 +46,9 @@
     "livingindianews.co.in": [
       "https://livingindianews.co.in/feed/",
       "https://livingindianews.co.in/web-stories/feed/"
+    ],
+    "nzpunjabinews.com": [
+      "https://nzpunjabinews.com/feed/"
     ],
     "omnitv.ca": [
       "https://www.omnitv.ca/feed/"
@@ -77,6 +87,12 @@
       "https://www.punjabitribuneonline.com/feed/",
       "https://www.punjabitribuneonline.com/web-stories/feed/"
     ],
+    "punjabmailusa.com": [
+      "https://punjabmailusa.com/feed/"
+    ],
+    "punjabstar.com": [
+      "https://punjabstar.com/feed/"
+    ],
     "rozanaspokesman.com": [
       "https://rozanaspokesman.com/rss_feed/"
     ],
@@ -92,6 +108,9 @@
     "sachkahoonpunjabi.com": [
       "https://sachkahoonpunjabi.com/feed/",
       "https://sachkahoonpunjabi.com/web-stories/feed/"
+    ],
+    "sanjhikhabar.com": [
+      "https://sanjhikhabar.com/feed/"
     ],
     "sgpc.net": [
       "https://sgpc.net/feed/"

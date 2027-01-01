@@ -1,14 +1,17 @@
 {
   "country_code": "JO",
   "language_code": "AR",
-  "total_domains": 25,
-  "total_feeds": 32,
+  "total_domains": 29,
+  "total_feeds": 36,
   "feeds": {
     "addustour.com": [
       "https://news.google.com/rss/search?q=site:addustour.com&hl=ar&gl=JO&ceid=JO:ar"
     ],
     "alanbatnews.net": [
       "https://alanbatnews.net/feed"
+    ],
+    "alarabalyawm.net": [
+      "https://www.alarabalyawm.net/feed/"
     ],
     "albaladnews.net": [
       "https://albaladnews.net/feed/"
@@ -21,6 +24,9 @@
     ],
     "alrai.com": [
       "https://news.google.com/rss/search?q=site:alrai.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
+    "alwakaai.com": [
+      "https://alwakaai.com/feed/"
     ],
     "alwakeelnews.com": [
       "https://alwakeelnews.com/rss"
@@ -63,9 +69,15 @@
     "maqar.com": [
       "https://maqar.com/feed"
     ],
+    "marayanews.com": [
+      "https://news.google.com/rss/search?q=site:marayanews.com&hl=ar&gl=JO&ceid=JO:ar"
+    ],
     "petra.gov.jo": [
       "https://petra.gov.jo/library/RSS/RSS_Local.xml",
       "https://www.petra.gov.jo/library/RSS/RSS_General_En.xml?ID=634707158347335432"
+    ],
+    "royanews.com": [
+      "https://royanews.com/feed/"
     ],
     "royanews.tv": [
       "https://royanews.tv/rss"

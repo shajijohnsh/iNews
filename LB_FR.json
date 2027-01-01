@@ -1,8 +1,8 @@
 {
   "country_code": "LB",
   "language_code": "FR",
-  "total_domains": 10,
-  "total_feeds": 33,
+  "total_domains": 11,
+  "total_feeds": 34,
   "feeds": {
     "blogs.economie.gouv.fr": [
       "https://blogs.economie.gouv.fr/les-cafes-economiques-de-bercy/technologies-immersives-quels-enjeux-et-usages-dans-les-entreprises/feed/",
@@ -24,6 +24,9 @@
     ],
     "globalsecuritymag.fr": [
       "https://www.globalsecuritymag.fr/spip.php?page=backend"
+    ],
+    "lecommercedulevant.com": [
+      "https://news.google.com/rss/search?q=site:lecommercedulevant.com&hl=fr&gl=LB&ceid=LB:fr"
     ],
     "oisehebdo.fr": [
       "https://www.oisehebdo.fr/feed/"
