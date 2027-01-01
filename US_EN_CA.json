@@ -2,50 +2,287 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "CA",
-  "total_domains": 77,
-  "total_feeds": 97,
+  "total_domains": 446,
+  "total_feeds": 495,
   "feeds": {
+    "10news.com": [
+      "https://www.10news.com/index.rss"
+    ],
+    "920kvec.com": [
+      "https://www.920kvec.com/feed/"
+    ],
+    "abc30.com": [
+      "https://abc30.com/feed/"
+    ],
+    "abc7.com": [
+      "https://abc7.com/feed/"
+    ],
     "advocate-news.com": [
       "https://www.advocate-news.com/feed/"
+    ],
+    "aerotechnews.com": [
+      "https://www.aerotechnews.com/feed/"
+    ],
+    "agalert.com": [
+      "https://news.google.com/rss/search?q=site:agalert.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "alborde.com": [
+      "https://www.alborde.com/feed/"
     ],
     "almanacnews.com": [
       "https://www.almanacnews.com/feed/"
     ],
+    "americanrivermessenger.com": [
+      "https://news.google.com/rss/search?q=site:americanrivermessenger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "antiochherald.com": [
+      "https://antiochherald.com/feed/"
+    ],
     "appeal-democrat.com": [
       "http://www.appeal-democrat.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "arcataeye.com": [
+      "https://news.google.com/rss/search?q=site:arcataeye.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ardenadvocate.com": [
+      "https://news.google.com/rss/search?q=site:ardenadvocate.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "asbarez.com": [
+      "https://asbarez.com/feed/"
+    ],
+    "asianweek.com": [
+      "https://news.google.com/rss/search?q=site:asianweek.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "auburnsentinel.com": [
+      "https://news.google.com/rss/search?q=site:auburnsentinel.com&hl=en&gl=US&ceid=US:en"
     ],
     "avpress.com": [
       "https://www.avpress.com/search/?f=rss&t=article&c=news%2Flocal_news&l=50&s=start_time&sd=desc"
     ],
+    "bakersfieldnow.com": [
+      "https://news.google.com/rss/search?q=site:bakersfieldnow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bakersfieldvoice.com": [
+      "https://news.google.com/rss/search?q=site:bakersfieldvoice.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "balita.com": [
+      "https://balita.com/feed/"
+    ],
+    "baocalitoday.com": [
+      "https://www.baocalitoday.com/feed"
+    ],
     "beverlyhillscourier.com": [
       "https://beverlyhillscourier.com/feed/"
+    ],
+    "beverlypress.com": [
+      "https://beverlypress.com/feed/"
+    ],
+    "bhweekly.com": [
+      "https://news.google.com/rss/search?q=site:bhweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bigbeartodaymag.com": [
+      "https://bigbeartodaymag.com/feed/"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "bluepacificnews.com": [
+      "https://news.google.com/rss/search?q=site:bluepacificnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "borregosun.com": [
+      "https://www.borregosun.com/feed/rss2",
+      "https://www.borregosun.com/feed/atom"
+    ],
+    "british-weekly.com": [
+      "https://www.british-weekly.com/?feed=rss2"
+    ],
+    "busjournal.com": [
+      "https://news.google.com/rss/search?q=site:busjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "calbuzz.com": [
+      "https://news.google.com/rss/search?q=site:calbuzz.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "california.statenews.net": [
+      "https://news.google.com/rss/search?q=site:california.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "californiachronicle.com": [
+      "https://news.google.com/rss/search?q=site:californiachronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "calistogatribune.com": [
+      "https://news.google.com/rss/search?q=site:calistogatribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "calnews.com": [
+      "https://news.google.com/rss/search?q=site:calnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "campbellexpress.com": [
+      "https://news.google.com/rss/search?q=site:campbellexpress.com&hl=en&gl=US&ceid=US:en"
     ],
     "canyon-news.com": [
       "https://www.canyon-news.com/feed/"
     ],
+    "capitolweekly.net": [
+      "https://capitolweekly.net/feed/"
+    ],
+    "capoliticalreview.com": [
+      "https://capoliticalreview.com/feed/"
+    ],
+    "capradio.org": [
+      "https://news.google.com/rss/search?q=site:capradio.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "caravannews.com": [
+      "https://news.google.com/rss/search?q=site:caravannews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "carmichaeltimes.com": [
+      "https://news.google.com/rss/search?q=site:carmichaeltimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cbs8.com": [
+      "https://www.cbs8.com/feeds/syndication/rss/news"
+    ],
+    "ccclarion.com": [
+      "https://www.ccclarion.com/feed/"
+    ],
+    "ccnewsregister.com": [
+      "https://news.google.com/rss/search?q=site:ccnewsregister.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "centralvalleyvoice.com": [
+      "https://centralvalleyvoice.com/feed/"
+    ],
+    "cerescourier.com": [
+      "https://news.google.com/rss/search?q=site:cerescourier.com&hl=en&gl=US&ceid=US:en"
+    ],
     "championnewspapers.com": [
       "http://www.championnewspapers.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "change-links.org": [
+      "https://change-links.org/feed/"
     ],
     "chicoer.com": [
       "https://www.chicoer.com/feed/"
     ],
+    "citrusheightsmessenger.com": [
+      "https://news.google.com/rss/search?q=site:citrusheightsmessenger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "citrusheightssentinel.com": [
+      "https://citrusheightssentinel.com/feed/"
+    ],
+    "clairemont.com": [
+      "https://news.google.com/rss/search?q=site:clairemont.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "claycord.com": [
+      "https://www.claycord.com/feed/",
+      "https://www.claycord.com/feed/atom/"
+    ],
+    "cluecho.com": [
+      "https://cluecho.com/feed/",
+      "https://cluecho.com/feed/atom/"
+    ],
+    "cmcforum.com": [
+      "https://www.cmcforum.com/blog-feed.xml"
+    ],
     "cnpa.com": [
       "https://cnpa.com/feed/"
+    ],
+    "communitylinknews.com": [
+      "https://communitylinknews.com/feed/"
+    ],
+    "coronadelmartoday.com": [
+      "https://news.google.com/rss/search?q=site:coronadelmartoday.com&hl=en&gl=US&ceid=US:en"
     ],
     "coronadonewsca.com": [
       "http://www.coronadonewsca.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "cotodecazanews.com": [
+      "https://news.google.com/rss/search?q=site:cotodecazanews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "countyrecordnews.com": [
+      "https://news.google.com/rss/search?q=site:countyrecordnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "coyotechronicle.net": [
+      "https://news.google.com/rss/search?q=site:coyotechronicle.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "crescentavalleyweekly.com": [
+      "https://www.crescentavalleyweekly.com/feed/"
+    ],
+    "csub.edu": [
+      "https://news.google.com/rss/search?q=site:csub.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "csudhbulletin.com": [
+      "https://www.csudhbulletin.com/feed/"
+    ],
+    "csusignal.com": [
+      "https://csusignal.com/feed/",
+      "https://csusignal.com/feed/atom/"
+    ],
+    "cuestonian.com": [
+      "https://cuestonian.com/feed/",
+      "https://cuestonian.com/feed/atom/"
+    ],
+    "culvercitynews.org": [
+      "https://news.google.com/rss/search?q=site:culvercitynews.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "culvercityobserver.com": [
+      "https://news.google.com/rss/search?q=site:culvercityobserver.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "daily49er.com": [
+      "https://news.google.com/rss/search?q=site:daily49er.com&hl=en&gl=US&ceid=US:en"
+    ],
     "dailybreeze.com": [
       "https://www.dailybreeze.com/feed/"
+    ],
+    "dailybruin.com": [
+      "https://news.google.com/rss/search?q=site:dailybruin.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailybulletin.com": [
+      "https://news.google.com/rss/search?q=site:dailybulletin.com&hl=en&gl=US&ceid=US:en"
     ],
     "dailydemocrat.com": [
       "https://www.dailydemocrat.com/feed/"
     ],
+    "dailynews.com": [
+      "https://news.google.com/rss/search?q=site:dailynews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "dailyrepublic.com": [
       "https://www.dailyrepublic.com/feed/"
     ],
+    "danvillesanramon.com": [
+      "https://www.danvillesanramon.com/feed/"
+    ],
     "davisenterprise.com": [
       "http://www.davisenterprise.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "davisvanguard.org": [
+      "https://news.google.com/rss/search?q=site:davisvanguard.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "delmartimes.net": [
+      "https://news.google.com/rss/search?q=site:delmartimes.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "deltacollegian.net": [
+      "https://deltacollegian.net/feed/"
+    ],
+    "desertlocalnews.com": [
+      "https://news.google.com/rss/search?q=site:desertlocalnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "desertpublicrecord.com": [
+      "https://news.google.com/rss/search?q=site:desertpublicrecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "desertsun.com": [
+      "https://news.google.com/rss/search?q=site:desertsun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "diggernews.com": [
+      "https://www.diggernews.com/feed/"
+    ],
+    "diocese-sacramento.org": [
+      "https://news.google.com/rss/search?q=site:diocese-sacramento.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "dioceseoffresno.org": [
+      "https://news.google.com/rss/search?q=site:dioceseoffresno.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "dvcinquirer.com": [
+      "https://www.dvcinquirer.com/feed/",
+      "https://www.dvcinquirer.com/feed/atom/"
+    ],
+    "dvidshub.net": [
+      "https://news.google.com/rss/search?q=site:dvidshub.net&hl=en&gl=US&ceid=US:en"
     ],
     "eastbayexpress.com": [
       "https://eastbayexpress.com/feed/"
@@ -53,20 +290,118 @@
     "eastbaytimes.com": [
       "https://www.eastbaytimes.com/feed/"
     ],
+    "easyreadernews.com": [
+      "https://easyreadernews.com/feed/",
+      "https://easyreadernews.com/rss"
+    ],
+    "ebar.com": [
+      "https://news.google.com/rss/search?q=site:ebar.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "eccalifornian.com": [
+      "https://news.google.com/rss/search?q=site:eccalifornian.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "eccunion.com": [
+      "https://eccunion.com/feed/",
+      "https://eccunion.com/feed/atom/"
+    ],
+    "edhtelegraph.com": [
+      "https://edhtelegraph.com/rss.xml"
+    ],
+    "egcitizen.com": [
+      "https://news.google.com/rss/search?q=site:egcitizen.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "elclasificado.com": [
+      "https://news.google.com/rss/search?q=site:elclasificado.com&hl=en&gl=US&ceid=US:en"
+    ],
     "eldonnews.org": [
       "https://eldonnews.org/feed/"
+    ],
+    "elvaq.com": [
+      "https://elvaq.com/feed/",
+      "https://elvaq.com/feed/atom/"
+    ],
+    "encinitasadvocate.com": [
+      "https://news.google.com/rss/search?q=site:encinitasadvocate.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "entertainmenttoday.net": [
+      "https://feeds.feedburner.com/entertainmenttoday",
+      "https://entertainmenttoday.net/feed/"
+    ],
+    "escalontimes.com": [
+      "https://news.google.com/rss/search?q=site:escalontimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "estrellatv.com": [
+      "https://news.google.com/rss/search?q=site:estrellatv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fogcityjournal.com": [
+      "https://www.fogcityjournal.com/wordpress/feed/"
+    ],
+    "folsomlocalnews.com": [
+      "https://folsomlocalnews.com/feed/"
+    ],
+    "foothillssentry.com": [
+      "https://foothillssentry.com/f.atom",
+      "https://foothillssentry.com/f.rss"
+    ],
+    "fox40.com": [
+      "https://news.google.com/rss/search?q=site:fox40.com&hl=en&gl=US&ceid=US:en"
     ],
     "fridayflyer.com": [
       "https://fridayflyer.com/feed/"
     ],
+    "frontiersmedia.com": [
+      "https://frontiersmedia.com/feed/"
+    ],
+    "gardenavalleynews.org": [
+      "https://news.google.com/rss/search?q=site:gardenavalleynews.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "gazettes.com": [
+      "https://news.google.com/rss/search?q=site:gazettes.com&hl=en&gl=US&ceid=US:en"
+    ],
     "gilroydispatch.com": [
       "https://gilroydispatch.com/feed/"
+    ],
+    "goldcountrytimes.com": [
+      "https://news.google.com/rss/search?q=site:goldcountrytimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "goldrivermessenger.com": [
+      "https://news.google.com/rss/search?q=site:goldrivermessenger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "granitebaymirror.com": [
+      "https://news.google.com/rss/search?q=site:granitebaymirror.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "greenfieldnews.com": [
+      "https://greenfieldnews.com/feed/"
+    ],
+    "gridleyherald.com": [
+      "https://news.google.com/rss/search?q=site:gridleyherald.com&hl=en&gl=US&ceid=US:en"
     ],
     "hanfordsentinel.com": [
       "http://hanfordsentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "happycampnews.com": [
+      "http://feeds.feedburner.com/happycampnews"
+    ],
     "heysocal.com": [
       "https://heysocal.com/feed/"
+    ],
+    "highlandernews.org": [
+      "https://www.highlandernews.org/feed/"
+    ],
+    "hispanosnews.com": [
+      "https://hispanosnews.com/feed/"
+    ],
+    "hokubeionline.com": [
+      "https://www.hokubeionline.com/feed/"
+    ],
+    "holtvilletribune.com": [
+      "https://holtvilletribune.com/feed/"
+    ],
+    "hoylosangeles.com": [
+      "https://news.google.com/rss/search?q=site:hoylosangeles.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "hughsonchronicle-denairdispatch.weebly.com": [
+      "https://news.google.com/rss/search?q=site:hughsonchronicle-denairdispatch.weebly.com&hl=en&gl=US&ceid=US:en"
     ],
     "iecn.com": [
       "https://iecn.com/feed/"
@@ -75,8 +410,39 @@
       "https://www.independent.com/feed/",
       "https://www.independent.com/front-page/feed/"
     ],
+    "independentvoice.com": [
+      "https://news.google.com/rss/search?q=site:independentvoice.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "indiajournal.com": [
+      "https://news.google.com/rss/search?q=site:indiajournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "indiapost.com": [
+      "https://indiapost.com/feed/"
+    ],
     "indiawest.com": [
       "https://indiawest.com/feed/"
+    ],
+    "indybay.org": [
+      "https://www.indybay.org/syn/generate_rss.php?news_item_status_restriction=1155",
+      "https://www.indybay.org/syn/generate_rss.php?include_blurbs=1&include_posts=0"
+    ],
+    "inglesidelight.com": [
+      "https://www.inglesidelight.com/rss/"
+    ],
+    "inlandempire.us": [
+      "https://news.google.com/rss/search?q=site:inlandempire.us&hl=en&gl=US&ceid=US:en"
+    ],
+    "inlandnewstoday.com": [
+      "https://news.google.com/rss/search?q=site:inlandnewstoday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "inlandvalleynews.com": [
+      "https://inlandvalleynews.com/feed/"
+    ],
+    "inmenlo.com": [
+      "https://inmenlo.com/feed/"
+    ],
+    "investors.com": [
+      "https://www.investors.com/feed/"
     ],
     "inyoregister.com": [
       "http://www.inyoregister.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -84,8 +450,158 @@
     "ivpressonline.com": [
       "http://www.ivpressonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "juliannews.com": [
+      "https://juliannews.com/feed.xml"
+    ],
+    "jweekly.com": [
+      "https://news.google.com/rss/search?q=site:jweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kabc.com": [
+      "https://news.google.com/rss/search?q=site:kabc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kahi.com": [
+      "https://kahi.com/feed/"
+    ],
+    "kbhr933.com": [
+      "https://kbhr933.com/feed/"
+    ],
+    "kcra.com": [
+      "https://news.google.com/rss/search?q=site:kcra.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kenwoodpress.com": [
+      "https://news.google.com/rss/search?q=site:kenwoodpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kernradio.com": [
+      "https://www.kernradio.com/feed/"
+    ],
+    "kfiam640.iheart.com": [
+      "https://news.google.com/rss/search?q=site:kfiam640.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kingcityrustler.com": [
+      "https://kingcityrustler.com/feed/"
+    ],
+    "kmjnow.com": [
+      "https://news.google.com/rss/search?q=site:kmjnow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "knzr.com": [
+      "https://news.google.com/rss/search?q=site:knzr.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "koreadaily.com": [
+      "https://news.google.com/rss/search?q=site:koreadaily.com&hl=ko&gl=US&ceid=US:ko"
+    ],
+    "kpay.com": [
+      "https://news.google.com/rss/search?q=site:kpay.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kpbs.org": [
+      "https://www.kpbs.org/index.rss"
+    ],
+    "kpfa.org": [
+      "https://kpfa.org/home/feed/"
+    ],
+    "kqed.org": [
+      "https://ww2.kqed.org/news/feed/"
+    ],
+    "krcb.org": [
+      "https://news.google.com/rss/search?q=site:krcb.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "krcrtv.com": [
+      "https://news.google.com/rss/search?q=site:krcrtv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ksbw.com": [
+      "https://news.google.com/rss/search?q=site:ksbw.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ksby.com": [
+      "https://www.ksby.com/index.rss"
+    ],
+    "ksfo.com": [
+      "https://news.google.com/rss/search?q=site:ksfo.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ksro.com": [
+      "https://www.ksro.com/feed/"
+    ],
+    "kstati.net": [
+      "https://kstati.net/feed/"
+    ],
+    "ktla.com": [
+      "https://news.google.com/rss/search?q=site:ktla.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ktsf.com": [
+      "https://news.google.com/rss/search?q=site:ktsf.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ktvu.com": [
+      "https://www.ktvu.com/rss.xml",
+      "https://www.ktvu.com/rss/category/local-news"
+    ],
+    "kusi.com": [
+      "https://news.google.com/rss/search?q=site:kusi.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kvcrnews.org": [
+      "https://news.google.com/rss/search?q=site:kvcrnews.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kvml.com": [
+      "https://www.kvml.com/feed"
+    ],
+    "kvpr.org": [
+      "https://news.google.com/rss/search?q=site:kvpr.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kvta.com": [
+      "https://www.kvta.com/feed/"
+    ],
+    "kwmr.org": [
+      "https://news.google.com/rss/search?q=site:kwmr.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kxoradio.com": [
+      "https://kxoradio.com/index.php?format=feed&type=rss",
+      "https://kxoradio.com/index.php?format=feed&type=atom"
+    ],
+    "la.indymedia.org": [
+      "https://news.google.com/rss/search?q=site:la.indymedia.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "labusinessjournal.com": [
+      "https://news.google.com/rss/search?q=site:labusinessjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "laderaranchnews.com": [
+      "https://news.google.com/rss/search?q=site:laderaranchnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ladowntownnews.com": [
+      "https://news.google.com/rss/search?q=site:ladowntownnews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "lagunabeachindy.com": [
       "http://www.lagunabeachindy.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "laist.com": [
+      "https://laist.com/index.atom"
+    ],
+    "lajollalight.com": [
+      "https://news.google.com/rss/search?q=site:lajollalight.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lakeberryessanews.com": [
+      "https://news.google.com/rss/search?q=site:lakeberryessanews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lakeconews.com": [
+      "https://lakeconews.com/en/?format=feed&type=rss",
+      "https://lakeconews.com/en/?format=feed&type=atom"
+    ],
+    "laloyolan.com": [
+      "https://news.google.com/rss/search?q=site:laloyolan.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lamag.com": [
+      "https://news.google.com/rss/search?q=site:lamag.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lamorindaweekly.com": [
+      "https://news.google.com/rss/search?q=site:lamorindaweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "laobserved.com": [
+      "http://www.laobserved.com/atom.xml"
+    ],
+    "laoferta.com": [
+      "https://laoferta.com/feed/"
+    ],
+    "lariatnews.com": [
+      "https://lariatnews.com/sitemap.rss"
+    ],
+    "lasentinel.net": [
+      "https://news.google.com/rss/search?q=site:lasentinel.net&hl=en&gl=US&ceid=US:en"
     ],
     "latimes.com": [
       "https://www.latimes.com/espanol/index.rss",
@@ -100,23 +616,81 @@
     "latinotimes.org": [
       "https://www.latinotimes.org/feed/"
     ],
+    "laverne.edu": [
+      "https://news.google.com/rss/search?q=site:laverne.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "lavozdeanza.com": [
+      "https://lavozdeanza.com/feed/",
+      "https://lavozdeanza.com/feed/atom/"
+    ],
+    "lbbusinessjournal.com": [
+      "https://news.google.com/rss/search?q=site:lbbusinessjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lbpost.com": [
+      "https://news.google.com/rss/search?q=site:lbpost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lindenherald.com": [
+      "https://news.google.com/rss/search?q=site:lindenherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "listenandbeheard.net": [
+      "https://listenandbeheard.net/feed/"
+    ],
+    "localnewsmatters.org": [
+      "https://localnewsmatters.org/feed/"
+    ],
     "lodinews.com": [
       "http://www.lodinews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "lompocrecord.com": [
       "http://lompocrecord.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "longbeachcomber.com": [
+      "https://news.google.com/rss/search?q=site:longbeachcomber.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lookout.co": [
+      "https://news.google.com/rss/search?q=site:lookout.co&hl=en&gl=US&ceid=US:en"
+    ],
+    "losangeles.cbslocal.com": [
+      "https://news.google.com/rss/search?q=site:losangeles.cbslocal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "loscerritosnews.net": [
+      "https://news.google.com/rss/search?q=site:loscerritosnews.net&hl=en&gl=US&ceid=US:en"
+    ],
     "maderatribune.com": [
       "https://maderatribune.com/feed/"
+    ],
+    "malibumag.com": [
+      "https://news.google.com/rss/search?q=site:malibumag.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "malibutimes.com": [
+      "https://news.google.com/rss/search?q=site:malibutimes.com&hl=en&gl=US&ceid=US:en"
     ],
     "mammothtimes.com": [
       "http://www.mammothtimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "marinatimes.com": [
+      "https://www.marinatimes.com/feed"
+    ],
     "marinij.com": [
       "https://www.marinij.com/feed/"
     ],
+    "marinscope.com": [
+      "https://www.marinscope.com/feed"
+    ],
+    "martinezgazette.com": [
+      "https://martinezgazette.com/feed/"
+    ],
     "mendocinobeacon.com": [
       "https://www.mendocinobeacon.com/feed/"
+    ],
+    "mendonoma.com": [
+      "https://news.google.com/rss/search?q=site:mendonoma.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "menifee247.com": [
+      "https://menifee247.com/feed"
+    ],
+    "mercedcountytimes.net": [
+      "https://news.google.com/rss/search?q=site:mercedcountytimes.net&hl=en&gl=US&ceid=US:en"
     ],
     "mercurynews.com": [
       "https://www.mercurynews.com/latest-headlines/feed/",
@@ -128,23 +702,127 @@
       "https://www.mercurynews.com/location/california/bay-area/east-bay/alameda-county/hayward/feed/",
       "https://www.mercurynews.com/location/california/bay-area/east-bay/alameda-county/oakland/feed/"
     ],
+    "mesapress.com": [
+      "https://news.google.com/rss/search?q=site:mesapress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "metroactive.com": [
+      "https://news.google.com/rss/search?q=site:metroactive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "midvalleynews.com": [
+      "https://midvalleynews.com/feed/"
+    ],
+    "militarypress.com": [
+      "https://www.militarypress.com/feed/"
+    ],
+    "missionlocal.org": [
+      "https://news.google.com/rss/search?q=site:missionlocal.org&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "modernluxury.com": [
+      "https://news.google.com/rss/search?q=site:modernluxury.com&hl=en&gl=US&ceid=US:en"
+    ],
     "modocrecord.com": [
       "https://modocrecord.com/feed/"
+    ],
+    "monrovianow.com": [
+      "https://www.monrovianow.com/feeds/posts/default",
+      "https://www.monrovianow.com/feeds/posts/default?alt=rss"
+    ],
+    "montecitojournal.net": [
+      "https://news.google.com/rss/search?q=site:montecitojournal.net&hl=en&gl=US&ceid=US:en"
     ],
     "montereyherald.com": [
       "https://www.montereyherald.com/feed/"
     ],
+    "morganhilltimes.com": [
+      "https://morganhilltimes.com/feed/"
+    ],
     "mountain-news.com": [
       "http://www.mountain-news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "mountainenterprise.com": [
+      "https://news.google.com/rss/search?q=site:mountainenterprise.com&hl=en&gl=US&ceid=US:en"
     ],
     "mtdemocrat.com": [
       "http://www.mtdemocrat.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "mtshastanews.com": [
+      "https://news.google.com/rss/search?q=site:mtshastanews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mustangnews.net": [
+      "https://mustangnews.net/feed/"
+    ],
+    "mv-voice.com": [
+      "https://www.mv-voice.com/feed/"
+    ],
+    "myburbank.com": [
+      "https://myburbank.com/feed/"
+    ],
+    "mynewsla.com": [
+      "https://mynewsla.com/feed/"
+    ],
+    "mynspr.org": [
+      "https://news.google.com/rss/search?q=site:mynspr.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "myvalleynews.com": [
+      "https://myvalleynews.com/feed/"
+    ],
     "napavalleyregister.com": [
       "http://napavalleyregister.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "natomasmessenger.com": [
+      "https://news.google.com/rss/search?q=site:natomasmessenger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nbcbayarea.com": [
+      "https://www.nbcbayarea.com/?rss=y"
+    ],
+    "nbcsandiego.com": [
+      "https://www.nbcsandiego.com/?rss=y"
+    ],
+    "newfillmore.com": [
+      "https://newfillmore.com/feed/"
+    ],
+    "newsenterprise.net": [
+      "https://news.google.com/rss/search?q=site:newsenterprise.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "newspress.com": [
+      "https://www.newspress.com/feed/"
+    ],
+    "newsreview.com": [
+      "https://sacramento.newsreview.com/rss.xml"
+    ],
+    "nichibei.org": [
+      "https://news.google.com/rss/search?q=site:nichibei.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "noozhawk.com": [
+      "https://news.google.com/rss/search?q=site:noozhawk.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "northbaybiz.com": [
+      "https://www.northbaybiz.com/feed/"
+    ],
+    "northbaybusinessjournal.com": [
+      "https://news.google.com/rss/search?q=site:northbaybusinessjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "northcoastcurrent.com": [
+      "https://www.northcoastcurrent.com/feed/",
+      "https://www.northcoastcurrent.com/feed/atom/"
+    ],
     "northcoastjournal.com": [
       "https://www.northcoastjournal.com/feed/"
+    ],
+    "northcountymessenger.com": [
+      "https://news.google.com/rss/search?q=site:northcountymessenger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "oakdaleleader.com": [
+      "https://news.google.com/rss/search?q=site:oakdaleleader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ocbj.com": [
+      "https://news.google.com/rss/search?q=site:ocbj.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "occatholic.com": [
+      "https://www.occatholic.com/feed/"
+    ],
+    "occidentalweekly.com": [
+      "https://www.occidentalweekly.com/feed/"
     ],
     "ocregister.com": [
       "https://www.ocregister.com/feed/"
@@ -152,23 +830,98 @@
     "ocweekly.com": [
       "https://www.ocweekly.com/feed/"
     ],
+    "ohlone.edu": [
+      "https://news.google.com/rss/search?q=site:ohlone.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "orangecoast.com": [
+      "https://orangecoast.com/feed/"
+    ],
+    "orangevalesun.com": [
+      "https://news.google.com/rss/search?q=site:orangevalesun.com&hl=en&gl=US&ceid=US:en"
+    ],
     "orovillemr.com": [
       "https://www.orovillemr.com/feed/"
+    ],
+    "pacbiztimes.com": [
+      "https://news.google.com/rss/search?q=site:pacbiztimes.com&hl=en&gl=US&ceid=US:en"
     ],
     "pajaronian.com": [
       "https://pajaronian.com/feed/"
     ],
+    "pakistanlink.org": [
+      "https://news.google.com/rss/search?q=site:pakistanlink.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "pakistantimesusa.net": [
+      "https://pakistantimesusa.net/feed/"
+    ],
+    "palipost.com": [
+      "https://palipost.com/feed/"
+    ],
+    "palisadesnews.com": [
+      "https://palisadesnews.com/feed/"
+    ],
+    "palmspringslife.com": [
+      "https://news.google.com/rss/search?q=site:palmspringslife.com&hl=en&gl=US&ceid=US:en"
+    ],
     "paloaltoonline.com": [
       "https://www.paloaltoonline.com/feed/"
+    ],
+    "palomar.edu": [
+      "https://news.google.com/rss/search?q=site:palomar.edu&hl=en&gl=US&ceid=US:en"
     ],
     "paradisepost.com": [
       "https://www.paradisepost.com/feed/"
     ],
+    "paramountjournal.org": [
+      "https://news.google.com/rss/search?q=site:paramountjournal.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "pasadenanow.com": [
+      "https://news.google.com/rss/search?q=site:pasadenanow.com&hl=en&gl=US&ceid=US:en"
+    ],
     "pasadenastarnews.com": [
       "https://www.pasadenastarnews.com/feed/"
     ],
+    "pasadenaweekly.com": [
+      "https://news.google.com/rss/search?q=site:pasadenaweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
     "pasoroblesdailynews.com": [
       "https://pasoroblesdailynews.com/feed/"
+    ],
+    "pbssocal.org": [
+      "https://news.google.com/rss/search?q=site:pbssocal.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "pe.com": [
+      "https://news.google.com/rss/search?q=site:pe.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pepperdine-graphic.com": [
+      "https://pepperdine-graphic.com/feed/"
+    ],
+    "petaluma360.com": [
+      "https://news.google.com/rss/search?q=site:petaluma360.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pgbulletin.com": [
+      "https://www.pgbulletin.com/rsslatest.xml"
+    ],
+    "placermercury.com": [
+      "https://news.google.com/rss/search?q=site:placermercury.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "placersentinel.com": [
+      "https://news.google.com/rss/search?q=site:placersentinel.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pleasantonweekly.com": [
+      "https://www.pleasantonweekly.com/feed/"
+    ],
+    "plumasnews.com": [
+      "https://news.google.com/rss/search?q=site:plumasnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "politico.com": [
+      "https://news.google.com/rss/search?q=site:politico.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "postnewsgroup.com": [
+      "https://www.postnewsgroup.com/feed/"
+    ],
+    "potreroview.net": [
+      "https://www.potreroview.net/feed/"
     ],
     "pressbanner.com": [
       "https://pressbanner.com/feed/"
@@ -176,51 +929,357 @@
     "pressdemocrat.com": [
       "https://www.pressdemocrat.com/feed/"
     ],
+    "presstelegram.com": [
+      "https://news.google.com/rss/search?q=site:presstelegram.com&hl=en&gl=US&ceid=US:en"
+    ],
     "ptreyeslight.com": [
       "https://www.ptreyeslight.com/feed/"
     ],
     "pvvt.com": [
       "http://www.pvvt.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "rafu.com": [
+      "https://rafu.com/feed/"
+    ],
+    "ramonajournal.com": [
+      "https://news.google.com/rss/search?q=site:ramonajournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ranchocordovaindependent.com": [
+      "https://news.google.com/rss/search?q=site:ranchocordovaindependent.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ranchomurieta.com": [
+      "https://ranchomurieta.com/feed/"
+    ],
+    "ranchosantafereview.com": [
+      "https://news.google.com/rss/search?q=site:ranchosantafereview.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "randomlengthsnews.com": [
+      "https://www.randomlengthsnews.com/feed"
+    ],
+    "record-bee.com": [
+      "https://news.google.com/rss/search?q=site:record-bee.com&hl=en&gl=US&ceid=US:en"
+    ],
     "recorderonline.com": [
       "http://www.recorderonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "recycler.com": [
+      "https://news.google.com/rss/search?q=site:recycler.com&hl=en&gl=US&ceid=US:en"
     ],
     "redbluffdailynews.com": [
       "https://www.redbluffdailynews.com/feed/"
     ],
+    "redding.com": [
+      "https://news.google.com/rss/search?q=site:redding.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "redlandsdailyfacts.com": [
+      "https://news.google.com/rss/search?q=site:redlandsdailyfacts.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "richmondconfidential.org": [
+      "https://richmondconfidential.org/feed/"
+    ],
+    "richmondstandard.com": [
+      "https://richmondstandard.com/feed/"
+    ],
     "ridgecrestca.com": [
       "http://www.ridgecrestca.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "rossmoornews.com": [
+      "https://news.google.com/rss/search?q=site:rossmoornews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "rsfpost.com": [
+      "https://rsfpost.com/feed.xml"
+    ],
+    "rtumble.com": [
+      "https://news.google.com/rss/search?q=site:rtumble.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "saccityexpress.com": [
+      "https://saccityexpress.com/feed/",
+      "https://saccityexpress.com/feed/atom/"
+    ],
+    "sacgazette.com": [
+      "https://news.google.com/rss/search?q=site:sacgazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sacramentooracle.com": [
+      "https://news.google.com/rss/search?q=site:sacramentooracle.com&hl=en&gl=US&ceid=US:en"
     ],
     "sanbenito.com": [
       "https://sanbenito.com/feed/"
     ],
+    "sanclementejournal.com": [
+      "https://news.google.com/rss/search?q=site:sanclementejournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sandiegomagazine.com": [
+      "https://news.google.com/rss/search?q=site:sandiegomagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sandiegometro.com": [
+      "https://www.sandiegometro.com/feed/"
+    ],
+    "sanfernandosun.com": [
+      "https://sanfernandosun.com/feed/"
+    ],
+    "sanfrancisco.cbslocal.com": [
+      "https://news.google.com/rss/search?q=site:sanfrancisco.cbslocal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sanjoseinside.com": [
+      "https://www.sanjoseinside.com/feed/"
+    ],
+    "sanpedrotoday.com": [
+      "https://sanpedrotoday.com/feed/"
+    ],
+    "santaclaritamagazine.com": [
+      "https://santaclaritamagazine.com/feed/"
+    ],
+    "santacruzrecord.com": [
+      "https://santacruzrecord.com/feed/"
+    ],
     "santacruzsentinel.com": [
       "https://www.santacruzsentinel.com/feed/"
+    ],
+    "santamariasun.com": [
+      "https://www.santamariasun.com/feed/"
     ],
     "santamariatimes.com": [
       "https://santamariatimes.com/search/?f=rss&t=article&c=news%2Flocal&l=25&s=start_time&sd=desc",
       "https://santamariatimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "santapaulatimes.com": [
+      "https://santapaulatimes.com/news/rss.php/rss.xml"
+    ],
+    "sbnews.us": [
+      "https://sbnews.us/news/feed.xml"
+    ],
+    "sbsun.com": [
+      "https://news.google.com/rss/search?q=site:sbsun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sclance.com": [
+      "https://news.google.com/rss/search?q=site:sclance.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "scpr.org": [
+      "https://news.google.com/rss/search?q=site:scpr.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "sdvoice.info": [
+      "https://sdvoice.info/feed/"
+    ],
+    "sfbg.com": [
+      "https://www.sfbg.com/feed/"
+    ],
+    "sfchronicle.com": [
+      "https://news.google.com/rss/search?q=site:sfchronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sfgate.com": [
+      "https://news.google.com/rss/search?q=site:sfgate.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sfist.com": [
+      "https://sfist.com/rss/"
+    ],
     "sgvtribune.com": [
       "https://www.sgvtribune.com/feed/"
+    ],
+    "shafterpress.net": [
+      "https://shafterpress.net/feed/"
+    ],
+    "shermanoaksstudiocitynews.com": [
+      "https://news.google.com/rss/search?q=site:shermanoaksstudiocitynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sierrabooster.com": [
+      "https://news.google.com/rss/search?q=site:sierrabooster.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sierrasun.com": [
+      "https://www.sierrasun.com/feed/"
+    ],
+    "signalscv.com": [
+      "https://signalscv.com/feed/"
+    ],
+    "signaltribunenewspaper.com": [
+      "https://news.google.com/rss/search?q=site:signaltribunenewspaper.com&hl=en&gl=US&ceid=US:en"
     ],
     "siliconvalley.com": [
       "https://www.siliconvalley.com/feed/"
     ],
+    "singtaousa.com": [
+      "https://news.google.com/rss/search?q=site:singtaousa.com&hl=zh&gl=US&ceid=US:zh"
+    ],
+    "siskiyoudaily.com": [
+      "https://news.google.com/rss/search?q=site:siskiyoudaily.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sjcctimes.com": [
+      "https://sjcctimes.com/feed/",
+      "https://sjcctimes.com/feed/atom/"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "smmirror.com": [
+      "https://smmirror.com/feed/"
+    ],
+    "soledadbee.com": [
+      "https://soledadbee.com/feed/"
+    ],
+    "sonomacountygazette.com": [
+      "https://news.google.com/rss/search?q=site:sonomacountygazette.com&hl=en&gl=US&ceid=US:en"
+    ],
     "sonomanews.com": [
       "https://www.sonomanews.com/feed/"
+    ],
+    "sonomastatestar.com": [
+      "https://sonomastatestar.com/feed/",
+      "https://sonomastatestar.com/feed/atom/"
+    ],
+    "sonomasun.com": [
+      "https://news.google.com/rss/search?q=site:sonomasun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "southtahoenow.com": [
+      "https://southtahoenow.com/feed"
+    ],
+    "stanfordreview.org": [
+      "https://stanfordreview.org/latest/rss/"
+    ],
+    "statehornet.com": [
+      "https://statehornet.com/feed/",
+      "https://statehornet.com/feed/atom/"
+    ],
+    "studentvoiceonline.com": [
+      "https://news.google.com/rss/search?q=site:studentvoiceonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "stunewslaguna.com": [
+      "https://stunewslaguna.com/feed/"
+    ],
+    "sunnews.org": [
+      "https://news.google.com/rss/search?q=site:sunnews.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "sunsetbeacon.com": [
+      "https://news.google.com/rss/search?q=site:sunsetbeacon.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "svdaily.com": [
+      "https://svdaily.com/feed/"
+    ],
+    "synapse.ucsf.edu": [
+      "https://synapse.ucsf.edu/rss.xml"
+    ],
+    "taftindependent.com": [
+      "https://news.google.com/rss/search?q=site:taftindependent.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tahoedailytribune.com": [
+      "https://www.tahoedailytribune.com/feed/"
+    ],
+    "talonmarks.com": [
+      "https://www.talonmarks.com/feed/",
+      "https://www.talonmarks.com/feed/atom/"
     ],
     "tehachapinews.com": [
       "http://www.tehachapinews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "thealpinesun.com": [
+      "https://news.google.com/rss/search?q=site:thealpinesun.com&hl=en&gl=US&ceid=US:en"
+    ],
     "thearknewspaper.com": [
       "https://www.thearknewspaper.com/blog-feed.xml"
+    ],
+    "theava.com": [
+      "https://theava.com/feed"
+    ],
+    "theavtimes.com": [
+      "https://news.google.com/rss/search?q=site:theavtimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thebeaconnewspapers.com": [
+      "https://www.thebeaconnewspapers.com/feed/"
+    ],
+    "thebusinessjournal.com": [
+      "https://thebusinessjournal.com/feed/"
+    ],
+    "thecatalinaislander.com": [
+      "https://news.google.com/rss/search?q=site:thecatalinaislander.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thechannels.org": [
+      "https://news.google.com/rss/search?q=site:thechannels.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "thechaparral.net": [
+      "https://thechaparral.net/feed/",
+      "https://thechaparral.net/feed/atom/"
+    ],
+    "thecoastnews.com": [
+      "https://thecoastnews.com/feed/"
+    ],
+    "thecrcconnection.com": [
+      "https://www.thecrcconnection.com/feed/",
+      "https://www.thecrcconnection.com/feed/atom/"
+    ],
+    "thedailyreport.com": [
+      "https://www.thedailyreport.com/feed/"
+    ],
+    "thedinubasentinel.com": [
+      "https://news.google.com/rss/search?q=site:thedinubasentinel.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theeventnews.org": [
+      "https://news.google.com/rss/search?q=site:theeventnews.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "thefoothillspaper.com": [
+      "https://news.google.com/rss/search?q=site:thefoothillspaper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theguardsman.com": [
+      "https://www.theguardsman.com/rss/"
+    ],
+    "theimnews.com": [
+      "https://news.google.com/rss/search?q=site:theimnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thelumberjack.org": [
+      "https://thelumberjack.org/feed/"
+    ],
+    "thepacificanonline.com": [
+      "https://www.thepacificanonline.com/rss.xml"
+    ],
+    "thepresstribune.com": [
+      "https://www.thepresstribune.com/feed/"
+    ],
+    "theprospector.org": [
+      "https://theprospector.org/feed/"
+    ],
+    "theranchos.com": [
+      "https://news.google.com/rss/search?q=site:theranchos.com&hl=en&gl=US&ceid=US:en"
     ],
     "thereporter.com": [
       "https://www.thereporter.com/feed/"
     ],
+    "therip.com": [
+      "https://www.therip.com/feed/",
+      "https://www.therip.com/feed/atom/"
+    ],
+    "thesantaclara.org": [
+      "https://thesantaclara.org/feed/"
+    ],
+    "thesierrareader.com": [
+      "https://news.google.com/rss/search?q=site:thesierrareader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thesilverlakenews.com": [
+      "https://thesilverlakenews.com/feed/"
+    ],
+    "theskylineview.com": [
+      "https://www.theskylineview.com/feed/",
+      "https://www.theskylineview.com/feed/atom/"
+    ],
+    "thesoutherncross.org": [
+      "https://www.thesoutherncross.org/feed/"
+    ],
+    "thestarnews.com": [
+      "https://news.google.com/rss/search?q=site:thestarnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thesungazette.com": [
+      "https://news.google.com/rss/search?q=site:thesungazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thesunrunner.com": [
+      "https://www.thesunrunner.com/feed/"
+    ],
+    "thetahoeweekly.com": [
+      "https://news.google.com/rss/search?q=site:thetahoeweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
     "theunion.com": [
       "https://www.theunion.com/feed/"
+    ],
+    "theusdvista.com": [
+      "https://theusdvista.com/feed/"
+    ],
+    "thevistapress.com": [
+      "https://thevistapress.com/feed/"
     ],
     "times-standard.com": [
       "https://www.times-standard.com/feed/",
@@ -230,8 +1289,18 @@
       "https://www.timesheraldonline.com/local-news/feed/",
       "https://www.timesheraldonline.com/feed/"
     ],
+    "towncrier.com": [
+      "https://news.google.com/rss/search?q=site:towncrier.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tpgonlinedaily.com": [
+      "https://tpgonlinedaily.com/feed/",
+      "https://tpgonlinedaily.com/feed/atom/"
+    ],
     "tricityvoice.com": [
       "https://tricityvoice.com/feed/"
+    ],
+    "tricountysentry.com": [
+      "https://www.tricountysentry.com/feed"
     ],
     "triplicate.com": [
       "https://triplicate.com/rss.xml"
@@ -239,22 +1308,89 @@
     "ttownmedia.com": [
       "http://www.ttownmedia.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "turnto23.com": [
+      "https://www.turnto23.com/index.rss"
+    ],
     "ukiahdailyjournal.com": [
       "https://www.ukiahdailyjournal.com/feed/"
     ],
     "uniondemocrat.com": [
       "http://www.uniondemocrat.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "univision.com": [
+      "https://news.google.com/rss/search?q=site:univision.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "valleynewsgroup.com": [
+      "https://valleynewsgroup.com/feed/"
+    ],
+    "valleysentinel.com": [
+      "https://valleysentinel.com/feed/"
+    ],
     "valleywidenewspaper.com": [
       "https://valleywidenewspaper.com/feed/",
       "https://valleywidenewspaper.com/feed/atom/"
+    ],
+    "vidanewspaper.com": [
+      "https://vidanewspaper.com/feed/"
+    ],
+    "viewpointsonline.org": [
+      "https://viewpointsonline.org/feed/",
+      "https://viewpointsonline.org/feed/atom/"
+    ],
+    "villagelife.com": [
+      "https://news.google.com/rss/search?q=site:villagelife.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "visaliatimesdelta.com": [
+      "https://news.google.com/rss/search?q=site:visaliatimesdelta.com&hl=en&gl=US&ceid=US:en"
     ],
     "visionhispanausa.com": [
       "https://visionhispanausa.com/?format=feed&type=rss",
       "https://visionhispanausa.com/?format=feed&type=atom"
     ],
+    "voiceofoc.org": [
+      "https://voiceofoc.org/feed/"
+    ],
+    "voiceofsandiego.org": [
+      "https://voiceofsandiego.org/feed/"
+    ],
+    "vvdailypress.com": [
+      "https://news.google.com/rss/search?q=site:vvdailypress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wavenewspapers.com": [
+      "https://wavenewspapers.com/feed/"
+    ],
+    "westminsterheraldnews.com": [
+      "https://news.google.com/rss/search?q=site:westminsterheraldnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "westsacramentosun.com": [
+      "https://news.google.com/rss/search?q=site:westsacramentosun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "westsideconnect.com": [
+      "https://news.google.com/rss/search?q=site:westsideconnect.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "westsidestorynewspaper.com": [
+      "https://westsidestorynewspaper.com/feed/"
+    ],
+    "westsidetoday.com": [
+      "https://news.google.com/rss/search?q=site:westsidetoday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wheatlandsun.com": [
+      "https://news.google.com/rss/search?q=site:wheatlandsun.com&hl=en&gl=US&ceid=US:en"
+    ],
     "whittierdailynews.com": [
       "https://www.whittierdailynews.com/feed/"
+    ],
+    "willitsnews.com": [
+      "https://news.google.com/rss/search?q=site:willitsnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "yountvillesun.com": [
+      "https://yountvillesun.com/feed/"
+    ],
+    "yourcentralvalley.com": [
+      "https://news.google.com/rss/search?q=site:yourcentralvalley.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "yovenice.com": [
+      "https://yovenice.com/feed/"
     ]
   }
 }

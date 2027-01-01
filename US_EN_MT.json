@@ -2,17 +2,32 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "MT",
-  "total_domains": 29,
-  "total_feeds": 30,
+  "total_domains": 113,
+  "total_feeds": 116,
   "feeds": {
+    "930kmpt.com": [
+      "https://930kmpt.com/feed/"
+    ],
     "agupdate.com": [
       "http://agupdate.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "anacondaleader.com": [
+      "https://anacondaleader.com/rss.xml"
     ],
     "belgrade-news.com": [
       "http://www.belgrade-news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "bigforkeagle.com": [
+      "https://news.google.com/rss/search?q=site:bigforkeagle.com&hl=en&gl=US&ceid=US:en"
+    ],
     "bighorncountynews.com": [
       "http://www.bighorncountynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "bigsandymountaineer.com": [
+      "https://news.google.com/rss/search?q=site:bigsandymountaineer.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bigskytimes.com": [
+      "https://news.google.com/rss/search?q=site:bigskytimes.com&hl=en&gl=US&ceid=US:en"
     ],
     "bigtimberpioneer.net": [
       "http://www.bigtimberpioneer.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -23,14 +38,36 @@
     "billingsthriftynickel.com": [
       "http://billingsthriftynickel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "billingstimes.net": [
+      "https://news.google.com/rss/search?q=site:billingstimes.net&hl=en&gl=US&ceid=US:en"
+    ],
     "bitterrootstar.com": [
       "https://bitterrootstar.com/feed/"
+    ],
+    "blackfootvalleydispatch.com": [
+      "https://news.google.com/rss/search?q=site:blackfootvalleydispatch.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "blainecountyjournal.com": [
+      "https://news.google.com/rss/search?q=site:blainecountyjournal.com&hl=en&gl=US&ceid=US:en"
     ],
     "bozemandailychronicle.com": [
       "https://www.bozemandailychronicle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "buttenews.net": [
+      "https://buttenews.net/index.php?format=feed&type=rss",
+      "https://buttenews.net/index.php?format=feed&type=atom"
+    ],
+    "butteweekly.com": [
+      "https://news.google.com/rss/search?q=site:butteweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
     "carboncountynews.com": [
       "http://www.carboncountynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "carroll.edu": [
+      "https://www.carroll.edu/rss.xml"
+    ],
+    "cascadenewspaper.com": [
+      "https://news.google.com/rss/search?q=site:cascadenewspaper.com&hl=en&gl=US&ceid=US:en"
     ],
     "charkoosta.com": [
       "http://www.charkoosta.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -38,8 +75,30 @@
     "choteauacantha.com": [
       "http://www.choteauacantha.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "cutbankpioneerpress.com": [
+      "https://news.google.com/rss/search?q=site:cutbankpioneerpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailyinterlake.com": [
+      "https://news.google.com/rss/search?q=site:dailyinterlake.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailymontanan.com": [
+      "https://news.google.com/rss/search?q=site:dailymontanan.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "danielscountyleader.com": [
+      "https://www.danielscountyleader.com/feed/",
+      "https://www.danielscountyleader.com/rss"
+    ],
+    "dillonite.com": [
+      "https://news.google.com/rss/search?q=site:dillonite.com&hl=en&gl=US&ceid=US:en"
+    ],
     "dillontribune.com": [
       "http://www.dillontribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "distinctlymontana.com": [
+      "https://www.distinctlymontana.com/rss.xml"
+    ],
+    "ekalakaeagle.com": [
+      "https://news.google.com/rss/search?q=site:ekalakaeagle.com&hl=en&gl=US&ceid=US:en"
     ],
     "explorebigsky.com": [
       "https://www.explorebigsky.com/feed"
@@ -47,18 +106,90 @@
     "fairfieldsuntimes.com": [
       "http://www.fairfieldsuntimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "falloncountyextra.com": [
+      "https://news.google.com/rss/search?q=site:falloncountyextra.com&hl=en&gl=US&ceid=US:en"
+    ],
     "flatheadbeacon.com": [
       "https://flatheadbeacon.com/feed/",
       "http://flatheadbeacon.com/section/police-blotter/feed/"
     ],
+    "freetradermt.com": [
+      "https://www.freetradermt.com/feed/"
+    ],
+    "greatfallstribune.com": [
+      "https://news.google.com/rss/search?q=site:greatfallstribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "havredailynews.com": [
+      "https://news.google.com/rss/search?q=site:havredailynews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "helenair.com": [
       "http://helenair.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "hilinetoday.com": [
+      "https://hilinetoday.com/feed/"
+    ],
+    "hungryhorsenews.com": [
+      "https://news.google.com/rss/search?q=site:hungryhorsenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "independent-press.com": [
+      "https://news.google.com/rss/search?q=site:independent-press.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kbzk.com": [
+      "https://www.kbzk.com/index.rss"
+    ],
+    "kcap.com": [
+      "https://kcap.com/feed"
+    ],
+    "kltz.com": [
+      "https://news.google.com/rss/search?q=site:kltz.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "klyq.com": [
+      "https://klyq.com/feed/"
+    ],
+    "kmmsam.com": [
+      "https://kmmsam.com/feed/"
+    ],
+    "kpax.com": [
+      "https://www.kpax.com/index.rss"
+    ],
+    "krtv.com": [
+      "https://www.krtv.com/index.rss"
+    ],
+    "ksenam.com": [
+      "https://ksenam.com/feed/"
+    ],
+    "ktvh.com": [
+      "https://www.ktvh.com/index.rss"
+    ],
+    "ktvq.com": [
+      "https://www.ktvq.com/index.rss"
+    ],
+    "kulr8.com": [
+      "https://news.google.com/rss/search?q=site:kulr8.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kxlf.com": [
+      "https://www.kxlf.com/index.rss"
+    ],
+    "kxlh.com": [
+      "https://www.kxlh.com/index.rss"
     ],
     "laureloutlook.com": [
       "http://www.laureloutlook.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "leaderadvertiser.com": [
+      "https://news.google.com/rss/search?q=site:leaderadvertiser.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lewisandclarkjournal.com": [
+      "https://news.google.com/rss/search?q=site:lewisandclarkjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
     "lewistownnews.com": [
       "http://www.lewistownnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "livingstonenterprise.com": [
+      "https://news.google.com/rss/search?q=site:livingstonenterprise.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lonepeaklookout.com": [
+      "https://news.google.com/rss/search?q=site:lonepeaklookout.com&hl=en&gl=US&ceid=US:en"
     ],
     "madisoniannews.com": [
       "https://madisoniannews.com/rss.xml"
@@ -66,14 +197,80 @@
     "milescitystar.com": [
       "http://www.milescitystar.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "missoulacurrent.com": [
+      "https://missoulacurrent.com/feed/"
+    ],
     "missoulian.com": [
       "http://missoulian.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "montana.statenews.net": [
+      "https://news.google.com/rss/search?q=site:montana.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "montanafreepress.org": [
+      "https://news.google.com/rss/search?q=site:montanafreepress.org&hl=en&gl=US&ceid=US:en"
     ],
     "montanakaimin.com": [
       "http://www.montanakaimin.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "montanaliving.com": [
+      "https://news.google.com/rss/search?q=site:montanaliving.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "montanapress.net": [
+      "https://www.montanapress.net/blog-feed.xml"
+    ],
+    "montanarightnow.com": [
+      "https://news.google.com/rss/search?q=site:montanarightnow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "montanaseniornews.com": [
+      "https://www.montanaseniornews.com/feed/"
+    ],
+    "montanasnews.tv": [
+      "https://www.montanasnews.tv/feed.xml"
+    ],
+    "montanian.com": [
+      "https://news.google.com/rss/search?q=site:montanian.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mountaintrader.com": [
+      "https://news.google.com/rss/search?q=site:mountaintrader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "msuexponent.com": [
+      "https://www.msuexponent.com/rss/"
+    ],
+    "mtpioneer.com": [
+      "https://news.google.com/rss/search?q=site:mtpioneer.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mtpr.org": [
+      "https://news.google.com/rss/search?q=site:mtpr.org&hl=en&gl=US&ceid=US:en"
+    ],
     "mtstandard.com": [
       "http://mtstandard.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "mygreeter.com": [
+      "https://news.google.com/rss/search?q=site:mygreeter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nbcmontana.com": [
+      "https://news.google.com/rss/search?q=site:nbcmontana.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newstalkkgvo.com": [
+      "https://newstalkkgvo.com/feed/"
+    ],
+    "northernbroadcasting.com": [
+      "https://news.google.com/rss/search?q=site:northernbroadcasting.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "northernplainsindependent.com": [
+      "https://www.northernplainsindependent.com/northernplainsindependent/news/feed/"
+    ],
+    "pburgmail.com": [
+      "https://news.google.com/rss/search?q=site:pburgmail.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "phillipscountynews.com": [
+      "https://news.google.com/rss/search?q=site:phillipscountynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "phm.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:phm.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "powderriverexaminer.com": [
+      "https://news.google.com/rss/search?q=site:powderriverexaminer.com&hl=en&gl=US&ceid=US:en"
     ],
     "rangerreview.com": [
       "http://www.rangerreview.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -81,17 +278,74 @@
     "ravallirepublic.com": [
       "http://ravallirepublic.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "riverpressnews.com": [
+      "https://news.google.com/rss/search?q=site:riverpressnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "rounduprecord.com": [
+      "https://news.google.com/rss/search?q=site:rounduprecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "roundupweb.com": [
+      "https://news.google.com/rss/search?q=site:roundupweb.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "rrd.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:rrd.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "scledger.net": [
+      "https://news.google.com/rss/search?q=site:scledger.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "seeleylake.com": [
+      "https://news.google.com/rss/search?q=site:seeleylake.com&hl=en&gl=US&ceid=US:en"
+    ],
     "sidneyherald.com": [
       "https://www.sidneyherald.com/index.rss"
+    ],
+    "ssp.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:ssp.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sspmt.com": [
+      "https://news.google.com/rss/search?q=site:sspmt.com&hl=en&gl=US&ceid=US:en"
     ],
     "stillwatercountynews.com": [
       "http://www.stillwatercountynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "terrytribune.com": [
+      "https://news.google.com/rss/search?q=site:terrytribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theelectricgf.com": [
+      "https://theelectricgf.com/feed/"
+    ],
+    "theharvestnews.org": [
+      "https://www.theharvestnews.org/feed/"
+    ],
+    "themontanapost.com": [
+      "https://www.themontanapost.com/feed/"
+    ],
+    "thewesternnews.com": [
+      "https://news.google.com/rss/search?q=site:thewesternnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "threeforksvoice.com": [
+      "https://news.google.com/rss/search?q=site:threeforksvoice.com&hl=en&gl=US&ceid=US:en"
+    ],
     "tobaccovalleynews.com": [
       "https://tobaccovalleynews.com/feed/"
     ],
+    "tradersdispatch.com": [
+      "https://news.google.com/rss/search?q=site:tradersdispatch.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "vp-mi.com": [
+      "https://news.google.com/rss/search?q=site:vp-mi.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "whitefishpilot.com": [
+      "https://news.google.com/rss/search?q=site:whitefishpilot.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "whitehallledger.com": [
+      "https://www.whitehallledger.com/rss"
+    ],
     "yellowstonecountynews.com": [
       "https://www.yellowstonecountynews.com/feed/"
+    ],
+    "ypradio.org": [
+      "https://news.google.com/rss/search?q=site:ypradio.org&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

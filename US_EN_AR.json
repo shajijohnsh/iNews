@@ -2,9 +2,30 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "AR",
-  "total_domains": 23,
-  "total_feeds": 24,
+  "total_domains": 69,
+  "total_feeds": 71,
   "feeds": {
+    "4029tv.com": [
+      "https://news.google.com/rss/search?q=site:4029tv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "5newsonline.com": [
+      "https://www.5newsonline.com/feeds/syndication/rss/news"
+    ],
+    "aboutrvmag.com": [
+      "https://aboutrvmag.com/feed/"
+    ],
+    "advocate.jbu.edu": [
+      "https://advocate.jbu.edu/rss.xml"
+    ],
+    "arkansas-catholic.org": [
+      "https://news.google.com/rss/search?q=site:arkansas-catholic.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "arkansas.statenews.net": [
+      "https://news.google.com/rss/search?q=site:arkansas.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "arkansasbusiness.com": [
+      "https://news.google.com/rss/search?q=site:arkansasbusiness.com&hl=en&gl=US&ceid=US:en"
+    ],
     "arkansaspress.org": [
       "https://arkansaspress.org/feed/"
     ],
@@ -14,17 +35,45 @@
     "ashleycountyledger.com": [
       "http://www.ashleycountyledger.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "atkinschronicle.com": [
+      "https://atkinschronicle.com/?feed=rss2",
+      "https://atkinschronicle.com/?feed=atom"
+    ],
+    "baxterbulletin.com": [
+      "https://baxterbulletin.com/feed/"
+    ],
     "beebenews.com": [
       "https://beebenews.com/index.php/feed/"
     ],
     "bentoncourier.com": [
       "http://www.bentoncourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "bvwv.nwaonline.com": [
+      "https://news.google.com/rss/search?q=site:bvwv.nwaonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "camdenarknews.com": [
+      "https://news.google.com/rss/search?q=site:camdenarknews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "carrollconews.com": [
+      "https://news.google.com/rss/search?q=site:carrollconews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "clevelandcountyherald.com": [
+      "https://www.clevelandcountyherald.com/rss.xml"
+    ],
+    "dardanellepostdispatch.com": [
+      "https://www.dardanellepostdispatch.com/feed/"
+    ],
     "dewitt-ee.com": [
       "https://dewitt-ee.com/feed.atom"
     ],
+    "eagleobserver.com": [
+      "https://news.google.com/rss/search?q=site:eagleobserver.com&hl=en&gl=US&ceid=US:en"
+    ],
     "fairfieldbaynews.com": [
       "https://fairfieldbaynews.com/feed/"
+    ],
+    "fayettevilleflyer.com": [
+      "https://news.google.com/rss/search?q=site:fayettevilleflyer.com&hl=en&gl=US&ceid=US:en"
     ],
     "flippinonline.com": [
       "https://www.flippinonline.com/feed/"
@@ -38,14 +87,80 @@
     "helenaworld.org": [
       "https://www.helenaworld.org/blog-feed.xml"
     ],
+    "herald-publishing.com": [
+      "https://news.google.com/rss/search?q=site:herald-publishing.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hl.nwaonline.com": [
+      "https://news.google.com/rss/search?q=site:hl.nwaonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hometowntv.net": [
+      "https://news.google.com/rss/search?q=site:hometowntv.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "hotsr.com": [
+      "https://news.google.com/rss/search?q=site:hotsr.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hsuoracle.com": [
+      "https://hsuoracle.com/rss.xml"
+    ],
+    "hsvvoice.com": [
+      "https://news.google.com/rss/search?q=site:hsvvoice.com&hl=en&gl=US&ceid=US:en"
+    ],
     "jonesborosun.com": [
       "http://www.jonesborosun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "kait8.com": [
+      "https://news.google.com/rss/search?q=site:kait8.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kasu.org": [
+      "https://news.google.com/rss/search?q=site:kasu.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "katv.com": [
+      "https://news.google.com/rss/search?q=site:katv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kjnbtv.com": [
+      "https://news.google.com/rss/search?q=site:kjnbtv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kwhn.iheart.com": [
+      "https://news.google.com/rss/search?q=site:kwhn.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "littlerocksoiree.com": [
+      "https://news.google.com/rss/search?q=site:littlerocksoiree.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "magnoliabannernews.com": [
+      "https://news.google.com/rss/search?q=site:magnoliabannernews.com&hl=en&gl=US&ceid=US:en"
     ],
     "malvern-online.com": [
       "http://www.malvern-online.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "mcrecordonline.com": [
+      "https://news.google.com/rss/search?q=site:mcrecordonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nashvilleleader.com": [
+      "https://news.google.com/rss/search?q=site:nashvilleleader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "neareport.com": [
+      "https://neareport.com/feed/"
+    ],
+    "newsradio1029.com": [
+      "https://news.google.com/rss/search?q=site:newsradio1029.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nwahomepage.com": [
+      "https://news.google.com/rss/search?q=site:nwahomepage.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "obusignal.com": [
+      "https://www.obusignal.com/feed/"
+    ],
+    "osceolatimes.com": [
+      "https://www.osceolatimes.com/rss.xml"
+    ],
     "paragoulddailypress.com": [
       "http://www.paragoulddailypress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "pbcommercial.com": [
+      "https://news.google.com/rss/search?q=site:pbcommercial.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
     ],
     "stuttgartdailyleader.com": [
       "https://www.stuttgartdailyleader.com/feed/"
@@ -54,11 +169,23 @@
       "https://swarkansasnews.com/home/feed/",
       "https://swarkansasnews.com/feed/"
     ],
+    "swtimes.com": [
+      "https://news.google.com/rss/search?q=site:swtimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "texarkanagazette.com": [
+      "https://news.google.com/rss/search?q=site:texarkanagazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thearkatechnews.com": [
+      "https://thearkatechnews.com/feed/"
+    ],
     "thecabin.net": [
       "http://www.thecabin.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "thegraphic.org": [
       "https://www.thegraphic.org/feed/"
+    ],
+    "thesheridanheadlight.com": [
+      "https://news.google.com/rss/search?q=site:thesheridanheadlight.com&hl=en&gl=US&ceid=US:en"
     ],
     "thesuntimes.com": [
       "http://www.thesuntimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -69,8 +196,20 @@
     "thnews.com": [
       "https://thnews.com/feed/"
     ],
+    "thv11.com": [
+      "https://www.thv11.com/feeds/syndication/rss/news"
+    ],
+    "ualr.edu": [
+      "https://news.google.com/rss/search?q=site:ualr.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "ualrpublicradio.org": [
+      "https://news.google.com/rss/search?q=site:ualrpublicradio.org&hl=en&gl=US&ceid=US:en"
+    ],
     "uatrav.com": [
       "http://www.uatrav.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "wcel.nwaonline.com": [
+      "https://news.google.com/rss/search?q=site:wcel.nwaonline.com&hl=en&gl=US&ceid=US:en"
     ],
     "whiterivercurrent.com": [
       "https://www.whiterivercurrent.com/feed/"

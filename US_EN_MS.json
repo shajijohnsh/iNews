@@ -2,14 +2,29 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "MS",
-  "total_domains": 25,
-  "total_feeds": 29,
+  "total_domains": 71,
+  "total_feeds": 75,
   "feeds": {
+    "breezynews.com": [
+      "https://www.breezynews.com/feed/"
+    ],
     "calhouncountyjournal.com": [
       "https://calhouncountyjournal.com/feed/"
     ],
+    "cdispatch.com": [
+      "https://news.google.com/rss/search?q=site:cdispatch.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailyleader.com": [
+      "https://dailyleader.com/feed/"
+    ],
     "dailytimesleader.com": [
       "http://www.dailytimesleader.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "ddtonline.com": [
+      "https://news.google.com/rss/search?q=site:ddtonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "deltabusinessjournal.com": [
+      "https://deltabusinessjournal.com/feed/"
     ],
     "desototimes.com": [
       "http://www.desototimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -18,6 +33,12 @@
       "https://www.djournal.com/search/?f=rss&t=article&c=&l=50&s=start_time&sd=desc",
       "https://www.djournal.com/search/?f=rss&t=article&c=news%2Fstate-news&l=50&s=start_time&sd=desc",
       "https://www.djournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "enterprise-journal.com": [
+      "https://news.google.com/rss/search?q=site:enterprise-journal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "enterprise-tocsin.com": [
+      "https://news.google.com/rss/search?q=site:enterprise-tocsin.com&hl=en&gl=US&ceid=US:en"
     ],
     "franklinadvocate.com": [
       "https://franklinadvocate.com/feed.atom"
@@ -28,8 +49,29 @@
     "greenecountyheraldonline.com": [
       "https://www.greenecountyheraldonline.com/feed/"
     ],
+    "grenadastar.com": [
+      "https://news.google.com/rss/search?q=site:grenadastar.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gulflive.com": [
+      "https://www.gulflive.com/arc/outboundfeeds/rss/?outputType=xml"
+    ],
+    "gulfpinecatholic.com": [
+      "https://gulfpinecatholic.com/feed/"
+    ],
+    "gwcommonwealth.com": [
+      "https://news.google.com/rss/search?q=site:gwcommonwealth.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hattiesburgamerican.com": [
+      "https://news.google.com/rss/search?q=site:hattiesburgamerican.com&hl=en&gl=US&ceid=US:en"
+    ],
     "holmescountyherald.com": [
       "https://www.holmescountyherald.com/feed/"
+    ],
+    "hubcityspokes.com": [
+      "https://www.hubcityspokes.com/rss.xml"
+    ],
+    "jacksonadvocateonline.com": [
+      "https://jacksonadvocateonline.com/feed/"
     ],
     "jacksonfreepress.com": [
       "https://www.jacksonfreepress.com/rss/headlines/"
@@ -40,6 +82,54 @@
     "leader-call.com": [
       "http://www.leader-call.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "leader-call.net": [
+      "https://leader-call.net/feed/"
+    ],
+    "magnoliagazette.com": [
+      "https://news.google.com/rss/search?q=site:magnoliagazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "meridianstar.com": [
+      "https://meridianstar.com/feed/"
+    ],
+    "mississippicatholic.com": [
+      "https://www.mississippicatholic.com/feed/"
+    ],
+    "natchezdemocrat.com": [
+      "https://www.natchezdemocrat.com/rss.xml"
+    ],
+    "nemsgrapevine.com": [
+      "https://news.google.com/rss/search?q=site:nemsgrapevine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "neshobademocrat.com": [
+      "https://www.neshobademocrat.com/rss.xml"
+    ],
+    "newtoncountyappeal.com": [
+      "https://www.newtoncountyappeal.com/rss.xml"
+    ],
+    "northsidesun.com": [
+      "https://news.google.com/rss/search?q=site:northsidesun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "oldriverpeddler.com": [
+      "https://oldriverpeddler.com/feed/"
+    ],
+    "onlinemadison.com": [
+      "https://www.onlinemadison.com/rss.xml"
+    ],
+    "oxfordeagle.com": [
+      "https://oxfordeagle.com/feed/"
+    ],
+    "packet-media.com": [
+      "https://news.google.com/rss/search?q=site:packet-media.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "panolian.com": [
+      "https://panolian.com/feed/"
+    ],
+    "picayuneitem.com": [
+      "https://picayuneitem.com/feed/"
+    ],
+    "pressregister.com": [
+      "https://news.google.com/rss/search?q=site:pressregister.com&hl=en&gl=US&ceid=US:en"
+    ],
     "rankincn.com": [
       "https://www.rankincn.com/feed/"
     ],
@@ -47,12 +137,21 @@
       "https://reflector-online.com/feed/",
       "https://reflector-online.com/feed/atom/"
     ],
+    "rustcollege.edu": [
+      "https://rustcollege.edu/feed/"
+    ],
+    "sctonline.net": [
+      "https://www.sctonline.net/rss.xml"
+    ],
     "seacoastecho.com": [
       "http://www.seacoastecho.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "sm2media.com": [
       "https://sm2media.com/feed/",
       "https://sm2media.com/feed/atom/"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
     ],
     "southreporter.com": [
       "https://www.southreporter.com/rss.xml"
@@ -75,14 +174,53 @@
     "thedmonline.com": [
       "https://thedmonline.com/feed/"
     ],
+    "thelelandprogress.com": [
+      "https://www.thelelandprogress.com/feed/"
+    ],
     "themississippilink.com": [
       "https://themississippilink.com/feed/"
+    ],
+    "thetylertowntimes.org": [
+      "https://www.thetylertowntimes.org/feed/"
     ],
     "thewaynecountynews.com": [
       "https://thewaynecountynews.com/feed.atom"
     ],
+    "todayinmississippi.com": [
+      "https://news.google.com/rss/search?q=site:todayinmississippi.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wapt.com": [
+      "https://news.google.com/rss/search?q=site:wapt.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wdam.com": [
+      "https://news.google.com/rss/search?q=site:wdam.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wilkamiterecord.com": [
+      "https://news.google.com/rss/search?q=site:wilkamiterecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "winonatimes.com": [
+      "https://www.winonatimes.com/rss.xml"
+    ],
+    "wjtv.com": [
+      "https://news.google.com/rss/search?q=site:wjtv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wlbt.com": [
+      "https://news.google.com/rss/search?q=site:wlbt.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wlox.com": [
+      "https://news.google.com/rss/search?q=site:wlox.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtok.com": [
+      "https://news.google.com/rss/search?q=site:wtok.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtva.com": [
+      "https://news.google.com/rss/search?q=site:wtva.com&hl=en&gl=US&ceid=US:en"
+    ],
     "yalnews.com": [
       "https://www.yalnews.com/feed/"
+    ],
+    "yazooherald.net": [
+      "https://news.google.com/rss/search?q=site:yazooherald.net&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

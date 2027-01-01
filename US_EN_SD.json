@@ -2,17 +2,41 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "SD",
-  "total_domains": 21,
-  "total_feeds": 23,
+  "total_domains": 84,
+  "total_feeds": 86,
   "feeds": {
+    "397news.com": [
+      "https://news.google.com/rss/search?q=site:397news.com&hl=en&gl=US&ceid=US:en"
+    ],
     "agupdate.com": [
       "http://agupdate.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "amazingmadison.com": [
+      "https://amazingmadison.com/feed/"
+    ],
+    "argusleader.com": [
+      "https://news.google.com/rss/search?q=site:argusleader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bellefourchebeacon.com": [
+      "https://www.bellefourchebeacon.com/feed/"
+    ],
+    "bennettcountyboostersd.com": [
+      "https://www.bennettcountyboostersd.com/rss.xml"
     ],
     "bhpioneer.com": [
       "http://www.bhpioneer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "brandonvalleyjournal.com": [
+      "https://brandonvalleyjournal.com/rss.xml"
+    ],
+    "brookingsradio.com": [
+      "https://www.brookingsradio.com/feed/"
+    ],
     "brookingsregister.com": [
       "https://brookingsregister.com/feed/rss"
+    ],
+    "bur.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:bur.stparchive.com&hl=en&gl=US&ceid=US:en"
     ],
     "capjournal.com": [
       "https://www.capjournal.com/index.rss"
@@ -21,20 +45,122 @@
       "https://chamberlainsun.com/homepage/feed/",
       "https://chamberlainsun.com/feed/"
     ],
+    "clarkcountypublishing.com": [
+      "https://www.clarkcountypublishing.com/feed/"
+    ],
+    "custercountychronicle.com": [
+      "https://custercountychronicle.com/rss.xml"
+    ],
+    "dakotabroadcasting.com": [
+      "https://dakotabroadcasting.com/feed/"
+    ],
+    "dakotafreepress.com": [
+      "https://dakotafreepress.com/feed/"
+    ],
+    "dakotanewsnow.com": [
+      "https://news.google.com/rss/search?q=site:dakotanewsnow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dellsjournal.com": [
+      "https://news.google.com/rss/search?q=site:dellsjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "drgnews.com": [
+      "https://news.google.com/rss/search?q=site:drgnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "etypeservices.com": [
+      "https://news.google.com/rss/search?q=site:etypeservices.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "farmforum.net": [
+      "https://news.google.com/rss/search?q=site:farmforum.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "faulkcountyrecord.com": [
+      "https://www.faulkcountyrecord.com/feed/"
+    ],
+    "frcheraldstar.com": [
+      "https://www.frcheraldstar.com/rss.xml"
+    ],
+    "fre.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:fre.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "freemansd.com": [
+      "https://www.freemansd.com/rss/articles"
+    ],
+    "garretsongazette.com": [
+      "https://www.garretsongazette.com/feed/"
+    ],
+    "gowatertown.net": [
+      "https://news.google.com/rss/search?q=site:gowatertown.net&hl=en&gl=US&ceid=US:en"
+    ],
     "grantcountyreview.com": [
       "https://grantcountyreview.com/rss.xml"
+    ],
+    "hubcityradio.com": [
+      "https://hubcityradio.com/feed/"
+    ],
+    "ipswichtribune.com": [
+      "https://news.google.com/rss/search?q=site:ipswichtribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kbhbradio.com": [
+      "https://kbhbradio.com/feed/"
+    ],
+    "kcountry102.com": [
+      "https://news.google.com/rss/search?q=site:kcountry102.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kelo.com": [
+      "https://news.google.com/rss/search?q=site:kelo.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "keloland.com": [
+      "https://news.google.com/rss/search?q=site:keloland.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kingsburyjournal.com": [
+      "https://news.google.com/rss/search?q=site:kingsburyjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kornradio.com": [
+      "https://news.google.com/rss/search?q=site:kornradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kotaradio.com": [
+      "https://news.google.com/rss/search?q=site:kotaradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kotatv.com": [
+      "https://news.google.com/rss/search?q=site:kotatv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "leadercourier-times.com": [
+      "https://www.leadercourier-times.com/rss.xml"
     ],
     "lennoxnews.com": [
       "https://www.lennoxnews.com/blog-feed.xml"
     ],
+    "lyoncountyreporter.com": [
+      "https://news.google.com/rss/search?q=site:lyoncountyreporter.com&hl=en&gl=US&ceid=US:en"
+    ],
     "madisondailyleader.com": [
       "https://www.madisondailyleader.com/index.rss"
+    ],
+    "marshallcountyjournal.com": [
+      "https://www.marshallcountyjournal.com/rss/articles"
+    ],
+    "minnehahamessenger.com": [
+      "https://news.google.com/rss/search?q=site:minnehahamessenger.com&hl=en&gl=US&ceid=US:en"
     ],
     "mitchellrepublic.com": [
       "https://www.mitchellrepublic.com/index.rss"
     ],
     "moodycountyenterprise.com": [
       "https://www.moodycountyenterprise.com/feed/"
+    ],
+    "mrn.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:mrn.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "myblackhillscountry.com": [
+      "https://myblackhillscountry.com/rss.xml"
+    ],
+    "mykxlg.com": [
+      "https://news.google.com/rss/search?q=site:mykxlg.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ner.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:ner.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newscenter1.tv": [
+      "https://www.newscenter1.tv/index.rss"
     ],
     "onidawatchman.com": [
       "http://www.onidawatchman.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -48,27 +174,90 @@
     "plaintalk.net": [
       "http://www.plaintalk.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "rapidcitydiocese.org": [
+      "https://www.rapidcitydiocese.org/feed/"
+    ],
     "rapidcityjournal.com": [
       "http://rapidcityjournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "ravellettepublications.com": [
+      "https://ravellettepublications.com/rss.xml"
+    ],
     "redfieldpress.com": [
       "https://www.redfieldpress.com/feed/"
+    ],
+    "reporterandfarmer.com": [
+      "https://www.reporterandfarmer.com/rss.xml"
+    ],
+    "sanbornjournal.com": [
+      "https://news.google.com/rss/search?q=site:sanbornjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sdnewswatch.org": [
+      "https://www.sdnewswatch.org/rss/"
+    ],
+    "sdpb.org": [
+      "https://news.google.com/rss/search?q=site:sdpb.org&hl=en&gl=US&ceid=US:en"
     ],
     "sdsucollegian.com": [
       "https://sdsucollegian.com/feed/",
       "https://sdsucollegian.com/feed/atom/"
     ],
+    "sfcatholic.org": [
+      "https://sfcatholic.org/feed/"
+    ],
+    "siouxfalls.business": [
+      "https://siouxfalls.business/feed/"
+    ],
+    "siouxvalleynewsonline.com": [
+      "https://news.google.com/rss/search?q=site:siouxvalleynewsonline.com&hl=en&gl=US&ceid=US:en"
+    ],
     "sissetoncourier.com": [
       "https://sissetoncourier.com/rss.xml"
     ],
+    "southdakotamagazine.com": [
+      "https://southdakotamagazine.com/feed/"
+    ],
     "teaweekly.com": [
       "https://www.teaweekly.com/blog-feed.xml"
+    ],
+    "thebonesteelenterprise.com": [
+      "https://www.thebonesteelenterprise.com/blog-feed.xml"
+    ],
+    "themillerpress.com": [
+      "https://news.google.com/rss/search?q=site:themillerpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thenewera-online.com": [
+      "https://news.google.com/rss/search?q=site:thenewera-online.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thepublicopinion.com": [
+      "https://news.google.com/rss/search?q=site:thepublicopinion.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thewinneradvocate.com": [
+      "https://www.thewinneradvocate.com/rss/articles"
+    ],
+    "timberlakesouthdakota.com": [
+      "https://www.timberlakesouthdakota.com/rss.xml"
+    ],
+    "townandcountryshopper.net": [
+      "https://news.google.com/rss/search?q=site:townandcountryshopper.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "trojan-times.com": [
+      "https://trojan-times.com/feed/"
+    ],
+    "truedakotan.com": [
+      "https://www.truedakotan.com/rss.xml"
+    ],
+    "tsln.com": [
+      "https://www.tsln.com/feed/"
     ],
     "volanteonline.com": [
       "https://volanteonline.com/feed/"
     ],
     "yankton.net": [
       "http://www.yankton.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "ycobserver.com": [
+      "https://news.google.com/rss/search?q=site:ycobserver.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

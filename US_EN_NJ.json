@@ -2,14 +2,47 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "NJ",
-  "total_domains": 22,
-  "total_feeds": 27,
+  "total_domains": 51,
+  "total_feeds": 57,
   "feeds": {
+    "24horasnewspaper.com": [
+      "https://news.google.com/rss/search?q=site:24horasnewspaper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "app.com": [
+      "https://news.google.com/rss/search?q=site:app.com&hl=en&gl=US&ceid=US:en"
+    ],
     "atlanticcityweekly.com": [
       "http://atlanticcityweekly.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "bergen.edu": [
+      "https://bergen.edu/feed/"
+    ],
+    "beverlybee.com": [
+      "https://news.google.com/rss/search?q=site:beverlybee.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "camdencc.edu": [
+      "https://www.camdencc.edu/feed/"
+    ],
     "catholicstarherald.org": [
       "https://catholicstarherald.org/feed/"
+    ],
+    "centraljersey.com": [
+      "https://news.google.com/rss/search?q=site:centraljersey.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "courierpostonline.com": [
+      "https://news.google.com/rss/search?q=site:courierpostonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailyrecord.com": [
+      "https://news.google.com/rss/search?q=site:dailyrecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailytargum.com": [
+      "https://dailytargum.com/xml/feed/firehose.xml"
+    ],
+    "diometuchen.org": [
+      "https://news.google.com/rss/search?q=site:diometuchen.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "drewacorn.com": [
+      "https://news.google.com/rss/search?q=site:drewacorn.com&hl=en&gl=US&ceid=US:en"
     ],
     "elespecialitomk.com": [
       "https://elespecialitomk.com/feed/"
@@ -17,8 +50,17 @@
     "essexnewsdaily.com": [
       "https://essexnewsdaily.com/feed/"
     ],
+    "goleader.com": [
+      "https://www.goleader.com/rss/articles"
+    ],
     "hammontongazette.com": [
       "https://www.hammontongazette.com/blog-feed.xml"
+    ],
+    "hudsonreporter.com": [
+      "https://news.google.com/rss/search?q=site:hudsonreporter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jerseycitymagazine.com": [
+      "https://news.google.com/rss/search?q=site:jerseycitymagazine.com&hl=en&gl=US&ceid=US:en"
     ],
     "jerseyshoreonline.com": [
       "https://www.jerseyshoreonline.com/feed/",
@@ -27,6 +69,9 @@
     "kutower.com": [
       "https://kutower.com/feed/"
     ],
+    "mycentraljersey.com": [
+      "https://news.google.com/rss/search?q=site:mycentraljersey.com&hl=en&gl=US&ceid=US:en"
+    ],
     "newjerseyhills.com": [
       "http://www.newjerseyhills.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
@@ -34,21 +79,57 @@
       "https://njitvector.com/feed/",
       "https://njitvector.com/feed/atom/"
     ],
+    "northjersey.com": [
+      "https://news.google.com/rss/search?q=site:northjersey.com&hl=en&gl=US&ceid=US:en"
+    ],
     "ocnjsentinel.com": [
       "https://ocnjsentinel.com/feed/"
+    ],
+    "ourtownnewspaper.net": [
+      "https://www.ourtownnewspaper.net/feed/"
+    ],
+    "paramuspost.com": [
+      "https://news.google.com/rss/search?q=site:paramuspost.com&hl=en&gl=US&ceid=US:en"
     ],
     "parsippanyfocus.com": [
       "https://parsippanyfocus.com/home/feed/",
       "https://parsippanyfocus.com/feed/"
     ],
+    "phillyburbs.com": [
+      "https://news.google.com/rss/search?q=site:phillyburbs.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "politico.com": [
+      "https://news.google.com/rss/search?q=site:politico.com&hl=en&gl=US&ceid=US:en"
+    ],
     "pressofatlanticcity.com": [
       "http://pressofatlanticcity.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "ramaponews.com": [
+      "https://news.google.com/rss/search?q=site:ramaponews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "rcan.org": [
+      "https://rcan.org/feed/"
+    ],
+    "redbankgreen.com": [
+      "https://news.google.com/rss/search?q=site:redbankgreen.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "riverviewobserver.net": [
+      "https://riverviewobserver.net/feed/"
     ],
     "shorelocalnews.com": [
       "https://shorelocalnews.com/feed/"
     ],
+    "snjtoday.com": [
+      "https://snjtoday.com/feed/"
+    ],
+    "strausnews.com": [
+      "https://news.google.com/rss/search?q=site:strausnews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "theaquarian.com": [
       "https://www.theaquarian.com/feed/"
+    ],
+    "themonmouthjournal.com": [
+      "https://news.google.com/rss/search?q=site:themonmouthjournal.com&hl=en&gl=US&ceid=US:en"
     ],
     "themontclarion.org": [
       "https://themontclarion.org/feed/",
@@ -66,6 +147,13 @@
     "theridernews.com": [
       "https://theridernews.com/feed/",
       "https://theridernews.com/sample-page/feed/"
+    ],
+    "thestute.com": [
+      "https://thestute.com/feed/"
+    ],
+    "thewhitonline.com": [
+      "https://thewhitonline.com/feed/",
+      "https://thewhitonline.com/feed/atom/"
     ],
     "trentonian.com": [
       "https://www.trentonian.com/feed/"

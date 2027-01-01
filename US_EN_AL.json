@@ -2,17 +2,38 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "AL",
-  "total_domains": 35,
-  "total_feeds": 41,
+  "total_domains": 87,
+  "total_feeds": 94,
   "feeds": {
+    "abc3340.com": [
+      "https://news.google.com/rss/search?q=site:abc3340.com&hl=en&gl=US&ceid=US:en"
+    ],
     "advertisergleam.com": [
       "http://www.advertisergleam.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "ala810.com": [
+      "https://news.google.com/rss/search?q=site:ala810.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "alabamagazette.com": [
+      "https://news.google.com/rss/search?q=site:alabamagazette.com&hl=en&gl=US&ceid=US:en"
     ],
     "alabamamessenger.com": [
       "https://www.alabamamessenger.com/feed/"
     ],
+    "alabamaradionetwork.iheart.com": [
+      "https://news.google.com/rss/search?q=site:alabamaradionetwork.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "alreporter.com": [
+      "https://www.alreporter.com/feed"
+    ],
+    "andalusiastarnews.com": [
+      "https://www.andalusiastarnews.com/rss.xml"
+    ],
     "annistonstar.com": [
       "http://www.annistonstar.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "atmoreadvance.com": [
+      "https://www.atmoreadvance.com/rss.xml"
     ],
     "atmorenews.com": [
       "https://atmorenews.com/feed/"
@@ -20,15 +41,42 @@
     "auburnvillager.com": [
       "http://www.auburnvillager.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "aumnibus.weebly.com": [
+      "https://news.google.com/rss/search?q=site:aumnibus.weebly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bhmdiocese.org": [
+      "https://news.google.com/rss/search?q=site:bhmdiocese.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "birminghamnews.net": [
+      "https://news.google.com/rss/search?q=site:birminghamnews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "birminghamstar.com": [
+      "https://news.google.com/rss/search?q=site:birminghamstar.com&hl=en&gl=US&ceid=US:en"
+    ],
     "birminghamtimes.com": [
       "https://www.birminghamtimes.com/home/feed/",
       "https://www.birminghamtimes.com/feed/"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "blountcountian.com": [
+      "https://news.google.com/rss/search?q=site:blountcountian.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "brewtonstandard.com": [
+      "https://www.brewtonstandard.com/rss.xml"
     ],
     "choctawsun.org": [
       "https://www.choctawsun.org/feed/"
     ],
     "citizenofeastalabama.com": [
       "http://www.citizenofeastalabama.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "clantonadvertiser.com": [
+      "https://www.clantonadvertiser.com/rss.xml"
+    ],
+    "cullmantimes.com": [
+      "https://cullmantimes.com/feed/"
     ],
     "cullmantribune.com": [
       "https://www.cullmantribune.com/news-2/feed/",
@@ -40,8 +88,26 @@
     "dothaneagle.com": [
       "http://dothaneagle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "elba-clipper.com": [
+      "https://news.google.com/rss/search?q=site:elba-clipper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fox10tv.com": [
+      "https://news.google.com/rss/search?q=site:fox10tv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "franklinfreepress.net": [
+      "https://news.google.com/rss/search?q=site:franklinfreepress.net&hl=en&gl=US&ceid=US:en"
+    ],
     "gadsdenmessenger.com": [
       "https://gadsdenmessenger.com/feed/"
+    ],
+    "greenecodemocrat.com": [
+      "https://greenecodemocrat.com/feed/"
+    ],
+    "greenvilleadvocate.com": [
+      "https://www.greenvilleadvocate.com/rss.xml"
+    ],
+    "hooversun.com": [
+      "https://hooversun.com/api/rss/content.rss"
     ],
     "jcsentinel.com": [
       "http://jcsentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -56,8 +122,17 @@
       "https://latino-news.com/news/feed/",
       "https://latino-news.com/feed/"
     ],
+    "lowndessignal.com": [
+      "https://www.lowndessignal.com/rss.xml"
+    ],
+    "madisonpike.com": [
+      "https://news.google.com/rss/search?q=site:madisonpike.com&hl=en&gl=US&ceid=US:en"
+    ],
     "monroejournal.com": [
       "https://www.monroejournal.com/feed/"
+    ],
+    "montgomeryadvertiser.com": [
+      "https://news.google.com/rss/search?q=site:montgomeryadvertiser.com&hl=en&gl=US&ceid=US:en"
     ],
     "moultonadvertiser.com": [
       "http://www.moultonadvertiser.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -72,17 +147,42 @@
       "https://mountainvalleynewspaper.com/feed/",
       "https://mountainvalleynewspaper.com/feed/podcast"
     ],
+    "mulletwrapper.net": [
+      "https://mulletwrapper.net/feed/"
+    ],
+    "nasa.gov": [
+      "https://www.nasa.gov/feed/"
+    ],
     "oanow.com": [
       "http://oanow.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "obawebsite.com": [
+      "https://www.obawebsite.com/feed/rss2",
+      "https://www.obawebsite.com/feed/atom"
     ],
     "opelikaobserver.com": [
       "https://opelikaobserver.com/feed/"
     ],
+    "otmj.com": [
+      "https://news.google.com/rss/search?q=site:otmj.com&hl=en&gl=US&ceid=US:en"
+    ],
     "recordjournal.net": [
       "https://www.recordjournal.net/feed/"
     ],
+    "rocketcitynow.com": [
+      "https://www.rocketcitynow.com/feeds/syndication/rss/news"
+    ],
     "sandmountainreporter.com": [
       "http://www.sandmountainreporter.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "selmatimesjournal.com": [
+      "https://www.selmatimesjournal.com/rss.xml"
+    ],
+    "shelbycountyreporter.com": [
+      "https://www.shelbycountyreporter.com/rss.xml"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
     ],
     "thealabamabaptist.org": [
       "https://thealabamabaptist.org/feed/"
@@ -100,6 +200,9 @@
     "thegreenvillestandard.com": [
       "https://www.thegreenvillestandard.com/feed/"
     ],
+    "thehomewoodstar.com": [
+      "https://thehomewoodstar.com/api/rss/content.rss"
+    ],
     "theplanetweekly.com": [
       "https://theplanetweekly.com/feed/",
       "https://theplanetweekly.com/revitaa-pro-2/feed/"
@@ -107,14 +210,68 @@
     "therandolphleader.com": [
       "https://www.therandolphleader.com/feed/"
     ],
+    "thesportsledger.com": [
+      "https://news.google.com/rss/search?q=site:thesportsledger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thetrussvillenews.com": [
+      "https://news.google.com/rss/search?q=site:thetrussvillenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thewilcoxprogressiveera.com": [
+      "https://www.thewilcoxprogressiveera.com/feed/"
+    ],
     "times-journal.com": [
       "http://times-journal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "timesdaily.com": [
       "http://www.timesdaily.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "tricityledger.com": [
+      "https://news.google.com/rss/search?q=site:tricityledger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tropnews.com": [
+      "https://www.tropnews.com/blog-feed.xml"
+    ],
+    "trussvilletribune.com": [
+      "https://www.trussvilletribune.com/feed/"
+    ],
+    "tuscaloosanews.com": [
+      "https://news.google.com/rss/search?q=site:tuscaloosanews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "unionsprings.news": [
       "https://unionsprings.news/rss.xml"
+    ],
+    "valleytimes-news.com": [
+      "https://www.valleytimes-news.com/rss.xml"
+    ],
+    "vestaviavoice.com": [
+      "https://vestaviavoice.com/api/rss/content.rss"
+    ],
+    "villagelivingonline.com": [
+      "https://www.villagelivingonline.com/api/rss/content.rss"
+    ],
+    "waff.com": [
+      "https://news.google.com/rss/search?q=site:waff.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wbhm.org": [
+      "https://news.google.com/rss/search?q=site:wbhm.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "weis990am.com": [
+      "https://news.google.com/rss/search?q=site:weis990am.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "whnt.com": [
+      "https://news.google.com/rss/search?q=site:whnt.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wkrg.com": [
+      "https://news.google.com/rss/search?q=site:wkrg.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wsfa.com": [
+      "https://news.google.com/rss/search?q=site:wsfa.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtvy.com": [
+      "https://news.google.com/rss/search?q=site:wtvy.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wvasfm.org": [
+      "https://news.google.com/rss/search?q=site:wvasfm.org&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

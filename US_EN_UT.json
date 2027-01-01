@@ -2,18 +2,45 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "UT",
-  "total_domains": 18,
-  "total_feeds": 32,
+  "total_domains": 47,
+  "total_feeds": 61,
   "feeds": {
+    "890kdxu.com": [
+      "https://890kdxu.com/feed/"
+    ],
+    "canyoncountryzephyr.com": [
+      "https://www.canyoncountryzephyr.com/feed/"
+    ],
+    "castlecountryradio.com": [
+      "https://www.castlecountryradio.com/feed/"
+    ],
+    "cityweekly.net": [
+      "https://www.cityweekly.net/rss.xml"
+    ],
     "dailyutahchronicle.com": [
       "https://dailyutahchronicle.com/feed/",
       "https://dailyutahchronicle.com/feed/atom/",
       "https://dailyutahchronicle.com/feed/podcast"
     ],
+    "davisclipper.com": [
+      "https://news.google.com/rss/search?q=site:davisclipper.com&hl=en&gl=US&ceid=US:en"
+    ],
     "deseret.com": [
       "https://www.deseret.com/rss/index.xml",
       "https://www.deseret.com/rss/latest.rss",
       "https://www.deseret.com/rss/front-page/index.xml"
+    ],
+    "deseretnews.com": [
+      "https://news.google.com/rss/search?q=site:deseretnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "draperjournal.com": [
+      "https://news.google.com/rss/search?q=site:draperjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fox13now.com": [
+      "https://www.fox13now.com/index.rss"
+    ],
+    "gephardtdaily.com": [
+      "https://news.google.com/rss/search?q=site:gephardtdaily.com&hl=en&gl=US&ceid=US:en"
     ],
     "hjnews.com": [
       "http://www.hjnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -21,11 +48,50 @@
     "ironcountytoday.com": [
       "https://ironcountytoday.com/feed/"
     ],
+    "kcpw.org": [
+      "https://kcpw.org/feed/"
+    ],
+    "knrs.iheart.com": [
+      "https://news.google.com/rss/search?q=site:knrs.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ksl.com": [
+      "https://news.google.com/rss/search?q=site:ksl.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kuer.org": [
+      "https://news.google.com/rss/search?q=site:kuer.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kutv.com": [
+      "https://news.google.com/rss/search?q=site:kutv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "midvalejournal.com": [
+      "https://news.google.com/rss/search?q=site:midvalejournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "moabsunnews.com": [
+      "https://moabsunnews.com/feed/"
+    ],
+    "murrayjournal.com": [
+      "https://news.google.com/rss/search?q=site:murrayjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mysugarhousejournal.com": [
+      "https://news.google.com/rss/search?q=site:mysugarhousejournal.com&hl=en&gl=US&ceid=US:en"
+    ],
     "parkrecord.com": [
       "https://www.parkrecord.com/feed/"
     ],
+    "qsaltlake.com": [
+      "https://qsaltlake.com/feed/"
+    ],
+    "saltlakemagazine.com": [
+      "https://www.saltlakemagazine.com/feed/"
+    ],
+    "sandyjournal.com": [
+      "https://news.google.com/rss/search?q=site:sandyjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
     "sanpetemessenger.com": [
       "https://sanpetemessenger.com/feed/"
+    ],
+    "sentinelnews.net": [
+      "https://sentinelnews.net/rss.xml"
     ],
     "servedaily.com": [
       "https://servedaily.com/feed/"
@@ -46,8 +112,17 @@
       "https://www.sltrib.com/arcio/rss/category/religion/local/",
       "https://www.sltrib.com/arc/outboundfeeds/news/?outputType=xml"
     ],
+    "snowcollegenews.com": [
+      "https://www.snowcollegenews.com/blog-feed.xml"
+    ],
+    "southsaltlakejournal.com": [
+      "https://news.google.com/rss/search?q=site:southsaltlakejournal.com&hl=en&gl=US&ceid=US:en"
+    ],
     "stgeorgeutah.com": [
       "http://www.stgeorgeutah.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "suindependent.com": [
+      "https://news.google.com/rss/search?q=site:suindependent.com&hl=en&gl=US&ceid=US:en"
     ],
     "sunews.net": [
       "https://www.sunews.net/blog-feed.xml"
@@ -63,15 +138,27 @@
       "https://universe.byu.edu/feed/",
       "https://universe.byu.edu/index.rss"
     ],
+    "upr.org": [
+      "https://news.google.com/rss/search?q=site:upr.org&hl=en&gl=US&ceid=US:en"
+    ],
     "usustatesman.com": [
       "https://usustatesman.com/home/feed/",
       "https://usustatesman.com/feed/"
+    ],
+    "utah.statenews.net": [
+      "https://news.google.com/rss/search?q=site:utah.statenews.net&hl=en&gl=US&ceid=US:en"
     ],
     "utahpress.com": [
       "https://utahpress.com/feed/"
     ],
     "uvureview.com": [
       "https://www.uvureview.com/feed/"
+    ],
+    "wasatchwave.com": [
+      "https://news.google.com/rss/search?q=site:wasatchwave.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "westjordanjournal.com": [
+      "https://news.google.com/rss/search?q=site:westjordanjournal.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

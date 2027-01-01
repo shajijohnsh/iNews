@@ -1,8 +1,8 @@
 {
   "country_code": "TW",
   "language_code": "ZH",
-  "total_domains": 116,
-  "total_feeds": 217,
+  "total_domains": 122,
+  "total_feeds": 224,
   "feeds": {
     "4gamers.com.tw": [
       "https://www.4gamers.com.tw/rss/latest-news"
@@ -23,6 +23,9 @@
     "cio.com.tw": [
       "https://www.cio.com.tw/feed/"
     ],
+    "city.udn.com": [
+      "https://news.google.com/rss/search?q=site:city.udn.com&hl=zh&gl=TW&ceid=TW:zh"
+    ],
     "civilmedia.tw": [
       "https://www.civilmedia.tw/feed",
       "https://www.civilmedia.tw/%E9%A6%96%E9%A0%81/feed"
@@ -35,6 +38,9 @@
     ],
     "ctee.com.tw": [
       "https://ctee.com.tw/feed"
+    ],
+    "cts.com.tw": [
+      "https://news.google.com/rss/search?q=site:cts.com.tw&hl=zh&gl=TW&ceid=TW:zh"
     ],
     "digitimes.com.tw": [
       "https://www.digitimes.com.tw/tech/rss/xml/xmlrss_30_22.xml",
@@ -68,6 +74,9 @@
     ],
     "focusnews.com.tw": [
       "https://focusnews.com.tw/feed/"
+    ],
+    "ftv.com.tw": [
+      "https://news.google.com/rss/search?q=site:ftv.com.tw&hl=zh&gl=TW&ceid=TW:zh"
     ],
     "gnn.gamer.com.tw": [
       "https://gnn.gamer.com.tw/rss.xml",
@@ -110,8 +119,15 @@
     "jazznews.com.tw": [
       "https://jazznews.com.tw/feed/"
     ],
+    "ksnews.com.tw": [
+      "https://www.ksnews.com.tw/feed"
+    ],
     "limedia.tw": [
       "https://www.limedia.tw/feed/"
+    ],
+    "ltn.com.tw": [
+      "https://news.ltn.com.tw/rss/all.xml",
+      "https://news.ltn.com.tw/rss/politics.xml"
     ],
     "mimihan.tw": [
       "https://mimihan.tw/feed/"
@@ -238,6 +254,9 @@
     ],
     "travel.ettoday.net": [
       "https://feeds.feedburner.com/ettoday/travel"
+    ],
+    "udn.com": [
+      "https://udn.com/news/rssfeed/"
     ],
     "upmedia.mg": [
       "https://www.upmedia.mg/createRSS.php?Type=2",

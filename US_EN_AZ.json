@@ -2,20 +2,105 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "AZ",
-  "total_domains": 34,
-  "total_feeds": 39,
+  "total_domains": 101,
+  "total_feeds": 108,
   "feeds": {
+    "12news.com": [
+      "https://www.12news.com/feeds/syndication/rss/news"
+    ],
+    "abc15.com": [
+      "https://www.abc15.com/index.rss"
+    ],
+    "aerotechnews.com": [
+      "https://www.aerotechnews.com/feed/"
+    ],
+    "arcadianews.com": [
+      "https://news.google.com/rss/search?q=site:arcadianews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "arizonadailyindependent.com": [
+      "https://arizonadailyindependent.com/feed/"
+    ],
+    "arizonaherald.com": [
+      "https://news.google.com/rss/search?q=site:arizonaherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "asianamericantimes.us": [
+      "https://news.google.com/rss/search?q=site:asianamericantimes.us&hl=en&gl=US&ceid=US:en"
+    ],
+    "asiatodayaz.com": [
+      "https://asiatodayaz.com/feed/",
+      "https://asiatodayaz.com/web-stories/feed/"
+    ],
+    "azbilingual.com": [
+      "https://azbilingual.com/feed/"
+    ],
+    "azcapitoltimes.com": [
+      "https://azcapitoltimes.com/feed/"
+    ],
+    "azcentral.com": [
+      "https://news.google.com/rss/search?q=site:azcentral.com&hl=en&gl=US&ceid=US:en"
+    ],
     "azdailysun.com": [
       "http://azdailysun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "azfamily.com": [
+      "https://news.google.com/rss/search?q=site:azfamily.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "azfilamjournal.net": [
+      "https://azfilamjournal.net/feed/"
+    ],
+    "azfreepress.com": [
+      "https://news.google.com/rss/search?q=site:azfreepress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "azjewishpost.com": [
+      "https://azjewishpost.com/feed/"
+    ],
+    "azjournal.com": [
+      "https://news.google.com/rss/search?q=site:azjournal.com&hl=en&gl=US&ceid=US:en"
     ],
     "azmedia.org": [
       "https://azmedia.org/feed/"
     ],
+    "azmirror.com": [
+      "https://news.google.com/rss/search?q=site:azmirror.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "azpbs.org": [
+      "https://news.google.com/rss/search?q=site:azpbs.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "azpm.org": [
+      "https://news.google.com/rss/search?q=site:azpm.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "buckeyevalleynews.net": [
+      "https://news.google.com/rss/search?q=site:buckeyevalleynews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "caccactus.com": [
+      "https://caccactus.com/rss.xml"
+    ],
+    "catholicsun.org": [
+      "https://www.catholicsun.org/feed/"
+    ],
     "chandlernews.com": [
       "http://www.chandlernews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "copperarea.com": [
+      "https://news.google.com/rss/search?q=site:copperarea.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "coppercountrynews.com": [
+      "https://news.google.com/rss/search?q=site:coppercountrynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cronkitenewsonline.com": [
+      "https://news.google.com/rss/search?q=site:cronkitenewsonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailyterritorial.com": [
+      "https://news.google.com/rss/search?q=site:dailyterritorial.com&hl=en&gl=US&ceid=US:en"
+    ],
     "dcourier.com": [
       "http://www.dcourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "downtowndevil.com": [
+      "https://downtowndevil.com/feed/"
     ],
     "eacourier.com": [
       "http://www.eacourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -23,8 +108,20 @@
     "eastvalleytribune.com": [
       "http://www.eastvalleytribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "echomag.com": [
+      "https://echomag.com/feed/"
+    ],
+    "edjmc.com": [
+      "https://news.google.com/rss/search?q=site:edjmc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fhtimes.com": [
+      "https://news.google.com/rss/search?q=site:fhtimes.com&hl=en&gl=US&ceid=US:en"
+    ],
     "flagstaffbusinessnews.com": [
       "https://www.flagstaffbusinessnews.com/feed/"
+    ],
+    "glendaledailyplanet.com": [
+      "https://news.google.com/rss/search?q=site:glendaledailyplanet.com&hl=en&gl=US&ceid=US:en"
     ],
     "glendalestar.com": [
       "http://www.glendalestar.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -38,6 +135,9 @@
     "inmaricopa.com": [
       "https://inmaricopa.com/feed/"
     ],
+    "italk1067.com": [
+      "https://italk1067.com/feed/"
+    ],
     "jackcentral.org": [
       "http://www.jackcentral.org/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
@@ -45,26 +145,78 @@
       "https://journalaz.com/home/feed/",
       "https://journalaz.com/feed/"
     ],
+    "kawc.org": [
+      "https://news.google.com/rss/search?q=site:kawc.org&hl=en&gl=US&ceid=US:en"
+    ],
     "kdminer.com": [
       "http://www.kdminer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "kfyi.com": [
+      "https://news.google.com/rss/search?q=site:kfyi.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kjzz.org": [
+      "https://news.google.com/rss/search?q=site:kjzz.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "knau.org": [
+      "https://news.google.com/rss/search?q=site:knau.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "koreanaztimes.com": [
+      "https://news.google.com/rss/search?q=site:koreanaztimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ktar.com": [
+      "https://news.google.com/rss/search?q=site:ktar.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lakepowellchronicle.com": [
+      "https://news.google.com/rss/search?q=site:lakepowellchronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lonesomevalleynewspaper.com": [
+      "https://news.google.com/rss/search?q=site:lonesomevalleynewspaper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mesalegend.com": [
+      "https://mesalegend.com/feed/"
     ],
     "mohavedailynews.com": [
       "http://www.mohavedailynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "myadking.com": [
+      "https://news.google.com/rss/search?q=site:myadking.com&hl=en&gl=US&ceid=US:en"
+    ],
     "myheraldreview.com": [
       "http://www.myheraldreview.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "nevalleynews.org": [
+      "https://nevalleynews.org/feed/",
+      "https://nevalleynews.org/feed/atom/"
     ],
     "nhonews.com": [
       "http://www.nhonews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "northcentralnews.net": [
+      "https://northcentralnews.net/feed/"
+    ],
+    "ourtownbhc.com": [
+      "https://news.google.com/rss/search?q=site:ourtownbhc.com&hl=en&gl=US&ceid=US:en"
+    ],
     "paysonroundup.com": [
       "http://www.paysonroundup.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "pebblecreekpost.com": [
+      "https://pebblecreekpost.com/feed/"
     ],
     "peoriatimes.com": [
       "http://www.peoriatimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "phoenixmag.com": [
+      "https://www.phoenixmag.com/feed/"
+    ],
+    "phoenixnewtimes.com": [
+      "https://www.phoenixnewtimes.com/feed/"
+    ],
     "pinalcentral.com": [
       "http://www.pinalcentral.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "prescottenews.com": [
+      "https://news.google.com/rss/search?q=site:prescottenews.com&hl=en&gl=US&ceid=US:en"
     ],
     "pvvt.com": [
       "http://www.pvvt.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -72,20 +224,56 @@
     "quailcreekcrossing.com": [
       "https://quailcreekcrossing.com/feed/"
     ],
+    "recycler.com": [
+      "https://news.google.com/rss/search?q=site:recycler.com&hl=en&gl=US&ceid=US:en"
+    ],
     "redrocknews.com": [
       "https://www.redrocknews.com/feed/"
     ],
     "robsonranchviews.com": [
       "https://robsonranchviews.com/feed/"
     ],
+    "saddlebrookeprogress.com": [
+      "https://saddlebrookeprogress.com/feed/"
+    ],
+    "santanvalley.com": [
+      "https://news.google.com/rss/search?q=site:santanvalley.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "scottsdale.org": [
+      "https://news.google.com/rss/search?q=site:scottsdale.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "sedona.biz": [
+      "https://news.google.com/rss/search?q=site:sedona.biz&hl=en&gl=US&ceid=US:en"
+    ],
+    "silverbelt.com": [
+      "https://news.google.com/rss/search?q=site:silverbelt.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "srpmic-nsn.gov": [
+      "https://news.google.com/rss/search?q=site:srpmic-nsn.gov&hl=en&gl=US&ceid=US:en"
+    ],
     "sunbirdnews.com": [
       "https://sunbirdnews.com/feed/"
+    ],
+    "sunlakessplash.com": [
+      "https://sunlakessplash.com/feed/"
     ],
     "thebisbeeobserver.com": [
       "https://thebisbeeobserver.com/feed/"
     ],
     "thefoothillsfocus.com": [
       "http://www.thefoothillsfocus.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "thepinewoodnews.com": [
+      "https://www.thepinewoodnews.com/blog-feed.xml"
+    ],
+    "thetombstonenews.com": [
+      "https://news.google.com/rss/search?q=site:thetombstonenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tombstonetimes.com": [
+      "https://news.google.com/rss/search?q=site:tombstonetimes.com&hl=en&gl=US&ceid=US:en"
     ],
     "tucson.com": [
       "https://tucson.com/search/?f=rss&t=article&c=news%2Flocal&l=50&s=start_time&sd=desc",
@@ -95,6 +283,12 @@
     ],
     "tucsonlocalmedia.com": [
       "http://www.tucsonlocalmedia.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "tucsonpost.com": [
+      "https://news.google.com/rss/search?q=site:tucsonpost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "univision.com": [
+      "https://news.google.com/rss/search?q=site:univision.com&hl=es-419&gl=US&ceid=US:es"
     ],
     "verdenews.com": [
       "http://www.verdenews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -108,6 +302,15 @@
     "wildcat.arizona.edu": [
       "https://wildcat.arizona.edu/feed/",
       "https://wildcat.arizona.edu/feed/atom/"
+    ],
+    "willcoxrangenews.com": [
+      "https://news.google.com/rss/search?q=site:willcoxrangenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wittmannemergencyalerts.org": [
+      "https://wittmannemergencyalerts.org/feed/"
+    ],
+    "yourtvfamily.com": [
+      "https://news.google.com/rss/search?q=site:yourtvfamily.com&hl=en&gl=US&ceid=US:en"
     ],
     "yumasun.com": [
       "http://www.yumasun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

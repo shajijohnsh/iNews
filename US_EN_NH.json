@@ -2,11 +2,17 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "NH",
-  "total_domains": 15,
-  "total_feeds": 15,
+  "total_domains": 26,
+  "total_feeds": 26,
   "feeds": {
     "carriagetownenews.com": [
       "http://www.carriagetownenews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "colebrookchronicle.weebly.com": [
+      "https://news.google.com/rss/search?q=site:colebrookchronicle.weebly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "concordmonitor.com": [
+      "https://news.google.com/rss/search?q=site:concordmonitor.com&hl=en&gl=US&ceid=US:en"
     ],
     "conwaydailysun.com": [
       "http://www.conwaydailysun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -16,6 +22,9 @@
     ],
     "derrynews.com": [
       "http://www.derrynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "fosters.com": [
+      "https://news.google.com/rss/search?q=site:fosters.com&hl=en&gl=US&ceid=US:en"
     ],
     "hippopress.com": [
       "https://hippopress.com/feed/"
@@ -29,8 +38,14 @@
     "laconiadailysun.com": [
       "http://www.laconiadailysun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "ledgertranscript.com": [
+      "https://ledgertranscript.com/feed/"
+    ],
     "londonderrytimes.net": [
       "https://londonderrytimes.net/feed/"
+    ],
+    "manchestertv.org": [
+      "https://news.google.com/rss/search?q=site:manchestertv.org&hl=en&gl=US&ceid=US:en"
     ],
     "nhbr.com": [
       "https://www.nhbr.com/feed/"
@@ -38,17 +53,35 @@
     "nhgazette.com": [
       "https://www.nhgazette.com/feed/"
     ],
+    "nhjournal.com": [
+      "https://news.google.com/rss/search?q=site:nhjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
     "raymondareanews.com": [
       "https://raymondareanews.com/feed/"
     ],
+    "rochesternhnews.net": [
+      "https://news.google.com/rss/search?q=site:rochesternhnews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "seacoastonline.com": [
+      "https://news.google.com/rss/search?q=site:seacoastonline.com&hl=en&gl=US&ceid=US:en"
+    ],
     "theconcordinsider.com": [
       "https://www.theconcordinsider.com/feed/"
+    ],
+    "thedartmouth.com": [
+      "https://news.google.com/rss/search?q=site:thedartmouth.com&hl=en&gl=US&ceid=US:en"
     ],
     "unionleader.com": [
       "http://www.unionleader.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "vnews.com": [
       "https://vnews.com/feed/"
+    ],
+    "weirs.com": [
+      "https://weirs.com/feed/"
+    ],
+    "wntk.com": [
+      "https://news.google.com/rss/search?q=site:wntk.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

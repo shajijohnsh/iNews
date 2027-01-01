@@ -2,19 +2,90 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "DC",
-  "total_domains": 8,
-  "total_feeds": 18,
+  "total_domains": 43,
+  "total_feeds": 56,
   "feeds": {
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "capitolhillcorner.org": [
+      "https://capitolhillcorner.org/feed/"
+    ],
+    "congressheightsontherise.com": [
+      "https://news.google.com/rss/search?q=site:congressheightsontherise.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cuatower.com": [
+      "https://cuatower.com/feed/"
+    ],
     "currentnewspapers.com": [
       "https://currentnewspapers.com/home-5/feed/",
       "https://currentnewspapers.com/feed/"
     ],
+    "dcmilitary.com": [
+      "https://news.google.com/rss/search?q=site:dcmilitary.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dcspotlight.com": [
+      "https://dcspotlight.com/feed/"
+    ],
+    "districtfray.com": [
+      "https://news.google.com/rss/search?q=site:districtfray.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dwlr.com": [
+      "https://news.google.com/rss/search?q=site:dwlr.com&hl=en&gl=US&ceid=US:en"
+    ],
     "eltiempolatino.com": [
       "https://eltiempolatino.com/rss/"
+    ],
+    "fox5dc.com": [
+      "https://www.fox5dc.com/rss.xml",
+      "https://www.fox5dc.com/rss/category/news"
+    ],
+    "georgetowner.com": [
+      "https://news.google.com/rss/search?q=site:georgetowner.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "georgetownmetropolitan.com": [
+      "https://georgetownmetropolitan.com/feed/"
+    ],
+    "georgetownvoice.com": [
+      "https://news.google.com/rss/search?q=site:georgetownvoice.com&hl=en&gl=US&ceid=US:en"
     ],
     "gwhatchet.com": [
       "https://gwhatchet.com/feed/",
       "https://gwhatchet.com/feed/atom/"
+    ],
+    "hillrag.com": [
+      "https://www.hillrag.com/feed/"
+    ],
+    "metroweekly.com": [
+      "https://www.metroweekly.com/feed/",
+      "https://www.metroweekly.com/feed/atom/"
+    ],
+    "midcitydcnews.com": [
+      "https://midcitydcnews.com/feed/"
+    ],
+    "nbcwashington.com": [
+      "https://www.nbcwashington.com/?rss=y"
+    ],
+    "petworthnews.org": [
+      "http://feeds.feedburner.com/PetworthNews"
+    ],
+    "politico.com": [
+      "https://news.google.com/rss/search?q=site:politico.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "rollcall.com": [
+      "https://news.google.com/rss/search?q=site:rollcall.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thebeaconnewspapers.com": [
+      "https://www.thebeaconnewspapers.com/feed/"
+    ],
+    "thedcline.org": [
+      "https://news.google.com/rss/search?q=site:thedcline.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "theeagleonline.com": [
+      "https://news.google.com/rss/search?q=site:theeagleonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thegeorgetowndish.com": [
+      "https://news.google.com/rss/search?q=site:thegeorgetowndish.com&hl=en&gl=US&ceid=US:en"
     ],
     "thehill.com": [
       "https://thehill.com/homenews/campaign/feed/",
@@ -26,6 +97,9 @@
       "https://thehill.com/opinion/congress-blog/homeland-security/feed/",
       "https://thehill.com/business/budget/feed/"
     ],
+    "thehillishome.com": [
+      "https://thehillishome.com/feed/"
+    ],
     "thehilltoponline.com": [
       "https://thehilltoponline.com/feed/"
     ],
@@ -33,11 +107,45 @@
       "https://thehoya.com/feed/",
       "https://thehoya.com/feed/atom/"
     ],
+    "thesouthwester.com": [
+      "https://news.google.com/rss/search?q=site:thesouthwester.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wamu.org": [
+      "https://news.google.com/rss/search?q=site:wamu.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "washdiplomat.com": [
+      "https://news.google.com/rss/search?q=site:washdiplomat.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "washingtonblade.com": [
+      "https://www.washingtonblade.com/feed/"
+    ],
     "washingtoncitypaper.com": [
       "https://washingtoncitypaper.com/feed/"
     ],
     "washingtonhispanic.com": [
       "https://washingtonhispanic.com/rss.xml.php"
+    ],
+    "washingtonian.com": [
+      "https://news.google.com/rss/search?q=site:washingtonian.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "washingtoninformer.com": [
+      "https://www.washingtoninformer.com/feed/"
+    ],
+    "washingtonlife.com": [
+      "https://washingtonlife.com/feed/",
+      "https://washingtonlife.com/feed/atom/"
+    ],
+    "wjla.com": [
+      "https://news.google.com/rss/search?q=site:wjla.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wmal.com": [
+      "https://news.google.com/rss/search?q=site:wmal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtop.com": [
+      "https://wtop.com/feed/"
+    ],
+    "wusa9.com": [
+      "https://www.wusa9.com/feeds/syndication/rss/news"
     ]
   }
 }

@@ -2,18 +2,45 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "OR",
-  "total_domains": 28,
-  "total_feeds": 35,
+  "total_domains": 81,
+  "total_feeds": 88,
   "feeds": {
     "argusobserver.com": [
       "http://www.argusobserver.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "bakercityherald.com": [
+      "https://bakercityherald.com/feed/"
+    ],
+    "bendbulletin.com": [
+      "https://bendbulletin.com/feed/"
+    ],
     "bendsource.com": [
       "https://www.bendsource.com/feed/"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "bluemountaineagle.com": [
+      "https://bluemountaineagle.com/feed/"
+    ],
+    "blueoregon.com": [
+      "https://www.blueoregon.com/feeds/latest/"
+    ],
+    "capitalpress.com": [
+      "https://capitalpress.com/feed/"
     ],
     "cascadebusnews.com": [
       "https://cascadebusnews.com/home-test/feed/",
       "https://cascadebusnews.com/feed/"
+    ],
+    "cascadepolicy.org": [
+      "https://cascadepolicy.org/feed/"
+    ],
+    "catholicsentinel.org": [
+      "https://news.google.com/rss/search?q=site:catholicsentinel.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "centraloregonian.com": [
+      "https://centraloregonian.com/feed/"
     ],
     "cgsentinel.com": [
       "http://www.cgsentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -21,8 +48,14 @@
     "columbiagorgenews.com": [
       "http://www.columbiagorgenews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "currycountyreporter.com": [
+      "https://news.google.com/rss/search?q=site:currycountyreporter.com&hl=en&gl=US&ceid=US:en"
+    ],
     "currypilot.com": [
       "http://www.currypilot.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "dailyastorian.com": [
+      "https://dailyastorian.com/feed/"
     ],
     "dailybaro.orangemedianetwork.com": [
       "https://dailybaro.orangemedianetwork.com/feed/",
@@ -32,8 +65,20 @@
       "https://dailyemerald.com/feed/",
       "https://dailyemerald.com/feed/atom/"
     ],
+    "dailytidings.com": [
+      "https://www.dailytidings.com/feed/"
+    ],
     "democratherald.com": [
       "http://democratherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "djcoregon.com": [
+      "https://djcoregon.com/feed/"
+    ],
+    "eastoregonian.com": [
+      "https://eastoregonian.com/feed/"
+    ],
+    "eouvoice.com": [
+      "https://eouvoice.com/feed/"
     ],
     "eugeneweekly.com": [
       "https://eugeneweekly.com/feed/",
@@ -42,11 +87,41 @@
     "gazettetimes.com": [
       "http://gazettetimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "grandronde.org": [
+      "https://news.google.com/rss/search?q=site:grandronde.org&hl=en&gl=US&ceid=US:en"
+    ],
     "heraldandnews.com": [
       "http://www.heraldandnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "hermistonherald.com": [
+      "https://hermistonherald.com/feed/"
+    ],
+    "kajo.com": [
+      "https://news.google.com/rss/search?q=site:kajo.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kast1370.com": [
+      "https://news.google.com/rss/search?q=site:kast1370.com&hl=en&gl=US&ceid=US:en"
+    ],
     "keizertimes.com": [
       "https://www.keizertimes.com/feed/"
+    ],
+    "knptam.com": [
+      "https://news.google.com/rss/search?q=site:knptam.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kobi5.com": [
+      "https://news.google.com/rss/search?q=site:kobi5.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ktvl.com": [
+      "https://news.google.com/rss/search?q=site:ktvl.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ktvz.com": [
+      "https://ktvz.com/feed/"
+    ],
+    "kxl.com": [
+      "https://news.google.com/rss/search?q=site:kxl.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lagrandeobserver.com": [
+      "https://lagrandeobserver.com/feed/"
     ],
     "lakecountyexam.com": [
       "http://www.lakecountyexam.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -54,11 +129,50 @@
     "lcctorch.com": [
       "https://lcctorch.com/feed/"
     ],
+    "linfield.edu": [
+      "https://news.google.com/rss/search?q=site:linfield.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "madraspioneer.com": [
+      "https://madraspioneer.com/feed/"
+    ],
+    "malheurenterprise.com": [
+      "https://news.google.com/rss/search?q=site:malheurenterprise.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mckenzieriverreflectionsnewspaper.com": [
+      "https://www.mckenzieriverreflectionsnewspaper.com/feed/"
+    ],
+    "mountaintimesoregon.com": [
+      "https://www.mountaintimesoregon.com/rss/"
+    ],
+    "myrtlepointherald.com": [
+      "https://news.google.com/rss/search?q=site:myrtlepointherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newberggraphic.com": [
+      "https://newberggraphic.com/feed/"
+    ],
     "newportnewstimes.com": [
       "http://www.newportnewstimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "newsradiocentraloregon.com": [
+      "https://news.google.com/rss/search?q=site:newsradiocentraloregon.com&hl=en&gl=US&ceid=US:en"
+    ],
     "nrtoday.com": [
       "http://www.nrtoday.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "nwexaminer.com": [
+      "https://nwexaminer.com/feed"
+    ],
+    "opb.org": [
+      "https://news.google.com/rss/search?q=site:opb.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "oregon.statenews.net": [
+      "https://news.google.com/rss/search?q=site:oregon.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "oregoncommentator.com": [
+      "https://news.google.com/rss/search?q=site:oregoncommentator.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "oregonlive.com": [
+      "https://www.oregonlive.com/arc/outboundfeeds/rss/?outputType=xml"
     ],
     "orenews.com": [
       "https://orenews.com/index.php?rss=Article",
@@ -66,14 +180,44 @@
       "https://orenews.com/index.php?rss=Article%2Ccat-foundtion",
       "https://orenews.com/index.php?rss=Article%2Ccat-about"
     ],
+    "ourtownlive.com": [
+      "https://news.google.com/rss/search?q=site:ourtownlive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "pacindex.com": [
       "https://pacindex.com/feed/"
     ],
     "polkio.com": [
       "http://www.polkio.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "portlandmercury.com": [
+      "https://www.portlandmercury.com/feed/"
+    ],
+    "portlandobserver.com": [
+      "https://www.portlandobserver.com/blog-feed.xml"
+    ],
+    "portlandtribune.com": [
+      "https://portlandtribune.com/feed/"
+    ],
+    "positivelyentertainment.com": [
+      "https://news.google.com/rss/search?q=site:positivelyentertainment.com&hl=en&gl=US&ceid=US:en"
+    ],
     "rogueriverpress.com": [
       "https://www.rogueriverpress.com/feed/"
+    ],
+    "salemreporter.com": [
+      "https://www.salemreporter.com/feed/"
+    ],
+    "seasidesignal.com": [
+      "https://seasidesignal.com/feed/"
+    ],
+    "siskiyou.sou.edu": [
+      "https://siskiyou.sou.edu/feed/"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "southeastexaminer.com": [
+      "https://www.southeastexaminer.com/feed/"
     ],
     "sweethomenews.com": [
       "https://www.sweethomenews.com/feed/"
@@ -93,8 +237,23 @@
     "tillamookheadlightherald.com": [
       "http://www.tillamookheadlightherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "wallowa.com": [
+      "https://wallowa.com/feed/"
+    ],
     "willamettecollegian.com": [
       "https://www.willamettecollegian.com/blog-feed.xml"
+    ],
+    "wilsonvillespokesman.com": [
+      "https://wilsonvillespokesman.com/feed/"
+    ],
+    "woodburnindependent.com": [
+      "https://woodburnindependent.com/feed/"
+    ],
+    "wsnews.org": [
+      "https://wsnews.org/feed/"
+    ],
+    "wweek.com": [
+      "https://news.google.com/rss/search?q=site:wweek.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

@@ -2,8 +2,8 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "NE",
-  "total_domains": 35,
-  "total_feeds": 36,
+  "total_domains": 40,
+  "total_feeds": 42,
   "feeds": {
     "agupdate.com": [
       "http://agupdate.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -41,6 +41,9 @@
     "elginreview.com": [
       "https://elginreview.com/feed/"
     ],
+    "enterprisepub.com": [
+      "https://news.google.com/rss/search?q=site:enterprisepub.com&hl=en&gl=US&ceid=US:en"
+    ],
     "fcjournal.net": [
       "https://fcjournal.net/feed/"
     ],
@@ -49,6 +52,9 @@
     ],
     "granttribune.com": [
       "https://www.granttribune.com/rss.xml"
+    ],
+    "hartington.net": [
+      "https://www.hartington.net/rss/articles"
     ],
     "hastingstribune.com": [
       "https://www.hastingstribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -68,6 +74,9 @@
     "lexch.com": [
       "http://lexch.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "mccookgazette.com": [
+      "https://www.mccookgazette.com/rss.xml"
+    ],
     "nebpress.com": [
       "https://nebpress.com/feed/"
     ],
@@ -85,6 +94,13 @@
     ],
     "starherald.com": [
       "http://starherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "superiorne.com": [
+      "https://news.google.com/rss/search?q=site:superiorne.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thefencepost.com": [
+      "https://www.thefencepost.com/feed/",
+      "https://www.thefencepost.com/feed/?_=1798767240"
     ],
     "theindependent.com": [
       "http://theindependent.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"

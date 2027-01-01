@@ -2,22 +2,86 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "FL",
-  "total_domains": 14,
-  "total_feeds": 16,
+  "total_domains": 156,
+  "total_feeds": 163,
   "feeds": {
+    "abc-7.com": [
+      "https://news.google.com/rss/search?q=site:abc-7.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "abcactionnews.com": [
+      "https://news.google.com/rss/search?q=site:abcactionnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "accentontampabay.com": [
+      "https://news.google.com/rss/search?q=site:accentontampabay.com&hl=en&gl=US&ceid=US:en"
+    ],
     "alachuacountytoday.com": [
       "https://alachuacountytoday.com/feed/"
+    ],
+    "aldiatoday.com": [
+      "https://news.google.com/rss/search?q=site:aldiatoday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "alligator.org": [
+      "https://news.google.com/rss/search?q=site:alligator.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "americateve.com": [
+      "https://news.google.com/rss/search?q=site:americateve.com&hl=en&gl=US&ceid=US:en"
     ],
     "amisun.com": [
       "https://amisun.com/feed/"
     ],
+    "aroundosceola.com": [
+      "https://www.aroundosceola.com/rss.xml"
+    ],
+    "bakercountypress.com": [
+      "https://bakercountypress.com/feed/"
+    ],
+    "ballingerpublishing.com": [
+      "https://ballingerpublishing.com/feed/"
+    ],
     "bctelegraph.com": [
       "https://bctelegraph.com/feed/"
+    ],
+    "beachlifefl.com": [
+      "https://beachlifefl.com/rss.xml"
+    ],
+    "biscaynetimes.com": [
+      "https://www.biscaynetimes.com/api/rss/content.rss"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "bocabeacon.com": [
+      "https://bocabeacon.com/feed/"
+    ],
+    "bocamag.com": [
+      "https://www.bocamag.com/feed/"
+    ],
+    "browardpalmbeach.com": [
+      "https://www.browardpalmbeach.com/feed/"
     ],
     "businessobserverfl.com": [
       "https://www.businessobserverfl.com/article/rss/all/all",
       "https://www.businessobserverfl.com/rss/headlines/all/",
       "https://www.businessobserverfl.com/article/rss/business-observer/industry-insights"
+    ],
+    "caribbeannationalweekly.com": [
+      "https://news.google.com/rss/search?q=site:caribbeannationalweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "caribbeantoday.com": [
+      "https://news.google.com/rss/search?q=site:caribbeantoday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cbs12.com": [
+      "https://news.google.com/rss/search?q=site:cbs12.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cedarkeybeacon.com": [
+      "https://www.cedarkeybeacon.com/rss.xml"
+    ],
+    "cedarkeynews.com": [
+      "https://cedarkeynews.com/index.php?format=feed&type=rss",
+      "https://cedarkeynews.com/index.php?format=feed&type=atom"
+    ],
+    "chieflandcitizen.com": [
+      "https://chieflandcitizen.com/feed/"
     ],
     "chipleybugle.com": [
       "https://chipleybugle.com/feed/"
@@ -25,29 +89,396 @@
     "chronicleonline.com": [
       "http://www.chronicleonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "claytoday.biz": [
+      "https://news.google.com/rss/search?q=site:claytoday.biz&hl=en&gl=US&ceid=US:en"
+    ],
+    "clickorlando.com": [
+      "https://news.google.com/rss/search?q=site:clickorlando.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cltampa.com": [
+      "https://www.cltampa.com/feed/"
+    ],
+    "cnic.navy.mil": [
+      "https://news.google.com/rss/search?q=site:cnic.navy.mil&hl=en&gl=US&ceid=US:en"
+    ],
+    "columbiacountyobserver.com": [
+      "https://news.google.com/rss/search?q=site:columbiacountyobserver.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "coralsprings.com": [
+      "https://coralsprings.com/feed/"
+    ],
     "crestviewbulletin.com": [
       "https://crestviewbulletin.com/feed/"
+    ],
+    "dailycommercial.com": [
+      "https://news.google.com/rss/search?q=site:dailycommercial.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "defuniakherald.com": [
+      "https://www.defuniakherald.com/feed/"
     ],
     "dothaneagle.com": [
       "http://dothaneagle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "eaglenews.org": [
+      "https://eaglenews.org/feed/",
+      "https://eaglenews.org/feed/atom/"
+    ],
+    "elcolusa.com": [
+      "https://news.google.com/rss/search?q=site:elcolusa.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "englewoodreview.com": [
+      "https://englewoodreview.com/feed/"
+    ],
+    "fbnewsleader.com": [
+      "https://www.fbnewsleader.com/rss.xml"
+    ],
+    "flanews.com": [
+      "https://www.flanews.com/feed/",
+      "https://www.flanews.com/feed/atom/"
+    ],
+    "florida.statenews.net": [
+      "https://news.google.com/rss/search?q=site:florida.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "floridaphoenix.com": [
+      "https://news.google.com/rss/search?q=site:floridaphoenix.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "floridastatesman.com": [
+      "https://news.google.com/rss/search?q=site:floridastatesman.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "floridatrend.com": [
+      "https://news.google.com/rss/search?q=site:floridatrend.com&hl=en&gl=US&ceid=US:en"
+    ],
     "flpress.com": [
       "https://flpress.com/feed/"
+    ],
+    "flsentinel.com": [
+      "https://news.google.com/rss/search?q=site:flsentinel.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "flsentry.com": [
+      "https://news.google.com/rss/search?q=site:flsentry.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "folioweekly.com": [
+      "https://folioweekly.com/feed/"
+    ],
+    "fortmyersbeach.news": [
+      "https://news.google.com/rss/search?q=site:fortmyersbeach.news&hl=en&gl=US&ceid=US:en"
+    ],
+    "fsunews.com": [
+      "https://news.google.com/rss/search?q=site:fsunews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gargoyle.flagler.edu": [
+      "https://gargoyle.flagler.edu/feed/"
+    ],
+    "gazetanews.com": [
+      "https://news.google.com/rss/search?q=site:gazetanews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gilchristcountyjournal.net": [
+      "https://news.google.com/rss/search?q=site:gilchristcountyjournal.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "greenepublishing.com": [
+      "https://www.greenepublishing.com/feed/"
+    ],
+    "gulfshorelife.com": [
+      "https://gulfshorelife.com/api/rss/content.rss"
+    ],
+    "heraldtribune.com": [
+      "https://news.google.com/rss/search?q=site:heraldtribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "heritagefl.com": [
+      "https://news.google.com/rss/search?q=site:heritagefl.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hometownjournal.org": [
+      "https://hometownjournal.org/rss"
     ],
     "islander.org": [
       "https://www.islander.org/feed/"
     ],
+    "iwantabuzz.com": [
+      "https://news.google.com/rss/search?q=site:iwantabuzz.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jacksonville.com": [
+      "https://news.google.com/rss/search?q=site:jacksonville.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jaxdailyrecord.com": [
+      "https://news.google.com/rss/search?q=site:jaxdailyrecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "keysnews.com": [
+      "https://news.google.com/rss/search?q=site:keysnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lakecityreporter.com": [
+      "https://www.lakecityreporter.com/rss.xml"
+    ],
+    "lakelandlocal.com": [
+      "https://news.google.com/rss/search?q=site:lakelandlocal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lehighacrescitizen.com": [
+      "https://news.google.com/rss/search?q=site:lehighacrescitizen.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "local10.com": [
+      "https://news.google.com/rss/search?q=site:local10.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "marconews.com": [
+      "https://news.google.com/rss/search?q=site:marconews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "miami.cbslocal.com": [
+      "https://news.google.com/rss/search?q=site:miami.cbslocal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "miaminewtimes.com": [
+      "https://www.miaminewtimes.com/feed/"
+    ],
+    "miamisunpost.com": [
+      "https://miamisunpost.com/feed/"
+    ],
+    "miamitodaynews.com": [
+      "https://www.miamitodaynews.com/feed/"
+    ],
     "midfloridanewspapers.com": [
       "http://www.midfloridanewspapers.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "mynews13.com": [
+      "https://news.google.com/rss/search?q=site:mynews13.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mysanfordherald.com": [
+      "https://www.mysanfordherald.com/rss/articles"
+    ],
+    "mysuncoast.com": [
+      "https://news.google.com/rss/search?q=site:mysuncoast.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "naplesillustrated.com": [
+      "https://news.google.com/rss/search?q=site:naplesillustrated.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nassaucountyrecord.com": [
+      "https://www.nassaucountyrecord.com/rss.xml"
+    ],
+    "nbc-2.com": [
+      "https://news.google.com/rss/search?q=site:nbc-2.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "news-press.com": [
+      "https://news.google.com/rss/search?q=site:news-press.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "news4jax.com": [
+      "https://news.google.com/rss/search?q=site:news4jax.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newsherald.com": [
+      "https://news.google.com/rss/search?q=site:newsherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "northfloridanewsdaily.com": [
+      "https://northfloridanewsdaily.com/news.xml"
+    ],
+    "northfortmyersneighbor.com": [
+      "https://www.northfortmyersneighbor.com/feed/"
+    ],
+    "nossagente.net": [
+      "https://www.nossagente.net/feed/"
+    ],
+    "nwfdailynews.com": [
+      "https://news.google.com/rss/search?q=site:nwfdailynews.com&hl=en&gl=US&ceid=US:en"
     ],
     "observerlocalnews.com": [
       "https://www.observerlocalnews.com/rss/headlines/all/"
     ],
+    "observernewspaperonline.com": [
+      "https://observernewspaperonline.com/feed/"
+    ],
+    "ocala.com": [
+      "https://news.google.com/rss/search?q=site:ocala.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "orlandoadvocate.com": [
+      "https://orlandoadvocate.com/feed/"
+    ],
+    "orlandomagazine.com": [
+      "https://www.orlandomagazine.com/feed/"
+    ],
     "orlandosentinel.com": [
       "https://www.orlandosentinel.com/feed/"
     ],
+    "ospreyobserver.com": [
+      "https://www.ospreyobserver.com/feed/"
+    ],
+    "oysterradio.com": [
+      "https://oysterradio.com/feed/"
+    ],
+    "palmbeachdailynews.com": [
+      "https://news.google.com/rss/search?q=site:palmbeachdailynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "palmbeachillustrated.com": [
+      "https://www.palmbeachillustrated.com/feed/"
+    ],
+    "palmbeachpost.com": [
+      "https://news.google.com/rss/search?q=site:palmbeachpost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "paradisenewsfl.com": [
+      "https://www.paradisenewsfl.com/feed/"
+    ],
+    "perrynewspapers.com": [
+      "https://perrynewspapers.com/?feed=rss2"
+    ],
+    "pineisland-eagle.com": [
+      "https://www.pineisland-eagle.com/feed/"
+    ],
+    "pinellas-news.com": [
+      "https://pinellas-news.com/feed/"
+    ],
+    "politico.com": [
+      "https://news.google.com/rss/search?q=site:politico.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pontevedrarecorder.com": [
+      "https://news.google.com/rss/search?q=site:pontevedrarecorder.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sarasotamagazine.com": [
+      "https://news.google.com/rss/search?q=site:sarasotamagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "semtribe.com": [
+      "https://news.google.com/rss/search?q=site:semtribe.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sflcn.com": [
+      "https://sflcn.com/feed/"
+    ],
+    "sfltimes.com": [
+      "https://www.sfltimes.com/feed"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "southwestorlandobulletin.com": [
+      "https://news.google.com/rss/search?q=site:southwestorlandobulletin.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ssrnews.com": [
+      "https://ssrnews.com/feed/"
+    ],
+    "staugcatholic.org": [
+      "https://news.google.com/rss/search?q=site:staugcatholic.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "staugustine.com": [
+      "https://news.google.com/rss/search?q=site:staugustine.com&hl=en&gl=US&ceid=US:en"
+    ],
     "sun-sentinel.com": [
       "https://www.sun-sentinel.com/feed/"
+    ],
+    "sunshinestatenews.com": [
+      "https://sunshinestatenews.com/rss.xml"
+    ],
+    "tallahasseemagazine.com": [
+      "https://www.tallahasseemagazine.com/feed/"
+    ],
+    "tampabayinformer.com": [
+      "https://www.tampabayinformer.com/?format=feed&type=rss",
+      "https://www.tampabayinformer.com/?format=feed&type=atom"
+    ],
+    "tampabaymetro.com": [
+      "https://news.google.com/rss/search?q=site:tampabaymetro.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tampabaynewsonline.com": [
+      "https://www.tampabaynewsonline.com/feed/"
+    ],
+    "tcpalm.com": [
+      "https://news.google.com/rss/search?q=site:tcpalm.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thebeachsideresident.com": [
+      "https://news.google.com/rss/search?q=site:thebeachsideresident.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thecountyrecord.net": [
+      "https://news.google.com/rss/search?q=site:thecountyrecord.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "thedestinlog.com": [
+      "https://news.google.com/rss/search?q=site:thedestinlog.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thefamuanonline.com": [
+      "https://news.google.com/rss/search?q=site:thefamuanonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theledger.com": [
+      "https://news.google.com/rss/search?q=site:theledger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "themiamihurricane.com": [
+      "https://themiamihurricane.com/feed/"
+    ],
+    "thevillagesdailysun.com": [
+      "https://news.google.com/rss/search?q=site:thevillagesdailysun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "univision.com": [
+      "https://news.google.com/rss/search?q=site:univision.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "usforacle.com": [
+      "https://news.google.com/rss/search?q=site:usforacle.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "vieravoice.com": [
+      "https://news.google.com/rss/search?q=site:vieravoice.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "villages-news.com": [
+      "https://www.villages-news.com/feed/"
+    ],
+    "vozcatolica.org": [
+      "https://news.google.com/rss/search?q=site:vozcatolica.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "waterfronttimes.com": [
+      "https://waterfronttimes.com/rss.xml"
+    ],
+    "wcjb.com": [
+      "https://news.google.com/rss/search?q=site:wcjb.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wctv.tv": [
+      "https://news.google.com/rss/search?q=site:wctv.tv&hl=en&gl=US&ceid=US:en"
+    ],
+    "wdbo.com": [
+      "https://news.google.com/rss/search?q=site:wdbo.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "weartv.com": [
+      "https://news.google.com/rss/search?q=site:weartv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "westchasewow.com": [
+      "https://www.westchasewow.com/feed/"
+    ],
+    "westorlandonews.com": [
+      "https://westorlandonews.com/feed/"
+    ],
+    "wflx.com": [
+      "https://news.google.com/rss/search?q=site:wflx.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wftv.com": [
+      "https://news.google.com/rss/search?q=site:wftv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wjct.org": [
+      "https://wjct.org/feed/"
+    ],
+    "wjhg.com": [
+      "https://news.google.com/rss/search?q=site:wjhg.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wkgc.org": [
+      "https://www.wkgc.org/feed/"
+    ],
+    "wmnf.org": [
+      "https://feeds.feedburner.com/wmnf/"
+    ],
+    "wogx.com": [
+      "https://www.wogx.com/rss.xml",
+      "https://www.wogx.com/rss/category/local-news"
+    ],
+    "wpbf.com": [
+      "https://news.google.com/rss/search?q=site:wpbf.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wptv.com": [
+      "https://www.wptv.com/index.rss"
+    ],
+    "wsvn.com": [
+      "https://wsvn.com/feed/"
+    ],
+    "wtsp.com": [
+      "https://www.wtsp.com/feeds/syndication/rss/news"
+    ],
+    "wtxl.com": [
+      "https://www.wtxl.com/index.rss"
+    ],
+    "wuwf.org": [
+      "https://news.google.com/rss/search?q=site:wuwf.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "wxel.org": [
+      "https://news.google.com/rss/search?q=site:wxel.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "yourobserver.com": [
+      "https://www.yourobserver.com/rss/headlines/latest/all/"
+    ],
+    "yoursun.com": [
+      "https://news.google.com/rss/search?q=site:yoursun.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

@@ -1,8 +1,8 @@
 {
   "country_code": "UA",
   "language_code": "UK",
-  "total_domains": 263,
-  "total_feeds": 583,
+  "total_domains": 341,
+  "total_feeds": 673,
   "feeds": {
     "0352.ua": [
       "https://www.0352.ua/rss"
@@ -10,6 +10,10 @@
     "100realty.ua": [
       "https://100realty.ua/news/feed",
       "https://100realty.ua/rss.xml"
+    ],
+    "112.ua": [
+      "https://112.ua/rss.xml",
+      "https://112.ua/ru/rss.xml"
     ],
     "18000.com.ua": [
       "https://18000.com.ua/feed/",
@@ -19,13 +23,25 @@
       "https://18000.com.ua/blogs/cherkashhanka-rozpovila-shho-v-geopolitichnomu-zhitti-zyavivsya-vidchutnij-patriarxat/feed/",
       "https://18000.com.ua/blogs/parketni-novini-i-dzhinsa-skilki-zamovnix-materialiv-publikuyut-cherkaski-media/feed/"
     ],
+    "1k.com.ua": [
+      "https://1k.com.ua/feed/"
+    ],
     "1news.com.ua": [
       "https://1news.com.ua/feed"
+    ],
+    "1tv.com.ua": [
+      "https://1tv.com.ua/feed/"
+    ],
+    "2000.ua": [
+      "https://www.2000.ua/feed/"
     ],
     "24tv.ua": [
       "https://24tv.ua/rss/all.xml",
       "https://24tv.ua/rss/all.xml?lang=ru",
       "https://24tv.ua/rss/topNews.xml?lang=uk"
+    ],
+    "33kanal.com": [
+      "https://33kanal.com/feed"
     ],
     "3m2.ua": [
       "https://3m2.ua/feed/"
@@ -52,6 +68,9 @@
     "agrotimes.ua": [
       "https://agrotimes.ua/feed/"
     ],
+    "aifua.com.ua": [
+      "https://aifua.com.ua/feed"
+    ],
     "ain.ua": [
       "https://ain.ua/feed/",
       "https://ain.ua/tag/diya/feed/",
@@ -65,8 +84,17 @@
     "ampercar.com": [
       "https://ampercar.com/feed"
     ],
+    "antenna.com.ua": [
+      "https://antenna.com.ua/feed"
+    ],
     "antikor.com.ua": [
       "https://antikor.com.ua/rss.xml"
+    ],
+    "apostrophe.ua": [
+      "https://news.google.com/rss/search?q=site:apostrophe.ua&hl=uk&gl=UA&ceid=UA:uk"
+    ],
+    "aratta-ukraine.com": [
+      "https://aratta.com.ua/exportua.xml"
     ],
     "armyinform.com.ua": [
       "https://armyinform.com.ua/feed/"
@@ -81,11 +109,18 @@
       "https://assets.censor.net/rss/censor.net/rss_uk_forum.xml",
       "https://assets.censor.net/rss/censor.net/rss_uk_news.xml"
     ],
+    "atn.ua": [
+      "https://atn.ua/feed/",
+      "https://atn.ua/feed/atom/"
+    ],
     "autoconsulting.com.ua": [
       "https://www.autoconsulting.com.ua/rss.html"
     ],
     "autoconsulting.ua": [
       "http://autoconsulting.ua/rss.html"
+    ],
+    "autonews.net.ua": [
+      "https://autonews.net.ua/feed/"
     ],
     "avtomir.ua": [
       "https://www.avtomir.ua/feed/"
@@ -171,6 +206,9 @@
       "https://assets.censor.net/rss/censor.net/rss_uk_forum.xml",
       "https://assets.censor.net/rss/censor.net/rss_uk_news.xml"
     ],
+    "centernews.com.ua": [
+      "https://www.centernews.com.ua/?feed=rss2"
+    ],
     "champion.com.ua": [
       "https://champion.com.ua/ukr/rss/"
     ],
@@ -179,6 +217,9 @@
     ],
     "cheline.com.ua": [
       "https://cheline.com.ua/feed"
+    ],
+    "chornomorka.com": [
+      "https://news.google.com/rss/search?q=site:chornomorka.com&hl=uk&gl=UA&ceid=UA:uk"
     ],
     "cikavosti.com": [
       "https://cikavosti.com/feed/"
@@ -189,8 +230,18 @@
       "https://city-izyum.pp.ua/uk/feed/",
       "https://city-izyum.pp.ua/category/billboard/feed/"
     ],
+    "citynews.net.ua": [
+      "https://www.citynews.net.ua/rss.xml",
+      "https://www.citynews.net.ua/rssturbo.xml"
+    ],
     "ck-oda.gov.ua": [
       "https://ck-oda.gov.ua/feed/"
+    ],
+    "comments.ua": [
+      "https://comments.ua/uk/rss.xml"
+    ],
+    "cossackland.org.ua": [
+      "https://cossackland.org.ua/feed/"
     ],
     "crime-ua.com": [
       "https://crime-ua.com/rss.xml",
@@ -201,6 +252,9 @@
     ],
     "culturemeter.od.ua": [
       "https://culturemeter.od.ua/feed/"
+    ],
+    "cupol.lviv.ua": [
+      "https://cupol.lviv.ua/feed"
     ],
     "dancor.sumy.ua": [
       "https://dancor.sumy.ua/all.rss",
@@ -223,8 +277,15 @@
     "dev.ua": [
       "https://dev.ua/rss"
     ],
+    "dilova.com.ua": [
+      "https://dilova.com.ua/feed/"
+    ],
     "divoche.media": [
       "https://divoche.media/feed/"
+    ],
+    "dn.kp.ua": [
+      "https://kp.ua/rss.xml",
+      "https://kp.ua/rss"
     ],
     "dnipro.tv": [
       "https://dnipro.tv/feed/"
@@ -236,6 +297,9 @@
     "dumskaya.net": [
       "https://dumskaya.net/rssnews",
       "https://dumskaya.net/rssarticles/"
+    ],
+    "dv-gazeta.info": [
+      "https://news.google.com/rss/search?q=site:dv-gazeta.info&hl=uk&gl=UA&ceid=UA:uk"
     ],
     "dyvys.info": [
       "https://dyvys.info/feed/"
@@ -259,6 +323,9 @@
       "https://epravda.com.ua/rss/column/",
       "https://epravda.com.ua/rss/id_432/"
     ],
+    "eramedia.com.ua": [
+      "https://eramedia.com.ua/feed/"
+    ],
     "espreso.tv": [
       "https://espreso.tv/rss"
     ],
@@ -279,6 +346,10 @@
     "fakty.com.ua": [
       "https://fakty.com.ua/ua/feed/"
     ],
+    "fakty.ua": [
+      "https://fakty.ua/rss_feed/all",
+      "https://fakty.ua/ru/rss_feed/all"
+    ],
     "financy.24tv.ua": [
       "https://24tv.ua/rss/all.xml"
     ],
@@ -293,6 +364,9 @@
     "football24.ua": [
       "https://football24.ua/feed/showRss.do"
     ],
+    "for-ua.com": [
+      "https://for-ua.com/rss"
+    ],
     "fostylen.com": [
       "https://fostylen.com/feed/",
       "https://fostylen.com/feed/rdf/"
@@ -303,6 +377,9 @@
     ],
     "galka.if.ua": [
       "https://galka.if.ua/feed/"
+    ],
+    "galychyna.if.ua": [
+      "https://galychyna.if.ua/feed/"
     ],
     "gamedev.dou.ua": [
       "https://gamedev.dou.ua/feed/",
@@ -317,6 +394,9 @@
       "https://gazeta.ua/ru/rss",
       "https://m.gazeta.ua/ru/rss"
     ],
+    "genderindetail.org.ua": [
+      "https://genderindetail.org.ua/feed/"
+    ],
     "glavcom.ua": [
       "https://glavcom.ua/xml/rss.xml",
       "https://glavcom.ua/xml/content/6694.xml"
@@ -329,6 +409,10 @@
     ],
     "golossokal.com.ua": [
       "https://golossokal.com.ua/feed"
+    ],
+    "gordonua.com": [
+      "https://gordonua.com/api/media/out/rss/news-top.xml",
+      "https://gordonua.com/ukr/api/media/out/rss/lastnews.xml"
     ],
     "greenpost.ua": [
       "https://greenpost.ua/rssfeed/rss.xml",
@@ -354,6 +438,9 @@
     "holosameryky.com": [
       "https://www.holosameryky.com/api/",
       "https://www.holosameryky.com/api/zroymeukym"
+    ],
+    "hospodar.ua": [
+      "https://hospodar.ua/rss"
     ],
     "hromadske.radio": [
       "https://hromadske.radio/feed"
@@ -405,6 +492,9 @@
     "ipress.ua": [
       "https://ipress.ua/rss/export.rss"
     ],
+    "istpravda.com.ua": [
+      "https://www.istpravda.com.ua/rss/"
+    ],
     "itc.ua": [
       "https://itc.ua/news/feed/",
       "https://itc.ua/blogs/feed/",
@@ -417,6 +507,15 @@
     ],
     "itukraine.org.ua": [
       "https://itukraine.org.ua/feed/"
+    ],
+    "iz.com.ua": [
+      "https://iz.com.ua/feed/"
+    ],
+    "izmacity.com": [
+      "https://izmacity.com/rss"
+    ],
+    "join.ua": [
+      "https://join.ua/feed/"
     ],
     "kanaldim.tv": [
       "https://kanaldim.tv/category/news-uk/feed/",
@@ -433,8 +532,15 @@
       "https://www.kashtan.news/feed/",
       "https://www.kashtan.news/feed/atom/"
     ],
+    "kharkov.kp.ua": [
+      "https://kp.ua/rss.xml",
+      "https://kp.ua/rss"
+    ],
     "khmnu.edu.ua": [
       "https://khmnu.edu.ua/feed/"
+    ],
+    "kiszo.hhrf.org": [
+      "https://kiszo.hhrf.org/feed/"
     ],
     "km-oblrada.gov.ua": [
       "https://km-oblrada.gov.ua/feed/"
@@ -468,6 +574,9 @@
     "kyivvlada.com.ua": [
       "https://kyivvlada.com.ua/feed/"
     ],
+    "kypur.net": [
+      "https://www.kypur.net/feed/"
+    ],
     "latifundist.com": [
       "https://latifundist.com/rss/blogger",
       "https://latifundist.com/rss/interview",
@@ -494,6 +603,16 @@
     "life.pravda.com.ua": [
       "https://life.pravda.com.ua/rss/"
     ],
+    "liga.net": [
+      "https://news.liga.net/ua/all/rss.xml",
+      "https://biz.liga.net/ua/all/rss.xml"
+    ],
+    "like-news.info": [
+      "https://like-news.info/feed"
+    ],
+    "litsa.com.ua": [
+      "https://news.google.com/rss/search?q=site:litsa.com.ua&hl=uk&gl=UA&ceid=UA:uk"
+    ],
     "lmn.in.ua": [
       "https://www.lmn.in.ua/feed/",
       "https://www.lmn.in.ua/sample-page/feed/",
@@ -504,6 +623,13 @@
     ],
     "lpnu.ua": [
       "https://lpnu.ua/rss.xml"
+    ],
+    "lvov.kp.ua": [
+      "https://kp.ua/rss.xml",
+      "https://kp.ua/rss"
+    ],
+    "lwr.com.ua": [
+      "https://news.google.com/rss/search?q=site:lwr.com.ua&hl=uk&gl=UA&ceid=UA:uk"
     ],
     "m.autoconsulting.ua": [
       "http://autoconsulting.ua/rss.html"
@@ -516,6 +642,9 @@
     ],
     "marieclaire.ua": [
       "https://marieclaire.ua/rss-feed-common"
+    ],
+    "martime.com.ua": [
+      "https://martime.com.ua/feed/"
     ],
     "mc.today": [
       "https://mc.today/feed/",
@@ -536,6 +665,9 @@
       "https://mil.in.ua/pl/blogs/feed/",
       "https://mil.in.ua/uk/blogs/feed/"
     ],
+    "militarnyi.com": [
+      "https://news.google.com/rss/search?q=site:militarnyi.com&hl=uk&gl=UA&ceid=UA:uk"
+    ],
     "mind.ua": [
       "https://s.mind.ua/rss/en/all.xml",
       "https://s.mind.ua/rss/ru/all.xml",
@@ -551,8 +683,20 @@
     "mis.dp.ua": [
       "https://mis.dp.ua/feed"
     ],
+    "misto.vn.ua": [
+      "https://misto.vn.ua/feed/"
+    ],
     "mmr.ua": [
       "https://mmr.ua/feed/"
+    ],
+    "molbuk.ua": [
+      "https://molbuk.ua/rss.xml"
+    ],
+    "morok.ink": [
+      "https://morok.ink/rss.xml"
+    ],
+    "moyagazeta.com": [
+      "https://moyagazeta.com/feed/"
     ],
     "ms.detector.media": [
       "https://ms.detector.media/rss/"
@@ -599,6 +743,9 @@
       "https://telegraf.com.ua/rss",
       "https://telegraf.com.ua/ukr/rss"
     ],
+    "news24ua.com": [
+      "https://news.google.com/rss/search?q=site:news24ua.com&hl=uk&gl=UA&ceid=UA:uk"
+    ],
     "newscanadaimmigration.com": [
       "https://newscanadaimmigration.com/feed/"
     ],
@@ -610,6 +757,12 @@
     ],
     "noc-ukr.org": [
       "https://noc-ukr.org/news/rss/"
+    ],
+    "novadoba.com.ua": [
+      "https://novadoba.com.ua/feed"
+    ],
+    "novy.tv": [
+      "https://novy.tv/ua/feed/"
     ],
     "novynarnia.com": [
       "https://novynarnia.com/feed/"
@@ -627,8 +780,18 @@
       "https://nv.ua/rss/all.xml",
       "https://nv.ua/ukr/rss/all.xml"
     ],
+    "obozrevatel.com": [
+      "https://www.obozrevatel.com/ukr/api/media/out/rss/lastnews.xml"
+    ],
+    "obrii.com.ua": [
+      "https://obrii.com.ua/feed"
+    ],
     "oda.zht.gov.ua": [
       "https://oda.zht.gov.ua/feed/"
+    ],
+    "odessa.kp.ua": [
+      "https://kp.ua/rss.xml",
+      "https://kp.ua/rss"
     ],
     "okhtyrka.online": [
       "https://okhtyrka.online/feed/",
@@ -656,6 +819,9 @@
     ],
     "photo-lviv.in.ua": [
       "https://photo-lviv.in.ua/feed/"
+    ],
+    "pic.com.ua": [
+      "https://news.google.com/rss/search?q=site:pic.com.ua&hl=uk&gl=UA&ceid=UA:uk"
     ],
     "playua.net": [
       "https://playua.net/feed/"
@@ -698,6 +864,9 @@
       "https://www.pravda.com.ua/rss/view_news/",
       "https://www.pravda.com.ua/rss/view_pubs/"
     ],
+    "pravda.if.ua": [
+      "https://pravda.if.ua/feed/"
+    ],
     "pravdatutnews.com": [
       "https://pravdatutnews.com/rss.xml"
     ],
@@ -713,6 +882,12 @@
     ],
     "presspoint.in.ua": [
       "https://presspoint.in.ua/feed/"
+    ],
+    "proshcho.com": [
+      "https://proshcho.com/feed.xml"
+    ],
+    "proslav.info": [
+      "https://proslav.info/feed/"
     ],
     "prostir.ua": [
       "https://www.prostir.ua/feed/?post_type=blogs",
@@ -737,6 +912,9 @@
       "https://www.railway.supply/feed/",
       "https://www.railway.supply/uk/feed/"
     ],
+    "rakurs.rovno.ua": [
+      "https://news.google.com/rss/search?q=site:rakurs.rovno.ua&hl=uk&gl=UA&ceid=UA:uk"
+    ],
     "rama.com.ua": [
       "https://rama.com.ua/feed/",
       "https://rama.com.ua/category/blogs/feed/"
@@ -746,11 +924,17 @@
       "https://www.rbc.ua/static/rss/all.rus.rss.xml",
       "https://www.rbc.ua/static/rss/all.ukr.rss.xml"
     ],
+    "realgazeta.com.ua": [
+      "https://realgazeta.com.ua/news-archive/rss/"
+    ],
     "redcross.org.ua": [
       "https://redcross.org.ua/feed/"
     ],
     "report.if.ua": [
       "https://report.if.ua/feed/"
+    ],
+    "rionews.com.ua": [
+      "https://rionews.com.ua/rss_rionews.xml"
     ],
     "rivnepost.rv.ua": [
       "https://rivnepost.rv.ua/feed/",
@@ -790,11 +974,20 @@
       "https://shpalta.media/home-4/feed/",
       "https://shpalta.media/feed/"
     ],
+    "siver.com.ua": [
+      "https://news.google.com/rss/search?q=site:siver.com.ua&hl=uk&gl=UA&ceid=UA:uk"
+    ],
     "slidstvo.info": [
       "https://www.slidstvo.info/feed/"
     ],
     "slukh.media": [
       "https://slukh.media/feed/"
+    ],
+    "sobitie.com.ua": [
+      "https://sobitie.com.ua/feed/"
+    ],
+    "sobytiya.com.ua": [
+      "https://news.google.com/rss/search?q=site:sobytiya.com.ua&hl=uk&gl=UA&ceid=UA:uk"
     ],
     "sport-express.ua": [
       "https://sport-express.ua/rss.xml"
@@ -811,6 +1004,9 @@
     ],
     "sportnews.24tv.ua": [
       "https://24tv.ua/rss/all.xml"
+    ],
+    "sportonline.ua": [
+      "https://news.google.com/rss/search?q=site:sportonline.ua&hl=uk&gl=UA&ceid=UA:uk"
     ],
     "static.censor.net": [
       "https://static.censor.net/censornet/rss/rss_ru_blogs.xml",
@@ -842,6 +1038,12 @@
     "telegraf.com.ua": [
       "https://telegraf.com.ua/ukr/rss"
     ],
+    "telegrafua.com": [
+      "https://telegrafua.com/feed/"
+    ],
+    "tema.in.ua": [
+      "https://tema.in.ua/rss/"
+    ],
     "ternopilcity.gov.ua": [
       "https://ternopilcity.gov.ua/rss/"
     ],
@@ -851,6 +1053,9 @@
       "https://texty.org.ua/mod/news/?view=rss",
       "http://texty.org.ua/mod/article/?view=rss"
     ],
+    "thebuchacity.com": [
+      "https://thebuchacity.com/feed/"
+    ],
     "topgir.com.ua": [
       "https://topgir.com.ua/feed/"
     ],
@@ -859,6 +1064,9 @@
     ],
     "travel.24tv.ua": [
       "https://24tv.ua/rss/all.xml"
+    ],
+    "tribune.com.ua": [
+      "https://news.google.com/rss/search?q=site:tribune.com.ua&hl=uk&gl=UA&ceid=UA:uk"
     ],
     "tsn.ua": [
       "https://tsn.ua/rss",
@@ -874,12 +1082,25 @@
       "https://tvoemisto.tv/rss/news.rss",
       "https://tvoemisto.tv/rss/export.rss"
     ],
+    "ua-reporter.com": [
+      "https://news.google.com/rss/search?q=site:ua-reporter.com&hl=uk&gl=UA&ceid=UA:uk"
+    ],
     "ua-retail.com": [
       "https://ua-retail.com/feed/"
+    ],
+    "ua.112.ua": [
+      "https://112.ua/rss.xml",
+      "https://112.ua/ru/rss.xml"
     ],
     "uacrisis.org": [
       "https://uacrisis.org/feed",
       "https://uacrisis.org/uk/feed"
+    ],
+    "uaportal.com": [
+      "https://www.uaportal.com/ukr/api/news/out/rss/lastnews.xml"
+    ],
+    "uc.kr.ua": [
+      "https://uc.kr.ua/feed/"
     ],
     "ugcc.ua": [
       "https://ugcc.ua/data/rss/",
@@ -887,6 +1108,9 @@
     ],
     "ukr.media": [
       "https://ukr.media/rss/"
+    ],
+    "ukraine-nachrichten.de": [
+      "https://ukraine-nachrichten.de/rss"
     ],
     "ukrainky.com.ua": [
       "https://ukrainky.com.ua/feed/"
@@ -934,14 +1158,23 @@
     "vinnychany.info": [
       "https://vinnychany.info/feed/"
     ],
+    "visnyk-irpin.com.ua": [
+      "https://visnyk-irpin.com.ua/feed/"
+    ],
     "vlasnasprava.ua": [
       "https://vlasnasprava.ua/feed/"
+    ],
+    "vn.mk.ua": [
+      "https://vn.mk.ua/feed/"
     ],
     "volynnews.com": [
       "https://www.volynnews.com/uarss.xml"
     ],
     "volynpost.com": [
       "https://www.volynpost.com/rss.xml"
+    ],
+    "vorskla1930.com.ua": [
+      "https://vorskla1930.com.ua/feed/"
     ],
     "voxukraine.org": [
       "https://voxukraine.org/en/feed"
@@ -1097,6 +1330,9 @@
     "zakon.rada.gov.ua": [
       "https://zakon.rada.gov.ua/laws/main/xml"
     ],
+    "zakvisnyk.com.ua": [
+      "https://www.zakvisnyk.com.ua/feed/"
+    ],
     "zaxid.net": [
       "https://zaxid.net/rss/1.xml",
       "https://zaxid.net/rss/16.xml",
@@ -1112,6 +1348,16 @@
       "https://zn.ua/rss/full/",
       "https://zn.ua/ukr/rss/full/",
       "https://zn.ua/ukr/rss/full.rss"
+    ],
+    "zorilebucovinei.com": [
+      "https://news.google.com/rss/search?q=site:zorilebucovinei.com&hl=uk&gl=UA&ceid=UA:uk"
+    ],
+    "zp.kp.ua": [
+      "https://kp.ua/rss.xml",
+      "https://kp.ua/rss"
+    ],
+    "zprz.city": [
+      "https://zprz.city/feed"
     ]
   }
 }

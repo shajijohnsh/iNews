@@ -2,27 +2,61 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "ND",
-  "total_domains": 13,
-  "total_feeds": 14,
+  "total_domains": 54,
+  "total_feeds": 56,
   "feeds": {
     "agupdate.com": [
       "http://agupdate.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "agweek.com": [
+      "https://www.agweek.com/index.rss"
+    ],
+    "am1100theflag.com": [
+      "https://www.am1100theflag.com/feed/"
+    ],
     "bensoncountynews.com": [
       "https://www.bensoncountynews.com/feed/"
+    ],
+    "bhgnews.com": [
+      "https://news.google.com/rss/search?q=site:bhgnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bismarckdiocese.com": [
+      "https://news.google.com/rss/search?q=site:bismarckdiocese.com&hl=en&gl=US&ceid=US:en"
     ],
     "bismarcktribune.com": [
       "http://bismarcktribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "bottineaunewspaper.com": [
+      "https://news.google.com/rss/search?q=site:bottineaunewspaper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dakotastudent.com": [
+      "https://dakotastudent.com/feed/",
+      "https://dakotastudent.com/feed/atom/"
+    ],
     "devilslakejournal.com": [
       "https://www.devilslakejournal.com/feed/"
+    ],
+    "dic.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:dic.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fargodiocese.net": [
+      "https://news.google.com/rss/search?q=site:fargodiocese.net&hl=en&gl=US&ceid=US:en"
     ],
     "grandforksherald.com": [
       "https://www.grandforksherald.com/index.rss"
     ],
+    "gspublishing.net": [
+      "https://news.google.com/rss/search?q=site:gspublishing.net&hl=en&gl=US&ceid=US:en"
+    ],
     "hbanner1.wordpress.com": [
       "https://hbanner1.wordpress.com/news-page/feed/",
       "https://hbanner1.wordpress.com/feed/"
+    ],
+    "heraldpressnd.com": [
+      "https://news.google.com/rss/search?q=site:heraldpressnd.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hillsborobanner.com": [
+      "https://news.google.com/rss/search?q=site:hillsborobanner.com&hl=en&gl=US&ceid=US:en"
     ],
     "inforum.com": [
       "https://www.inforum.com/index.rss"
@@ -30,17 +64,107 @@
     "jamestownsun.com": [
       "https://www.jamestownsun.com/index.rss"
     ],
+    "kenmarend.com": [
+      "https://news.google.com/rss/search?q=site:kenmarend.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "keyzradio.com": [
+      "https://keyzradio.com/feed/"
+    ],
+    "kfgo.com": [
+      "https://news.google.com/rss/search?q=site:kfgo.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kfyrtv.com": [
+      "https://news.google.com/rss/search?q=site:kfyrtv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "knoxradio.com": [
+      "https://news.google.com/rss/search?q=site:knoxradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ksjbam.com": [
+      "https://news.google.com/rss/search?q=site:ksjbam.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kvrr.com": [
+      "https://news.google.com/rss/search?q=site:kvrr.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kxnet.com": [
+      "https://news.google.com/rss/search?q=site:kxnet.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lyoncountyreporter.com": [
+      "https://news.google.com/rss/search?q=site:lyoncountyreporter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "minotdailynews.com": [
+      "https://news.google.com/rss/search?q=site:minotdailynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "minotstateu.edu": [
+      "https://news.google.com/rss/search?q=site:minotstateu.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "mountrailcountypromoter.com": [
+      "https://news.google.com/rss/search?q=site:mountrailcountypromoter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mse.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:mse.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "napoleonhomestead.com": [
+      "https://news.google.com/rss/search?q=site:napoleonhomestead.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ndsuspectrum.com": [
+      "https://news.google.com/rss/search?q=site:ndsuspectrum.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newrockfordtranscript.com": [
+      "https://news.google.com/rss/search?q=site:newrockfordtranscript.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "newsdakota.com": [
+      "https://www.newsdakota.com/feed/"
+    ],
+    "northdakota.statenews.net": [
+      "https://news.google.com/rss/search?q=site:northdakota.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "northernsentry.com": [
+      "https://northernsentry.com/feed/"
+    ],
+    "nsa.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:nsa.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "oak.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:oak.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "prairiepublic.org": [
+      "https://news.google.com/rss/search?q=site:prairiepublic.org&hl=en&gl=US&ceid=US:en"
+    ],
     "thedickinsonpress.com": [
       "https://www.thedickinsonpress.com/index.rss"
+    ],
+    "thepiercecountytribune.com": [
+      "https://news.google.com/rss/search?q=site:thepiercecountytribune.com&hl=en&gl=US&ceid=US:en"
     ],
     "times-online.com": [
       "http://www.times-online.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "tur.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:tur.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "valleynewsandviews.com": [
+      "https://www.valleynewsandviews.com/rss.xml"
+    ],
+    "valleynewslive.com": [
+      "https://news.google.com/rss/search?q=site:valleynewslive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "wahpetondailynews.com": [
       "https://www.wahpetondailynews.com/index.rss"
     ],
+    "wal.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:wal.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "watfordcitynd.com": [
       "https://www.watfordcitynd.com/index.rss"
+    ],
+    "wday.com": [
+      "https://www.wday.com/feed/"
+    ],
+    "wdayradionow.com": [
+      "https://www.wdayradionow.com/feed/"
+    ],
+    "westhopestandard.com": [
+      "https://news.google.com/rss/search?q=site:westhopestandard.com&hl=en&gl=US&ceid=US:en"
     ],
     "willistonherald.com": [
       "https://www.willistonherald.com/index.rss"

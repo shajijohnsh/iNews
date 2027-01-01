@@ -2,17 +2,47 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "OK",
-  "total_domains": 26,
-  "total_feeds": 27,
+  "total_domains": 98,
+  "total_feeds": 101,
   "feeds": {
+    "1600kush.com": [
+      "https://news.google.com/rss/search?q=site:1600kush.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "allennewspaper.com": [
+      "https://www.allennewspaper.com/rss.xml"
+    ],
+    "altustimes.com": [
+      "https://news.google.com/rss/search?q=site:altustimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "alvareviewcourier.com": [
+      "https://news.google.com/rss/search?q=site:alvareviewcourier.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "archokc.org": [
+      "https://news.google.com/rss/search?q=site:archokc.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "atokacountytimes.com": [
+      "https://atokacountytimes.com/rss/articles"
+    ],
     "baptistmessenger.com": [
       "https://www.baptistmessenger.com/feed/podcast/"
+    ],
+    "bartlesvilleradio.com": [
+      "https://news.google.com/rss/search?q=site:bartlesvilleradio.com&hl=en&gl=US&ceid=US:en"
     ],
     "blackchronicle.com": [
       "https://blackchronicle.com/feed/"
     ],
     "blackwelljournaltribune.net": [
       "https://blackwelljournaltribune.net/feed.atom"
+    ],
+    "bristownews.com": [
+      "https://www.bristownews.com/rss.xml"
+    ],
+    "buffaloweeklynews.com": [
+      "https://news.google.com/rss/search?q=site:buffaloweeklynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "carnegieherald.com": [
+      "https://news.google.com/rss/search?q=site:carnegieherald.com&hl=en&gl=US&ceid=US:en"
     ],
     "cherokeemessengerrepublican.com": [
       "https://www.cherokeemessengerrepublican.com/feed/"
@@ -23,11 +53,29 @@
     "chickashanews.com": [
       "http://www.chickashanews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "choctawnation.com": [
+      "https://news.google.com/rss/search?q=site:choctawnation.com&hl=en&gl=US&ceid=US:en"
+    ],
     "citynewsokc.com": [
       "http://www.citynewsokc.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "claremoreprogress.com": [
       "http://www.claremoreprogress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "coalgaterecordregister.com": [
+      "https://news.google.com/rss/search?q=site:coalgaterecordregister.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cordellbeacon.com": [
+      "https://www.cordellbeacon.com/rss.xml"
+    ],
+    "countywidenews.com": [
+      "https://www.countywidenews.com/rss.xml"
+    ],
+    "cowetaamerican.com": [
+      "https://news.google.com/rss/search?q=site:cowetaamerican.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cushingcitizen.com": [
+      "https://www.cushingcitizen.com/rss.xml"
     ],
     "davisnewspaper.net": [
       "https://www.davisnewspaper.net/feed/"
@@ -35,29 +83,131 @@
     "duncanbanner.com": [
       "http://www.duncanbanner.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "durantdemocrat.com": [
+      "https://www.durantdemocrat.com/rss.xml"
+    ],
+    "edmondlifeandleisure.com": [
+      "https://news.google.com/rss/search?q=site:edmondlifeandleisure.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ellatinoamerican.com": [
+      "https://news.google.com/rss/search?q=site:ellatinoamerican.com&hl=es-419&gl=US&ceid=US:es"
+    ],
     "enidnews.com": [
       "http://www.enidnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "eufaulaindianjournal.com": [
+      "https://www.eufaulaindianjournal.com/rss/articles"
+    ],
+    "examiner-enterprise.com": [
+      "https://news.google.com/rss/search?q=site:examiner-enterprise.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fairviewrepublican.com": [
+      "https://www.fairviewrepublican.com/feed/"
+    ],
+    "fox23.com": [
+      "https://news.google.com/rss/search?q=site:fox23.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gtrnews.com": [
+      "https://gtrnews.com/feed/"
+    ],
+    "guthrienewsleader.net": [
+      "https://www.guthrienewsleader.net/rss.xml"
     ],
     "guymondailyherald.com": [
       "http://www.guymondailyherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "hugonews.com": [
+      "https://www.hugonews.com/rss.xml"
+    ],
+    "journalrecord.com": [
+      "https://journalrecord.com/feed/"
+    ],
+    "kfor.com": [
+      "https://news.google.com/rss/search?q=site:kfor.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kgou.org": [
+      "https://news.google.com/rss/search?q=site:kgou.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kgwanews.com": [
+      "https://news.google.com/rss/search?q=site:kgwanews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kingfisherpress.net": [
+      "https://news.google.com/rss/search?q=site:kingfisherpress.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "kjrh.com": [
+      "https://www.kjrh.com/index.rss"
+    ],
+    "koco.com": [
+      "https://news.google.com/rss/search?q=site:koco.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kokcradio.com": [
+      "https://news.google.com/rss/search?q=site:kokcradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kosu.org": [
+      "https://news.google.com/rss/search?q=site:kosu.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kswo.com": [
+      "https://news.google.com/rss/search?q=site:kswo.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ktul.com": [
+      "https://news.google.com/rss/search?q=site:ktul.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "marlowreview.com": [
+      "https://marlowreview.com/feed.atom"
+    ],
     "mcalesternews.com": [
       "http://www.mcalesternews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "mooreamerican.com": [
+      "https://news.google.com/rss/search?q=site:mooreamerican.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mooremonthly.com": [
+      "https://news.google.com/rss/search?q=site:mooremonthly.com&hl=en&gl=US&ceid=US:en"
     ],
     "muskogeephoenix.com": [
       "http://www.muskogeephoenix.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "newcastlepacer.com": [
+      "https://www.newcastlepacer.com/rss/articles"
+    ],
     "newkirkherald.com": [
       "https://www.newkirkherald.com/feed/"
+    ],
+    "news9.com": [
+      "https://www.news9.com/index.rss"
+    ],
+    "nondoc.com": [
+      "https://nondoc.com/feed/"
     ],
     "normantranscript.com": [
       "http://www.normantranscript.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "nsunews.com": [
+      "https://news.google.com/rss/search?q=site:nsunews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "ocolly.com": [
       "http://www.ocolly.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "okcfox.com": [
+      "https://news.google.com/rss/search?q=site:okcfox.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "okcfriday.com": [
+      "https://news.google.com/rss/search?q=site:okcfriday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "okcherald.org": [
+      "https://news.google.com/rss/search?q=site:okcherald.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "okemahnewsleader.com": [
+      "https://www.okemahnewsleader.com/feed/"
+    ],
     "okgazette.com": [
       "https://www.okgazette.com/feed/"
+    ],
+    "oklahoma.statenews.net": [
+      "https://news.google.com/rss/search?q=site:oklahoma.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "oklahomatoday.com": [
+      "https://news.google.com/rss/search?q=site:oklahomatoday.com&hl=en&gl=US&ceid=US:en"
     ],
     "oruoracle.com": [
       "https://oruoracle.com/feed/",
@@ -66,8 +216,48 @@
     "paulsvalleydailydemocrat.com": [
       "http://www.paulsvalleydailydemocrat.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "pawhuskajournalcapital.com": [
+      "https://news.google.com/rss/search?q=site:pawhuskajournalcapital.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "piedmontnewsonline.com": [
+      "https://piedmontnewsonline.com/feed"
+    ],
+    "poncacitynews.com": [
+      "https://poncacitynews.com/rss.xml",
+      "https://poncacitynews.com/rss"
+    ],
+    "poteaudailynews.com": [
+      "https://news.google.com/rss/search?q=site:poteaudailynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "press-leader.com": [
+      "https://news.google.com/rss/search?q=site:press-leader.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "publicradiotulsa.org": [
+      "https://news.google.com/rss/search?q=site:publicradiotulsa.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "purcellregister.com": [
+      "https://news.google.com/rss/search?q=site:purcellregister.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sapulpaheraldonline.com": [
+      "https://news.google.com/rss/search?q=site:sapulpaheraldonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "seminoleproducer.com": [
+      "https://www.seminoleproducer.com/rss.xml"
+    ],
+    "sequoyahcountytimes.com": [
+      "https://www.sequoyahcountytimes.com/rss/articles"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "stiglernews.com": [
+      "https://www.stiglernews.com/rss/articles"
+    ],
     "stwnewspress.com": [
       "http://www.stwnewspress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "sulphurtimes.com": [
+      "https://www.sulphurtimes.com/rss/articles"
     ],
     "swoknews.com": [
       "http://www.swoknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -75,14 +265,42 @@
     "tahlequahdailypress.com": [
       "http://www.tahlequahdailypress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "thedailyelkcitian.com": [
+      "https://news.google.com/rss/search?q=site:thedailyelkcitian.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "themountainviewnews.com": [
+      "https://news.google.com/rss/search?q=site:themountainviewnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thewatongarepublican.com": [
+      "https://www.thewatongarepublican.com/rss.xml"
+    ],
+    "tonkawanews.com": [
+      "https://tonkawanews.com/rss.xml",
+      "https://tonkawanews.com/rss"
+    ],
+    "tulsabeacon.com": [
+      "https://tulsabeacon.com/feed/"
+    ],
     "tulsatoday.com": [
       "https://www.tulsatoday.com/feed/"
     ],
     "tulsaworld.com": [
       "http://tulsaworld.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "urbantulsa.com": [
+      "https://news.google.com/rss/search?q=site:urbantulsa.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "viannews.com": [
+      "https://www.viannews.com/rss/articles"
+    ],
+    "waltersherald.com": [
+      "https://waltersherald.com/feed/"
+    ],
     "woodwardnews.net": [
       "http://www.woodwardnews.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "yukonreview.net": [
+      "https://yukonreview.net/feed.xml"
     ]
   }
 }

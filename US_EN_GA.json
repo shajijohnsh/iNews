@@ -2,30 +2,172 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "GA",
-  "total_domains": 24,
-  "total_feeds": 27,
+  "total_domains": 136,
+  "total_feeds": 140,
   "feeds": {
+    "11alive.com": [
+      "https://www.11alive.com/feeds/syndication/rss/news"
+    ],
+    "13wmaz.com": [
+      "https://www.13wmaz.com/feeds/syndication/rss/news"
+    ],
+    "41nbc.com": [
+      "https://www.41nbc.com/feed/"
+    ],
+    "accessatlanta.com": [
+      "https://news.google.com/rss/search?q=site:accessatlanta.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "accessnorthga.com": [
+      "https://news.google.com/rss/search?q=site:accessnorthga.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "adelnewstribune.com": [
+      "https://www.adelnewstribune.com/feed/"
+    ],
+    "americusradio.com": [
+      "https://news.google.com/rss/search?q=site:americusradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "americustimesrecorder.com": [
+      "https://americustimesrecorder.com/feed/"
+    ],
+    "athensmagazine.com": [
+      "https://news.google.com/rss/search?q=site:athensmagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "atlantachinesenews.com": [
+      "https://news.google.com/rss/search?q=site:atlantachinesenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "atlantadailyworld.com": [
+      "https://news.google.com/rss/search?q=site:atlantadailyworld.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "atlantamagazine.com": [
+      "https://www.atlantamagazine.com/feed/"
+    ],
+    "atlantatribune.com": [
+      "https://atlantatribune.com/feed/"
+    ],
+    "augustamagazine.com": [
+      "https://news.google.com/rss/search?q=site:augustamagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
     "barnesville.com": [
       "https://barnesville.com/feed/"
     ],
     "baxleynewsbanner.com": [
       "https://www.baxleynewsbanner.com/feed/"
     ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "cairomessenger.com": [
+      "https://www.cairomessenger.com/feed/"
+    ],
+    "charltoncountyherald.com": [
+      "https://www.charltoncountyherald.com/feed/"
+    ],
+    "coastalcourier.com": [
+      "https://news.google.com/rss/search?q=site:coastalcourier.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "columbustimes.com": [
+      "https://columbustimes.com/feed",
+      "https://columbustimes.com/feed/full"
+    ],
+    "connectsavannah.com": [
+      "https://www.connectsavannah.com/feed/"
+    ],
+    "connectstatesboro.com": [
+      "https://news.google.com/rss/search?q=site:connectstatesboro.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "coosavalleynews.com": [
+      "https://coosavalleynews.com/feed/"
+    ],
+    "cordeledispatch.com": [
+      "https://cordeledispatch.com/feed/"
+    ],
+    "covnews.com": [
+      "https://news.google.com/rss/search?q=site:covnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cumminghome.com": [
+      "https://cumminghome.com/feed/"
+    ],
     "daily-tribune.com": [
       "http://www.daily-tribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "dawsonnews.com": [
+      "https://news.google.com/rss/search?q=site:dawsonnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dawsontimes.com": [
+      "https://news.google.com/rss/search?q=site:dawsontimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dodgecountynews.com": [
+      "https://news.google.com/rss/search?q=site:dodgecountynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "effinghamherald.net": [
+      "https://news.google.com/rss/search?q=site:effinghamherald.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "elberton.com": [
+      "https://www.elberton.com/rss.xml"
+    ],
+    "emorywheel.com": [
+      "https://emorywheel.com/xml/feed/firehose.xml"
+    ],
+    "fayettefrontpage.com": [
+      "https://fayettefrontpage.com/feed/"
+    ],
+    "flagpole.com": [
+      "https://news.google.com/rss/search?q=site:flagpole.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "forsythnews.com": [
+      "https://news.google.com/rss/search?q=site:forsythnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "franklincountycitizen.com": [
+      "https://www.franklincountycitizen.com/rss.xml"
+    ],
+    "gainesvilletimes.com": [
+      "https://news.google.com/rss/search?q=site:gainesvilletimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "galatinonews.com": [
+      "https://news.google.com/rss/search?q=site:galatinonews.com&hl=en&gl=US&ceid=US:en"
     ],
     "gapress.org": [
       "https://gapress.org/home/feed/",
       "https://gapress.org/feed/"
     ],
+    "gcsunade.com": [
+      "https://news.google.com/rss/search?q=site:gcsunade.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "georgia.statenews.net": [
+      "https://news.google.com/rss/search?q=site:georgia.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "georgiabulletin.org": [
+      "https://georgiabulletin.org/feed/"
+    ],
+    "georgiatrend.com": [
+      "https://news.google.com/rss/search?q=site:georgiatrend.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "glennvillesentinel.net": [
+      "https://news.google.com/rss/search?q=site:glennvillesentinel.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "globalatlanta.com": [
+      "https://news.google.com/rss/search?q=site:globalatlanta.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gpb.org": [
+      "https://news.google.com/rss/search?q=site:gpb.org&hl=en&gl=US&ceid=US:en"
+    ],
     "griffindailynews.com": [
       "https://www.griffindailynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "griffinjournal.com": [
+      "https://news.google.com/rss/search?q=site:griffinjournal.com&hl=en&gl=US&ceid=US:en"
     ],
     "gwinnettcitizen.com": [
       "https://gwinnettcitizen.com/feed/"
     ],
+    "gwinnettdailyonline.com": [
+      "https://news.google.com/rss/search?q=site:gwinnettdailyonline.com&hl=en&gl=US&ceid=US:en"
+    ],
     "gwinnettdailypost.com": [
       "http://www.gwinnettdailypost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "henrycountytimes.com": [
+      "https://www.henrycountytimes.com/feed/"
     ],
     "henryherald.com": [
       "http://www.henryherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -33,20 +175,65 @@
     "herald-leader.net": [
       "https://www.herald-leader.net/feed/"
     ],
+    "jcnews.com": [
+      "https://www.jcnews.com/rss.xml"
+    ],
+    "jdledger.com": [
+      "https://www.jdledger.com/feed/"
+    ],
+    "koreadaily.com": [
+      "https://news.google.com/rss/search?q=site:koreadaily.com&hl=ko&gl=US&ceid=US:ko"
+    ],
+    "lagrangenews.com": [
+      "https://www.lagrangenews.com/rss.xml"
+    ],
+    "lakesidenews.com": [
+      "https://lakesidenews.com/feed/"
+    ],
+    "macondaily.com": [
+      "https://news.google.com/rss/search?q=site:macondaily.com&hl=en&gl=US&ceid=US:en"
+    ],
     "mainstreetnews.com": [
       "https://www.mainstreetnews.com/search/?f=rss&t=article&c=jackson%2Fpublic_safety&l=50&s=start_time&sd=desc"
+    ],
+    "mcduffieprogress.com": [
+      "https://news.google.com/rss/search?q=site:mcduffieprogress.com&hl=en&gl=US&ceid=US:en"
     ],
     "mdjonline.com": [
       "http://www.mdjonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "morgancountycitizen.com": [
+      "https://news.google.com/rss/search?q=site:morgancountycitizen.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "moultrieobserver.com": [
+      "https://moultrieobserver.com/feed/"
+    ],
+    "mundohispanico.com": [
+      "https://news.google.com/rss/search?q=site:mundohispanico.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "myfoxatlanta.com": [
+      "https://news.google.com/rss/search?q=site:myfoxatlanta.com&hl=en&gl=US&ceid=US:en"
+    ],
     "news-daily.com": [
       "http://www.news-daily.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "news-reporter.com": [
+      "https://www.news-reporter.com/feed/"
+    ],
+    "nganews.com": [
+      "https://news.google.com/rss/search?q=site:nganews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "northgeorgialiving.com": [
+      "https://northgeorgialiving.com/feed/"
     ],
     "northwestgeorgianews.com": [
       "http://www.northwestgeorgianews.com/search/?f=rss&t=article&c=rome&l=50&s=start_time&sd=desc"
     ],
     "oconeeenterprise.com": [
       "http://www.oconeeenterprise.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "oglethorpe.edu": [
+      "https://oglethorpe.edu/feed/"
     ],
     "pickensprogress.com": [
       "https://pickensprogress.com/feed/"
@@ -62,11 +249,95 @@
       "https://roughdraftatlanta.com/category/buckhead/feed/",
       "https://roughdraftatlanta.com/web-stories/feed/"
     ],
+    "savannahbusinessjournal.com": [
+      "https://news.google.com/rss/search?q=site:savannahbusinessjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "savannahmagazine.com": [
+      "https://savannahmagazine.com/feed/"
+    ],
+    "savannahnow.com": [
+      "https://news.google.com/rss/search?q=site:savannahnow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "shorter.edu": [
+      "https://news.google.com/rss/search?q=site:shorter.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "statesboroherald.com": [
+      "https://news.google.com/rss/search?q=site:statesboroherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sundaypaper.com": [
+      "https://news.google.com/rss/search?q=site:sundaypaper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "swjpc.com": [
+      "https://news.google.com/rss/search?q=site:swjpc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tattnalljournal.com": [
+      "https://news.google.com/rss/search?q=site:tattnalljournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theatlantavoice.com": [
+      "https://www.theatlantavoice.com/rss.xml"
+    ],
+    "theberrienpress.com": [
+      "https://www.theberrienpress.com/feed/"
+    ],
+    "theblacksheartimes.com": [
+      "https://www.theblacksheartimes.com/rss/articles"
+    ],
     "thebrunswicknews.com": [
       "http://thebrunswicknews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "thechampionnewspaper.com": [
+      "https://thechampionnewspaper.com/feed/"
+    ],
     "thecitizen.com": [
       "https://thecitizen.com/feed/"
+    ],
+    "theclaytontribune.com": [
+      "https://www.theclaytontribune.com/rss.xml"
+    ],
+    "theclinchcountynews.com": [
+      "https://www.theclinchcountynews.com/feed/"
+    ],
+    "thedahloneganugget.com": [
+      "https://www.thedahloneganugget.com/rss.xml"
+    ],
+    "thedariennews.net": [
+      "https://www.thedariennews.net/feed/"
+    ],
+    "thehartwellsun.com": [
+      "https://www.thehartwellsun.com/rss.xml"
+    ],
+    "theislanderonline.com": [
+      "https://www.theislanderonline.com/feed/"
+    ],
+    "themonticellonews.com": [
+      "https://www.themonticellonews.com/feed/"
+    ],
+    "thenewsobserver.com": [
+      "https://news.google.com/rss/search?q=site:thenewsobserver.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thenortheastgeorgian.com": [
+      "https://www.thenortheastgeorgian.com/rss.xml"
+    ],
+    "theocillastar.com": [
+      "https://www.theocillastar.com/feed/"
+    ],
+    "thepostsearchlight.com": [
+      "https://thepostsearchlight.com/feed/"
+    ],
+    "thepress-sentinel.com": [
+      "https://www.thepress-sentinel.com/rss.xml"
+    ],
+    "thesummervillenews.com": [
+      "https://www.thesummervillenews.com/feed/"
+    ],
+    "thetoccoarecord.com": [
+      "https://www.thetoccoarecord.com/rss.xml"
+    ],
+    "theweekly.com": [
+      "https://news.google.com/rss/search?q=site:theweekly.com&hl=en&gl=US&ceid=US:en"
     ],
     "thewestgeorgian.com": [
       "https://thewestgeorgian.com/feed/"
@@ -74,11 +345,77 @@
     "thewiregrassfarmer.com": [
       "https://www.thewiregrassfarmer.com/feed/"
     ],
+    "tiftongazette.com": [
+      "https://tiftongazette.com/feed/"
+    ],
     "times-herald.com": [
       "http://www.times-herald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "timescourier.com": [
+      "https://news.google.com/rss/search?q=site:timescourier.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "timesenterprise.com": [
+      "https://timesenterprise.com/feed/"
+    ],
+    "townscountyherald.net": [
+      "https://news.google.com/rss/search?q=site:townscountyherald.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "tribune-georgian.com": [
+      "https://www.tribune-georgian.com/rss.xml"
+    ],
+    "tv35.tv": [
+      "https://news.google.com/rss/search?q=site:tv35.tv&hl=en&gl=US&ceid=US:en"
+    ],
+    "unionrecorder.com": [
+      "https://unionrecorder.com/feed/"
+    ],
+    "univision.com": [
+      "https://news.google.com/rss/search?q=site:univision.com&hl=es-419&gl=US&ceid=US:es"
+    ],
+    "valdostadailytimes.com": [
+      "https://valdostadailytimes.com/feed/"
+    ],
+    "valdostatoday.com": [
+      "https://valdostatoday.com/feed/"
+    ],
+    "walb.com": [
+      "https://news.google.com/rss/search?q=site:walb.com&hl=en&gl=US&ceid=US:en"
+    ],
     "waltontribune.com": [
       "https://www.waltontribune.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "warnerrobinspatriot.com": [
+      "https://news.google.com/rss/search?q=site:warnerrobinspatriot.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wgxa.tv": [
+      "https://news.google.com/rss/search?q=site:wgxa.tv&hl=en&gl=US&ceid=US:en"
+    ],
+    "whitecountynews.net": [
+      "https://www.whitecountynews.net/rss.xml"
+    ],
+    "wjbf.com": [
+      "https://news.google.com/rss/search?q=site:wjbf.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wjcl.com": [
+      "https://news.google.com/rss/search?q=site:wjcl.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wrdw.com": [
+      "https://news.google.com/rss/search?q=site:wrdw.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wsav.com": [
+      "https://news.google.com/rss/search?q=site:wsav.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wsbradio.com": [
+      "https://news.google.com/rss/search?q=site:wsbradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wsbtv.com": [
+      "https://news.google.com/rss/search?q=site:wsbtv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtoc.com": [
+      "https://news.google.com/rss/search?q=site:wtoc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtvm.com": [
+      "https://news.google.com/rss/search?q=site:wtvm.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

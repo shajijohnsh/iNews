@@ -2,11 +2,32 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "KY",
-  "total_domains": 43,
-  "total_feeds": 47,
+  "total_domains": 82,
+  "total_feeds": 86,
   "feeds": {
     "adairprogress.com": [
       "https://www.adairprogress.com/feed/"
+    ],
+    "bgdailynews.com": [
+      "https://bgdailynews.com/feed/"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "campbellsville.edu": [
+      "https://news.google.com/rss/search?q=site:campbellsville.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "carlisle-courier.com": [
+      "https://www.carlisle-courier.com/feed/"
+    ],
+    "clintonnews.net": [
+      "https://news.google.com/rss/search?q=site:clintonnews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "courier-journal.com": [
+      "https://news.google.com/rss/search?q=site:courier-journal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "courierpress.com": [
+      "https://news.google.com/rss/search?q=site:courierpress.com&hl=en&gl=US&ceid=US:en"
     ],
     "cpcnewspapers.com": [
       "https://www.cpcnewspapers.com/feed/"
@@ -17,17 +38,41 @@
     "dailyindependent.com": [
       "http://www.dailyindependent.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "falmouthoutlook.com": [
+      "https://www.falmouthoutlook.com/rss.xml"
+    ],
     "floydct.com": [
       "http://www.floydct.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "fortcampbellcourier.com": [
+      "https://news.google.com/rss/search?q=site:fortcampbellcourier.com&hl=en&gl=US&ceid=US:en"
+    ],
     "franklinfavorite.com": [
       "http://www.franklinfavorite.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "garrardcentralrecord.com": [
+      "https://news.google.com/rss/search?q=site:garrardcentralrecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "glasgowdailytimes.com": [
+      "https://news.google.com/rss/search?q=site:glasgowdailytimes.com&hl=en&gl=US&ceid=US:en"
     ],
     "hancockclarion.com": [
       "https://www.hancockclarion.com/feed/"
     ],
     "harrodsburgherald.com": [
       "https://www.harrodsburgherald.com/feed/"
+    ],
+    "hazard-herald.com": [
+      "https://news.google.com/rss/search?q=site:hazard-herald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "henderson.kctcs.edu": [
+      "https://news.google.com/rss/search?q=site:henderson.kctcs.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "heraldledger.com": [
+      "https://news.google.com/rss/search?q=site:heraldledger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kentuckymonthly.com": [
+      "https://www.kentuckymonthly.com/api/rss/content.rss"
     ],
     "kentuckynewera.com": [
       "http://www.kentuckynewera.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -42,6 +87,9 @@
     "kypress.com": [
       "https://kypress.com/feed/"
     ],
+    "lanereport.com": [
+      "https://lanereport.com/feed/"
+    ],
     "lewiscountyherald.com": [
       "https://lewiscountyherald.com/feed/"
     ],
@@ -54,8 +102,14 @@
     "mccrearyjournal.com": [
       "https://www.mccrearyjournal.com/feed/"
     ],
+    "meadecountymessenger.com": [
+      "https://www.meadecountymessenger.com/feed/"
+    ],
     "messenger-inquirer.com": [
       "http://www.messenger-inquirer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "msadvocate.com": [
+      "https://news.google.com/rss/search?q=site:msadvocate.com&hl=en&gl=US&ceid=US:en"
     ],
     "murrayledger.com": [
       "http://www.murrayledger.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -106,17 +160,44 @@
     "sentinel-echo.com": [
       "http://www.sentinel-echo.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
     "smileypete.com": [
       "https://smileypete.com/api/rss/content.rss"
     ],
     "somerset-kentucky.com": [
       "http://www.somerset-kentucky.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "state-journal.com": [
+      "https://state-journal.com/feed/"
+    ],
+    "surfky.com": [
+      "https://news.google.com/rss/search?q=site:surfky.com&hl=en&gl=US&ceid=US:en"
+    ],
     "the-messenger.com": [
       "http://www.the-messenger.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "theasburycollegian.com": [
+      "https://www.theasburycollegian.com/feed/"
+    ],
     "thecitizen-times.com": [
       "https://www.thecitizen-times.com/feed/"
+    ],
+    "thefarmerspride.com": [
+      "https://news.google.com/rss/search?q=site:thefarmerspride.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thegallatincountynews.com": [
+      "https://news.google.com/rss/search?q=site:thegallatincountynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "themanchesterenterprise.com": [
+      "https://news.google.com/rss/search?q=site:themanchesterenterprise.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thenews.org": [
+      "https://news.google.com/rss/search?q=site:thenews.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "thenewsjournal.net": [
+      "https://news.google.com/rss/search?q=site:thenewsjournal.net&hl=en&gl=US&ceid=US:en"
     ],
     "thenortherner.com": [
       "https://www.thenortherner.com/feed/",
@@ -131,12 +212,48 @@
     "tompkinsvillenews.com": [
       "https://www.tompkinsvillenews.com/feed/"
     ],
+    "voice-tribune.com": [
+      "https://news.google.com/rss/search?q=site:voice-tribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wave3.com": [
+      "https://news.google.com/rss/search?q=site:wave3.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wbko.com": [
+      "https://news.google.com/rss/search?q=site:wbko.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wcluradio.com": [
+      "https://news.google.com/rss/search?q=site:wcluradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wcoutlook.com": [
+      "https://news.google.com/rss/search?q=site:wcoutlook.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wdrb.com": [
+      "https://news.google.com/rss/search?q=site:wdrb.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "whas11.com": [
+      "https://www.whas11.com/feeds/syndication/rss/news"
+    ],
+    "whopam.com": [
+      "https://news.google.com/rss/search?q=site:whopam.com&hl=en&gl=US&ceid=US:en"
+    ],
     "wkuherald.com": [
       "https://wkuherald.com/feed/",
       "https://wkuherald.com/feed/atom/"
     ],
+    "wkyt.com": [
+      "https://news.google.com/rss/search?q=site:wkyt.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wkyufm.org": [
+      "https://news.google.com/rss/search?q=site:wkyufm.org&hl=en&gl=US&ceid=US:en"
+    ],
     "woodfordsun.com": [
       "https://www.woodfordsun.com/blog-feed.xml"
+    ],
+    "wtvq.com": [
+      "https://news.google.com/rss/search?q=site:wtvq.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wvlkam.com": [
+      "https://news.google.com/rss/search?q=site:wvlkam.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

@@ -2,18 +2,45 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "SC",
-  "total_domains": 21,
-  "total_feeds": 25,
+  "total_domains": 65,
+  "total_feeds": 71,
   "feeds": {
+    "abccolumbia.com": [
+      "https://www.abccolumbia.com/feed/"
+    ],
+    "abcnews4.com": [
+      "https://news.google.com/rss/search?q=site:abcnews4.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "blufftontoday.com": [
+      "https://news.google.com/rss/search?q=site:blufftontoday.com&hl=en&gl=US&ceid=US:en"
+    ],
     "blythewoodonline.com": [
       "https://blythewoodonline.com/feed/"
     ],
     "charlestoncitypaper.com": [
       "https://charlestoncitypaper.com/feed/"
     ],
+    "charlestonmag.com": [
+      "https://news.google.com/rss/search?q=site:charlestonmag.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "charlestonmercury.com": [
+      "https://www.charlestonmercury.com/blog-feed.xml"
+    ],
+    "coastalobserver.com": [
+      "https://coastalobserver.com/feed/"
+    ],
     "collegianonline.com": [
       "https://collegianonline.com/feed/",
       "https://collegianonline.com/feed/atom/"
+    ],
+    "colletontoday.com": [
+      "https://news.google.com/rss/search?q=site:colletontoday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "columbiametro.com": [
+      "https://news.google.com/rss/search?q=site:columbiametro.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailygamecock.com": [
+      "https://dailygamecock.com/xml/feed/firehose.xml"
     ],
     "dillonheraldonline.com": [
       "http://www.dillonheraldonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -21,8 +48,29 @@
     "edgefieldadvertiser.com": [
       "https://www.edgefieldadvertiser.com/feed/"
     ],
+    "edgefielddaily.com": [
+      "https://news.google.com/rss/search?q=site:edgefielddaily.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "foxcarolina.com": [
+      "https://news.google.com/rss/search?q=site:foxcarolina.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "goupstate.com": [
+      "https://news.google.com/rss/search?q=site:goupstate.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "greenvillebusinessmag.com": [
+      "https://news.google.com/rss/search?q=site:greenvillebusinessmag.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "greenvillejournal.com": [
+      "https://greenvillejournal.com/feed/"
+    ],
+    "gwdtoday.com": [
+      "https://news.google.com/rss/search?q=site:gwdtoday.com&hl=en&gl=US&ceid=US:en"
+    ],
     "heraldadvocate.com": [
       "https://heraldadvocate.com/feed/"
+    ],
+    "independentmail.com": [
+      "https://news.google.com/rss/search?q=site:independentmail.com&hl=en&gl=US&ceid=US:en"
     ],
     "indexjournal.com": [
       "http://www.indexjournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -33,8 +81,23 @@
     "laurenscountyadvertiser.net": [
       "https://www.laurenscountyadvertiser.net/feed/"
     ],
+    "lexingtonchronicle.com": [
+      "https://news.google.com/rss/search?q=site:lexingtonchronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "live5news.com": [
+      "https://news.google.com/rss/search?q=site:live5news.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lowcountrytoday.com": [
+      "https://news.google.com/rss/search?q=site:lowcountrytoday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "manninglive.com": [
+      "https://news.google.com/rss/search?q=site:manninglive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "myhorrynews.com": [
       "http://www.myhorrynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "mymctoday.com": [
+      "https://www.mymctoday.com/feed/"
     ],
     "mytjnow.com": [
       "https://mytjnow.com/feed/",
@@ -43,13 +106,26 @@
     "newberryobserver.com": [
       "https://www.newberryobserver.com/feed"
     ],
+    "nmbtimes.com": [
+      "https://news.google.com/rss/search?q=site:nmbtimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "patriotnewsonline.com": [
+      "https://patriotnewsonline.com/feed/",
+      "https://patriotnewsonline.com/feed/atom/"
+    ],
     "postandcourier.com": [
       "https://www.postandcourier.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
       "https://www.postandcourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
       "https://www.postandcourier.com/search/?f=rss&t=article&c=our-gazette%2Fcommunity-news&l=50&s=start_time&sd=desc"
     ],
+    "powdersvillepost.com": [
+      "https://news.google.com/rss/search?q=site:powdersvillepost.com&hl=en&gl=US&ceid=US:en"
+    ],
     "saludastandard-sentinel.com": [
       "https://saludastandard-sentinel.com/feed/"
+    ],
+    "savannahnow.com": [
+      "https://news.google.com/rss/search?q=site:savannahnow.com&hl=en&gl=US&ceid=US:en"
     ],
     "scnow.com": [
       "http://scnow.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -57,17 +133,75 @@
     "scpress.org": [
       "https://scpress.org/feed/"
     ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
     "thedanielislandnews.com": [
       "https://thedanielislandnews.com/rss.xml"
+    ],
+    "theeaglerecord.com": [
+      "https://news.google.com/rss/search?q=site:theeaglerecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theeasleyprogress.com": [
+      "https://theeasleyprogress.com/feed"
+    ],
+    "theitem.com": [
+      "https://news.google.com/rss/search?q=site:theitem.com&hl=en&gl=US&ceid=US:en"
     ],
     "thejournalonline.com": [
       "https://thejournalonline.com/feed/"
     ],
+    "thelinkpaper.com": [
+      "https://www.thelinkpaper.com/feed/"
+    ],
+    "themiscellany.org": [
+      "https://themiscellany.org/rss.xml"
+    ],
+    "thepeoplesentinel.com": [
+      "https://news.google.com/rss/search?q=site:thepeoplesentinel.com&hl=en&gl=US&ceid=US:en"
+    ],
     "thetandd.com": [
       "http://thetandd.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "unioncountynews.org": [
+      "https://news.google.com/rss/search?q=site:unioncountynews.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "uniondailytimes.com": [
+      "https://news.google.com/rss/search?q=site:uniondailytimes.com&hl=en&gl=US&ceid=US:en"
+    ],
     "upstatetoday.com": [
       "http://upstatetoday.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "waim.us": [
+      "https://waim.us/feed/",
+      "https://waim.us/home/feed/"
+    ],
+    "wbtw.com": [
+      "https://news.google.com/rss/search?q=site:wbtw.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wistv.com": [
+      "https://news.google.com/rss/search?q=site:wistv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wkdk.com": [
+      "https://wkdk.com/feed/"
+    ],
+    "wltx.com": [
+      "https://www.wltx.com/feeds/syndication/rss/news"
+    ],
+    "wmbfnews.com": [
+      "https://news.google.com/rss/search?q=site:wmbfnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtma.com": [
+      "https://news.google.com/rss/search?q=site:wtma.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wvoc.com": [
+      "https://news.google.com/rss/search?q=site:wvoc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wyff4.com": [
+      "https://news.google.com/rss/search?q=site:wyff4.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "yourislandnews.com": [
+      "https://yourislandnews.com/feed/"
     ],
     "yourpickenscounty.com": [
       "https://www.yourpickenscounty.com/feed/"

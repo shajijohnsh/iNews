@@ -2,14 +2,29 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "ME",
-  "total_domains": 19,
-  "total_feeds": 33,
+  "total_domains": 57,
+  "total_feeds": 73,
   "feeds": {
+    "1019therock.com": [
+      "https://1019therock.com/feed/"
+    ],
+    "b985.fm": [
+      "https://b985.fm/feed/"
+    ],
     "bangordailynews.com": [
       "https://bangordailynews.com/feed/",
       "https://www.bangordailynews.com/feed/",
       "https://bangordailynews.com/web-stories/feed/",
       "https://www.bangordailynews.com/web-stories/feed/"
+    ],
+    "boothbayregister.com": [
+      "https://www.boothbayregister.com/rss.xml"
+    ],
+    "bowdoinorient.com": [
+      "https://bowdoinorient.com/feed/"
+    ],
+    "calais.news": [
+      "https://www.calais.news/rss/"
     ],
     "capecourier.com": [
       "https://capecourier.com/feed/"
@@ -17,11 +32,30 @@
     "centralmaine.com": [
       "https://www.centralmaine.com/feed/"
     ],
+    "colbyecho.news": [
+      "https://colbyecho.news/feed/"
+    ],
     "conwaydailysun.com": [
       "http://www.conwaydailysun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "dailybulldog.com": [
+      "https://dailybulldog.com/feed/"
+    ],
+    "downeast.com": [
+      "https://news.google.com/rss/search?q=site:downeast.com&hl=en&gl=US&ceid=US:en"
+    ],
     "ellsworthamerican.com": [
       "http://www.ellsworthamerican.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "fiddleheadfocus.com": [
+      "https://fiddleheadfocus.com/feed/",
+      "https://fiddleheadfocus.com/rss"
+    ],
+    "fox23maine.com": [
+      "https://news.google.com/rss/search?q=site:fox23maine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "foxbangor.com": [
+      "https://news.google.com/rss/search?q=site:foxbangor.com&hl=en&gl=US&ceid=US:en"
     ],
     "frontpage.thewindhameagle.com": [
       "https://frontpage.thewindhameagle.com/feeds/posts/default",
@@ -35,17 +69,42 @@
       "https://lcnme.com/feed/",
       "https://lcnme.com/feed/atom/"
     ],
+    "lincnews.com": [
+      "https://news.google.com/rss/search?q=site:lincnews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "machiasnews.com": [
       "https://www.machiasnews.com/rss/"
+    ],
+    "mainebeacon.com": [
+      "https://mainebeacon.com/feed/",
+      "https://feeds.feedburner.com/mainebeacon"
+    ],
+    "mainebiz.biz": [
+      "https://news.google.com/rss/search?q=site:mainebiz.biz&hl=en&gl=US&ceid=US:en"
     ],
     "mainecampus.com": [
       "https://mainecampus.com/feed/"
     ],
+    "maineinsights.com": [
+      "https://maineinsights.com/feed/"
+    ],
     "mainepressassociation.org": [
       "https://mainepressassociation.org/feed/"
     ],
+    "mainepublic.org": [
+      "https://news.google.com/rss/search?q=site:mainepublic.org&hl=en&gl=US&ceid=US:en"
+    ],
     "mdislander.com": [
       "http://www.mdislander.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "newscentermaine.com": [
+      "https://www.newscentermaine.com/feeds/syndication/rss/news"
+    ],
+    "penbaypilot.com": [
+      "https://www.penbaypilot.com/rss.xml"
+    ],
+    "portlandphoenix.me": [
+      "https://portlandphoenix.me/feed/"
     ],
     "pressherald.com": [
       "https://www.pressherald.com/politics/feed/",
@@ -55,8 +114,29 @@
       "https://www.pressherald.com/journal-tribune/feed/",
       "https://www.pressherald.com/times-record/feed/"
     ],
+    "q1065.fm": [
+      "https://q1065.fm/feed/"
+    ],
+    "q961.com": [
+      "https://q961.com/feed/"
+    ],
+    "qdy.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:qdy.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
     "quoddytides.com": [
       "https://www.quoddytides.com/rss/"
+    ],
+    "rollingthunderexpress.com": [
+      "https://news.google.com/rss/search?q=site:rollingthunderexpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sacobaynews.com": [
+      "https://news.google.com/rss/search?q=site:sacobaynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sanfordspringvalenews.com": [
+      "https://news.google.com/rss/search?q=site:sanfordspringvalenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "seacoastonline.com": [
+      "https://news.google.com/rss/search?q=site:seacoastonline.com&hl=en&gl=US&ceid=US:en"
     ],
     "sunjournal.com": [
       "https://www.sunjournal.com/feed/",
@@ -69,12 +149,48 @@
     "thecounty.me": [
       "https://thecounty.me/feed/"
     ],
+    "thedailyme.com": [
+      "https://news.google.com/rss/search?q=site:thedailyme.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theirregular.com": [
+      "https://www.theirregular.com/feed/"
+    ],
+    "thesmccbeacon.com": [
+      "https://thesmccbeacon.com/feed/"
+    ],
+    "theweeklysentinel.com": [
+      "https://news.google.com/rss/search?q=site:theweeklysentinel.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thewestendnews.com": [
+      "https://thewestendnews.com/feed/"
+    ],
+    "townline.org": [
+      "https://townline.org/feed/"
+    ],
     "twincitytimes.com": [
       "https://twincitytimes.com/feed"
     ],
     "usmfreepress.org": [
       "https://usmfreepress.org/feed/",
       "https://usmfreepress.org/feed/atom/"
+    ],
+    "wabi.tv": [
+      "https://news.google.com/rss/search?q=site:wabi.tv&hl=en&gl=US&ceid=US:en"
+    ],
+    "wagmtv.com": [
+      "https://news.google.com/rss/search?q=site:wagmtv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "waterbororeporter.com": [
+      "https://news.google.com/rss/search?q=site:waterbororeporter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wgme.com": [
+      "https://news.google.com/rss/search?q=site:wgme.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wiscassetnewspaper.com": [
+      "https://www.wiscassetnewspaper.com/rss.xml"
+    ],
+    "ywsg.com": [
+      "https://news.google.com/rss/search?q=site:ywsg.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

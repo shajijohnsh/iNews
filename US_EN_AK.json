@@ -2,11 +2,44 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "AK",
-  "total_domains": 10,
-  "total_feeds": 10,
+  "total_domains": 59,
+  "total_feeds": 60,
   "feeds": {
+    "adn.com": [
+      "https://news.google.com/rss/search?q=site:adn.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "akbizmag.com": [
+      "https://www.akbizmag.com/feed/"
+    ],
+    "akinsidepassage.org": [
+      "https://news.google.com/rss/search?q=site:akinsidepassage.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "alaska-native-news.com": [
+      "https://alaska-native-news.com/feed/"
+    ],
+    "alaska.statenews.net": [
+      "https://news.google.com/rss/search?q=site:alaska.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "alaskamagazine.com": [
+      "https://news.google.com/rss/search?q=site:alaskamagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "alaskasnewssource.com": [
+      "https://news.google.com/rss/search?q=site:alaskasnewssource.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "anchoragepress.com": [
+      "https://anchoragepress.com/rss.xml"
+    ],
+    "apeonline.org": [
+      "https://www.apeonline.org/feed/"
+    ],
+    "apradio.org": [
+      "https://news.google.com/rss/search?q=site:apradio.org&hl=en&gl=US&ceid=US:en"
+    ],
     "chilkatvalleynews.com": [
       "https://www.chilkatvalleynews.com/feed/"
+    ],
+    "copperriverrecord.net": [
+      "https://news.google.com/rss/search?q=site:copperriverrecord.net&hl=en&gl=US&ceid=US:en"
     ],
     "deltadiscovery.com": [
       "https://deltadiscovery.com/feed/"
@@ -14,14 +47,80 @@
     "deltawindonline.com": [
       "http://www.deltawindonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "dvidshub.net": [
+      "https://news.google.com/rss/search?q=site:dvidshub.net&hl=en&gl=US&ceid=US:en"
+    ],
     "frontiersman.com": [
       "https://www.frontiersman.com/latest/rss/"
+    ],
+    "homernews.com": [
+      "https://www.homernews.com/feed/"
+    ],
+    "kbbi.org": [
+      "https://news.google.com/rss/search?q=site:kbbi.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kdlg.org": [
+      "https://news.google.com/rss/search?q=site:kdlg.org&hl=en&gl=US&ceid=US:en"
     ],
     "ketchikandailynews.com": [
       "http://www.ketchikandailynews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "kfarradio.com": [
+      "https://kfarradio.com/feed/"
+    ],
+    "kfqd.com": [
+      "https://news.google.com/rss/search?q=site:kfqd.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kfsk.org": [
+      "https://news.google.com/rss/search?q=site:kfsk.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "khns.org": [
+      "https://khns.org/feed/podcast/khns-newscasts/"
+    ],
+    "kiyu.com": [
+      "https://kiyu.com/feed/"
+    ],
+    "kmxt.org": [
+      "https://news.google.com/rss/search?q=site:kmxt.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "knba.org": [
+      "https://news.google.com/rss/search?q=site:knba.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "knom.org": [
+      "https://knom.org/feed/"
+    ],
     "kodiakdailymirror.com": [
       "http://www.kodiakdailymirror.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "kotz.org": [
+      "https://news.google.com/rss/search?q=site:kotz.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "krbd.org": [
+      "https://www.krbd.org/feed/"
+    ],
+    "ktna.org": [
+      "https://ktna.org/rss/"
+    ],
+    "ktoo.org": [
+      "https://news.google.com/rss/search?q=site:ktoo.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kuac.org": [
+      "https://kuac.org/feed/"
+    ],
+    "kucb.org": [
+      "https://news.google.com/rss/search?q=site:kucb.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kvakradio.com": [
+      "https://www.kvakradio.com/feed/"
+    ],
+    "kyuk.org": [
+      "https://news.google.com/rss/search?q=site:kyuk.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "livealaskanews.com": [
+      "https://news.google.com/rss/search?q=site:livealaskanews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mustreadalaska.com": [
+      "https://mustreadalaska.com/feed/"
     ],
     "newsminer.com": [
       "http://www.newsminer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -29,11 +128,60 @@
     "nomenugget.net": [
       "https://nomenugget.net/rss.xml/m"
     ],
+    "northstarcatholic.org": [
+      "https://northstarcatholic.org/feed/"
+    ],
+    "peninsulaclarion.com": [
+      "https://www.peninsulaclarion.com/feed/"
+    ],
+    "petersburgpilot.com": [
+      "https://www.petersburgpilot.com/rss"
+    ],
+    "petroleumnews.com": [
+      "https://news.google.com/rss/search?q=site:petroleumnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "powreport.com": [
+      "https://www.powreport.com/feeds/posts/default",
+      "https://www.powreport.com/feeds/posts/default?alt=rss"
+    ],
+    "radiokenai.net": [
+      "https://news.google.com/rss/search?q=site:radiokenai.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "seldovia.com": [
+      "https://news.google.com/rss/search?q=site:seldovia.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "seniorvoicealaska.com": [
+      "https://www.seniorvoicealaska.com/rss"
+    ],
+    "sitkasentinel.com": [
+      "https://news.google.com/rss/search?q=site:sitkasentinel.com&hl=en&gl=US&ceid=US:en"
+    ],
     "skagwaynews.com": [
       "https://skagwaynews.com/feed.atom"
     ],
+    "thebiglaketimes.com": [
+      "https://www.thebiglaketimes.com/feed/"
+    ],
     "thecordovatimes.com": [
       "https://thecordovatimes.com/feed/"
+    ],
+    "thelocalpaper.com": [
+      "https://news.google.com/rss/search?q=site:thelocalpaper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thenorthernlight.org": [
+      "https://news.google.com/rss/search?q=site:thenorthernlight.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "thesewardphoenixlog.com": [
+      "https://www.thesewardphoenixlog.com/feed/"
+    ],
+    "uaswhalesong.com": [
+      "https://uaswhalesong.com/feed/"
+    ],
+    "webcenterfairbanks.com": [
+      "https://news.google.com/rss/search?q=site:webcenterfairbanks.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wrangellsentinel.com": [
+      "https://news.google.com/rss/search?q=site:wrangellsentinel.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

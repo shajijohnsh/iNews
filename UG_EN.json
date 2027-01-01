@@ -1,12 +1,34 @@
 {
   "country_code": "UG",
   "language_code": "EN",
-  "total_domains": 38,
-  "total_feeds": 66,
+  "total_domains": 61,
+  "total_feeds": 91,
   "feeds": {
+    "256businessnews.com": [
+      "https://www.256businessnews.com/feed/"
+    ],
+    "bbstv.ug": [
+      "https://news.google.com/rss/search?q=site:bbstv.ug&hl=en&gl=UG&ceid=UG:en"
+    ],
+    "bigeye.ug": [
+      "https://bigeye.ug/feed/"
+    ],
+    "busiweek.com": [
+      "https://news.google.com/rss/search?q=site:busiweek.com&hl=en&gl=UG&ceid=UG:en"
+    ],
+    "capitalradio.co.ug": [
+      "https://news.google.com/rss/search?q=site:capitalradio.co.ug&hl=en&gl=UG&ceid=UG:en"
+    ],
     "chimpreports.com": [
       "https://chimpreports.com/category/blog/feed/",
       "https://chimpreports.com/feed/"
+    ],
+    "dailypost.ug": [
+      "https://dailypost.ug/feed/",
+      "https://dailypost.ug/feed/atom/"
+    ],
+    "dignited.com": [
+      "https://news.google.com/rss/search?q=site:dignited.com&hl=en&gl=UG&ceid=UG:en"
     ],
     "dispatch.ug": [
       "https://www.dispatch.ug/feed/"
@@ -14,10 +36,22 @@
     "dppa.un.org": [
       "https://dppa.un.org/en/rss.xml"
     ],
+    "eagle.co.ug": [
+      "https://eagle.co.ug/feed/"
+    ],
+    "edge.ug": [
+      "https://edge.ug/feed/"
+    ],
+    "flashugnews.com": [
+      "https://flashugnews.com/feed/"
+    ],
     "food-safety.com": [
       "https://www.food-safety.com/rss/topic/288",
       "https://www.food-safety.com/rss/topic/296",
       "https://www.food-safety.com/rss/articles"
+    ],
+    "howwe.biz": [
+      "https://news.google.com/rss/search?q=site:howwe.biz&hl=en&gl=UG&ceid=UG:en"
     ],
     "huskers.com": [
       "https://huskers.com/rss.aspx"
@@ -25,9 +59,16 @@
     "independent.co.ug": [
       "https://www.independent.co.ug/feed/"
     ],
+    "kawowo.com": [
+      "https://kawowo.com/feed/",
+      "https://kawowo.com/web-stories/feed/"
+    ],
     "mbu.ug": [
       "https://mbu.ug/feed/",
       "https://mbu.ug/web-stories/feed/"
+    ],
+    "mediacentre.go.ug": [
+      "https://mediacentre.go.ug/feed"
     ],
     "mei.edu": [
       "https://www.mei.edu/rss.xml"
@@ -36,8 +77,17 @@
       "https://www.monitor.co.ug/rss.xml",
       "https://www.monitor.co.ug/service/rss/uganda/1448278/feed.rss"
     ],
+    "nbs.ug": [
+      "https://nbs.ug/feed/"
+    ],
     "news.gsu.edu": [
       "https://news.gsu.edu/feed/"
+    ],
+    "newslexpoint.com": [
+      "https://newslexpoint.com/feed/"
+    ],
+    "newvision.co.ug": [
+      "https://news.google.com/rss/search?q=site:newvision.co.ug&hl=en&gl=UG&ceid=UG:en"
     ],
     "nilepost.co.ug": [
       "https://nilepost.co.ug/feed/"
@@ -64,12 +114,27 @@
     "pulse.ug": [
       "https://www.pulse.ug/rss-articles.xml"
     ],
+    "radioonefm90.com": [
+      "https://radioonefm90.com/feed/"
+    ],
+    "radiowa.org": [
+      "https://radiowa.org/feed/"
+    ],
     "redpepper.co.ug": [
       "https://redpepper.co.ug/feed/"
     ],
     "softpower.ug": [
       "https://softpower.ug/feed/",
       "https://www.softpower.ug/feed/"
+    ],
+    "spyuganda.com": [
+      "https://www.spyuganda.com/feed/"
+    ],
+    "sqoop.co.ug": [
+      "https://www.sqoop.co.ug/feed"
+    ],
+    "sunrise.ug": [
+      "https://news.google.com/rss/search?q=site:sunrise.ug&hl=en&gl=UG&ceid=UG:en"
     ],
     "thecut.com": [
       "https://www.thecut.com/feeds/flipboard.rss"
@@ -79,6 +144,9 @@
     ],
     "theheritagetimes.com": [
       "https://www.theheritagetimes.com/feed/"
+    ],
+    "theinvestigatornews.com": [
+      "https://news.google.com/rss/search?q=site:theinvestigatornews.com&hl=en&gl=UG&ceid=UG:en"
     ],
     "thetowerpost.com": [
       "https://thetowerpost.com/feed/"
@@ -94,6 +162,9 @@
     ],
     "ug.usembassy.gov": [
       "https://ug.usembassy.gov/feed/"
+    ],
+    "ugandaonline.net": [
+      "https://news.google.com/rss/search?q=site:ugandaonline.net&hl=en&gl=UG&ceid=UG:en"
     ],
     "ugandaradionetwork.com": [
       "https://ugandaradionetwork.com/s/feed/",

@@ -2,9 +2,18 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "HI",
-  "total_domains": 12,
-  "total_feeds": 21,
+  "total_domains": 38,
+  "total_feeds": 47,
   "feeds": {
+    "bigislandgazette.com": [
+      "https://news.google.com/rss/search?q=site:bigislandgazette.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bigislandvideonews.com": [
+      "https://www.bigislandvideonews.com/feed/"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
     "civilbeat.org": [
       "https://www.civilbeat.org/author/yjung/feed/",
       "https://www.civilbeat.org/feed/",
@@ -15,11 +24,29 @@
       "https://www.civilbeat.org/author/kevin-knodell/feed/",
       "https://www.civilbeat.org/author/stewartyerton/feed/"
     ],
+    "dvidshub.net": [
+      "https://news.google.com/rss/search?q=site:dvidshub.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "hawaii247.com": [
+      "https://hawaii247.com/feed/"
+    ],
     "hawaiiarmyweekly.com": [
       "https://hawaiiarmyweekly.com/feed/"
     ],
+    "hawaiibusiness.com": [
+      "https://news.google.com/rss/search?q=site:hawaiibusiness.com&hl=en&gl=US&ceid=US:en"
+    ],
     "hawaiicatholicherald.com": [
       "https://hawaiicatholicherald.com/feed/"
+    ],
+    "hawaiifreepress.com": [
+      "https://news.google.com/rss/search?q=site:hawaiifreepress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hawaiinewsnow.com": [
+      "https://news.google.com/rss/search?q=site:hawaiinewsnow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hawaiipublicradio.org": [
+      "https://news.google.com/rss/search?q=site:hawaiipublicradio.org&hl=en&gl=US&ceid=US:en"
     ],
     "hawaiipublishersassociation.com": [
       "https://hawaiipublishersassociation.com/devsite/index.php/feed/",
@@ -32,8 +59,44 @@
     "hawaiistar.com": [
       "https://www.hawaiistar.com/feed/"
     ],
+    "hilo.hawaii.edu": [
+      "https://news.google.com/rss/search?q=site:hilo.hawaii.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "hinowdaily.com": [
+      "https://news.google.com/rss/search?q=site:hinowdaily.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "honolulumagazine.com": [
+      "https://news.google.com/rss/search?q=site:honolulumagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kapionews.com": [
+      "https://kapionews.com/index.php/feed/"
+    ],
+    "kauainownews.com": [
+      "https://kauainownews.com/feed/"
+    ],
+    "khvhradio.iheart.com": [
+      "https://news.google.com/rss/search?q=site:khvhradio.iheart.com&hl=en&gl=US&ceid=US:en"
+    ],
     "kitv.com": [
       "http://www.kitv.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "kuaicountry.com": [
+      "https://news.google.com/rss/search?q=site:kuaicountry.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kwxx.com": [
+      "https://www.kwxx.com/feed/"
+    ],
+    "manoanow.org": [
+      "https://news.google.com/rss/search?q=site:manoanow.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "mauimagazine.net": [
+      "https://www.mauimagazine.net/rss.xml"
+    ],
+    "mauinews.com": [
+      "https://www.mauinews.com/rss.xml"
+    ],
+    "mauitime.com": [
+      "https://news.google.com/rss/search?q=site:mauitime.com&hl=en&gl=US&ceid=US:en"
     ],
     "midweek.com": [
       "https://www.midweek.com/feed/"
@@ -49,6 +112,21 @@
     ],
     "thefilipinochronicle.com": [
       "https://thefilipinochronicle.com/feed/"
+    ],
+    "thegardenisland.com": [
+      "https://www.thegardenisland.com/feed/"
+    ],
+    "thehawaiiherald.com": [
+      "https://news.google.com/rss/search?q=site:thehawaiiherald.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thekala.net": [
+      "https://news.google.com/rss/search?q=site:thekala.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "westhawaiitoday.com": [
+      "https://www.westhawaiitoday.com/feed/"
+    ],
+    "wsshawaii.com": [
+      "https://news.google.com/rss/search?q=site:wsshawaii.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

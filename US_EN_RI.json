@@ -2,20 +2,74 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "RI",
-  "total_domains": 7,
-  "total_feeds": 7,
+  "total_domains": 26,
+  "total_feeds": 29,
   "feeds": {
+    "997wpro.com": [
+      "https://news.google.com/rss/search?q=site:997wpro.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "anchorweb.org": [
+      "https://www.anchorweb.org/blog-feed.xml"
+    ],
     "blockislandtimes.com": [
       "http://www.blockislandtimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "cranstononline.com": [
       "http://www.cranstononline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "eastbayri.com": [
+      "https://news.google.com/rss/search?q=site:eastbayri.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "heyrhody.com": [
+      "https://news.google.com/rss/search?q=site:heyrhody.com&hl=en&gl=US&ceid=US:en"
+    ],
     "independentri.com": [
       "http://www.independentri.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "jewishrhody.com": [
+      "https://news.google.com/rss/search?q=site:jewishrhody.com&hl=en&gl=US&ceid=US:en"
+    ],
     "johnstonsunrise.net": [
       "http://www.johnstonsunrise.net/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "nrinow.news": [
+      "https://www.nrinow.news/feed/",
+      "https://www.nrinow.news/home/feed/"
+    ],
+    "providencejournal.com": [
+      "https://news.google.com/rss/search?q=site:providencejournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "providenceonline.com": [
+      "https://news.google.com/rss/search?q=site:providenceonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "reportertoday.com": [
+      "https://news.google.com/rss/search?q=site:reportertoday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "rhodycigar.com": [
+      "https://rhodycigar.com/feed/",
+      "https://rhodycigar.com/feed/podcast/default-podcast/"
+    ],
+    "rinewstoday.com": [
+      "https://rinewstoday.com/feed/"
+    ],
+    "rwuhawksherald.com": [
+      "https://rwuhawksherald.com/feed/",
+      "https://rwuhawksherald.com/feed/atom/"
+    ],
+    "sorhodeisland.com": [
+      "https://news.google.com/rss/search?q=site:sorhodeisland.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thecowl.com": [
+      "https://www.thecowl.com/feed/"
+    ],
+    "theindy.org": [
+      "https://news.google.com/rss/search?q=site:theindy.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "thenewportbuzz.com": [
+      "https://news.google.com/rss/search?q=site:thenewportbuzz.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thepublicsradio.org": [
+      "https://thepublicsradio.org/feed/"
     ],
     "thewesterlysun.com": [
       "http://www.thewesterlysun.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -23,8 +77,14 @@
     "warwickonline.com": [
       "http://www.warwickonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "warwickpost.com": [
+      "https://warwickpost.com/feed/"
+    ],
     "woonsocketcall.com": [
       "http://www.woonsocketcall.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "wpri.com": [
+      "https://news.google.com/rss/search?q=site:wpri.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

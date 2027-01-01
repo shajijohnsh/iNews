@@ -2,11 +2,34 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "IA",
-  "total_domains": 23,
-  "total_feeds": 26,
+  "total_domains": 97,
+  "total_feeds": 107,
   "feeds": {
+    "acfreepress.com": [
+      "https://news.google.com/rss/search?q=site:acfreepress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "akronhometowner.com": [
+      "https://akronhometowner.com/rss.xml"
+    ],
     "albianews.com": [
       "http://www.albianews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "algonaradio.com": [
+      "https://algonaradio.com/feed/",
+      "https://algonaradio.com/feed/atom/"
+    ],
+    "amestrib.com": [
+      "https://news.google.com/rss/search?q=site:amestrib.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bedfordtimes-press.com": [
+      "https://www.bedfordtimes-press.com/feed/"
+    ],
+    "businessrecord.com": [
+      "https://news.google.com/rss/search?q=site:businessrecord.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bvtack.com": [
+      "https://bvtack.com/feed/",
+      "https://bvtack.com/feed/atom/"
     ],
     "carrollspaper.com": [
       "http://carrollspaper.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -14,11 +37,23 @@
     "catholicmessenger.net": [
       "https://catholicmessenger.net/feed/"
     ],
+    "cbs2iowa.com": [
+      "https://news.google.com/rss/search?q=site:cbs2iowa.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "chronicletimes.com": [
+      "https://news.google.com/rss/search?q=site:chronicletimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "clarionnewsonline.com": [
+      "https://clarionnewsonline.com/feed/"
+    ],
     "clintonherald.com": [
       "http://www.clintonherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
     "communitynewspapergroup.com": [
       "http://www.communitynewspapergroup.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "cpioneer.com": [
+      "https://news.google.com/rss/search?q=site:cpioneer.com&hl=en&gl=US&ceid=US:en"
     ],
     "crescotimes.com": [
       "https://crescotimes.com/rss.xml"
@@ -27,19 +62,130 @@
       "https://dailyiowan.com/feed/",
       "https://dailyiowan.com/feed/atom/"
     ],
+    "danbury-ia.com": [
+      "https://news.google.com/rss/search?q=site:danbury-ia.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "decorahnews.com": [
+      "https://news.google.com/rss/search?q=site:decorahnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "denveriaforum.com": [
+      "https://denveriaforum.com/feed/"
+    ],
+    "dmdiocese.org": [
+      "https://news.google.com/rss/search?q=site:dmdiocese.org&hl=en&gl=US&ceid=US:en"
+    ],
     "eaglevoice.com": [
       "https://www.eaglevoice.com/feed/"
     ],
+    "emmetsburgnews.com": [
+      "https://news.google.com/rss/search?q=site:emmetsburgnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "enterprisepub.com": [
+      "https://news.google.com/rss/search?q=site:enterprisepub.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "esthervilledailynews.com": [
+      "https://news.google.com/rss/search?q=site:esthervilledailynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "freemanjournal.net": [
+      "https://news.google.com/rss/search?q=site:freemanjournal.net&hl=en&gl=US&ceid=US:en"
+    ],
     "globegazette.com": [
       "http://globegazette.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "guttenbergpress.com": [
+      "https://news.google.com/rss/search?q=site:guttenbergpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hamptonchronicle.com": [
+      "https://hamptonchronicle.com/rss.xml"
+    ],
+    "harlanonline.com": [
+      "https://harlanonline.com/rss.xml"
+    ],
+    "hooplanow.com": [
+      "https://news.google.com/rss/search?q=site:hooplanow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hudherald.com": [
+      "https://www.hudherald.com/rss/"
+    ],
+    "humboldtnews.com": [
+      "https://humboldtnews.com/rss.xml"
+    ],
+    "idacountycourier.com": [
+      "https://idacountycourier.com/rss.xml"
+    ],
+    "iowapublicradio.org": [
+      "https://news.google.com/rss/search?q=site:iowapublicradio.org&hl=en&gl=US&ceid=US:en"
     ],
     "iowastatedaily.com": [
       "https://iowastatedaily.com/feed/",
       "https://iowastatedaily.com/feed/atom/"
     ],
+    "kalonanews.com": [
+      "https://kalonanews.com/feed/"
+    ],
+    "kcci.com": [
+      "https://news.google.com/rss/search?q=site:kcci.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kciiradio.com": [
+      "https://www.kciiradio.com/feed/"
+    ],
+    "kcrg.com": [
+      "https://news.google.com/rss/search?q=site:kcrg.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kdsm17.com": [
+      "https://news.google.com/rss/search?q=site:kdsm17.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kgloam.com": [
+      "https://news.google.com/rss/search?q=site:kgloam.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kiicradio.com": [
+      "https://kiicradio.com/feed/"
+    ],
+    "kiow.com": [
+      "https://kiow.com/feed/"
+    ],
+    "kjan.com": [
+      "https://www.kjan.com/feed/podcast/kjan/"
+    ],
+    "kmaland.com": [
+      "https://news.google.com/rss/search?q=site:kmaland.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kribam.com": [
+      "https://news.google.com/rss/search?q=site:kribam.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "krosradio.com": [
+      "https://www.krosradio.com/?feed=rss2"
+    ],
+    "kscj.com": [
+      "https://kscj.com/feed/"
+    ],
+    "ktiv.com": [
+      "https://news.google.com/rss/search?q=site:ktiv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kwqc.com": [
+      "https://news.google.com/rss/search?q=site:kwqc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kxel.com": [
+      "https://news.google.com/rss/search?q=site:kxel.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "littlevillagemag.com": [
+      "https://littlevillagemag.com/feed/"
+    ],
     "lutherchips.com": [
       "https://www.lutherchips.com/feed/",
       "https://www.lutherchips.com/feed/atom/"
+    ],
+    "lyoncountyreporter.com": [
+      "https://news.google.com/rss/search?q=site:lyoncountyreporter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "manchesterpress.com": [
+      "https://news.google.com/rss/search?q=site:manchesterpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "mediapolisnews.com": [
+      "https://news.google.com/rss/search?q=site:mediapolisnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "messengernews.net": [
+      "https://news.google.com/rss/search?q=site:messengernews.net&hl=en&gl=US&ceid=US:en"
     ],
     "mississippivalleypublishing.com": [
       "http://www.mississippivalleypublishing.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -47,8 +193,24 @@
     "muscatinejournal.com": [
       "http://muscatinejournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "mvlsun.com": [
+      "https://mvlsun.com/feed/",
+      "https://mvlsun.com/feed/atom/"
+    ],
+    "myduhawk.com": [
+      "https://myduhawk.com/feed.xml"
+    ],
     "nonpareilonline.com": [
       "http://nonpareilonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "northscottpress.com": [
+      "https://news.google.com/rss/search?q=site:northscottpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "opinion-tribune.com": [
+      "https://opinion-tribune.com/rss.xml"
+    ],
+    "osceolaiowa.com": [
+      "https://www.osceolaiowa.com/rss/articles"
     ],
     "oskaloosa.com": [
       "http://www.oskaloosa.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -59,23 +221,90 @@
     "qctimes.com": [
       "http://qctimes.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "radioiowa.com": [
+      "https://news.google.com/rss/search?q=site:radioiowa.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "radiokeokuk.com": [
+      "https://radiokeokuk.com/feed/"
+    ],
+    "redoakexpress.com": [
+      "https://redoakexpress.com/rss.xml"
+    ],
     "siouxcityjournal.com": [
       "http://siouxcityjournal.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "siouxcountyindex.com": [
+      "https://news.google.com/rss/search?q=site:siouxcountyindex.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "siouxlandnews.com": [
+      "https://news.google.com/rss/search?q=site:siouxlandnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "soloneconomist.com": [
+      "https://soloneconomist.com/feed/",
+      "https://soloneconomist.com/feed/atom/"
+    ],
+    "stormlake.com": [
+      "https://news.google.com/rss/search?q=site:stormlake.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "stormlakeradio.com": [
+      "https://stormlakeradio.com/feed/"
     ],
     "swiowanewssource.com": [
       "http://www.swiowanewssource.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "tamatoledonews.com": [
+      "https://news.google.com/rss/search?q=site:tamatoledonews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "telegraphherald.com": [
       "http://www.telegraphherald.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "thebuffalocentertribune.com": [
+      "https://news.google.com/rss/search?q=site:thebuffalocentertribune.com&hl=en&gl=US&ceid=US:en"
     ],
     "thegazette.com": [
       "http://www.thegazette.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "thegrundyregister.com": [
+      "https://thegrundyregister.com/rss.xml"
+    ],
+    "thesandb.com": [
+      "https://thesandb.com/feed/",
+      "https://thesandb.com/feed/atom/"
+    ],
+    "thesimpsonian.com": [
+      "https://thesimpsonian.com/feed/",
+      "https://thesimpsonian.com/feed/atom/"
+    ],
+    "thestuartherald.com": [
+      "https://thestuartherald.com/rss/"
+    ],
     "timescitizen.com": [
       "http://www.timescitizen.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "timesdelphic.com": [
+      "https://timesdelphic.com/feed/",
+      "https://timesdelphic.com/feed/atom/"
+    ],
+    "tiptonconservative.com": [
+      "https://news.google.com/rss/search?q=site:tiptonconservative.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "waukonstandard.com": [
+      "https://waukonstandard.com/rss.xml"
+    ],
     "wcfcourier.com": [
       "http://wcfcourier.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "westbranchtimes.com": [
+      "https://westbranchtimes.com/feed/"
+    ],
+    "westsideobserveronline.com": [
+      "https://www.westsideobserveronline.com/feed/"
+    ],
+    "yourfortdodge.com": [
+      "https://news.google.com/rss/search?q=site:yourfortdodge.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

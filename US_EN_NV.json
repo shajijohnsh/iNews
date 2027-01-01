@@ -2,9 +2,12 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "NV",
-  "total_domains": 11,
-  "total_feeds": 11,
+  "total_domains": 21,
+  "total_feeds": 21,
   "feeds": {
+    "aerotechnews.com": [
+      "https://www.aerotechnews.com/feed/"
+    ],
     "bouldercityreview.com": [
       "https://bouldercityreview.com/feed/"
     ],
@@ -13,6 +16,15 @@
     ],
     "elynews.com": [
       "https://elynews.com/feed/"
+    ],
+    "kkoh.com": [
+      "https://news.google.com/rss/search?q=site:kkoh.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lasvegasmagazine.com": [
+      "https://news.google.com/rss/search?q=site:lasvegasmagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lasvegasweekly.com": [
+      "https://news.google.com/rss/search?q=site:lasvegasweekly.com&hl=en&gl=US&ceid=US:en"
     ],
     "lccentral.com": [
       "https://lccentral.com/feed/"
@@ -26,6 +38,9 @@
     "mvprogress.com": [
       "https://mvprogress.com/feed/"
     ],
+    "nevadaappeal.com": [
+      "https://news.google.com/rss/search?q=site:nevadaappeal.com&hl=en&gl=US&ceid=US:en"
+    ],
     "nevadabusiness.com": [
       "https://nevadabusiness.com/feed/"
     ],
@@ -35,8 +50,23 @@
     "nevadasagebrush.com": [
       "https://nevadasagebrush.com/feed/"
     ],
+    "newsreview.com": [
+      "https://sacramento.newsreview.com/rss.xml"
+    ],
+    "nnbw.com": [
+      "https://news.google.com/rss/search?q=site:nnbw.com&hl=en&gl=US&ceid=US:en"
+    ],
     "pvtimes.com": [
       "https://pvtimes.com/feed/"
+    ],
+    "recordcourier.com": [
+      "https://news.google.com/rss/search?q=site:recordcourier.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "seniorspectrumnewspapers.com": [
+      "https://news.google.com/rss/search?q=site:seniorspectrumnewspapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

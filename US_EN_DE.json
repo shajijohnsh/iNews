@@ -2,31 +2,91 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "DE",
-  "total_domains": 7,
-  "total_feeds": 9,
+  "total_domains": 27,
+  "total_feeds": 29,
   "feeds": {
+    "baytobaynews.com": [
+      "https://news.google.com/rss/search?q=site:baytobaynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "capegazette.com": [
+      "https://www.capegazette.com/rss.xml"
+    ],
     "coastalpoint.com": [
       "https://www.coastalpoint.com/search/?f=rss&t=article&c=lifestyle%2Fhealth&l=50&s=start_time&sd=desc"
+    ],
+    "cpg.stparchive.com": [
+      "https://news.google.com/rss/search?q=site:cpg.stparchive.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "delaware.statenews.net": [
+      "https://news.google.com/rss/search?q=site:delaware.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "delawarebusinessnow.com": [
+      "https://news.google.com/rss/search?q=site:delawarebusinessnow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "delawarebusinesstimes.com": [
+      "https://delawarebusinesstimes.com/feed/"
+    ],
+    "delawareonline.com": [
+      "https://news.google.com/rss/search?q=site:delawareonline.com&hl=en&gl=US&ceid=US:en"
     ],
     "delawarepressassociation.org": [
       "https://delawarepressassociation.org/feed/"
     ],
+    "delawarepublic.org": [
+      "https://news.google.com/rss/search?q=site:delawarepublic.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "delawarestatenews-de.newsmemory.com": [
+      "https://news.google.com/rss/search?q=site:delawarestatenews-de.newsmemory.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "delawaretoday.com": [
+      "https://delawaretoday.com/feed/"
+    ],
     "eltiempohispano.com": [
       "https://eltiempohispano.com/feed/"
+    ],
+    "firststateupdate.com": [
+      "https://firststateupdate.com/feed/"
     ],
     "hoyendelaware.com": [
       "https://hoyendelaware.com/home-new/feed/",
       "https://hoyendelaware.com/feed/"
     ],
+    "milfordchronicle-de.newsmemory.com": [
+      "https://news.google.com/rss/search?q=site:milfordchronicle-de.newsmemory.com&hl=en&gl=US&ceid=US:en"
+    ],
     "newarkpostonline.com": [
       "http://www.newarkpostonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "newcastleweekly.com": [
+      "https://news.google.com/rss/search?q=site:newcastleweekly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "outandaboutnow.com": [
+      "https://outandaboutnow.com/feed/"
+    ],
+    "shalomdelaware.org": [
+      "https://news.google.com/rss/search?q=site:shalomdelaware.org&hl=en&gl=US&ceid=US:en"
     ],
     "starpublications.online": [
       "https://starpublications.online/feed/"
     ],
+    "thedialog.org": [
+      "https://news.google.com/rss/search?q=site:thedialog.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "thehornetonline.com": [
+      "https://thehornetonline.com/feed/"
+    ],
     "udreview.com": [
       "https://udreview.com/homepage/feed/",
       "https://udreview.com/feed/"
+    ],
+    "wgmd.com": [
+      "https://news.google.com/rss/search?q=site:wgmd.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "whyy.org": [
+      "https://whyy.org/feed/"
+    ],
+    "witn22.org": [
+      "https://www.witn22.org/feed/"
     ]
   }
 }

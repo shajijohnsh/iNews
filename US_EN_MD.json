@@ -2,27 +2,107 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "MD",
-  "total_domains": 15,
-  "total_feeds": 20,
+  "total_domains": 64,
+  "total_feeds": 72,
   "feeds": {
+    "baltimorebrew.com": [
+      "https://content.baltimorebrew.com/feed/"
+    ],
+    "baltimorepost.com": [
+      "https://news.google.com/rss/search?q=site:baltimorepost.com&hl=en&gl=US&ceid=US:en"
+    ],
     "baltimoresun.com": [
       "https://www.baltimoresun.com/feed/"
+    ],
+    "baltimoretimes-online.com": [
+      "https://baltimoretimes-online.com/feed/",
+      "https://baltimoretimes-online.com/rss"
     ],
     "baysideoc.net": [
       "https://baysideoc.net/feed/",
       "https://baysideoc.net/bayside-gazette/feed/"
     ],
+    "baytobaynews.com": [
+      "https://news.google.com/rss/search?q=site:baytobaynews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bethesdamagazine.com": [
+      "https://bethesdamagazine.com/feed/"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "bizmonthly.com": [
+      "https://news.google.com/rss/search?q=site:bizmonthly.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bowiestate.edu": [
+      "https://news.google.com/rss/search?q=site:bowiestate.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "bwcumc.org": [
+      "https://news.google.com/rss/search?q=site:bwcumc.org&hl=en&gl=US&ceid=US:en"
+    ],
     "capitalgazette.com": [
       "https://www.capitalgazette.com/feed/"
+    ],
+    "carrollcountytimes.com": [
+      "https://news.google.com/rss/search?q=site:carrollcountytimes.com&hl=en&gl=US&ceid=US:en"
     ],
     "cecildaily.com": [
       "http://www.cecildaily.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "countytimes.somd.com": [
+      "https://news.google.com/rss/search?q=site:countytimes.somd.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "crisfieldtimes-md.newsmemory.com": [
+      "https://news.google.com/rss/search?q=site:crisfieldtimes-md.newsmemory.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dcmilitary.com": [
+      "https://news.google.com/rss/search?q=site:dcmilitary.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "deepcreektimes.com": [
+      "https://deepcreektimes.com/feed/"
+    ],
+    "dorchesterbanner-md.newsmemory.com": [
+      "https://news.google.com/rss/search?q=site:dorchesterbanner-md.newsmemory.com&hl=en&gl=US&ceid=US:en"
+    ],
     "dundalkeagle.com": [
       "http://www.dundalkeagle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "eastcountytimesonline.com": [
+      "https://news.google.com/rss/search?q=site:eastcountytimesonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "emmitsburg.com": [
+      "https://news.google.com/rss/search?q=site:emmitsburg.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "eyeonannapolis.net": [
+      "https://news.google.com/rss/search?q=site:eyeonannapolis.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "foxbaltimore.com": [
+      "https://news.google.com/rss/search?q=site:foxbaltimore.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "frederickmagazine.com": [
+      "https://news.google.com/rss/search?q=site:frederickmagazine.com&hl=en&gl=US&ceid=US:en"
+    ],
     "fredericknewspost.com": [
       "http://www.fredericknewspost.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "germantownpulse.net": [
+      "https://germantownpulse.net/feed/"
+    ],
+    "greenbeltnewsreview.com": [
+      "https://www.greenbeltnewsreview.com/feed/"
+    ],
+    "heraldmailmedia.com": [
+      "https://news.google.com/rss/search?q=site:heraldmailmedia.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jewishtimes.com": [
+      "https://jewishtimes.com/feed/"
+    ],
+    "jhunewsletter.com": [
+      "https://news.google.com/rss/search?q=site:jhunewsletter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lexleader.net": [
+      "https://lexleader.net/feed/",
+      "https://lexleader.net/feed/atom/"
     ],
     "mddcpress.com": [
       "https://www.mddcpress.com/feed/atom",
@@ -31,14 +111,47 @@
     "myeasternshoremd.com": [
       "http://www.myeasternshoremd.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "oceancity.com": [
+      "https://news.google.com/rss/search?q=site:oceancity.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pasadenavoice.com": [
+      "https://news.google.com/rss/search?q=site:pasadenavoice.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "potomacalmanac.com": [
+      "https://news.google.com/rss/search?q=site:potomacalmanac.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "salisburyindependent-md.newsmemory.com": [
+      "https://news.google.com/rss/search?q=site:salisburyindependent-md.newsmemory.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "severnaparkvoice.com": [
+      "https://news.google.com/rss/search?q=site:severnaparkvoice.com&hl=en&gl=US&ceid=US:en"
+    ],
     "shoreupdate.com": [
       "https://www.shoreupdate.com/homepage/feed/"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "smnewsnet.com": [
+      "https://smnewsnet.com/feed/"
+    ],
+    "somdnews.com": [
+      "https://news.google.com/rss/search?q=site:somdnews.com&hl=en&gl=US&ceid=US:en"
     ],
     "stardem.com": [
       "http://www.stardem.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "thebaynet.com": [
+      "https://news.google.com/rss/search?q=site:thebaynet.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thebeaconnewspapers.com": [
+      "https://www.thebeaconnewspapers.com/feed/"
+    ],
     "thecatoctinbanner.com": [
       "https://thecatoctinbanner.com/feed/"
+    ],
+    "thedailyrecord.com": [
+      "https://news.google.com/rss/search?q=site:thedailyrecord.com&hl=en&gl=US&ceid=US:en"
     ],
     "thegreyhound.org": [
       "https://thegreyhound.org/feed/",
@@ -47,13 +160,50 @@
     "thesentinel.com": [
       "http://www.thesentinel.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "thesuflyer.com": [
+      "https://www.thesuflyer.com/blog-feed.xml"
+    ],
+    "thetowerlight.com": [
+      "https://thetowerlight.com/feed/"
+    ],
+    "tidewatertrader.com": [
+      "https://news.google.com/rss/search?q=site:tidewatertrader.com&hl=en&gl=US&ceid=US:en"
+    ],
     "times-news.com": [
       "http://www.times-news.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "wbal.com": [
+      "https://www.wbal.com/feed"
+    ],
+    "wbaltv.com": [
+      "https://news.google.com/rss/search?q=site:wbaltv.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wboc.com": [
+      "https://news.google.com/rss/search?q=site:wboc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wcbcradio.com": [
+      "https://news.google.com/rss/search?q=site:wcbcradio.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wcbm.com": [
+      "https://wcbm.com/feed/",
+      "https://wcbm.com/feed/podcast/wcbm-talkradio-am-680/"
+    ],
+    "wfmd.com": [
+      "https://news.google.com/rss/search?q=site:wfmd.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wmdt.com": [
+      "https://news.google.com/rss/search?q=site:wmdt.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wttr.com": [
+      "https://www.wttr.com/feed/"
     ],
     "wvnews.com": [
       "https://www.wvnews.com/search/?f=rss&t=article&c=business&l=50&s=start_time&sd=desc",
       "https://www.wvnews.com/search/?f=rss&t=article&c=jacksonnews&l=50&s=start_time&sd=desc",
       "https://www.wvnews.com/search/?f=rss&t=article&c=theet%2Fnews&l=50&s=start_time&sd=desc"
+    ],
+    "wypr.org": [
+      "https://news.google.com/rss/search?q=site:wypr.org&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

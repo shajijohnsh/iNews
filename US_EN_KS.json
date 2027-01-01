@@ -2,18 +2,60 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "KS",
-  "total_domains": 14,
-  "total_feeds": 18,
+  "total_domains": 99,
+  "total_feeds": 110,
   "feeds": {
+    "6newslawrence.com": [
+      "https://www.6newslawrence.com/feed/"
+    ],
     "anthonyrepublicannews.com": [
       "https://www.anthonyrepublicannews.com/blog-feed.xml"
+    ],
+    "arkvalleynews.com": [
+      "https://www.arkvalleynews.com/rss/articles"
+    ],
+    "bccircuit.com": [
+      "https://bccircuit.com/feed/",
+      "https://bccircuit.com/feed/atom/"
+    ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "bladeempire.com": [
+      "https://news.google.com/rss/search?q=site:bladeempire.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "blogs.jccc.edu": [
+      "https://news.google.com/rss/search?q=site:blogs.jccc.edu&hl=en&gl=US&ceid=US:en"
+    ],
+    "catholicdioceseofwichita.org": [
+      "https://catholicdioceseofwichita.org/feed/"
+    ],
+    "chanute.com": [
+      "https://chanute.com/rss.xml",
+      "https://chanute.com/rss"
+    ],
+    "clarkcountygazette.com": [
+      "https://clarkcountygazette.com/feed"
     ],
     "coffeycountyonline.com": [
       "https://www.coffeycountyonline.com/index.php/feed/",
       "https://www.coffeycountyonline.com/index.php/home/feed/"
     ],
+    "communityvoiceks.com": [
+      "https://www.communityvoiceks.com/feed/"
+    ],
+    "couriertribuneonline.com": [
+      "https://www.couriertribuneonline.com/feed/"
+    ],
+    "crusadernews.com": [
+      "https://crusadernews.com/feed/",
+      "https://crusadernews.com/feed/atom/"
+    ],
     "ctnewsonline.com": [
       "http://www.ctnewsonline.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "dcdiocese.org": [
+      "https://news.google.com/rss/search?q=site:dcdiocese.org&hl=en&gl=US&ceid=US:en"
     ],
     "derbyinformer.com": [
       "http://www.derbyinformer.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
@@ -28,28 +70,248 @@
       "https://esubulletin.com/feed/",
       "https://esubulletin.com/feed/atom/"
     ],
+    "eudoranews.com": [
+      "https://www.eudoranews.com/feed/"
+    ],
+    "eurekaherald.com": [
+      "https://www.eurekaherald.com/rss/articles"
+    ],
+    "f5paper.com": [
+      "https://news.google.com/rss/search?q=site:f5paper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "foxkansas.com": [
+      "https://news.google.com/rss/search?q=site:foxkansas.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "frankfortareanews.com": [
+      "https://news.google.com/rss/search?q=site:frankfortareanews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fstribune.com": [
+      "https://www.fstribune.com/rss.xml"
+    ],
+    "garnett-ks.com": [
+      "https://garnett-ks.com/feed/"
+    ],
+    "gbtribune.com": [
+      "https://news.google.com/rss/search?q=site:gbtribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gcrnews.com": [
+      "https://news.google.com/rss/search?q=site:gcrnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "goodnewspress.com": [
+      "https://news.google.com/rss/search?q=site:goodnewspress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "graphic-online.com": [
+      "https://news.google.com/rss/search?q=site:graphic-online.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "grassandgrain.com": [
+      "https://news.google.com/rss/search?q=site:grassandgrain.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "greatbendpost.com": [
+      "https://news.google.com/rss/search?q=site:greatbendpost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hayspost.com": [
+      "https://news.google.com/rss/search?q=site:hayspost.com&hl=en&gl=US&ceid=US:en"
+    ],
     "holtonrecorder.net": [
       "https://www.holtonrecorder.net/rss.xml"
+    ],
+    "hpj.com": [
+      "https://hpj.com/feed/"
+    ],
+    "hppr.org": [
+      "https://news.google.com/rss/search?q=site:hppr.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "hutchnews.com": [
+      "https://news.google.com/rss/search?q=site:hutchnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "hutchpost.com": [
+      "https://news.google.com/rss/search?q=site:hutchpost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "indyrepnews.com": [
+      "https://news.google.com/rss/search?q=site:indyrepnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "iolaregister.com": [
+      "https://news.google.com/rss/search?q=site:iolaregister.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jcpost.com": [
+      "https://news.google.com/rss/search?q=site:jcpost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jeffcountynews.com": [
+      "https://www.jeffcountynews.com/feed/"
     ],
     "kansan.com": [
       "http://www.kansan.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "kansas.statenews.net": [
+      "https://news.google.com/rss/search?q=site:kansas.statenews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "kansaspublicradio.org": [
+      "https://news.google.com/rss/search?q=site:kansaspublicradio.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kcnonline.com": [
+      "https://www.kcnonline.com/wp/feed/",
+      "https://www.kcnonline.com/wp/feed/atom/"
+    ],
+    "kfdi.com": [
+      "https://www.kfdi.com/feed/"
+    ],
+    "klwn.com": [
+      "https://news.google.com/rss/search?q=site:klwn.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kmuw.org": [
+      "https://news.google.com/rss/search?q=site:kmuw.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "krsl.com": [
+      "https://krsl.com/rss.xml"
+    ],
+    "kscbnews.net": [
+      "https://news.google.com/rss/search?q=site:kscbnews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "kvoe.com": [
+      "https://news.google.com/rss/search?q=site:kvoe.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kwch.com": [
+      "https://news.google.com/rss/search?q=site:kwch.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lakinindependent.com": [
+      "https://news.google.com/rss/search?q=site:lakinindependent.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ledgernewspaper.net": [
+      "https://ledgernewspaper.net/feed/"
+    ],
+    "libertypress.net": [
+      "https://www.libertypress.net/feed/"
+    ],
+    "linncountynews.net": [
+      "https://news.google.com/rss/search?q=site:linncountynews.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "littleapplepost.com": [
+      "https://news.google.com/rss/search?q=site:littleapplepost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "manhattanfreepress.com": [
+      "https://manhattanfreepress.com/feed/"
+    ],
     "marionrecord.com": [
       "https://marionrecord.com/rss.cgi"
     ],
+    "mcnewsonline.com": [
+      "https://mcnewsonline.com/feed/"
+    ],
+    "morningsun.net": [
+      "https://news.google.com/rss/search?q=site:morningsun.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "ncktoday.com": [
+      "https://ncktoday.com/rss.xml"
+    ],
+    "och-c.com": [
+      "https://och-c.com/index.php/feed/"
+    ],
+    "parsonssun.com": [
+      "https://parsonssun.com/rss.xml",
+      "https://parsonssun.com/rss"
+    ],
+    "peabodykansas.com": [
+      "https://news.google.com/rss/search?q=site:peabodykansas.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "phillipscountyreview.com": [
+      "https://news.google.com/rss/search?q=site:phillipscountyreview.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "psucollegio.com": [
+      "https://psucollegio.com/feed/"
+    ],
+    "recordnews.com": [
+      "https://news.google.com/rss/search?q=site:recordnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sabethaherald.com": [
+      "https://www.sabethaherald.com/feed/"
+    ],
+    "salina.com": [
+      "https://news.google.com/rss/search?q=site:salina.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "salinadiocese.org": [
+      "https://news.google.com/rss/search?q=site:salinadiocese.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "salinapost.com": [
+      "https://news.google.com/rss/search?q=site:salinapost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "scottcountyrecord.com": [
+      "https://www.scottcountyrecord.com/rss.xml"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "squaredealnews.com": [
+      "https://news.google.com/rss/search?q=site:squaredealnews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "starj.com": [
       "https://starj.com/rss.cgi"
+    ],
+    "sterlingbulletin.net": [
+      "https://news.google.com/rss/search?q=site:sterlingbulletin.net&hl=en&gl=US&ceid=US:en"
+    ],
+    "superiorne.com": [
+      "https://news.google.com/rss/search?q=site:superiorne.com&hl=en&gl=US&ceid=US:en"
     ],
     "thebakerorange.com": [
       "https://thebakerorange.com/feed/",
       "https://thebakerorange.com/feed/atom/"
     ],
+    "thebellevilletelescope.com": [
+      "https://news.google.com/rss/search?q=site:thebellevilletelescope.com&hl=en&gl=US&ceid=US:en"
+    ],
     "theleaven.org": [
       "https://theleaven.org/home-2/feed/",
       "https://theleaven.org/feed/"
     ],
+    "thelegalrecord.net": [
+      "https://news.google.com/rss/search?q=site:thelegalrecord.net&hl=en&gl=US&ceid=US:en"
+    ],
     "themercury.com": [
       "http://themercury.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "thesedgwickcountypost.com": [
+      "https://news.google.com/rss/search?q=site:thesedgwickcountypost.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thesmstar.com": [
+      "https://news.google.com/rss/search?q=site:thesmstar.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thesunflower.com": [
+      "https://thesunflower.com/feed/",
+      "https://thesunflower.com/feed/atom/"
+    ],
+    "thesyracusejournal.com": [
+      "https://news.google.com/rss/search?q=site:thesyracusejournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thewesterntimes.com": [
+      "https://news.google.com/rss/search?q=site:thewesterntimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tonganoxiemirror.com": [
+      "https://news.google.com/rss/search?q=site:tonganoxiemirror.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "tsnews.com": [
+      "https://www.tsnews.com/rss.xml"
+    ],
+    "washburnreview.org": [
+      "https://washburnreview.org/feed/",
+      "https://washburnreview.org/feed/atom/"
+    ],
+    "wibw.com": [
+      "https://news.google.com/rss/search?q=site:wibw.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wilsoncountycitizen.com": [
+      "https://news.google.com/rss/search?q=site:wilsoncountycitizen.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "winfieldcourier.com": [
+      "https://winfieldcourier.com/feed/"
+    ],
+    "www2.ljworld.com": [
+      "https://news.google.com/rss/search?q=site:www2.ljworld.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wyandottedailynews.com": [
+      "https://wyandottedailynews.com/feed/"
+    ],
+    "wybiznews.com": [
+      "https://news.google.com/rss/search?q=site:wybiznews.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

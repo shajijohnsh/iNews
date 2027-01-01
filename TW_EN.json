@@ -1,9 +1,18 @@
 {
   "country_code": "TW",
   "language_code": "EN",
-  "total_domains": 7,
-  "total_feeds": 24,
+  "total_domains": 18,
+  "total_feeds": 35,
   "feeds": {
+    "chinatimes.com": [
+      "https://news.google.com/rss/search?q=site:chinatimes.com&hl=zh&gl=TW&ceid=TW:zh"
+    ],
+    "ettoday.net": [
+      "https://news.google.com/rss/search?q=site:ettoday.net&hl=zh&gl=TW&ceid=TW:zh"
+    ],
+    "focustaiwan.tw": [
+      "https://news.google.com/rss/search?q=site:focustaiwan.tw&hl=en&gl=TW&ceid=TW:en"
+    ],
     "gq.com.tw": [
       "https://www.gq.com.tw/feed/rss"
     ],
@@ -27,12 +36,36 @@
       "https://blog.issuu.com/category/product-updates/feed/",
       "https://blog.issuu.com/category/publisher-spotlight/feed/"
     ],
+    "kmdn.gov.tw": [
+      "https://news.google.com/rss/search?q=site:kmdn.gov.tw&hl=zh&gl=TW&ceid=TW:zh"
+    ],
     "marieclaire.com.tw": [
       "https://www.marieclaire.com.tw/google-news.xml/"
     ],
     "rhythmsmonthly.com": [
       "https://www.rhythmsmonthly.com/?feed=rss2",
       "https://feeds.feedburner.com/rhythmsmonthly.com"
+    ],
+    "taipeinews.net": [
+      "https://news.google.com/rss/search?q=site:taipeinews.net&hl=en&gl=TW&ceid=TW:en"
+    ],
+    "taipeitimes.com": [
+      "https://news.google.com/rss/search?q=site:taipeitimes.com&hl=en&gl=TW&ceid=TW:en"
+    ],
+    "taiwanauj.nat.gov.tw": [
+      "https://news.google.com/rss/search?q=site:taiwanauj.nat.gov.tw&hl=zh&gl=TW&ceid=TW:zh"
+    ],
+    "taiwanheute.nat.gov.tw": [
+      "https://news.google.com/rss/search?q=site:taiwanheute.nat.gov.tw&hl=zh&gl=TW&ceid=TW:zh"
+    ],
+    "taiwanhoy.nat.gov.tw": [
+      "https://news.google.com/rss/search?q=site:taiwanhoy.nat.gov.tw&hl=zh&gl=TW&ceid=TW:zh"
+    ],
+    "taiwaninfo.nat.gov.tw": [
+      "https://news.google.com/rss/search?q=site:taiwaninfo.nat.gov.tw&hl=zh&gl=TW&ceid=TW:zh"
+    ],
+    "taiwanreview.nat.gov.tw": [
+      "https://news.google.com/rss/search?q=site:taiwanreview.nat.gov.tw&hl=zh&gl=TW&ceid=TW:zh"
     ],
     "taiwantoday.tw": [
       "http://api.taiwantoday.tw/en/rss.php?unit=2%2C6%2C10%2C15%2C18",

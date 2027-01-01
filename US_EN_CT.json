@@ -2,24 +2,76 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "CT",
-  "total_domains": 14,
-  "total_feeds": 16,
+  "total_domains": 63,
+  "total_feeds": 69,
   "feeds": {
+    "advisor-newspaper.com": [
+      "https://news.google.com/rss/search?q=site:advisor-newspaper.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "bee-news.com": [
+      "https://www.bee-news.com/feed/",
+      "https://www.bee-news.com/feed/atom/"
+    ],
     "bridgeportdiocese.org": [
       "https://www.bridgeportdiocese.org/feed/"
     ],
     "bristolpress.com": [
       "http://www.bristolpress.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "centralrecorder.com": [
+      "https://centralrecorder.com/feed/"
+    ],
+    "chargerbulletin.com": [
+      "https://chargerbulletin.com/feed/",
+      "https://chargerbulletin.com/feed/atom/"
+    ],
     "commercialrecord.com": [
       "https://commercialrecord.com/feed/",
       "https://commercialrecord.com/landing/feed/"
     ],
+    "connecticut.news12.com": [
+      "https://news.google.com/rss/search?q=site:connecticut.news12.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "connecticutmag.com": [
+      "https://news.google.com/rss/search?q=site:connecticutmag.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "corpct.com": [
+      "https://www.corpct.com/feed/"
+    ],
+    "countytimes.com": [
+      "https://news.google.com/rss/search?q=site:countytimes.com&hl=en&gl=US&ceid=US:en"
+    ],
     "courant.com": [
       "https://www.courant.com/feed/"
     ],
+    "ct.com": [
+      "https://news.google.com/rss/search?q=site:ct.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ctmirror.org": [
+      "https://news.google.com/rss/search?q=site:ctmirror.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "ctnewsjunkie.com": [
+      "https://news.google.com/rss/search?q=site:ctnewsjunkie.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ctpostchronicle.com": [
+      "https://news.google.com/rss/search?q=site:ctpostchronicle.com&hl=en&gl=US&ceid=US:en"
+    ],
     "dailycampus.com": [
       "https://dailycampus.com/feed/"
+    ],
+    "darientimes.com": [
+      "https://news.google.com/rss/search?q=site:darientimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "ehgazette.com": [
+      "https://www.ehgazette.com/?feed=rss2",
+      "https://www.ehgazette.com/?feed=comments-rss2"
+    ],
+    "fairfieldcitizenonline.com": [
+      "https://news.google.com/rss/search?q=site:fairfieldcitizenonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fairfieldmirror.com": [
+      "https://fairfieldmirror.com/feed/",
+      "https://fairfieldmirror.com/feed/atom/"
     ],
     "glcitizen.com": [
       "https://glcitizen.com/feed/"
@@ -27,8 +79,35 @@
     "granbydrummer.com": [
       "https://granbydrummer.com/feed/"
     ],
+    "hartfordbusiness.com": [
+      "https://news.google.com/rss/search?q=site:hartfordbusiness.com&hl=en&gl=US&ceid=US:en"
+    ],
     "identidadlatina.com": [
       "https://identidadlatina.com/feed/"
+    ],
+    "inqnews.com": [
+      "https://news.google.com/rss/search?q=site:inqnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lavozhispanact.com": [
+      "https://news.google.com/rss/search?q=site:lavozhispanact.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lifepublications.com": [
+      "https://www.lifepublications.com/blog-feed.xml"
+    ],
+    "middletownpress.com": [
+      "https://news.google.com/rss/search?q=site:middletownpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "milfordliving.com": [
+      "https://milfordliving.com/feed/"
+    ],
+    "myrecordjournal.com": [
+      "https://news.google.com/rss/search?q=site:myrecordjournal.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nbcconnecticut.com": [
+      "https://www.nbcconnecticut.com/?rss=y"
+    ],
+    "ncadvertiser.com": [
+      "https://news.google.com/rss/search?q=site:ncadvertiser.com&hl=en&gl=US&ceid=US:en"
     ],
     "nenpa.com": [
       "https://www.nenpa.com/feed/"
@@ -36,18 +115,90 @@
     "newbritainherald.com": [
       "http://www.newbritainherald.com/rss/category/id/941"
     ],
+    "newhavenindependent.org": [
+      "https://www.newhavenindependent.org/feed/"
+    ],
+    "newhavenmagazine.com": [
+      "https://www.newhavenmagazine.com/feed/"
+    ],
+    "newmilfordspectrum.com": [
+      "https://news.google.com/rss/search?q=site:newmilfordspectrum.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "norwichbulletin.com": [
+      "https://news.google.com/rss/search?q=site:norwichbulletin.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "peoplespressnews.com": [
+      "https://news.google.com/rss/search?q=site:peoplespressnews.com&hl=en&gl=US&ceid=US:en"
+    ],
     "primepublishers.com": [
       "http://www.primepublishers.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "putnamtowncrier.com": [
+      "https://news.google.com/rss/search?q=site:putnamtowncrier.com&hl=en&gl=US&ceid=US:en"
     ],
     "quchronicle.com": [
       "https://quchronicle.com/feed/",
       "https://quchronicle.com/feed/atom/"
     ],
+    "registercitizen.com": [
+      "https://news.google.com/rss/search?q=site:registercitizen.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "sheltonherald.com": [
+      "https://news.google.com/rss/search?q=site:sheltonherald.com&hl=en&gl=US&ceid=US:en"
+    ],
     "thechronicle.com": [
       "http://www.thechronicle.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "theday.com": [
+      "https://news.google.com/rss/search?q=site:theday.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thehartfordguardian.com": [
+      "https://thehartfordguardian.com/feed/"
+    ],
+    "thenorthcentralnews.com": [
+      "https://news.google.com/rss/search?q=site:thenorthcentralnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theresident.com": [
+      "https://news.google.com/rss/search?q=site:theresident.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "theridgefieldpress.com": [
+      "https://news.google.com/rss/search?q=site:theridgefieldpress.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thewindsorjournal.com": [
+      "https://thewindsorjournal.com/feed/"
+    ],
+    "tribunact.com": [
+      "https://news.google.com/rss/search?q=site:tribunact.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "waterburyobserver.org": [
+      "https://www.waterburyobserver.org/feed/"
+    ],
+    "wesleyanargus.com": [
+      "https://wesleyanargus.com/feed/"
+    ],
+    "westport-news.com": [
+      "https://news.google.com/rss/search?q=site:westport-news.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "westportnow.com": [
+      "https://www.westportnow.com/feed/"
+    ],
+    "wgch.com": [
+      "https://news.google.com/rss/search?q=site:wgch.com&hl=en&gl=US&ceid=US:en"
+    ],
     "whvoice.com": [
       "https://www.whvoice.com/feed/"
+    ],
+    "wiltonbulletin.com": [
+      "https://news.google.com/rss/search?q=site:wiltonbulletin.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "wpkn.org": [
+      "https://wpkn.org/feed/"
+    ],
+    "wshu.org": [
+      "https://news.google.com/rss/search?q=site:wshu.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "wtnh.com": [
+      "https://news.google.com/rss/search?q=site:wtnh.com&hl=en&gl=US&ceid=US:en"
     ]
   }
 }

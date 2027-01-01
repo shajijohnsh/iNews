@@ -2,14 +2,45 @@
   "country_code": "US",
   "language_code": "EN",
   "state_code": "MO",
-  "total_domains": 14,
-  "total_feeds": 19,
+  "total_domains": 106,
+  "total_feeds": 116,
   "feeds": {
+    "abc17news.com": [
+      "https://abc17news.com/feed/"
+    ],
+    "auroraadvertiser.net": [
+      "https://news.google.com/rss/search?q=site:auroraadvertiser.net&hl=en&gl=US&ceid=US:en"
+    ],
     "bethanyclipper.com": [
       "https://www.bethanyclipper.com/feed/"
     ],
+    "bizjournals.com": [
+      "https://rss.bizjournals.com/feed/2c976b9e9ab38dbe5a468eeb848e17dc76188c19/2102?market=washington&selectortype=channel&selectorvalue=1,6,2,3,4,13,17,5,9,10,18,7,11,12,14,15,8,16"
+    ],
+    "bolivarmonews.com": [
+      "https://bolivarmonews.com/feed/"
+    ],
     "bransontrilakesnews.com": [
       "http://www.bransontrilakesnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "buffaloreflex.com": [
+      "https://buffaloreflex.com/feed/"
+    ],
+    "californiademocrat.com": [
+      "https://news.google.com/rss/search?q=site:californiademocrat.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "cassville-democrat.com": [
+      "https://www.cassville-democrat.com/feed/"
+    ],
+    "catholickey.org": [
+      "https://catholickey.org/feed/",
+      "https://catholickey.org/rss"
+    ],
+    "ccheadliner.com": [
+      "https://ccheadliner.com/feed/"
+    ],
+    "clintoncountyleader.com": [
+      "https://news.google.com/rss/search?q=site:clintoncountyleader.com&hl=en&gl=US&ceid=US:en"
     ],
     "columbiamissourian.com": [
       "https://www.columbiamissourian.com/search/?f=rss&t=article&c=comostreetgazette&l=50&s=start_time&sd=desc",
@@ -17,40 +48,290 @@
       "https://www.columbiamissourian.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
       "https://www.columbiamissourian.com/search/?q=&t=article&nfl=ap&l=100&d=&date-selector=on&d1=24+hours+ago&d2=&s=start_time&f=atom&altf=iatom"
     ],
+    "columbiatribune.com": [
+      "https://news.google.com/rss/search?q=site:columbiatribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "dailyjournalonline.com": [
+      "https://www.dailyjournalonline.com/rss.xml"
+    ],
+    "dddnews.com": [
+      "https://www.dddnews.com/rss.xml"
+    ],
+    "dixonpilot.com": [
+      "https://www.dixonpilot.com/feed/"
+    ],
+    "douglascountyherald.com": [
+      "https://www.douglascountyherald.com/feed/"
+    ],
+    "eldoradospringsmo.com": [
+      "https://news.google.com/rss/search?q=site:eldoradospringsmo.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "enterprisecourier.com": [
+      "https://www.enterprisecourier.com/feed/"
+    ],
+    "excelsiorspringsstandard.com": [
+      "https://www.excelsiorspringsstandard.com/rss.xml"
+    ],
+    "fayettenewspapers.com": [
+      "https://news.google.com/rss/search?q=site:fayettenewspapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "flovalleynews.com": [
+      "https://flovalleynews.com/?feed=rss2"
+    ],
+    "fourstateshomepage.com": [
+      "https://news.google.com/rss/search?q=site:fourstateshomepage.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fox2now.com": [
+      "https://news.google.com/rss/search?q=site:fox2now.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fox4kc.com": [
+      "https://news.google.com/rss/search?q=site:fox4kc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "fultonsun.com": [
+      "https://news.google.com/rss/search?q=site:fultonsun.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "gallatinnorthmissourian.com": [
+      "https://news.google.com/rss/search?q=site:gallatinnorthmissourian.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "greenfieldvedette.com": [
+      "https://greenfieldvedette.com/feed.atom"
+    ],
+    "hannibal.net": [
+      "https://hannibal.net/feed/"
+    ],
+    "houstonherald.com": [
+      "https://houstonherald.com/feed/",
+      "https://houstonherald.com/web-stories/feed/"
+    ],
+    "iclassifiedsnetwork.com": [
+      "https://news.google.com/rss/search?q=site:iclassifiedsnetwork.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "infozine.com": [
+      "https://news.google.com/rss/search?q=site:infozine.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "jamesporttricountyweekly.com": [
+      "https://jamesporttricountyweekly.com/feed.atom"
+    ],
     "joplinglobe.com": [
       "https://www.joplinglobe.com/search/?f=rss&t=article&c=region%2Fnational_business&l=50&s=start_time&sd=desc",
       "https://www.joplinglobe.com/search/?q=&t=article&l=100&d=&d1=&d2=&s=start_time&sd=desc&nsa=eedition&c%5B%5D=news%2Cnews%2F*&f=rss"
     ],
+    "joplinindependent.com": [
+      "https://news.google.com/rss/search?q=site:joplinindependent.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kccall.com": [
+      "https://www.kccall.com/feed/"
+    ],
+    "kchi.com": [
+      "https://kchi.com/feed/"
+    ],
+    "kchispanicnews.com": [
+      "https://news.google.com/rss/search?q=site:kchispanicnews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kcjc.com": [
+      "https://kcjc.com/?format=feed&type=rss",
+      "https://kcjc.com/?format=feed&type=atom"
+    ],
+    "kcmag.com": [
+      "https://news.google.com/rss/search?q=site:kcmag.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kctv5.com": [
+      "https://news.google.com/rss/search?q=site:kctv5.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kcur.org": [
+      "https://news.google.com/rss/search?q=site:kcur.org&hl=en&gl=US&ceid=US:en"
+    ],
+    "kfru.com": [
+      "https://news.google.com/rss/search?q=site:kfru.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kfvs12.com": [
+      "https://news.google.com/rss/search?q=site:kfvs12.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kirksvilledailyexpress.com": [
+      "https://kirksvilledailyexpress.com/feed/"
+    ],
+    "kkoz.com": [
+      "https://news.google.com/rss/search?q=site:kkoz.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kmbc.com": [
+      "https://news.google.com/rss/search?q=site:kmbc.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "koamnewsnow.com": [
+      "https://news.google.com/rss/search?q=site:koamnewsnow.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "kshb.com": [
+      "https://www.kshb.com/index.rss"
+    ],
+    "kwos.com": [
+      "https://kwos.com/feed/"
+    ],
+    "ky3.com": [
+      "https://news.google.com/rss/search?q=site:ky3.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lakenewsonline.com": [
+      "https://news.google.com/rss/search?q=site:lakenewsonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "lamardemocrat.com": [
+      "https://lamardemocrat.com/feed.atom"
+    ],
+    "lawrencecountyrecord.com": [
+      "https://www.lawrencecountyrecord.com/rss.xml"
+    ],
+    "lewispnj.com": [
+      "https://lewispnj.com/feed.atom"
+    ],
     "maconhomepress.com": [
       "https://maconhomepress.com/feed.atom"
+    ],
+    "mafg.net": [
+      "https://www.mafg.net/feed/"
+    ],
+    "marshfieldmail.com": [
+      "https://marshfieldmail.com/feed/"
     ],
     "maryvilleforum.com": [
       "http://www.maryvilleforum.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "mbcpathway.com": [
+      "https://mbcpathway.com/feed/"
+    ],
+    "mdcp.nwaonline.com": [
+      "https://news.google.com/rss/search?q=site:mdcp.nwaonline.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "memphisdemocrat.com": [
+      "https://www.memphisdemocrat.com/feed/"
+    ],
+    "mexicoledger.com": [
+      "https://news.google.com/rss/search?q=site:mexicoledger.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "missourinet.com": [
+      "https://www.missourinet.com/feed/"
+    ],
+    "molawyersmedia.com": [
+      "https://news.google.com/rss/search?q=site:molawyersmedia.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "monroecountyappeal.com": [
+      "https://monroecountyappeal.com/feed.atom"
+    ],
+    "moscout.com": [
+      "https://news.google.com/rss/search?q=site:moscout.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "myironcountynews.com": [
+      "https://www.myironcountynews.com/rss.xml"
+    ],
     "myleaderpaper.com": [
       "http://www.myleaderpaper.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "mymoinfo.com": [
+      "https://news.google.com/rss/search?q=site:mymoinfo.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "nemonews.net": [
+      "https://www.nemonews.net/feed/"
+    ],
+    "nevadadailymail.com": [
+      "https://www.nevadadailymail.com/rss.xml"
+    ],
+    "newsmagazinenetwork.com": [
+      "https://newsmagazinenetwork.com/feed/"
     ],
     "newspressnow.com": [
       "http://www.newspressnow.com//?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "newstalkkzrg.com": [
+      "https://www.newstalkkzrg.com/feed/",
+      "https://www.newstalkkzrg.com/feed"
+    ],
+    "newstribune.com": [
+      "https://news.google.com/rss/search?q=site:newstribune.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "northeastnews.net": [
+      "https://northeastnews.net/pages/feed/"
+    ],
+    "northwestmoinfo.com": [
+      "https://www.northwestmoinfo.com/feed/"
+    ],
     "ozarkcountytimes.com": [
       "https://ozarkcountytimes.com/rss.xml"
+    ],
+    "palmyra-spectator.com": [
+      "https://www.palmyra-spectator.com/feed/"
+    ],
+    "perryvillenews.com": [
+      "https://news.google.com/rss/search?q=site:perryvillenews.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "pitch.com": [
+      "https://news.google.com/rss/search?q=site:pitch.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "plattecountylandmark.com": [
+      "https://news.google.com/rss/search?q=site:plattecountylandmark.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "richmond-dailynews.com": [
+      "https://www.richmond-dailynews.com/rss.xml"
+    ],
+    "riverfronttimes.com": [
+      "https://news.google.com/rss/search?q=site:riverfronttimes.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "schuylercountytimes.com": [
+      "https://www.schuylercountytimes.com/feed/"
+    ],
+    "sedaliademocrat.com": [
+      "https://sedaliademocrat.com/feed/"
+    ],
+    "semissourian.com": [
+      "https://www.semissourian.com/rss.xml"
+    ],
+    "smalltownpapers.com": [
+      "https://news.google.com/rss/search?q=site:smalltownpapers.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "southcountymail.com": [
+      "https://southcountymail.com/feed/"
+    ],
+    "standard-democrat.com": [
+      "https://www.standard-democrat.com/rss.xml"
+    ],
+    "stlamerican.com": [
+      "https://www.stlamerican.com/feed/"
     ],
     "stltoday.com": [
       "http://www.stltoday.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
     ],
+    "thebignickel.com": [
+      "https://news.google.com/rss/search?q=site:thebignickel.com&hl=en&gl=US&ceid=US:en"
+    ],
     "thecash-book.com": [
       "https://thecash-book.com/feed/"
+    ],
+    "theccreporter.com": [
+      "https://news.google.com/rss/search?q=site:theccreporter.com&hl=en&gl=US&ceid=US:en"
+    ],
+    "thechartonline.com": [
+      "https://thechartonline.com/feed/",
+      "https://thechartonline.com/feed/atom/"
     ],
     "themaneater.com": [
       "https://themaneater.com/feed/",
       "https://themaneater.com/feed/atom/"
     ],
+    "themissouritimes.com": [
+      "https://themissouritimes.com/feed/"
+    ],
     "therolladailynews.com": [
       "https://therolladailynews.com/feed/"
     ],
+    "thesalemnewsonline.com": [
+      "https://thesalemnewsonline.com/feed/"
+    ],
+    "threeriverspublishing.com": [
+      "https://news.google.com/rss/search?q=site:threeriverspublishing.com&hl=en&gl=US&ceid=US:en"
+    ],
     "timesnewspapers.com": [
       "http://www.timesnewspapers.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory"
+    ],
+    "waynecojournalbanner.com": [
+      "https://www.waynecojournalbanner.com/rss.xml"
+    ],
+    "websterjournal.com": [
+      "https://websterjournal.com/feed/"
     ]
   }
 }
